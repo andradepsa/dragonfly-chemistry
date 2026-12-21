@@ -1,27 +1,5 @@
 {
-  "approved": [
-    {
-      "slug": "tyre-rubber-hardening-after-years-of-strong-sunlight",
-      "title": "Sun-aged tyres: oxidative crosslinking, lost elasticity, and when old rubber stops gripping",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "science-communication",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:40:00Z",
-      "published_long": "21 December 2026, 18:40 UTC (GMT)",
-      "abstract": "A tyre can keep deep tread and still become hard, cracked, and less able to grip wet roads. The objective of this article is to explain how strong sunlight, heat, oxygen, and ozone age tyre rubber over years. This article explains oxidative crosslinking, chain scission, antioxidant loss, surface cracking, rising hardness, falling elasticity, and reduced wet grip in sun-aged tyres. The method combines polymer chemistry, vulcanisation science, ageing studies, inspection practice, storage guidance, and safety reasoning from cited rubber research. Attention falls on natural rubber, styrene-butadiene rubber, carbon black, silica, sulfur crosslinks, protective waxes, antiozonants, sidewalls, tread blocks, spare tyres, and parked vehicles. Worked reasoning separates harmless surface bloom from deep cracks, stiffness, brittleness, adhesion loss, and structural risk inside the tyre carcass. Therefore, age, exposure, hardness, cracking, elasticity, and grip should guide inspection and replacement decisions together, never tread depth alone. Shade, cool storage, correct pressure, regular use, careful cleaning, and timely replacement slow damage and protect drivers, passengers, cyclists, and pedestrians. Such understanding helps students, mechanics, fleet managers, and families judge old rubber by chemistry and evidence, not appearance alone.",
-      "keywords": [
-        "tyre ageing",
-        "oxidative crosslinking",
-        "rubber elasticity",
-        "ozone cracking",
-        "antioxidants",
-        "wet grip"
-      ],
-      "code": "UhCCjZyJbb8q"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
       "file": "benzene-vapour-during-car-refuelling-and-exposure-reduction.json",
@@ -32,6 +10,14 @@
         "title too similar to published 'benzene-petrol-vapour-refuelling-exposure-chemistry-review' (title word overlap 60%/43%, must be under 50%; shared words: ['and', 'benzene', 'during', 'exposure', 'refuelling', 'vapour']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: benzene-vapour-during-car-refuelling-and-exposure-reduction | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must state its method/approach: none of the words ['method', 'approach', 'review', 'analysis', 'study', 'design'] appears in the abstract; add a sentence using one of them\n2. abstract must state its conclusion: none of the words ['conclusion', 'conclude', 'therefore', 'contribute'] appears in the abstract; add a sentence using one of them\n3. content quality 92/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.16 (992 distinct words / 6019 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.92; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)\n4. title too similar to published 'benzene-petrol-vapour-refuelling-exposure-chemistry-review' (title word overlap 60%/43%, must be under 50%; shared words: ['and', 'benzene', 'during', 'exposure', 'refuelling', 'vapour']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "maillard-browning-and-the-golden-crust-of-baked-bread.json",
+      "reasons": [
+        "abstract must be 150-250 words (has 126: add at least 24 words)",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 7/10; fix exactly: structure: sections unbalanced: longest 'Development and Discussion' 1754 words vs shortest 'Conclusion' 251 words (longest must be <= 3x shortest = 753); expand the shortest or trim the longest; field abstract: 126 words, required 150-250 (add at least 24 words))"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maillard-browning-and-the-golden-crust-of-baked-bread | discipline: Chemistry | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must be 150-250 words (has 126: add at least 24 words)\n2. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 7/10; fix exactly: structure: sections unbalanced: longest 'Development and Discussion' 1754 words vs shortest 'Conclusion' 251 words (longest must be <= 3x shortest = 753); expand the shortest or trim the longest; field abstract: 126 words, required 150-250 (add at least 24 words))\n=== END OF CORRECTION REPORT ==="
     },
     {
       "file": "phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon.json",
@@ -51,11 +37,9 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 191222,
+  "batch_inbox_bytes": 188306,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-UhCCjZyJbb8q"
-  ]
+  "code_check": []
 }
