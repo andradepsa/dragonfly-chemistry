@@ -1,11 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/scoreboard.html</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/start-here.html</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/sources.html</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/stats.html</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/policies.html</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/organograma.html</loc></url>
-<url><loc>https://andradepsa.github.io/dragonfly-chemistry/articles/green-chemistry-principles-atom-economy-and-sustainable-transformation-of-chemical-practice/</loc><lastmod>2026-12-20T22:56:00Z</lastmod></url>
-</urlset>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<sitemap><loc>https://andradepsa.github.io/dragonfly-chemistry/sitemap-pages.xml</loc></sitemap>
+<sitemap><loc>https://andradepsa.github.io/dragonfly-chemistry/sitemap-articles-0001.xml</loc></sitemap>
+</sitemapindex>
