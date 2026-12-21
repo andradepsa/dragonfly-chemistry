@@ -1,5 +1,107 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "acid-mine-drainage-neutralisation-with-limestone",
+      "title": "Acid mine drainage neutralisation with limestone: metal precipitation, armoring and design limits",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain acid mine drainage neutralisation with limestone as a coupled system of acidity generation, carbonate dissolution, metal precipitation and surface armoring. The method combines a criteria-based review of nine peer-reviewed sources with a transparent stoichiometric worked example at a flow of 10 litres per second. The results show that metal hydrolysis dominates acidity: a drainage at pH 3.0 with iron, aluminium, manganese, zinc and copper carries about 566 milligrams per litre of acidity as calcium carbonate, requiring about 776 kilograms of limestone per day and producing over 290 kilograms of dry hydroxide sludge daily. Iron and aluminium precipitate near pH 6, while manganese usually needs stronger alkali or biological oxidation. Armoring by iron, aluminium and gypsum coatings can nearly double reagent demand by reducing limestone utilisation. The conclusion is that limestone is an effective bulk neutraliser only when acidity titration, metal pH windows, coating control, staging and sludge disposal are designed together and verified by seasonal load monitoring.",
+      "keywords": [
+        "acid mine drainage",
+        "limestone neutralisation",
+        "metal precipitation",
+        "armoring",
+        "passive treatment"
+      ],
+      "code": "E5Xx9QTJqOhW"
+    },
+    {
+      "slug": "desalination-brine-disposal-and-coastal-salinity",
+      "title": "Desalination brine disposal and coastal salinity impacts: chemistry, dilution and layered control",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how desalination brine disposal changes coastal salinity, and which controls reduce that change most reliably. The method combines a structured review of peer-reviewed evidence with transparent salt mass-balance and near-field dilution calculations for representative seawater reverse osmosis plants. The results show that brine salinity is set mainly by feed salinity and water recovery, while coastal impact is set mainly by discharge design, flushing, depth, and the sensitivity of nearby benthic habitat. At 45 percent recovery from 35 grams per kilogram seawater, brine reaches about 64 grams per kilogram before dilution. A well-designed multiport diffuser in flushed water can cut the salinity excess to near one gram per kilogram within a short mixing zone. A shoreline discharge into a shallow, poorly flushed bay can instead hold a dense salty layer over seagrass, reef, or soft sediment for long periods. Chemical additives, heat, and low dissolved oxygen can add stress beyond salinity alone. The conclusion is that brine should be managed as a concentrated chemical stream, not as harmless salty water. Site selection, diffuser dilution, recovery limits, monitoring, and mineral or water recovery form a layered control strategy for coastal salinity protection.",
+      "keywords": [
+        "desalination brine",
+        "coastal salinity",
+        "reverse osmosis",
+        "multiport diffuser",
+        "benthic habitat"
+      ],
+      "code": "ukOgwE1xfpTP"
+    },
+    {
+      "slug": "microplastics-removal-in-drinking-water-treatment-filtration",
+      "title": "Microplastics removal in drinking-water treatment filtration: barriers, limits and monitoring",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how drinking-water treatment removes microplastics and why reported removal varies so widely between plants. The method is a structured synthesis of peer-reviewed occurrence studies, treatment experiments and reviews, comparing coagulation, sedimentation, granular filtration, activated carbon and membranes by particle size, shape and polymer. The results show that coagulation and sedimentation alone are inconsistent barriers, whereas well-operated granular filtration is usually the decisive step, with activated carbon and membranes adding protection for smaller particles. Reported overall removal ranges from about one half to more than nine tenths of counted particles, mainly because studies count different size ranges with different analytical methods. The conclusion is that utilities should treat filtration as a multi-barrier particle-control system, monitor size-resolved counts before and after each stage, manage captured particles in residuals, and avoid claiming complete removal. Source protection and reduced plastic release remain necessary complements, because treatment transfers particles to sludge and filter waste rather than destroying the polymer.",
+      "keywords": [
+        "microplastics",
+        "drinking water",
+        "filtration",
+        "coagulation",
+        "water treatment"
+      ],
+      "code": "xgPNWhSA7u9b"
+    },
+    {
+      "slug": "pharmaceutical-residues-in-wastewater-and-advanced-oxidation",
+      "title": "Pharmaceutical residues in wastewater and their removal by advanced oxidation processes",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain why pharmaceutical residues survive conventional wastewater treatment and to judge when advanced oxidation is a sound remedy. The method is a structured review and worked chemical analysis of peer-reviewed evidence on sources, fate, radical reactions, process performance, energy demand, and transformation products. Parent compounds enter sewers through excretion, disposal, hospitals, manufacturing, and animal use, often as mixtures at nanogram to microgram per litre levels. Biological treatment removes some substances well, yet persistent, polar, or poorly biodegradable molecules can pass into receiving waters. The results show that hydroxyl-radical processes can destroy many residues quickly, but removal of the parent molecule is not the same as mineralization or detoxification. Water matrix, pH, alkalinity, dissolved organic matter, oxidant dose, and reactor design strongly control rate, cost, and by-product formation. Ozonation and ultraviolet hydrogen peroxide are usually more energy-efficient at scale than photocatalysis or ultrasound, although each option has specific chemical limits. The conclusion is that advanced oxidation works best as a targeted polishing step, selected by compound reactivity, verified by chemical and biological monitoring, and combined with source control.",
+      "keywords": [
+        "pharmaceutical residues",
+        "wastewater treatment",
+        "advanced oxidation",
+        "hydroxyl radical",
+        "transformation products"
+      ],
+      "code": "pZefxBTjk3sj"
+    },
+    {
+      "slug": "trihalomethanes-from-chlorine-disinfection-in-drinking-water",
+      "title": "Trihalomethanes from chlorine disinfection in drinking water: formation, exposure and control",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how trihalomethanes form during chlorine disinfection of drinking water and how exposure can be reduced without weakening microbial protection. The method is a structured review of formation chemistry, occurrence surveys, epidemiological evidence, regulatory values and treatment studies, selected against explicit criteria. The results show that precursor character, bromide, pH, temperature, chlorine dose and distribution time interact, so total trihalomethanes alone can hide brominated species and seasonal peaks. European data illustrate wide variation under one legal limit, while pooled health studies support a bladder cancer association at elevated long term exposure. The conclusion is that precursor removal, late and measured chlorination, shorter water age and species resolved monitoring form the most defensible control strategy. Disinfectant substitution requires whole mixture accounting, because lowering trihalomethanes can raise other byproducts. This contribution links mechanism to operational decisions for utilities, regulators and students facing warm, precursor rich or bromide influenced source waters in everyday practice.",
+      "keywords": [
+        "trihalomethanes",
+        "chlorine disinfection",
+        "drinking water",
+        "disinfection byproducts",
+        "natural organic matter",
+        "bladder cancer"
+      ],
+      "code": "lZfDr7V9xARn"
+    }
+  ],
   "rejected": [
     {
       "file": "benzene-vapour-during-car-refuelling-and-exposure-reduction.json",
@@ -37,9 +139,15 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 188306,
+  "batch_inbox_bytes": 426912,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-E5Xx9QTJqOhW",
+    "Dragonfly-ukOgwE1xfpTP",
+    "Dragonfly-xgPNWhSA7u9b",
+    "Dragonfly-pZefxBTjk3sj",
+    "Dragonfly-lZfDr7V9xARn"
+  ]
 }
