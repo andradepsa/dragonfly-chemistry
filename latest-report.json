@@ -1,35 +1,297 @@
 {
   "approved": [
     {
-      "slug": "volatile-sulfur-compounds-from-cut-onions-and-eye-irritation",
-      "title": "Why a sliced onion sends a sulfur messenger to watering eyes",
+      "slug": "aluminium-sulphate-coagulation-flocs-water-treatment-chemistry-review",
+      "title": "Jar tests reveal how alum dose and alkalinity govern turbidity removal",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT104",
-      "article_type": "educational",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T20:33:31Z",
-      "published_long": "21 December 2026, 20:33 UTC (GMT)",
-      "abstract": "A whole onion can sit quietly on a kitchen counter, yet a knife changes its chemistry within seconds. Cutting ruptures cells, mixes separated ingredients, and releases volatile sulfur compounds into the surrounding air. The objective of this article is to explain how those compounds form and why they irritate human eyes. The method combines organic chemistry, enzyme science, plant defence biology, sensory neuroscience, and cited studies of onion flavour precursors. Attention falls on isoalliin, alliinase, 1-propenesulfenic acid, lachrymatory factor synthase, syn-propanethial S-oxide, thiosulfinates, volatility, exposure, and tear production. Evidence shows that tissue damage starts a controlled cascade rather than releasing a ready-made gas. A dedicated enzyme then converts an unstable sulfenic acid into the principal tear-producing molecule. That molecule travels through air, reaches the moist cornea, and activates protective sensory nerves. Therefore, onion tears should be read as chemistry meeting physiology at a vulnerable surface. Students, teachers, cooks, and growers can use that reading to predict stronger or weaker irritation. Knife sharpness, temperature, ventilation, cultivar, storage, and distance all modify exposure in understandable ways. Understanding the cascade turns a familiar kitchen sting into a lesson about reactivity, compartmentalisation, and defence.",
+      "published_at": "2026-12-21T18:35:00Z",
+      "published_long": "21 December 2026, 18:35 UTC (GMT)",
+      "abstract": "A jar of river water can clear beautifully at one alum dose and stay cloudy at a slightly larger one. The objective of this review is to explain that narrow window through hydrolysis, particle charge, natural organic matter and mixing history. The method compares charge neutralisation with sweep precipitation, then connects jar tests, zeta potential, residual aluminium and sludge volume to everyday plant choices. The results show that pH, alkalinity, temperature, colour and turbidity interact, so a dose copied from another catchment often fails without local testing. Evidence also indicates that rapid mixing decides which aluminium species meet the particles, while slow stirring decides whether fragile aggregates survive to settle. The conclusion is that good coagulation is a controlled chemical negotiation rather than a fixed recipe, and operators should read several signals together before changing the dose. That reading protects clarity, limits residual metal and keeps sludge handling within the capacity of the plant. Seasonal storms, algae blooms and cold snaps each shift that window, so a plant that records dose against raw water quality learns faster than one that trusts memory. The review therefore treats the jar test bench as the conscience of the full scale works.",
       "keywords": [
-        "onion",
-        "isoalliin",
-        "alliinase",
-        "syn-propanethial S-oxide",
-        "volatile sulfur compounds"
+        "aluminium sulphate",
+        "coagulation",
+        "floc formation",
+        "drinking water treatment",
+        "charge neutralisation",
+        "sweep flocculation"
       ],
-      "code": "M1PUSIXNaQpd"
+      "code": "nPBF5GYvJFFC"
+    },
+    {
+      "slug": "biodegradable-polymer-compostable-bag-landfill-review",
+      "title": "Biodegradable Polymer Compostable Bag in an Ordinary Landfill: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:08:00Z",
+      "published_long": "21 December 2026, 15:08 UTC (GMT)",
+      "abstract": "The objective of this review is to explain what happens to a biodegradable polymer compostable bag in an ordinary landfill. The method compares polymer degradation science, composting standards, landfill conditions and plastic waste research. The results show that compostable bags are designed for managed composting with heat, moisture, oxygen and microbes, not for dry compacted landfill burial. Evidence indicates that in landfill they may degrade slowly, fragment, or produce methane under anaerobic conditions. Findings also show that labels such as biodegradable, compostable and bio-based describe different properties and can mislead consumers. Collection, sorting and access to industrial composting therefore determine environmental outcome more than material name alone. Therefore, the review concludes that a compostable bag in landfill is a mismatched technology. Its benefit depends on the waste system receiving it, not only on polymer chemistry. Honest labels, separate collection and methane capture are therefore part of the material assessment. Always.",
+      "keywords": [
+        "compostable bag",
+        "biodegradable polymer",
+        "landfill",
+        "methane",
+        "industrial composting",
+        "plastic waste"
+      ],
+      "code": "1BQlzrmbbptG"
+    },
+    {
+      "slug": "burning-ash-soil-acidity-farm-plot-review",
+      "title": "Ash from Burning Changing Soil Acidity in a Farm Plot: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:15:00Z",
+      "published_long": "21 December 2026, 15:15 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how ash from burning vegetation changes soil acidity in a small farm plot. The method compares fire ecology, soil chemistry and ash research. The results show that ash contains alkaline oxides, carbonates and base cations that neutralise soil acidity and raise pH. Evidence indicates that the effect depends on ash amount, vegetation type, soil buffering, rainfall and time since burning. Findings also show that ash can supply potassium, calcium, magnesium and phosphorus while nitrogen and organic matter are lost during fire. Excess ash, erosion and leaching can reverse benefits and harm water quality. Therefore, the review concludes that ash is a short-lived liming and fertilising pulse, not a permanent soil improvement. Its value depends on dose, soil condition and management after burning. Measuring pH before and after burning, recording ash mass and protecting bare soil from first rains turn traditional practice into evidence that can guide lime, legume and fallow decisions in later seasons.",
+      "keywords": [
+        "wood ash",
+        "soil acidity",
+        "soil pH",
+        "base cations",
+        "aluminium toxicity",
+        "slash and burn"
+      ],
+      "code": "0ddUskd0ZexJ"
+    },
+    {
+      "slug": "contaminated-sample-synthesis-yield-uncertainty-chemistry-review",
+      "title": "Blank correction and purity checks rescue a doubtful gravimetric result",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:25:00Z",
+      "published_long": "21 December 2026, 16:25 UTC (GMT)",
+      "abstract": "A balance can report a satisfying mass while the flask quietly contains solvent, salt or starting material. The objective of this review is to show how such contamination distorts a synthesis yield and how the distortion can be detected. The method compares blank correction, recovery tests, replicate preparations, purity assays and uncertainty budgets drawn from analytical validation practice. The results show that retained impurities inflate the numerator, transfer losses shrink it, and both errors can cancel into a deceptively normal percentage. Evidence also indicates that a drying curve, a melting range or a spectroscopic purity check often discriminates causes faster than repeating the same weighing. The conclusion is that a yield deserves trust only when the isolated mass, the purity fraction and the procedural blank are reported together with an honest uncertainty interval. Reporting those three items turns a single impressive number into a result that another chemist can reproduce, challenge and improve. Examples drawn from drying, crystallisation and chromatography show where hidden mass most often enters the calculation. They also show why a slightly lower corrected yield can represent the better method. That distinction matters for scale up, green metrics and any database that learns from reported yields.",
+      "keywords": [
+        "contaminated sample",
+        "synthesis yield",
+        "measurement uncertainty",
+        "procedural blank",
+        "recovery"
+      ],
+      "code": "ACyQ2bLSNENQ"
+    },
+    {
+      "slug": "fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review",
+      "title": "Carbon dioxide escaping through a fermentation bottle valve: pressure, solubility and conservation of matter",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:10:00Z",
+      "published_long": "21 December 2026, 15:10 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why carbon dioxide escapes through the valve of a fermenting bottle and why that quiet bubbling is a precise lesson in conservation of matter. The approach combines reaction stoichiometry, gas solubility, pressure measurement and yeast physiology, comparing sealed, vented and partially pressurised fermentations reported in brewing, sparkling wine and laboratory studies. The evidence shows that each mole of glucose converted by yeast can release two moles of carbon dioxide, that dissolved gas follows a pressure dependent equilibrium, and that a one way valve protects the liquid from oxygen while preventing dangerous pressure accumulation. Findings also indicate that retained carbon dioxide can slow yeast growth, alter flavour compounds and change acidity, whereas controlled venting keeps metabolism steadier. The conclusion is that the valve is not a minor accessory but the boundary that decides where carbon atoms go, how much mass the bottle loses and whether fermentation remains safe. Therefore, reading the bubbles quantitatively connects an everyday kitchen observation with industrial fermenter design, food quality and the chemical accounting of atoms.",
+      "keywords": [
+        "fermentation",
+        "carbon dioxide",
+        "gas pressure",
+        "Henry law",
+        "conservation of mass"
+      ],
+      "code": "j8tuPQpq6MA4"
+    },
+    {
+      "slug": "fibreglass-water-tank-rooftop-sun-ageing-review",
+      "title": "A Fibreglass Water Tank Exposed to Rooftop Sun: Ageing and Care",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:20:00Z",
+      "published_long": "21 December 2026, 16:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how a fibreglass water tank ages when exposed to rooftop sun, heat, rain and stored water. The method compares polymer photo-oxidation, glass-fibre composite mechanics, moisture uptake and maintenance evidence from recognised studies. The results show that ultraviolet radiation mainly attacks the resin-rich surface, while moisture and temperature cycling can weaken the fibre-matrix interface deeper inside. Evidence also shows that chalking, colour change, microcracking and exposed fibres are warning signs rather than merely cosmetic defects. A sound gelcoat, opaque cover, correct support and periodic inspection slow damage and protect water quality. The conclusion is that fibreglass durability depends on managing light, water and mechanical stress together. Therefore, rooftop placement should include shade or coating, ventilation, load control and planned replacement criteria. This contribution links materials chemistry to household water storage and safe maintenance decisions. Regular records of surface condition, supports, fittings and water quality make ageing visible before leakage or contamination forces urgent replacement.",
+      "keywords": [
+        "fibreglass",
+        "water tank",
+        "ultraviolet ageing",
+        "glass fibre composite",
+        "photo-oxidation",
+        "rooftop storage"
+      ],
+      "code": "vmAxRo4uMOKB"
+    },
+    {
+      "slug": "glucose-yeast-ethanol-industrial-tank-fermentation-review",
+      "title": "Glucose Fermented by Yeast into Ethanol in an Industrial Tank: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:20:00Z",
+      "published_long": "21 December 2026, 16:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how glucose fermented by yeast becomes ethanol inside an industrial tank. The method compares stoichiometric limits, yeast physiology, feeding strategies and process-control evidence from recognised studies. The results show that ethanol yield approaches a clear chemical ceiling, while productivity depends on sugar concentration, temperature, nutrients, oxygen traces and tolerance to the product itself. Evidence also shows that fed-batch operation can reduce substrate inhibition without removing the later stress caused by accumulated ethanol. Carbon dioxide release, glycerol formation and biomass growth explain why practical conversion remains below the ideal equation. The conclusion is that a tank should be read as a coupled chemical and biological reactor. Therefore, good operation balances glucose supply, yeast health and removal of inhibitory conditions rather than simply adding more sugar. This contribution links the school equation to industrial decisions about yield, rate, contamination and energy use. Careful measurement protects every comparison made in this review.",
+      "keywords": [
+        "glucose fermentation",
+        "yeast",
+        "ethanol yield",
+        "industrial tank",
+        "fed-batch",
+        "Saccharomyces cerevisiae"
+      ],
+      "code": "58IqRHSFTbMq"
+    },
+    {
+      "slug": "heating-curve-short-video-explanation-review",
+      "title": "Explaining a Heating Curve in a Short Science Video: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:20:00Z",
+      "published_long": "21 December 2026, 16:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how a short science video can teach a heating curve without reinforcing common misconceptions about temperature, heat and phase change. The method compares heating-curve learning research, multimedia-learning theory, educational-video evidence and thermodynamics from recognised sources. The results show that viewers often read slopes and plateaus inconsistently unless narration, particle animation, graph tracing and prediction questions are carefully aligned. Evidence also shows that brief, segmented videos with signalling and active pauses support learning better than dense lectures or decorative animation. A strong video distinguishes warming within one phase from melting and boiling, connects plateau length with latent heat and states pressure and purity conditions. The conclusion is that brevity succeeds only when conceptual structure remains visible. Therefore, creators should storyboard misconceptions, synchronise representations and test viewers with transfer questions. This contribution links chemistry content, visual design and assessment in a practical framework for short-form science communication.",
+      "keywords": [
+        "heating curve",
+        "short video",
+        "phase change",
+        "latent heat",
+        "multimedia learning",
+        "science communication"
+      ],
+      "code": "kPEBWF60a0QC"
+    },
+    {
+      "slug": "industrial-effluent-heavy-metals-river-sediment-chemistry-review",
+      "title": "Reading buried layers as an archive of toxic discharge and remobilisation risk",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:18:00Z",
+      "published_long": "21 December 2026, 15:18 UTC (GMT)",
+      "abstract": "Mud at the bottom of a slow river reach remembers discharges that the water column has long forgotten. The objective of this review is to explain how toxic metals move from factory outfalls into buried layers and later return to living organisms. The method synthesises sediment geochemistry, contamination indices, quality guidelines and field surveys from industrialised catchments. The results show that cadmium, lead, chromium, copper, nickel, zinc, arsenic and mercury bind to fine particles, organic matter and iron or manganese oxides. Evidence also indicates that acidity, salinity, oxygen loss and dredging can remobilise stored metals years after the original discharge has stopped. The conclusion is that sediment should be managed as both archive and potential source, with speciation and bioavailability measured alongside total concentration before any remediation decision is defended. That dual reading prevents clean water readings from hiding a contaminated bed. Floods, dredging and changing oxygen conditions can reopen that archive without warning. Monitoring should therefore pair water samples with sediment cores, pore water chemistry and biological surveys. Remediation choices, from source control to capping, are judged against the exposure pathways they actually interrupt. Communities downstream deserve that evidence in language they can act upon.",
+      "keywords": [
+        "heavy metals",
+        "river sediment",
+        "industrial effluent",
+        "ecological risk",
+        "remobilisation"
+      ],
+      "code": "gSKdpFzWhSOT"
+    },
+    {
+      "slug": "lemon-juice-copper-electrodes-test-lamp-review",
+      "title": "Test Lamp in Lemon Juice with Copper Electrodes: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:01:00Z",
+      "published_long": "21 December 2026, 15:01 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why a test lamp may or may not light in lemon juice with copper electrodes. The method compares electrochemistry, battery science and electrical conductivity concepts. The results show that two identical copper electrodes in citric acid provide almost no galvanic voltage, because both sides have the same electrode potential. Evidence indicates that a lemon battery needs dissimilar metals, such as zinc and copper, connected through an external circuit. Findings also show that lemon juice conducts ions, so a powered conductivity tester can light a lamp even without a galvanic cell. Electrode area, spacing, surface films, load resistance and series cells determine brightness and duration. Therefore, the review concludes that the demonstration teaches two different ideas that are often confused. Ionic conduction in solution is not the same as generating electrical energy from a redox reaction. Controls with identical metals make that distinction visible in the classroom.",
+      "keywords": [
+        "lemon battery",
+        "copper electrodes",
+        "galvanic cell",
+        "electrode potential",
+        "ionic conductivity",
+        "citric acid"
+      ],
+      "code": "LYBe5sz71HJe"
+    },
+    {
+      "slug": "nitrogen-fertilizer-rain-washed-farm-stream-chemistry-review",
+      "title": "Storm pulses carry urea and nitrate from cropped soil toward small waterways",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:20:00Z",
+      "published_long": "21 December 2026, 16:20 UTC (GMT)",
+      "abstract": "The first heavy rain after spreading can move a season of careful fertiliser planning into a ditch within hours. The objective of this review is to explain which nitrogen forms travel, why storm timing matters and where control works best. The method compares field trials, catchment monitoring and global nitrogen budgets covering runoff, leaching and stream retention. The results show that nitrate moves readily with drainage water, ammonium clings to clay and humus, and organic nitrogen rides mainly on eroded particles. Evidence also indicates that intense rain soon after application produces the sharpest pulse, while split doses, cover crops and buffer strips blunt that peak. The conclusion is that timing, placement and living roots protect small waterways more reliably than any single product choice, because they keep nitrogen in the crop zone during the riskiest days. Farmers gain the same yield protection that streams gain in water quality. Manure, tile drainage and riparian wetlands each bend that journey in predictable ways. Monitoring that ignores storms misses the hours when most nitrogen actually moves. Load based accounting, paired catchments and farm records together separate weather luck from genuine improvement. Policy that rewards verified practice can then target the fields where control helps most.",
+      "keywords": [
+        "nitrogen fertilizer",
+        "rainfall runoff",
+        "nitrate leaching",
+        "farm stream",
+        "nutrient loss"
+      ],
+      "code": "o1nQU4zK0Bso"
+    },
+    {
+      "slug": "safety-data-sheet-plain-language-translation-review",
+      "title": "Translating a Safety Data Sheet into Plain Language: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:20:00Z",
+      "published_long": "21 December 2026, 16:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how a safety data sheet can be translated into plain language without losing chemical accuracy or legal meaning. The method compares hazard-communication research, readability studies, pictogram evidence and workplace training practice from recognised sources. The results show that many safety data sheets demand advanced reading skills and bury urgent actions inside dense technical sections. Evidence also shows that short action summaries, consistent terms, visual cues and task-based training improve comprehension when they supplement rather than replace the full document. Plain language must preserve concentration, exposure route, protective equipment, first aid and disposal instructions exactly. The conclusion is that translation is a safety intervention, not a cosmetic simplification. Therefore, employers should test summaries with workers, update them with the source document and keep the authoritative sheet accessible. This contribution links chemistry, literacy and occupational health in a practical communication framework. Worker testing closes the loop between document design and safe action.",
+      "keywords": [
+        "safety data sheet",
+        "plain language",
+        "hazard communication",
+        "worker literacy",
+        "pictograms",
+        "chemical safety"
+      ],
+      "code": "oJ2h7OkvIzep"
+    },
+    {
+      "slug": "soil-bacteria-ammonia-nitrate-plants-nitrification-review",
+      "title": "Soil Bacteria Transforming Ammonia into Nitrate for Plants: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:40:00Z",
+      "published_long": "21 December 2026, 14:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how soil bacteria transform ammonia into nitrate for plants. The method compares microbial nitrogen-cycle reviews, discoveries of ammonia-oxidising archaea and complete nitrification by Nitrospira. The results show that nitrification is a two-step oxidation, ammonia to nitrite and nitrite to nitrate, sometimes performed by one organism. Evidence indicates that oxygen, pH, temperature, moisture and ammonium supply control the rate in soil. Findings also show that nitrate feeds plants but leaches readily, acidifies soil and can generate nitrous oxide. Managing fertiliser timing, soil cover and drainage therefore contributes to nitrogen use efficiency. Therefore, the review concludes that soil bacteria are chemical engineers of plant nutrition. Their work is beneficial, leaky and sensitive to management, so feeding crops requires respecting microbial pace as well as plant demand. Root uptake, drainage and gaseous losses compete for every nitrate ion produced. Soil testing, weather awareness and living roots help keep production and uptake in step across each growing season.",
+      "keywords": [
+        "nitrification",
+        "soil bacteria",
+        "ammonia oxidation",
+        "nitrate",
+        "comammox",
+        "nitrogen use efficiency"
+      ],
+      "code": "XH6Nzezk2gcG"
+    },
+    {
+      "slug": "thermometer-transient-peak-exothermic-reaction-review",
+      "title": "Thermometer Recording a Transient Peak in an Exothermic Reaction: A Review",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T14:54:00Z",
+      "published_long": "21 December 2026, 14:54 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how a thermometer records a transient peak during an exothermic reaction. The method compares thermochemistry, calorimetry practice, measurement uncertainty guidance and laboratory education research. The results show that temperature rises while reaction releases heat faster than the vessel loses it, then falls as cooling dominates. Evidence indicates that thermometer response time, placement, stirring, heat capacity and sampling interval can miss or distort the true peak. Findings also show that extrapolating the cooling curve back to mixing time improves enthalpy estimates. Calibration, insulation, rapid logging and replicate trials therefore contribute to a defensible school calorimetry measurement. Therefore, the review concludes that the highest reading is not automatically the reaction temperature. It is the outcome of chemistry, heat transfer and instrument response competing in time. Graph shape, correction method and uncertainty interval should accompany every reported enthalpy value from such an experiment. Safety, calibration and replication belong in that report.",
+      "keywords": [
+        "exothermic reaction",
+        "thermometer response",
+        "calorimetry",
+        "enthalpy",
+        "cooling curve",
+        "measurement uncertainty"
+      ],
+      "code": "BD34DpxEGAtV"
     }
   ],
   "rejected": [
-    {
-      "file": "aluminium-sulphate-coagulation-flocs-water-treatment-chemistry-review.json",
-      "reasons": [
-        "title too similar to published 'microplastics-removal-in-drinking-water-treatment-filtration' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'in', 'treatment', 'water']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'trihalomethanes-from-chlorine-disinfection-in-drinking-water' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'formation', 'in', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aluminium-sulphate-coagulation-flocs-water-treatment-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'microplastics-removal-in-drinking-water-treatment-filtration' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'in', 'treatment', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'trihalomethanes-from-chlorine-disinfection-in-drinking-water' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'formation', 'in', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
     {
       "file": "benzene-vapour-during-car-refuelling-and-exposure-reduction.json",
       "reasons": [
@@ -41,112 +303,34 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: benzene-vapour-during-car-refuelling-and-exposure-reduction | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must state its method/approach: none of the words ['method', 'approach', 'review', 'analysis', 'study', 'design'] appears in the abstract; add a sentence using one of them\n2. abstract must state its conclusion: none of the words ['conclusion', 'conclude', 'therefore', 'contribute'] appears in the abstract; add a sentence using one of them\n3. content quality 92/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.16 (992 distinct words / 6019 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.92; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)\n4. title too similar to published 'benzene-petrol-vapour-refuelling-exposure-chemistry-review' (title word overlap 60%/43%, must be under 50%; shared words: ['and', 'benzene', 'during', 'exposure', 'refuelling', 'vapour']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "biodegradable-polymer-compostable-bag-landfill-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 230.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 236.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biodegradable-polymer-compostable-bag-landfill-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 230.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 236.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "burning-ash-soil-acidity-farm-plot-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 222.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 228.\n\n\nLaTeX Warning: Citation `ref6; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: burning-ash-soil-acidity-farm-plot-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 222.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 228.\n\n\nLaTeX Warning: Citation `ref6; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "contaminated-sample-synthesis-yield-uncertainty-chemistry-review.json",
-      "reasons": [
-        "title too similar to published 'contaminated-sample-and-synthesis-yield-error' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'contaminated', 'sample', 'synthesis', 'yield']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: contaminated-sample-synthesis-yield-uncertainty-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'contaminated-sample-and-synthesis-yield-error' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'contaminated', 'sample', 'synthesis', 'yield']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review.json",
-      "reasons": [
-        "PDF must be 10-15 pages: 9"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "fibreglass-water-tank-rooftop-sun-ageing-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 188.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 192.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 196.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 198.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fibreglass-water-tank-rooftop-sun-ageing-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 188.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 192.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 196.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 198.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "glucose-yeast-ethanol-industrial-tank-fermentation-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 158.\n\n[6]\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 170.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 174.\n\n[7]\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glucose-yeast-ethanol-industrial-tank-fermentation-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 158.\n\n[6]\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 170.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 174.\n\n[7]\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "heating-curve-short-video-explanation-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 210.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 214.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heating-curve-short-video-explanation-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 210.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 214.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "industrial-effluent-heavy-metals-river-sediment-chemistry-review.json",
-      "reasons": [
-        "title too similar to published 'heavy-metals-in-river-sediments-from-industrial-effluent' (title word overlap 75%/56%, must be under 50%; shared words: ['and', 'ecological', 'effluent', 'heavy', 'in', 'industrial', 'metals', 'risk', 'river']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: industrial-effluent-heavy-metals-river-sediment-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'heavy-metals-in-river-sediments-from-industrial-effluent' (title word overlap 75%/56%, must be under 50%; shared words: ['and', 'ecological', 'effluent', 'heavy', 'in', 'industrial', 'metals', 'risk', 'river']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "lemon-juice-copper-electrodes-test-lamp-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lemon-juice-copper-electrodes-test-lamp-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "nitrogen-fertilizer-rain-washed-farm-stream-chemistry-review.json",
-      "reasons": [
-        "title too similar to published 'fertilizer-nitrogen-runoff-to-farm-streams' (title word overlap 55%/33%, must be under 50%; shared words: ['and', 'control', 'farm', 'fertilizer', 'nitrogen', 'pathways']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nitrogen-fertilizer-rain-washed-farm-stream-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fertilizer-nitrogen-runoff-to-farm-streams' (title word overlap 55%/33%, must be under 50%; shared words: ['and', 'control', 'farm', 'fertilizer', 'nitrogen', 'pathways']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
       "file": "phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon.json",
       "reasons": [
         "title too similar to published 'phosphorus-sewage-urban-lagoon-algae-eutrophication-chemistry-review' (title word overlap 90%/69%, must be under 50%; shared words: ['algae', 'an', 'feeding', 'from', 'in', 'lagoon', 'phosphorus', 'sewage', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'phosphorus-sewage-urban-lagoon-algae-eutrophication-chemistry-review' (title word overlap 90%/69%, must be under 50%; shared words: ['algae', 'an', 'feeding', 'from', 'in', 'lagoon', 'phosphorus', 'sewage', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "safety-data-sheet-plain-language-translation-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 196.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 198.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 200.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 202.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: safety-data-sheet-plain-language-translation-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 196.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 198.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 200.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 202.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "soil-bacteria-ammonia-nitrate-plants-nitrification-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 202.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 202.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 208.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: soil-bacteria-ammonia-nitrate-plants-nitrification-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 202.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 202.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 208.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "thermometer-transient-peak-exothermic-reaction-review.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 208.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermometer-transient-peak-exothermic-reaction-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 208.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 709401,
+  "batch_inbox_bytes": 753278,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-M1PUSIXNaQpd"
+    "Dragonfly-nPBF5GYvJFFC",
+    "Dragonfly-1BQlzrmbbptG",
+    "Dragonfly-0ddUskd0ZexJ",
+    "Dragonfly-ACyQ2bLSNENQ",
+    "Dragonfly-j8tuPQpq6MA4",
+    "Dragonfly-vmAxRo4uMOKB",
+    "Dragonfly-58IqRHSFTbMq",
+    "Dragonfly-kPEBWF60a0QC",
+    "Dragonfly-gSKdpFzWhSOT",
+    "Dragonfly-LYBe5sz71HJe",
+    "Dragonfly-o1nQU4zK0Bso",
+    "Dragonfly-oJ2h7OkvIzep",
+    "Dragonfly-XH6Nzezk2gcG",
+    "Dragonfly-BD34DpxEGAtV"
   ]
 }
