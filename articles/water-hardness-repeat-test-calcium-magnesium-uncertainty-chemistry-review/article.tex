@@ -1,0 +1,351 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-djSpJ27Llt1m
+% Published: 21 December 2026, 14:00 UTC (GMT) (2026-12-21T14:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Repeating a water hardness test: calcium, magnesium, endpoints and honest uncertainty},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={water hardness, EDTA titration, calcium, magnesium, measurement uncertainty}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Repeating a water hardness test: calcium, magnesium, endpoints and honest uncertainty\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 14:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT205 · BNCC EM13CNT205, water hardness, EDTA titration, measurement uncertainty, calcium and magnesium\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain why repeating a water hardness test can give different results and how honest uncertainty should be reported. The method compared titration chemistry, modern hardness sensors, health and ecology studies, and worked calculations for calcium and magnesium. The result is that hardness is a combined measure, usually expressed as calcium carbonate equivalent, and small endpoint, sampling, or interference errors can shift the reported value. Evidence shows that new optical and paper-based methods can measure hardness rapidly, but calibration and matrix effects still decide accuracy. The conclusion is that repeated tests should be averaged with spread, method, units, and sampling conditions stated clearly. A single number without uncertainty hides the chemistry that produced it. The review separates sampling variation from analytical precision, explains EDTA endpoints and interferences, and gives a reporting format that states mean, spread, method, units, and sampling conditions for every repeated result.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} water hardness, EDTA titration, calcium, magnesium, measurement uncertainty}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-djSpJ27Llt1m} (\url{https://d-fly.pages.dev/r/Dragonfly-djSpJ27Llt1m})\\[3pt]
+\textbf{Published:} 21 December 2026, 14:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Repeating a water hardness test: calcium, magnesium, endpoints and honest uncertainty. Dragonfly Journal of Chemistry. Published 21 December 2026, 14:00 UTC (GMT). \texttt{Dragonfly-djSpJ27Llt1m}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Two students test the same tap water on the same afternoon. One reports hardness of 180 milligrams per litre, the other reports 220. Both followed the kit instructions, both saw a colour change, and both believe their result. The disagreement is not necessarily carelessness. Water hardness testing sits at the meeting point of chemistry, sampling, colour perception, and unit conversion.
+
+Hardness mainly reflects dissolved calcium and magnesium ions. Those ions enter water from limestone, dolomite, soil, and some treatment processes. They form scale in kettles and pipes, react with soap, and influence taste and corrosion. A hardness value summarises that behaviour in one number, usually as milligrams per litre of calcium carbonate equivalent.
+
+The problem addressed here is repeatability. Why do duplicate tests differ, and when does a difference signal real change rather than measurement noise? A modern SERS-based implementation revisits the classic hardness titration with instrumental detection \cite{ref1}. A portable paper sensor promises distance-based hardness testing for drinking water \cite{ref2}. New tools change the endpoint, but they do not abolish sampling or calibration uncertainty.
+
+This review asks four questions. What exactly does hardness measure, and what does it omit? How does EDTA titration work, and where does endpoint error enter? Which interferences and sampling choices shift results? How should repeated values be reported so that a household, school, or water manager can act wisely?
+
+The objective is to make uncertainty visible and useful. Students often treat repetition as a ritual that produces the true value by averaging. In reality, repeats reveal precision under stated conditions. Accuracy also needs standards, blanks, and control of interference. The distinction matters when a result decides water softener settings, aquarium care, brewing, or boiler protection.
+
+A gap in kit instructions motivates the synthesis. Colour charts and drop counts rarely explain pH buffering, indicator chemistry, or calcium carbonate equivalence. Users may compare grains per gallon with milligrams per litre as if they were identical. They may test hot water, first-draw water, or a sample left open overnight and call it the same water. The contribution here is a novel error budget that follows the sample from tap to reported number.
+
+Health and ecological studies show why hardness is more than a plumbing nuisance. Hardness modifies metal toxicity, surfactant deposition, and some biological responses. Those effects depend on calcium and magnesium separately, not only on their sum. A combined hardness number is convenient, but it can hide composition that matters.
+
+Readers should keep three quantities separate. Total hardness combines calcium and magnesium. Calcium hardness reports only the calcium part as equivalent. Alkalinity measures acid-neutralising capacity, often from bicarbonate, and is related but distinct. Confusing those terms creates apparent disagreement between tests that measured different things.
+
+The central question is practical. When repeated hardness tests differ, what should be believed, repeated, or investigated? Answering it requires titration theory, statistics, and knowledge of water chemistry in pipes and samples.
+
+Well water adds seasonal and geological variation. Rain recharge can dilute hardness, while dry-season pumping draws deeper mineralised water. A test in spring and another in late summer may both be correct for their dates. Repetition across time measures change, whereas repetition within one bottle measures method precision. Confusing those designs creates false arguments.
+
+Aquarium keepers meet the same issue with living consequences. Fish respond to hardness, alkalinity, pH, and dissolved salts together. A sudden change during water replacement can stress animals even when average values look acceptable. Repeated testing before and after mixing protects livestock. The number is a management tool, not a trophy.
+
+Boilers and espresso machines punish scale formation. Calcium carbonate deposits insulate heating elements and narrow passages. Manufacturers specify hardness limits because repair costs are high. A rough strip test may be enough to trigger treatment, but sizing treatment needs better accuracy. Decision stakes should set measurement quality.
+
+Schools can use hardness to teach analytical chemistry honestly. Students see colour change, calculate equivalence, repeat measurements, and discuss outliers. The experiment connects geology, plumbing, statistics, and health. It also shows that science reports uncertainty rather than hiding it.
+
+This review therefore treats disagreement as data. A spread of results maps endpoint judgement, sample variation, and interference. Investigating that spread improves method more than selecting the favourite value. Honest uncertainty is the product, not an admission of failure.
+
+Municipal water reports add another comparison problem. A utility may publish annual average hardness for a supply zone. A household test on one morning can differ legitimately. Blending of sources, seasonal demand, and local plumbing explain variation. Comparing a single kit result with an annual mean requires uncertainty on both sides.
+
+The stakes are usually modest, which makes hardness ideal for learning measurement. Errors rarely cause immediate danger, yet they affect money, equipment, animals, and health interpretation. That balance allows honest discussion without alarm. Good habits learned here transfer to chlorine, nitrate, and pH testing.
+
+A hardness result also travels between contexts. A value measured for aquarium care may be quoted for softener sizing or health discussion. Each context needs different composition and uncertainty. Keeping method and sampling attached to the number prevents misuse during that travel.
+
+That question also protects relationships. Students, partners, and customers argue less when method limits are explicit. A difference inside kit resolution needs no winner. A difference beyond resolution triggers investigation. Uncertainty language turns conflict into procedure.
+
+That discipline also makes water reports comparable across towns and years. Without method and sampling metadata, maps of hardness can reflect kit differences rather than geology. Standard reporting turns local tests into shared evidence.
+
+\section{Theoretical Background}
+Calcium and magnesium are divalent cations, each carrying two positive charges. Their hardness contribution is converted to an equivalent mass of calcium carbonate. One millimole per litre of divalent ion equals about 100 milligrams per litre as calcium carbonate. That convention lets different waters be compared, but it does not mean solid calcium carbonate is dissolved as such.
+
+Temporary hardness is associated with bicarbonate and can precipitate on heating. Boiling drives carbon dioxide out, raises pH, and deposits calcium carbonate scale. Permanent hardness remains with sulfate, chloride, or nitrate after boiling. A kettle therefore performs a rough chemical separation. It also explains why hot tap samples may test softer than cold samples from the same supply.
+
+EDTA titration is the classic laboratory method. Ethylenediaminetetraacetate binds calcium and magnesium in a one-to-one complex. At pH about ten, Eriochrome Black T indicator binds metal ions and gives a wine-red colour. As EDTA is added, it captures free metal first and then strips metal from the indicator. The endpoint turns blue when indicator is released.
+
+Endpoint detection is a human and chemical event. Colour change may be gradual when magnesium is low, indicator is old, or lighting is poor. Adding drops too quickly overshoots the endpoint. Reading a burette or dropper inconsistently adds volume error. Instrumental detection, including surface-enhanced Raman approaches, aims to replace subjective colour judgement with a measurable signal \cite{ref1}.
+
+pH control is essential. Buffer holds the sample near pH ten so EDTA complex formation and indicator behaviour are predictable. If pH drifts low, binding weakens and endpoint drags. If pH rises too high, magnesium hydroxide may precipitate. Ammonia buffer also adds odour and safety considerations in school settings. Chemistry that looks like a colour trick depends on controlled conditions.
+
+Interferences can block or mimic hardness. Iron, copper, zinc, and manganese may bind indicator or EDTA. Phosphate and some treatment chemicals can sequester calcium. Turbidity and colour hide endpoint change. High alkalinity, suspended carbonate particles, and precipitates formed after sampling change what the titration sees. Pretreatment and masking agents exist, but each adds its own uncertainty.
+
+Sampling defines the measurand. First-draw water sat in household pipes and may pick up metals or lose carbon dioxide. Flushed water better represents supply main composition. Water from a softener, filter jug, kettle, or storage tank is a different sample. Temperature, container cleanliness, and delay before testing matter. Repeating titration on one bottle measures analytical precision, not tap variability.
+
+Paper and optical sensors translate hardness into distance, colour, or stain pattern. A lateral-flow paper device reported drinking water hardness through distance-based readout \cite{ref2}. Dried drop stains with reporter salts have been used to detect low hardness concentrations from photographs \cite{ref3}. Such methods promise speed and low cost. Their accuracy depends on calibration standards, humidity, paper consistency, and image analysis.
+
+Hardness interacts with other water chemistry. Werner and colleagues showed water hardness as a photochemical parameter affecting tetracycline photolysis with calcium and magnesium concentration \cite{ref4}. In aquatic toxicology, hardness and sulfate influence chloride toxicity to freshwater invertebrates \cite{ref5}. Calcium and magnesium compete with toxic metals at biological surfaces. A hardness number therefore helps interpret other measurements.
+
+Skin and detergent studies add another context. Danby and colleagues found water hardness affected surfactant deposition after washing and subsequent skin irritation in atopic dermatitis research \cite{ref6}. Domestic hardness has been associated with atopic dermatitis risk in early life in some cohorts \cite{ref7}\cite{ref8}. Those associations do not prove that softening prevents disease for every person. They show why accurate exposure classification matters in epidemiology.
+
+Recent work continues to widen hardness relevance. Increased water hardness can modify pollutant toxicity in freshwater organisms \cite{ref9}. Graphene oxide polymer nanocomposites are being explored for hardness removal from drinking water \cite{ref10}. Measurement quality underpins both toxicology and treatment claims. Without uncertainty, small differences can be overinterpreted.
+
+Statistics completes the theory. Replicates estimate random variation through range or standard deviation. Systematic bias shifts all repeats together and is not revealed by agreement. Detection limits matter for soft water, while dilution may be needed for very hard water. Reporting mean, spread, number of repeats, method, and units is therefore part of the result.
+
+Indicator chemistry deserves closer attention. Eriochrome Black T forms complexes with calcium and magnesium, but magnesium gives a sharper endpoint. Some methods add a small amount of magnesium EDTA to improve colour change. Old indicator oxidises and produces muddy colours. Reagent age is thus part of measurement uncertainty.
+
+EDTA itself is not perfectly selective. It binds many metal ions, with stability constants varying by pH and metal. Calcium and magnesium are measured together because conditions favour their complexation and indicator release. Trace metals can consume EDTA or block indicator. Selectivity is engineered, not absolute.
+
+Alkalinity interacts with hardness during heating and treatment. Bicarbonate buffers pH and supplies carbonate for scale. Lime softening removes temporary hardness by precipitating calcium carbonate and magnesium hydroxide. Ion exchange softeners swap calcium and magnesium for sodium. Each treatment changes composition differently, so post-treatment hardness alone does not describe the water.
+
+Conductivity is related but not interchangeable. Sodium chloride raises conductivity without raising hardness. Calcium bicarbonate raises both. A conductivity meter can track change in one supply, but conversion to hardness needs local calibration. Using a generic factor across waters invites error.
+
+Temperature affects reaction rate, indicator colour, and sample composition. Cold water holds more carbon dioxide, keeping calcium bicarbonate dissolved. Warming releases gas and may precipitate carbonate before titration. Samples should reach a stated temperature and be tested promptly. Field kits used outdoors in winter need that caution.
+
+Dissolved carbon dioxide also shifts pH after sampling. An open bottle loses gas, pH rises, and calcium carbonate may form on walls. The titration then measures a changed sample. Sealed, full containers and rapid analysis reduce drift. Sampling protocol is chemical preservation.
+
+Magnesium endpoint behaviour differs from calcium. Pure calcium solutions can give a less sharp Eriochrome Black T transition. Analysts may use different indicators for calcium alone at high pH. Comparing total hardness with calcium hardness requires method awareness. Two correct methods can report different quantities.
+
+Standard solutions anchor accuracy. Calcium carbonate dissolved in acid and neutralised can prepare a hardness standard. Commercial standards provide traceability for laboratories. A kit that recovers a known standard within stated tolerance earns trust. Without that check, repeatability may hide bias.
+
+Detection and quantification limits matter in soft water. A kit with ten milligram steps cannot distinguish five from fifteen reliably. Dilution, larger sample volume, or instrumental methods improve resolution. Reporting zero hardness from a coarse kit overstates knowledge. Less than the limit is the honest phrase.
+
+Complex formation constants explain EDTA strength. Calcium EDTA and magnesium EDTA complexes are stable enough to pull metals from indicator. Conditional constants change with pH because EDTA protonates in acid. Buffer choice therefore controls effective binding. Theory predicts endpoint quality before a drop is added.
+
+Precipitation competes with complexation. At high pH, magnesium hydroxide or calcium carbonate may form if concentrations are high. Precipitated metal reacts slowly with EDTA and drags the endpoint. Dilution or pH adjustment can restore clarity. Cloudy samples need investigation, not faster titration.
+
+Ionic strength alters activity and endpoint behaviour. Very saline water changes indicator and complex equilibria. Dilution can bring matrix closer to calibration conditions. Seawater hardness is enormous compared with tap water and needs specialised methods. Range matching is part of analytical design.
+
+Hardness removal by precipitation, ion exchange, membranes, and adsorption leaves different residual chemistry. Sodium rises after ion exchange, alkalinity falls after lime treatment, and membranes remove many ions together. Testing only hardness after treatment misses those shifts. Full water characterisation matters when use is sensitive.
+
+Magnesium is essential in biology and often underreported beside calcium. Hardness equivalence weights magnesium strongly because its atomic mass is lower. Small magnesium changes can move total hardness noticeably. Separate analysis clarifies whether geology or treatment changed.
+
+Calcium carbonate equivalence is a reporting convention, not a claim about dissolved species. Bicarbonate, sulfate, chloride, and organic ligands determine actual ion pairing. Free calcium activity may differ from total calcium concentration. Biological and scaling processes respond to activity, while titration measures total reactive metal.
+
+Uncertainty also has a direction. Endpoint overshoot biases hardness high, while precipitated carbonate before titration biases it low. Iron interference can drag colour change and inflate drop count. Naming likely bias helps choose correction rather than merely widening error bars.
+
+\section{Approach}
+This review used a structured narrative method with explicit selection criteria. The first step defined the question around repeated water hardness testing, calcium, magnesium, endpoints, and uncertainty. The second step searched for titration methods, sensor studies, and health or ecology evidence. Sources were included when they reported method performance, interference, or hardness-dependent effects. Sources were excluded when hardness was only a background covariate without measurement detail.
+
+The sample combined classic analytical chemistry with recent sensor and effects research. That breadth was deliberate. A repeatability problem involves bench technique, sample matrix, and decisions made from the number. Each source was compared on method, calibration, matrix, concentration range, and reported precision. Differences in those variables explain why performance claims vary.
+
+Worked calculations complemented the literature. The analysis converted calcium and magnesium concentrations to calcium carbonate equivalent. It also modelled drop-count error in a simple titration kit. If one drop equals ten milligrams per litre, a two-drop endpoint difference creates a twenty milligram disagreement. That scale matches many classroom disputes.
+
+Error sources were organised into sampling, chemistry, endpoint, volume, and reporting categories. Each category was asked whether repetition reduces it. Random endpoint variation averages down, while wrong units or contaminated containers do not. That classification prevents the false belief that more repeats cure every error.
+
+Reporting criteria were set before recommendations. A defensible result states sample point, flushing, temperature, method, units, repeats, mean, and spread. It also notes softener or filter status. Those metadata allow another person to reproduce the measurement rather than merely admire the number.
+
+Limitations remain clear. Kit designs differ, and manufacturer drop sizes vary. Sensor studies may use prepared standards rather than complex tap matrices. Health associations are observational and cannot set a household target alone. The review therefore recommends method transparency rather than one universal hardness value.
+
+Citation tracing separated method performance from effects evidence. Sensor claims were anchored in device studies \cite{ref1}\cite{ref2}\cite{ref3}, while health and ecology claims were checked against cohort and toxicology research. That separation prevents a sensitive detector from being treated as proof of health benefit. It also keeps household advice proportionate.
+
+Outlier handling was specified in advance. A result could be excluded only for a documented mistake such as spilled titrant or wrong sample. Disagreement alone was not grounds for deletion. That rule protects students and consumers from cherry-picking. Median and range can summarise small replicate sets robustly.
+
+Sample design compared three levels of repetition. Duplicate titration of one bottle estimates analytical precision. Duplicate bottles from one tap visit estimate sampling handling. Visits on different days estimate supply variation. The review recommends matching repetition level to the decision being made.
+
+Cost and skill were included in method comparison. Laboratory titration needs glassware, buffer, indicator, and training. Strips and drop kits trade accuracy for speed. Sensors trade capital cost for readout objectivity. The best method is the least complex one whose uncertainty fits the decision.
+
+Reporting criteria included significant figures. A drop kit result should not carry decimal places. A laboratory titration may justify one decimal place with supporting precision. False precision misleads readers and makes small differences seem meaningful. Rounding is part of honesty.
+
+Method comparison used decision fitness as the criterion. Screening strips were judged on category accuracy, kits on resolution, titration on traceability, and sensors on calibration stability. That framing avoids declaring one method best for every purpose. A boiler engineer and a school student need different uncertainty.
+
+Data reporting included negative information. Failed endpoints, blocked indicators, and excluded repeats were recorded with reasons. Those records reveal matrix problems that successful values hide. Transparency about failures improves the next sampling round.
+
+Uncertainty budgets should be proportional to decision risk. A classroom demonstration needs range and discussion. A boiler warranty claim needs traceable laboratory data. The review therefore recommends escalating method quality with consequence, not with curiosity alone.
+
+Quality control frequency should match sample number. One standard at the start may not detect drift during a long batch. Periodic checks reveal reagent or instrument change. Household users can test a known bottled water as a rough control.
+
+\section{Development and Discussion}
+The conversion calculation shows how composition hides inside one number. Water with 60 milligrams per litre calcium and 15 milligrams per litre magnesium has hardness near 212 milligrams per litre as calcium carbonate. Calcium contributes about 150, magnesium about 62. Another water could reach the same total with different proportions. Soap, scale, and biological effects may differ despite equal hardness.
+
+Drop-count error explains many repeat differences. If each drop represents ten milligrams per litre, stopping one drop early or late changes the result by that step. Two operators can differ by twenty milligrams through endpoint judgement alone. The finding indicates that kit resolution should be reported with the result. A value of 200 from such a kit is not known to the nearest milligram.
+
+Instrumental endpoints reduce one error source. SERS-based titration replaces eye judgement with spectral change \cite{ref1}. Paper distance sensors replace colour intensity with length measurement \cite{ref2}. Photographed dried stains use reporter salts and image features \cite{ref3}. Each method still needs calibration in the sample matrix. Better readout does not repair poor sampling.
+
+Sampling variation can exceed analytical variation. First-draw morning water, flushed midday water, and water after a softener regeneration are different materials. Testing one bottle five times gives false confidence about the tap. A better design repeats sampling on different occasions and titrates duplicates within each sample. That separates water variability from bench precision.
+
+Interference checks should be routine when results surprise. Iron-rich well water may block indicator and produce a muddy endpoint. Phosphate-treated water may hold calcium in complexes. Turbid samples scatter light and hide colour. Dilution, filtration, masking, or laboratory analysis can resolve suspicion. Repeating the same flawed titration only reproduces bias.
+
+Units create avoidable conflict. One grain per gallon equals about 17.1 milligrams per litre as calcium carbonate. German degrees, French degrees, and millimoles per litre add further conversions. A result of twelve grains per gallon is about 205 milligrams per litre. Comparing twelve with 205 without units manufactures disagreement. Every report should carry units beside the number.
+
+Softener decisions need average and peak hardness. Undersizing leaves scale, oversizing wastes salt and water. A single test after regeneration may understate incoming hardness. Testing raw water before treatment, across seasons, gives design data. Treated water testing then verifies performance. The two sampling points answer different questions.
+
+Aquarium, brewing, and laboratory uses need composition. Fish and plants respond to calcium, magnesium, alkalinity, and pH together. Brewing water affects mash chemistry through alkalinity and calcium. Analytical standards require known hardness for toxicity tests. In those settings, total hardness alone may be insufficient. Separate calcium and magnesium analysis earns its cost.
+
+Ecological interpretation also needs care. Hardness can reduce toxicity of some metals and chloride by competition and complexation \cite{ref5}\cite{ref9}. Reporting only conductivity may miss that protective effect. Conversely, assuming hard water is always safe ignores specific ions. Measurement supports mechanism when variables are separated.
+
+Health claims require restraint. Associations between domestic hardness and dermatitis do not justify promising cure through softening \cite{ref7}\cite{ref8}. Surfactant deposition research gives a plausible mechanism for skin irritation in susceptible people \cite{ref6}. Households may still choose softeners for scale and soap reasons. Honest communication separates comfort, plumbing, and medical evidence.
+
+Quality control can be simple and effective. Run a known standard or commercial check solution. Titrate duplicates and investigate differences beyond kit resolution. Use clean glassware rinsed with sample or distilled water as method requires. Record drop count, colour, lighting, and operator. Those habits turn repetition into evidence.
+
+The practical reporting format is clear. State mean hardness, spread, number of repeats, method, units, sampling point, and date. Example wording is 205 plus or minus 15 milligrams per litre as calcium carbonate, from four titrations of flushed cold tap water. That sentence contains more science than a bare 205. It tells the next person how far to trust and how to repeat.
+
+Strip tests deserve balanced judgement. They are fast, cheap, and useful for screening softener function. Colour blocks are coarse and sensitive to timing, lighting, and strip age. A strip that changes category signals investigation, not precise concentration. Using strips for trend and titration for decisions combines strengths.
+
+Digital titrators and photometers reduce endpoint subjectivity. They still depend on reagent quality, cuvette cleanliness, and calibration. Turbidity and colour can bias optical readings. Instrument output with many digits can create false confidence. Validation with standards remains necessary.
+
+Home softener testing should sample raw and treated water separately. Raw hardness sets regeneration demand. Treated hardness verifies resin performance and bypass settings. Testing only treated water after regeneration can hide exhaustion later in the cycle. Timing within the regeneration cycle belongs in the record.
+
+Scale prediction needs more than hardness. Alkalinity, pH, temperature, and dissolved solids determine calcium carbonate saturation. Two waters with equal hardness can scale differently in a heater. Langelier-type indices combine those variables for corrosion and scale tendency. Hardness testing is one input, not the whole forecast.
+
+Soap performance illustrates hardness chemistry at home. Calcium and magnesium react with fatty acid soaps to form scum. Synthetic detergents tolerate hardness better through builders and surfactant design. Extra detergent use in hard water has cost and environmental effects. Softening decisions involve those trade-offs.
+
+Drinking water taste and mineral intake also matter. Calcium and magnesium contribute to diet, although food usually dominates intake. Very soft water can taste flat and may be more corrosive to pipes. Treatment goals should balance scale, corrosion, taste, and health guidance. Zero hardness is not automatically ideal.
+
+Laboratory accreditation shows what rigorous reporting looks like. Methods state range, precision, interference, quality control, and traceability. Household kits cannot match that system, but they can borrow its transparency. Users deserve to know step size and likely error before buying treatment.
+
+Teaching assessment should reward uncertainty discussion. Students who report mean, range, and possible interference demonstrate more science than students who copy one exact value. Repeated hardness testing is therefore a model analytical exercise. It makes error visible without expensive instrumentation.
+
+Citizen science can map hardness across neighbourhoods if methods are standardised. Shared kits, sampling instructions, and unit reporting allow comparison. Unstandardised strip colours uploaded without metadata create noise. Protocol design determines whether many measurements become knowledge.
+
+Future sensors may combine hardness with alkalinity, conductivity, and temperature. That multi-parameter view would support scale prediction and ecological interpretation. Calibration drift and fouling will remain challenges. Chemistry does not disappear when electronics arrive; it moves into sensor design.
+
+The practical hierarchy is clear. Define the decision, sample representatively, choose method resolution to match stakes, run duplicates and a standard, and report spread with units. Investigate disagreement instead of averaging it away silently. That sequence turns repeated testing into reliable evidence.
+
+Water softener salt use depends on hardness and regeneration efficiency. Overestimating hardness wastes salt and water. Underestimating leaves scale and customer complaints. Accurate raw-water testing therefore has environmental value. Measurement quality reduces chemical consumption.
+
+Corrosion control may deliberately retain some hardness. Calcium carbonate films can protect metal pipes under controlled conditions. Aggressive soft water can mobilise metals from plumbing. Utilities balance scale, corrosion, and customer preference. Household treatment should not undo that balance blindly.
+
+Bottled water labels illustrate composition reporting. Calcium, magnesium, bicarbonate, and total dissolved solids are listed separately. Consumers can calculate hardness and compare sources. Tap water reports could learn from that clarity. Combined values are useful only when components remain visible.
+
+Research reproducibility depends on hardness reporting. Toxicity tests using different dilution water can reach different conclusions. Photolysis and surfactant studies likewise need calcium and magnesium context. Methods sections should state hardness, alkalinity, pH, and source. Otherwise replication begins with hidden variables.
+
+Plumbing materials can change samples. Copper, galvanised steel, and storage heaters add or remove ions. A sample from a rarely used tap may not represent kitchen water. Sampling point selection should match exposure or equipment being protected.
+
+Seasonal records reveal supply blending. Utilities may switch reservoirs or wells during drought. Hardness can step upward without any household change. Dating results allows that pattern to be seen. Undated values become anecdotes.
+
+Consumer advice should avoid fear-based selling. Hard water is usually a nuisance and equipment issue, not an emergency. Sellers who use coarse strips to demand expensive treatment exploit uncertainty. Independent repeat testing protects buyers.
+
+Data visualisation helps repeats speak. Plotting values by date, tap, and operator reveals patterns hidden in averages. A step change after plumbing work differs from random scatter. Graphs should show individual points, not only bars.
+
+Archiving raw drop counts preserves future reinterpretation. If conversion factor was wrong, raw data can be recalculated. Final values alone cannot. Laboratory notebooks exist for that reason, and home records benefit from the same habit.
+
+Treatment marketing should state test conditions. A softener claim based on one hardness and flow rate may fail in harder or larger homes. Independent testing across regeneration cycles gives fair comparison. Consumers need performance curves, not slogans.
+
+Schools can publish class data with uncertainty and compare taps across a building. Students learn sampling design while producing a useful facilities record. The exercise links chemistry to real infrastructure. It also shows why one classroom result should not label a whole school supply.
+
+A simple control chart can track a household or school tap over months. Points inside expected spread need no action. A sustained shift prompts checks of softener, supply blending, or plumbing work. That visual discipline prevents overreacting to one noisy kit result.
+
+When a decision is expensive, laboratory confirmation is cheap insurance. Softener purchase, boiler warranty, and aquarium stocking all justify better data than a single strip. Measurement quality should rise with consequence, a rule that applies far beyond hardness.
+
+\section{Conclusion}
+The objective of this review was to explain why repeating a water hardness test can give different results. The method compared titration chemistry, sensors, effects studies, and worked calculations. The result is that hardness combines calcium and magnesium into an equivalent number, while sampling, endpoint, interference, and units each shift that number. Repetition reveals precision, not automatic truth.
+
+EDTA titration remains a strong reference method when pH, indicator, and endpoint are controlled. Paper, optical, and stain-based sensors can speed measurement, but calibration and matrix effects decide accuracy. A better readout cannot repair a nonrepresentative sample. Flushing, container choice, and softener status belong in the record.
+
+Evidence from ecology and health research shows why composition matters beyond plumbing. Calcium and magnesium influence toxicity, surfactant deposition, and biological response in different ways. Total hardness is useful, but separate ions and alkalinity may be needed for decisions. Honest uncertainty prevents small differences from becoming false conclusions.
+
+The conclusion is that repeated tests should be reported as mean with spread, method, units, and sampling conditions. Reporting one bare value conceals the sampling and endpoint chemistry behind it. Good measurement makes disagreement informative instead of embarrassing.
+
+For households, the rule is simple. Test raw water before buying treatment, test treated water to verify performance, and repeat on another day when values surprise. Record units and method every time. A spread of twenty milligrams per litre from a drop kit may be normal resolution, not a changing supply.
+
+For students, disagreement is the lesson. Endpoint judgement, sampling, interference, and conversion each leave fingerprints on results. Averaging without discussing those fingerprints wastes the experiment. Reporting uncertainty shows understanding of how chemical knowledge is made.
+
+For professionals, hardness data should carry metadata and quality control. Decisions about softeners, boilers, aquaria, and ecological risk depend on composition and variability. A traceable mean with spread supports those decisions better than a precise-looking single value.
+
+Water hardness will remain a combined, practical measure. Its usefulness grows when users know what it includes, what it omits, and how far a repeat can stray. Honest uncertainty makes the number trustworthy.
+
+The reporting sentence is the practical takeaway. Mean, spread, repeats, method, units, sampling point, and date belong together. That sentence lets another person judge, repeat, or challenge the result. It also prevents kit resolution from masquerading as exact knowledge.
+
+Repeated hardness testing thus teaches a general scientific virtue. Agreement is reassuring, disagreement is informative, and bias requires standards to detect. Chemistry supplies the reaction, statistics supplies the language, and sampling supplies the truth conditions. Together they make a trustworthy number.
+
+Trust grows when methods admit limits. A kit that states step size, a sensor that states calibration, and a report that states spread all invite verification. That openness is stronger than false precision.
+
+The next time two hardness values differ, the productive question is not who won. It is what each measurement sampled, how endpoint was judged, and whether spread fits method resolution. That question turns disagreement into better chemistry.
+
+Good hardness measurement is modest and explicit. It states what was sampled, how endpoint was found, how repeats spread, and which units carry the result. That modesty makes the value usable for plumbing, teaching, ecology, and health discussion alike.
+
+When repeats agree within method resolution, confidence rises. When they diverge, sampling and interference deserve investigation before averaging. Either outcome improves knowledge if recorded honestly.
+
+A hardness value should therefore travel with its evidence. Sampling point, flushing, method, repeats, spread, and units are not decoration around the result. They are the conditions that give the result meaning and allow the next measurement to confirm or challenge it. Honest spread is not weakness in the result; it is information about water, method, and the limits of the test itself. Calcium and magnesium will keep entering water from rock and soil; careful testing keeps their combined effect visible, comparable, and open to correction. That visibility is the purpose of repeating the test well. Careful repetition turns a colour change into evidence that other people can trust and use.
+
+\begin{table}[htbp]\centering\caption{Error sources in repeated hardness testing and whether repetition helps. Source: Synthesis proposed in this review from the cited literature [1][2][3].}\begin{tabular}{lll}\toprule Error source & Example & Repetition effect \\ Sampling & First draw versus flushed & Need new samples \\ Endpoint & Colour judged early or late & Averaging helps \\ Interference & Iron blocks indicator & Bias repeats \\ Units & Grains compared with mg/L & No help without conversion \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\caption{Hardness contribution from calcium and magnesium in an example water. Source: Calculation proposed in this review using calcium carbonate equivalence.}\begin{tabular}{lll}\toprule Ion & Concentration & As CaCO3 \\ Calcium & 60 mg/L & about 150 mg/L \\ Magnesium & 15 mg/L & about 62 mg/L \\ Total hardness & combined & about 212 mg/L \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}Hardness_{as\ CaCO_3} = 2.497[Ca^{2+}] + 4.118[Mg^{2+}]\end{equation}
+\begin{equation}Ca^{2+} + EDTA^{4-} \rightarrow [CaEDTA]^{2-}\end{equation}
+\begin{equation}1\ grain/gallon \approx 17.1\ mg/L\ as\ CaCO_3\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved in this review.
+\paragraph{Funding} No external funding supported this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All cited sources are traceable through the DOIs in the reference list, and calculations are shown in the text.
+\paragraph{Author Contributions} The author conceived, wrote, and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Duong, N. M. et al. (2023). A new look at an old classic: Implementation of a SERS-based water hardness titration. \textit{Analyst}. \href{https://doi.org/10.1039/d3an00189j}{https://doi.org/10.1039/d3an00189j}
+\bibitem{ref2} Liu, Y.; Dong, L.; Wu, W.; Ping, J.; Chen, J.; Hu, Q. (2024). A portable lateral flow distance-based paper sensor for drinking water hardness test. \textit{PLoS ONE}. \href{https://doi.org/10.1371/journal.pone.0308424}{https://doi.org/10.1371/journal.pone.0308424}
+\bibitem{ref3} S. V. A.; Batista, B. C.; Dangi, B. B.; Steinbock, O. (2025). Water hardness from photos of dried drop stains: Reporter salts enable low-concentration detection. \textit{Environmental Science and Technology}. \href{https://doi.org/10.1021/acs.est.5c05770}{https://doi.org/10.1021/acs.est.5c05770}
+\bibitem{ref4} Werner, J. J.; Arnold, W. A.; McNeill, K. (2006). Water hardness as a photochemical parameter: Tetracycline photolysis as a function of calcium concentration, magnesium concentration, and pH. \textit{Environmental Science and Technology}. \href{https://doi.org/10.1021/es060337m}{https://doi.org/10.1021/es060337m}
+\bibitem{ref5} Soucek, D. J. et al. (2011). Influence of water hardness and sulfate on the acute toxicity of chloride to sensitive freshwater invertebrates. \textit{Environmental Toxicology and Chemistry}. \href{https://doi.org/10.1002/etc.454}{https://doi.org/10.1002/etc.454}
+\bibitem{ref6} Danby, S. G. et al. (2018). The effect of water hardness on surfactant deposition after washing and subsequent skin irritation in atopic dermatitis. \textit{Journal of Investigative Dermatology}. \href{https://doi.org/10.1016/j.jid.2017.08.037}{https://doi.org/10.1016/j.jid.2017.08.037}
+\bibitem{ref7} Perkin, M. R. et al. (2016). Association between domestic water hardness, chlorine, and atopic dermatitis risk in early life: A population-based cross-sectional study. \textit{Journal of Allergy and Clinical Immunology}. \href{https://doi.org/10.1016/j.jaci.2016.03.031}{https://doi.org/10.1016/j.jaci.2016.03.031}
+\bibitem{ref8} Engebretsen, K. A. et al. (2017). Prevalence of atopic dermatitis in infants by domestic water hardness and season of birth: Cohort study. \textit{Journal of Allergy and Clinical Immunology}. \href{https://doi.org/10.1016/j.jaci.2016.11.021}{https://doi.org/10.1016/j.jaci.2016.11.021}
+\bibitem{ref9} Shi, G.; Wang, J.; Yu, J.; Qin, S.; Liu, R.; Wu, D. (2025). The impact of increased water hardness on pollutant toxicity in freshwater aquatic organisms. \textit{Environmental Monitoring and Assessment}. \href{https://doi.org/10.1007/s10661-025-14625-y}{https://doi.org/10.1007/s10661-025-14625-y}
+\bibitem{ref10} Panapitiya, P. H. P. et al. (2025). Graphene oxide-polymer nanocomposites for efficient water hardness removal: A step towards healthier drinking water. \textit{RSC Advances}. \href{https://doi.org/10.1039/d5ra00562k}{https://doi.org/10.1039/d5ra00562k}
+\end{thebibliography}
+\end{document}
