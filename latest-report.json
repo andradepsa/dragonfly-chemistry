@@ -1,5 +1,27 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "tyre-rubber-hardening-after-years-of-strong-sunlight",
+      "title": "Sun-aged tyres: oxidative crosslinking, lost elasticity, and when old rubber stops gripping",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "science-communication",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:40:00Z",
+      "published_long": "21 December 2026, 18:40 UTC (GMT)",
+      "abstract": "A tyre can keep deep tread and still become hard, cracked, and less able to grip wet roads. The objective of this article is to explain how strong sunlight, heat, oxygen, and ozone age tyre rubber over years. This article explains oxidative crosslinking, chain scission, antioxidant loss, surface cracking, rising hardness, falling elasticity, and reduced wet grip in sun-aged tyres. The method combines polymer chemistry, vulcanisation science, ageing studies, inspection practice, storage guidance, and safety reasoning from cited rubber research. Attention falls on natural rubber, styrene-butadiene rubber, carbon black, silica, sulfur crosslinks, protective waxes, antiozonants, sidewalls, tread blocks, spare tyres, and parked vehicles. Worked reasoning separates harmless surface bloom from deep cracks, stiffness, brittleness, adhesion loss, and structural risk inside the tyre carcass. Therefore, age, exposure, hardness, cracking, elasticity, and grip should guide inspection and replacement decisions together, never tread depth alone. Shade, cool storage, correct pressure, regular use, careful cleaning, and timely replacement slow damage and protect drivers, passengers, cyclists, and pedestrians. Such understanding helps students, mechanics, fleet managers, and families judge old rubber by chemistry and evidence, not appearance alone.",
+      "keywords": [
+        "tyre ageing",
+        "oxidative crosslinking",
+        "rubber elasticity",
+        "ozone cracking",
+        "antioxidants",
+        "wet grip"
+      ],
+      "code": "UhCCjZyJbb8q"
+    }
+  ],
   "rejected": [
     {
       "file": "benzene-vapour-during-car-refuelling-and-exposure-reduction.json",
@@ -29,9 +51,11 @@
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 142576,
+  "batch_inbox_bytes": 191222,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-UhCCjZyJbb8q"
+  ]
 }
