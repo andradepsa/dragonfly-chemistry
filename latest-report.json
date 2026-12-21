@@ -1,79 +1,23 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "fertilizer-nitrogen-runoff-to-farm-streams",
-      "title": "Fertilizer nitrogen runoff to farm streams: chemistry, pathways, and layered control",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT105",
-      "article_type": "science-communication",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T11:28:00Z",
-      "published_long": "21 December 2026, 11:28 UTC (GMT)",
-      "abstract": "This article explains how fertilizer nitrogen moves from a field to a farm stream and how that export can be reduced without ignoring crop production. The objective is to connect nitrogen chemistry, soil processes, rainfall, drainage pathways, and interception practices in one source-to-stream framework. The approach synthesizes nitrogen-cycle research, river-export analysis, and meta-analyses of cover crops and organic inputs. It separates nitrogen surplus, mobile chemical forms, water flux, and treatment capacity, and it distinguishes concentration from load through a worked storm calculation. The synthesis shows that rainfall mainly activates transport from an existing mobile pool, especially nitrate formed after urea hydrolysis and nitrification. Surface runoff is only one pathway; tile drains, lateral subsurface flow, and legacy groundwater can dominate dissolved export. Cover crops and carefully credited organic inputs can reduce losses, but performance depends on timing, biomass, climate, and total nitrogen accounting. Buffers, wetlands, saturated buffers, and bioreactors work when flow actually passes through biologically active zones with sufficient residence time. The conclusion is that layered management is required: realistic rates, split application, fallow cover, drainage control, targeted interception, and flow-aware monitoring. This framework helps farmers and readers diagnose why nitrogen leaves, which intervention matches the pathway, and why stream improvement may lag behind better field practice.",
-      "keywords": [
-        "fertilizer nitrogen",
-        "nitrate leaching",
-        "farm streams",
-        "cover crops",
-        "riparian buffers",
-        "nitrogen balance"
+      "file": "white-precipitate-from-mixing-clear-solutions.json",
+      "reasons": [
+        "keywords must be 3-6 (has 7: ['precipitation', 'solubility product', 'Ksp', 'ion product', 'barium sulfate', 'silver chloride', 'qualitative analysis'])",
+        "references must be numbered in first-citation order: first citations appear as [1, 2, 3, 4, 7, 8, 9, 5, 6, 10], expected [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; renumber the reference list to match first appearance",
+        "repeated sentence(s) inside the article (1 distinct, each must appear once; rewrite/remove the repeats): '34 times ten to the minus five molar...' x2",
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: repeated sentence(s): '34 times ten to the minus five molar...' x2)"
       ],
-      "code": "N3V6D9b6ph12"
-    },
-    {
-      "slug": "formaldehyde-new-furniture-bedroom-ventilation",
-      "title": "Formaldehyde from new furniture in a closed bedroom: resin chemistry, ventilation, and layered control",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT104",
-      "article_type": "science-communication",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T13:29:00Z",
-      "published_long": "21 December 2026, 13:29 UTC (GMT)",
-      "abstract": "A newly assembled wardrobe can change the chemistry of a bedroom before it changes its appearance. This article explains how formaldehyde released from new furniture, especially composite wood bonded with urea-formaldehyde resin, accumulates in a small closed room and how ventilation, source choice, temperature, humidity and time alter that accumulation. The objective is to connect resin chemistry to a practical room-scale mass balance that a household, school or clinic can reason with, without treating a single smell, label or spot measurement as a verdict. The approach is a science-communication synthesis of indoor-air reviews, toxicological guideline evaluations, epidemiological studies in children and composite-wood emission standards, combined with worked numerical examples for a representative bedroom. The results show that concentration is governed less by the presence of furniture alone than by the ratio between emission rate and clean-air supply: in the illustrative room, raising ventilation from 0.2 to 1.0 air changes per hour lowers the steady concentration fivefold, while warm humid conditions and a large uncovered panel area push it back up. The article concludes that the reliable order of control is to choose low-emission or no-added-formaldehyde products first, keep new furniture out of sleeping rooms during the highest-emission days when possible, ventilate deliberately rather than briefly, seal exposed cut edges, and measure properly before attributing symptoms to one source.",
-      "keywords": [
-        "formaldehyde",
-        "composite wood",
-        "bedroom ventilation",
-        "indoor air quality",
-        "urea-formaldehyde resin",
-        "emission standards"
-      ],
-      "code": "fbFrDiAXt2SL"
-    },
-    {
-      "slug": "heavy-metals-in-river-sediments-from-industrial-effluent",
-      "title": "Heavy metals in river sediments from industrial effluent: storage, mobility and ecological risk",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT203",
-      "article_type": "science-communication",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T10:11:00Z",
-      "published_long": "21 December 2026, 10:11 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how heavy metals discharged with industrial effluent accumulate in river sediments, why that stored contamination remains chemically active, and how it can be assessed without overstating what a single measurement proves. The method is a structured science-communication synthesis of peer-reviewed evidence on sources, solid-water partitioning, speciation, sediment quality guidelines and ecological risk indices, combined with worked numerical examples. The main result is that sediment is both a sink and a delayed source: fine particles, iron and manganese oxides, sulfides and organic matter bind metals, yet changes in pH, redox state, salinity and flow can remobilize part of that inventory. Worked examples show that a contamination factor of 4.0 for cadmium, with a toxic-response factor of 30, gives an individual ecological risk value of 120, while the same factor for zinc gives only 4.0. The conclusion is that defensible assessment must combine total concentration, background comparison, speciation, guideline screening and source control. This contribution gives students, teachers and local decision makers a replicable framework for reading sediment data, asking better questions and prioritizing prevention at the industrial source.",
-      "keywords": [
-        "heavy metals",
-        "river sediment",
-        "industrial effluent",
-        "speciation",
-        "ecological risk"
-      ],
-      "code": "pTwwhs58F5vH"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: white-precipitate-from-mixing-clear-solutions | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. keywords must be 3-6 (has 7: ['precipitation', 'solubility product', 'Ksp', 'ion product', 'barium sulfate', 'silver chloride', 'qualitative analysis'])\n2. references must be numbered in first-citation order: first citations appear as [1, 2, 3, 4, 7, 8, 9, 5, 6, 10], expected [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]; renumber the reference list to match first appearance\n3. repeated sentence(s) inside the article (1 distinct, each must appear once; rewrite/remove the repeats): '34 times ten to the minus five molar...' x2\n4. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: repeated sentence(s): '34 times ten to the minus five molar...' x2)\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 135163,
+  "batch_inbox_bytes": 42064,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-N3V6D9b6ph12",
-    "Dragonfly-fbFrDiAXt2SL",
-    "Dragonfly-pTwwhs58F5vH"
-  ]
+  "code_check": []
 }
