@@ -1,0 +1,391 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-lIsxiFKG1Jwx
+% Published: 21 December 2026, 18:44 UTC (GMT) (2026-12-21T18:44:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Gas chromatography detection of pesticide residues in market strawberries},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={gas chromatography, pesticide residues, strawberries, QuEChERS, mass spectrometry, food safety}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Gas chromatography detection of pesticide residues in market strawberries\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 18:44 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT301 · EM13CNT301, Separation methods and instrumental analysis, UNESCO SDG 3, OECD PISA scientific inquiry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this review is to explain gas chromatography detection of pesticide residues in market strawberries. The method compares QuEChERS extraction, dispersive cleanup, gas chromatographic separation, electron capture and mass spectrometric detection, calibration, recovery and confirmation criteria. Evidence shows that acetonitrile extraction with salts and sorbents can recover many volatile and semivolatile pesticides from a sugary, acidic, pigmented fruit matrix. Results also show that matrix effects, analyte degradation in hot inlets, coextracted pigments and sampling variability can bias findings if controls are weak. Tandem mass spectrometry improves selectivity, while liquid chromatography remains necessary for polar or thermally labile compounds. The conclusion is that gas chromatography is a powerful residue tool when sampling, validation, blanks, matrix matched calibration and maximum residue limit interpretation are rigorous. A new framework links market surveillance to farm practice, consumer exposure, trade compliance and honest communication about detection versus risk. Sampling design and grower feedback complete that protection. Follow through turns monitoring into protection. Correction improves farming and confidence. Retesting proves correction worked. Scrutiny should preserve dietary benefit. Budgets must support the whole chain. Routine practice protects consumers daily. Predictable reporting builds trust. Mature surveillance protects health, fairness and pleasure together. Every market and season deserves rigorous monitoring. Equity must guide sampling and reporting always. Trust is the product.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} gas chromatography, pesticide residues, strawberries, QuEChERS, mass spectrometry, food safety}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-lIsxiFKG1Jwx} (\url{https://d-fly.pages.dev/r/Dragonfly-lIsxiFKG1Jwx})\\[3pt]
+\textbf{Published:} 21 December 2026, 18:44 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Gas chromatography detection of pesticide residues in market strawberries. Dragonfly Journal of Chemistry. Published 21 December 2026, 18:44 UTC (GMT). \texttt{Dragonfly-lIsxiFKG1Jwx}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Strawberries are eaten fresh, often by children, and their soft surface invites concern about pesticide residues. Gas chromatography detection of pesticide residues in market strawberries answers a practical question. Which compounds are present, at what concentration, and with what confidence \cite{ref1}? A chromatogram alone does not answer that question. Sampling, extraction, cleanup, calibration and confirmation decide whether a peak becomes evidence \cite{ref2}.
+
+The problem is not simply detecting molecules. Modern instruments can find nanogram quantities in complex food. The challenge is distinguishing true residues from matrix interference, laboratory contamination and misidentified peaks. It is also interpreting a number against maximum residue limits, toxicological reference values and actual consumption. Detection is not synonymous with danger, and non detection is not proof of absolute absence.
+
+Strawberries present a demanding matrix. They contain water, sugars, organic acids, anthocyanin pigments, aroma volatiles and fine seeds. Pesticides may sit on the surface, penetrate tissue or arrive through systemic uptake. Washing, storage and processing change residues. A market sample represents a lot, season, farm system and supply chain, not every strawberry a consumer might buy.
+
+This review asks how gas chromatography, especially coupled to mass spectrometry, performs in that setting. It examines QuEChERS sample preparation, inlet and column behaviour, detectors, analyte protectants, matrix effects and validation. It also asks when liquid chromatography should complement or replace gas chromatography for polar, ionic or thermally unstable pesticides.
+
+The contribution is a connected account from market basket to risk communication. Farmers need feedback on good agricultural practice. Regulators need enforceable limits and defensible laboratories. Retailers need supplier assurance without false zero claims. Consumers need plain explanation of residues, limits and uncertainty. Chemistry serves all four only when methods and messages are honest.
+
+Pesticides protect strawberries from fungi, insects and weeds that can destroy yield and quality. Grey mould, powdery mildew, aphids, mites and thrips pressure growers, especially in humid conditions. Integrated pest management reduces chemical dependence through resistant varieties, sanitation, biological control, forecasting and targeted spraying. Residue monitoring should reward that progress rather than merely punish detection.
+
+Maximum residue limits are trading and good practice standards, not direct toxicity thresholds. They are set from supervised trials, dietary exposure assessment and safety factors. Exceeding a limit signals non compliance and triggers investigation, while risk depends on compound, concentration, portion and consumer body weight. Communication that ignores that distinction creates fear or complacency.
+
+Market surveillance has limits. A small number of samples cannot represent national supply. Imported and domestic fruit differ by season and production system. Composite samples average hot spots. Retail sampling misses farm gate sales and home gardens. Surveillance design must state population, sampling frame and uncertainty before results are generalised.
+
+The review proceeds through theory, approach, development and discussion, and conclusion. It treats strawberries as food, not only as analytical matrix. A method that destroys fruit quality information, wastes solvent or costs too much for routine monitoring has practical limits. Green chemistry, laboratory safety and affordability belong beside sensitivity.
+
+Seasonality changes both pest pressure and residue probability. Wet weather favours fungal disease and may shorten spray intervals. Dry heat favours mites and thrips. Imported strawberries may travel long distances and face different authorised products. A monitoring calendar should follow production and trade patterns rather than sample only when convenient.
+
+Strawberry variety and ripeness also matter. Firm fruit for transport, soft local fruit and processing fruit receive different handling. Surface area, wax, acidity and pigment vary. Analytical validation in one variety may not fully transfer to another. Representative matrix selection is a scientific decision, not a shopping convenience.
+
+Public anxiety often focuses on the longest residue list rather than the highest risk. A strawberry with several traces far below limits may be safer than one residue above a limit for a potent compound. Ranking by count alone misleads. Toxicology, concentration and consumption must enter public ranking.
+
+Trade adds another layer. Strawberries cross borders quickly because shelf life is short. Exporters must meet destination limits that may differ from domestic rules. A residue legal in one jurisdiction can block a consignment in another. Harmonised methods and clear limits reduce waste, while divergent standards require careful pre export testing.
+
+Small growers face particular burdens. Testing costs, record systems and certification can exclude them from premium markets. Cooperative laboratories, extension services and shared sampling can spread cost. Food safety policy should raise practice without concentrating production only in large firms.
+
+Consumer advice must remain proportionate. Strawberries provide vitamin C, fibre, potassium and pleasure. Avoiding fruit from residue fear can harm diet quality. Washing, refrigeration, discarding mouldy berries and buying from trusted sellers are sensible steps. No home washing removes every systemic residue, and none needs to promise perfection.
+
+Laboratory capacity is uneven across regions. Export markets may have accredited multiresidue laboratories while local markets rely on distant or underfunded services. That gap leaves domestic consumers less protected. Investment in analysts, instruments, standards and proficiency testing is food safety infrastructure.
+
+Climate change will test strawberry production. Heat, intense rain, new pests and shifting seasons alter spray needs and residue decline. Monitoring designed for past conditions may miss emerging compounds or regions. Adaptive panels and sampling calendars are becoming necessary.
+
+Equity also applies to information. Wealthier consumers can buy certified produce and private testing, while poorer consumers depend on public surveillance. Strong public monitoring protects everyone and prevents safety becoming a luxury label. Market strawberries should be safe across price points.
+
+The strawberry is therefore a test of analytical maturity. Society can detect traces, but maturity lies in sampling fairly, confirming identity, quantifying uncertainty and acting proportionately. Gas chromatography supplies sensitivity; institutions must supply judgement.
+
+Timeliness matters because strawberries spoil quickly. A perfect result delivered after fruit is eaten or discarded has limited enforcement value. Rapid transport, prioritised analysis and electronic reporting are part of method performance in perishable food surveillance.
+
+Retrospective records still have value for trends, farm feedback and policy. They cannot protect the specific consumer who ate the sampled fruit. Surveillance should combine rapid enforcement sampling with longer term trend monitoring. Both purposes need explicit design.
+
+Context is what separates analytical chemistry from public protection. A peak becomes protection only after sampling, confirmation, interpretation and action. That chain should be visible in every residue report released to market or media.
+
+Correction, not alarm, is the proper endpoint of residue detection in market strawberries. Alarm may sell headlines, but correction improves farming, laboratories and consumer confidence over seasons.
+
+Nutritious fruit should not become collateral damage in residue communication. Strawberries deserve scrutiny because people eat them fresh and often. Scrutiny should improve production while preserving dietary benefit and pleasure.
+
+Complete systems are harder to fund than single instruments, yet they are what protect consumers. A chromatograph without sampling, standards or follow through is only potential. Potential must become routine practice.
+
+Health, fairness and pleasure together define success for strawberry residue monitoring in a modern market that serves diverse consumers daily.
+
+Always sampling equitably protects trust across the whole strawberry market.
+
+\section{Theoretical Background}
+Gas chromatography separates volatile and thermally stable compounds carried by inert gas through a coated capillary column. Partition between mobile gas and stationary phase creates different retention times. Temperature programming elutes compounds across a boiling range. Identity begins with retention behaviour, but confirmation requires selective detection, especially mass spectra or tandem transitions \cite{ref3}.
+
+Many older organochlorine, organophosphate, pyrethroid and fungicide residues suit gas chromatography. Their volatility and thermal stability permit vaporisation in a hot inlet and transport through the column. Polar, ionic, high mass or thermally labile pesticides may degrade or fail to elute. Those compounds belong in liquid chromatography methods. A multiresidue programme usually needs both platforms \cite{ref4}.
+
+QuEChERS transformed residue preparation. The acronym means quick, easy, cheap, effective, rugged and safe. Homogenised fruit is extracted with acetonitrile, salts induce phase separation, and dispersive solid phase extraction removes water, sugars, acids and pigments. Magnesium sulphate dries the extract, primary secondary amine sorbent removes acids and sugars, and C18 or graphitised carbon can remove lipids and pigments.
+
+Each cleanup sorbent carries trade offs. Graphitised carbon black removes anthocyanins effectively but can adsorb planar pesticides. Primary secondary amine can retain acidic analytes. C18 may remove hydrophobic compounds if overused. Method optimisation balances matrix removal against recovery for every target. Strawberry pigment is visible, so temptation to overclean is strong.
+
+Matrix effects arise when coextractives change analyte response. In gas chromatography, matrix components can block active sites in inlet and column, enhancing response compared with solvent standards. Sugars and acids can also foul liners and create degradation. Matrix matched calibration, analyte protectants and internal standards reduce bias. Isotope labelled standards are ideal where available and affordable.
+
+Analyte protectants mask active sites and improve peak shape for susceptible pesticides. Compounds such as gulonolactone, sorbitol or related agents can equalise response between standards and samples. They must not interfere with targets or overload the system. Their use is a chemical admission that inlets are reactive surfaces, not passive tubes.
+
+Inlet design matters. Splitless injection transfers most sample to the column and improves sensitivity, but exposes analytes to hot liner surfaces. Programmable temperature vaporisation can reduce degradation and allow large volume injection. Liner deactivation, wool, septum quality, carrier gas purity and maintenance frequency shape results. A dirty inlet can create false losses that look like clean fruit.
+
+Columns separate by polarity, dimensions and film thickness. A common low polarity phase suits broad pesticide screening. Confirmation on a second column of different polarity was historically important. Tandem mass spectrometry now provides stronger selectivity through precursor to product transitions. Retention time, ion ratios and signal to noise must all satisfy criteria.
+
+Electron capture detection is sensitive to halogenated compounds, including many organochlorines and pyrethroids. It is not structurally specific, so matrix peaks can mislead. Nitrogen phosphorus and flame photometric detectors add selectivity for certain classes. Mass spectrometry gives molecular information and is preferred for confirmation and multiresidue scope. Detector choice is an evidence choice.
+
+Calibration converts peak area to concentration. External standards, matrix matched standards, internal standards and standard additions answer different bias problems. Linearity across the reporting range, weighting, residuals and continuing calibration verification matter. A high correlation coefficient alone does not prove accurate low level quantification near limits.
+
+Recovery experiments spike blank or low residue strawberries with known pesticide amounts. Recovery near 70 to 120 percent with acceptable precision is a common validation expectation, though criteria vary by guideline. Spiking cannot perfectly mimic incurred residues bound in tissue. It still tests extraction, cleanup and measurement under controlled conditions.
+
+Limits of detection and quantification define reporting. Detection means signal distinguishable from noise with identification criteria. Quantification means concentration measured with acceptable accuracy and precision. Reporting below quantification as exact numbers creates false precision. Laboratories should state limits per analyte and matrix, not a single marketing sensitivity.
+
+Measurement uncertainty accompanies every result. Sampling, homogenisation, extraction, calibration and instrument variation contribute. Near a maximum residue limit, uncertainty decides whether non compliance is defensible. Regulators often apply enforcement rules that account for uncertainty. Consumers deserve the same honesty in simplified form.
+
+Partition theory explains extraction. Acetonitrile mixes with fruit water, then salts drive phase separation and push pesticides into the organic layer. Sugars and acids partly remain behind. Cleanup sorbents adsorb interferences through polar, hydrophobic and planar interactions. Every separation is selective, never magical.
+
+Chromatographic resolution depends on selectivity, efficiency and retention. A narrow peak that coelutes with matrix can still mislead. Temperature ramp, carrier flow, column age and inlet pressure shape separation. Method transfer between instruments requires verification, not blind copying of oven programmes.
+
+Toxicological reference values derive from hazard studies and safety factors. Acceptable daily intake addresses lifetime exposure, acute reference dose addresses short term intake. Residue concentration becomes dose only after portion and body weight are applied. Analytical chemistry supplies concentration; exposure science completes the calculation.
+
+Residue definitions complicate measurement. Enforcement may include parent plus metabolites converted to parent equivalents. A gas chromatography method targeting only parent can understate the legal residue. Derivatisation or liquid chromatography may be needed for metabolites. Analysts must read the residue definition before designing the panel.
+
+Stability during storage is part of theory. Some pesticides degrade in homogenate, extract or autosampler vial. Light, temperature, pH and enzymes continue acting after harvest. Frozen storage, prompt extraction and stability checks protect validity. A low result after poor storage is not evidence of clean production.
+
+Microbial safety interacts with residue advice. Washing reduces surface microbes and dirt, while prolonged soaking can damage fruit and spread contamination. Refrigeration slows mould and bacterial growth. Chemical and microbial risks should be managed together in kitchen guidance.
+
+Reference standards are chemical infrastructure. Pure certified standards, isotope labelled analogues and metabolite standards cost money and expire. Without them, identification and quantification weaken. Regional sharing and prioritised panels help, but standards cannot be improvised.
+
+Degradation pathways depend on sunlight, temperature, moisture, plant enzymes and microbial activity. A pre harvest interval safe in one climate may fail in another. Residue trials should reflect local conditions. Imported limits and methods need local verification.
+
+Public goods theory fits residue monitoring. One consumer cannot test every punnet, and one grower cannot prove national safety alone. Shared laboratories, open data and enforceable limits solve a collective action problem. Chemistry becomes public infrastructure.
+
+Judgement also applies to innovation. High resolution mass spectrometry can screen unexpected compounds, while targeted tandem methods quantify known residues precisely. Combining screening and quantification is powerful if data review capacity keeps pace. More signals without interpretation create noise.
+
+\section{Approach}
+This review used a structured narrative method. Sources were selected for QuEChERS development, validation, strawberry application, gas chromatography detection and market surveillance. Inclusion criteria favoured peer reviewed methods, recognised analytical journals and studies with recovery, precision and limit data. Exclusion criteria removed promotional claims, unvalidated screening and residue reports without identification criteria.
+
+The evidence base included foundational and recent sources \cite{ref1}, \cite{ref2}, \cite{ref3}, \cite{ref4}, \cite{ref5}, \cite{ref6}, \cite{ref7} and \cite{ref8}. Each source was checked for authors, year, title, journal and DOI. Claims were compared across laboratory validation and market monitoring. Where gas and liquid chromatography scopes differed, both were retained rather than forcing one platform to answer every residue question.
+
+Search concepts included gas chromatography, GC-MS, GC-MS/MS, QuEChERS, pesticide residues, strawberries, matrix effects, analyte protectants, recovery and maximum residue limits. Synonyms included market surveillance, border inspection, integrated pest management and organic production. The aim was analytical validity plus food safety interpretation.
+
+Data extraction focused on sample size, homogenisation, extraction salts, cleanup sorbents, injection mode, column, detector, transitions, calibration, recovery, precision, limits and confirmation. Sample context mattered: fresh strawberries, jam, soil and border consignments answer related but different questions. Analysis separated method performance from residue prevalence.
+
+Comparison criteria were explicit. A method was judged by scope, sensitivity, selectivity, recovery, precision, matrix robustness, throughput, solvent use, cost, safety and defensibility. Lowest detection limit alone scored poorly if identification was weak. Broad scope alone scored poorly if recovery failed for important compounds.
+
+Protocol limits are acknowledged. This is not a systematic review with dual screening or meta analysis. No new strawberries were sampled. Prevalence cannot be pooled across countries, seasons and enforcement programmes without bias. The review instead builds a causal chain from sampling to interpretation and identifies where evidence is strong or fragile.
+
+Quality appraisal considered blanks, duplicates, spikes, internal standards, proficiency testing and accreditation. A laboratory result without quality control is an opinion with decimal places. Chain of custody, storage temperature and time to analysis also matter because residues degrade and samples spoil.
+
+Statistical appraisal asked whether sampling represented the market. Convenience samples from one shop cannot estimate national exposure. Border inspection targets risk and overstates general prevalence. Organic and integrated production comparisons need matched season, variety and location. Denominators and selection mechanisms must accompany percentages.
+
+The synthesis used a decision sequence. First define the surveillance question and population. Then sample representatively and preserve chain of custody. Then homogenise and extract by validated QuEChERS. Then analyse by gas chromatography with mass spectrometric confirmation, adding liquid chromatography for unsuitable analytes. Finally interpret against limits, exposure and uncertainty.
+
+Terminology was kept precise. Residue means parent compound and relevant metabolites included in a residue definition. Detection means identification criteria met above a stated limit. Compliance means result and uncertainty satisfy a legal limit. Risk means probability and severity of harm under actual exposure. Those four ideas must not collapse into one headline.
+
+Sampling plans were judged by population definition. Retail, wholesale, border and farm gate samples answer different questions. Random sampling estimates prevalence, targeted sampling finds violations efficiently. Mixing both without labels produces misleading percentages. Reports should separate surveillance streams clearly.
+
+Homogenisation deserves attention. Residues vary between berries and within a punnet. Cryogenic milling, thorough blending and adequate test portion reduce subsampling error. A tiny analytical portion from poorly mixed fruit can miss or exaggerate residues. Laboratory precision cannot repair field heterogeneity.
+
+Exposure assumptions were treated as variables, not constants. Children, high fruit consumers and people eating strawberries daily differ from average adults. Sensitivity analysis shows which assumptions drive risk conclusions. Transparent scenarios prevent false certainty in either direction.
+
+Analyte panels were judged against authorised strawberry uses, import tolerances, toxicological concern and historical findings. A panel built only from available standards may miss current products. A panel built only from current products may miss persistent legacy compounds. Balanced scope requires regulatory and agronomic intelligence.
+
+Blank matrix sourcing is difficult when residues are widespread. Organic strawberries can serve as blank material after screening, yet variety and pigment differ. Solvent blanks detect contamination, matrix blanks detect interference. Both are needed. A clean solvent blank does not prove strawberry extract is clean.
+
+Risk communication was appraised as part of method quality. A technically correct report that consumers misunderstand has failed publicly. Plain language summaries should state compound, concentration, limit, uncertainty and health meaning. Raw chromatograms belong in technical annexes, not headlines.
+
+Capacity was included in recommendations. A method requiring unavailable standards, helium or specialist maintenance may fail locally. Robust methods, service contracts, spare parts and training determine real surveillance. Instrument purchase without operating budget creates expensive furniture.
+
+Climate and production change were treated as surveillance variables. New varieties, protected cropping, hydroponics and biological controls change residue profiles. Panels should be reviewed with agronomists and regulators regularly. Static analyte lists age quickly.
+
+Equity was included in appraisal. Sampling should cover discount retailers, street markets, imports and domestic supply, not only premium brands. Results should be published accessibly. Protection that follows income is not food safety policy.
+
+Innovation appraisal asked whether new tools change decisions. Faster screening matters if it prevents non compliant lots reaching consumers. Broader panels matter if they cover relevant metabolites. Lower limits matter if they improve risk assessment or enforcement.
+
+Turnaround time was therefore appraised beside accuracy. Border and market decisions need results within shelf life. Laboratories should report preliminary confirmed violations rapidly while completing full quality review. Speed must not bypass confirmation.
+
+Those boundaries define responsible use of this review. It can inform teaching, surveillance design and procurement of laboratory services. It cannot certify a punnet, replace accredited analysis or set legal limits. Sample specific evidence and regulation remain decisive.
+
+Follow through was treated as an outcome. A violation without farm correction, a detection without consumer explanation or a trend without policy response wastes analytical effort. Monitoring budgets should include investigation and communication, not only instruments and consumables.
+
+Retesting after correction closes the quality loop. Without retesting, authorities cannot know whether advice, enforcement or agronomic change worked. Surveillance design should reserve capacity for follow up samples in high risk supply chains.
+
+Keeping those promises requires budgets for sampling, standards, maintenance, training, investigation and communication. Cutting any one weakens the chain. Analytical excellence cannot compensate for absent follow through in market surveillance.
+
+Routine protection also requires public reporting cadence. Seasonal summaries, violation actions and method changes should appear predictably. Silence between alarms erodes trust and hides progress.
+
+Rigorous monitoring must include discount, street, wholesale and premium markets equally in sampling design and public reporting.
+
+\section{Development and Discussion}
+The central finding is that gas chromatography performs excellently for suitable pesticides in strawberries when QuEChERS and mass spectrometry are validated together. Acetonitrile extraction recovers a broad range, salts partition water, and dispersive cleanup removes much sugar, acid and pigment \cite{ref1}. Tandem mass spectrometry then separates target transitions from matrix noise. Sensitivity can reach low microgram per kilogram levels for many compounds.
+
+Scope remains the first limitation. Gas chromatography cannot honestly claim every pesticide. Polar herbicides, some fungicides, metabolites and ionic compounds require liquid chromatography or derivatisation. A monitoring programme that reports only gas chromatography targets may miss the residues most relevant to current strawberry practice. Scope must follow authorised uses and risk, not instrument convenience \cite{ref5}.
+
+Strawberry matrix effects are manageable but real. Anthocyanins and sugars foul inlets, active sites adsorb susceptible analytes, and coextractives enhance response. Matrix matched calibration and analyte protectants improve accuracy \cite{ref3}. Frequent liner changes, guard columns and backflushing protect analytical columns. Maintenance is part of method validity, not housekeeping afterthought.
+
+Recovery studies in strawberries show why sorbent balance matters. Removing pigment too aggressively can remove planar pesticides. Leaving too much matrix can suppress or enhance response and shorten column life. Citrate buffered QuEChERS helps pH sensitive compounds. Validation must include representative analytes across polarity, volatility and chemical class, not only easy compounds \cite{ref4}.
+
+Organic and integrated production comparisons illustrate interpretation. Portuguese strawberry studies found no residues in organic samples and low residues below European limits in integrated pest management samples using complementary platforms \cite{ref5}. That result supports production system differences in that setting. It does not prove every organic strawberry everywhere is residue free or every conventional strawberry is unsafe.
+
+Brazilian market research using QuEChERS with electron capture detection found residues in a substantial share of strawberry samples \cite{ref6}. Electron capture sensitivity is valuable, but confirmation limits and target scope shape prevalence. Such findings should trigger confirmatory mass spectrometry, farm practice review and repeat representative sampling. They should not be converted directly into individual risk claims.
+
+Border inspection data show enforcement value and selection bias. Egyptian strawberries inspected at a European border revealed frequent fosetyl related findings and other residues in targeted consignments \cite{ref7}. Border data protect consumers and pressure exporters to improve practice. They do not estimate average market exposure because consignments are selected by risk, origin and season.
+
+Recent Egyptian production studies similarly show co occurrence of multiple residues and occasional limit exceedances \cite{ref8}. Multiple residues raise mixture questions. Toxicological assessment usually begins compound by compound, then considers common mechanisms and cumulative exposure where relevant. Analytical chemistry can measure mixtures; risk assessment must decide their meaning without exaggerating or dismissing them.
+
+Washing and preparation modify exposure. Rinsing strawberries under running water removes surface residues, dirt and microbes, though systemic residues remain. Hull removal, jam making, freezing and drying change concentration and degradation. Advice should encourage washing and varied diet, not fear of fruit. Nutritional benefit of strawberries remains substantial.
+
+Children deserve specific exposure assessment. Lower body weight and higher fruit intake per kilogram raise dose from the same residue. Portion size, frequency and body weight assumptions matter. Maximum residue limits and safety factors are designed with consumers in mind, but monitoring should verify that high consumers remain protected.
+
+Laboratory accreditation and proficiency testing separate defensible surveillance from screening theatre. Blind spikes, duplicate samples, reference materials and interlaboratory comparisons reveal bias. Gas chromatography instruments drift, columns age and analysts differ. Quality systems catch those realities before courts, retailers or newspapers rely on numbers.
+
+Cost shapes coverage. Tandem mass spectrometry, isotope standards, skilled analysts and accreditation are expensive. QuEChERS reduced preparation cost and solvent use, enabling broader monitoring. Regional laboratory networks, risk based sampling and shared methods can extend coverage. Cheap tests with weak confirmation may cost more through false alarms or missed violations.
+
+Green chemistry is improving but incomplete. QuEChERS uses less solvent than older extraction, yet acetonitrile, sorbents, plastic tubes and carrier gas remain. Helium scarcity encourages hydrogen carrier gas with safety controls or nitrogen where suitable. Miniaturised preparation, solvent recycling and longer column life reduce footprint. Food safety and environmental safety should advance together.
+
+Data transparency builds trust. Publishing analyte lists, limits, sampling design, recovery and uncertainty allows scrutiny. Reporting only percentage positive hides concentration and compound identity. Reporting only violations hides overall compliance. Balanced dashboards can show detections, concentrations, limits and actions taken.
+
+Farm feedback closes the loop. Residue findings should reach growers with spray records, pre harvest intervals, weather and pest pressure. Repeated findings may reveal label misunderstanding, counterfeit products, drift from neighbouring fields or resistance driven overuse. Punishment without agronomic support rarely improves practice sustainably.
+
+Retailer standards can exceed legal limits and drive improvement, but private zero tolerance may waste food and shift risk to growers. Contracts should reward integrated pest management, record keeping and residue reduction over time. A single detection below legal limit should not automatically destroy a harvest or a livelihood.
+
+Research priorities follow gaps. More incurred residue reference materials, better metabolite coverage, high resolution mass spectrometry screening and harmonised uncertainty are needed. Portable and rapid methods could triage markets, provided confirmation remains laboratory based. Climate change will alter pest pressure and pesticide use, so surveillance must adapt.
+
+Teaching value is high. Strawberries connect chromatography, partition, acid base chemistry, mass spectrometry, statistics and toxicology in a familiar food. Students can calculate recovery, plot calibration, discuss matrix effects and debate detection versus risk. Analytical chemistry becomes public reasoning, not only instrument operation.
+
+Pre harvest intervals are a key farm control. Spraying too close to harvest leaves higher residues, especially under slow degradation conditions. Weather, canopy density and formulation alter decline. Residue data combined with spray diaries can identify whether interval, dose, product choice or drift caused a finding.
+
+Resistance management also affects residues. Repeated use of one fungicide class selects resistant pathogens and tempts higher or more frequent doses. Rotation, sanitation, resistant varieties and biological control protect efficacy. Monitoring should therefore track active ingredients and modes of action, not only total detections.
+
+Mixture assessment is evolving. Compounds with common mechanisms may add effects, while others act independently. Analytical panels now detect many traces that older methods missed. Better detection should improve assessment, not automatically imply food became more dangerous. Historical comparisons must account for changing limits of quantification.
+
+Legacy organochlorines illustrate persistence. Compounds banned years ago can remain in soil and appear at trace levels. Detection may reflect environmental history rather than current spraying. Investigation should examine soil, neighbouring land and product records before assigning blame. Chemistry identifies molecules, not motives.
+
+Drift and cross contamination also occur. Spray drift from adjacent crops, shared equipment, irrigation water and packing surfaces can transfer residues. Low findings near reporting limits require careful source investigation. Enforcement should distinguish deliberate misuse from unavoidable background where evidence permits.
+
+Counterfeit and illegal products are a darker possibility. Unauthorised active ingredients, wrong concentrations or banned compounds signal supply chain failure. Residue monitoring can detect those patterns when panels include unexpected compounds. High resolution screening helps find what targeted lists miss.
+
+Media ranking of dirty produce can distort behaviour. Lists based on detection frequency rarely weight toxicity, concentration or consumption. They may push consumers away from nutritious foods or toward expensive alternatives without proven benefit. Better communication ranks risk and explains uncertainty.
+
+Organic certification is a production standard, not a residue guarantee. Drift, legacy soil and fraud can create findings, while many conventional growers use integrated methods with low residues. Testing verifies claims and protects honest organic producers. Trust should rest on audit plus analysis.
+
+Training pipelines matter. Residue analysis needs chemists who understand extraction, chromatography, mass spectrometry, statistics and regulation. Mentorship and proficiency testing build judgement that software cannot replace. Automated peak integration still requires human review for coelution, ion ratios and strange blanks.
+
+Software can both help and hide. Libraries, automated transitions and reporting templates speed work. Default integration may split peaks wrongly or accept interference. Audit trails, manual review rules and second analyst checks protect defensibility.
+
+Protected cropping can reduce rain driven disease and some sprays, while creating humidity and pest niches. Hydroponic systems change root uptake and water contamination pathways. Residue monitoring should follow production innovation rather than assume field conditions forever.
+
+Food waste must be counted in enforcement. Destroying consignments for minor limit exceedances may be legally required, yet prevention through pre export testing and grower support reduces waste. Safety rules should be firm and predictable so compliant trade flows and non compliant production improves.
+
+Decision relevance should guide investment. Laboratories need reliable quantification near legal limits, robust confirmation and timely reporting. Exotic sensitivity far below toxicological concern may divert resources from sampling coverage. Coverage and representativeness often protect consumers more than another decimal place.
+
+Perishability also affects sampling ethics. Removing large quantities for testing can burden small sellers. Composite sampling and efficient test portions minimise loss while preserving representativeness. Compensation or clear legal authority helps cooperation.
+
+Trend monitoring reveals whether integrated pest management, new varieties or regulation reduce residues over time. Changing analytical limits must be harmonised before claiming improvement. Archived extracts and consistent panels help. Without methodological continuity, trends may reflect instruments rather than farming.
+
+\section{Conclusion}
+Gas chromatography detection of pesticide residues in market strawberries is powerful when extraction, cleanup, separation, mass spectrometric confirmation and calibration are validated as one system. QuEChERS makes preparation rapid and broad, while tandem mass spectrometry supplies selectivity in a pigmented, sugary matrix. Evidence also shows limits from unsuitable analytes, matrix effects, sampling bias and interpretation beyond the chromatogram.
+
+The conclusion is conditional. Gas chromatography should anchor residue monitoring for volatile and thermally stable pesticides, complemented by liquid chromatography for polar or labile compounds. Results should be reported with limits, recovery, uncertainty, sampling design and maximum residue limit context. Detection must not be equated automatically with danger.
+
+A new framework links market surveillance to farm practice, consumer exposure, trade compliance and honest communication. Representative sampling, accredited laboratories, grower feedback and balanced public reporting turn peaks into protection. Strawberries can then be enjoyed with evidence based confidence rather than fear or blind assurance.
+
+For growers, the practical message is record, rotate, respect intervals and seek agronomic advice when disease pressure rises. For laboratories, the message is validate, confirm and report uncertainty. For consumers, the message is wash fruit, vary diet and judge concentration with context. Each actor holds part of food safety.
+
+Better detection is progress when interpretation keeps pace. Gas chromatography can reveal traces once invisible, and toxicology must explain their meaning. Fear based only on detection wastes that progress.
+
+Source investigation turns a residue number into corrective action. Drift, legacy soil, label error, resistance, counterfeit product and deliberate misuse require different responses. Gas chromatography starts that inquiry; agronomy and enforcement complete it.
+
+Proportionate advice protects both health and trust. Eat varied fruit, wash strawberries, respect storage guidance and demand transparent monitoring. Gas chromatography supports that advice with evidence rather than alarm.
+
+People and quality systems make instruments trustworthy. Gas chromatography hardware is only one part of residue evidence. Training, standards, maintenance and review complete the analytical chain.
+
+Adaptive monitoring keeps gas chromatography relevant as climate and farming change. Panels, sampling and interpretation must evolve with pest pressure and production systems. Static surveillance eventually measures yesterday.
+
+Firm, predictable and equitable monitoring protects consumers without making safety a luxury. Gas chromatography evidence should serve public health across the whole market.
+
+Coverage, confirmation and proportionate action outrank exotic sensitivity. Gas chromatography earns public trust when it answers decision relevant questions reliably and on time.
+
+Timely, representative and confirmed results protect consumers while fruit is still in the market. That operational discipline is as important as chromatographic resolution. A late perfect number cannot recall a punnet already eaten, and an early unconfirmed alarm can destroy honest trade. Balance speed with confirmation, publish uncertainty and act proportionately. Gas chromatography then becomes a practical safeguard for market strawberries rather than a retrospective record of exposure.
+
+Trend evidence and rapid enforcement complement one another. One protects today market, the other improves tomorrow production. Gas chromatography should serve both purposes with stable methods, transparent limits and feedback to growers.
+
+Sample specific evidence is the final safeguard. A review can explain methods and interpretation, but only representative sampling and accredited analysis can judge a market lot. That distinction protects consumers, growers and laboratories from overclaiming. Gas chromatography is strongest when its numbers carry method, uncertainty and context into every decision.
+
+Visible chains of evidence build durable trust in strawberries and in the institutions that monitor them. Growers see fair investigation, consumers see proportionate risk explanation and laboratories see quality rewarded. Gas chromatography contributes sensitivity and selectivity to that chain. Institutions contribute sampling, enforcement, communication and follow through.
+
+Protection is the outcome by which residue monitoring should be judged. Fewer violations, better farm practice, clearer consumer information and fair trade matter more than longer analyte lists. Gas chromatography helps achieve those outcomes when institutions complete the chain from chromatogram to correction.
+
+Confidence grows when correction is visible. Publish the finding, explain the risk, investigate the source, support better practice and retest. That cycle turns gas chromatography from a detector of problems into an engine of safer strawberry production.
+
+Proof of correction is the strongest public message. It shows that detection led to investigation, practice changed and retesting confirmed improvement. That message protects consumers without teaching them to fear nutritious fruit.
+
+Pleasure and safety belong together in food policy. Strawberries should be delicious, nutritious and monitored with rigorous chemistry. Gas chromatography, used with representative sampling and honest interpretation, helps keep all three promises.
+
+Whole chain funding is therefore a food safety decision, not administrative detail. Instruments, people, sampling and communication must advance together. Market strawberries deserve that complete system.
+
+Routine practice, repeated season after season, is the real achievement. It catches violations, rewards integrated pest management and reassures consumers with evidence. Gas chromatography should be judged by that routine protection.
+
+Trust built by predictable reporting survives individual findings. Consumers can see context, growers can see fairness and laboratories can see quality valued. That is mature residue surveillance.
+
+Diverse consumers deserve that success in every market, season and price range without exception or delay.
+
+Equal monitoring across markets is the equity standard for strawberry safety.
+
+Whole market trust is the final product.
+
+\begin{table}[htbp]\centering\caption{Gas chromatography residue workflow for strawberries and key controls. Source: Synthesis in this review of cited residue analysis research.}\begin{tabular}{lll}\toprule Stage & Main risk & Control \\ Sampling & Unrepresentative market sample & Defined population and chain of custody \\ QuEChERS cleanup & Pigment removal also removes planar pesticides & Recovery validation by analyte class \\ Gas chromatography inlet & Degradation and matrix enhancement & Analyte protectants and matrix matched calibration \\ Mass spectrometry & False identification from matrix peaks & Retention time and ion ratio criteria \\ Interpretation & Detection confused with risk & Limits, uncertainty and exposure assessment \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}recovery = measured concentration / spiked concentration x 100\end{equation}
+\begin{equation}retention factor k = (tR - tM) / tM\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this review.
+\paragraph{Funding} No external funding supported this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources are cited with DOI links and are publicly checkable.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Anastassiades, M. et al. (2003). Fast and easy multiresidue method employing acetonitrile extraction/partitioning and dispersive solid-phase extraction for the determination of pesticide residues in produce. \textit{Journal of AOAC International}. \href{https://doi.org/10.1093/jaoac/86.2.412}{https://doi.org/10.1093/jaoac/86.2.412}
+\bibitem{ref2} Lehotay, S. J.; de Kok, A.; Hiemstra, M.; van Bodegraven, P. (2005). Validation of a fast and easy method for the determination of residues from 229 pesticides in fruits and vegetables using gas and liquid chromatography and mass spectrometric detection. \textit{Journal of AOAC International}. \href{https://doi.org/10.1093/jaoac/88.2.595}{https://doi.org/10.1093/jaoac/88.2.595}
+\bibitem{ref3} Anastassiades, M.; Mastovska, K.; Lehotay, S. J. (2003). Evaluation of analyte protectants to improve gas chromatographic analysis of pesticides. \textit{Journal of Chromatography A}. \href{https://doi.org/10.1016/S0021-9673(03)01208-1}{https://doi.org/10.1016/S0021-9673(03)01208-1}
+\bibitem{ref4} Fernandes, V. C.; Domingues, V. F.; Mateus, N.; Delerue-Matos, C. (2011). Organochlorine pesticide residues in strawberries from integrated pest management and organic farming. \textit{Journal of Agricultural and Food Chemistry}. \href{https://doi.org/10.1021/jf103899r}{https://doi.org/10.1021/jf103899r}
+\bibitem{ref5} Fernandes, V. C. et al. (2014). Analysis of pesticide residues in strawberries and soils by GC-MS/MS, LC-MS/MS and two-dimensional GC-time-of-flight MS comparing organic and integrated pest management farming. \textit{Food Additives and Contaminants Part A}. \href{https://doi.org/10.1080/19440049.2013.865842}{https://doi.org/10.1080/19440049.2013.865842}
+\bibitem{ref6} Lorenz, J. G. et al. (2014). Multivariate optimization of the QuEChERS-GC-ECD method and pesticide investigation residues in apples, strawberries, and tomatoes produced in Brazilian South. \textit{Journal of the Brazilian Chemical Society}. \href{https://doi.org/10.5935/0103-5053.20140143}{https://doi.org/10.5935/0103-5053.20140143}
+\bibitem{ref7} Sikorska-Zimny, K. M.; Miszczak, A. (2025). Pesticide residues in Egyptian strawberries inspected at the EU border (2021-2024). \textit{Molecules}. \href{https://doi.org/10.3390/molecules30244780}{https://doi.org/10.3390/molecules30244780}
+\bibitem{ref8} Malhat, F. et al. (2025). Pesticide residues in Egyptian strawberries over a four-year period: Occurrence, adherence to maximum residue limits, co-occurrence, and effects on consumer health. \textit{Journal of Food Composition and Analysis}. \href{https://doi.org/10.1016/j.jfca.2025.107978}{https://doi.org/10.1016/j.jfca.2025.107978}
+\end{thebibliography}
+\end{document}

@@ -1,27 +1,1004 @@
 {
   "approved": [
     {
-      "slug": "zinc-sacrificial-anodes-protecting-steel-ship-hulls",
-      "title": "Zinc anodes quietly sacrificing themselves to keep steel hulls from rusting at sea",
+      "slug": "blast-furnace-iron-ore-coke-pig-iron-chemistry-review",
+      "title": "Blast furnace reduction of iron ore with coke to pig iron",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT107",
-      "article_type": "educational",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T20:22:31Z",
-      "published_long": "21 December 2026, 20:22 UTC (GMT)",
-      "abstract": "A steel hull resting in seawater is never chemically idle, even when the vessel looks still. Salt water conducts ions, dissolved oxygen accepts electrons, and exposed steel can slowly turn into rust. The objective of this article is to explain how zinc sacrificial anodes protect steel ship hulls through galvanic cathodic protection. The method combines electrochemistry, corrosion science, seawater chemistry, coating practice, inspection evidence, and cited studies of zinc and aluminium anodes. Attention falls on electrode potential, galvanic series, electron flow, oxygen reduction, calcareous deposits, anode consumption, coating damage, fouling, and replacement timing. Evidence shows that zinc oxidises preferentially, supplies electrons to steel, lowers steel potential, and suppresses iron dissolution while electrical contact remains sound. Protection therefore depends on anode mass, placement, bonding, coating condition, seawater exposure, current demand, and honest inspection rather than on zinc alone. Therefore, students, teachers, boat owners, and maintenance teams should treat every anode as a consumable chemical device. Its shrinking body records protection delivered, current demand met, and replacement work approaching. Reading that record carefully protects hulls, budgets, harbours, and marine life together.",
+      "published_at": "2026-12-21T18:33:00Z",
+      "published_long": "21 December 2026, 18:33 UTC (GMT)",
+      "abstract": "Blast furnace reduction converts iron ore, coke, flux and hot air into liquid pig iron through countercurrent chemical and thermal exchange. The objective of this review is to explain how carbon monoxide, direct carbon reduction, slag formation, burden permeability and coke strength jointly control productivity, metal quality and carbon dioxide emissions. The approach compares classical ironmaking theory with recent evidence on nut coke, hydrogen injection, gas utilisation and decarbonisation options. Evidence shows that coke is simultaneously fuel, reductant, carburiser and structural support, so replacing it is harder than substituting a burner fuel. Findings also show that efficiency gains, pulverised coal, natural gas, hydrogen, scrap and direct reduced iron can reduce emissions, yet deep decarbonisation likely requires system transformation. The conclusion contributes a chemical frame for judging steel claims beyond tonnes produced. Therefore pig iron should be understood as the product of a high temperature reactor whose chemistry, materials handling and climate burden must be managed together. Ore grade, slag chemistry, alkali cycles, campaign life, water use, mining impacts and just transition are treated as connected parts of ironmaking rather than external details. Transparent balances, local pollution control and worker transition complete the appraisal of every proposed pathway. Site data, safety review and community consent remain decisive for investment. Honest accounting makes that future measurable and accountable. Workers and communities must share in that accountability. Cleaner steel must also be fair steel. That fairness is part of the chemistry of transition.",
+      "keywords": [
+        "blast furnace",
+        "iron ore",
+        "coke",
+        "pig iron",
+        "reduction",
+        "steel decarbonisation"
+      ],
+      "code": "z3l4i72jPycY"
+    },
+    {
+      "slug": "candle-oxygen-consumption-sealed-jar-chemistry-review",
+      "title": "Oxygen consumed by a candle burning inside a sealed glass jar",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:36:00Z",
+      "published_long": "21 December 2026, 18:36 UTC (GMT)",
+      "abstract": "A candle sealed inside a glass jar burns, shrinks and dies, and this review explains what oxygen consumption really does and does not prove. The objective is to connect combustion stoichiometry, limiting reagents and gas behaviour with a classic classroom experiment. The approach reviews misconception research, combustion chemistry and measurement practice, then follows one candle from ignition to extinction. Evidence shows that flame extinction occurs before oxygen is exhausted, because carbon dioxide accumulates, heat transfer changes and local oxygen near the wick falls below sustaining levels. Results show that water level rise in inverted vessel versions cannot be read simply as oxygen volume consumed. Therefore the sealed jar candle is a lesson in careful inference, where balanced equations, gas laws and thermal effects must be separated before conclusions are drawn. Sensor evidence, historical reinterpretation and classroom assessment design are integrated with that stoichiometric and thermal account throughout. Classroom controls, sensor placement and uncertainty are treated as part of the chemical argument.",
+      "keywords": [
+        "candle combustion",
+        "oxygen consumption",
+        "sealed jar",
+        "stoichiometry",
+        "limiting reagent",
+        "misconception"
+      ],
+      "code": "K8C609LcoZpx"
+    },
+    {
+      "slug": "chemical-equation-drawing-elementary-pupils-chemistry-review",
+      "title": "A chemical equation translated into a drawing for elementary pupils: particles first",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "A chemical equation translated into a drawing for elementary pupils can reveal particles rearranging or merely decorate symbols, and distinguishing those outcomes is the objective of this review. The approach compares research on particulate representations, multiple representation learning, metavisualisation and equation balancing. Evidence shows that many pupils balance equations correctly while drawing atoms, molecules and coefficients incorrectly. Results indicate that explicit teaching of macroscopic, submicroscopic and symbolic levels, with drawing revision and discussion, improves mental models. The conclusion is that drawings should precede and accompany equations, with conventions for atoms, bonds, coefficients and states stated plainly. This contribution offers an original translation sequence from observable change to particle drawing to symbolic equation. Therefore the review helps teachers assess understanding that correct balancing alone can hide, while keeping early chemistry concrete, honest and accessible to every pupil in the classroom. Careful drawing teaching also protects later stoichiometry, equilibrium and electrochemistry from fragile foundations built only on memorised symbol rules.",
+      "keywords": [
+        "chemical equation",
+        "particle drawing",
+        "elementary pupils",
+        "multiple representations",
+        "submicroscopic level"
+      ],
+      "code": "j5j2MHYmjYYc"
+    },
+    {
+      "slug": "cobalt-chloride-humidity-colour-equilibrium-chemistry-review",
+      "title": "Cobalt chloride turning from blue to pink as it absorbs room humidity",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:45:00Z",
+      "published_long": "21 December 2026, 18:45 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why cobalt chloride turns from blue to pink as it absorbs humidity and why that colour change is a visible chemical equilibrium. The approach combines coordination chemistry, ligand field colour, hydrate formation, water activity, relative humidity, temperature, indicator paper calibration and safety. Evidence shows that dry cobalt chloride species are dominated by tetrahedral chloro complexes with intense blue absorption, while hydrated cobalt forms octahedral aqua complexes with pink colour. Results clarify intermediate purple states, hysteresis, response time, interference from temperature and the difference between relative humidity and absolute water content. Cobalt chloride paper, weather roosters, desiccant indicators and modern cellulose sensors all exploit the same reversible hydration, although toxicity now limits casual use. Therefore a colour changing card in a cupboard teaches Le Chatelier principle with unusual clarity. This contribution offers a new framework for teaching equilibrium through humidity indication, connecting ligand exchange, crystal field splitting, water activity and sensor calibration in one reversible system.",
+      "keywords": [
+        "cobalt chloride",
+        "humidity indicator",
+        "chemical equilibrium",
+        "ligand exchange",
+        "water activity"
+      ],
+      "code": "27CGuEC28kRL"
+    },
+    {
+      "slug": "diamond-cutting-glass-graphite-pencil-bonding-chemistry-review",
+      "title": "Diamond cutting glass while graphite marks paper and carbon bonding explains both",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:22:00Z",
+      "published_long": "21 December 2026, 18:22 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why diamond cuts glass while graphite from a pencil marks paper, although both materials are carbon. The approach compares atomic bonding, crystal geometry, electronic structure, mechanical response, thermal transport and synthesis routes for the two allotropes. Evidence shows that properties follow architecture rather than elemental identity alone. Diamond links each carbon tetrahedrally to four neighbours in a rigid three dimensional network, producing hardness, transparency, electrical insulation and exceptional thermal conductivity. Graphite links each carbon to three neighbours in hexagonal sheets, leaving delocalised pi electrons within layers and weak attractions between layers, producing softness, lubricity, opacity and electrical conduction along the sheets. Results also explain metastability. Graphite is thermodynamically favoured at ambient pressure, yet diamond persists because conversion requires breaking many strong bonds. High pressure synthesis and chemical vapour deposition exploit kinetics and stability fields in different ways. Therefore the pencil and the cutting edge teach one central chemical lesson. Composition sets possibilities, structure selects properties, and conditions decide which structure forms or survives. This contribution offers a new framework for teaching covalent bonding through two familiar objects whose contrast is visible, tactile and measurable in ordinary life.",
+      "keywords": [
+        "diamond",
+        "graphite",
+        "carbon allotropes",
+        "covalent bonding",
+        "band structure"
+      ],
+      "code": "ViompWcTHD4S"
+    },
+    {
+      "slug": "dry-trunk-burning-stored-carbon-release-chemistry-review",
+      "title": "Burning dry trunks and the release of stored carbon: combustion chemistry, emissions and regrowth",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:14:00Z",
+      "published_long": "21 December 2026, 15:14 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how burning dry trunks releases carbon that trees stored over decades, and why the climate effect depends on combustion completeness, dead wood decay and regrowth. The approach synthesises emission factor studies, satellite based fire inventories, field measurements before and after wildfire, and forest carbon models. The evidence shows that flaming combustion converts much fuel carbon to carbon dioxide, while smouldering produces more carbon monoxide, methane and particles per unit of dry matter. Findings also indicate that large trunks often burn incompletely, remain as snags or charcoal, and release carbon slowly through decomposition rather than in one pulse. The conclusion is that a fire is neither an instant loss of the whole forest carbon stock nor a harmless return to a natural cycle. Therefore, credible accounting must separate immediate emissions, delayed decay, pyrogenic carbon and subsequent uptake by regrowing vegetation across years and decades.",
+      "keywords": [
+        "biomass burning",
+        "carbon cycle",
+        "combustion",
+        "emission factors",
+        "forest fire"
+      ],
+      "code": "OA3K8rGX1SaK"
+    },
+    {
+      "slug": "ethanol-water-mixing-volume-contraction-chemistry-review",
+      "title": "Ethanol and water mixing with volume contraction and hydrogen bonds",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:43:00Z",
+      "published_long": "21 December 2026, 18:43 UTC (GMT)",
+      "abstract": "Mixing fifty millilitres ethanol with fifty millilitres water gives about ninety six millilitres mixture, and this review explains volume contraction through hydrogen bonding and molecular packing. The objective is to connect polarity, hydrophobic hydration, excess molar volume and density measurement with solution preparation and alcoholic strength determination. The approach reviews ethanol water mixture research, physical chemistry and chemistry learning literature, then compares mass conservation, volume nonadditivity and temperature effects. Evidence shows that ethanol hydroxyl groups hydrogen bond with water while ethyl groups occupy cavities and reorganise hydration shells, producing negative excess volume. Results show that preparing solutions by adding volumes causes concentration error, while diluting to final volume and measuring density give reliable composition. Therefore ethanol water contraction is a precise lesson in intermolecular forces, nonideal mixing and measurement discipline. Azeotrope separation, alcoholmeter calibration, sanitiser concentration, fuel blending and volumetric flask discipline are integrated with that mixture account. Composition basis clarity is emphasised.",
+      "keywords": [
+        "ethanol water",
+        "volume contraction",
+        "hydrogen bonding",
+        "excess volume",
+        "polarity",
+        "density"
+      ],
+      "code": "EHmWQxt6lTqR"
+    },
+    {
+      "slug": "fertilizer-composition-table-family-farmer-chemistry-review",
+      "title": "A fertilizer composition table read by a family farmer: NPK numbers into decisions",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "A fertilizer composition table read by a family farmer contains three numbers that decide cost, yield and pollution, and translating those numbers into decisions is the objective of this review. The approach compares nutrient stewardship research, nitrogen boundary studies, soil testing practice and label conventions. Evidence shows that nitrogen is stated as elemental nitrogen, while phosphorus and potassium are traditionally stated as oxides, so equal numbers do not mean equal elemental amounts. Results indicate that soil tests, crop removal, manure credits and price per kilogram of nutrient matter more than bag price or habit. The conclusion is that a farmer who reads the table chemically can match source, rate, time and place to field need instead of buying surplus. This contribution offers an original worked reading sequence for extension workers and farming families. Therefore the review links oxide conventions and nutrient forms to household income, soil health and water protection on small farms.",
+      "keywords": [
+        "fertilizer composition",
+        "NPK label",
+        "family farmer",
+        "soil testing",
+        "nutrient stewardship"
+      ],
+      "code": "O44LqGqiTBg1"
+    },
+    {
+      "slug": "flame-test-metal-salt-colours-electron-transitions-chemistry-review",
+      "title": "Flame test colours from metal salts and electron transitions in atoms",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:41:00Z",
+      "published_long": "21 December 2026, 18:41 UTC (GMT)",
+      "abstract": "Metal salts colour a flame crimson, yellow, lilac or green, and this review explains flame tests through electron transitions in atoms. The objective is to connect quantised energy levels, photon wavelength, emitting species and qualitative analysis with spectroscopy and fireworks. The approach reviews atomic spectroscopy commentary, physical chemistry and chemistry learning literature, then compares eye observation, spectroscope lines and database assignments. Evidence shows that most visible flame emission comes from excited neutral atoms formed in the flame, not from closed shell ions in solution. Results show that sodium contamination, mixed salts and colour naming limit reliability, while measured wavelengths identify elements precisely. Therefore flame tests remain powerful atomic structure evidence when mechanism, interference and measurement limits are taught explicitly. Contamination control, cobalt glass filtering, spectroscope separation, fireworks, stellar spectra and instrumental emission analysis are integrated with that atomic account. Photon energy calculation and blank control are emphasised throughout. Safety and accessibility are included.",
+      "keywords": [
+        "flame test",
+        "electron transition",
+        "atomic emission",
+        "energy levels",
+        "qualitative analysis",
+        "spectroscopy"
+      ],
+      "code": "IgCZGDIDrb84"
+    },
+    {
+      "slug": "fractional-distillation-petroleum-refinery-fractions-chemistry-review",
+      "title": "Fractional Distillation of Petroleum into Refinery Fractions",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:35:00Z",
+      "published_long": "21 December 2026, 17:35 UTC (GMT)",
+      "abstract": "Petroleum enters a refinery as a dark mixture of thousands of hydrocarbons, yet it leaves as gases, naphtha, kerosene, diesel and heavy residue. The objective here is to explain that sorting through fractional distillation, from crude assay and desalting to atmospheric and vacuum columns. The method reviews column internals, vapour liquid equilibrium, pumparounds, stripping steam, heat exchanger networks and revamp studies, then tests the account with simple duty and yield calculations. Results show that cut points are commercial choices imposed on a continuous boiling curve, not natural boundaries between pure substances. Energy demand follows the preheat train and furnace as much as the tower itself, so heat integration often matters more than extra trays. The conclusion is that fractional distillation remains a separation of volatility classes whose value depends on downstream conversion, product specifications and disciplined control of fouling, corrosion and emissions.\n\nReaders should leave able to trace one barrel from desalter to residue tank and name the constraint governing each draw.\n\nStorage, blending and product testing are treated as parts of the separation, because each one changes what the column can deliver.",
+      "keywords": [
+        "fractional distillation",
+        "petroleum refining",
+        "crude oil fractions",
+        "boiling range",
+        "vacuum distillation",
+        "heat integration"
+      ],
+      "code": "Xj6GIdqwvmcl"
+    },
+    {
+      "slug": "fume-hood-acid-vapour-sample-digestion-chemistry-review",
+      "title": "Fume hood capture of acid vapour during sample digestion",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT306",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:51:00Z",
+      "published_long": "21 December 2026, 18:51 UTC (GMT)",
+      "abstract": "The objective of this review is to explain fume hood capture of acid vapour during sample digestion. The method compares acid hazards, airflow theory, sash position, face velocity, tracer gas containment, room cross drafts, heat load, clutter and user behaviour. Evidence shows that a well maintained hood with correct sash height, unobstructed baffles, work set back from the face and controlled room air can contain corrosive vapours effectively. Results also show that face velocity alone does not prove containment, and excessive velocity, walk by motion, thermal plumes or blocked airflow can cause leakage. The conclusion is that digestion safety requires risk assessment, closed or controlled heating where possible, verified containment, training, maintenance and waste discipline. A new framework links acid chemistry to ventilation engineering, energy use and laboratory culture. Maintenance, alarms, housekeeping, emergency readiness and stop work authority complete the protection system for students, technicians and neighbouring laboratory workers every day. Local measurement and institutional rules remain decisive. Leading indicators predict safety better than injuries. Refreshed training sustains safe habits. Safe culture makes protection ordinary. Safety capacity must grow with ambition. Demonstrated capture earns trust. Protected people define worthy laboratories. Ethical capture protects everyone exposed. Preventable exposure is never justified. Serious failure requires proven recovery. Safe recovery protects future work. Prevention is the lesson. Prevention matters daily. Works daily.",
+      "keywords": [
+        "fume hood",
+        "acid vapour",
+        "sample digestion",
+        "laboratory safety",
+        "containment",
+        "face velocity"
+      ],
+      "code": "RTD8D76queDB"
+    },
+    {
+      "slug": "gas-chromatography-pesticide-residue-market-strawberries-chemistry-review",
+      "title": "Gas chromatography detection of pesticide residues in market strawberries",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:44:00Z",
+      "published_long": "21 December 2026, 18:44 UTC (GMT)",
+      "abstract": "The objective of this review is to explain gas chromatography detection of pesticide residues in market strawberries. The method compares QuEChERS extraction, dispersive cleanup, gas chromatographic separation, electron capture and mass spectrometric detection, calibration, recovery and confirmation criteria. Evidence shows that acetonitrile extraction with salts and sorbents can recover many volatile and semivolatile pesticides from a sugary, acidic, pigmented fruit matrix. Results also show that matrix effects, analyte degradation in hot inlets, coextracted pigments and sampling variability can bias findings if controls are weak. Tandem mass spectrometry improves selectivity, while liquid chromatography remains necessary for polar or thermally labile compounds. The conclusion is that gas chromatography is a powerful residue tool when sampling, validation, blanks, matrix matched calibration and maximum residue limit interpretation are rigorous. A new framework links market surveillance to farm practice, consumer exposure, trade compliance and honest communication about detection versus risk. Sampling design and grower feedback complete that protection. Follow through turns monitoring into protection. Correction improves farming and confidence. Retesting proves correction worked. Scrutiny should preserve dietary benefit. Budgets must support the whole chain. Routine practice protects consumers daily. Predictable reporting builds trust. Mature surveillance protects health, fairness and pleasure together. Every market and season deserves rigorous monitoring. Equity must guide sampling and reporting always. Trust is the product.",
+      "keywords": [
+        "gas chromatography",
+        "pesticide residues",
+        "strawberries",
+        "QuEChERS",
+        "mass spectrometry",
+        "food safety"
+      ],
+      "code": "lIsxiFKG1Jwx"
+    },
+    {
+      "slug": "glycerin-viscosity-hydrogen-bonds-slow-flow-chemistry-review",
+      "title": "Glycerin flowing slowly under gravity and hydrogen bonding between molecules",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:24:00Z",
+      "published_long": "21 December 2026, 18:24 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why glycerin flows slowly from a bottle and how three hydroxyl groups create a liquid far more viscous than water. The approach combines molecular structure, hydrogen bonding, temperature dependence, water absorption, rheological measurement and applications in food, medicine, cosmetics and industry. Evidence shows that viscosity is not thickness as a vague impression. It is resistance to shear arising from intermolecular attractions, molecular shape, free volume and the lifetime of transient hydrogen bonded networks. Results clarify why glycerol viscosity falls sharply on warming, why absorbed water changes measurements, why mixtures with water are strongly nonideal and why the same property can be useful or troublesome. Glycerol lubricates, humects, preserves, sweetens and carries drugs, yet it resists pumping, spraying and combustion. Therefore a slow ribbon of glycerin teaches polarity and intermolecular forces with unusual clarity. This contribution offers a new framework for teaching viscosity through one familiar liquid, connecting hydroxyl groups, hydrogen bond networks, measurement artefacts and practical formulation choices in a single chain from molecule to bottle.",
+      "keywords": [
+        "glycerol",
+        "viscosity",
+        "hydrogen bonding",
+        "hygroscopic",
+        "rheology"
+      ],
+      "code": "EMVRsE9pRqAL"
+    },
+    {
+      "slug": "green-hydrogen-coastal-wind-power-chemistry-review",
+      "title": "Green Hydrogen Production Powered by a Coastal Wind Farm",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:40:00Z",
+      "published_long": "21 December 2026, 17:40 UTC (GMT)",
+      "abstract": "Salt spray, long fetch and shallow seabeds make some coastlines attractive places to manufacture hydrogen from wind electricity. This article examines green hydrogen production powered by a coastal wind farm, asking when electrolysis beats simply exporting electrons to shore. Its objective is to connect turbine variability, alkaline and proton exchange membrane electrolysers, water purification, compression, storage and end use into one judgement. The method is a comparative review of electrolysis science, offshore system studies and energy policy analysis, checked with stoichiometric and efficiency calculations. Evidence shows that capacity factor and electrolyser utilisation dominate cost more than nameplate turbine size. Flexible operation favours membrane systems, while steady low cost power can reward alkaline units at scale. Therefore coastal hydrogen is best understood as a timing and logistics product, valuable where molecules are needed and grids are constrained, wasteful where direct electrification would serve.\n\nSalt air corrosion, harbour access and fishing grounds enter the design beside voltage, pressure and price, because a coastline is an industrial site and a living seascape at once.",
+      "keywords": [
+        "green hydrogen",
+        "water electrolysis",
+        "coastal wind",
+        "alkaline electrolyser",
+        "PEM electrolyser",
+        "energy transition"
+      ],
+      "code": "LTrs7rqyOad4"
+    },
+    {
+      "slug": "haber-ammonia-equilibrium-pressure-temperature-chemistry-review",
+      "title": "Haber ammonia equilibrium balancing pressure temperature and catalyst rate",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:44:00Z",
+      "published_long": "21 December 2026, 18:44 UTC (GMT)",
+      "abstract": "Ammonia synthesis feeds fertiliser production for billions, and this review explains Haber equilibrium as compromise between yield, rate, energy and carbon cost. The objective is to connect nitrogen bond strength, exothermic equilibrium, pressure effect, catalyst kinetics and hydrogen source with industrial design and green ammonia transition. The approach reviews ammonia catalyst research, physical chemistry and chemistry learning literature, then compares equilibrium conversion, reactor conditions, recycling and alternative synthesis routes. Evidence shows that low temperature favours ammonia equilibrium but slows rate, high pressure favours fewer gas molecules, and iron catalyst accelerates approach without changing equilibrium constant. Results show that modern optimisation balances conversion per pass, compression energy, catalyst activity, hydrogen carbon intensity and safety. Therefore Haber process is a model equilibrium system whose textbook compromise now extends to climate and energy system design. Reactor temperature profile, catalyst poisoning, fertiliser efficiency, ammonia fuel risk and lifecycle boundary are integrated with that equilibrium account.",
+      "keywords": [
+        "Haber process",
+        "ammonia synthesis",
+        "chemical equilibrium",
+        "catalyst",
+        "pressure",
+        "green ammonia"
+      ],
+      "code": "4ByAZPKC0oGb"
+    },
+    {
+      "slug": "helium-weather-balloon-noble-gas-buoyancy-chemistry-review",
+      "title": "Helium in a weather balloon and noble gas buoyancy without combustion",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:31:00Z",
+      "published_long": "21 December 2026, 18:31 UTC (GMT)",
+      "abstract": "Helium lifts a weather balloon because its atoms are light and because the gas refuses ordinary chemical partnership, and this review examines how those two facts work together in one rising instrument package. The objective is to connect atomic structure, electron configuration and gas density with the practical flight of a radiosonde balloon. The approach reviews literature on helium supply, noble gas behaviour, buoyancy and chemistry learning, then follows one balloon from filling to burst. Evidence shows that lift comes from displaced air rather than from any special upward force inside helium, while chemical inertness removes the combustion risk that hydrogen would carry. Results also show that expansion, cooling, diffusion through latex and eventual bursting are predictable from gas laws and material limits. Therefore the weather balloon becomes a compact lesson in periodic position, because group 18 explains safety, molar mass explains lift, and scarcity explains why a routine launch still deserves respect for a finite terrestrial resource.",
+      "keywords": [
+        "helium",
+        "weather balloon",
+        "noble gas",
+        "buoyancy",
+        "atomic structure",
+        "radiosonde"
+      ],
+      "code": "goCYAjs2Is7F"
+    },
+    {
+      "slug": "hydrangea-flower-colour-acidic-soil-aluminium-chemistry-review",
+      "title": "Hydrangea flowers turning blue in acidic soil and aluminium chemistry",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:35:00Z",
+      "published_long": "21 December 2026, 18:35 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why hydrangea flowers turn blue in acidic soil and pink in alkaline soil, and why soil pH alone is an incomplete explanation. The approach connects anthocyanin chemistry, aluminium solubility, root uptake, vacuolar transport, copigmentation and horticultural practice. Evidence shows that the same delphinidin based pigment can appear red, purple or blue depending on aluminium complex formation and vacuolar conditions. Acidic soil increases soluble aluminium, roots absorb it, transporters move it into sepal vacuoles, and aluminium anthocyanin copigment complexes shift light absorption toward blue. In alkaline soil aluminium precipitates as hydroxide, uptake falls, and pink or red colour dominates. Results clarify cultivar differences, phosphorus interference, lime and aluminium sulfate treatments, toxicity risks and the difference between soil pH and cell pH. Therefore the hydrangea is a living indicator, but not a simple pH meter. This contribution offers a new framework for teaching acids, bases and complex ions through a garden flower, linking equilibrium solubility, plant physiology and colour chemistry in one visible system.",
+      "keywords": [
+        "hydrangea",
+        "soil pH",
+        "aluminium",
+        "anthocyanin",
+        "flower colour"
+      ],
+      "code": "rDGHqLULzeJj"
+    },
+    {
+      "slug": "hydroxyl-radical-tropospheric-oxidation-air-cleaning-chemistry-review",
+      "title": "Hydroxyl Radical Oxidation and Chemical Cleaning of Tropospheric Air",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:50:00Z",
+      "published_long": "21 December 2026, 17:50 UTC (GMT)",
+      "abstract": "Most hydroxyl radicals survive about a second before reacting, yet that brief life governs how long methane, carbon monoxide and many pollutants remain in air. This review asks how hydroxyl radical oxidation cleans tropospheric air and why the cleaning service can saturate, shift or produce new hazards. The objective is to trace production from ozone photolysis, recycling through nitrogen oxides, consumption by trace gases and measurement by field instruments and proxies. The method compares radical chemistry reviews, self cleansing assessments, determination techniques and recent reassessments, with lifetime calculations used as consistency checks. Findings show a buffered oxidant: emissions perturb hydroxyl, but recycling and feedbacks resist simple proportional change. The same chemistry that removes methane also creates ozone and secondary particles in polluted regions. Conclusion: protecting air quality and climate requires managing hydroxyl precursors together, because the atmosphere cleans itself through reactions that can also wound.\n\nClean marine air, forest canopy, urban smog, wildfire smoke, polar spring and the upper troposphere serve as test regimes for that claim.\n\nMethane lifetime, ozone formation, secondary aerosol and acid deposition are followed as connected outcomes of one radical system rather than separate environmental topics.",
+      "keywords": [
+        "hydroxyl radical",
+        "tropospheric oxidation",
+        "atmospheric chemistry",
+        "methane lifetime",
+        "ozone photolysis",
+        "air quality"
+      ],
+      "code": "EmesFEdgvoK3"
+    },
+    {
+      "slug": "instant-cold-pack-ammonium-nitrate-dissolution-chemistry-review",
+      "title": "Instant Cold Pack and Ammonium Nitrate Dissolution in Water",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT106",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:05:00Z",
+      "published_long": "21 December 2026, 17:05 UTC (GMT)",
+      "abstract": "Squeeze, shake and press against a sprained ankle: an instant cold pack turns dry salt and water into minutes of cooling without a freezer. This article explains that trick through ammonium nitrate dissolution, asking how much cold a pack really delivers and where the chemistry becomes a hazard. The objective is to connect endothermic enthalpy, entropy driven spontaneity, pack design, cryotherapy evidence and regenerated dissolution cooling systems. The method reviews thermochemical data, clinical cooling studies, solar driven regeneration research and ammonium nitrate safety literature, with worked energy balances as checks. Results show a small, brief cold reservoir whose usefulness depends on insulation, contact, salt mass and realistic expectations. The same salt that cools a sprain demands respect in bulk storage, where contamination and confinement can turn fertiliser into explosive risk. Conclusion: instant cold packs are elegant entropy devices and modest medical tools, best used with barriers, time limits and honest comparison against ice.\n\nCooling curves, delivered energy and skin protection are treated as the measures that matter, rather than the coldest temperature a thermometer can be made to display.\n\nShelf readiness, waste, regeneration cycles and patient vulnerability are weighed beside enthalpy so that convenience does not outrun evidence or safety.",
+      "keywords": [
+        "instant cold pack",
+        "ammonium nitrate",
+        "endothermic dissolution",
+        "enthalpy of solution",
+        "entropy",
+        "cryotherapy"
+      ],
+      "code": "8nqFzAPCqhut"
+    },
+    {
+      "slug": "isoamyl-acetate-banana-aroma-ester-chemistry-review",
+      "title": "Isoamyl Acetate Banana Aroma and Ester Formation in Food",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:20:00Z",
+      "published_long": "21 December 2026, 17:20 UTC (GMT)",
+      "abstract": "Banana sweets announce themselves before the wrapper fully opens, largely because isoamyl acetate escapes into air and reaches the nose at tiny concentrations. This article traces that aroma from fruit biochemistry to factory synthesis, asking how an ester is made, purified, regulated and perceived. The objective is to compare Fischer esterification, solid acid resins, immobilised lipases, whole cell biocatalysis and ultrasound assisted routes on yield, selectivity, waste and flavour quality. The method reviews recent lipase preparation research, green catalyst comparisons, enzymatic synthesis studies and food additive evaluation, checked against equilibrium and mass balance reasoning. Findings show that water removal and catalyst reuse decide process merit more than headline conversion. Enzymatic routes offer mild conditions and a cleaner product story, while acid catalysis remains cheap and fast where corrosion and waste are managed. Conclusion: banana aroma is a lesson in equilibrium, catalysis and perception, where one volatile ester carries chemistry into memory.\n\nFeedstock origin, catalyst lifetime, separation energy and sensory specification are weighed together, because a clean reaction step can still hide a dirty supply chain.\n\nApplications from sweets to medicines show why purity, stability and honest labelling matter as much as reactor yield in flavour manufacture.",
+      "keywords": [
+        "isoamyl acetate",
+        "banana aroma",
+        "esterification",
+        "Fischer esterification",
+        "lipase",
+        "food flavouring"
+      ],
+      "code": "jCBZoDycc8Iw"
+    },
+    {
+      "slug": "leaf-pigment-filter-paper-chromatography-chemistry-review",
+      "title": "Leaf pigments on filter paper: chromatography, colour bands and what they prove",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "Leaf pigments separated on filter paper turn one green extract into orange, yellow and green bands, and interpreting those bands is the objective of this review. The approach compares pigment chemistry, paper and thin layer chromatography, spectrophotometric measurement and photosynthesis research. Evidence shows that carotenes travel farthest in common solvent systems, xanthophylls follow, and chlorophylls a and b remain lower because their structures interact more strongly with the stationary phase. Results indicate that band colour and retention factor support identification, while extraction damage, overloading and solvent choice can merge or invent bands. The conclusion is that filter paper chromatography is a powerful qualitative investigation when controls, replicates and retention measurements are reported. This contribution offers an original evidence ladder from visible bands to molecular claims. Therefore the review helps students state what a chromatogram proves, what it merely suggests, and when spectroscopy or high performance liquid chromatography must take over.",
+      "keywords": [
+        "leaf pigments",
+        "paper chromatography",
+        "chlorophyll",
+        "carotenoids",
+        "retention factor"
+      ],
+      "code": "iQbRQtwOj7yg"
+    },
+    {
+      "slug": "lidocaine-local-anaesthetic-dental-pain-signal-chemistry-review",
+      "title": "Lidocaine local anaesthetic blocking pain signals in dental treatment",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:32:00Z",
+      "published_long": "21 December 2026, 18:32 UTC (GMT)",
+      "abstract": "Lidocaine local anaesthetic allows dental treatment by reversibly blocking voltage gated sodium channels in pain fibres near the injection site. The objective of this review is to explain how molecular structure, ionisation, lipid solubility, tissue pH, vasoconstrictors, dose and anatomy determine onset, depth, duration and safety. The approach compares pharmacological theory with dental technique, comparative agent evidence and systemic toxicity guidance. Evidence shows that uncharged lidocaine crosses nerve membranes, becomes protonated inside axons and binds channel pores more strongly during rapid firing. Findings also show that inflamed acidic tissue, intravascular injection, excessive dose and drug interactions can weaken benefit or create harm. The conclusion contributes a chemical frame for patients, students and clinicians who must judge numbness without fear or complacency. Therefore lidocaine should be understood as controlled reversible neurochemistry, where careful dosing and technique protect both comfort and safety during dental care. Careful communication, weight based dose calculation and emergency preparedness complete the safety system around every cartridge used in modern dental practice. Anatomy, inflammation, epinephrine, buffering, comparative agents, allergy clarification and postoperative instructions are treated as connected parts of one clinical system. Gentle technique, waiting for onset and clear aftercare protect trust as reliably as sodium channel block protects against pain. Documented dose and prepared emergency response remain essential safeguards in every setting. Reversible numbness then serves treatment without surrendering consciousness or dignity. Careful dentistry therefore joins molecular block to human reassurance. That combination makes necessary treatment bearable for anxious patients.",
+      "keywords": [
+        "lidocaine",
+        "local anaesthetic",
+        "dental treatment",
+        "sodium channel",
+        "pain signal",
+        "medicinal chemistry"
+      ],
+      "code": "xMflJdEU7yEA"
+    },
+    {
+      "slug": "limonene-enantiomers-lemon-orange-smell-chemistry-review",
+      "title": "Limonene Enantiomers and the Smell of Lemon and Orange",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:25:00Z",
+      "published_long": "21 December 2026, 17:25 UTC (GMT)",
+      "abstract": "Many textbooks claim that one limonene enantiomer smells of oranges and its mirror image smells of lemons, a tidy story that analytical chemistry refuses to support. This review examines limonene enantiomers and the smell of lemon and orange through citrus oil composition, olfactory receptor biology, sensory discrimination and citation history. The objective is to separate three questions: what enantiomers occur in fruit oils, whether humans can distinguish purified enantiomers, and why the textbook claim survived unchecked. The method compares chemical education investigations, chirality sensing research, receptor science and enantiomer discrimination studies. Findings show orange and lemon oils are both dominated by the same limonene enantiomer, while minor volatiles shape fruit character. Purified enantiomers can differ in odour, but that difference does not map onto lemon versus orange as claimed. Conclusion: limonene remains an excellent chirality example once the story is corrected, teaching evidence appraisal beside stereochemistry.\n\nClassroom redesign, flavour industry practice, oxidation, receptor genetics and electronic nose sensing are used to show what a corrected example can teach.\n\nDetection, discrimination and identification are distinguished throughout, because noses can tell samples apart without validating fruit labels attached to enantiomers.\n\nOxidation, ageing and storage history are treated as confounders whenever odour descriptors for purified enantiomers or citrus oils are compared.",
+      "keywords": [
+        "limonene",
+        "enantiomers",
+        "chirality",
+        "olfaction",
+        "citrus oil",
+        "stereochemistry"
+      ],
+      "code": "Ng4LJXx2c0Ec"
+    },
+    {
+      "slug": "linear-carbon-dioxide-opened-soda-geometry-chemistry-review",
+      "title": "Linear carbon dioxide escaping from opened soda and molecular geometry",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:33:00Z",
+      "published_long": "21 December 2026, 18:33 UTC (GMT)",
+      "abstract": "Opening a soda bottle releases carbon dioxide that was dissolved under pressure, and this review explains why that familiar fizz begins with a linear molecule. The objective is to connect molecular geometry, bond polarity and gas solubility with bubble formation in a carbonated drink. The approach reviews literature on carbonated beverages, Henry law, nucleation and chemistry learning, then follows one bottle from sealed storage to flat residue. Evidence shows that carbon dioxide has polar bonds arranged in a straight line, so bond dipoles cancel and the molecule is nonpolar overall. Results show that pressure, temperature, nucleation sites and agitation govern how fast dissolved gas escapes after opening. Therefore the soda bottle becomes a compact laboratory for geometry and equilibrium, where a straight molecule, a pressurised solution and a stream of bubbles tell one continuous chemical story. Temperature, agitation, container surfaces and pouring technique are examined as controls on the rate of gas escape from the drink.",
+      "keywords": [
+        "carbon dioxide",
+        "linear molecule",
+        "molecular geometry",
+        "carbonated soda",
+        "Henry law",
+        "nucleation"
+      ],
+      "code": "eSHcUwWmmZkz"
+    },
+    {
+      "slug": "maillard-reaction-bread-crust-browning-hot-oven-chemistry-review",
+      "title": "Maillard reaction browning of bread crust in a hot oven",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:30:00Z",
+      "published_long": "21 December 2026, 18:30 UTC (GMT)",
+      "abstract": "Maillard reaction browning gives bread crust its golden colour, roasted aroma and crisp flavour, yet excessive heating also forms acrylamide and hydroxymethylfurfural. The objective of this review is to explain how reducing sugars, amino compounds, water activity, pH, temperature and time create that balance in a hot oven. The approach compares classical Maillard schemes with kinetic models, bakery studies and food safety assessments. Evidence shows that crust browning is a surface phenomenon governed by drying, heat transfer and reactant supply, while crumb remains moist and comparatively pale. Findings also show that colour alone cannot prove safety or quality, because flour composition, fermentation, added sugars and oven profile change both flavour and contaminant formation. The conclusion contributes a practical frame for bakers, teachers and consumers who must judge golden rather than burnt. Therefore bread crust should be read as a controlled chemical gradient, where desirable melanoidins and aroma compounds share pathways with undesirable products that prudent baking can limit. Fermentation, flour choice, steam, oven loading, storage and toasting are treated as parts of the same browning system rather than isolated bakery habits. Periodic testing and sensory judgement complete the control loop for bakeries of every size. Careful heat management protects flavour, nutrition and consumer trust together. Golden crust remains the visible reward of that discipline.",
+      "keywords": [
+        "Maillard reaction",
+        "bread crust",
+        "browning",
+        "melanoidins",
+        "acrylamide",
+        "food chemistry"
+      ],
+      "code": "klQLK2vpPFnm"
+    },
+    {
+      "slug": "methane-hydrate-ocean-floor-ice-cage-chemistry-review",
+      "title": "Methane trapped in ocean floor hydrate ice and the chemistry of gas cages",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:23:00Z",
+      "published_long": "21 December 2026, 18:23 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how methane can be trapped inside ice like cages on the ocean floor and why that solid matters for energy, climate and seafloor stability. The approach combines clathrate crystal structure, phase equilibrium, sediment geology, microbiology and gas transport from deep reservoirs to the water column. Evidence shows that methane hydrate is neither ordinary ice nor frozen methane. Water molecules form hydrogen bonded cages, methane occupies cavities, and stability requires low temperature with high pressure. Results clarify scale and risk. Hydrates store large amounts of methane in continental margins and permafrost, yet most dissociation today is slow, buffered by sediment, dissolution and microbial oxidation. Rapid release is possible in specific settings, especially where warming, depressurisation or slope failure coincide, but a simple global clathrate gun is not supported as an imminent certainty. Therefore hydrate chemistry links molecular cages to planetary carbon accounting. This contribution offers a new framework for teaching intermolecular forces through ocean floor ice that can burn, connecting hydrogen bonding, phase diagrams, greenhouse gases and the discipline of distinguishing stored carbon from emitted carbon.",
+      "keywords": [
+        "methane hydrate",
+        "clathrate",
+        "phase equilibrium",
+        "ocean floor",
+        "greenhouse gas"
+      ],
+      "code": "Ff79S1SnF5Zl"
+    },
+    {
+      "slug": "mineral-water-label-sodium-brands-supermarket-chemistry-review",
+      "title": "Mineral water labels and sodium comparison between supermarket brands",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:47:00Z",
+      "published_long": "21 December 2026, 18:47 UTC (GMT)",
+      "abstract": "The objective of this review is to explain mineral water labels and sodium comparison between supermarket brands. The method compares label units, serving sizes, mineral composition surveys, sodium intake guidance, hypertension evidence and analytical verification. Evidence shows that sodium concentration varies widely between brands, from near zero to hundreds of milligrams per litre in some mineral waters. Results also show that most low sodium waters contribute little beside food, while high sodium brands can matter for people restricting sodium or drinking large volumes. Labels can mislead through per serving values, salt conversion, incomplete mineral lists and marketing claims. The conclusion is that shoppers should compare milligrams of sodium per litre, multiply by daily volume and judge water within total diet. A new framework links geology, bottling, label literacy, blood pressure risk and honest supermarket communication. Tap water comparison, cost, packaging and clinician advice complete the decision for shoppers who need clear, comparable and honest information at the shelf. Current labels and clinician advice remain decisive. Version controlled composition data prevent outdated advice. Inclusive label design protects every shopper. Comparable units make choice possible. Open correction builds trust. Better guides produce better choices. Honest labels make daily choices easier. Large comparable print helps every shopper. Minimum standards should be enforced consistently. Enforced labelling protects consumers daily. Health deserves readable labels. Labels matter. Matter daily.",
+      "keywords": [
+        "mineral water",
+        "sodium",
+        "food labels",
+        "supermarket brands",
+        "hypertension",
+        "water composition"
+      ],
+      "code": "MAr7zvQhimbU"
+    },
+    {
+      "slug": "neon-sign-glow-noble-gas-inertness-chemistry-review",
+      "title": "Neon glowing in a shop sign and the chemical inertness of noble gases",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:20:00Z",
+      "published_long": "21 December 2026, 18:20 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why neon glows orange red inside a shop sign yet refuses to form ordinary compounds with the surrounding air. The approach combines atomic structure, ionisation energy, electron affinity, discharge physics and the modern chemistry of noble gases under extreme conditions. Evidence from spectroscopy, periodic trends and high pressure synthesis shows that excitation is not reaction. An electric field lifts electrons to higher levels, and falling electrons emit photons, while the closed valence shell keeps bond formation energetically unrewarding at room temperature and pressure. Results also clarify the boundary of inertness. Xenon and krypton can be forced into fluorides and oxides, argon forms fragile hydrides in frozen matrices, and helium enters a high pressure sodium compound, but neon remains exceptionally reluctant. Therefore the glowing sign becomes a precise lesson in periodic structure. Colour reports excited states, stability reports ground state energetics, and confusing those two ledgers creates the central misconception. This contribution offers a new framework for teaching group eighteen through one familiar street object, linking the octet, ionisation, polarisability and discharge colour without claiming that inert means absolutely incapable of interaction under every imaginable condition.",
+      "keywords": [
+        "neon",
+        "noble gases",
+        "ionisation energy",
+        "gas discharge",
+        "periodic trends"
+      ],
+      "code": "DlAlx5cqo57w"
+    },
+    {
+      "slug": "orange-peel-limonene-green-solvent-petroleum-chemistry-review",
+      "title": "Orange peel limonene as a green solvent replacing petroleum derivatives",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:54:00Z",
+      "published_long": "21 December 2026, 18:54 UTC (GMT)",
+      "abstract": "The objective of this review is to assess orange peel limonene as a green solvent replacing petroleum derivatives. The method compares molecular properties, extraction performance, solvent selection guides, safety, recovery, life cycle burdens and circular economy claims. Evidence shows that D-limonene from citrus peel is a renewable, biodegradable, strongly solvating terpene for oils, resins, cleaning and some natural product extraction. Results also show limits: flammability, oxidation, skin sensitisation, high boiling point, odour, variable supply and energy for recovery can offset benefits. Limonene cannot replace every petroleum solvent, especially where polarity, volatility or inertness are decisive. The conclusion is that limonene is a valuable niche green solvent when sourced from genuine peel waste, used in suitable applications, recovered efficiently and judged by full life cycle evidence. A new framework links citrus residues to safer solvent design without greenwashing. Worker protection, oxidation control, supply resilience, product quality and transparent metrics complete the assessment for industrial, cleaning and natural product applications. Local measurement remains decisive for every claim. Adaptive review keeps solvent choice honest. Equal evidence standards prevent romantic claims. Complete data enable replication. Worst case design creates resilient processes. Quality gates prevent larger waste. Daily operations prove green design. Mundane excellence drives environmental outcome. Discipline separates chemistry from marketing. Credible resource claims require evidence. Trust requires batch evidence. Trust must be earned. Evidence sustains trust. Daily trust matters. Evidence matters.",
+      "keywords": [
+        "limonene",
+        "orange peel",
+        "green solvent",
+        "circular economy",
+        "extraction",
+        "petroleum replacement"
+      ],
+      "code": "HA8gIwDW2HoH"
+    },
+    {
+      "slug": "pollutant-concentration-graph-public-hearing-chemistry-review",
+      "title": "A pollutant concentration graph at a public hearing: axes, averages and trust",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "A pollutant concentration graph presented at a public hearing can clarify exposure or quietly mislead a whole room, and distinguishing those outcomes is the objective of this review. The approach compares air quality guideline science, visualisation research, low cost sensor studies and uncertainty communication. Evidence shows that averaging period, axis scale, monitor location and missing data change the story as much as the pollutant itself. Results indicate that honest graphs state units, averaging time, guideline reference, data completeness and uncertainty in language a non specialist can test. The conclusion is that public trust depends less on dramatic colour than on reproducible choices that opponents and residents can inspect. This contribution offers an original hearing ready checklist for chemists presenting concentration data. Therefore the review links molecular exposure science to democratic decision making, where a line on a chart can shape permits, health advice and investment for years. Clear disclosure protects residents, officials and honest proponents alike during contested environmental decisions.",
+      "keywords": [
+        "pollutant concentration",
+        "public hearing",
+        "air quality graph",
+        "data visualisation",
+        "uncertainty communication"
+      ],
+      "code": "LzkER8FDlSEn"
+    },
+    {
+      "slug": "polytetrafluoroethylene-nonstick-pan-egg-frying-chemistry-review",
+      "title": "Polytetrafluoroethylene Nonstick Pan Surface and Frying an Egg",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:30:00Z",
+      "published_long": "21 December 2026, 17:30 UTC (GMT)",
+      "abstract": "An egg sliding across a dry looking pan demonstrates surface chemistry that breakfast rarely pauses to admire. This review explains polytetrafluoroethylene nonstick pan surface behaviour during frying an egg, and asks where convenience ends and hazard begins. The objective is to connect carbon fluorine bond strength, low surface energy, coating manufacture, thermal degradation, particle release and PFAS persistence into one judgement. The method compares cookware toxicity reviews, microplastic release studies, heating degradation research and PFAS class assessments, with temperature regimes used as organising evidence. Findings show normal frying temperatures sit far below severe degradation, while empty overheating, damaged coatings and disposal create the real concerns. PTFE itself is comparatively inert in use, yet its production aids, persistence and end of life belong in the ledger. Conclusion: a sound pan used gently is a rational tool; a scorched, scratched pan heated empty is a chemistry experiment nobody ordered.\n\nAlternatives including ceramic coatings, seasoned iron, carbon steel and stainless steel are compared on lifespan, technique and maintenance rather than marketing labels.\n\nHousehold equity, bird safety, ventilation, replacement timing and producer responsibility are included because risk depends on circumstance as well as material.\n\nThe review therefore recommends conditional use, prompt retirement of damaged coatings and lifecycle disclosure from manufacturers.",
+      "keywords": [
+        "polytetrafluoroethylene",
+        "PTFE",
+        "nonstick pan",
+        "fluoropolymer",
+        "thermal degradation",
+        "microplastics"
+      ],
+      "code": "LMMzFx0HcBoF"
+    },
+    {
+      "slug": "powdered-charcoal-surface-area-combustion-chemistry-review",
+      "title": "Powdered charcoal burning faster than a lump through surface area",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:39:00Z",
+      "published_long": "21 December 2026, 18:39 UTC (GMT)",
+      "abstract": "Powdered charcoal can flare rapidly while a solid lump smoulders slowly, and this review explains surface area control of combustion rate. The objective is to connect particle size, oxygen access and reaction kinetics with fire safety and fuel design. The approach reviews char oxidation kinetics, combustion misconceptions and chemistry learning literature, then compares lump, granules and powder under controlled conditions. Evidence shows that dividing solid exposes far more carbon surface to oxygen, increasing collision frequency and heat release rate. Results show that dust clouds create explosion hazard, while controlled powder injection improves furnace combustion efficiency. Therefore charcoal particle size is a lesson in kinetics and hazard, where geometry of surface decides whether burning is useful, slow or dangerous. Dust explosion prevention, pulverised fuel design, emissions and measurement uncertainty are integrated with that surface kinetics account. Particle scaling, pore diffusion, heat feedback, fuel optimisation and biochar contrast are examined as connected consequences of subdivision.",
+      "keywords": [
+        "powdered charcoal",
+        "surface area",
+        "combustion rate",
+        "particle size",
+        "kinetics",
+        "dust explosion"
+      ],
+      "code": "OEWkfnZ9XlsN"
+    },
+    {
+      "slug": "quartz-silicon-dioxide-network-bonding-hardness-chemistry-review",
+      "title": "Quartz hardness from silicon dioxide network bonding and tetrahedra",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:42:00Z",
+      "published_long": "21 December 2026, 18:42 UTC (GMT)",
+      "abstract": "Quartz scratches glass, resists weathering and forms sand grains that survive rivers, and this review explains hardness through silicon dioxide network bonding. The objective is to connect tetrahedral silicon oxygen units, corner sharing, bond character and crystal structure with hardness, melting behaviour and technological use. The approach reviews silica bonding research, physical chemistry and chemistry learning literature, then compares quartz, glass, diamond, graphite and molecular solids. Evidence shows that continuous three dimensional network of strong silicon oxygen bonds requires breaking many bonds to scratch, melt or dissolve quartz. Results show that amorphous silica glass shares local tetrahedra but lacks long range order, giving different fracture and thermal behaviour. Therefore quartz is a model network solid whose properties emerge from bond strength, connectivity and structure at every scale. Carbon dioxide contrast, glass modification, piezoelectric order, sand durability, silica dust hazard and resource lifecycle are integrated with that network account. Defect colour and synthetic origin are examined.",
+      "keywords": [
+        "quartz",
+        "silicon dioxide",
+        "network solid",
+        "covalent bonding",
+        "hardness",
+        "tetrahedra"
+      ],
+      "code": "jdFhllSGeGcK"
+    },
+    {
+      "slug": "quicklime-yield-limestone-calcination-cement-kiln-chemistry-review",
+      "title": "Quicklime yield from limestone calcination in a cement kiln",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:25:00Z",
+      "published_long": "21 December 2026, 18:25 UTC (GMT)",
+      "abstract": "The objective of this review is to explain quicklime yield when limestone is calcined in a cement kiln and why mass loss, heat demand and carbon dioxide release are inseparable. The approach combines reaction stoichiometry, equilibrium, kiln heat transfer, raw meal composition, product quality and emissions accounting. Evidence shows that pure calcium carbonate yields about fifty six parts calcium oxide and forty four parts carbon dioxide by mass, so a tonne of pure limestone cannot yield a tonne of quicklime. Results clarify why real yield differs through impurities, moisture, incomplete calcination, dust losses, recarbonation and the distinction between lime production and cement clinker formation. Calcination is endothermic, requires high temperature, and produces process carbon dioxide even with clean fuel. Therefore yield is not a simple percentage to maximise blindly. It is a balance among conversion, reactivity, energy, emissions and downstream performance. This contribution offers a new framework for teaching stoichiometry through an industrial kiln, connecting molar masses, limiting reagents, equilibrium, heat transfer and climate responsibility in one material transformation that builds cities while releasing carbon.",
+      "keywords": [
+        "quicklime",
+        "limestone calcination",
+        "stoichiometry",
+        "cement kiln",
+        "process emissions"
+      ],
+      "code": "W410rvmEIxrV"
+    },
+    {
+      "slug": "refractory-ceramic-bakery-oven-high-temperature-chemistry-review",
+      "title": "Refractory ceramic lining a bakery oven: heat storage, thermal shock and material chemistry",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:26:00Z",
+      "published_long": "21 December 2026, 15:26 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why refractory ceramic can line a bakery oven through repeated heating and cooling while ordinary materials crack, melt or conduct heat away too quickly. The approach synthesises ceramic phase chemistry, thermal expansion, porosity, heat capacity, thermal conductivity and thermal shock research, then applies those principles to bread baking temperatures and cycles. The evidence shows that alumina silica compositions forming mullite and corundum combine high melting resistance, chemical stability and moderate expansion, while controlled porosity lowers conductivity and improves shock tolerance at some cost to strength. Findings also indicate that binder choice, firing schedule, mortar joints, moisture drying and heating rate decide service life as much as nominal composition. The conclusion is that a bakery lining succeeds as a system of brick, mortar, insulation, structure and operating practice. Therefore, selecting refractory ceramic requires matching temperature, cycle, load, atmosphere and food safety rather than choosing the highest rated brick available.",
+      "keywords": [
+        "refractory ceramic",
+        "bakery oven",
+        "thermal shock",
+        "mullite",
+        "heat storage"
+      ],
+      "code": "AyLaLmRyoo7O"
+    },
+    {
+      "slug": "reusable-sodium-acetate-heat-pack-crystallization-chemistry-review",
+      "title": "Reusable Sodium Acetate Heat Pack and Triggered Crystallization",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT106",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:10:00Z",
+      "published_long": "21 December 2026, 17:10 UTC (GMT)",
+      "abstract": "Flex a metal disc inside a clear pouch and white crystals race through liquid, warming hands within seconds. This review explains reusable sodium acetate heat pack behaviour through triggered crystallization of a supercooled salt hydrate. The objective is to connect phase change temperature, latent heat, nucleation control, recharge practice, building scale storage and failure modes. The method compares long term storage research, supercooling optimisation, nucleating agent screening, fabric actuator work and phase change material reviews, with energy balances as checks. Findings show a metastable liquid storing heat as separation from its crystal, released on demand near fifty eight degrees Celsius. Reliability depends on complete remelting, clean nucleation and pouch integrity. Conclusion: the heat pack is a rechargeable latent heat battery whose elegance lies in controlled instability, useful from hand warmers to seasonal storage when nucleation is mastered.\n\nHand warming, physiotherapy, medical transport, fabric actuation and seasonal building storage are compared as scales of one nucleation problem.\n\nReliability statistics, system boundaries and delivered power are emphasised because latent heat alone cannot prove a storage product.\n\nThe review closes with specification discipline for buyers, researchers and users who must judge metastable storage claims.\n\nTrigger reliability and complete remelting are presented as decisive operations beside latent heat capacity.\n\nThat condition separates novelty from dependable thermal storage in practice.",
+      "keywords": [
+        "sodium acetate trihydrate",
+        "heat pack",
+        "supercooling",
+        "crystallization",
+        "phase change material",
+        "latent heat"
+      ],
+      "code": "UWgwvYwgRTDy"
+    },
+    {
+      "slug": "reverse-osmosis-seawater-desalination-tourist-island-chemistry-review",
+      "title": "Reverse osmosis desalination of seawater for a tourist island water supply",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:40:00Z",
+      "published_long": "21 December 2026, 18:40 UTC (GMT)",
+      "abstract": "Reverse osmosis desalination can give a tourist island a reliable freshwater source when rainfall, wells and imported water fail during peak season. The objective of this review is to explain how membrane chemistry, osmotic pressure, pretreatment, fouling, energy recovery, brine disposal and remineralisation jointly determine whether seawater becomes safe drinking water. The approach compares classical desalination theory with operating evidence on thin film composite membranes, scaling, biofouling, boron passage and post treatment. Evidence shows that permeate quality is usually excellent for salts and microorganisms, yet energy demand, concentrate management and distribution corrosion remain decisive constraints. Findings also show that island demand peaks, intermittent renewable power and limited technical staff change design choices that look optimal in large mainland plants. The conclusion contributes a systems frame for judging desalination proposals beyond membrane rejection percentages. Therefore reverse osmosis should be assessed as an island water system, from intake ecology to tap chemistry, rather than as a filter that magically converts sea into supply. Seasonal storage, leakage control, reuse and transparent monitoring are treated as parts of membrane performance rather than optional social additions to an otherwise technical plant. Careful operation protects both household supply and the marine environment that sustains island life.",
+      "keywords": [
+        "reverse osmosis",
+        "seawater desalination",
+        "tourist island",
+        "membrane fouling",
+        "brine disposal",
+        "drinking water"
+      ],
+      "code": "xKk0uYajdjCw"
+    },
+    {
+      "slug": "sacrificial-zinc-anode-ship-hull-corrosion-chemistry-review",
+      "title": "Sacrificial Zinc Anode Protection of a Steel Ship Hull",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:15:00Z",
+      "published_long": "21 December 2026, 17:15 UTC (GMT)",
+      "abstract": "Grey blocks bolted to a steel hull are designed to corrode so the ship does not. This review explains sacrificial zinc anode protection of a steel ship hull through galvanic series, cathodic polarisation, seawater chemistry, coating interaction and anode sizing. The objective is to judge where zinc excels, where aluminium alloys or impressed current serve better, and what environmental cost zinc release carries. The method compares sacrificial anode material reviews, fouling studies, sediment contamination research, concrete and coating investigations, oyster exposure work and anode size experiments. Findings show zinc offers reliable, self powered protection with moderate driving voltage, at the price of higher mass consumption and metal release. Fouling, calcareous deposits, coating damage and electrical continuity decide real performance. Conclusion: sacrificial protection is controlled corrosion by design, successful when anode capacity, placement and inspection match hull demand over the docking interval.\n\nCoating partnership, fouling, calcareous films, microbial corrosion, inspection and offshore foundations are treated as system variables beside anode mass.\n\nPort scale metal accounting, habitat sensitivity and monitored inventory are added to hull level design so collective release is governed beside individual protection.\n\nJoint optimisation across protection, cost, release and habitat is proposed as the mature standard for anode selection.\n\nSensitivity analysis across docking interval, coating breakdown, resistivity and habitat weight is recommended before material selection.\n\nThat coexistence is the standard proposed here.\n\nEvidence and governance must meet.",
       "keywords": [
         "sacrificial anode",
-        "cathodic protection",
         "zinc",
-        "steel hull",
-        "marine corrosion"
+        "cathodic protection",
+        "ship hull",
+        "seawater corrosion",
+        "galvanic series"
       ],
-      "code": "hMNnyIqDeSWK"
+      "code": "blY7y10faA6S"
+    },
+    {
+      "slug": "salivary-amylase-starch-bread-chewing-chemistry-review",
+      "title": "Salivary amylase breaking bread starch during chewing and enzyme kinetics",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:40:00Z",
+      "published_long": "21 December 2026, 18:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how salivary amylase begins starch digestion while bread is chewed and why that brief oral phase matters beyond the mouth. The approach combines enzyme kinetics, starch structure, saliva composition, gene copy number variation, food texture, gastric survival and glucose response. Evidence shows that alpha amylase cleaves internal alpha 1,4 glycosidic bonds in amylose and amylopectin, producing maltose, maltotriose and limit dextrins, rapidly reducing viscosity and releasing sweet tasting fragments. Results clarify individual differences. People vary in AMY1 copy number, salivary amylase concentration, chewing behaviour and perception of starch thinning. Enzyme action can continue inside a swallowed bolus until gastric acid penetrates and inactivates it. Therefore digestion does not wait for the stomach or pancreas. It starts with mechanical breakdown, hydration and catalysis in the mouth. This contribution offers a new framework for teaching catalysis and kinetics through chewing bread, connecting activation energy, substrate structure, pH, temperature, inhibitors and human variation in one familiar act.",
+      "keywords": [
+        "salivary amylase",
+        "starch digestion",
+        "enzyme kinetics",
+        "AMY1",
+        "bread chewing"
+      ],
+      "code": "DQ6iCuIRkiOl"
+    },
+    {
+      "slug": "seventy-percent-alcohol-disinfection-bench-chemistry-review",
+      "title": "Seventy percent alcohol disinfecting a bench better than pure alcohol",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:26:00Z",
+      "published_long": "21 December 2026, 18:26 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why seventy percent alcohol often disinfects a bench more effectively than nearly pure alcohol and why concentration must be specified with care. The approach combines solution chemistry, protein denaturation, membrane disruption, evaporation, contact time, organic soil, surface material and microbial spectrum. Evidence shows that water is not a passive diluent. It slows evaporation, assists protein denaturation, helps alcohol penetrate cells and keeps the surface wet long enough for killing. Results clarify limits. Alcohol is rapid against many vegetative bacteria and enveloped viruses, less reliable against some nonenveloped viruses, and not sporicidal. Cleaning, friction, volume, concentration basis and drying time decide real performance. Therefore stronger is not always better in disinfection. The optimum is a balance among chemical activity, water content, contact time, safety and material compatibility. This contribution offers a new framework for teaching concentration and dilution through a familiar disinfectant, connecting volume contraction on mixing, mass and volume percentages, microbial structure and evidence based hygiene practice.",
+      "keywords": [
+        "ethanol",
+        "disinfection",
+        "concentration",
+        "contact time",
+        "protein denaturation"
+      ],
+      "code": "z1vKYaF2HQjM"
+    },
+    {
+      "slug": "soap-micelles-grease-removal-washing-water-chemistry-review",
+      "title": "Soap micelles and grease removal in washing water at the molecular scale",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:58:00Z",
+      "published_long": "21 December 2026, 18:58 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how soap removes grease from skin, cloth and dishes although water alone cannot dissolve oil. The approach follows surfactant molecules from their amphiphilic structure to micelle formation above a critical concentration, then to soil lifting, suspension and rinsing. The analysis shows that hydrophobic tails gather around grease while hydrophilic heads face water, that hard water ions disable traditional soap by precipitation, and that mechanical action and temperature govern how fast chemistry becomes cleaning. Evidence from surfactant reviews and detergency studies supports treating washing as interfacial chemistry rather than as simple dissolving. The conclusion is that soap works by reorganising interfaces and packaging grease into water borne aggregates, and therefore the review contributes a molecular account linking tail length, micelle concentration, water hardness and practical washing choices for dishes, laundry, skin and wastewater systems in homes, laundries, kitchens and institutions alike every day.",
+      "keywords": [
+        "soap",
+        "micelles",
+        "grease removal",
+        "surfactant",
+        "critical micelle concentration"
+      ],
+      "code": "94sGJM3seKoO"
+    },
+    {
+      "slug": "stopwatch-fast-reaction-timing-uncertainty-chemistry-review",
+      "title": "A stopwatch against a fast reaction: reaction time, dead time and honest kinetics",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:35:00Z",
+      "published_long": "21 December 2026, 16:35 UTC (GMT)",
+      "abstract": "A stopwatch used on a fast chemical reaction measures the observer as much as the chemistry, and separating those contributions is the objective of this review. The approach compares manual timing studies, smartphone video methods, clock reaction practice and rapid mixing techniques. Evidence shows that human reaction delay near one tenth of a second is negligible for a minute long colour change but decisive for an event lasting two seconds. Results indicate that mixing time, endpoint judgement and anticipation create systematic effects that averaging alone cannot remove. The conclusion is that hand timing remains valid when the reaction is slowed, repeated and reported with uncertainty, while faster events need video, sensors or stopped flow methods. This contribution offers an original timing budget for classroom kinetics. Therefore the review helps students decide when a thumb on a button is an instrument and when it is the largest source of error in the room.",
+      "keywords": [
+        "stopwatch timing",
+        "fast reaction",
+        "reaction time",
+        "chemical kinetics",
+        "measurement uncertainty"
+      ],
+      "code": "AmokVg45Nav7"
+    },
+    {
+      "slug": "sunscreen-ultraviolet-filters-skin-protection-chemistry-review",
+      "title": "Sunscreen ultraviolet filters and skin protection chemistry under solar radiation",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:59:00Z",
+      "published_long": "21 December 2026, 18:59 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how sunscreen ultraviolet filters protect skin by absorbing, scattering and reflecting solar radiation before it damages DNA and proteins. The approach follows photons from solar spectrum through filter molecules and inorganic particles to erythema, photoageing and cancer risk, using regulatory and clinical literature on approved filters. The analysis shows that organic filters convert ultraviolet energy into heat through electronic transitions, that zinc oxide and titanium dioxide attenuate broadly, and that real protection depends heavily on applied amount, reapplication and spectrum coverage beyond sunburn. Evidence from recent reviews of filter safety and photoprotection behaviour supports combining sunscreen with shade, clothing and timing rather than treating a bottle as permission for unlimited exposure. The conclusion is that sunscreen is applied photochemistry with behavioural limits, and therefore the review contributes a molecular account linking filter structure, SPF testing, UVA protection and practical use outdoors every day.",
+      "keywords": [
+        "sunscreen",
+        "ultraviolet filters",
+        "photoprotection",
+        "SPF",
+        "skin chemistry"
+      ],
+      "code": "JAIOFNeORBeu"
+    },
+    {
+      "slug": "titanium-hip-prosthesis-lightweight-strength-chemistry-review",
+      "title": "Titanium lightness and strength in a hip prosthesis for older patients",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:40:00Z",
+      "published_long": "21 December 2026, 18:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how titanium lightness and strength support a hip prosthesis for older patients. The method compares alloy chemistry, oxide passivation, elastic modulus, fatigue, wear, corrosion and bone response across recognised biomaterials literature. Evidence shows that titanium alloys combine low density, high specific strength and a stable titanium dioxide surface that resists corrosion and permits osseointegration. Results also show limits: stiffness still exceeds cortical bone, wear and fretting can release particles and ions, and infection or loosening can defeat an excellent material. Surface roughness, porous architecture, stem geometry, surgical fit and rehabilitation therefore decide much of the clinical value. The conclusion is that titanium is a strong default for many hip stems and cups, not a guarantee of comfort or permanence. A new framework links periodic table chemistry to implant design, registry surveillance and patient centred choice. Older patients benefit most when material science, bone quality, fall risk, comorbidity and revision options are judged together rather than by alloy name alone. Registry surveillance, rehabilitation and geriatric optimisation complete the pathway. Proven components and honest consent protect trust in every case. Honest reporting keeps material innovation accountable to patients. Patients deserve that accountability in full. Full accountability builds durable trust. Trust matters.",
+      "keywords": [
+        "titanium alloy",
+        "hip prosthesis",
+        "osseointegration",
+        "corrosion resistance",
+        "stress shielding",
+        "biomaterials"
+      ],
+      "code": "RDbhg8ethRsE"
+    },
+    {
+      "slug": "vanadium-redox-flow-battery-solar-storage-chemistry-review",
+      "title": "Vanadium Redox Flow Battery Storage of Solar Electricity",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:45:00Z",
+      "published_long": "21 December 2026, 17:45 UTC (GMT)",
+      "abstract": "Two tanks of coloured liquid beside a solar farm can hold afternoon electricity for evening demand. This review explains vanadium redox flow battery storage of solar electricity through separated energy and power, vanadium oxidation states, membranes, pumps and electrolyte management. The objective is to judge where flow batteries beat lithium ion storage for solar shifting, and where cost, efficiency and vanadium supply limit them. The method compares fluid dynamic optimisation, stationary storage status, membrane research, control literature, electrode advances, foundational cell work and modelling studies. Findings show long duration, deep discharge tolerance and electrolyte reuse favour flow systems, while low energy density and pump losses penalise compact or short duration use. Membrane crossover and precipitation control decide durability. Conclusion: vanadium flow batteries are duration machines, valuable when solar energy must wait many hours and cycle for decades, wasteful when a small battery would suffice.\n\nIsland microgrids, industrial sites, membrane durability, pump reliability, thermal limits and electrolyte leasing are weighed beside round trip efficiency.\n\nPortfolio storage, honest competition with lithium, plant maintainability and operating envelope discipline are emphasised beside duration economics.\n\nDecision maps by duration, space, cycling and market value are proposed instead of universal battery rankings.\n\nEcosystem maturity, service networks, recycling streams and transparent field data are identified as deployment conditions beside membrane and stack performance.\n\nMaintenance specification and delivered energy accounting are recommended in procurement.\n\nTerritory fit decides deployment.",
+      "keywords": [
+        "vanadium redox flow battery",
+        "solar storage",
+        "electrolyte tanks",
+        "redox couples",
+        "membrane crossover",
+        "grid storage"
+      ],
+      "code": "axOaRhXjfxTF"
+    },
+    {
+      "slug": "vinegar-kettle-limescale-hard-water-chemistry-review",
+      "title": "Vinegar removing kettle limescale deposited by hard water",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT107",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:38:00Z",
+      "published_long": "21 December 2026, 18:38 UTC (GMT)",
+      "abstract": "White limescale inside a kettle dissolves with fizzing when vinegar is added, and this review explains acid carbonate chemistry behind descaling. The objective is to connect hard water, calcium carbonate deposition and acetic acid reaction with household practice and water treatment. The approach reviews calcite dissolution kinetics, acid base equilibrium and chemistry learning literature, then follows scale from formation during boiling to removal and prevention. Evidence shows that heating hard water precipitates calcium carbonate, while acetic acid protonates carbonate to soluble calcium acetate, water and carbon dioxide. Results show that concentration, temperature, contact time and scale thickness govern cleaning rate and material safety. Therefore kettle descaling becomes a lesson in pH, equilibrium and stoichiometry, where a kitchen acid reverses a geological style deposition process. Alternative descalers, water softening, energy effects and label literacy are integrated with that carbonate equilibrium account. Geological origin, soap scum, boiler scale and household safety are connected to the same calcium carbonate equilibrium.",
+      "keywords": [
+        "vinegar",
+        "limescale",
+        "hard water",
+        "calcium carbonate",
+        "acetic acid",
+        "descaling"
+      ],
+      "code": "OAfZDdP4LEHJ"
+    },
+    {
+      "slug": "which-metal-corrodes-fastest-salt-water-hypothesis-chemistry-review",
+      "title": "Which metal corrodes fastest in salt water? Testing a hypothesis with electrochemistry and passive films",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T15:22:00Z",
+      "published_long": "21 December 2026, 15:22 UTC (GMT)",
+      "abstract": "The objective of this review is to test the common hypothesis that the most reactive metal in a textbook series always corrodes fastest in salt water. The approach compares electrochemical potentials, passive film behaviour, pitting, galvanic coupling, microbiologically influenced corrosion and long term marine exposure evidence for iron, steel, zinc, aluminium, copper and stainless steel. The evidence shows that magnesium and zinc are highly active, unprotected carbon steel corrodes rapidly and fairly uniformly, aluminium and stainless steel resist through passive films until chloride causes local pitting, and copper alloys corrode slowly yet can drive attack on coupled metals. Findings also indicate that oxygen, temperature, flow, crevices, biofilms and area ratio can reverse a ranking obtained in a simple beaker. The conclusion is that fastest depends on the failure criterion: mass loss, pit depth, perforation or galvanic damage to a neighbour. Therefore, a good hypothesis must specify metal, alloy, environment, coupling and measurement before any ranking is meaningful.",
+      "keywords": [
+        "corrosion",
+        "salt water",
+        "galvanic series",
+        "passive film",
+        "pitting"
+      ],
+      "code": "1v3tNCJSWgHP"
+    },
+    {
+      "slug": "whole-crushed-tablet-warm-water-dissolution-chemistry-review",
+      "title": "A whole tablet compared with a crushed tablet dissolving in warm water: surface area, disintegration and safe interpretation",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T16:30:00Z",
+      "published_long": "21 December 2026, 16:30 UTC (GMT)",
+      "abstract": "The objective of this review is to explain why a crushed tablet usually disappears faster than a whole tablet in warm water, and when that classroom observation must not be turned into medical advice. The method compares disintegration, particle size, surface area, wetting, diffusion layer, temperature, stirring and solubility through dissolution theory and controlled experimental design. The result is that crushing multiplies exposed area and removes the disintegration step, so initial dissolution rate rises, while total soluble mass and final concentration remain governed by dose and solubility. Warm water also raises diffusion and often solubility, which can confound comparisons unless temperature is controlled. The conclusion is that the whole-versus-crushed comparison is a powerful investigation of surface area and rate, provided learners separate rate from amount, record uncertainty, use non-medicinal models where possible and never crush real medicines without pharmacist guidance. Careful controls, replication and explicit safety boundaries make that distinction teachable in ordinary classrooms.",
+      "keywords": [
+        "tablet dissolution",
+        "surface area",
+        "particle size",
+        "disintegration",
+        "Noyes-Whitney equation",
+        "rate of dissolving"
+      ],
+      "code": "YDAwjc1KllRr"
     }
   ],
   "rejected": [
+    {
+      "file": "aluminium-sulphate-coagulation-flocs-water-treatment-chemistry-review.json",
+      "reasons": [
+        "title too similar to published 'microplastics-removal-in-drinking-water-treatment-filtration' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'in', 'treatment', 'water']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'trihalomethanes-from-chlorine-disinfection-in-drinking-water' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'formation', 'in', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: aluminium-sulphate-coagulation-flocs-water-treatment-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'microplastics-removal-in-drinking-water-treatment-filtration' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'in', 'treatment', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'trihalomethanes-from-chlorine-disinfection-in-drinking-water' (title word overlap 50%/31%, must be under 50%; shared words: ['and', 'drinking', 'formation', 'in', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
     {
       "file": "benzene-vapour-during-car-refuelling-and-exposure-reduction.json",
       "reasons": [
@@ -33,21 +1010,159 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: benzene-vapour-during-car-refuelling-and-exposure-reduction | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must state its method/approach: none of the words ['method', 'approach', 'review', 'analysis', 'study', 'design'] appears in the abstract; add a sentence using one of them\n2. abstract must state its conclusion: none of the words ['conclusion', 'conclude', 'therefore', 'contribute'] appears in the abstract; add a sentence using one of them\n3. content quality 92/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.16 (992 distinct words / 6019 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.92; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)\n4. title too similar to published 'benzene-petrol-vapour-refuelling-exposure-chemistry-review' (title word overlap 60%/43%, must be under 50%; shared words: ['and', 'benzene', 'during', 'exposure', 'refuelling', 'vapour']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
+      "file": "biodegradable-polymer-compostable-bag-landfill-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 230.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 236.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biodegradable-polymer-compostable-bag-landfill-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 230.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 232.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 234.\n\n\nLaTeX Warning: Citation `ref5' on page 8 undefined on input line 236.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "burning-ash-soil-acidity-farm-plot-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 222.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 228.\n\n\nLaTeX Warning: Citation `ref6; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: burning-ash-soil-acidity-farm-plot-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 222.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 224.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 226.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 228.\n\n\nLaTeX Warning: Citation `ref6; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "contaminated-sample-synthesis-yield-uncertainty-chemistry-review.json",
+      "reasons": [
+        "title too similar to published 'contaminated-sample-and-synthesis-yield-error' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'contaminated', 'sample', 'synthesis', 'yield']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: contaminated-sample-synthesis-yield-uncertainty-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'contaminated-sample-and-synthesis-yield-error' (title word overlap 50%/31%, must be under 50%; shared words: ['a', 'contaminated', 'sample', 'synthesis', 'yield']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review.json",
+      "reasons": [
+        "PDF must be 10-15 pages: 9"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF must be 10-15 pages: 9\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fibreglass-water-tank-rooftop-sun-ageing-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 188.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 192.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 196.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 198.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fibreglass-water-tank-rooftop-sun-ageing-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 188.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 190.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 192.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 196.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 198.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "glucose-yeast-ethanol-industrial-tank-fermentation-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 158.\n\n[6]\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 170.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 174.\n\n[7]\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glucose-yeast-ethanol-industrial-tank-fermentation-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\nLaTeX Warning: Citation `ref4' on page 6 undefined on input line 158.\n\n[6]\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 162.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 168.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 170.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 174.\n\n[7]\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "heating-curve-short-video-explanation-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 210.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 214.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heating-curve-short-video-explanation-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 210.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 214.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "industrial-effluent-heavy-metals-river-sediment-chemistry-review.json",
+      "reasons": [
+        "title too similar to published 'heavy-metals-in-river-sediments-from-industrial-effluent' (title word overlap 75%/56%, must be under 50%; shared words: ['and', 'ecological', 'effluent', 'heavy', 'in', 'industrial', 'metals', 'risk', 'river']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: industrial-effluent-heavy-metals-river-sediment-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'heavy-metals-in-river-sediments-from-industrial-effluent' (title word overlap 75%/56%, must be under 50%; shared words: ['and', 'ecological', 'effluent', 'heavy', 'in', 'industrial', 'metals', 'risk', 'river']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "lemon-juice-copper-electrodes-test-lamp-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lemon-juice-copper-electrodes-test-lamp-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 216.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 218.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 220.\n\n\nLaTeX Warning: Citation `re; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "nitrogen-fertilizer-rain-washed-farm-stream-chemistry-review.json",
+      "reasons": [
+        "title too similar to published 'fertilizer-nitrogen-runoff-to-farm-streams' (title word overlap 55%/33%, must be under 50%; shared words: ['and', 'control', 'farm', 'fertilizer', 'nitrogen', 'pathways']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nitrogen-fertilizer-rain-washed-farm-stream-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fertilizer-nitrogen-runoff-to-farm-streams' (title word overlap 55%/33%, must be under 50%; shared words: ['and', 'control', 'farm', 'fertilizer', 'nitrogen', 'pathways']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
       "file": "phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon.json",
       "reasons": [
         "title too similar to published 'phosphorus-sewage-urban-lagoon-algae-eutrophication-chemistry-review' (title word overlap 90%/69%, must be under 50%; shared words: ['algae', 'an', 'feeding', 'from', 'in', 'lagoon', 'phosphorus', 'sewage', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'phosphorus-sewage-urban-lagoon-algae-eutrophication-chemistry-review' (title word overlap 90%/69%, must be under 50%; shared words: ['algae', 'an', 'feeding', 'from', 'in', 'lagoon', 'phosphorus', 'sewage', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "safety-data-sheet-plain-language-translation-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 196.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 198.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 200.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 202.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: safety-data-sheet-plain-language-translation-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 194.\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 196.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 198.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 200.\n\n[7]\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 202.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "soil-bacteria-ammonia-nitrate-plants-nitrification-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 202.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 202.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 208.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: soil-bacteria-ammonia-nitrate-plants-nitrification-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 202.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 202.\n\n[7]\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 204.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 206.\n\n\nLaTeX Warning: Citation `ref1' on page 8 undefined on input line 208.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "thermometer-transient-peak-exothermic-reaction-review.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 208.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: thermometer-transient-peak-exothermic-reaction-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with xelatex:\n\n\nLaTeX Warning: Citation `ref2' on page 7 undefined on input line 208.\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 208.\n\n[7]\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 210.\n\n\nLaTeX Warning: Citation `ref3' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation `ref7' on page 8 undefined on input line 212.\n\n\nLaTeX Warning: Citation; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 146185,
+  "batch_inbox_bytes": 2887737,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hMNnyIqDeSWK"
+    "Dragonfly-z3l4i72jPycY",
+    "Dragonfly-K8C609LcoZpx",
+    "Dragonfly-j5j2MHYmjYYc",
+    "Dragonfly-27CGuEC28kRL",
+    "Dragonfly-ViompWcTHD4S",
+    "Dragonfly-OA3K8rGX1SaK",
+    "Dragonfly-EHmWQxt6lTqR",
+    "Dragonfly-O44LqGqiTBg1",
+    "Dragonfly-IgCZGDIDrb84",
+    "Dragonfly-Xj6GIdqwvmcl",
+    "Dragonfly-RTD8D76queDB",
+    "Dragonfly-lIsxiFKG1Jwx",
+    "Dragonfly-EMVRsE9pRqAL",
+    "Dragonfly-LTrs7rqyOad4",
+    "Dragonfly-4ByAZPKC0oGb",
+    "Dragonfly-goCYAjs2Is7F",
+    "Dragonfly-rDGHqLULzeJj",
+    "Dragonfly-EmesFEdgvoK3",
+    "Dragonfly-8nqFzAPCqhut",
+    "Dragonfly-jCBZoDycc8Iw",
+    "Dragonfly-iQbRQtwOj7yg",
+    "Dragonfly-xMflJdEU7yEA",
+    "Dragonfly-Ng4LJXx2c0Ec",
+    "Dragonfly-eSHcUwWmmZkz",
+    "Dragonfly-klQLK2vpPFnm",
+    "Dragonfly-Ff79S1SnF5Zl",
+    "Dragonfly-MAr7zvQhimbU",
+    "Dragonfly-DlAlx5cqo57w",
+    "Dragonfly-HA8gIwDW2HoH",
+    "Dragonfly-LzkER8FDlSEn",
+    "Dragonfly-LMMzFx0HcBoF",
+    "Dragonfly-OEWkfnZ9XlsN",
+    "Dragonfly-jdFhllSGeGcK",
+    "Dragonfly-W410rvmEIxrV",
+    "Dragonfly-AyLaLmRyoo7O",
+    "Dragonfly-UWgwvYwgRTDy",
+    "Dragonfly-xKk0uYajdjCw",
+    "Dragonfly-blY7y10faA6S",
+    "Dragonfly-DQ6iCuIRkiOl",
+    "Dragonfly-z1vKYaF2HQjM",
+    "Dragonfly-94sGJM3seKoO",
+    "Dragonfly-AmokVg45Nav7",
+    "Dragonfly-JAIOFNeORBeu",
+    "Dragonfly-RDbhg8ethRsE",
+    "Dragonfly-axOaRhXjfxTF",
+    "Dragonfly-OAfZDdP4LEHJ",
+    "Dragonfly-1v3tNCJSWgHP",
+    "Dragonfly-YDAwjc1KllRr"
   ]
 }

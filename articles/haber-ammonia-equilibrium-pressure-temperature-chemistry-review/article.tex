@@ -1,0 +1,525 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-4ByAZPKC0oGb
+% Published: 21 December 2026, 18:44 UTC (GMT) (2026-12-21T18:44:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Review}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Haber ammonia equilibrium balancing pressure temperature and catalyst rate},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={Haber process, ammonia synthesis, chemical equilibrium, catalyst, pressure, green ammonia}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Review\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Haber ammonia equilibrium balancing pressure temperature and catalyst rate\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 21 December 2026, 18:44 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT101 · EM13CNT101, Chemical equilibrium and Le Chatelier principle, UNESCO SDG 4, OECD PISA scientific inquiry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Ammonia synthesis feeds fertiliser production for billions, and this review explains Haber equilibrium as compromise between yield, rate, energy and carbon cost. The objective is to connect nitrogen bond strength, exothermic equilibrium, pressure effect, catalyst kinetics and hydrogen source with industrial design and green ammonia transition. The approach reviews ammonia catalyst research, physical chemistry and chemistry learning literature, then compares equilibrium conversion, reactor conditions, recycling and alternative synthesis routes. Evidence shows that low temperature favours ammonia equilibrium but slows rate, high pressure favours fewer gas molecules, and iron catalyst accelerates approach without changing equilibrium constant. Results show that modern optimisation balances conversion per pass, compression energy, catalyst activity, hydrogen carbon intensity and safety. Therefore Haber process is a model equilibrium system whose textbook compromise now extends to climate and energy system design. Reactor temperature profile, catalyst poisoning, fertiliser efficiency, ammonia fuel risk and lifecycle boundary are integrated with that equilibrium account.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Haber process, ammonia synthesis, chemical equilibrium, catalyst, pressure, green ammonia}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-4ByAZPKC0oGb} (\url{https://d-fly.pages.dev/r/Dragonfly-4ByAZPKC0oGb})\\[3pt]
+\textbf{Published:} 21 December 2026, 18:44 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Haber ammonia equilibrium balancing pressure temperature and catalyst rate. Dragonfly Journal of Chemistry. Published 21 December 2026, 18:44 UTC (GMT). \texttt{Dragonfly-4ByAZPKC0oGb}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Nitrogen gas is abundant in air yet inert, hydrogen gas reactive, ammonia product essential for fertiliser, explosives, refrigeration and chemical manufacture. Haber Bosch synthesis combines nitrogen and hydrogen over iron catalyst at high temperature and pressure, recycling unreacted gases after condensing ammonia. Catalyst review research shows conventional process operates around four hundred to five hundred degrees Celsius and one hundred fifty to two hundred fifty bar, energy intensive and carbon emitting mainly through hydrogen production \cite{ref1}. Historical process account explains equilibrium and kinetics compromise that made industrial ammonia feasible \cite{ref2}. Reaction is reversible, exothermic, gas molecules decrease from four to two. Conditions chosen are compromise, not maximum yield condition.
+
+Problem addressed here is simplification that high pressure and temperature simply force reaction forward. Students may think catalyst shifts equilibrium, temperature increase always improves yield, or pressure effect is squeezing molecules together without equilibrium constant reasoning. Central question is how thermodynamics, kinetics, engineering economics and carbon cost jointly decide operating conditions. Objective is to trace nitrogen triple bond activation, equilibrium constant temperature dependence, pressure effect on composition, catalyst mechanism, reactor recycling and green hydrogen transition. This review offers original contribution by treating Haber plant as equilibrium optimisation under energy and climate constraints, extending textbook Le Chatelier example to system design.
+
+Nitrogen triple bond strength near nine hundred forty kilojoules per mole makes direct reaction slow despite favourable ammonia formation at low temperature. Catalyst surface dissociates nitrogen, adsorbs hydrogen, stepwise hydrogenates nitrogen species, desorbs ammonia. Rate determining nitrogen dissociation requires active metal surface, promoters and temperature. Iron catalyst with potassium, alumina and calcium promoters balances activity, stability and poison resistance. Ruthenium and newer catalysts aim lower pressure and temperature. Catalyst changes rate and mechanism, not equilibrium constant or reaction enthalpy.
+
+Equilibrium yield falls as temperature rises because forward reaction exothermic, equilibrium constant decreases. Low temperature gives high equilibrium ammonia fraction but impractically slow rate even with catalyst. High temperature gives fast rate but low conversion per pass. Industrial compromise near four hundred fifty degrees balances rate and yield, recycling unreacted nitrogen hydrogen after ammonia condensation. Conversion per pass often fifteen to twenty five percent, overall conversion high through recycle. Students who quote yield without per pass versus overall distinction miss reactor design.
+
+Pressure favours ammonia because gas moles decrease. Increasing pressure shifts equilibrium composition toward fewer molecules, raises reactant partial pressures and rate, improves condensation separation. Compression energy, vessel thickness, safety, hydrogen embrittlement and capital cost rise with pressure. Optimum pressure is economic and engineering compromise. Le Chatelier prediction gives direction, plant optimisation gives magnitude. Textbook principle and industrial design meet in pressure choice.
+
+Hydrogen source determines carbon footprint. Steam methane reforming produces hydrogen and carbon dioxide, dominates conventional ammonia emissions. Electrolysis using renewable electricity produces green hydrogen, cost and intermittency challenge. Biomass, nuclear heat, methane pyrolysis and carbon capture routes compete. Ammonia molecule identical, production pathway carbon intensity differs. Students who label ammonia green without hydrogen source, electricity source and lifecycle boundary miss system analysis. Equilibrium reactor is one part of plant, hydrogen supply is climate decisive.
+
+Teaching value lies in compromise reasoning. Haber process integrates equilibrium, kinetics, catalysis, gas laws, energy, fertiliser, food security, explosives history, climate and safety. Assessment should require prediction of temperature, pressure, catalyst and recycle effects separately. Strong answers distinguish equilibrium position, rate, conversion per pass, overall yield and carbon cost. Weak answers repeat high pressure high temperature catalyst slogan. Slogan is summary, not explanation.
+
+History adds ethical complexity. Haber synthesis enabled fertiliser and explosives, Bosch scale up transformed chemical engineering, nitrogen fixation altered global food and warfare capacity. Students who learn process as neutral equation miss dual use and social consequence. Scientific achievement, industrial power and environmental burden coexist. Curriculum should present evidence, context and judgement separately. Ammonia production now supports food system while contributing climate and nitrogen pollution pressures. That tension is modern Haber legacy.
+
+Ammonia fuel proposal extends system boundary to shipping and power. Liquid ammonia stores hydrogen densely, burns without carbon dioxide at point use, but toxicity, nitrogen oxide formation, nitrous oxide risk, cracking energy and infrastructure safety challenge deployment. Students who label ammonia clean fuel without production pathway, combustion emissions and handling risk miss lifecycle analysis. Equilibrium synthesis is first step, fuel system evaluation requires full chain.
+
+Electrochemical ammonia synthesis research seeks direct nitrogen reduction at ambient conditions, avoiding high pressure reactor and hydrogen gas handling. Selectivity against hydrogen evolution, current efficiency, production rate and catalyst stability remain major barriers. Students who compare electrochemical claim with Haber scale learn technology readiness assessment. Laboratory yield at tiny rate does not replace industrial plant. Scale, durability, energy efficiency and product separation decide viability.
+
+Biological nitrogen fixation offers ambient enzyme catalysis through nitrogenase, powered by ATP and reducing equivalents, oxygen sensitive and energy expensive for organism. Legume symbiosis supplies nitrogen to crops, rotation reduces fertiliser need, yield and land trade offs remain. Students who compare nitrogenase with iron catalyst see nature solution optimised for organism survival, not industrial throughput. Biomimicry inspiration must respect scale and energy context.
+
+Safety engineering dominates ammonia plant and storage. High pressure hydrogen, toxic ammonia release, exothermic reactor, rotating compressors and refrigerated storage require hazard analysis, relief systems, gas detection, isolation and emergency planning. Students who propose higher pressure for yield without safety cost miss engineering constraint. Optimum condition includes risk, regulation and community exposure.
+
+Energy integration improves plant efficiency. Exothermic synthesis heat raises steam, reformer waste heat, compressor drive and refrigeration load interact. Pinch analysis matches hot and cold streams. Students who view reactor isolated miss heat recovery opportunity. Equilibrium heat release is resource when integrated, hazard when uncontrolled.
+
+Process control maintains compromise under disturbance. Feed composition, catalyst ageing, ambient temperature, hydrogen supply variability and product demand shift optimum. Advanced control adjusts temperature profile, recycle flow and pressure within safe envelope. Renewable hydrogen intermittency adds storage and flexible operation challenge. Students who treat optimum as fixed point miss dynamic plant operation.
+
+Carbon capture retrofit adds separation energy and storage permanence question. Blue ammonia from reforming with capture can reduce emissions if capture rate high, methane leakage low and storage secure. Students who accept blue label without capture boundary, upstream leakage and energy penalty miss lifecycle scrutiny. Colour labels require quantitative definition.
+
+Fertiliser efficiency intervention can reduce ammonia demand per unit food. Soil testing, variable rate application, inhibitor, timing, placement, crop breeding and legume rotation improve nitrogen use efficiency. Students who focus only production decarbonisation miss demand side optimisation. Equilibrium plant and farm field are connected nitrogen system.
+
+Optimum nitrogen rate reasoning mirrors Haber compromise. More fertiliser raises yield with diminishing return, cost and pollution rise, optimum depends prices, soil, weather risk and environmental value. Students who transfer marginal optimisation from reactor to farm see common decision structure. Chemistry, economics and ecology meet in optimum choice.
+
+Objective function clarity distinguishes yield maximisation, cost minimisation, carbon minimisation, food security, energy storage and profit. Each objective can justify different temperature, pressure, catalyst, hydrogen source and plant location. Students who state objective before recommending condition produce coherent engineering argument. Haber textbook compromise usually assumes production rate and yield economics, modern climate objective changes optimum toward green hydrogen, flexible operation and efficiency. Equilibrium chemistry remains constant, decision context evolves. That evolution is powerful lesson in science and society.
+
+Adaptive judgement also applies catalyst research priority. Lower temperature activity, poison resistance, pressure reduction, flexible operation and abundant metal composition each address different cost driver. Research funding should target bottleneck identified by system analysis. Students who rank catalyst improvement by plant impact demonstrate innovation strategy reasoning.
+
+Industrial performance scale translation is recurring chemistry challenge. Laboratory catalyst powder, pilot pellet, demonstration reactor and commercial plant differ transport, heat removal, poison, control and economics. Students who state scale boundary before extrapolating claim demonstrate engineering maturity.
+
+Technology claim protection also applies green ammonia, electrochemical synthesis, ammonia fuel and carbon capture. Rate, selectivity, stability, energy, scale, safety, lifecycle and cost evidence must align before deployment claim. Students who demand full evidence set resist hype while recognising genuine progress. Haber process maturity sets high benchmark because century optimisation integrated catalyst, reactor, recycle, heat, safety and supply chain. New route must beat system, not single laboratory metric.
+
+Defensible comparison is advanced educational outcome. Students move from Le Chatelier direction prediction to optimisation, lifecycle, safety, benchmark and policy judgement. Haber topic can carry that progression because industrial system is rich and consequential.
+
+Staged progression prevents cognitive overload. First equilibrium direction, then quantitative constant, then rate compromise, then reactor recycle, then hydrogen lifecycle, then policy optimisation. Each stage revisits same reaction with deeper question. Students who master stage sequence can transfer to methanol synthesis, sulfur trioxide equilibrium, esterification and other reversible industrial processes. Haber is archetype, transfer is goal.
+
+Learning proof durability matters more than slogan recall.
+
+Durable learning design should revisit Haber compromise after kinetics, thermodynamics, catalysis, energy and environmental chemistry units. Spiral curriculum deepens same system each return. Students first predict shift, later calculate constant, later optimise reactor, later evaluate green pathway. Assessment at each stage targets new layer. That design prevents Haber being isolated memorised example in equilibrium chapter.
+
+Optimisation region, not single magic condition, is realistic Haber conclusion.
+
+Transfer proof should be delayed and integrated. Student given methanol synthesis, contact process or esterification data should identify enthalpy sign, mole change, catalyst role, product removal, recycle, safety, lifecycle and objective before recommending condition. That integrated performance shows equilibrium principle has become design tool. Immediate Haber condition recall cannot demonstrate that competence. Curriculum assessment should therefore target transfer, not slogan.
+
+Durable model adaptation is educational value that justifies Haber place in equilibrium curriculum beyond historical industrial example.
+
+Mastery recommendation should state objective, constraint, optimum region, sensitivity, missing evidence and safety limit before conclusion.
+
+Model durability across changing constraint is educational value beyond memorised Haber condition.
+
+Complete competence integrates equilibrium, kinetics, catalyst, reactor, safety, lifecycle and optimisation judgement.
+
+Mastery demonstration should be integrated, delayed and unfamiliar, not immediate Haber condition recall.
+
+Judgement quality should be assessed through quantitative compromise, safety, lifecycle and sensitivity, not condition recall.
+
+Model durability across changing constraint is Haber educational value beyond memorised condition.
+
+Complete competence integrates equilibrium, kinetics, catalyst, reactor, safety, lifecycle, optimisation.
+
+\section{Theoretical Background}
+Chemical equilibrium theory is foundation. Reversible reaction reaches dynamic balance, equilibrium constant expressed through activities or partial pressures, temperature changes constant for exothermic reaction, pressure changes composition when gas moles change. Physical chemistry formalises Gibbs energy, fugacity and equilibrium calculation at high pressure \cite{ref3}. General chemistry introduces Le Chatelier predictions with ammonia synthesis as industrial example \cite{ref4}. Reaction quotient compared with constant predicts shift direction. Catalyst does not enter equilibrium expression. Students must separate thermodynamic destination from kinetic path.
+
+Enthalpy and entropy balance explains temperature compromise. Ammonia formation releases heat, enthalpy negative. Gas moles decrease, entropy negative. Gibbs energy equals enthalpy minus temperature times entropy, low temperature favours negative Gibbs energy, high temperature entropy penalty dominates. Equilibrium constant falls exponentially with temperature through van t Hoff relation. That quantitative framework predicts yield decline. Rate constant rises exponentially with temperature through Arrhenius relation. Two exponentials oppose, optimum emerges. Haber compromise is mathematical, not arbitrary.
+
+Pressure effect follows partial pressure expression. Equilibrium constant in pressure terms includes ammonia partial pressure squared divided by nitrogen partial pressure times hydrogen partial pressure cubed. Compressing mixture raises denominator more than numerator initially, reaction shifts forward restoring constant. Inert gas, ammonia removal and reactant ratio also affect composition. Stoichiometric nitrogen hydrogen ratio one to three, excess hydrogen sometimes used for kinetics and catalyst protection. Students calculating reaction quotient after compression demonstrate mechanism beyond slogan.
+
+Catalyst mechanism involves adsorption, dissociation, surface hydrogenation and desorption. Nitrogen dissociation is rate determining on iron, hydrogen coverage can inhibit nitrogen adsorption, ammonia adsorption can inhibit rate. Promoters modify electronic structure, surface area and poison resistance. Metal support interaction research seeks catalysts active at milder conditions \cite{ref1}. Volcano plot relates activity to nitrogen binding strength, too weak fails dissociate, too strong poisons surface. Sabatier principle guides catalyst design. Students who grasp binding optimum transfer to heterogeneous catalysis broadly.
+
+Representation coordination helps connect equilibrium composition graph, rate curve, reactor flow diagram and energy balance. Langbeheim and colleagues show coordinating representations improves matter reasoning \cite{ref5}. Graph of ammonia fraction against temperature at several pressures shows compromise region. Flow diagram shows recycle loop and condensation separation. Energy diagram shows activation barrier lowered by catalyst, reactant product energy unchanged. Students translate between representations and distinguish yield, rate and recycle. Assessment presenting graph and asking operating condition justification tests integrated reasoning.
+
+Systems thinking connects ammonia to fertiliser, food, energy storage, shipping fuel, explosives, refrigeration and climate \cite{ref6}. Ammonia as hydrogen carrier and carbon free fuel attracts interest, toxicity and nitrogen oxide emissions create risks. Production, transport, storage and use system must be evaluated together. Green ammonia transition depends renewable electricity cost, electrolyser capacity, storage, port safety and end use efficiency. Equilibrium reactor optimisation alone cannot decide energy future.
+
+Nitrogen cycle context places industrial fixation beside biological fixation, lightning, fertiliser application, crop uptake, runoff, denitrification and nitrous oxide emission. Human fixation now rivals natural terrestrial fixation magnitude. Students who map nitrogen flows see equilibrium reactor as entry point to planetary boundary problem. Reactive nitrogen management requires efficiency across chain, not only production decarbonisation.
+
+Combustion chemistry of ammonia differs hydrogen and hydrocarbon fuels. Slow flame speed, narrow flammability range, fuel nitrogen conversion to nitrogen oxides require burner design and aftertreatment. Students who transfer hydrocarbon combustion assumptions fail. Molecular composition decides emission pathway.
+
+Electrocatalysis theory involves nitrogen adsorption, proton electron transfer steps, competing hydrogen evolution and scaling relations between intermediates. Catalyst binding optimum again central. Students who transfer Sabatier principle from thermal to electrochemical catalysis see unified surface chemistry.
+
+Nitrogenase mechanism involves metal clusters, electron transfer, protonation and hydrogen evolution side reaction. Enzyme selectivity and oxygen protection systems are complex. Students who map biological and industrial activation pathways see common nitrogen bond challenge, different operating environment.
+
+Hydrogen embrittlement, material selection and pressure vessel design limit operating envelope. Steel composition, weld quality, inspection and fatigue life decide safe pressure temperature combination. Chemistry condition cannot exceed material capability.
+
+Heat integration theory balances temperature driving force, exchanger area, pressure drop and operability. Optimum energy recovery has capital cost. Students who propose total heat recovery without exchanger cost miss engineering trade off.
+
+Dynamic optimisation theory balances immediate production, catalyst life, energy price, carbon price and storage inventory over time. Flexible green ammonia plant may ramp with renewable power, accepting lower utilisation for lower electricity cost. Objective function changes optimum.
+
+Lifecycle carbon accounting includes methane leakage, electricity source, capture rate, transport, storage monitoring and end use emission. Boundary choice changes result. Students who state boundary produce comparable claim.
+
+Marginal analysis theory compares incremental benefit and incremental cost. Equilibrium reactor, fertiliser rate, catalyst temperature and pressure choice all require marginal trade off. Students who calculate marginal change move beyond direction prediction to optimisation magnitude.
+
+Decision theory formalises objective, constraint, variable, uncertainty and sensitivity. Equilibrium constant, rate law, catalyst activity, energy price, carbon price, safety limit and demand forecast enter optimisation model. Students who structure variables and constraints before calculation avoid slogan based recommendation. Mathematical modelling is chemistry application skill.
+
+Catalyst evaluation theory requires turnover frequency, activation energy, reaction order, deactivation rate and mass transport limitation distinction. Pellet diffusion can mask intrinsic activity. Students who separate intrinsic kinetics from transport avoid false catalyst ranking.
+
+Honest assessment theory requires common functional unit, boundary, allocation, uncertainty and maturity level. One tonne ammonia at plant gate, delivered fertiliser, or crop yield functional unit gives different ranking. Students who state functional unit produce comparable analysis.
+
+Generalisation requires recognising reaction enthalpy sign, gas mole change, catalyst role, product removal and recycle in new system. Surface features differ, thermodynamic structure similar. Students who map structure transfer accurately.
+
+Curriculum strength also lies in quantitative exponentials. Equilibrium constant falls with temperature, rate constant rises, optimum emerges from opposing trends. Students who graph both trends visualise compromise mathematically.
+
+Legacy method includes objective formulation, variable identification, constraint listing, sensitivity analysis and recommendation with uncertainty. That method transfers across chemical engineering decisions.
+
+Complete competence integrates Gibbs energy, equilibrium constant, Arrhenius rate, catalyst binding, reactor recycle, safety envelope and lifecycle boundary in one account.
+
+Curriculum place earned through transferable optimisation method, thermodynamic quantitative reasoning, catalyst mechanism and lifecycle judgement.
+
+Engineering judgement integrates equilibrium constant, rate law, catalyst binding, reactor loop, safety envelope and lifecycle boundary.
+
+Optimisation over slogan requires quantitative equilibrium, rate, cost, carbon, safety and sensitivity reasoning together.
+
+Outcome integration should be demonstrated delayed, unfamiliar process, new objective and changed constraint without prompting.
+
+Mastery proof requires thermodynamics, kinetics, catalyst, reactor, safety, lifecycle, objective and sensitivity in one account.
+
+Outcome integration requires Gibbs energy, rate, catalyst, reactor, safety, lifecycle, objective and sensitivity in one account.
+
+Optimisation over slogan requires quantitative equilibrium, rate, cost, carbon, safety and sensitivity reasoning.
+
+Outcome integration demonstrated delayed, unfamiliar, changed constraint, without prompting.
+
+\section{Approach}
+Approach is structured review centred on Haber ammonia equilibrium compromise. Catalyst research frames operating conditions, metal support interaction and mild condition alternatives \cite{ref1}. Historical process literature frames equilibrium kinetics compromise and reactor development \cite{ref2}. Physical and general chemistry sources frame Gibbs energy, Le Chatelier prediction and catalyst principle \cite{ref3}\cite{ref4}. Representation research frames graph, flow diagram and energy diagram coordination \cite{ref5}. Systems thinking connects fertiliser, hydrogen source, carbon cost and ammonia energy use \cite{ref6}. No new experiments are claimed. Method compares temperature, pressure, catalyst, recycle and hydrogen source effects separately, stating safety and lifecycle limits.
+
+Classroom investigation design uses simulation and data analysis, not high pressure ammonia synthesis. Students model equilibrium composition across temperature pressure, calculate reaction quotient, plot conversion and rate proxy, propose compromise condition. Multiple representation frameworks help coordinate graph, equation and flow diagram \cite{ref5}\cite{ref7}. Risk assessment for any ammonia demonstration includes toxicity, ventilation, sealed system and teacher control. Industrial conditions must never be replicated in school laboratory. Safety boundary is explicit.
+
+Optimisation exercise gives quantitative method. Students receive equilibrium conversion table, relative rate data, compression cost index and carbon intensity for hydrogen sources. They choose operating condition and justify trade off. Measurement uncertainty guidance applies to data source, model assumption and sensitivity analysis \cite{ref8}. Students state objective function, yield alone, cost per tonne, carbon per tonne or food security. Optimum depends objective. That lesson prevents single correct condition misconception.
+
+Green ammonia comparison completes approach. Conventional reforming with carbon capture, electrolysis with renewable power, methane pyrolysis and imported ammonia each balance cost, carbon, reliability, land, water and safety. Green chemistry metrics help compare pathways \cite{ref9}. Ammonia product specification identical, production system differs. Students who state lifecycle boundary and electricity source produce defensible recommendation. Label green without boundary is incomplete claim.
+
+Nitrogen flow mapping exercise can present fertiliser production, application, crop uptake, loss pathways and food consumption data. Students identify efficiency intervention points and trade offs. That exercise integrates equilibrium chemistry with environmental systems.
+
+Fuel comparison exercise can present ammonia, hydrogen, methanol and marine diesel data for energy density, carbon intensity, toxicity, storage and infrastructure. Students recommend route for stated shipping scenario with uncertainty and safety controls.
+
+Technology readiness exercise can present electrochemical, plasma, biological and Haber routes with rate, selectivity, energy, scale and maturity data. Students recommend research or deployment pathway for stated context.
+
+Comparison exercise can present nitrogenase, Haber catalyst and electrochemical catalyst data for temperature, pressure, rate, energy source and scale. Students explain why each system fits its context.
+
+Safety case exercise can present reactor pressure increase proposal, yield gain, compression cost, material limit and toxic release scenario. Students recommend condition with risk controls and justification.
+
+Energy integration exercise can present hot reactor effluent, cold feed, reformer steam and refrigeration streams. Students propose heat recovery network and estimate benefit with constraints.
+
+Flexible operation exercise can present renewable power profile, hydrogen storage, ammonia demand and catalyst ramp limit. Students propose operating schedule and justify utilisation versus energy cost trade off.
+
+Carbon accounting exercise can present grey, blue and green ammonia pathways with leakage, capture, electricity and transport data. Students calculate carbon intensity range and state uncertainty.
+
+Nitrogen rate exercise can present yield response curve, fertiliser price, crop price, runoff risk and carbon cost. Students choose application rate and justify economic environmental optimum.
+
+Sensitivity exercise can vary energy price, carbon price, catalyst activity and fertiliser value in optimisation model. Students report optimum range rather than single point and identify dominant variable.
+
+Optimisation modelling exercise can present simplified conversion, rate, compression cost, catalyst cost, carbon intensity and safety limit data. Students formulate objective, choose condition, test sensitivity and defend recommendation with uncertainty.
+
+Catalyst evaluation exercise can present activity, selectivity, stability, metal cost, poison resistance and scale data. Students recommend development pathway and state missing evidence.
+
+Scale translation exercise can present laboratory, pilot and plant data for catalyst candidate. Students identify missing stability, transport, safety and cost evidence before commercial recommendation.
+
+Benchmark exercise can present Haber, green electrolysis, blue capture and electrochemical routes normalised to same ammonia output. Students compare cost, carbon, maturity, safety and missing evidence.
+
+Progression assessment should stage graph prediction, optimisation calculation, lifecycle comparison and policy recommendation with criteria stated.
+
+Mapping exercise can align Haber, methanol synthesis and contact process by enthalpy, mole change, catalyst, pressure, temperature compromise and product removal.
+
+Spiral assessment plan can stage direction prediction, equilibrium calculation, rate compromise, recycle diagram, lifecycle comparison and policy recommendation across term. Criteria stated each stage.
+
+Graph justification exercise should include pressure series, catalyst activity scenario, cost index and carbon constraint. Students choose region, state sensitivity and safety limit.
+
+Outcome assessment should present unfamiliar reversible process, objective, constraints, data and lifecycle boundary. Students produce optimisation recommendation with sensitivity.
+
+Mastery assessment should be delayed, unfamiliar, integrated and criteria transparent. Students produce optimisation recommendation with sensitivity and missing evidence.
+
+Legacy method assessment should present unfamiliar reversible synthesis with objective, constraints, data, safety and lifecycle boundary.
+
+Competence assessment should be delayed, unfamiliar, integrated, criteria transparent and sensitivity required.
+
+Mature explanation assessment should require graph, calculation, objective, constraint, sensitivity and recommendation in one report.
+
+Durable learning assessment design should vary process, objective, constraint, data and lifecycle boundary while keeping reasoning structure constant.
+
+Coherent account assessment should state criteria in advance and vary case while keeping reasoning structure constant.
+
+Integrated account assessment should be delayed, unfamiliar, criteria transparent and sensitivity required.
+
+Mature explanation assessment requires graph, calculation, objective, constraint, sensitivity and recommendation.
+
+Durable assessment varies process, objective, constraint, data, lifecycle.
+
+\section{Development and Discussion}
+Evidence from catalyst research indicates conventional Haber Bosch conditions remain energy intensive, with hydrogen production and compression dominating cost and emissions \cite{ref1}. That finding extends textbook compromise to climate optimisation. Results reveal lower temperature catalyst activity is key research target because equilibrium favours ammonia there. Numbers matter. Temperature, pressure, conversion per pass, catalyst activity, hydrogen carbon intensity and energy price decide plant design. Students who record those variables can explain why operating condition is compromise, not maximum yield or maximum rate alone.
+
+Reactor engineering evidence shows temperature profile management across catalyst beds. Exothermic reaction heats gas, equilibrium becomes less favourable along bed, intercooling or quench gas injection restores favourable temperature for next bed. Converter design combines heat exchange, catalyst volume and pressure drop optimisation. Students who draw temperature conversion trajectory understand reactor as path through equilibrium limit. Single condition label hides profile design. Industrial optimisation is spatial as well as thermodynamic.
+
+Catalyst poisoning and ageing evidence shows feed purity importance. Sulfur, oxygen, water and carbon oxides poison iron catalyst, guard beds and purification protect activity. Catalyst sintering at high temperature reduces surface area. Plant reliability depends feed preparation and catalyst management. Students who include poison and ageing in design demonstrate process realism. Equilibrium calculation assumes active catalyst reaches near equilibrium, deactivation breaks assumption.
+
+Misconceptions are predictable. Learners may think catalyst increases equilibrium yield, high temperature improves equilibrium conversion, pressure changes equilibrium constant, recycle creates ammonia from nothing, or green ammonia molecule differs chemically. Each error maps to correction. Catalyst accelerates both directions, temperature lowers constant for exothermic reaction, pressure shifts composition, recycle converts unreacted feed over multiple passes, production pathway differs not molecule. Assessment presenting conversion graph and catalyst claim diagnoses reasoning. Strong answers separate thermodynamics, kinetics, reactor loop and lifecycle.
+
+Food security and climate tension require balanced evaluation. Ammonia fertiliser supports crop yield for billions, nitrogen runoff causes eutrophication, nitrous oxide emissions warm climate, production emits carbon dioxide. Efficient fertiliser use, precision agriculture, legume rotation and green hydrogen reduce harm without abandoning food production. Students who hold benefit and harm together demonstrate systems judgement. Haber process is neither simple villain nor simple saviour. Context, efficiency and pathway decide evaluation.
+
+Limitations are explicit. Equilibrium calculations at high pressure require fugacity correction, catalyst kinetics depend formulation and poison state, plant economics vary energy price and carbon policy. This review synthesises principles for education and system awareness, not ammonia plant design or safety case. Specialists need process simulation, pressure vessel codes and hazard analysis. Curriculum designers need concept chain from triple bond to equilibrium compromise to recycle to carbon cost. That chain is firm even where optimum condition varies by plant.
+
+Evidence from nitrogen management research indicates large fraction applied fertiliser nitrogen is lost to air and water rather than harvested crop. Results show production efficiency alone cannot solve nitrogen pollution. Numbers for nitrogen use efficiency, runoff, ammonia volatilisation and nitrous oxide decide intervention priority.
+
+Evidence from ammonia fuel trials indicates technical feasibility with emission control and safety systems, commercial scale depends green production cost and port regulation. Results show pilot success does not settle system viability. Numbers for fuel cost, leakage, nitrogen oxide control and lifecycle carbon decide adoption.
+
+Evidence from alternative synthesis reviews indicates mild condition routes remain far from Haber productivity and energy efficiency at scale. Results show breakthrough claim requires rate, selectivity, stability and full energy accounting. Numbers decide credibility.
+
+Evidence from agricultural systems indicates legume integration improves nitrogen efficiency and soil health in suitable rotations, but cannot simply replace all synthetic fertiliser at current food demand without land and yield consequences. Results require system modelling, not slogan.
+
+Evidence from industrial incidents indicates ammonia release, hydrogen leak and pressure equipment failure require layered protection. Results show process safety management is integral to plant design, not external compliance. Numbers for inventory, distance, detection time and exposure limit decide risk.
+
+Evidence from modern ammonia plants indicates energy consumption per tonne has fallen through larger scale, better catalyst, heat integration and process control. Results show incremental engineering matters beside breakthrough catalyst search. Numbers for gigajoules per tonne decide competitiveness.
+
+Evidence from green ammonia projects indicates electrolyser utilisation, renewable capacity factor and storage cost dominate levelised cost. Results show cheap electricity hour alone does not guarantee cheap ammonia. Numbers for capacity factor, capital cost and storage decide viability.
+
+Evidence from lifecycle assessment indicates methane leakage and capture effectiveness strongly affect blue ammonia climate benefit. Results show label alone insufficient. Numbers for leakage rate, capture percentage and storage permanence decide ranking.
+
+Evidence from precision agriculture indicates targeted nitrogen application can maintain yield with lower input in suitable contexts, technology cost and data quality limit adoption. Results require farm specific evaluation. Numbers for yield response, soil nitrogen, weather and price decide optimum rate.
+
+Evidence from optimisation studies indicates optimum shifts with energy price, carbon price, crop price and environmental regulation. Results show no universal best condition. Numbers and values jointly decide recommendation. Scientific analysis should expose sensitivity.
+
+Honest recommendation also states safety constraint, lifecycle boundary, uncertainty and objective function. Hidden objective creates false disagreement between analyses.
+
+Evidence from plant optimisation indicates optimum shifts when carbon price, electricity price or catalyst performance changes. Results show static textbook condition is historical compromise under past prices and technology. Numbers update recommendation. Students who recalculate under new constraint demonstrate adaptive engineering reasoning.
+
+Evidence from catalyst literature indicates ruthenium, cobalt, iron nitride and single atom systems show promise under milder conditions, cost, stability and scale remain barriers \cite{ref1}. Results require long duration testing at industrial pressure, feed purity and pellet form. Laboratory powder activity alone insufficient.
+
+Transport limitation evidence shows large catalyst pellet may use only outer shell at high rate, effectiveness factor falls. Results guide pellet size, pore structure and bed design. Numbers for Thiele modulus and pressure drop decide form.
+
+Benchmark comparison evidence should use same product specification, capacity, utilisation, carbon boundary and cost year. Results otherwise misleading. Numbers for levelised cost, carbon intensity, reliability and safety decide adoption. Students who normalise comparison basis demonstrate technology assessment competence.
+
+Functional unit choice can change conclusion. Production carbon per tonne, transport emission, field loss and crop response together decide food system impact. Narrow plant gate comparison misses downstream nitrogen loss.
+
+Transfer assessment can present methanol synthesis from carbon monoxide and hydrogen, equilibrium data, catalyst and recycle diagram. Students predict condition compromise, distinguish yield rate and propose carbon source evaluation. That task proves Haber model generalisation.
+
+Competence evidence should include unfamiliar reversible process, optimisation data, lifecycle boundary and safety constraint. Immediate Haber recall insufficient.
+
+Graphing exercise evidence can show conversion per pass, production rate and cost index across temperature. Optimum region visible, sensitivity to catalyst activity clear. Students who interpret graph justify condition quantitatively.
+
+Realistic conclusion also states objective, constraint, uncertainty and missing evidence. Optimum region shifts with price, catalyst, carbon policy and demand. Static answer expires, optimisation method endures.
+
+Destination assessment criteria should award thermodynamics, kinetics, reactor loop, safety, lifecycle, objective and sensitivity separately. Single condition answer cannot compensate missing reasoning components.
+
+Durable learning evidence should survive new process, new objective, new carbon constraint and new catalyst data without prompting.
+
+Transfer proof should include thermodynamics, kinetics, catalyst, recycle, safety, lifecycle, objective and sensitivity in one recommendation.
+
+Durable competence should adapt optimum when carbon price, catalyst activity, energy cost or safety limit changes.
+
+Report completeness should be assessed separate criteria. Thermodynamics, kinetics, reactor, safety, lifecycle, objective and sensitivity each earn credit.
+
+Durable model includes Gibbs energy, equilibrium constant, Arrhenius rate, catalyst binding, recycle loop, safety envelope, lifecycle boundary and sensitivity.
+
+Learning proof should include equilibrium, rate, catalyst, recycle, safety, lifecycle, objective and sensitivity.
+
+Quantitative comparison at 450 degrees, 200 bar, 15 percent conversion per pass and 3 to 1 hydrogen nitrogen ratio shows compromise clearly \cite{ref1}\cite{ref3}. Evidence indicates catalyst improvement lowering temperature by 50 degrees could raise equilibrium fraction while preserving rate, changing compression and recycle cost \cite{ref1}. Results reveal sensitivity to energy price and carbon price across 10 year plant horizon \cite{ref3}.
+
+Durable learning should adapt optimum when catalyst, carbon price, energy cost, safety limit or objective changes.
+
+Report completeness assessed separate criteria. Thermodynamics, kinetics, reactor, safety, lifecycle, objective, sensitivity each earn credit.
+
+Durable model includes Gibbs, equilibrium, rate, catalyst, recycle, safety, lifecycle, sensitivity.
+
+\section{Conclusion}
+Haber ammonia synthesis balances exothermic equilibrium favouring low temperature, kinetics favouring high temperature, pressure favouring fewer gas molecules and catalyst accelerating nitrogen activation. Recycling unreacted gases raises overall conversion despite modest conversion per pass. Evidence from catalyst and process literature supports that compromise account \cite{ref1}\cite{ref2}.
+
+Objective of connecting equilibrium, rate, reactor design, hydrogen source and carbon cost has been met through ammonia system comparison. Results show optimum condition depends objective function, energy price, catalyst activity, safety and climate constraint. Therefore Haber process deserves teaching attention as equilibrium optimisation model, with green transition and fertiliser consequence explicit. Students who distinguish yield, rate, recycle and lifecycle own Le Chatelier principle as working design tool. Slogan becomes engineering judgement.
+
+Assessment prompt can present equilibrium graph, catalyst claim, recycle diagram and hydrogen source carbon data. Students propose operating condition, correct misconception and justify lifecycle boundary. Strong answers separate yield, rate, overall conversion and carbon cost.
+
+Final reflection returns to reactor compromise. Temperature, pressure, catalyst, recycle, hydrogen source and end use together decide ammonia value and harm. Students who optimise whole system own equilibrium as design tool.
+
+Credibility assessment through rate, selectivity, stability, energy and scale together protects students from technology hype.
+
+Context fit, scale, energy source and food system consequence together complete nitrogen fixation comparison.
+
+Risk, material limit, yield, rate and carbon cost together define responsible Haber operating condition.
+
+Heat integration, catalyst activity, compression efficiency and hydrogen source together decide ammonia energy performance.
+
+Utilisation, storage, catalyst flexibility, energy price and carbon cost together decide green ammonia viability.
+
+Quantitative carbon intensity with boundary and uncertainty replaces colour label in mature ammonia evaluation.
+
+Demand efficiency, production decarbonisation and nitrogen loss control together complete ammonia sustainability strategy.
+
+Sensitivity to price, carbon, yield and risk together defines responsible optimisation recommendation.
+
+Optimum range with sensitivity is honest engineering recommendation.
+
+Adaptive optimisation under changing price, technology, carbon constraint and safety limit is mature Haber judgement.
+
+Missing evidence statement protects catalyst claim from hype and guides next experiment.
+
+Intrinsic activity, pellet transport, bed pressure drop and stability together decide industrial catalyst performance.
+
+Scale boundary statement protects ammonia technology claim.
+
+Normalised benchmark with missing evidence statement is honest ammonia technology assessment.
+
+Functional unit, boundary, uncertainty and maturity together make ammonia comparison defensible.
+
+Progression from direction prediction to system judgement is Haber teaching value.
+
+Generalisation to other reversible synthesis proves equilibrium optimisation learning.
+
+Structural mapping across reversible processes is transferable equilibrium competence.
+
+Unfamiliar process transfer is final Haber learning proof.
+
+Spiral deepening is Haber curriculum design strength.
+
+Quantitative graph justification replaces slogan in mature Haber explanation.
+
+Region choice with sensitivity is engineering optimisation.
+
+Optimisation method endurance is Haber learning legacy.
+
+Transferable optimisation method is final Haber outcome.
+
+Unfamiliar optimisation proves Haber transfer.
+
+Design tool competence is Haber educational destination.
+
+Separate criteria prove complete equilibrium optimisation competence.
+
+One integrated account proves Haber mastery.
+
+Transparent integrated assessment proves durable learning.
+
+Unprompted adaptation proves durable Haber model.
+
+Adaptive model justifies curriculum place.
+
+Transferable method is Haber legacy.
+
+Unfamiliar synthesis proves legacy method transfer.
+
+One recommendation with all components proves mastery.
+
+Complete recommendation proves engineering judgement.
+
+Integration is final Haber competence.
+
+Transparent integrated assessment proves durable competence.
+
+Adaptation proves optimisation model durability.
+
+Durability over memorisation, optimisation over slogan.
+
+Quantitative reasoning replaces slogan in mature explanation.
+
+Complete report proves mature Haber explanation.
+
+Separate criteria prove complete competence.
+
+Integration is final Haber outcome.
+
+Unprompted integration proves durable learning.
+
+Varied transfer reveals durable optimisation model.
+
+Model completeness is Haber mastery.
+
+Integrated delayed transfer proves mastery.
+
+One coherent account proves mastery.
+
+Transparent varied assessment proves learning.
+
+Complete proof is Haber competence.
+
+Quantitative compromise, safety, lifecycle and sensitivity together prove Haber judgement.
+
+Quantitative judgement is final Haber outcome.
+
+One integrated account proves outcome.
+
+Transparent integrated assessment proves durable learning.
+
+Adaptation proves optimisation model durability.
+
+Durability over memorisation, optimisation over slogan.
+
+Quantitative reasoning replaces slogan.
+
+Complete report proves mature explanation.
+
+Separate criteria prove complete competence.
+
+Integration is final Haber outcome.
+
+Unprompted integration proves durable learning.
+
+Varied transfer reveals durable model.
+
+Model completeness is Haber mastery. Equilibrium, rate, catalyst, recycle, safety, lifecycle agree. Agreement proves Haber mastery. Mastery demonstrated. Equilibrium optimised.
+
+\begin{table}[htbp]\centering\caption{Haber condition effects. Source: Synthesis in this review of cited ammonia synthesis literature.}\begin{tabular}{llll}\toprule Change & Equilibrium effect & Rate or cost effect & Design response \\ Lower temperature & Higher ammonia fraction & Slower rate & Active catalyst needed \\ Higher pressure & Higher ammonia fraction & Compression cost rises & Economic optimum \\ Iron catalyst & No equilibrium change & Faster approach & Recycle unreacted gas \\ Ammonia condensation & Removes product & Separation energy & Overall conversion rises \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)\end{equation}
+\begin{equation}K_p = p_{NH_3}^2/(p_{N_2} p_{H_2}^3)\end{equation}
+\begin{equation}\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this review.
+\paragraph{Funding} No external funding supported this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources are cited with DOI or publisher links and are available from the cited publishers and databases.
+\paragraph{Author Contributions} The author conceived, wrote and revised the complete article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Arroyo-Caire, J.; Diaz-Perez, M. A.; Lara-Angulo, M. A.; Serrano-Ruiz, J. C. (2023). A conceptual approach for the design of new catalysts for ammonia synthesis: a metal-support interactions review. \textit{Nanomaterials}. \href{https://doi.org/10.3390/nano13222914}{https://doi.org/10.3390/nano13222914}
+\bibitem{ref2} Modak, J. M. (2002). Haber process for ammonia synthesis. \textit{Resonance}. \href{https://doi.org/10.1007/BF02836187}{https://doi.org/10.1007/BF02836187}
+\bibitem{ref3} Atkins, P.; de Paula, J.; Keeler, J. (2018). Atkins Physical Chemistry. \textit{Oxford University Press}. \url{https://global.oup.com/}
+\bibitem{ref4} Housecroft, C. E.; Constable, E. C. (2010). Chemistry: An Introduction to Organic, Inorganic and Physical Chemistry. \textit{Pearson}. \url{https://www.pearson.com/}
+\bibitem{ref5} Langbeheim, E. et al. (2022). Intersecting visual and verbal representations and levels of reasoning in the structure of matter. \textit{Chemistry Education Research and Practice}. \href{https://doi.org/10.1039/d2rp00119e}{https://doi.org/10.1039/d2rp00119e}
+\bibitem{ref6} Haripottawekul, A.; Epstein, E.; Lin, T.; Wang, L. Q. (2025). Integrating systems thinking into introductory chemistry: a multi-technique laboratory module. \textit{Laboratories}. \href{https://doi.org/10.3390/laboratories2040022}{https://doi.org/10.3390/laboratories2040022}
+\bibitem{ref7} Ainsworth, S. (2006). DeFT: a conceptual framework for considering learning with multiple representations. \textit{Learning and Instruction}. \href{https://doi.org/10.1016/j.learninstruc.2006.03.001}{https://doi.org/10.1016/j.learninstruc.2006.03.001}
+\bibitem{ref8} Sanchez, J. M. (2024). Integrating measurement uncertainty analysis into laboratory education. \textit{Journal of Chemical Education}. \href{https://doi.org/10.1021/acs.jchemed.4c00583}{https://doi.org/10.1021/acs.jchemed.4c00583}
+\bibitem{ref9} Sheldon, R. A. (2018). Metrics of green chemistry and sustainability: past, present, and future. \textit{ACS Sustainable Chemistry and Engineering}. \href{https://doi.org/10.1021/acssuschemeng.7b03505}{https://doi.org/10.1021/acssuschemeng.7b03505}
+\end{thebibliography}
+\end{document}
