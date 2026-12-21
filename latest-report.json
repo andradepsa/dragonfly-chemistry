@@ -1,105 +1,45 @@
 {
   "approved": [
     {
-      "slug": "acid-mine-drainage-neutralisation-with-limestone",
-      "title": "Acid mine drainage neutralisation with limestone: metal precipitation, armoring and design limits",
+      "slug": "maillard-browning-and-the-golden-crust-of-baked-bread",
+      "title": "Why the loaf turns amber: heat, amino acids, and the chemistry of a fragrant crust",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT105",
-      "article_type": "research",
+      "bncc": "EM13CNT104",
+      "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain acid mine drainage neutralisation with limestone as a coupled system of acidity generation, carbonate dissolution, metal precipitation and surface armoring. The method combines a criteria-based review of nine peer-reviewed sources with a transparent stoichiometric worked example at a flow of 10 litres per second. The results show that metal hydrolysis dominates acidity: a drainage at pH 3.0 with iron, aluminium, manganese, zinc and copper carries about 566 milligrams per litre of acidity as calcium carbonate, requiring about 776 kilograms of limestone per day and producing over 290 kilograms of dry hydroxide sludge daily. Iron and aluminium precipitate near pH 6, while manganese usually needs stronger alkali or biological oxidation. Armoring by iron, aluminium and gypsum coatings can nearly double reagent demand by reducing limestone utilisation. The conclusion is that limestone is an effective bulk neutraliser only when acidity titration, metal pH windows, coating control, staging and sludge disposal are designed together and verified by seasonal load monitoring.",
+      "published_at": "2026-12-21T19:20:00Z",
+      "published_long": "21 December 2026, 19:20 UTC (GMT)",
+      "abstract": "A pale loaf entering a hot oven can emerge with a golden crust, deep aroma, and savoury flavour that invites careful tasting. The objective of this article is to explain how the Maillard reaction browns baked bread crust through heat, moisture, and ingredient chemistry. The method combines food chemistry, baking practice, temperature reasoning, moisture control, and evidence from cited Maillard research across classic and modern sources. Attention falls on amino acids, reducing sugars, oven heat, surface drying, water activity, pH, melanoidins, aroma compounds, and crust colour in everyday loaves. Worked reasoning separates gentle golden browning from pale underbaking, bitter overbrowning, caramelisation, enzymatic browning, and burning, while linking each outcome to observable baking choices. Steam, washes, fermentation, acidity, flour choice, loaf size, and vessel material receive attention because each changes reactants, drying, or heat transfer at the surface. Practical examples keep those molecular ideas close to trays, timers, thermometers, notebooks, and tasting notes. Therefore, bakers should manage temperature, time, moisture, dough composition, and surface conditions together to guide crust colour, flavour, aroma, and texture with confidence. Such understanding helps students, home bakers, teachers, and small bakeries judge baked bread by chemistry and evidence, not colour alone, and repeat success deliberately.",
       "keywords": [
-        "acid mine drainage",
-        "limestone neutralisation",
-        "metal precipitation",
-        "armoring",
-        "passive treatment"
+        "Maillard reaction",
+        "bread crust",
+        "browning",
+        "flavour chemistry",
+        "food chemistry"
       ],
-      "code": "E5Xx9QTJqOhW"
+      "code": "9UtgoGrnlIXw"
     },
     {
-      "slug": "desalination-brine-disposal-and-coastal-salinity",
-      "title": "Desalination brine disposal and coastal salinity impacts: chemistry, dilution and layered control",
+      "slug": "white-precipitate-clear-solutions-solubility-nucleation-chemistry-review",
+      "title": "Ionic Solids Forming When Two Liquids Meet in a Beaker",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT105",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how desalination brine disposal changes coastal salinity, and which controls reduce that change most reliably. The method combines a structured review of peer-reviewed evidence with transparent salt mass-balance and near-field dilution calculations for representative seawater reverse osmosis plants. The results show that brine salinity is set mainly by feed salinity and water recovery, while coastal impact is set mainly by discharge design, flushing, depth, and the sensitivity of nearby benthic habitat. At 45 percent recovery from 35 grams per kilogram seawater, brine reaches about 64 grams per kilogram before dilution. A well-designed multiport diffuser in flushed water can cut the salinity excess to near one gram per kilogram within a short mixing zone. A shoreline discharge into a shallow, poorly flushed bay can instead hold a dense salty layer over seagrass, reef, or soft sediment for long periods. Chemical additives, heat, and low dissolved oxygen can add stress beyond salinity alone. The conclusion is that brine should be managed as a concentrated chemical stream, not as harmless salty water. Site selection, diffuser dilution, recovery limits, monitoring, and mineral or water recovery form a layered control strategy for coastal salinity protection.",
+      "published_at": "2026-12-21T12:05:00Z",
+      "published_long": "21 December 2026, 12:05 UTC (GMT)",
+      "abstract": "The objective of this review is to predict when mixing two ionic liquids in a beaker will generate a new solid phase, and to explain the texture of that solid. The method applies equilibrium constants, activity corrections, stoichiometric bookkeeping and nucleation kinetics to silver chloride and barium sulfate as model systems across dilution, temperature and excess reagent. Results show a sharp numerical boundary. Solid appears only when the activity product of the participating ions passes the equilibrium constant for the sparingly soluble salt, while the size of the excess governs how much material leaves the liquid and how many crystal nuclei compete for it. Fast addition at high supersaturation yields clouds of minute particles that settle slowly. Gradual addition near the boundary yields fewer, larger grains that filter cleanly. Spectator ions stay in the filtrate, so the mass ledger closes across both phases. The conclusion is that appearance is a poor guide to composition. Quantitative thresholds, mixing order and growth conditions together explain the event and guide gravimetric analysis, water treatment and pigment manufacture.",
       "keywords": [
-        "desalination brine",
-        "coastal salinity",
-        "reverse osmosis",
-        "multiport diffuser",
-        "benthic habitat"
+        "precipitate",
+        "solubility product",
+        "nucleation",
+        "supersaturation",
+        "ionic equation",
+        "mass balance"
       ],
-      "code": "ukOgwE1xfpTP"
-    },
-    {
-      "slug": "microplastics-removal-in-drinking-water-treatment-filtration",
-      "title": "Microplastics removal in drinking-water treatment filtration: barriers, limits and monitoring",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT105",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how drinking-water treatment removes microplastics and why reported removal varies so widely between plants. The method is a structured synthesis of peer-reviewed occurrence studies, treatment experiments and reviews, comparing coagulation, sedimentation, granular filtration, activated carbon and membranes by particle size, shape and polymer. The results show that coagulation and sedimentation alone are inconsistent barriers, whereas well-operated granular filtration is usually the decisive step, with activated carbon and membranes adding protection for smaller particles. Reported overall removal ranges from about one half to more than nine tenths of counted particles, mainly because studies count different size ranges with different analytical methods. The conclusion is that utilities should treat filtration as a multi-barrier particle-control system, monitor size-resolved counts before and after each stage, manage captured particles in residuals, and avoid claiming complete removal. Source protection and reduced plastic release remain necessary complements, because treatment transfers particles to sludge and filter waste rather than destroying the polymer.",
-      "keywords": [
-        "microplastics",
-        "drinking water",
-        "filtration",
-        "coagulation",
-        "water treatment"
-      ],
-      "code": "xgPNWhSA7u9b"
-    },
-    {
-      "slug": "pharmaceutical-residues-in-wastewater-and-advanced-oxidation",
-      "title": "Pharmaceutical residues in wastewater and their removal by advanced oxidation processes",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT105",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain why pharmaceutical residues survive conventional wastewater treatment and to judge when advanced oxidation is a sound remedy. The method is a structured review and worked chemical analysis of peer-reviewed evidence on sources, fate, radical reactions, process performance, energy demand, and transformation products. Parent compounds enter sewers through excretion, disposal, hospitals, manufacturing, and animal use, often as mixtures at nanogram to microgram per litre levels. Biological treatment removes some substances well, yet persistent, polar, or poorly biodegradable molecules can pass into receiving waters. The results show that hydroxyl-radical processes can destroy many residues quickly, but removal of the parent molecule is not the same as mineralization or detoxification. Water matrix, pH, alkalinity, dissolved organic matter, oxidant dose, and reactor design strongly control rate, cost, and by-product formation. Ozonation and ultraviolet hydrogen peroxide are usually more energy-efficient at scale than photocatalysis or ultrasound, although each option has specific chemical limits. The conclusion is that advanced oxidation works best as a targeted polishing step, selected by compound reactivity, verified by chemical and biological monitoring, and combined with source control.",
-      "keywords": [
-        "pharmaceutical residues",
-        "wastewater treatment",
-        "advanced oxidation",
-        "hydroxyl radical",
-        "transformation products"
-      ],
-      "code": "pZefxBTjk3sj"
-    },
-    {
-      "slug": "trihalomethanes-from-chlorine-disinfection-in-drinking-water",
-      "title": "Trihalomethanes from chlorine disinfection in drinking water: formation, exposure and control",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT105",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how trihalomethanes form during chlorine disinfection of drinking water and how exposure can be reduced without weakening microbial protection. The method is a structured review of formation chemistry, occurrence surveys, epidemiological evidence, regulatory values and treatment studies, selected against explicit criteria. The results show that precursor character, bromide, pH, temperature, chlorine dose and distribution time interact, so total trihalomethanes alone can hide brominated species and seasonal peaks. European data illustrate wide variation under one legal limit, while pooled health studies support a bladder cancer association at elevated long term exposure. The conclusion is that precursor removal, late and measured chlorination, shorter water age and species resolved monitoring form the most defensible control strategy. Disinfectant substitution requires whole mixture accounting, because lowering trihalomethanes can raise other byproducts. This contribution links mechanism to operational decisions for utilities, regulators and students facing warm, precursor rich or bromide influenced source waters in everyday practice.",
-      "keywords": [
-        "trihalomethanes",
-        "chlorine disinfection",
-        "drinking water",
-        "disinfection byproducts",
-        "natural organic matter",
-        "bladder cancer"
-      ],
-      "code": "lZfDr7V9xARn"
+      "code": "Ib5ZFYsNvOPi"
     }
   ],
   "rejected": [
@@ -114,40 +54,22 @@
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: benzene-vapour-during-car-refuelling-and-exposure-reduction | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must state its method/approach: none of the words ['method', 'approach', 'review', 'analysis', 'study', 'design'] appears in the abstract; add a sentence using one of them\n2. abstract must state its conclusion: none of the words ['conclusion', 'conclude', 'therefore', 'contribute'] appears in the abstract; add a sentence using one of them\n3. content quality 92/100 barred (minimum 85 and every criterion >=80% of its max; weak: originality 6/10; fix exactly: originality: lexical diversity 0.16 (992 distinct words / 6019 total); full points need >=0.18 (>=0.12 partial): vary vocabulary, avoid repeating the same terms, aim total 5500-6200 words; repeated phrasing: unique 8-word sequences 0.92; full points need >=0.95 (>=0.85 partial): rewrite repeated phrases instead of reusing the same wording)\n4. title too similar to published 'benzene-petrol-vapour-refuelling-exposure-chemistry-review' (title word overlap 60%/43%, must be under 50%; shared words: ['and', 'benzene', 'during', 'exposure', 'refuelling', 'vapour']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "maillard-browning-and-the-golden-crust-of-baked-bread.json",
-      "reasons": [
-        "abstract must be 150-250 words (has 126: add at least 24 words)",
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 7/10; fix exactly: structure: sections unbalanced: longest 'Development and Discussion' 1754 words vs shortest 'Conclusion' 251 words (longest must be <= 3x shortest = 753); expand the shortest or trim the longest; field abstract: 126 words, required 150-250 (add at least 24 words))"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: maillard-browning-and-the-golden-crust-of-baked-bread | discipline: Chemistry | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract must be 150-250 words (has 126: add at least 24 words)\n2. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: structure 7/10; fix exactly: structure: sections unbalanced: longest 'Development and Discussion' 1754 words vs shortest 'Conclusion' 251 words (longest must be <= 3x shortest = 753); expand the shortest or trim the longest; field abstract: 126 words, required 150-250 (add at least 24 words))\n=== END OF CORRECTION REPORT ==="
-    },
-    {
       "file": "phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon.json",
       "reasons": [
         "title too similar to published 'phosphorus-sewage-urban-lagoon-algae-eutrophication-chemistry-review' (title word overlap 90%/69%, must be under 50%; shared words: ['algae', 'an', 'feeding', 'from', 'in', 'lagoon', 'phosphorus', 'sewage', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
       "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: phosphorus-from-domestic-sewage-feeding-algae-in-an-urban-lagoon | discipline: Chemistry | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'phosphorus-sewage-urban-lagoon-algae-eutrophication-chemistry-review' (title word overlap 90%/69%, must be under 50%; shared words: ['algae', 'an', 'feeding', 'from', 'in', 'lagoon', 'phosphorus', 'sewage', 'urban']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "white-precipitate-clear-solutions-solubility-nucleation-chemistry-review.json",
-      "reasons": [
-        "title too similar to published 'white-precipitate-from-mixing-clear-solutions' (title word overlap 67%/47%, must be under 50%; shared words: ['a', 'and', 'clear', 'from', 'precipitate', 'solubility', 'solutions', 'white']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: white-precipitate-clear-solutions-solubility-nucleation-chemistry-review | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'white-precipitate-from-mixing-clear-solutions' (title word overlap 67%/47%, must be under 50%; shared words: ['a', 'and', 'clear', 'from', 'precipitate', 'solubility', 'solutions', 'white']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 426912,
+  "batch_inbox_bytes": 195380,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-E5Xx9QTJqOhW",
-    "Dragonfly-ukOgwE1xfpTP",
-    "Dragonfly-xgPNWhSA7u9b",
-    "Dragonfly-pZefxBTjk3sj",
-    "Dragonfly-lZfDr7V9xARn"
+    "Dragonfly-9UtgoGrnlIXw",
+    "Dragonfly-Ib5ZFYsNvOPi"
   ]
 }
