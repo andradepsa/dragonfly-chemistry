@@ -1,12 +1,962 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "a-classroom-solar-still-evaporating-and-condensing-water-from-a-salty-tray",
+      "title": "A classroom solar still evaporating and condensing water from a salty tray",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify a classroom solar still evaporating and condensing water from a salty tray through sunlight intensity, cover angle and the routine decisions of the science teacher in a sunny school courtyard. The approach joined a structured survey of guidance on solar still operation with worked checks, denominators, thresholds and sensitivity tests around brine depth and ambient wind. The method selected sources that defined sunlight intensity precisely, reported samples openly and stated limitations for a sunny school courtyard and similar settings. Results show that sunlight evaporates water from brine and vapour condenses on a cooler transparent cover, so droplets running into a collection cup becomes a readable signal rather than a mysterious fault for the science teacher. Findings indicate that using a flat cover that drips back into brine causes preventable loss, while steady control of condenser temperature and seal quality stabilises solar still operation across repeated checks. Evidence confirms that averages hide distribution, because cover angle and ambient wind vary between days, batches, rooms and users in a sunny school courtyard. The conclusion is that a modest auditable checklist for solar still operation, reviewed each week by the science teacher, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of sunlight intensity, brine depth and droplets running into a collection cup that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "solar still",
+        "evaporation",
+        "condensation",
+        "desalination model"
+      ],
+      "code": "E8GZITo1Os1L"
+    },
+    {
+      "slug": "activated-charcoal-absorbing-onion-odours-inside-a-closed-refrigerator",
+      "title": "Activated charcoal absorbing onion odours inside a closed refrigerator",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify activated charcoal absorbing onion odours inside a closed refrigerator through charcoal mass, exposed surface area and the routine decisions of the homeowner in a family refrigerator shelf. The approach joined a structured survey of guidance on refrigerator odour control with worked checks, denominators, thresholds and sensitivity tests around air circulation and food wrapping. The method selected sources that defined charcoal mass precisely, reported samples openly and stated limitations for a family refrigerator shelf and similar settings. Results show that porous carbon surfaces adsorb volatile sulphur compounds released by cut onion tissue, so lingering onion smell in butter and milk becomes a readable signal rather than a mysterious fault for the homeowner. Findings indicate that sealing charcoal inside an airtight jar causes preventable loss, while steady control of temperature and replacement interval stabilises refrigerator odour control across repeated checks. Evidence confirms that averages hide distribution, because exposed surface area and food wrapping vary between days, batches, rooms and users in a family refrigerator shelf. The conclusion is that a modest auditable checklist for refrigerator odour control, reviewed each week by the homeowner, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of charcoal mass, air circulation and lingering onion smell in butter and milk that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "activated charcoal",
+        "odour adsorption",
+        "refrigerator storage",
+        "volatile compounds"
+      ],
+      "code": "R8IP6EXmxaAG"
+    },
+    {
+      "slug": "alkaline-dishwasher-detergent-darkening-an-aluminium-baking-tray-surface",
+      "title": "Alkaline dishwasher detergent darkening an aluminium baking tray surface",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify alkaline dishwasher detergent darkening an aluminium baking tray surface through detergent alkalinity, wash temperature and the routine decisions of the cook in a kitchen dishwasher rack. The approach joined a structured survey of guidance on aluminium dishwasher damage with worked checks, denominators, thresholds and sensitivity tests around cycle length and alloy type. The method selected sources that defined detergent alkalinity precisely, reported samples openly and stated limitations for a kitchen dishwasher rack and similar settings. Results show that hot alkaline detergent strips the protective oxide layer and attacks exposed aluminium metal, so dark grey film and pitted tray surfaces becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that putting bare aluminium in every dishwasher load causes preventable loss, while steady control of surface coating and water hardness stabilises aluminium dishwasher damage across repeated checks. Evidence confirms that averages hide distribution, because wash temperature and alloy type vary between days, batches, rooms and users in a kitchen dishwasher rack. The conclusion is that a modest auditable checklist for aluminium dishwasher damage, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of detergent alkalinity, cycle length and dark grey film and pitted tray surfaces that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "aluminium tray",
+        "alkaline detergent",
+        "oxide layer",
+        "dishwasher damage"
+      ],
+      "code": "h4gNOXRA0J3N"
+    },
+    {
+      "slug": "aquarium-nitrate-removal-through-partial-water-changes-and-plant-uptake",
+      "title": "Aquarium nitrate removal through partial water changes and plant uptake",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify aquarium nitrate removal through partial water changes and plant uptake through change volume, change frequency and the routine decisions of the fish keeper in a planted home aquarium. The approach joined a structured survey of guidance on aquarium nitrate control with worked checks, denominators, thresholds and sensitivity tests around plant growth and feeding rate. The method selected sources that defined change volume precisely, reported samples openly and stated limitations for a planted home aquarium and similar settings. Results show that nitrifying bacteria convert waste to nitrate which plants absorb and water changes dilute, so algae growth and rising nitrate test readings becomes a readable signal rather than a mysterious fault for the fish keeper. Findings indicate that changing all the water at once causes preventable loss, while steady control of stocking density and tap water nitrate stabilises aquarium nitrate control across repeated checks. Evidence confirms that averages hide distribution, because change frequency and feeding rate vary between days, batches, rooms and users in a planted home aquarium. The conclusion is that a modest auditable checklist for aquarium nitrate control, reviewed each week by the fish keeper, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of change volume, plant growth and algae growth and rising nitrate test readings that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "aquarium nitrate",
+        "water changes",
+        "plant uptake",
+        "fish keeping"
+      ],
+      "code": "21ne7Cyxbc6o"
+    },
+    {
+      "slug": "baking-powder-leavening-in-muffin-batter-held-too-long-before-baking",
+      "title": "Baking powder leavening in muffin batter held too long before baking",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify baking powder leavening in muffin batter held too long before baking through holding time, batter temperature and the routine decisions of the cookery teacher in a school kitchen bench. The approach joined a structured survey of guidance on muffin batter leavening with worked checks, denominators, thresholds and sensitivity tests around powder dose and mixing strokes. The method selected sources that defined holding time precisely, reported samples openly and stated limitations for a school kitchen bench and similar settings. Results show that acid salts in baking powder react with bicarbonate and spend gas before oven heat sets the crumb, so flat muffin tops and a coarse tunnelled crumb becomes a readable signal rather than a mysterious fault for the cookery teacher. Findings indicate that mixing batter until perfectly smooth causes preventable loss, while steady control of oven readiness and flour protein stabilises muffin batter leavening across repeated checks. Evidence confirms that averages hide distribution, because batter temperature and mixing strokes vary between days, batches, rooms and users in a school kitchen bench. The conclusion is that a modest auditable checklist for muffin batter leavening, reviewed each week by the cookery teacher, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of holding time, powder dose and flat muffin tops and a coarse tunnelled crumb that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "baking powder",
+        "muffin batter",
+        "carbon dioxide",
+        "leavening timing"
+      ],
+      "code": "jN3eXUCtduA8"
+    },
+    {
+      "slug": "beeswax-food-wraps-softening-with-hand-warmth-and-sealing-bowl-rims",
+      "title": "Beeswax food wraps softening with hand warmth and sealing bowl rims",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify beeswax food wraps softening with hand warmth and sealing bowl rims through hand warmth, resin content and the routine decisions of the homeowner in a kitchen drawer with cloth wraps. The approach joined a structured survey of guidance on beeswax wrap use with worked checks, denominators, thresholds and sensitivity tests around fabric weave and washing temperature. The method selected sources that defined hand warmth precisely, reported samples openly and stated limitations for a kitchen drawer with cloth wraps and similar settings. Results show that wax and resin soften with warmth and mould around rims before firming again on cooling, so wraps slipping from bowls in a warm kitchen becomes a readable signal rather than a mysterious fault for the homeowner. Findings indicate that washing wraps in hot water causes preventable loss, while steady control of food acidity and storage folding stabilises beeswax wrap use across repeated checks. Evidence confirms that averages hide distribution, because resin content and washing temperature vary between days, batches, rooms and users in a kitchen drawer with cloth wraps. The conclusion is that a modest auditable checklist for beeswax wrap use, reviewed each week by the homeowner, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of hand warmth, fabric weave and wraps slipping from bowls in a warm kitchen that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "beeswax wraps",
+        "food storage",
+        "resin tack",
+        "reusable cloth"
+      ],
+      "code": "rHSIX4aEKkzx"
+    },
+    {
+      "slug": "brewing-temperature-and-tannin-extraction-in-a-pot-of-black-tea",
+      "title": "Brewing temperature and tannin extraction in a pot of black tea",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify brewing temperature and tannin extraction in a pot of black tea through water temperature, steeping time and the routine decisions of the tea maker in a breakfast table teapot. The approach joined a structured survey of guidance on black tea extraction with worked checks, denominators, thresholds and sensitivity tests around leaf grade and leaf dose. The method selected sources that defined water temperature precisely, reported samples openly and stated limitations for a breakfast table teapot and similar settings. Results show that hot water extracts caffeine and polyphenols at rates that shift flavour balance with temperature, so harsh bitterness and astringent dryness on the tongue becomes a readable signal rather than a mysterious fault for the tea maker. Findings indicate that pouring boiling water over delicate leaves causes preventable loss, while steady control of water hardness and agitation stabilises black tea extraction across repeated checks. Evidence confirms that averages hide distribution, because steeping time and leaf dose vary between days, batches, rooms and users in a breakfast table teapot. The conclusion is that a modest auditable checklist for black tea extraction, reviewed each week by the tea maker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of water temperature, leaf grade and harsh bitterness and astringent dryness on the tongue that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "black tea",
+        "tannin extraction",
+        "brewing temperature",
+        "polyphenols"
+      ],
+      "code": "N5Ziie4WFgC4"
+    },
+    {
+      "slug": "chipped-enamel-mugs-exposing-iron-that-rusts-at-the-rim",
+      "title": "Chipped enamel mugs exposing iron that rusts at the rim",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify chipped enamel mugs exposing iron that rusts at the rim through chip size, drying speed and the routine decisions of the camper in a campsite washing up bowl. The approach joined a structured survey of guidance on enamel mug corrosion with worked checks, denominators, thresholds and sensitivity tests around storage humidity and drink acidity. The method selected sources that defined chip size precisely, reported samples openly and stated limitations for a campsite washing up bowl and similar settings. Results show that chips expose iron beneath glassy enamel and moisture oxidises the bare metal at edges, so orange rust spots around mug rims becomes a readable signal rather than a mysterious fault for the camper. Findings indicate that leaving chipped mugs soaking overnight causes preventable loss, while steady control of enamel thickness and handling damage stabilises enamel mug corrosion across repeated checks. Evidence confirms that averages hide distribution, because drying speed and drink acidity vary between days, batches, rooms and users in a campsite washing up bowl. The conclusion is that a modest auditable checklist for enamel mug corrosion, reviewed each week by the camper, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of chip size, storage humidity and orange rust spots around mug rims that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "enamel mug",
+        "iron rust",
+        "chipped coating",
+        "camp kitchen"
+      ],
+      "code": "AyDoKIPIUM0p"
+    },
+    {
+      "slug": "chlorine-bleach-fading-cotton-laundry-and-weakening-fibres-over-repeated-washes",
+      "title": "Chlorine bleach fading cotton laundry and weakening fibres over repeated washes",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify chlorine bleach fading cotton laundry and weakening fibres over repeated washes through bleach dose, contact time and the routine decisions of the laundry worker in a laundry room sink. The approach joined a structured survey of guidance on cotton bleach damage with worked checks, denominators, thresholds and sensitivity tests around water temperature and fabric age. The method selected sources that defined bleach dose precisely, reported samples openly and stated limitations for a laundry room sink and similar settings. Results show that hypochlorite oxidises dye chromophores and slowly attacks cellulose chains in cotton fibres, so pale patches and thinning along fold lines becomes a readable signal rather than a mysterious fault for the laundry worker. Findings indicate that pouring bleach directly onto dry cloth causes preventable loss, while steady control of rinse thoroughness and sunlight drying stabilises cotton bleach damage across repeated checks. Evidence confirms that averages hide distribution, because contact time and fabric age vary between days, batches, rooms and users in a laundry room sink. The conclusion is that a modest auditable checklist for cotton bleach damage, reviewed each week by the laundry worker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of bleach dose, water temperature and pale patches and thinning along fold lines that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "chlorine bleach",
+        "cotton fibres",
+        "dye fading",
+        "hypochlorite"
+      ],
+      "code": "KQ5WqqIaOwsM"
+    },
+    {
+      "slug": "chlorine-tablets-disinfecting-turbid-emergency-water-during-contact-time",
+      "title": "Chlorine tablets disinfecting turbid emergency water during contact time",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify chlorine tablets disinfecting turbid emergency water during contact time through tablet dose, contact time and the routine decisions of the relief volunteer in an emergency water container. The approach joined a structured survey of guidance on emergency water disinfection with worked checks, denominators, thresholds and sensitivity tests around water turbidity and temperature. The method selected sources that defined tablet dose precisely, reported samples openly and stated limitations for an emergency water container and similar settings. Results show that free chlorine oxidises microbial structures while turbidity consumes disinfectant before contact completes, so cloudy water with uncertain chlorine residual becomes a readable signal rather than a mysterious fault for the relief volunteer. Findings indicate that drinking immediately after adding a tablet causes preventable loss, while steady control of acidity and storage container cleanliness stabilises emergency water disinfection across repeated checks. Evidence confirms that averages hide distribution, because contact time and temperature vary between days, batches, rooms and users in an emergency water container. The conclusion is that a modest auditable checklist for emergency water disinfection, reviewed each week by the relief volunteer, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of tablet dose, water turbidity and cloudy water with uncertain chlorine residual that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "chlorine tablets",
+        "water disinfection",
+        "turbidity",
+        "contact time"
+      ],
+      "code": "L49hmThv7dF0"
+    },
+    {
+      "slug": "chocolate-bloom-appearing-when-cocoa-butter-crystals-migrate-during-warm-storage",
+      "title": "Chocolate bloom appearing when cocoa butter crystals migrate during warm storage",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify chocolate bloom appearing when cocoa butter crystals migrate during warm storage through storage temperature, temperature cycling and the routine decisions of the chocolatier in a confectionery storage cupboard. The approach joined a structured survey of guidance on chocolate bloom formation with worked checks, denominators, thresholds and sensitivity tests around tempering quality and humidity. The method selected sources that defined storage temperature precisely, reported samples openly and stated limitations for a confectionery storage cupboard and similar settings. Results show that unstable cocoa butter crystals transform and fat migrates to the surface as pale streaks, so grey white film on chocolate bars becomes a readable signal rather than a mysterious fault for the chocolatier. Findings indicate that storing chocolate beside a warm oven causes preventable loss, while steady control of shelf time and fat composition stabilises chocolate bloom formation across repeated checks. Evidence confirms that averages hide distribution, because temperature cycling and humidity vary between days, batches, rooms and users in a confectionery storage cupboard. The conclusion is that a modest auditable checklist for chocolate bloom formation, reviewed each week by the chocolatier, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of storage temperature, tempering quality and grey white film on chocolate bars that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "chocolate bloom",
+        "cocoa butter",
+        "crystal forms",
+        "tempering"
+      ],
+      "code": "g6ALOjx6xm9F"
+    },
+    {
+      "slug": "citric-acid-descaling-of-a-clogged-shower-head-and-the-restored-spray-pattern",
+      "title": "Citric acid descaling of a clogged shower head and the restored spray pattern",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify citric acid descaling of a clogged shower head and the restored spray pattern through acid concentration, soaking time and the routine decisions of the homeowner in a bathroom shower cubicle. The approach joined a structured survey of guidance on shower head descaling with worked checks, denominators, thresholds and sensitivity tests around water hardness and nozzle diameter. The method selected sources that defined acid concentration precisely, reported samples openly and stated limitations for a bathroom shower cubicle and similar settings. Results show that citric acid chelates calcium ions while dissolving carbonate scale inside narrow nozzles, so weak sideways jets and white crust around nozzle holes becomes a readable signal rather than a mysterious fault for the homeowner. Findings indicate that using vinegar on natural stone nearby causes preventable loss, while steady control of rinse volume and deposit thickness stabilises shower head descaling across repeated checks. Evidence confirms that averages hide distribution, because soaking time and nozzle diameter vary between days, batches, rooms and users in a bathroom shower cubicle. The conclusion is that a modest auditable checklist for shower head descaling, reviewed each week by the homeowner, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of acid concentration, water hardness and weak sideways jets and white crust around nozzle holes that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "shower descaling",
+        "citric acid",
+        "carbonate scale",
+        "water hardness"
+      ],
+      "code": "QKttfEwTtmjD"
+    },
+    {
+      "slug": "coffee-grind-size-and-extraction-balance-between-sourness-and-bitterness",
+      "title": "Coffee grind size and extraction balance between sourness and bitterness",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify coffee grind size and extraction balance between sourness and bitterness through grind size, water temperature and the routine decisions of the home barista in a kitchen coffee counter. The approach joined a structured survey of guidance on coffee extraction balance with worked checks, denominators, thresholds and sensitivity tests around brew ratio and contact time. The method selected sources that defined grind size precisely, reported samples openly and stated limitations for a kitchen coffee counter and similar settings. Results show that particle size sets surface area and flow resistance so water extracts solutes unevenly when grind is wrong, so sour thin coffee or bitter drying aftertaste becomes a readable signal rather than a mysterious fault for the home barista. Findings indicate that changing dose and grind at the same time causes preventable loss, while steady control of agitation and bean freshness stabilises coffee extraction balance across repeated checks. Evidence confirms that averages hide distribution, because water temperature and contact time vary between days, batches, rooms and users in a kitchen coffee counter. The conclusion is that a modest auditable checklist for coffee extraction balance, reviewed each week by the home barista, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of grind size, brew ratio and sour thin coffee or bitter drying aftertaste that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "coffee extraction",
+        "grind size",
+        "brew ratio",
+        "soluble compounds"
+      ],
+      "code": "spNuqVNsfPHT"
+    },
+    {
+      "slug": "cornflour-slurry-thickening-a-stir-fry-sauce-and-setting-as-it-cools",
+      "title": "Cornflour slurry thickening a stir fry sauce and setting as it cools",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify cornflour slurry thickening a stir fry sauce and setting as it cools through slurry ratio, sauce temperature and the routine decisions of the cook in a wok station in a home kitchen. The approach joined a structured survey of guidance on cornflour sauce thickening with worked checks, denominators, thresholds and sensitivity tests around stirring speed and acid content. The method selected sources that defined slurry ratio precisely, reported samples openly and stated limitations for a wok station in a home kitchen and similar settings. Results show that starch granules swell and leak amylose chains that entangle and raise sauce viscosity, so glossy sauce turning gluey on the plate becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that adding dry powder straight to the wok causes preventable loss, while steady control of holding time and cooling rate stabilises cornflour sauce thickening across repeated checks. Evidence confirms that averages hide distribution, because sauce temperature and acid content vary between days, batches, rooms and users in a wok station in a home kitchen. The conclusion is that a modest auditable checklist for cornflour sauce thickening, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of slurry ratio, stirring speed and glossy sauce turning gluey on the plate that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "cornflour",
+        "starch gelatinisation",
+        "sauce viscosity",
+        "retrogradation"
+      ],
+      "code": "vAyusjepDaTx"
+    },
+    {
+      "slug": "cream-of-tartar-stabilising-egg-white-foam-in-a-meringue-bowl",
+      "title": "Cream of tartar stabilising egg white foam in a meringue bowl",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify cream of tartar stabilising egg white foam in a meringue bowl through acid dose, whisking speed and the routine decisions of the pastry cook in a bakery mixing station. The approach joined a structured survey of guidance on meringue foam stability with worked checks, denominators, thresholds and sensitivity tests around sugar timing and egg temperature. The method selected sources that defined acid dose precisely, reported samples openly and stated limitations for a bakery mixing station and similar settings. Results show that acid lowers egg white pH and helps unfolded proteins form resilient films around air bubbles, so weeping meringue and coarse collapsing foam becomes a readable signal rather than a mysterious fault for the pastry cook. Findings indicate that adding sugar before any foam forms causes preventable loss, while steady control of fat contamination and humidity stabilises meringue foam stability across repeated checks. Evidence confirms that averages hide distribution, because whisking speed and egg temperature vary between days, batches, rooms and users in a bakery mixing station. The conclusion is that a modest auditable checklist for meringue foam stability, reviewed each week by the pastry cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of acid dose, sugar timing and weeping meringue and coarse collapsing foam that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "meringue",
+        "cream of tartar",
+        "egg white foam",
+        "protein films"
+      ],
+      "code": "RtqcXdyYNf9e"
+    },
+    {
+      "slug": "dawn-oxygen-sag-in-a-garden-pond-after-night-time-respiration",
+      "title": "Dawn oxygen sag in a garden pond after night time respiration",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify dawn oxygen sag in a garden pond after night time respiration through plant density, water temperature and the routine decisions of the pond keeper in a garden pond at first light. The approach joined a structured survey of guidance on pond oxygen dynamics with worked checks, denominators, thresholds and sensitivity tests around organic load and pond depth. The method selected sources that defined plant density precisely, reported samples openly and stated limitations for a garden pond at first light and similar settings. Results show that plants and microbes consume oxygen overnight while photosynthesis stops until daylight returns, so fish gasping at the surface at dawn becomes a readable signal rather than a mysterious fault for the pond keeper. Findings indicate that feeding fish heavily before warm nights causes preventable loss, while steady control of wind mixing and algae bloom stabilises pond oxygen dynamics across repeated checks. Evidence confirms that averages hide distribution, because water temperature and pond depth vary between days, batches, rooms and users in a garden pond at first light. The conclusion is that a modest auditable checklist for pond oxygen dynamics, reviewed each week by the pond keeper, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of plant density, organic load and fish gasping at the surface at dawn that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "pond oxygen",
+        "respiration",
+        "photosynthesis",
+        "fish health"
+      ],
+      "code": "EYS14a8J1ymg"
+    },
+    {
+      "slug": "dishwasher-salt-regenerating-the-ion-exchange-resin-in-a-built-in-softener",
+      "title": "Dishwasher salt regenerating the ion exchange resin in a built in softener",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify dishwasher salt regenerating the ion exchange resin in a built in softener through brine concentration, resin capacity and the routine decisions of the appliance technician in a kitchen dishwasher sump. The approach joined a structured survey of guidance on dishwasher resin regeneration with worked checks, denominators, thresholds and sensitivity tests around incoming hardness and regeneration frequency. The method selected sources that defined brine concentration precisely, reported samples openly and stated limitations for a kitchen dishwasher sump and similar settings. Results show that sodium ions from brine displace calcium and magnesium ions captured by the resin beads, so white spots returning on glasses despite detergent becomes a readable signal rather than a mysterious fault for the appliance technician. Findings indicate that using table salt with anti caking additives causes preventable loss, while steady control of rinse aid dose and water temperature stabilises dishwasher resin regeneration across repeated checks. Evidence confirms that averages hide distribution, because resin capacity and regeneration frequency vary between days, batches, rooms and users in a kitchen dishwasher sump. The conclusion is that a modest auditable checklist for dishwasher resin regeneration, reviewed each week by the appliance technician, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of brine concentration, incoming hardness and white spots returning on glasses despite detergent that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "dishwasher salt",
+        "ion exchange",
+        "water softener",
+        "resin regeneration"
+      ],
+      "code": "nulIYzodb0c7"
+    },
+    {
+      "slug": "drip-irrigation-emitters-clogging-with-carbonate-deposits-from-hard-water",
+      "title": "Drip irrigation emitters clogging with carbonate deposits from hard water",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify drip irrigation emitters clogging with carbonate deposits from hard water through water hardness, filtration grade and the routine decisions of the gardener in a vegetable bed with drip lines. The approach joined a structured survey of guidance on drip emitter clogging with worked checks, denominators, thresholds and sensitivity tests around operating pressure and fertiliser injection. The method selected sources that defined water hardness precisely, reported samples openly and stated limitations for a vegetable bed with drip lines and similar settings. Results show that pressure drop and warming precipitate calcium carbonate inside narrow emitter labyrinths, so dry plants beside emitters that still drip elsewhere becomes a readable signal rather than a mysterious fault for the gardener. Findings indicate that running unfiltered borehole water through emitters causes preventable loss, while steady control of flushing frequency and sun exposure stabilises drip emitter clogging across repeated checks. Evidence confirms that averages hide distribution, because filtration grade and fertiliser injection vary between days, batches, rooms and users in a vegetable bed with drip lines. The conclusion is that a modest auditable checklist for drip emitter clogging, reviewed each week by the gardener, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of water hardness, operating pressure and dry plants beside emitters that still drip elsewhere that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "drip irrigation",
+        "emitter clogging",
+        "calcium carbonate",
+        "hard water"
+      ],
+      "code": "NpbMfEQOERyf"
+    },
+    {
+      "slug": "egg-yolk-lecithin-holding-oil-droplets-apart-in-whisked-mayonnaise",
+      "title": "Egg yolk lecithin holding oil droplets apart in whisked mayonnaise",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify egg yolk lecithin holding oil droplets apart in whisked mayonnaise through oil addition rate, yolk temperature and the routine decisions of the cook in a mixing bowl on a kitchen counter. The approach joined a structured survey of guidance on mayonnaise emulsion stability with worked checks, denominators, thresholds and sensitivity tests around acid dose and whisking speed. The method selected sources that defined oil addition rate precisely, reported samples openly and stated limitations for a mixing bowl on a kitchen counter and similar settings. Results show that lecithin and yolk proteins coat oil droplets and stop them merging into a separate layer, so thin sauce splitting into oil and watery streaks becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that pouring oil in a fast stream at the start causes preventable loss, while steady control of droplet size and storage temperature stabilises mayonnaise emulsion stability across repeated checks. Evidence confirms that averages hide distribution, because yolk temperature and whisking speed vary between days, batches, rooms and users in a mixing bowl on a kitchen counter. The conclusion is that a modest auditable checklist for mayonnaise emulsion stability, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of oil addition rate, acid dose and thin sauce splitting into oil and watery streaks that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "mayonnaise",
+        "lecithin",
+        "oil emulsion",
+        "droplet stability"
+      ],
+      "code": "7JzmbK7zNfkT"
+    },
+    {
+      "slug": "emulsifying-salts-keeping-processed-cheese-slices-smooth-when-melted",
+      "title": "Emulsifying salts keeping processed cheese slices smooth when melted",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify emulsifying salts keeping processed cheese slices smooth when melted through emulsifying salt type, moisture content and the routine decisions of the sandwich maker in a sandwich grill in a cafe kitchen. The approach joined a structured survey of guidance on processed cheese melting with worked checks, denominators, thresholds and sensitivity tests around heating rate and slice thickness. The method selected sources that defined emulsifying salt type precisely, reported samples openly and stated limitations for a sandwich grill in a cafe kitchen and similar settings. Results show that citrate and phosphate salts sequester calcium and let casein coat fat droplets evenly, so oily separation and rubbery cheese strands becomes a readable signal rather than a mysterious fault for the sandwich maker. Findings indicate that overheating slices until fat pools causes preventable loss, while steady control of storage temperature and cheese age blend stabilises processed cheese melting across repeated checks. Evidence confirms that averages hide distribution, because moisture content and slice thickness vary between days, batches, rooms and users in a sandwich grill in a cafe kitchen. The conclusion is that a modest auditable checklist for processed cheese melting, reviewed each week by the sandwich maker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of emulsifying salt type, heating rate and oily separation and rubbery cheese strands that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "processed cheese",
+        "emulsifying salts",
+        "casein",
+        "fat emulsion"
+      ],
+      "code": "ow7IpTF0lHPO"
+    },
+    {
+      "slug": "frozen-berries-weeping-juice-after-thawing-through-ice-crystal-damage",
+      "title": "Frozen berries weeping juice after thawing through ice crystal damage",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify frozen berries weeping juice after thawing through ice crystal damage through freezing rate, storage temperature swings and the routine decisions of the baker in a freezer drawer in a home kitchen. The approach joined a structured survey of guidance on thawed berry texture with worked checks, denominators, thresholds and sensitivity tests around berry ripeness and thawing method. The method selected sources that defined freezing rate precisely, reported samples openly and stated limitations for a freezer drawer in a home kitchen and similar settings. Results show that ice crystals rupture berry cell walls so juice escapes when frozen fruit thaws, so puddles of juice and collapsed berries in a bowl becomes a readable signal rather than a mysterious fault for the baker. Findings indicate that thawing berries in a warm room uncovered causes preventable loss, while steady control of sugar coating and package sealing stabilises thawed berry texture across repeated checks. Evidence confirms that averages hide distribution, because storage temperature swings and thawing method vary between days, batches, rooms and users in a freezer drawer in a home kitchen. The conclusion is that a modest auditable checklist for thawed berry texture, reviewed each week by the baker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of freezing rate, berry ripeness and puddles of juice and collapsed berries in a bowl that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "frozen berries",
+        "ice crystals",
+        "cell damage",
+        "thawing"
+      ],
+      "code": "3kqCFZ5bL2bY"
+    },
+    {
+      "slug": "gelatine-blooming-in-cold-water-before-melting-into-a-fruit-jelly",
+      "title": "Gelatine blooming in cold water before melting into a fruit jelly",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify gelatine blooming in cold water before melting into a fruit jelly through blooming time, water ratio and the routine decisions of the home cook in a dessert preparation counter. The approach joined a structured survey of guidance on gelatine gel preparation with worked checks, denominators, thresholds and sensitivity tests around melting temperature and fruit acidity. The method selected sources that defined blooming time precisely, reported samples openly and stated limitations for a dessert preparation counter and similar settings. Results show that gelatine granules hydrate and swell so protein chains disperse evenly when warmed gently, so rubbery lumps floating in unset jelly becomes a readable signal rather than a mysterious fault for the home cook. Findings indicate that dumping powder straight into hot juice causes preventable loss, while steady control of enzyme content and chilling rate stabilises gelatine gel preparation across repeated checks. Evidence confirms that averages hide distribution, because water ratio and fruit acidity vary between days, batches, rooms and users in a dessert preparation counter. The conclusion is that a modest auditable checklist for gelatine gel preparation, reviewed each week by the home cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of blooming time, melting temperature and rubbery lumps floating in unset jelly that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "gelatine",
+        "blooming",
+        "fruit jelly",
+        "protein gel"
+      ],
+      "code": "FDUysPi6hUoq"
+    },
+    {
+      "slug": "honey-crystallising-in-the-jar-as-glucose-separates-from-fructose-syrup",
+      "title": "Honey crystallising in the jar as glucose separates from fructose syrup",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify honey crystallising in the jar as glucose separates from fructose syrup through glucose ratio, storage temperature and the routine decisions of the beekeeper in a pantry shelf with honey jars. The approach joined a structured survey of guidance on honey crystallisation with worked checks, denominators, thresholds and sensitivity tests around seed crystals and moisture content. The method selected sources that defined glucose ratio precisely, reported samples openly and stated limitations for a pantry shelf with honey jars and similar settings. Results show that supersaturated glucose forms crystals while fructose rich liquid remains around the growing grains, so gritty pale layer spreading through the jar becomes a readable signal rather than a mysterious fault for the beekeeper. Findings indicate that heating honey hard in a microwave causes preventable loss, while steady control of jar agitation and honey variety stabilises honey crystallisation across repeated checks. Evidence confirms that averages hide distribution, because storage temperature and moisture content vary between days, batches, rooms and users in a pantry shelf with honey jars. The conclusion is that a modest auditable checklist for honey crystallisation, reviewed each week by the beekeeper, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of glucose ratio, seed crystals and gritty pale layer spreading through the jar that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "honey crystals",
+        "glucose saturation",
+        "fructose syrup",
+        "storage temperature"
+      ],
+      "code": "RR5ueTx9ZSGh"
+    },
+    {
+      "slug": "hydrogen-peroxide-contact-lens-disinfection-and-the-catalytic-neutralising-disc",
+      "title": "Hydrogen peroxide contact lens disinfection and the catalytic neutralising disc",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify hydrogen peroxide contact lens disinfection and the catalytic neutralising disc through peroxide strength, soaking time and the routine decisions of the lens wearer in a bathroom cabinet shelf. The approach joined a structured survey of guidance on peroxide lens disinfection with worked checks, denominators, thresholds and sensitivity tests around disc age and case venting. The method selected sources that defined peroxide strength precisely, reported samples openly and stated limitations for a bathroom cabinet shelf and similar settings. Results show that a platinum coated disc catalyses peroxide decomposition into water and oxygen after disinfection, so bubbling in the lens case during neutralisation becomes a readable signal rather than a mysterious fault for the lens wearer. Findings indicate that rinsing lenses with tap water causes preventable loss, while steady control of lens material and rinse solution stabilises peroxide lens disinfection across repeated checks. Evidence confirms that averages hide distribution, because soaking time and case venting vary between days, batches, rooms and users in a bathroom cabinet shelf. The conclusion is that a modest auditable checklist for peroxide lens disinfection, reviewed each week by the lens wearer, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of peroxide strength, disc age and bubbling in the lens case during neutralisation that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "contact lenses",
+        "hydrogen peroxide",
+        "neutralisation",
+        "catalytic disc"
+      ],
+      "code": "LZ7e39KAqob0"
+    },
+    {
+      "slug": "hydroponic-nutrient-solution-conductivity-drifting-as-roots-absorb-selected-ions",
+      "title": "Hydroponic nutrient solution conductivity drifting as roots absorb selected ions",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify hydroponic nutrient solution conductivity drifting as roots absorb selected ions through conductivity level, solution acidity and the routine decisions of the science teacher in a classroom hydroponic trough. The approach joined a structured survey of guidance on hydroponic solution management with worked checks, denominators, thresholds and sensitivity tests around reservoir volume and plant growth stage. The method selected sources that defined conductivity level precisely, reported samples openly and stated limitations for a classroom hydroponic trough and similar settings. Results show that roots absorb nitrate potassium and water at different rates so conductivity and acidity drift apart, so leaf tip burn beside a normal conductivity reading becomes a readable signal rather than a mysterious fault for the science teacher. Findings indicate that topping up with full strength solution every time causes preventable loss, while steady control of top up water quality and temperature stabilises hydroponic solution management across repeated checks. Evidence confirms that averages hide distribution, because solution acidity and plant growth stage vary between days, batches, rooms and users in a classroom hydroponic trough. The conclusion is that a modest auditable checklist for hydroponic solution management, reviewed each week by the science teacher, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of conductivity level, reservoir volume and leaf tip burn beside a normal conductivity reading that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "hydroponics",
+        "conductivity",
+        "nutrient solution",
+        "root uptake"
+      ],
+      "code": "g8gmfjQbrA7u"
+    },
+    {
+      "slug": "ice-cream-churn-speed-and-the-size-of-ice-crystals-on-the-tongue",
+      "title": "Ice cream churn speed and the size of ice crystals on the tongue",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify ice cream churn speed and the size of ice crystals on the tongue through churn speed, freezing rate and the routine decisions of the dessert maker in a counter top ice cream maker. The approach joined a structured survey of guidance on ice cream crystal size with worked checks, denominators, thresholds and sensitivity tests around sugar content and fat content. The method selected sources that defined churn speed precisely, reported samples openly and stated limitations for a counter top ice cream maker and similar settings. Results show that rapid freezing and scraping keep ice crystals small while fat globules stabilise air bubbles, so icy coarse texture in homemade ice cream becomes a readable signal rather than a mysterious fault for the dessert maker. Findings indicate that churning a warm base in a half frozen bowl causes preventable loss, while steady control of overrun and storage temperature stabilises ice cream crystal size across repeated checks. Evidence confirms that averages hide distribution, because freezing rate and fat content vary between days, batches, rooms and users in a counter top ice cream maker. The conclusion is that a modest auditable checklist for ice cream crystal size, reviewed each week by the dessert maker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of churn speed, sugar content and icy coarse texture in homemade ice cream that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "ice cream",
+        "ice crystals",
+        "churning",
+        "fat globules"
+      ],
+      "code": "HmklEmRSWgT1"
+    },
+    {
+      "slug": "kombucha-acidity-rising-as-acetic-bacteria-work-on-sweetened-tea",
+      "title": "Kombucha acidity rising as acetic bacteria work on sweetened tea",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify kombucha acidity rising as acetic bacteria work on sweetened tea through fermentation time, temperature and the routine decisions of the home fermenter in a fermentation jar on a kitchen shelf. The approach joined a structured survey of guidance on kombucha acid production with worked checks, denominators, thresholds and sensitivity tests around oxygen access and sugar dose. The method selected sources that defined fermentation time precisely, reported samples openly and stated limitations for a fermentation jar on a kitchen shelf and similar settings. Results show that yeasts make ethanol and acetic bacteria oxidise it to acetic acid in the presence of oxygen, so vinegary brew and a thickening surface culture becomes a readable signal rather than a mysterious fault for the home fermenter. Findings indicate that sealing the jar airtight during primary fermentation causes preventable loss, while steady control of starter acidity and tea strength stabilises kombucha acid production across repeated checks. Evidence confirms that averages hide distribution, because temperature and sugar dose vary between days, batches, rooms and users in a fermentation jar on a kitchen shelf. The conclusion is that a modest auditable checklist for kombucha acid production, reviewed each week by the home fermenter, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of fermentation time, oxygen access and vinegary brew and a thickening surface culture that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "kombucha",
+        "acetic acid",
+        "fermentation culture",
+        "brewed tea"
+      ],
+      "code": "8vIfV2ByAdet"
+    },
+    {
+      "slug": "linseed-oil-finishing-a-wooden-chopping-board-against-water-uptake",
+      "title": "Linseed oil finishing a wooden chopping board against water uptake",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify linseed oil finishing a wooden chopping board against water uptake through oil coats, curing time and the routine decisions of the cook in a woodwork bench in a kitchen. The approach joined a structured survey of guidance on chopping board oil finish with worked checks, denominators, thresholds and sensitivity tests around wood species and sanding grit. The method selected sources that defined oil coats precisely, reported samples openly and stated limitations for a woodwork bench in a kitchen and similar settings. Results show that drying oil polymerises inside wood pores and slows water entry during washing and food preparation, so pale dry patches and raised grain on the board becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that soaking the board in a sink of water causes preventable loss, while steady control of washing method and knife damage stabilises chopping board oil finish across repeated checks. Evidence confirms that averages hide distribution, because curing time and sanding grit vary between days, batches, rooms and users in a woodwork bench in a kitchen. The conclusion is that a modest auditable checklist for chopping board oil finish, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of oil coats, wood species and pale dry patches and raised grain on the board that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "linseed oil",
+        "wood finish",
+        "chopping board",
+        "polymerisation"
+      ],
+      "code": "O2sQtKGvssgO"
+    },
+    {
+      "slug": "magnesium-oxide-smoke-escaping-from-a-crucible-during-strong-heating",
+      "title": "Magnesium oxide smoke escaping from a crucible during strong heating",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify magnesium oxide smoke escaping from a crucible during strong heating through lid lifting frequency, heating intensity and the routine decisions of the chemistry student in a school fume cupboard bench. The approach joined a structured survey of guidance on magnesium burning mass with worked checks, denominators, thresholds and sensitivity tests around magnesium mass and air access. The method selected sources that defined lid lifting frequency precisely, reported samples openly and stated limitations for a school fume cupboard bench and similar settings. Results show that magnesium reacts with oxygen and some oxide escapes as white smoke when the lid lifts, so white smoke curling from a hot crucible becomes a readable signal rather than a mysterious fault for the chemistry student. Findings indicate that lifting the lid fully during vigorous burning causes preventable loss, while steady control of cooling time and balance precision stabilises magnesium burning mass across repeated checks. Evidence confirms that averages hide distribution, because heating intensity and air access vary between days, batches, rooms and users in a school fume cupboard bench. The conclusion is that a modest auditable checklist for magnesium burning mass, reviewed each week by the chemistry student, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of lid lifting frequency, magnesium mass and white smoke curling from a hot crucible that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "magnesium oxide",
+        "crucible heating",
+        "mass change",
+        "school chemistry"
+      ],
+      "code": "13qjVqYehLwx"
+    },
+    {
+      "slug": "marmalade-peel-pectin-setting-the-gel-and-carrying-bitter-citrus-compounds",
+      "title": "Marmalade peel pectin setting the gel and carrying bitter citrus compounds",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify marmalade peel pectin setting the gel and carrying bitter citrus compounds through pectin extraction, sugar ratio and the routine decisions of the preserver in a preserving pan in a farmhouse kitchen. The approach joined a structured survey of guidance on marmalade gel setting with worked checks, denominators, thresholds and sensitivity tests around acid level and boiling time. The method selected sources that defined pectin extraction precisely, reported samples openly and stated limitations for a preserving pan in a farmhouse kitchen and similar settings. Results show that pectin from peel and pith forms a network with sugar and acid as the preserve cools, so runny marmalade or a rubbery over set jar becomes a readable signal rather than a mysterious fault for the preserver. Findings indicate that adding sugar before peel softens causes preventable loss, while steady control of peel thickness and setting temperature stabilises marmalade gel setting across repeated checks. Evidence confirms that averages hide distribution, because sugar ratio and boiling time vary between days, batches, rooms and users in a preserving pan in a farmhouse kitchen. The conclusion is that a modest auditable checklist for marmalade gel setting, reviewed each week by the preserver, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of pectin extraction, acid level and runny marmalade or a rubbery over set jar that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "marmalade",
+        "pectin gel",
+        "citrus peel",
+        "preserving"
+      ],
+      "code": "idEjmY8SM0R2"
+    },
+    {
+      "slug": "milk-skin-forming-on-heated-milk-through-denatured-whey-proteins",
+      "title": "Milk skin forming on heated milk through denatured whey proteins",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify milk skin forming on heated milk through denatured whey proteins through heating rate, final temperature and the routine decisions of the cook in a saucepan on a domestic hob. The approach joined a structured survey of guidance on heated milk skin with worked checks, denominators, thresholds and sensitivity tests around stirring frequency and milk fat content. The method selected sources that defined heating rate precisely, reported samples openly and stated limitations for a saucepan on a domestic hob and similar settings. Results show that heat denatures whey proteins that gather with fat at the surface and dry into a film, so a wrinkled skin on cooling hot milk becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that boiling milk hard without stirring causes preventable loss, while steady control of surface exposure and holding time stabilises heated milk skin across repeated checks. Evidence confirms that averages hide distribution, because final temperature and milk fat content vary between days, batches, rooms and users in a saucepan on a domestic hob. The conclusion is that a modest auditable checklist for heated milk skin, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of heating rate, stirring frequency and a wrinkled skin on cooling hot milk that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "milk proteins",
+        "whey denaturation",
+        "surface film",
+        "heated milk"
+      ],
+      "code": "hlbm7EKC6TRm"
+    },
+    {
+      "slug": "nitrile-laboratory-gloves-swelling-after-contact-with-organic-solvents",
+      "title": "Nitrile laboratory gloves swelling after contact with organic solvents",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify nitrile laboratory gloves swelling after contact with organic solvents through solvent type, contact time and the routine decisions of the laboratory technician in a school laboratory bench. The approach joined a structured survey of guidance on glove solvent resistance with worked checks, denominators, thresholds and sensitivity tests around glove thickness and temperature. The method selected sources that defined solvent type precisely, reported samples openly and stated limitations for a school laboratory bench and similar settings. Results show that solvents permeate nitrile polymer and swell the glove while reducing barrier protection, so tacky stretched gloves after solvent handling becomes a readable signal rather than a mysterious fault for the laboratory technician. Findings indicate that reusing disposable gloves after solvent contact causes preventable loss, while steady control of mechanical stress and change frequency stabilises glove solvent resistance across repeated checks. Evidence confirms that averages hide distribution, because contact time and temperature vary between days, batches, rooms and users in a school laboratory bench. The conclusion is that a modest auditable checklist for glove solvent resistance, reviewed each week by the laboratory technician, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of solvent type, glove thickness and tacky stretched gloves after solvent handling that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "nitrile gloves",
+        "solvent permeation",
+        "laboratory safety",
+        "barrier protection"
+      ],
+      "code": "jtejo2PyM1PT"
+    },
+    {
+      "slug": "rinsing-a-burette-with-distilled-water-and-diluting-the-titrant-inside",
+      "title": "Rinsing a burette with distilled water and diluting the titrant inside",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify rinsing a burette with distilled water and diluting the titrant inside through rinse solution choice, residual volume and the routine decisions of the chemistry student in a school titration bench. The approach joined a structured survey of guidance on burette rinsing error with worked checks, denominators, thresholds and sensitivity tests around titrant concentration and tip filling. The method selected sources that defined rinse solution choice precisely, reported samples openly and stated limitations for a school titration bench and similar settings. Results show that residual rinse water dilutes titrant near the tip and biases early titre readings, so titres drifting upward across repeat runs becomes a readable signal rather than a mysterious fault for the chemistry student. Findings indicate that rinsing the burette with distilled water before filling causes preventable loss, while steady control of reading technique and repeat agreement stabilises burette rinsing error across repeated checks. Evidence confirms that averages hide distribution, because residual volume and tip filling vary between days, batches, rooms and users in a school titration bench. The conclusion is that a modest auditable checklist for burette rinsing error, reviewed each week by the chemistry student, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of rinse solution choice, titrant concentration and titres drifting upward across repeat runs that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "burette rinsing",
+        "titration error",
+        "titrant dilution",
+        "school laboratory"
+      ],
+      "code": "5B8pOmsBi0d6"
+    },
+    {
+      "slug": "rinsing-rice-grains-to-remove-surface-starch-before-absorption-cooking",
+      "title": "Rinsing rice grains to remove surface starch before absorption cooking",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify rinsing rice grains to remove surface starch before absorption cooking through rinse cycles, water ratio and the routine decisions of the home cook in a kitchen sink with a sieve. The approach joined a structured survey of guidance on rice rinsing practice with worked checks, denominators, thresholds and sensitivity tests around grain variety and soaking time. The method selected sources that defined rinse cycles precisely, reported samples openly and stated limitations for a kitchen sink with a sieve and similar settings. Results show that rinsing washes away loose surface starch that would glue grains together during steaming, so sticky clumps instead of separate grains becomes a readable signal rather than a mysterious fault for the home cook. Findings indicate that stirring rice repeatedly during absorption causes preventable loss, while steady control of resting time and lid seal stabilises rice rinsing practice across repeated checks. Evidence confirms that averages hide distribution, because water ratio and soaking time vary between days, batches, rooms and users in a kitchen sink with a sieve. The conclusion is that a modest auditable checklist for rice rinsing practice, reviewed each week by the home cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of rinse cycles, grain variety and sticky clumps instead of separate grains that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "rice starch",
+        "rinsing grains",
+        "absorption cooking",
+        "amylose"
+      ],
+      "code": "XkHASPiQnA4L"
+    },
+    {
+      "slug": "rubber-bands-cracking-in-a-drawer-through-ozone-attack-on-double-bonds",
+      "title": "Rubber bands cracking in a drawer through ozone attack on double bonds",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT309",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify rubber bands cracking in a drawer through ozone attack on double bonds through ozone exposure, stretch state and the routine decisions of the office worker in an office desk drawer. The approach joined a structured survey of guidance on rubber band ageing with worked checks, denominators, thresholds and sensitivity tests around storage temperature and sunlight. The method selected sources that defined ozone exposure precisely, reported samples openly and stated limitations for an office desk drawer and similar settings. Results show that ozone cleaves carbon double bonds in natural rubber and cracks grow under stretch, so bands snapping when stretched around files becomes a readable signal rather than a mysterious fault for the office worker. Findings indicate that storing bands stretched around bundles for years causes preventable loss, while steady control of rubber age and oil contact stabilises rubber band ageing across repeated checks. Evidence confirms that averages hide distribution, because stretch state and sunlight vary between days, batches, rooms and users in an office desk drawer. The conclusion is that a modest auditable checklist for rubber band ageing, reviewed each week by the office worker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of ozone exposure, storage temperature and bands snapping when stretched around files that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "rubber ageing",
+        "ozone cracking",
+        "natural rubber",
+        "storage"
+      ],
+      "code": "IJdf3oBxn2iq"
+    },
+    {
+      "slug": "silica-gel-packets-and-humidity-indicator-cards-inside-a-camera-bag",
+      "title": "Silica gel packets and humidity indicator cards inside a camera bag",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify silica gel packets and humidity indicator cards inside a camera bag through packet mass, bag sealing and the routine decisions of the photographer in a padded camera bag. The approach joined a structured survey of guidance on dry storage for lenses with worked checks, denominators, thresholds and sensitivity tests around ambient humidity and opening frequency. The method selected sources that defined packet mass precisely, reported samples openly and stated limitations for a padded camera bag and similar settings. Results show that silica gel adsorbs water vapour onto a vast internal surface and lowers bag humidity, so fogged lens elements and musty foam padding becomes a readable signal rather than a mysterious fault for the photographer. Findings indicate that using torn packets near lens glass causes preventable loss, while steady control of gel saturation and storage temperature stabilises dry storage for lenses across repeated checks. Evidence confirms that averages hide distribution, because bag sealing and opening frequency vary between days, batches, rooms and users in a padded camera bag. The conclusion is that a modest auditable checklist for dry storage for lenses, reviewed each week by the photographer, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of packet mass, ambient humidity and fogged lens elements and musty foam padding that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "silica gel",
+        "humidity control",
+        "camera storage",
+        "adsorption"
+      ],
+      "code": "9xhbswmX4cgQ"
+    },
+    {
+      "slug": "silicone-baking-moulds-absorbing-odours-from-spiced-roasting-juices",
+      "title": "Silicone baking moulds absorbing odours from spiced roasting juices",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify silicone baking moulds absorbing odours from spiced roasting juices through roasting temperature, spice load and the routine decisions of the baker in a kitchen cupboard with baking moulds. The approach joined a structured survey of guidance on silicone mould odour with worked checks, denominators, thresholds and sensitivity tests around washing method and storage ventilation. The method selected sources that defined roasting temperature precisely, reported samples openly and stated limitations for a kitchen cupboard with baking moulds and similar settings. Results show that silicone polymer absorbs volatile aroma compounds and releases them during later baking, so garlic smell lingering in a cake mould becomes a readable signal rather than a mysterious fault for the baker. Findings indicate that using the same mould for fish and cakes causes preventable loss, while steady control of mould age and surface damage stabilises silicone mould odour across repeated checks. Evidence confirms that averages hide distribution, because spice load and storage ventilation vary between days, batches, rooms and users in a kitchen cupboard with baking moulds. The conclusion is that a modest auditable checklist for silicone mould odour, reviewed each week by the baker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of roasting temperature, washing method and garlic smell lingering in a cake mould that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "silicone moulds",
+        "odour absorption",
+        "polymer sorption",
+        "baking equipment"
+      ],
+      "code": "Wd9hoty8vlCh"
+    },
+    {
+      "slug": "soap-scum-rings-in-a-bath-from-calcium-salts-of-fatty-acids",
+      "title": "Soap scum rings in a bath from calcium salts of fatty acids",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify soap scum rings in a bath from calcium salts of fatty acids through water hardness, soap dose and the routine decisions of the homeowner in a family bathroom bath. The approach joined a structured survey of guidance on soap scum formation with worked checks, denominators, thresholds and sensitivity tests around bath oils and rinsing habit. The method selected sources that defined water hardness precisely, reported samples openly and stated limitations for a family bathroom bath and similar settings. Results show that calcium and magnesium ions precipitate fatty acid salts from soap onto bath surfaces, so grey ring at the waterline after bathing becomes a readable signal rather than a mysterious fault for the homeowner. Findings indicate that using more soap to fight the ring causes preventable loss, while steady control of surface material and water temperature stabilises soap scum formation across repeated checks. Evidence confirms that averages hide distribution, because soap dose and rinsing habit vary between days, batches, rooms and users in a family bathroom bath. The conclusion is that a modest auditable checklist for soap scum formation, reviewed each week by the homeowner, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of water hardness, bath oils and grey ring at the waterline after bathing that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "soap scum",
+        "hard water",
+        "calcium salts",
+        "bath cleaning"
+      ],
+      "code": "BK2dpNzT8quC"
+    },
+    {
+      "slug": "sourdough-starter-feeding-intervals-and-the-acid-load-carried-into-dough",
+      "title": "Sourdough starter feeding intervals and the acid load carried into dough",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify sourdough starter feeding intervals and the acid load carried into dough through feeding ratio, interval length and the routine decisions of the baker in a jar beside a bakery scale. The approach joined a structured survey of guidance on sourdough starter acidity with worked checks, denominators, thresholds and sensitivity tests around flour type and temperature. The method selected sources that defined feeding ratio precisely, reported samples openly and stated limitations for a jar beside a bakery scale and similar settings. Results show that wild yeasts and lactic bacteria produce acids that strengthen flavour but weaken gluten when excessive, so sluggish starter and slack sticky dough becomes a readable signal rather than a mysterious fault for the baker. Findings indicate that keeping starter warm without feeding it causes preventable loss, while steady control of starter hydration and discard practice stabilises sourdough starter acidity across repeated checks. Evidence confirms that averages hide distribution, because interval length and temperature vary between days, batches, rooms and users in a jar beside a bakery scale. The conclusion is that a modest auditable checklist for sourdough starter acidity, reviewed each week by the baker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of feeding ratio, flour type and sluggish starter and slack sticky dough that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "sourdough starter",
+        "lactic bacteria",
+        "acid load",
+        "feeding schedule"
+      ],
+      "code": "xifTAsWOohZb"
+    },
+    {
+      "slug": "stale-bread-crumb-firming-through-starch-retrogradation-and-brief-reheating",
+      "title": "Stale bread crumb firming through starch retrogradation and brief reheating",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify stale bread crumb firming through starch retrogradation and brief reheating through storage temperature, loaf moisture and the routine decisions of the baker in a bread bin on a kitchen counter. The approach joined a structured survey of guidance on bread staling chemistry with worked checks, denominators, thresholds and sensitivity tests around fat content and reheating method. The method selected sources that defined storage temperature precisely, reported samples openly and stated limitations for a bread bin on a kitchen counter and similar settings. Results show that amylopectin chains recrystallise in the crumb and expel water as bread ages after baking, so firm dry crumb even inside a sealed bag becomes a readable signal rather than a mysterious fault for the baker. Findings indicate that storing bread in the refrigerator for softness causes preventable loss, while steady control of slicing time and packaging stabilises bread staling chemistry across repeated checks. Evidence confirms that averages hide distribution, because loaf moisture and reheating method vary between days, batches, rooms and users in a bread bin on a kitchen counter. The conclusion is that a modest auditable checklist for bread staling chemistry, reviewed each week by the baker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of storage temperature, fat content and firm dry crumb even inside a sealed bag that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "bread staling",
+        "starch retrogradation",
+        "amylopectin",
+        "crumb firming"
+      ],
+      "code": "9R85ldkQCRf0"
+    },
+    {
+      "slug": "sugar-perception-balancing-acidity-in-a-long-simmered-tomato-sauce",
+      "title": "Sugar perception balancing acidity in a long simmered tomato sauce",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify sugar perception balancing acidity in a long simmered tomato sauce through simmering time, tomato variety and the routine decisions of the cook in a simmering saucepan in a family kitchen. The approach joined a structured survey of guidance on tomato sauce flavour balance with worked checks, denominators, thresholds and sensitivity tests around sugar addition and salt level. The method selected sources that defined simmering time precisely, reported samples openly and stated limitations for a simmering saucepan in a family kitchen and similar settings. Results show that sweetness suppresses perceived sourness while simmering concentrates acids sugars and savoury compounds together, so sharp sauce that tastes thin despite ripe tomatoes becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that adding sugar before tasting the reduced sauce causes preventable loss, while steady control of fat content and evaporation rate stabilises tomato sauce flavour balance across repeated checks. Evidence confirms that averages hide distribution, because tomato variety and salt level vary between days, batches, rooms and users in a simmering saucepan in a family kitchen. The conclusion is that a modest auditable checklist for tomato sauce flavour balance, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of simmering time, sugar addition and sharp sauce that tastes thin despite ripe tomatoes that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "tomato sauce",
+        "acidity perception",
+        "sugar balance",
+        "simmering"
+      ],
+      "code": "x5JXSjWsLOam"
+    },
+    {
+      "slug": "swimming-pool-ph-drift-as-dissolved-carbon-dioxide-leaves-the-water",
+      "title": "Swimming pool pH drift as dissolved carbon dioxide leaves the water",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify swimming pool pH drift as dissolved carbon dioxide leaves the water through alkalinity level, aeration rate and the routine decisions of the pool operator in an outdoor swimming pool deck. The approach joined a structured survey of guidance on pool pH drift with worked checks, denominators, thresholds and sensitivity tests around water temperature and acid dose. The method selected sources that defined alkalinity level precisely, reported samples openly and stated limitations for an outdoor swimming pool deck and similar settings. Results show that dissolved carbon dioxide escapes from agitated pool water and acidity falls as pH rises, so rising pH readings between acid doses becomes a readable signal rather than a mysterious fault for the pool operator. Findings indicate that chasing pH without measuring alkalinity causes preventable loss, while steady control of chlorine type and rain input stabilises pool pH drift across repeated checks. Evidence confirms that averages hide distribution, because aeration rate and acid dose vary between days, batches, rooms and users in an outdoor swimming pool deck. The conclusion is that a modest auditable checklist for pool pH drift, reviewed each week by the pool operator, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of alkalinity level, water temperature and rising pH readings between acid doses that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "pool pH",
+        "carbon dioxide",
+        "alkalinity",
+        "water balance"
+      ],
+      "code": "JrcC4U5i3WIu"
+    },
+    {
+      "slug": "tea-staining-on-stainless-cutlery-and-the-passive-chromium-oxide-film",
+      "title": "Tea staining on stainless cutlery and the passive chromium oxide film",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify tea staining on stainless cutlery and the passive chromium oxide film through tea exposure time, detergent residue and the routine decisions of the cafe worker in a cafe cutlery tray. The approach joined a structured survey of guidance on stainless steel staining with worked checks, denominators, thresholds and sensitivity tests around water hardness and drying speed. The method selected sources that defined tea exposure time precisely, reported samples openly and stated limitations for a cafe cutlery tray and similar settings. Results show that tannins deposit brown films on steel while the chromium oxide layer resists true corrosion, so rainbow tints and brown spots on spoons becomes a readable signal rather than a mysterious fault for the cafe worker. Findings indicate that leaving cutlery soaking in salty water causes preventable loss, while steady control of steel grade and chloride contact stabilises stainless steel staining across repeated checks. Evidence confirms that averages hide distribution, because detergent residue and drying speed vary between days, batches, rooms and users in a cafe cutlery tray. The conclusion is that a modest auditable checklist for stainless steel staining, reviewed each week by the cafe worker, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of tea exposure time, water hardness and rainbow tints and brown spots on spoons that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "stainless steel",
+        "tea stains",
+        "chromium oxide",
+        "cutlery care"
+      ],
+      "code": "KGMzXYHKlV2d"
+    },
+    {
+      "slug": "turmeric-staining-a-plastic-lunchbox-through-sorption-into-the-polymer",
+      "title": "Turmeric staining a plastic lunchbox through sorption into the polymer",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify turmeric staining a plastic lunchbox through sorption into the polymer through pigment concentration, contact time and the routine decisions of the parent in a school lunch bag. The approach joined a structured survey of guidance on turmeric plastic staining with worked checks, denominators, thresholds and sensitivity tests around plastic type and food fat content. The method selected sources that defined pigment concentration precisely, reported samples openly and stated limitations for a school lunch bag and similar settings. Results show that curcumin pigment partitions into polypropylene surfaces and resists ordinary washing with detergent, so yellow stains inside a lunchbox lid becomes a readable signal rather than a mysterious fault for the parent. Findings indicate that scrubbing with abrasive pads that roughen plastic causes preventable loss, while steady control of washing temperature and sunlight exposure stabilises turmeric plastic staining across repeated checks. Evidence confirms that averages hide distribution, because contact time and food fat content vary between days, batches, rooms and users in a school lunch bag. The conclusion is that a modest auditable checklist for turmeric plastic staining, reviewed each week by the parent, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of pigment concentration, plastic type and yellow stains inside a lunchbox lid that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "turmeric stain",
+        "curcumin",
+        "plastic sorption",
+        "lunchbox care"
+      ],
+      "code": "yFehQYQR5nyE"
+    },
+    {
+      "slug": "universal-indicator-colour-charts-read-under-different-classroom-lighting",
+      "title": "Universal indicator colour charts read under different classroom lighting",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify universal indicator colour charts read under different classroom lighting through light source, chart printing and the routine decisions of the science teacher in a classroom bench near windows. The approach joined a structured survey of guidance on indicator colour reading with worked checks, denominators, thresholds and sensitivity tests around background colour and solution depth. The method selected sources that defined light source precisely, reported samples openly and stated limitations for a classroom bench near windows and similar settings. Results show that lighting spectrum and background shift perceived indicator colours and pH estimates between observers, so students disagreeing on green versus blue green becomes a readable signal rather than a mysterious fault for the science teacher. Findings indicate that reading colours against a coloured bench causes preventable loss, while steady control of observer colour vision and indicator dose stabilises indicator colour reading across repeated checks. Evidence confirms that averages hide distribution, because chart printing and solution depth vary between days, batches, rooms and users in a classroom bench near windows. The conclusion is that a modest auditable checklist for indicator colour reading, reviewed each week by the science teacher, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of light source, background colour and students disagreeing on green versus blue green that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "universal indicator",
+        "colour chart",
+        "classroom lighting",
+        "pH estimation"
+      ],
+      "code": "BqBSiBdAVJRS"
+    },
+    {
+      "slug": "vinegar-pickled-red-onions-turning-pink-as-anthocyanins-meet-acid",
+      "title": "Vinegar pickled red onions turning pink as anthocyanins meet acid",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify vinegar pickled red onions turning pink as anthocyanins meet acid through vinegar strength, slice thickness and the routine decisions of the cook in a glass jar on a kitchen counter. The approach joined a structured survey of guidance on pickled onion colour with worked checks, denominators, thresholds and sensitivity tests around brine temperature and sugar dose. The method selected sources that defined vinegar strength precisely, reported samples openly and stated limitations for a glass jar on a kitchen counter and similar settings. Results show that acid shifts anthocyanin structures toward red forms while brine draws water from onion cells, so dull purple slices brightening to pink becomes a readable signal rather than a mysterious fault for the cook. Findings indicate that using a reactive metal container for brine causes preventable loss, while steady control of steeping time and storage light stabilises pickled onion colour across repeated checks. Evidence confirms that averages hide distribution, because slice thickness and sugar dose vary between days, batches, rooms and users in a glass jar on a kitchen counter. The conclusion is that a modest auditable checklist for pickled onion colour, reviewed each week by the cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of vinegar strength, brine temperature and dull purple slices brightening to pink that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "pickled onions",
+        "anthocyanins",
+        "vinegar brine",
+        "acid colour"
+      ],
+      "code": "ZzS1GHC1HnvJ"
+    },
+    {
+      "slug": "volumetric-flask-calibration-temperature-and-the-meniscus-in-school-titrations",
+      "title": "Volumetric flask calibration temperature and the meniscus in school titrations",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify volumetric flask calibration temperature and the meniscus in school titrations through calibration temperature, solution temperature and the routine decisions of the laboratory technician in a school preparation room. The approach joined a structured survey of guidance on volumetric flask accuracy with worked checks, denominators, thresholds and sensitivity tests around meniscus reading and mixing thoroughness. The method selected sources that defined calibration temperature precisely, reported samples openly and stated limitations for a school preparation room and similar settings. Results show that glass expansion and solution temperature shift delivered volume away from the calibration mark, so standard solutions giving inconsistent titres becomes a readable signal rather than a mysterious fault for the laboratory technician. Findings indicate that filling flasks with warm solution to the mark causes preventable loss, while steady control of glass class and drainage film stabilises volumetric flask accuracy across repeated checks. Evidence confirms that averages hide distribution, because solution temperature and mixing thoroughness vary between days, batches, rooms and users in a school preparation room. The conclusion is that a modest auditable checklist for volumetric flask accuracy, reviewed each week by the laboratory technician, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of calibration temperature, meniscus reading and standard solutions giving inconsistent titres that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "volumetric flask",
+        "calibration temperature",
+        "standard solution",
+        "meniscus"
+      ],
+      "code": "BgZIhxzQsI9F"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "lemon-juice-slowing-avocado-browning-through-acidity-and-antioxidant-action.json",
+      "reasons": [
+        "title too similar to published 'lemon-juice-slowing-avocado-browning-ascorbic-acid' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'avocado', 'browning', 'juice', 'lemon']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lemon-juice-slowing-avocado-browning-through-acidity-and-antioxidant-action | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'lemon-juice-slowing-avocado-browning-ascorbic-acid' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'avocado', 'browning', 'juice', 'lemon']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 2256236,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-E8GZITo1Os1L",
+    "Dragonfly-R8IP6EXmxaAG",
+    "Dragonfly-h4gNOXRA0J3N",
+    "Dragonfly-21ne7Cyxbc6o",
+    "Dragonfly-jN3eXUCtduA8",
+    "Dragonfly-rHSIX4aEKkzx",
+    "Dragonfly-N5Ziie4WFgC4",
+    "Dragonfly-AyDoKIPIUM0p",
+    "Dragonfly-KQ5WqqIaOwsM",
+    "Dragonfly-L49hmThv7dF0",
+    "Dragonfly-g6ALOjx6xm9F",
+    "Dragonfly-QKttfEwTtmjD",
+    "Dragonfly-spNuqVNsfPHT",
+    "Dragonfly-vAyusjepDaTx",
+    "Dragonfly-RtqcXdyYNf9e",
+    "Dragonfly-EYS14a8J1ymg",
+    "Dragonfly-nulIYzodb0c7",
+    "Dragonfly-NpbMfEQOERyf",
+    "Dragonfly-7JzmbK7zNfkT",
+    "Dragonfly-ow7IpTF0lHPO",
+    "Dragonfly-3kqCFZ5bL2bY",
+    "Dragonfly-FDUysPi6hUoq",
+    "Dragonfly-RR5ueTx9ZSGh",
+    "Dragonfly-LZ7e39KAqob0",
+    "Dragonfly-g8gmfjQbrA7u",
+    "Dragonfly-HmklEmRSWgT1",
+    "Dragonfly-8vIfV2ByAdet",
+    "Dragonfly-O2sQtKGvssgO",
+    "Dragonfly-13qjVqYehLwx",
+    "Dragonfly-idEjmY8SM0R2",
+    "Dragonfly-hlbm7EKC6TRm",
+    "Dragonfly-jtejo2PyM1PT",
+    "Dragonfly-5B8pOmsBi0d6",
+    "Dragonfly-XkHASPiQnA4L",
+    "Dragonfly-IJdf3oBxn2iq",
+    "Dragonfly-9xhbswmX4cgQ",
+    "Dragonfly-Wd9hoty8vlCh",
+    "Dragonfly-BK2dpNzT8quC",
+    "Dragonfly-xifTAsWOohZb",
+    "Dragonfly-9R85ldkQCRf0",
+    "Dragonfly-x5JXSjWsLOam",
+    "Dragonfly-JrcC4U5i3WIu",
+    "Dragonfly-KGMzXYHKlV2d",
+    "Dragonfly-yFehQYQR5nyE",
+    "Dragonfly-BqBSiBdAVJRS",
+    "Dragonfly-ZzS1GHC1HnvJ",
+    "Dragonfly-BgZIhxzQsI9F"
+  ]
 }
