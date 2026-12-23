@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
-      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
+      "slug": "belousov-zhabotinsky-oscillating-reaction-bromate-malonic-acid-oregonator-spiral-waves",
+      "title": "The Belousov-Zhabotinsky Reaction: Bromate, Malonic Acid, the Oregonator and Spiral Waves",
       "discipline": "Chemistry",
       "bncc": "EM13CNT101",
       "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T14:16:00Z",
-      "published_long": "23 December 2026, 14:16 UTC (GMT)",
-      "abstract": "This article has a clear objective: to explain how the liquid drained from cooked chickpeas, known as aquafaba, can be whisked into a stable foam, and to judge where it can honestly stand in for egg white. The method is a structured review and analysis comparing composition measurements, whipping and emulsifying experiments, and trials of meringue, sponge cake and mayonnaise. The results are striking. Aquafaba carries roughly one gram of protein per hundred millilitres, about a tenth of the egg white value, yet still foams because three ingredients cooperate: saponins rush to fresh bubble surfaces and cut surface tension, soluble chickpea proteins form elastic films around the bubbles, and dissolved polysaccharides thicken the liquid so drainage slows. Where sugar, drying or oil droplets provide the final architecture, as in meringue and mayonnaise, performance is strong. Where a batter needs proteins to heat-set into a crumb, as in sponge cake, volume falls and texture hardens. The conclusion is a matching principle based on function rather than fashion: concentrate weak liquid, add sugar gradually, keep fat away, and reserve aquafaba for foaming and emulsifying jobs. Therefore this original contribution reframes a former waste stream as a cooperative colloid whose strengths and limits follow directly from its chemistry.",
+      "published_at": "2026-12-23T16:42:00Z",
+      "published_long": "23 December 2026, 16:42 UTC (GMT)",
+      "abstract": "This article has a clear objective: to explain how the Belousov-Zhabotinsky reaction oscillates in time and organises itself into target patterns and spiral waves in space, and to judge what that behaviour can and cannot teach about living and engineered systems. The method is a structured review and analysis of the historical record, the Field-Koros-Noyes mechanism, the five-step Oregonator model and experimental studies of stirred solutions, thin layers, microemulsions and self-oscillating gels. The results form one connected picture. Acidic bromate oxidises malonic acid while cerium or ferroin cycles between oxidation states. Bromide ion first suppresses the autocatalytic production of bromous acid, then falls low enough for autocatalysis to ignite, and the oxidised catalyst then reacts with brominated organic material to regenerate bromide and reset the cycle. In a stirred vessel the whole liquid changes colour together with a period commonly between about twenty seconds and two minutes. In a thin unstirred layer the same feedback, coupled to diffusion, sends excitation fronts outward at a few millimetres per minute, and a broken front curls into a persistent spiral. The conclusion is that oscillation needs no violation of thermodynamics and no external clock: it needs a far-from-equilibrium mixture, autocatalysis, delayed inhibition and a route that removes the inhibitor. Therefore this original contribution treats the reaction as a chemical lesson in feedback, excitability and pattern formation whose limits, especially strong acid, bromate toxicity and finite fuel, are as instructive as its beauty.",
       "keywords": [
-        "aquafaba",
-        "chickpea cooking liquid",
-        "food foam stability",
-        "saponins",
-        "egg white substitute",
-        "air-water interface"
+        "Belousov-Zhabotinsky reaction",
+        "oscillating reaction",
+        "Field-Koros-Noyes mechanism",
+        "Oregonator model",
+        "spiral waves",
+        "malonic acid bromate"
       ],
-      "code": "3Dw4PNYnAPom"
+      "code": "0a5TthIkztKF"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49667,
+  "batch_inbox_bytes": 48129,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3Dw4PNYnAPom"
+    "Dragonfly-0a5TthIkztKF"
   ]
 }
