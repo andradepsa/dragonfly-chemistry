@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
-      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
+      "slug": "aquafaba-chickpea-liquid-foam-saponins-proteins-egg-white-substitute",
+      "title": "Aquafaba Chemistry: How Chickpea Liquid Foams with Saponins, Proteins and Polysaccharides",
       "discipline": "Chemistry",
       "bncc": "EM13CNT101",
       "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:54:00Z",
-      "published_long": "23 December 2026, 13:54 UTC (GMT)",
-      "abstract": "The objective of this article is to explain mouthwash chemistry through chlorhexidine substantivity, cetylpyridinium chloride, essential oils and biofilm control, and to show why the strongest rinse is not always the best daily choice. The method is a structured review and analysis of systematic reviews, meta-analyses and mechanistic studies of plaque, gingivitis, staining, taste change and oral microbiome effects. The results show that chlorhexidine gives large plaque reductions but also extrinsic staining and taste disturbance, essential oils give smaller yet durable gingivitis and plaque benefits suited to longer use, and cetylpyridinium gives a small but significant added benefit that depends strongly on formulation. Evidence also shows that anionic toothpaste detergents can neutralise cationic actives in some test designs, and that one week of chlorhexidine can shift the salivary microbiome and lower nitrite availability. The conclusion is that mouthwash selection should match active chemistry, contact time, retention on oral surfaces and the intended duration of use. Therefore this original contribution helps readers read a label as a chemical system rather than as a promise of freshness.",
+      "published_at": "2026-12-23T14:16:00Z",
+      "published_long": "23 December 2026, 14:16 UTC (GMT)",
+      "abstract": "This article has a clear objective: to explain how the liquid drained from cooked chickpeas, known as aquafaba, can be whisked into a stable foam, and to judge where it can honestly stand in for egg white. The method is a structured review and analysis comparing composition measurements, whipping and emulsifying experiments, and trials of meringue, sponge cake and mayonnaise. The results are striking. Aquafaba carries roughly one gram of protein per hundred millilitres, about a tenth of the egg white value, yet still foams because three ingredients cooperate: saponins rush to fresh bubble surfaces and cut surface tension, soluble chickpea proteins form elastic films around the bubbles, and dissolved polysaccharides thicken the liquid so drainage slows. Where sugar, drying or oil droplets provide the final architecture, as in meringue and mayonnaise, performance is strong. Where a batter needs proteins to heat-set into a crumb, as in sponge cake, volume falls and texture hardens. The conclusion is a matching principle based on function rather than fashion: concentrate weak liquid, add sugar gradually, keep fat away, and reserve aquafaba for foaming and emulsifying jobs. Therefore this original contribution reframes a former waste stream as a cooperative colloid whose strengths and limits follow directly from its chemistry.",
       "keywords": [
-        "mouthwash",
-        "chlorhexidine substantivity",
-        "cetylpyridinium chloride",
-        "essential oils",
-        "dental biofilm",
-        "tooth staining"
+        "aquafaba",
+        "chickpea cooking liquid",
+        "food foam stability",
+        "saponins",
+        "egg white substitute",
+        "air-water interface"
       ],
-      "code": "ItfuXn5T2Ten"
+      "code": "3Dw4PNYnAPom"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47839,
+  "batch_inbox_bytes": 49667,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ItfuXn5T2Ten"
+    "Dragonfly-3Dw4PNYnAPom"
   ]
 }
