@@ -1,0 +1,261 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-5We5Z3JESiOm
+% Published: 23 December 2026, 05:10 UTC (GMT) (2026-12-23T05:10:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Educational}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={white ABS plastic yellowing, ultraviolet photo-oxidation, brominated flame retardant, chromophore formation, hydrogen peroxide retrobright}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Educational\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 23 December 2026, 05:10 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT104 · BNCC EM13CNT104, UNESCO chemistry education, Polymer degradation and materials chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to explain why white ABS plastic yellows with light and age, and to separate three causes that are often merged into one story. The method is a structured review of polymer photo-oxidation studies, flame-retardant chemistry, weathering measurements and peroxide bleaching evidence. The results show that ultraviolet photo-oxidation usually begins in the unsaturated polybutadiene phase of ABS. Radicals formed there can then oxidise the styrene-acrylonitrile phase. That second step builds conjugated carbonyl and aromatic products. Those chromophores absorb blue light, so reflected light looks yellow. Brominated flame retardants are not required for yellowing. When present, however, they can accelerate radical chemistry, release bromine-containing fragments and deepen discolouration. Heat, oxygen access, pigment, stabiliser loss and surface cracking change the rate. Hydrogen peroxide retrobright can lighten the surface by oxidising some chromophores. It does not rebuild broken chains, restore rubber particles or remove every additive. Uneven treatment, re-yellowing and extra embrittlement are therefore credible limits. The conclusion is that yellowing is mainly a surface record of oxidation, not dirt and not simply free bromine. Prevention through shade, cool storage and suitable stabilisation is chemically sounder than repeated bleaching of an already aged housing.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} white ABS plastic yellowing, ultraviolet photo-oxidation, brominated flame retardant, chromophore formation, hydrogen peroxide retrobright}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-5We5Z3JESiOm} (\url{https://d-fly.pages.dev/r/Dragonfly-5We5Z3JESiOm})\\[3pt]
+\textbf{Published:} 23 December 2026, 05:10 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Why white ABS plastic yellows: ultraviolet photo-oxidation, brominated flame retardants and peroxide retrobright limits. Dragonfly Journal of Chemistry. Published 23 December 2026, 05:10 UTC (GMT). \texttt{Dragonfly-5We5Z3JESiOm}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A white computer case, kettle body or games console rarely ages evenly. One side may stay cream while another becomes mustard. The protected area under a sticker can look almost new. That contrast is a clue, not a cosmetic accident. It records where light, heat and oxygen reached the surface for years. Cleaning removes dust and grease. It does not remove the yellow tone. The problem is therefore chemical, and the central question is which reactions changed the material itself.
+
+The problem becomes harder because several explanations circulate together. One account blames sunlight. Another blames bromine from a flame retardant. A third treats age as if time alone were a reagent. Each account contains part of the truth. None is complete for every object. White housings may be ABS, high-impact polystyrene, polycarbonate blends or another polymer. They may contain titanium dioxide pigment, antioxidants, ultraviolet absorbers, hindered-amine stabilisers or brominated additives. Two objects with the same colour can therefore yellow by different routes and at different rates.
+
+ABS is a useful model because its structure contains a built-in weak point. The name joins acrylonitrile, butadiene and styrene. In a typical moulded part, a styrene-acrylonitrile matrix surrounds rubbery polybutadiene particles. That morphology gives impact resistance. It also places many carbon-carbon double bonds inside the material. Those bonds and their neighbouring allylic carbon-hydrogen bonds react readily with oxygen under light or heat. Studies of ultraviolet A ageing link this chemistry to yellowing, surface embrittlement and loss of impact performance \cite{ref1}.
+
+The visible colour needs a second step. Oxidised rubber alone does not explain every yellow product. Classic work on ABS irradiated above 300 nanometres found that discolouring products arose mainly from oxidation of the styrene component. Radical species from the polybutadiene nodules helped initiate that oxidation \cite{ref2}. This distinction matters. The rubber phase can act as the ignition system. The surrounding aromatic phase can supply many of the final light-absorbing structures. A single-cause bromine story misses that partnership.
+
+Brominated flame retardants still deserve careful treatment. They were added to some electrical housings to slow ignition and flame spread. Tetrabromobisphenol A and polybrominated diphenyl ethers are familiar examples. Under light, heat or radical attack, carbon-bromine bonds can break. Bromine radicals, hydrogen bromide and brominated phenolic fragments may then enter the degradation network. Those species can accelerate oxidation or form coloured products. They are best understood as accelerators and contributors in susceptible formulations. They are not a universal requirement, because ABS without such additives can also yellow \cite{ref1}\cite{ref2}.
+
+Hydrogen peroxide treatment, often called retrobright, raises a related question. A yellowed shell can become visibly paler after peroxide exposure, sometimes with ultraviolet light or warmth. That result proves that some chromophores can be oxidised further. It does not prove that the polymer has become young again. Chain scission, cross-linking, additive depletion and microcracks remain. The treatment may also attack the surface unevenly. A bright photograph taken on the day of treatment is therefore weak evidence about the following decade.
+
+This article makes a contribution by joining mechanism, measurement and restoration limits in one framework. It treats yellowing as an outcome of competing radical pathways. It distinguishes initiation, propagation, chromophore formation and optical appearance. It also separates evidence from ABS model studies from claims about a particular household object. That separation is important because a yellow appliance cannot be diagnosed from colour alone. Polymer identity, formulation, exposure history and depth of damage all matter.
+
+The discussion follows four questions. First, why is the polybutadiene phase so vulnerable? Second, which oxidation products absorb blue light strongly enough to look yellow? Third, when do brominated flame retardants change the rate or pathway? Fourth, what can hydrogen peroxide reverse, and what can it never repair? The answers support a practical rule. Preserve first, test cautiously, and do not confuse surface bleaching with material restoration.
+
+Household examples show why exposure history must be read from the object. A refrigerator door may yellow near a warm kitchen window. The side facing the room may change less. A printer cover may fade where sunlight crossed the desk each afternoon. The underside often remains closer to the original shade. Those patterns point toward photons and heat rather than ordinary dirt. They also warn against treating the whole housing as one uniform sample. One face can be oxidised and brittle. Another face can retain much of its original surface.
+
+Colour names can mislead the diagnosis. Cream, beige, ivory and light grey plastics may all be described as white. Their pigments and dyes differ. Some were never pure white when new. Ageing can shift hue, lightness and gloss at the same time. A fair comparison needs a protected area, an unused part or a reliable original specification. Without that reference, the amount of change is uncertain. The chemistry of yellowing can still be explained. The exact starting colour cannot be invented from memory.
+
+The stakes are practical as well as scientific. A yellowed housing may still protect electronics well. It may also be brittle at screw posts and clips. Cosmetic treatment can hide the warning sign without reducing fracture risk. Owners need to know whether they face a surface colour change or advanced material ageing. Collectors need to know whether whitening raises or lowers historical value. Manufacturers need to know which stabiliser system failed first. Chemistry connects those decisions. It replaces blame and guesswork with testable mechanisms.
+
+\section{Theoretical Background}
+ABS is not a uniform chain with three monomers in a neat sequence. Commercial material is commonly a grafted, two-phase system. Polybutadiene-rich particles are dispersed in a styrene-acrylonitrile continuous phase. Some styrene-acrylonitrile chains are grafted to the rubber particles. This architecture improves toughness because rubber domains absorb and redistribute impact energy. It also creates interfaces where oxygen, radicals and stabilisers are not distributed evenly. Degradation can therefore be local even when the whole object receives similar light.
+
+The polybutadiene phase contains residual double bonds. A hydrogen atom beside a double bond is allylic. Removing it gives a resonance-stabilised carbon radical. That radical reacts quickly with molecular oxygen. The product is a peroxy radical. The peroxy radical can abstract hydrogen from another chain. This step forms a hydroperoxide and a new carbon radical. A radical chain is then established. Light, heat, metal impurities and pre-existing hydroperoxides can increase the rate at which new radicals appear.
+
+Hydroperoxides are unstable branch points. Their oxygen-oxygen bond can cleave under light or heat. Alkoxy and hydroxyl radicals result. Those radicals may abstract hydrogen, add to double bonds or break nearby carbon-carbon bonds. Chain scission lowers molecular mass in some regions. Radical recombination and addition can cross-link other regions. The rubber can thus become harder and less elastic while parts of the matrix lose strength. Oxidation products include alcohols, ketones, aldehydes, carboxylic acids and esters. Infrared spectra typically show growth in hydroxyl and carbonyl regions as butadiene bands decline \cite{ref3}\cite{ref4}.
+
+Depth matters because light and oxygen are both consumed near the surface. Ultraviolet intensity falls as photons are absorbed or scattered. Oxygen must diffuse inward from the air. A thin oxidised skin can therefore form over much less damaged material. Depth-profiling work on ABS exposed to ultraviolet B found strong photoproduct signals mainly in the directly irradiated layer, about 50 micrometres deep in that experiment \cite{ref4}. Historical ABS objects also show spatially uneven oxidation and additive distributions when mapped by synchrotron infrared microspectroscopy \cite{ref5}. A yellow surface does not mean that the entire wall thickness is equally degraded.
+
+Colour appears when oxidation creates chromophores. A chromophore is a molecular structure that absorbs part of visible light. Isolated carbonyl groups absorb mainly in the ultraviolet. Conjugation changes that picture. Alternating double bonds, aromatic rings, carbonyls and hydroxyl groups can shift absorption toward longer wavelengths. Oxidised styrenic units can form quinone-like, muconic-acid-like and other conjugated products. Even a small concentration can matter because some products absorb blue light strongly. White pigment reflects the remaining wavelengths, and the eye reads the deficit in blue as yellow.
+
+Titanium dioxide complicates the optics and the chemistry. Rutile pigment gives opacity and can screen ultraviolet light. Particle coating, crystal form, dispersion and loading affect performance. A well-formulated white ABS may resist yellowing for years. A poorly stabilised grade may discolour behind window glass. Accelerated weathering research shows that ABS yellowing has a substantial temperature dependence. Pickett and co-workers reported an apparent activation energy near 31 kilojoules per mole for ABS yellowing under their controlled conditions \cite{ref6}. Warm storage is therefore not a minor detail. A housing beside a motor, lamp or sunny wall ages under a different kinetic regime from one in a cool cupboard.
+
+Natural and accelerated weathering do not always rank formulations identically. Sunlight spectrum, humidity, rain, pollutants, temperature cycling and dark periods can change the balance of reactions. Santos, Botelho and Machado compared artificial and natural weathering of ABS and tracked optical and mechanical changes \cite{ref7}. Their work warns against converting chamber hours into calendar years with a single universal factor. A lamp that is rich in short ultraviolet wavelengths may create products that indoor daylight would form slowly. Conversely, years of low light can still matter when heat and oxygen remain available.
+
+Blends add another layer. Many appliance housings use polycarbonate and ABS together. Polycarbonate can yellow through its own photochemical pathways, including photo-Fries chemistry under suitable ultraviolet exposure. In an ABS and polycarbonate blend, infrared evidence indicates that photo-oxidation occurs predominantly in the ABS component under the tested conditions \cite{ref8}. That result should not be stretched to every blend ratio or stabiliser package. It does show why naming the polymer matters. Calling every pale housing simply plastic hides the chemistry that determines the remedy.
+
+Brominated flame retardants introduce carbon-bromine bonds into this radical system. Alaee and co-workers reviewed the major commercial families and their uses, including tetrabromobisphenol A and polybrominated diphenyl ethers \cite{ref9}. In a fire, bromine-containing fragments help interrupt gas-phase flame radicals. During long service, the same bond weakness can become a liability. Photolysis or radical attack can release bromine radicals. A bromine radical may abstract hydrogen and form hydrogen bromide. Hydrogen bromide and brominated phenols can alter stabiliser performance. Hindered-amine light stabilisers are basic enough to be affected by acidic products. Loss of stabiliser protection then lets polymer oxidation proceed faster.
+
+Tetrabromobisphenol A can also react through its phenolic rings. Han and co-workers showed that singlet oxygen oxidises tetrabromobisphenol A, with rates strongly dependent on ionisation state \cite{ref10}. That study was not a test inside an appliance housing. Its value here is mechanistic. It demonstrates that a brominated aromatic additive is not chemically inert under light-driven oxidation. Semiquinone-type radicals and debrominated products are plausible intermediates. In a solid polymer, diffusion is slower and local concentrations differ. The pathway must therefore be treated as possible, not automatically dominant.
+
+Stabilisers fight the chain at different points. Ultraviolet absorbers compete for photons. Hindered-amine stabilisers trap radicals through nitroxide chemistry. Phenolic antioxidants donate hydrogen to peroxy radicals. Phosphite antioxidants decompose hydroperoxides. Each defence is finite. Stabilisers can migrate, volatilise, react with acidic products or become unevenly distributed. Once the induction period ends, yellowing may appear to accelerate. The object may look stable for years and then change quickly. That pattern reflects consumed protection, not a sudden change in the laws of chemistry.
+
+The theoretical picture is therefore a network. Photons and heat generate radicals. Oxygen converts carbon radicals into peroxy radicals. Hydroperoxides branch the chain. Polybutadiene supplies vulnerable sites. Styrenic units supply many visible chromophores. Brominated additives can add radicals, acids and coloured fragments. Pigments and stabilisers delay or redirect the process. Cracks expose fresh surface. Colour is the optical sum of that history, filtered through scattering by pigment and surface roughness.
+
+Oxygen transport sets a second gradient. The surface receives oxygen directly from air. Deeper layers depend on diffusion through polymer and pigment-filled matrix. Cracks shorten that path. They also expose material that had been shielded from light. Once a crack network forms, oxidation can advance along its walls. The damage then feeds itself. More oxidation produces more embrittlement. More embrittlement produces more cracking under handling or thermal cycling. This feedback helps explain why late-stage ageing can look faster than early ageing.
+
+Humidity is less direct for ABS than for polymers that hydrolyse easily. ABS does not rely on ester or amide links in its main chain. Water can still affect additives, surface deposits and acidic products. It can help move ionic fragments. It can change the activity of hydrogen bromide at the surface. Condensation can also carry pollutants into cracks. Humidity should therefore be treated as a modifier. It is rarely the first explanation for ABS yellowing. Light, heat, oxygen and formulation remain the primary variables.
+
+Pigment choice changes both screening and visibility. Titanium dioxide scatters visible light and absorbs some ultraviolet radiation. Carbon black would hide yellowing and screen light strongly. A white product cannot use that simple defence. Organic white pigments and fillers may offer less protection. Calcium carbonate filler can change surface roughness and acid response. Glass fibre can alter cracking and oxygen paths. The word white therefore describes an optical target. It does not describe a single chemical formulation.
+
+Radical termination completes the chain picture. Two radicals can combine. A radical can react with a stabiliser. Oxygen starvation can change the products formed. At very high light intensity, radicals may be produced faster than oxygen can diffuse inward. The surface then follows a different balance from slow indoor ageing. This is one reason accelerated tests can mislead. More light does not always mean the same chemistry at a faster rate. Spectrum, oxygen supply and temperature must stay relevant to service conditions \cite{ref6}.
+
+\section{Approach}
+This article uses a structured narrative review method. The search logic began with the material rather than with a restoration recipe. Priority went to studies that identified ABS phases, oxidation products, depth profiles, yellowing indices or mechanical consequences. Flame-retardant sources were then used to test whether bromine was necessary, sufficient or merely contributory. Peroxide evidence was assessed separately because bleaching a chromophore is not the same claim as reversing polymer ageing.
+
+The selection criteria were explicit. A source had to identify the polymer or additive clearly. It had to report a method that could distinguish surface chemistry from appearance. Infrared spectroscopy, colourimetry, mechanical testing and controlled weathering received more weight than before-and-after photographs. Studies of model films were used for mechanism. Studies of moulded ABS and historical objects were used for depth, formulation and service relevance. Review evidence on brominated flame retardants supplied context about commercial use and release pathways \cite{ref9}.
+
+The analysis followed a causal chain. The first step asked where radicals form most easily. The second asked how oxygen enters the chain. The third asked which products absorb blue light. The fourth asked how additives change initiation or stabilisation. The fifth asked whether peroxide removes colour by repairing chains or by further oxidising chromophores. This order prevents a common error. It stops the discussion from treating the final yellow molecule as if it were also the first event.
+
+Comparison was central to the method. ABS was compared with its styrene-acrylonitrile phase and with polycarbonate blends. Long-wavelength irradiation was distinguished from shorter ultraviolet exposure. Natural weathering was not assumed to equal chamber ageing. Brominated formulations were compared conceptually with ABS that yellows without a brominated additive. Peroxide bleaching of other chromophore systems was used only for oxidant mechanism, not as direct proof for appliance housings.
+
+Several exclusion rules protected the conclusion. Claims based only on a product label were excluded. A yellow colour was not accepted as proof of bromine content. A pale surface after peroxide was not accepted as proof of restored toughness. Numerical ageing factors were not transferred between unlike spectra, temperatures or formulations. Where a study used a specific ABS grade, the result was reported as conditional. That caution matters because butadiene content, grafting, pigment and stabiliser packages vary widely.
+
+The evidence was also checked for internal consistency. If polybutadiene initiates oxidation, butadiene infrared bands should fall as carbonyl bands grow. That pattern appears in controlled studies \cite{ref3}\cite{ref4}\cite{ref8}. If oxidation is surface-limited, depth profiling should show a gradient. It does \cite{ref4}\cite{ref5}. If temperature accelerates yellowing, controlled weathering should yield a positive apparent activation energy. It does for ABS in the cited work \cite{ref6}. If bromine were the only cause, non-brominated ABS should remain colour-stable under ultraviolet exposure. It does not \cite{ref1}\cite{ref2}.
+
+No new experiment was performed. No household object was sampled. No peroxide concentration or treatment time is recommended. Those limits are deliberate. A safe restoration protocol would require polymer identification, additive analysis, colour measurement, mechanical testing and long-term follow-up. It would also require controls that remain untreated. Without those data, a universal recipe would be false precision. The present approach instead identifies which claims are chemically plausible, which are supported and which remain unproven.
+
+The review also separates three meanings of reversal. Optical reversal means the surface looks paler. Chemical reversal would mean chromophores return to their original structures. Material reversal would mean molecular mass, rubber elasticity, stabiliser content and crack resistance return to earlier values. Peroxide can sometimes achieve the first. Evidence for the second is partial and product-specific. The third is not credible through surface oxidation. Keeping those meanings apart is the main analytical tool used in the discussion.
+
+The review gave special attention to negative evidence. A mechanism that requires bromine fails if comparable ABS yellows without brominated additive. A mechanism that requires direct sunlight fails if thermal ageing produces similar oxidation in darkness. A claim that peroxide restores the material fails if colour improves while toughness remains poor. These tests are simple. They prevent a vivid story from replacing a causal model. They also show why formulation data matter more than folklore.
+
+Terms were standardised before sources were compared. Photo-oxidation meant light-driven reaction with oxygen. Photodegradation was broader and could include bond cleavage without oxygen. Thermal oxidation meant heat-driven reaction with oxygen. Bleaching meant loss of visible absorption. Restoration was reserved for recovery of material properties. This vocabulary matters because authors do not always use the same words. A study can report less yellowing while still finding severe embrittlement. Colour success and material success must not be merged.
+
+Reference quality was judged by traceability. Each cited study needed identifiable authors, a journal or publisher, a year and a DOI. Claims were tied to the conditions reported by the authors. A result from a thin film was not presented as a measurement on a thick appliance wall. A result from a blend was not presented as pure ABS. A bleaching result from melanin was not presented as a retrobright trial. This discipline keeps analogy useful. It also marks the boundary where direct evidence ends.
+
+\section{Development and Discussion}
+The first result is that yellowing begins as a competition between protection and radical production. Fresh ABS contains stabilisers that intercept photons, radicals or hydroperoxides. During the induction period, damage may be chemically real but visually small. Antioxidants are consumed. Ultraviolet absorbers can migrate or degrade. Hindered-amine stabilisers can be neutralised by acidic products. Once protection falls below the local radical flux, carbonyl formation and colour become easier to detect. This explains why two parts from the same product can age differently. They may have received different light doses, temperatures or moulding histories.
+
+Moulding history is often overlooked. Injection moulding exposes polymer to heat, shear and oxygen. A hot barrel, long residence time or repeated regrind can consume stabiliser before the object enters service. Weld lines and thin sections may have different morphology. Surface orientation can affect oxygen access and gloss. The yellow map on an old housing may therefore record both factory processing and domestic exposure. A sunny window is a strong suspect. It is not the only suspect.
+
+The second result concerns the division of labour between phases. Polybutadiene is the more vulnerable phase because of its double bonds and allylic hydrogens. Its oxidation consumes unsaturation and produces hydroperoxides and radicals. Those species can attack the styrene-acrylonitrile matrix. Oxidation of aromatic styrenic units then creates conjugated products with stronger visible absorption. Jouan and Gardette identified this sequence for long-wavelength irradiation \cite{ref2}. Piton and Rivaton likewise found early products associated with the elastomeric phase, followed by induced oxidation of the styrenic phase \cite{ref3}.
+
+This sequence resolves an apparent contradiction. Some infrared studies emphasise butadiene loss and see little early change in the matrix. Other studies identify styrenic products as the main source of colour. Both observations can be correct at different times and depths. Early chemistry may be dominated by rubber oxidation. Visible colour may require later products in the matrix. A measurement taken after one exposure interval should not be treated as the whole mechanism. Time order matters as much as chemical identity.
+
+The third result is that yellow is an optical threshold, not a direct count of broken bonds. A chromophore that absorbs near 400 to 450 nanometres removes violet and blue light. The reflected spectrum becomes relatively richer in yellow and red. Surface roughness changes scattering. Gloss loss can make the same chemistry look duller and darker. Titanium dioxide can mask early absorption by scattering light strongly. Once chromophore concentration rises, masking fails. Colourimetry and yellowing index are therefore useful, but they must be paired with spectroscopy or mechanical data \cite{ref1}\cite{ref7}.
+
+Heat acts through kinetics and transport. Higher temperature increases radical reactions and hydroperoxide decomposition. It can also increase oxygen diffusion and stabiliser migration. The apparent activation energy reported for ABS yellowing, about 31 kilojoules per mole, gives a scale for that sensitivity \cite{ref6}. It should not be used as a household expiry calculator. Real objects cycle between day and night. Their surfaces may be hotter than room air. Motors and electronics create local gradients. A part stored in a hot attic can yellow with little light because thermal oxidation continues in the dark.
+
+Dark yellowing is chemically plausible. Hydroperoxides formed during earlier light exposure can decompose later. Thermal oxidation can generate new radicals without photons. Stabilisers continue to be consumed. Some conjugated products can isomerise or react further. Storage in darkness slows photo-oxidation. It does not freeze all chemistry. Cool, dry and dark storage is still the best passive protection because it reduces both photon flux and thermal rate.
+
+The fourth result is a narrower role for bromine. Brominated flame retardants can make matters worse, but they do not replace the ABS mechanism. Carbon-bromine bond cleavage can yield bromine radicals. Those radicals can abstract hydrogen and start new chains. Hydrogen bromide can interfere with basic stabilisers. Brominated phenolic fragments can oxidise to coloured quinone-like products. Antimony trioxide, often used as a synergist, adds another inorganic component whose surface chemistry may matter. The size of these effects depends on additive type, loading, dispersion and whether the additive is bound into the polymer or simply blended.
+
+That distinction between bound and blended additives is important. Tetrabromobisphenol A can be used reactively in some polymers, becoming part of the chain. In ABS, brominated compounds have often been incorporated as additives, although formulations vary. A mobile additive can migrate toward the surface. Surface enrichment would place it where light and oxygen are strongest. It could also be removed or redistributed by solvents and peroxide gels. Without analysis of the actual object, statements about bromine migration remain hypotheses. Colour alone cannot identify the additive package \cite{ref9}\cite{ref10}.
+
+The fifth result concerns hydrogen peroxide. Peroxide is an oxidant, not a time machine. Under light, heat, alkaline conditions or metal catalysis, it can generate hydroxyl radicals and hydroperoxide anions. Those species attack electron-rich double bonds and conjugated systems. Breaking conjugation shifts absorption out of the visible range. The surface becomes paler. Smith and co-workers showed for melanin bleaching that hydroxyl radicals and hydroperoxide anions can act together, with radical pre-oxidation enabling further ring opening \cite{ref11}. Melanin is not ABS. The shared lesson is narrower: peroxide bleaching works by further oxidation of chromophores.
+
+Applied to yellowed ABS, that mechanism predicts both success and limits. Accessible chromophores near the surface can be destroyed. Chromophores below the treated layer may remain. New oxidation can create fresh carbonyls while old colour is removed. Peroxide and ultraviolet exposure can also attack polybutadiene, consume stabilisers and roughen the surface. A gel that dries unevenly can produce tide marks. Pigment, printing, adhesives and nearby metal parts may react differently from the housing. The result can be paler, blotchy, chalky or more brittle.
+
+Re-yellowing after treatment follows naturally. The treated surface still contains oxidised polymer and may contain brominated additives. Stabiliser reserves are lower than when the object was new. Microcracks increase surface area. Residual peroxide or acidic and alkaline residues can continue reacting if not removed. Later light and heat restart the same radical network, sometimes from a more damaged starting point. Reports of rapid re-yellowing are therefore consistent with the mechanism. They do not require the idea that yellow molecules were hiding unchanged beneath a white layer, although a depth gradient can contribute.
+
+Prevention is chemically more honest than bleaching. Shade reduces photon flux. Cool storage reduces thermal oxidation. Stable humidity limits some additive and surface reactions. Dust control reduces the need for aggressive cleaning. For new products, ultraviolet absorbers, hindered-amine stabilisers, antioxidants and suitable pigment coatings delay the induction period. Recent work with lignin as an ultraviolet-absorbing additive in ABS shows that screening can reduce photodegradation, although mechanical trade-offs remain \cite{ref12}. The principle is general: stop radicals before chromophores accumulate.
+
+For an already yellowed object, the decision is about value and risk. A common appliance housing may be replaceable. A historically important computer case may not be. Documentation should come before treatment. Photographs under fixed lighting, colour measurements and notes on protected areas preserve evidence. Any test should be small, hidden and recorded. Mechanical fragility should be checked before cosmetic work. If the object is brittle, whitening it does not make it safer to handle. Conservation may favour stabilisation and honest patina over a short-lived return to white.
+
+Safety also limits home treatment. Concentrated hydrogen peroxide can burn skin and eyes. Ultraviolet lamps can injure eyes and skin. Mixing peroxide with other cleaners can create hazardous gases or violent decomposition. Old electrical housings may contain brominated additives and contaminated dust. Sanding or heating them creates additional exposure routes. This article therefore gives no recipe. The chemistry explains why recipes vary and why a method that appears to work on one shell can damage another.
+
+The strongest practical conclusion is diagnostic humility. Yellow ABS usually signals photo-oxidation and thermal ageing. Brominated flame retardants may accelerate the process in some formulations. Peroxide can bleach accessible chromophores. None of those statements identifies the exact history of a single object. Spectroscopy, additive analysis and exposure records would be needed for that claim. Good chemistry begins by refusing to let a familiar colour stand in for a complete analysis.
+
+A useful diagnostic sequence starts with pattern, then moves to chemistry. Sharp shadows from stickers, cables or nearby objects suggest light control. Uniform yellowing on warm surfaces suggests thermal contribution. Yellowing inside a closed compartment suggests heat, additive migration or earlier exposure. Sticky, chalky or cracked surfaces suggest advanced degradation. A solvent smell or oily film suggests additive or plasticiser movement. None of these signs identifies a molecule. Together, they narrow the likely pathway before instrumental analysis.
+
+Instrumental tests can separate the main hypotheses. Infrared spectroscopy can track butadiene loss and carbonyl growth. Colourimetry can measure yellowing under controlled illumination. X-ray fluorescence can screen for bromine and antimony near the surface. Chromatography and mass spectrometry can identify extractable additives. Microscopy can reveal cracks, pigment exposure and treatment marks. Mechanical testing can show whether colour change accompanies embrittlement. Each method answers a different question. No single number should carry the whole diagnosis.
+
+The same logic improves product design. A white housing for a sunny room needs more than a pale pigment. It needs a stabiliser system matched to spectrum and temperature. It needs processing conditions that preserve that system. It may need a barrier coating or a different polymer. Designers must also balance flame retardancy, recycling, cost and additive safety. Removing a brominated additive does not automatically create a durable product. Replacing it requires fresh weathering and fire testing.
+
+There is also an environmental consequence. Yellowed and embrittled housings are harder to reuse. Brominated additives complicate recycling streams. Peroxide gels and rinse water can carry residues from the surface. Aggressive restoration may shorten the useful life of a part that was still functional. Keeping a housing in service, even with patina, can be the lower-impact choice. When disposal is necessary, local rules for electrical waste should govern handling. Cosmetic whiteness should not override safety or waste obligations.
+
+\section{Conclusion}
+White ABS yellows because ageing creates molecules that absorb blue light. The objective was to separate initiation, chromophore formation, bromine effects and peroxide bleaching. The method was a structured review of controlled weathering, spectroscopy, flame-retardant chemistry and oxidant mechanism. The results support a connected explanation rather than a single villain.
+
+Ultraviolet photo-oxidation commonly starts in the polybutadiene phase. Allylic hydrogens and double bonds make that phase vulnerable to radical attack. Oxygen converts carbon radicals into peroxy radicals and hydroperoxides. Radical products then oxidise the styrene-acrylonitrile phase. Conjugated carbonyl and aromatic products become chromophores. Their absorption removes blue light from reflection, so the surface looks yellow. Heat accelerates the network. Surface limitation explains sharp differences between exposed and protected areas.
+
+Brominated flame retardants are contributors, not a universal cause. They can release bromine radicals, hydrogen bromide and oxidisable phenolic fragments. Those products can consume stabilisers and add coloured structures. Yet ABS can yellow without them. The correct question is therefore not whether bromine or sunlight is guilty. The correct question is how formulation, light, heat and oxygen interacted in that object.
+
+Hydrogen peroxide retrobright has clear limits. It can oxidise accessible chromophores and make a housing look paler. It cannot rebuild polybutadiene particles, restore molecular mass, replace stabilisers or heal cracks. It may leave a depth gradient, uneven colour and a surface that re-yellows. Optical reversal must not be confused with material restoration.
+
+The conclusion for preservation is simple. Keep white plastic cool, shaded and clean with gentle methods. Document colour before any intervention. Treat peroxide as a risky cosmetic oxidation, not as rejuvenation. Yellowing is evidence of chemical history. Respecting that evidence leads to better decisions than chasing an original white at any cost.
+
+The evidence also changes how success should be judged. A treatment that makes a shell paler for a photograph has achieved a narrow optical result. A preservation method must also protect strength, surface detail, labels and future options. It should not create blotches that cannot be undone. It should not consume the last stabiliser reserve for a brief cosmetic gain. It should be documented so later owners know what was done. Those standards are stricter than the standards of a quick restoration video. They are appropriate when the object has historical, functional or personal value.
+
+For new white plastic, the lesson is preventive design. Screen ultraviolet light. Trap radicals. Decompose hydroperoxides. Control processing heat. Choose pigments and flame retardants as part of one system. Test colour and toughness together after weathering. For old white plastic, the lesson is restraint. Shade it, cool it, handle it gently and record its condition. If bleaching is considered, treat it as irreversible surface chemistry with uncertain duration. The yellow colour is not merely a stain to erase. It is a readable record of photons, oxygen, heat, additives and time.
+
+A final distinction should guide every claim. The absence of visible yellowing does not prove the absence of oxidation. The presence of yellowing does not prove that bromine caused it. A paler surface after peroxide does not prove that ageing was reversed. Each statement needs its own evidence. When that rule is followed, the familiar yellow shell becomes informative rather than mysterious. It shows where protection ended, where radicals won and where future care should begin.
+
+\begin{table}[htbp]\centering\caption{Mechanisms that contribute to yellowing of white ABS and the limits of peroxide treatment Source: Compiled from the ABS photo-oxidation, flame-retardant and peroxide references cited in the text}\begin{tabular}{lll}\toprule Feature & Main chemical event & Visible or material consequence \\ Polybutadiene oxidation & Allylic hydrogen abstraction, peroxy radicals and hydroperoxides & Rubber hardening, carbonyl growth and radical supply \\ Styrenic oxidation & Conjugated carbonyl and aromatic chromophore formation & Blue-light absorption and yellow appearance \\ Brominated flame retardant & Carbon-bromine cleavage, bromine radicals and acidic fragments & Faster oxidation in susceptible formulations \\ Heat and oxygen & Faster radical reactions and deeper transport over time & Dark ageing and stronger yellowing near warm parts \\ Stabiliser depletion & Loss of photon screening, radical trapping and peroxide control & End of induction period and apparently sudden colour change \\ Hydrogen peroxide treatment & Further oxidation of accessible surface chromophores & Paler surface without restoration of chains or toughness \\ \bottomrule\end{tabular}\end{table}
+\begin{equation}\mathrm{RH \rightarrow R^{\cdot} + H^{\cdot}}\end{equation}
+\begin{equation}\mathrm{R^{\cdot} + O_2 \rightarrow ROO^{\cdot}}\end{equation}
+\begin{equation}\mathrm{ROO^{\cdot} + RH \rightarrow ROOH + R^{\cdot}}\end{equation}
+\begin{equation}k = A\,\mathrm{e}^{-E_a/(RT)}\end{equation}
+\begin{equation}A_{\lambda} = \varepsilon_{\lambda} c l\end{equation}
+\begin{equation}\mathrm{H_2O_2 + h\nu \rightarrow 2\,^{\cdot}OH}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved in this article.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} No new experimental data were generated; all evidence comes from the cited published sources.
+\paragraph{Author Contributions} The author conceived the article, wrote the text and reviewed the final version.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Fiorio, R.; Villanueva Díez, S.; Sánchez, A.; D'hooge, D. R.; Cardon, L. (2020). Influence of different stabilization systems and multiple ultraviolet A aging and recycling steps on physicochemical, mechanical, colorimetric, and thermal-oxidative properties of ABS. \textit{Materials}. \href{https://doi.org/10.3390/ma13010212}{https://doi.org/10.3390/ma13010212}
+\bibitem{ref2} Jouan, X.; Gardette, J.-L. (1992). Photo-oxidation of ABS: Part 2 - Origin of the photodiscoloration on irradiation at long wavelengths. \textit{Polymer Degradation and Stability}. \href{https://doi.org/10.1016/0141-3910(92)90054-9}{https://doi.org/10.1016/0141-3910(92)90054-9}
+\bibitem{ref3} Piton, M.; Rivaton, A. (1997). Photo-oxidation of ABS at long wavelengths (lambda > 300 nm). \textit{Polymer Degradation and Stability}. \href{https://doi.org/10.1016/S0141-3910(96)00116-4}{https://doi.org/10.1016/S0141-3910(96)00116-4}
+\bibitem{ref4} Bokria, J. G.; Schlick, S. (2002). Spatial effects in the photodegradation of poly(acrylonitrile-butadiene-styrene): A study by ATR-FTIR. \textit{Polymer}. \href{https://doi.org/10.1016/S0032-3861(02)00152-0}{https://doi.org/10.1016/S0032-3861(02)00152-0}
+\bibitem{ref5} Saviello, D.; Pouyet, E.; Toniolo, L.; Cotte, M.; Nevin, A. (2014). Synchrotron-based FTIR microspectroscopy for the mapping of photo-oxidation and additives in acrylonitrile-butadiene-styrene model samples and historical objects. \textit{Analytica Chimica Acta}. \href{https://doi.org/10.1016/j.aca.2014.07.021}{https://doi.org/10.1016/j.aca.2014.07.021}
+\bibitem{ref6} Pickett, J. E.; Kuvshinnikova, O.; Sung, L.-P.; Ermi, B. D. (2020). Accelerated weathering parameters for some aromatic engineering thermoplastics. Part 2: Polycarbonate copolymers, polyarylate and ABS. \textit{Polymer Degradation and Stability}. \href{https://doi.org/10.1016/j.polymdegradstab.2020.109330}{https://doi.org/10.1016/j.polymdegradstab.2020.109330}
+\bibitem{ref7} Santos, R. M.; Botelho, G. L.; Machado, A. V. (2010). Artificial and natural weathering of ABS. \textit{Journal of Applied Polymer Science}. \href{https://doi.org/10.1002/app.31663}{https://doi.org/10.1002/app.31663}
+\bibitem{ref8} Li, J.; Chen, F.; Yang, L.; Jiang, L.; Dan, Y. (2017). FTIR analysis on aging characteristics of ABS/PC blend under UV-irradiation in air. \textit{Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy}. \href{https://doi.org/10.1016/j.saa.2017.04.075}{https://doi.org/10.1016/j.saa.2017.04.075}
+\bibitem{ref9} Alaee, M.; Arias, P.; Sjödin, A.; Bergman, Å. (2003). An overview of commercially used brominated flame retardants, their applications, their use patterns in different countries and regions and possible modes of release. \textit{Environment International}. \href{https://doi.org/10.1016/S0160-4120(03)00121-1}{https://doi.org/10.1016/S0160-4120(03)00121-1}
+\bibitem{ref10} Han, S. K.; Bilski, P.; Karriker, B.; Sik, R. H.; Chignell, C. F. (2008). Oxidation of flame retardant tetrabromobisphenol A by singlet oxygen. \textit{Environmental Science and Technology}. \href{https://doi.org/10.1021/es071800d}{https://doi.org/10.1021/es071800d}
+\bibitem{ref11} Smith, R. A. W.; Garrett, B.; Naqvi, K. R.; Fülöp, A.; Godfrey, S. P.; Marsh, J. M.; Chechik, V. (2017). Mechanistic insights into the bleaching of melanin by alkaline hydrogen peroxide. \textit{Free Radical Biology and Medicine}. \href{https://doi.org/10.1016/j.freeradbiomed.2017.03.014}{https://doi.org/10.1016/j.freeradbiomed.2017.03.014}
+\bibitem{ref12} Grishanovich, I. A.; Shestakov, S. L.; Potashev, A. V.; Belesov, A. V.; Kozhevnikov, A. Y. (2024). The influence of ultraviolet irradiation on the structure and properties of acrylonitrile butadiene styrene and lignin composites. \textit{Journal of Composites Science}. \href{https://doi.org/10.3390/jcs8120519}{https://doi.org/10.3390/jcs8120519}
+\end{thebibliography}
+\end{document}
