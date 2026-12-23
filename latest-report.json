@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
-      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
+      "slug": "mouthwash-chlorhexidine-cetylpyridinium-essential-oils-biofilm-staining",
+      "title": "Mouthwash Chemistry: Chlorhexidine Substantivity, Cetylpyridinium, Essential Oils and Biofilm Control",
       "discipline": "Chemistry",
       "bncc": "EM13CNT101",
       "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:40:00Z",
-      "published_long": "23 December 2026, 13:40 UTC (GMT)",
-      "abstract": "The objective of this article is to explain how dry shampoo removes the appearance of greasy hair without water. The method is a review and analysis of starch adsorption, sebum chemistry, aerosol formulation, and scalp-safety evidence. Rice and corn starches and silica take up sebum mainly by surface adsorption and capillary wicking, while ethanol and liquefied hydrocarbon propellants spread the powder and then evaporate. Residue, flammability, inhalation, and the 2022 benzene recalls limit how often the product should replace washing. In conclusion, dry shampoo therefore works as a temporary oil-management system, not as cleansing, and its benefits depend on dose, distance, brushing, and eventual shampooing. Sebum is a mixture of triglycerides, wax esters, squalene, and free fatty acids, so uptake depends on pore size, particle shape, humidity, and contact time before brushing. The article also compares powder, foam, and aerosol formats and weighs water saved against propellant emissions and packaging waste.",
+      "published_at": "2026-12-23T13:54:00Z",
+      "published_long": "23 December 2026, 13:54 UTC (GMT)",
+      "abstract": "The objective of this article is to explain mouthwash chemistry through chlorhexidine substantivity, cetylpyridinium chloride, essential oils and biofilm control, and to show why the strongest rinse is not always the best daily choice. The method is a structured review and analysis of systematic reviews, meta-analyses and mechanistic studies of plaque, gingivitis, staining, taste change and oral microbiome effects. The results show that chlorhexidine gives large plaque reductions but also extrinsic staining and taste disturbance, essential oils give smaller yet durable gingivitis and plaque benefits suited to longer use, and cetylpyridinium gives a small but significant added benefit that depends strongly on formulation. Evidence also shows that anionic toothpaste detergents can neutralise cationic actives in some test designs, and that one week of chlorhexidine can shift the salivary microbiome and lower nitrite availability. The conclusion is that mouthwash selection should match active chemistry, contact time, retention on oral surfaces and the intended duration of use. Therefore this original contribution helps readers read a label as a chemical system rather than as a promise of freshness.",
       "keywords": [
-        "dry shampoo",
-        "rice starch",
-        "sebum adsorption",
-        "aerosol propellant",
-        "benzene recall"
+        "mouthwash",
+        "chlorhexidine substantivity",
+        "cetylpyridinium chloride",
+        "essential oils",
+        "dental biofilm",
+        "tooth staining"
       ],
-      "code": "E7LkAHn8CsJy"
+      "code": "ItfuXn5T2Ten"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47705,
+  "batch_inbox_bytes": 47839,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-E7LkAHn8CsJy"
+    "Dragonfly-ItfuXn5T2Ten"
   ]
 }
