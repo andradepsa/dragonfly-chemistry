@@ -1,0 +1,242 @@
+{
+  "slug": "chlorine-bleach-whitening-clothes-sodium-hypochlorite-chromophore-oxidation",
+  "title": "Why chlorine bleach whitens clothes: sodium hypochlorite, hypochlorous acid and the oxidation of chromophores",
+  "discipline": "Chemistry",
+  "bncc": "EM13CNT101",
+  "language": "en",
+  "article_type": "educational",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-22T19:35:00Z",
+  "classification": [
+    "BNCC EM13CNT101",
+    "Oxidation chemistry",
+    "Textile chemistry"
+  ],
+  "keywords": [
+    "sodium hypochlorite",
+    "hypochlorous acid",
+    "chromophore",
+    "bleaching",
+    "oxycellulose"
+  ],
+  "abstract": "The objective of this article is to explain why chlorine bleach whitens clothes, why the same chemistry can fade coloured garments and weaken fibres, and why bleach must never be mixed with acids or ammonia. Using a structured review of evidence on chlorine speciation, dye chemistry, cellulose oxidation and inhalation toxicology, the article follows sodium hypochlorite from the bottle into wash water. In alkaline solution most free chlorine is present as hypochlorite ion, whereas lowering the pH shifts the equilibrium toward hypochlorous acid, a neutral and generally more reactive oxidant and chlorinating agent [6][7]. Colour disappears mainly because oxidation and chlorination interrupt the conjugated pi systems and auxochrome interactions that make chromophores absorb visible light, converting large coloured molecules into smaller, more polar and often colourless fragments [1]. The process is not selective: cellulose, wool, silk, elastane and many dyes also contain oxidisable bonds, so excessive concentration, heat, time or repeated treatment produces oxycellulose, chain scission, yellowing, loss of tensile strength and holes [3][2]. Protein side chains react especially rapidly with hypochlorous acid, which helps explain damage to animal fibres and irritation of skin and airways [9][10]. Acidification can release chlorine gas and ammonia forms chloramines; both mixtures have caused severe lung injury [4][5]. The conclusion is practical: whitening is controlled, nonselective oxidation, safest when dose, pH, temperature, contact time and fibre type are respected and when bleach is kept strictly separate from other cleaners.",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A white shirt that has slowly turned grey can look strikingly brighter after one wash with chlorine bleach. The change feels almost like cleaning in its purest form, as if colour and dinginess had simply been lifted out of the cloth. Chemistry gives a less magical and more interesting account. The bleach does not usually pull intact dye molecules out of the fibre, nor does it paint the garment white. It chemically attacks the molecular structures that absorb visible light, breaking or modifying them until they no longer produce the colour that the eye had been seeing. Whiteness, in this sense, is often the visible result of destruction carried out at molecular scale.\n\nThe active ingredient in ordinary chlorine bleach is sodium hypochlorite, commonly written NaOCl. Household products vary in strength and formulation, and labels rather than memory should govern their use, but the central species is the same one used in water disinfection, food-plant sanitation, dentistry and textile processing. That breadth is not accidental. Hypochlorite is a powerful oxidant, a chlorinating agent and, in alkaline solution, part of a strongly alkaline cleaning system. It can inactivate microorganisms, oxidise odorous sulfur compounds, degrade organic soil and decolourise dyes. Each application exploits the same appetite for electrons and for electron-rich atoms, while each also reveals the same limitation: the reagent does not know which organic molecule its user intended to spare.\n\nColour in a stain or dye comes from a chromophore, the part of a molecule responsible for absorbing some wavelengths of visible light more strongly than others. Many chromophores contain extended conjugated systems, in which alternating double and single bonds allow pi electrons to delocalise over several atoms. Azo dyes, for example, contain one or more nitrogen-nitrogen double bonds linking aromatic groups, and they form a very large share of synthetic dyes used on textiles [1]. Other stains owe their colour to quinones, polyphenols, carotenoids, porphyrins or complex mixtures produced when food, sweat, soil and heat react on cloth. The exact structures differ, yet they share a vulnerability: electron-rich double bonds, aromatic rings, amino groups, phenols and sulfur centres are attractive targets for hypochlorous acid and hypochlorite.\n\nThis article asks four connected questions. First, what chemical species are actually present when sodium hypochlorite is diluted in wash water, and how does pH redistribute them? Second, how does attack on a chromophore make a fabric look whiter, and why do some colours resist or change hue instead of disappearing cleanly? Third, why does a treatment that brightens cotton also thin it over time, yellow some synthetics and ruin wool or silk? Fourth, what reactions make the familiar warnings against mixing bleach with vinegar, toilet cleaner, descaler or ammonia so important? Answering those questions together prevents a common misunderstanding, namely that bleach is a selective stain remover whose only risk is taking colour from the wrong garment.\n\nThe distinction between cleaning and bleaching matters throughout. Detergent and water remove soil by wetting, emulsification, suspension and rinsing. Bleach may assist by oxidising coloured or odorous residues and by contributing alkalinity, but its signature action is chemical transformation. A stain can become invisible while some of its oxidised fragments remain in the fabric, at least until rinsing carries them away. Conversely, a fabric can lose strength before any hole is visible, because polymer chains have been cut inside fibres that still look intact. Judging bleach only by immediate appearance therefore misses both its mechanism and its cost.\n\nThe historical use of hypochlorite on cotton already contained this tension. Early textile chemists measured how oxidising agents modified vat-dyed cotton and related the electrical potential of dilute sodium hypochlorite solutions to chemical change in the fibre [2]. Later kinetic work on cotton across pH 5 to 10 showed that oxidation and degradation proceed together, with the balance of carboxyl, aldehyde and ketone groups depending on pH [3]. Modern chlorine chemistry adds precise speciation and rate constants, while clinical reports document what happens when bleach mixtures are inhaled [4][5]. Put side by side, these literatures describe one reagent acting on dyes, fibres and lungs through related electrophilic and oxidative pathways.\n\nThe central claim developed here is that chlorine bleach whitens by nonselective oxidation whose usefulness comes from managing rates and exposure, not from any inherent ability to distinguish stain from shirt. Alkaline formulation keeps most chlorine as hypochlorite ion and slows some reactions enough for practical use, while the small equilibrium fraction of hypochlorous acid remains highly reactive. Dilution, short contact, moderate temperature, thorough rinsing and restriction to suitable white cellulosic fabrics all tilt the competition toward chromophore destruction and away from fibre damage. Remove those controls, especially by acidifying the solution or adding ammonia, and the same chemistry becomes hazardous in a different and much less forgiving way.\n\nWhiteness itself deserves definition before mechanism. A fabric is not white because it contains a substance called white; it looks white when it reflects a large and roughly balanced share of visible wavelengths and scatters light diffusely from its yarn and fibre surfaces. Grey or yellow casts arise when absorption is stronger in one part of the spectrum, commonly the blue region, or when soil reduces overall reflectance. Bleaching can therefore improve appearance in two distinct ways: by removing or decolourising absorbing material and by changing the surface so that scattering increases. Only the first is the signature action of hypochlorite. If a garment is grey mainly because of redeposited soil, mineral deposits or fibre surface roughening, more bleach may add damage without addressing the cause. Diagnosis matters: coloured stains call for chromophore chemistry, whereas dullness from soil or hard water calls first for washing, rinsing and water management. This distinction protects both fabric and user from escalating a chemical treatment that cannot solve a physical problem."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sodium hypochlorite dissolves to give sodium ions and hypochlorite ions, OCl-. Hypochlorite is the conjugate base of hypochlorous acid, HOCl, a weak acid with a pKa near 7.5 at room temperature. The equilibrium HOCl ⇌ H+ + OCl- therefore acts as a pH-controlled switch. Well below the pKa, most free chlorine is HOCl; well above it, most is OCl-. Household bleach is formulated alkaline, often with excess alkali for stability, so the bottled liquid contains overwhelmingly hypochlorite ion. Dilution into a wash, contact with soil and detergent, and any acidic residues shift the proportions, although a correctly prepared laundry solution remains alkaline enough that OCl- still predominates [6][7].\n\nSpeciation matters because the two species do not behave identically. HOCl is electrically neutral, smaller in effective terms and able to approach or penetrate many organic structures without the electrostatic penalty faced by an anion. In chlorine chemistry it is generally the major reactive form toward numerous inorganic and organic substrates, reacting through electrophilic chlorine transfer, oxidation and addition pathways [6]. The chlorine atom in HOCl is in oxidation state +1 and behaves as an electrophilic centre, accepting electron density from nucleophilic sites such as amines, thiols, phenols and carbon-carbon double bonds. Fukuzaki emphasises the complementary roles in cleaning: HOCl is central to germicidal action, whereas OCl- concentration is important for cleaning efficiency in alkaline hypochlorite systems [7]. For laundry, both matter, and the equilibrium continually replaces whichever species is consumed.\n\nA useful way to picture the wash is as a reservoir coupled to a reactive leak. The large OCl- reservoir stores oxidising capacity in a comparatively stable alkaline form. As HOCl reacts with dye or soil, equilibrium converts more OCl- into HOCl, provided protons are available from water and the medium. Lowering pH increases the HOCl fraction and usually accelerates attack, but it also increases fibre damage and, if pushed too far in the presence of chloride, opens the route to dissolved and gaseous chlorine. Raising pH stabilises the reservoir and improves alkaline cleaning, yet can slow decolourisation and still damage protein fibres. Practical bleaching lives between those extremes, which is why product instructions specify dilution and fabric type rather than inviting users to acidify bleach for extra power.\n\nThe chromophore side of the reaction begins with light absorption. A molecule appears coloured when its electronic transitions absorb part of the visible spectrum; the reflected or transmitted remainder is perceived as colour. Extending conjugation lowers the energy gap between filled and empty pi orbitals and moves absorption toward longer wavelengths. Auxochromes such as amino, hydroxyl and sulfonate groups tune that absorption and help dyes attach to fibres. Destroying colour does not require mineralising the whole dye to carbon dioxide and water. It is enough to cleave a key double bond, oxidise an amino auxochrome, chlorinate an aromatic ring or otherwise shorten the conjugated path so that absorption moves into the ultraviolet or becomes too weak to see.\n\nAzo dyes illustrate the principle clearly. Their colour depends on conjugation through the -N=N- linkage between aromatic systems, often reinforced by electron-donating and electron-withdrawing substituents [1]. Oxidative attack at the azo bond or at activated aromatic positions can fragment that pathway, yielding smaller products whose absorption no longer spans the visible range. Anthraquinone, triarylmethane, indigoid and reactive dyes present different targets, so rates vary widely. Some dyes are decolourised rapidly, some shift shade as one chromophoric component is altered before another, and some resist household bleach long enough that the fibre is damaged first. Colourfastness to chlorine is therefore a property of a particular dye-fibre system, not a promise that can be read from colour alone.\n\nNatural stains are chemically messier than a single dye. Tea and wine contain polyphenols that oxidise and polymerise; blood contains haem proteins; grass contains chlorophyll and carotenoids; sweat contributes amino acids, lipids and salts that yellow with age and heat. Hypochlorite attacks phenols, amines, sulfur compounds and unsaturated lipids, while alkali helps saponify or disperse fatty soil. Estrela and co-workers summarised analogous actions of sodium hypochlorite on organic tissue: saponification of fatty acids, neutralisation and chloramination of amino acids, and oxidative inactivation of enzymes [8]. In laundry the same reaction classes help convert coloured, adherent soil into more soluble fragments, but they also explain why protein-rich stains and fibres compete for the oxidant.\n\nFibre chemistry sets the price. Cotton and linen are cellulose, long chains of glucose units joined by beta-1,4-glycosidic bonds. Hypochlorite oxidises hydroxyl groups to carbonyl and carboxyl functions and promotes chain scission, producing what textile chemists call oxycellulose. Lewin and Epstein found that the functional-group pattern in oxidised cotton changes with pH and that degradation accompanies oxidation rather than waiting politely until bleaching is complete [3]. Shorter cellulose chains mean lower degree of polymerisation, reduced tensile and tear strength, greater abrasion sensitivity and eventually holes, especially at folds, seams and places where undiluted bleach landed. Yellowing can follow when carbonyl-containing structures and residual degradation products form new light-absorbing groups or react during drying and storage.\n\nProtein fibres are still more vulnerable. Wool and silk consist largely of keratin and fibroin, rich in amino, amide, disulfide and aromatic side chains. Pattison and Davies measured absolute rate constants for HOCl with protein side chains and peptide bonds, finding extremely fast reactions with methionine and cysteine and much slower attack at backbone amides, with reactivity spanning many orders of magnitude [9]. Davies later placed those values in a broader account of protein oxidation, where HOCl is notable precisely because its selectivity among residues is so uneven [10]. On wool, oxidation of cystine disulfide crosslinks and chlorination of amino groups alter scale structure, elasticity and dye uptake; on silk, chain damage and yellowing follow. Elastane and some finishes also degrade, while polyester is comparatively resistant to hypochlorite but its dyes and surface finishes may not be. The table in this article quantifies the pH speciation that underlies these competing rates.\n\nThe phrase available chlorine, printed in technical contexts, expresses oxidising capacity as the equivalent amount of chlorine gas rather than the mass of sodium hypochlorite itself. That convention is useful because HOCl, OCl- and related species each carry chlorine in the +1 oxidation state and can accept two electrons on conversion to chloride. It also warns against comparing products by volume alone: concentration, age, storage temperature and formulation change the delivered dose. Kinetics add a second layer. Reaction rates rise with oxidant concentration and temperature, while diffusion into yarns and swollen fibres can become rate-limiting in thick or tightly woven fabrics. A surface stain may vanish quickly, whereas colour deep in a seam persists because fresh oxidant arrives slowly and is consumed on the way. Agitation, liquor ratio and pre-wetting therefore influence bleaching even though they do not appear in the chemical equation. The observed result is a transport-reaction problem, not a simple encounter between bleach and dye in a beaker."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach of this article is a structured review and mechanistic synthesis rather than a new laboratory experiment. Sources were selected to cover four evidentiary layers that must agree before a household explanation can be trusted. The first layer is aqueous chlorine chemistry: speciation, pKa, electrophilic chlorine transfer and the relative reactivity of HOCl and OCl-, represented chiefly by Deborde and von Gunten and by Fukuzaki [6][7]. The second is colour chemistry, especially the conjugated structures of azo dyes and the conditions under which decolourisation occurs [1]. The third is fibre science, from early work on oxidising agents and vat-dyed cotton to kinetic studies of cotton oxidation across pH and later textile-waste bleaching [3][2][11]. The fourth is safety evidence from clinical reports of bleach mixed with ammonia or hydrochloric acid [4][5].\n\nInclusion criteria favoured peer-reviewed reviews, kinetic measurements and clearly documented case series over product marketing or anecdotal laundry advice. A source was used for the claim it could actually support. Rate constants measured for amino-acid side chains at physiological pH, for example, are not treated as direct predictions of how fast a wool jumper will fail in a washing machine; they are used to establish the relative vulnerability of sulfur and nitrogen centres to HOCl [9][10]. Likewise, endodontic literature on sodium hypochlorite is not laundry evidence, but its summary of saponification, chloramination and oxidation clarifies reaction classes that also occur with organic soil [8]. Keeping those boundaries explicit prevents a vivid mechanism from becoming an overclaim.\n\nThe speciation table was calculated by the author from the Henderson-Hasselbalch relation using pKa 7.53 for HOCl at approximately 25 degrees Celsius. The fraction present as HOCl is alpha = 1 / (1 + 10^(pH - pKa)). Values are rounded and intended for comparison across pH, not as exact predictions for a real wash liquor containing detergent, soil, salts and temperature gradients. Activity coefficients, ionic strength and temperature shift the effective pKa somewhat, and consumption of HOCl by substrates continually disturbs equilibrium. Those caveats do not change the main conclusion: moving from alkaline bleach toward neutrality increases the HOCl share by orders of magnitude, while acidification beyond the laundry range creates a qualitatively different hazard.\n\nMechanistic reasoning followed the oxidant through three competing sinks: chromophores, fibre polymers and other organic matter. This competition framework is essential because a wash contains far more fibre than dye by mass. Even a slower reaction with cellulose can matter when exposure is long, concentration is high or treatments repeat, whereas a fast reaction with a trace chromophore can produce dramatic whitening with little immediate strength loss. The framework also explains familiar observations without invoking separate rules for each: undiluted splashes leave pale weak spots, hot long soaks brighten and thin cotton, coloured clothes fade unevenly, and bleach performs poorly in heavily soiled water because soil consumes oxidant before it reaches the target stain.\n\nSafety analysis treated mixing warnings as chemical predictions to be checked against clinical evidence. Acid plus hypochlorite in the presence of chloride can generate chlorine gas; ammonia plus HOCl forms mono-, di- and trichloramine depending on proportions and pH. The review therefore looked for documented outcomes after household exposures rather than relying only on equations. Reisz and Gammon reported life-threatening toxic pneumonitis after ammonia and bleach were mixed [4]. Gorguner and co-workers studied reactive airways dysfunction syndrome after exposure to a bleach-hydrochloric acid mixture, identifying chlorine gas as the injurious agent [5]. Those reports anchor the safety section in observed harm, not merely in theoretical possibility.\n\nSeveral limitations should be kept in view. Household formulations differ by country and brand, and this article does not recommend a dose for any specific product. Dye structures in commercial garments are rarely disclosed, so predictions for a particular coloured item remain probabilistic. Fibre blends, resin finishes, optical brighteners and prior damage complicate outcomes. The review also focuses on chlorine bleach; oxygen bleaches based on percarbonate or hydrogen peroxide follow different chemistry and are mentioned only to prevent confusion. Within those limits, the evidence is strong enough to support a unified explanation: pH-controlled speciation delivers an electrophilic oxidant that destroys chromophores quickly and fibre structures more slowly, with safety determined by keeping that oxidant away from acids, ammonia and unsuitable materials.\n\nTo test the synthesis against everyday cases, the review used three diagnostic scenarios. The first was a pale splash mark that later tore: a satisfactory mechanism had to explain local colour loss and delayed mechanical failure together, which concentrated hypochlorite and oxycellulose formation do. The second was a coloured garment fading unevenly: the explanation needed dye-specific reactivity plus uneven dose and transport, rather than a blanket claim that bleach removes all colour at the same rate. The third was coughing after bleach was combined with an acidic cleaner or ammonia product: equations alone were not accepted unless clinical literature documented comparable injury. These scenarios are not experiments and carry no statistical weight, but they are useful falsification checks. A theory that explained whitening yet predicted no fibre weakening, or that treated mixing warnings as mere label caution, would fail against well-documented observations and would need revision.\n\nCitation practice followed the same discipline. Every numbered reference is cited in the text, and numerical claims are tied to the source or calculation that produced them. The pKa and speciation fractions are presented as approximate physical chemistry, not as measurements from a washing machine. Rate constants from protein chemistry are used comparatively, to rank reactive centres, rather than converted into garment lifetimes. Clinical case reports establish that severe injury can occur after mixing, but they cannot by themselves estimate how often it occurs among all users. Those distinctions may look pedantic beside a laundry question, yet they are what separate an educational article from a confident anecdote. They also show students how evidence from water treatment, textile science, biochemistry and medicine can be combined without pretending that each field studied the same system."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "When diluted bleach meets a white cotton shirt, the first important event is distribution. Water swells cotton, detergent lowers surface tension, and the alkaline solution penetrates yarns and fibre pores. Hypochlorite ions dominate numerically, but equilibrium maintains a small HOCl fraction. Coloured soil presents electron-rich sites at the fibre surface and within accessible pores. HOCl transfers electrophilic chlorine or oxygen equivalents to those sites, and OCl- itself participates in oxidation and alkaline cleaning. Each consumed HOCl molecule is replaced from the reservoir, so a modest instantaneous fraction can still deliver a large total oxidising dose over minutes. This reservoir effect resolves an apparent paradox: bleach can be both mostly OCl- and powerfully reactive.\n\nDecolourisation proceeds by interrupting conjugation. In an azo chromophore, attack at the nitrogen-nitrogen bond or at activated carbon atoms adjacent to it breaks the electronic bridge between aromatic rings. In phenolic stains, oxidation and chlorination convert phenols toward quinonoid or ring-opened products and then toward smaller acids. In carotenoids, addition to and cleavage of carbon-carbon double bonds shorten the polyene chain that gives orange and yellow colours. In haem stains, oxidation around the porphyrin and its protein environment destroys the intense absorption responsible for red-brown colour. The products are typically more polar and more water-soluble than the starting chromophore, so rinsing removes many of them. Whiteness improves because fewer visible photons are absorbed, not because the cloth has gained a white pigment.\n\nOptical brighteners complicate the visual endpoint in a useful way. Many detergents deposit fluorescent whitening agents that absorb ultraviolet light and emit blue visible light, compensating for residual yellowness. Chlorine bleach can degrade some brighteners, yet a garment may still look whiter because yellow chromophores have been destroyed and detergent has redeposited brightener. Conversely, a shirt can measure chemically cleaner but look dull if brightener is stripped or if oxidised cellulose yellows. Appearance is therefore an imperfect assay. It reports the combined result of chromophore destruction, soil removal, brightener fluorescence, fibre surface scattering and new coloured degradation products.\n\nThe same competition explains why bleach is usually restricted to whites. A coloured dye is, from the oxidant's perspective, simply another chromophore, often present at higher concentration and designed to be accessible on the fibre. If its reactive sites are exposed, fading follows the same bond-breaking logic that whitens a stain. Uneven fading arises because dye distribution, fabric thickness, folds, seams, soil load and local bleach concentration are uneven. A splash of undiluted product creates a high-dose zone where dye destruction and cellulose oxidation both accelerate; the pale spot may later become the first hole. Diluting bleach in the wash water before adding clothes, where the product label directs that practice, is thus a kinetic control rather than a ritual.\n\nCotton damage accumulates through oxycellulose formation. Oxidation converts some hydroxyl groups on glucose units to aldehyde, ketone and carboxyl groups. Carbonyl groups make neighbouring glycosidic bonds more susceptible to cleavage, particularly under alkaline conditions, and chain scission lowers the degree of polymerisation [3]. The fabric may pass a casual inspection after one treatment because yarn structure and remaining long chains still carry load. Repeated treatments, high temperature, long soaking, metal-ion catalysis and residual bleach left by poor rinsing shift the balance. Strength loss then appears as thinning at collars and underarms, fraying at edges or sudden tearing along a fold. Textile-waste studies similarly track whiteness and degree of polymerisation together, because raising one while ignoring the other gives a false picture of successful bleaching [11].\n\npH changes both speed and damage pattern. Near neutrality, the HOCl fraction is high and cellulose chain breakage can be severe; strongly alkaline conditions favour OCl-, improve soil removal and change the functional groups formed, but do not make oxidation harmless [3]. This is why the idea of adding vinegar to activate bleach is chemically understandable and practically dangerous. A small pH drop does increase HOCl, yet household mixing offers no control over local acidity, chloride concentration, gas release or fibre exposure. The user gains a faster, less selective oxidant while losing the alkaline stability that made the product manageable. Labelled laundry conditions already balance those variables; improvisation moves the system toward damage and inhalation risk.\n\nWool, silk and other protein materials sit at the far end of vulnerability. HOCl reacts with cysteine and methionine side chains at near diffusion-controlled rates and with amino groups to form chloramines [9]. In keratin, cystine crosslinks help give wool its elasticity and resistance; oxidising those disulfide bonds toward cysteic acid weakens the network and changes felting and dyeing behaviour. Silk fibroin has less cystine but still contains oxidisable amino-acid residues and a fine filament structure that shows yellowing and strength loss readily. Hair, skin and eyes are protein-rich for the same reason, which is why bleach splashes irritate and why gloves and eye protection matter when handling concentrates. The chemistry that makes HOCl an effective antimicrobial agent is inseparable from its ability to modify biological macromolecules [10][12].\n\nSynthetic fibres require a more differentiated judgement. Polyester and acrylic polymers are generally more resistant to hypochlorite than cellulose or protein fibres, but disperse dyes, finishes, prints and elastane components may fade or degrade. Nylon can yellow and lose strength under chlorine exposure, a familiar issue with swimwear and repeated disinfection. Blends inherit the weakness of their most sensitive component: a cotton-elastane shirt can lose stretch even if the cotton still looks white, and a polyester-cotton garment can thin in its cotton fraction while retaining a synthetic skeleton. Care labels compress this materials science into symbols, and ignoring them because a garment is white mistakes colour for composition.\n\nTemperature, time and concentration multiply one another. Raising temperature speeds diffusion and reaction, so a hot soak can whiten faster while also accelerating cellulose oxidation and hypochlorite decomposition. Extending time allows the OCl- reservoir to keep supplying HOCl after the most accessible chromophores are gone, at which point fibre and brightener become larger shares of the remaining sink. Increasing concentration raises both reservoir size and reaction rates. The practical optimum is therefore the mildest combination that reaches the desired whiteness: correct dilution, limited contact, suitable temperature, prompt rinsing and no repeated treatment of already white fabric. More bleach after the colour endpoint mostly buys damage.\n\nSoil load and water quality also compete. Heavy organic soil consumes oxidant, so bleach added to a dirty wash may be spent before it reaches embedded stains; pre-washing or detergent cleaning first can improve the result with less bleach. Iron and manganese in water can catalyse decomposition and contribute to discoloration, while hard-water deposits dull fabric independently of chromophores. Residual detergent or acidic stain removers can shift pH locally. These variables explain why identical doses produce different outcomes in different households and why controlled textile bleaching monitors available chlorine, pH, temperature and time rather than relying on colour alone [11].\n\nThe safety boundary is absolute: never mix chlorine bleach with acids or ammonia. Acidifying hypochlorite in the presence of chloride drives formation of chlorine gas, a potent respiratory irritant that can cause chemical pneumonitis and persistent reactive airways dysfunction [5]. Vinegar, lemon juice, descalers, rust removers and many toilet cleaners are acidic enough to make mixing dangerous, even when each product seems familiar and mild. Ammonia reacts with HOCl to form chloramines, including volatile trichloramine under some conditions; Reisz and Gammon described life-threatening toxic pneumonitis from household ammonia-bleach mixtures [4]. The correct response to an accidental mixture is to leave the area, ventilate only if it can be done without re-entering contaminated air, and seek emergency or poison-control advice, especially with coughing, wheeze, chest tightness or breathlessness.\n\nA final misconception is that chlorine bleach leaves clothes disinfected, white and chemically inert once the smell fades. Odour is a poor measure of residual oxidant or of fibre damage already done. Thorough rinsing matters because residual hypochlorite can continue reacting during drying, particularly with heat. Storage matters too: hypochlorite decomposes over time, faster with heat and light, so old bleach may whiten poorly and tempt users to overdose. Keeping bleach in its original labelled container, away from acids, ammonia, children and heat, is part of the same chemical management as dose and dilution. Whitening succeeds when oxidation is confined to chromophores in space, time and intensity; every safety rule is a way of maintaining that confinement.\n\nFuture educational work could make the competition visible without encouraging hazardous mixing. A safe classroom demonstration, designed and supervised by a teacher, might compare identical white cotton swatches exposed to labelled dilutions for different times, then measure reflectance and breaking force; the point would be to show whiteness and strength moving in opposite directions after an optimum. Spectrophotometry of a dilute dye solution could track chromophore loss over time, while pH measurement would connect rate to speciation without acidifying concentrated bleach. Such measurements would also expose variability that slogans hide: two fabrics with the same colour can respond differently, and the whitest sample is not necessarily the best-preserved one. For households, the equivalent lesson is simpler and safer: follow the care label and product label, test coloured items only where the label permits, keep bleach away from other cleaners, and stop when the desired whiteness is reached rather than treating extra time as free insurance.\n\nEnvironmental fate follows from the same reactivity. Hypochlorite discharged in wash water is rapidly consumed by organic matter and reducing agents, ultimately forming chloride, but concentrated or poorly diluted releases can harm aquatic organisms and react with nitrogenous waste to form chloramines. That is another reason to use the smallest effective dose and never to pour bleach into drains together with acidic or ammonia-containing cleaners. The environmental argument and the fabric argument point in the same direction: oxidation should be delivered where it is wanted, in the amount wanted, and then rinsed and diluted under controlled conditions. Excess oxidant does not remain a private matter between user and shirt; it becomes part of wastewater chemistry and, in a mixing accident, part of the air in the room."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Chlorine bleach whitens clothes because sodium hypochlorite supplies an alkaline reservoir of OCl- in equilibrium with hypochlorous acid, an electrophilic oxidant that attacks the conjugated structures responsible for colour. Breaking azo linkages, oxidising phenols, cleaving polyenes and modifying other chromophores moves absorption out of the visible range and converts adherent coloured soil into smaller, more soluble fragments. The garment looks whiter because it absorbs less visible light, not because bleach selectively extracts dirt or deposits whiteness.\n\nThat explanation also predicts the failures. Coloured dyes are chromophores and fade by the same reactions. Cotton becomes oxycellulose as hydroxyl groups are oxidised and cellulose chains are cut, so repeated or excessive treatment trades brightness for strength. Wool and silk present amino-acid side chains that react rapidly with HOCl, while elastane, nylon, prints and finishes have their own vulnerabilities. Heat, concentration, long contact, poor rinsing and unsuitable pH all increase the share of oxidant spent on the garment rather than on the stain.\n\npH is the master variable and the main source of danger. Alkaline formulation stabilises bleach as mostly hypochlorite ion; lowering pH increases the HOCl fraction and reactivity; acidifying further can release chlorine gas. Ammonia diverts HOCl into chloramines. Clinical reports of toxic pneumonitis and reactive airways dysfunction after household mixtures show that these are not theoretical warnings [4][5]. Bleach should therefore be used alone, diluted and applied exactly as its label directs, with ventilation and protection from splashes, and stored separately from acids and ammonia.\n\nFor everyday laundry, the rational goal is not maximum oxidation but sufficient oxidation. Suitable white cellulosic fabrics, correct dilution, limited time and temperature, cleaning heavy soil first and rinsing thoroughly preserve the favourable competition between chromophore destruction and fibre damage. When a garment is coloured, protein-based, elastic, delicate or of unknown composition, the chemistry argues for restraint and for choosing a gentler method. Understanding bleach as controlled, nonselective oxidation turns a household habit into a decision that can be made with eyes open: whiteness is achievable, but it is purchased with molecular damage that good practice keeps small and bad mixing can make dangerous.\n\nThe broader lesson extends beyond laundry. Many useful reagents are valuable because they are reactive, and their risks come from the same property rather than from a separate defect. Sodium hypochlorite disinfects, deodorises and whitens because it oxidises and chlorinates electron-rich structures in microbes, soil and dyes. It damages fibres, skin and lungs because those systems also contain such structures. Maturity in using it means respecting speciation, dose and material compatibility instead of asking whether bleach is simply good or bad. With those controls, a white cotton garment can be brightened by destroying the chromophores that dull it while keeping collateral oxidation small. Without them, the bottle contains not a selective cleaner but a general oxidant looking for the next available substrate.\n\nA practical checklist follows directly from the mechanism. Confirm that the garment is white and made from a bleach-tolerant fibre, read both the care label and the product label, dilute exactly as directed, keep the solution away from coloured items and from every other cleaner, limit time and temperature, rinse thoroughly and dry away from unnecessary heat. Store the bottle upright, closed, labelled and separated from acids and ammonia. If bleach is splashed on skin or eyes, rinse with plenty of water and seek advice if irritation persists; if fumes from an accidental mixture cause coughing or breathlessness, leave the area and seek urgent medical or poison-control guidance. None of these steps requires advanced chemistry, yet each one controls a variable that the chemistry identifies: substrate, concentration, pH, contact time, temperature, rinsing or accidental reaction. That is the educational value of the mechanism. It converts a list of warnings into a coherent model that predicts when whitening will succeed, when fabric will pay for it and when a familiar bottle becomes a source of toxic gas."
+    }
+  ],
+  "equations": [
+    "\\mathrm{OCl^- + H_2O \\rightleftharpoons HOCl + OH^-}, \\qquad \\mathrm{HOCl \\rightleftharpoons H^+ + OCl^-}, \\qquad pK_a \\approx 7.53",
+    "\\alpha_{\\mathrm{HOCl}} = \\dfrac{1}{1 + 10^{\\mathrm{pH}-pK_a}}, \\qquad \\mathrm{OCl^- + Cl^- + 2H^+ \\rightarrow Cl_2 + H_2O}, \\qquad \\mathrm{NH_3 + HOCl \\rightarrow NH_2Cl + H_2O}"
+  ],
+  "tables": [
+    {
+      "caption": "Calculated speciation of free chlorine between hypochlorous acid and hypochlorite ion as a function of pH",
+      "rows": [
+        [
+          "pH",
+          "HOCl fraction (%)",
+          "OCl- fraction (%)",
+          "Interpretation for bleaching and safety"
+        ],
+        [
+          "6.0",
+          "97.1",
+          "2.9",
+          "HOCl dominates; fast, poorly selective attack and high fibre-damage risk"
+        ],
+        [
+          "7.0",
+          "77.2",
+          "22.8",
+          "Mostly HOCl; rapid oxidation, unsuitable as an improvised laundry target"
+        ],
+        [
+          "7.53",
+          "50.0",
+          "50.0",
+          "Equal HOCl and OCl- at the pKa"
+        ],
+        [
+          "8.0",
+          "25.3",
+          "74.7",
+          "OCl- predominates while HOCl remains substantial"
+        ],
+        [
+          "9.0",
+          "3.3",
+          "96.7",
+          "Alkaline reservoir behaviour with a small reactive HOCl fraction"
+        ],
+        [
+          "10.0",
+          "0.34",
+          "99.66",
+          "Strongly alkaline; slower HOCl supply, continued oxidation over time"
+        ],
+        [
+          "11.0",
+          "0.034",
+          "99.966",
+          "Typical of alkaline bleach formulations; stability favoured over speed"
+        ],
+        [
+          "12.0",
+          "0.0034",
+          "99.9966",
+          "Very alkaline concentrate region; corrosive and damaging to protein fibres"
+        ]
+      ],
+      "source": "Calculated by the author from the Henderson-Hasselbalch relation with pKa 7.53 for hypochlorous acid at approximately 25 degrees Celsius, following the speciation framework reviewed by Deborde and von Gunten (2008) and Fukuzaki (2006). Values ignore activity coefficients, temperature shifts and oxidant consumption by soil or fibre, so they compare pH conditions rather than predict an exact wash liquor."
+    }
+  ],
+  "declarations": {
+    "author_contributions": "Paulo Sérgio de Andrade conceived, wrote, and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available through their DOI or publisher links.",
+    "ethics": "No human participants, animals, or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Bafana, A.; Devi, S. S.; Chakrabarti, T.",
+      "title": "Azo dyes: past, present and the future",
+      "source": "Environmental Reviews",
+      "year": 2011,
+      "doi": "10.1139/a11-018",
+      "database": "cdnsciencepub",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1139/a11-018"
+    },
+    {
+      "authors": "Turner, H. A.; Nabar, G. M.; Scholefield, F.",
+      "title": "Oxidising agents and vat-dyed cotton",
+      "source": "Nature",
+      "year": 1935,
+      "doi": "10.1038/135068a0",
+      "database": "nature",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1038/135068a0"
+    },
+    {
+      "authors": "Lewin, M.; Epstein, J. A.",
+      "title": "Kinetics of the oxidation of cotton with hypochlorite in the pH range 5–10",
+      "source": "Journal of Polymer Science",
+      "year": 1962,
+      "doi": "10.1002/pol.1962.1205816661",
+      "database": "wiley",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1002/pol.1962.1205816661"
+    },
+    {
+      "authors": "Reisz, G. R.; Gammon, R. S.",
+      "title": "Toxic pneumonitis from mixing household cleaners",
+      "source": "Chest",
+      "year": 1986,
+      "doi": "10.1378/chest.89.1.49",
+      "database": "elsevier",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1378/chest.89.1.49"
+    },
+    {
+      "authors": "Gorguner, M.; Aslan, S.; Inandi, T.; Cakir, Z.",
+      "title": "Reactive airways dysfunction syndrome in housewives due to a bleach-hydrochloric acid mixture",
+      "source": "Inhalation Toxicology",
+      "year": 2004,
+      "doi": "10.1080/08958370490265004",
+      "database": "taylor francis",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1080/08958370490265004"
+    },
+    {
+      "authors": "Deborde, M.; von Gunten, U.",
+      "title": "Reactions of chlorine with inorganic and organic compounds during water treatment—Kinetics and mechanisms: A critical review",
+      "source": "Water Research",
+      "year": 2008,
+      "doi": "10.1016/j.watres.2007.07.025",
+      "database": "elsevier",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1016/j.watres.2007.07.025"
+    },
+    {
+      "authors": "Fukuzaki, S.",
+      "title": "Mechanisms of actions of sodium hypochlorite in cleaning and disinfection processes",
+      "source": "Biocontrol Science",
+      "year": 2006,
+      "doi": "10.4265/bio.11.147",
+      "database": "jstage",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.4265/bio.11.147"
+    },
+    {
+      "authors": "Estrela, C.; Estrela, C. R. A.; Barbin, E. L.; Spanó, J. C. E.; Marchesan, M. A.; Pécora, J. D.",
+      "title": "Mechanism of action of sodium hypochlorite",
+      "source": "Brazilian Dental Journal",
+      "year": 2002,
+      "doi": "10.1590/s0103-64402002000200007",
+      "database": "scielo",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1590/s0103-64402002000200007"
+    },
+    {
+      "authors": "Pattison, D. I.; Davies, M. J.",
+      "title": "Absolute rate constants for the reaction of hypochlorous acid with protein side chains and peptide bonds",
+      "source": "Chemical Research in Toxicology",
+      "year": 2001,
+      "doi": "10.1021/tx0155451",
+      "database": "acs publications",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1021/tx0155451"
+    },
+    {
+      "authors": "Davies, M. J.",
+      "title": "Protein oxidation and peroxidation",
+      "source": "Biochemical Journal",
+      "year": 2016,
+      "doi": "10.1042/BJ20151227",
+      "database": "portland press",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1042/BJ20151227"
+    },
+    {
+      "authors": "Abdumajidov, A.; Nishanova, S.; Miratayev, A.; Nabiyeva, I.",
+      "title": "Development of methods for discoloration and bleaching of textile waste",
+      "source": "E3S Web of Conferences",
+      "year": 2023,
+      "doi": "10.1051/e3sconf/202340103063",
+      "database": "edp sciences",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1051/e3sconf/202340103063"
+    },
+    {
+      "authors": "Block, M. S.; Rowan, B. G.",
+      "title": "Hypochlorous acid: a review",
+      "source": "Journal of Oral and Maxillofacial Surgery",
+      "year": 2020,
+      "doi": "10.1016/j.joms.2020.06.029",
+      "database": "elsevier",
+      "source_site": "https://doi.org/",
+      "url": "https://doi.org/10.1016/j.joms.2020.06.029"
+    }
+  ]
+}
