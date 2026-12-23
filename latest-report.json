@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "thermochromic-leuco-dye-microcapsules-crystal-violet-lactone-colour-changing-mug",
-      "title": "Colour-changing mugs and labels: crystal violet lactone leuco-dye microcapsules, developer chemistry and solvent melting",
+      "slug": "dry-shampoo-starch-oil-absorption-aerosol-propellant-scalp-residue",
+      "title": "Dry Shampoo Chemistry: Starch Oil Uptake, Aerosol Propellants, Scalp Residue and Benzene Risk",
       "discipline": "Chemistry",
       "bncc": "EM13CNT101",
       "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T13:25:00Z",
-      "published_long": "23 December 2026, 13:25 UTC (GMT)",
-      "abstract": "A colour-changing mug or temperature label usually owes its trick not to a pigment that is itself heated into a new colour, but to a tiny three-component chemical system sealed inside polymer microcapsules. The objective of this article is to explain the common crystal violet lactone formulation, in which a leuco dye, a phenolic developer such as bisphenol A, and a fatty alcohol solvent are held together in a capsule core. In the cool solid core the developer opens the dye lactone ring, producing a conjugated cation that looks blue or violet. When the fatty alcohol melts, the developer is solvated and diluted, the association weakens, the ring closes, conjugation is interrupted, and the coating becomes pale. The solvent melting range therefore sets the practical transition temperature, while crystallisation on cooling produces hysteresis, so the colour at one temperature can depend on whether the object is warming or cooling. The evidence shows that microencapsulation keeps the components in proportion for printing, but ultraviolet light, oxidation, heat ageing, solvents, abrasion and capsule rupture gradually reduce contrast. Because bisphenol A is an endocrine-active developer, product design must also consider exposure, migration and credible alternatives rather than treating encapsulation as proof of safety.",
+      "published_at": "2026-12-23T13:40:00Z",
+      "published_long": "23 December 2026, 13:40 UTC (GMT)",
+      "abstract": "The objective of this article is to explain how dry shampoo removes the appearance of greasy hair without water. The method is a review and analysis of starch adsorption, sebum chemistry, aerosol formulation, and scalp-safety evidence. Rice and corn starches and silica take up sebum mainly by surface adsorption and capillary wicking, while ethanol and liquefied hydrocarbon propellants spread the powder and then evaporate. Residue, flammability, inhalation, and the 2022 benzene recalls limit how often the product should replace washing. In conclusion, dry shampoo therefore works as a temporary oil-management system, not as cleansing, and its benefits depend on dose, distance, brushing, and eventual shampooing. Sebum is a mixture of triglycerides, wax esters, squalene, and free fatty acids, so uptake depends on pore size, particle shape, humidity, and contact time before brushing. The article also compares powder, foam, and aerosol formats and weighs water saved against propellant emissions and packaging waste.",
       "keywords": [
-        "thermochromic microcapsules",
-        "crystal violet lactone",
-        "leuco dye",
-        "bisphenol A developer",
-        "fatty alcohol solvent"
+        "dry shampoo",
+        "rice starch",
+        "sebum adsorption",
+        "aerosol propellant",
+        "benzene recall"
       ],
-      "code": "WbXdchMDR6Tp"
+      "code": "E7LkAHn8CsJy"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46367,
+  "batch_inbox_bytes": 47705,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WbXdchMDR6Tp"
+    "Dragonfly-E7LkAHn8CsJy"
   ]
 }
