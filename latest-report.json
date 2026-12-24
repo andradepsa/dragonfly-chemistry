@@ -1,36 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "traffic-light-reaction-indigo-carmine-glucose-alkali-oxygen-semiquinone",
-      "title": "Yellow, red, green: the traffic-light reaction of indigo carmine, alkaline glucose and air",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:20:00Z",
-      "published_long": "23 December 2026, 18:20 UTC (GMT)",
-      "abstract": "This article has a clear objective: to explain, with numbers that can be checked in a classroom, why a flask containing indigo carmine, glucose and sodium hydroxide cycles through yellow, red and green when it is shaken with air and then left to stand. The colour sequence is not a trick of three unrelated dyes. It is one dye reporting its own oxidation state while glucose, made far more reducing by alkali, quietly consumes dissolved oxygen and returns the dye to its reduced form. Shaking does not create a new reagent; it renews contact with the oxygen already present in the headspace, so the leuco form is oxidised through a red semiquinone intermediate towards the blue oxidised dye, which looks green in strong alkali because a yellow conjugate-base form is also present. Standing reverses the balance, because oxygen transfer through a still surface is slow and the alkaline sugar keeps reducing the dye. The article follows the chromophore of indigo carmine, the enediolate chemistry of glucose, one-electron steps, oxygen mass transfer, recipe concentrations, temperature and concentration effects, pattern formation in thin layers, greener variants with vitamin C or benzoin, and the differences from the blue bottle and iodine clock reactions. The approach combines mechanism, worked concentration and oxygen calculations, and a review of the demonstration literature. The evidence shows that transport, not dye creation, gates each cycle. Therefore the contribution is a measurable account linking colour, speciation and mass transfer, ending with safety and phone colorimetry at about 610 nm.",
-      "keywords": [
-        "traffic-light reaction",
-        "indigo carmine",
-        "alkaline glucose",
-        "redox indicator",
-        "semiquinone",
-        "oxygen mass transfer"
-      ],
-      "code": "LXf67yQPyLtD"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45729,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-LXf67yQPyLtD"
-  ]
+  "code_check": []
 }
