@@ -1,12 +1,36 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "tempered-glass-oven-door-shattering-bread-baking-inside",
+      "title": "A tempered glass oven door shattering while bread bakes inside",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T19:40:00Z",
+      "published_long": "25 December 2026, 19:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine why a tempered glass oven door can shatter into small blunt granules while bread is baking inside, and why that dramatic failure is the safety design working rather than simply failing. The method combines glass science, thermal stress analysis and materials selection practice with a declared comparison of annealed, tempered and laminated glass under the same oven door conditions. The result is that tempering stores compressive stress in the surfaces and tensile stress in the interior, so the door resists thermal shock and impact, but once a crack reaches the tensile core the stored energy fragments the whole pane at once. Evidence from glass strengthening research supports that account. The conclusion is that oven doors should be inspected for edge damage, protected from sudden cold splashes and replaced as complete tempered units, never with ordinary glass cut to size by a local glazier, however convenient that substitution may seem.",
+      "keywords": [
+        "tempered glass",
+        "oven door",
+        "thermal stress",
+        "glass strengthening",
+        "fracture",
+        "materials safety"
+      ],
+      "code": "mU0eG7y51MRI"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 44966,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-mU0eG7y51MRI"
+  ]
 }
