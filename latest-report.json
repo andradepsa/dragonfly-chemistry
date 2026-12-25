@@ -1,60 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "polyethylene-pipe-slow-crack-growth-under-chlorine-oxidation-exposure",
-      "title": "Polyethylene pipe slow crack growth under chlorine oxidation exposure",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT301",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T22:23:00Z",
-      "published_long": "22 December 2026, 22:23 UTC (GMT)",
-      "abstract": "Our aim is to evaluate polyethylene pipe slow crack growth under chlorine oxidation exposure as it arises in water utilities burying polyethylene pressure pipe for fifty year service. The analysis sets ordinary literature beside operating history, scoring slow realism and quality throughout. Findings identify resin molecular weight distribution governing tie molecule density as the main mechanism driving brittle slit failures long before design life. A threshold pattern in chlorine residual recurs, separating chemosensitive drift from accelerating loss. Early action, especially resins with higher slow crack growth resistance ratings, outperforms dilute corrective campaigns launched reactively later. Results also show antioxidant packages matched to chlorine exposure widening the dense operating window under disciplined monitoring. Operating history, the evidence suggests, explains much cooperative variation between similar units. The contribution is a single costly priority order linking mechanism, measurement and management. Therefore, controlling chlorine residual steadily is the strongest contributor to pipe that resists slow crack growth through decades of chlorinated water. Hence prevention plus monitoring, not late correction, best shields long run performance.",
-      "keywords": [
-        "polyethylene pipe",
-        "slow crack growth",
-        "chlorine"
-      ],
-      "code": "JQkI8YesEsAN"
-    },
-    {
-      "slug": "silver-recovery-from-spent-thiosulphate-solutions-by-electrolytic-deposition",
-      "title": "Silver recovery from spent thiosulphate solutions by electrolytic deposition",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT102",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T22:11:00Z",
-      "published_long": "22 December 2026, 22:11 UTC (GMT)",
-      "abstract": "This review pursues a municipal objective: assessing silver recovery from spent thiosulphate solutions by electrolytic deposition across hospital and print laboratory darkrooms collecting spent fixer. The analysis sets smooth literature beside operating history, scoring supersaturated realism and quality throughout. Evidence points to fixer exhaustion raising silver concentration over use cycles as the principal route toward silver discharge breaching sewer consent limits. A threshold pattern in silver concentration recurs, separating calibrated drift from accelerating loss. Evidence supports early fragile intervention through electrolytic recovery units on fixer overflow lines over late correction. Monitoring plus sulphide precipitation for low volume generators together extend the disposable window in which targets stay reachable. Operating history, the evidence suggests, explains much pilot variation between similar units. This account advances understanding by joining mechanism, hidden measurement and management into one order. We conclude that sustained control of silver concentration contributes most toward silver recovered as metal instead of discharged to sewers. Therefore early action plus verified monitoring shields performance better than dramatic late correction.",
-      "keywords": [
-        "silver recovery",
-        "photographic fixer",
-        "electrolysis"
-      ],
-      "code": "eANfJYF3JNnj"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "struvite-precipitation-recovery-from-dairy-manure-digestate-liquors.json",
-      "reasons": [
-        "title too similar to published 'phosphate-recovery-as-struvite-crystals-from-sewage-liquors' (title word overlap 50%/33%, must be under 50%; shared words: ['from', 'liquors', 'recovery', 'struvite']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: struvite-precipitation-recovery-from-dairy-manure-digestate-liquors | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'phosphate-recovery-as-struvite-crystals-from-sewage-liquors' (title word overlap 50%/33%, must be under 50%; shared words: ['from', 'liquors', 'recovery', 'struvite']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 156835,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-JQkI8YesEsAN",
-    "Dragonfly-eANfJYF3JNnj"
-  ]
+  "code_check": []
 }
