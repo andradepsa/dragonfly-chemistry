@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "ph-meter-buffer-calibration-before-trusting-reading",
-      "title": "Calibrating a pH meter with buffer solutions before trusting its reading",
+      "slug": "beer-foam-proteins-bubbles-glass-head",
+      "title": "Beer foam held up by proteins in the head on a poured glass",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT205",
+      "bncc": "EM13CNT301",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why a pH meter must be calibrated with buffer solutions before its reading can be trusted. The method compares electrochemistry, analytical chemistry textbooks and pH standardisation research with a declared laboratory scenario of a drifting electrode. The result is that calibration converts an unstable electrical potential into a meaningful pH value by fixing offset, slope and temperature response against known buffers. Evidence from measurement science shows that uncalibrated readings can err by whole pH units while looking precise on a digital display. The conclusion is that buffer calibration, slope checking and electrode care are not ritual steps before the real experiment, they are the experiment that makes every later pH number worth recording in a notebook, a report or a decision about water, soil or food safety. Offset, slope, temperature, junction condition and buffer discipline together decide whether a displayed decimal deserves trust, action or rejection.",
+      "published_at": "2026-12-25T20:35:00Z",
+      "published_long": "25 December 2026, 20:35 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how beer foam is held up by proteins in the head on a poured glass. The method compares colloid and surface chemistry, brewing science and pouring practice with a declared composite glass poured under different conditions. The main result is that hydrophobic proteins and hop compounds stabilise carbon dioxide bubbles, while grease, dirty glassware and poor pouring collapse the head. Evidence from the composite shows glass cleanliness and pouring angle deciding foam quality as much as recipe. The conclusion is that beer foam is applied surface chemistry visible at the table. This contribution links a familiar head of foam to films, drainage and bubble physics. The review also examines glass shape, nucleation etching, wheat proteins, alcohol free beer foam and lacing patterns as diagnostic evidence, while keeping moderation and inclusion central to serving standards. Therefore brewers and servers should protect foam proteins, clean glassware properly, and pour to build a lasting head.",
       "keywords": [
-        "pH meter",
-        "buffer calibration",
-        "glass electrode",
-        "measurement uncertainty",
-        "slope check",
-        "analytical chemistry"
+        "beer foam",
+        "foam stability",
+        "proteins",
+        "carbon dioxide bubbles",
+        "surface chemistry",
+        "pouring technique"
       ],
-      "code": "UhCdD45VulUt"
+      "code": "lbB7WUqnfYHg"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49893,
+  "batch_inbox_bytes": 48788,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-UhCdD45VulUt"
+    "Dragonfly-lbB7WUqnfYHg"
   ]
 }
