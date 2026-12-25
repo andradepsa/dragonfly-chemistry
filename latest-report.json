@@ -1,65 +1,58 @@
 {
   "approved": [
     {
-      "slug": "chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92",
-      "title": "Entropy and Stoichiometry in Examination Preparation: Theory And Application",
+      "slug": "copper-coin-turning-green-after-days-salty-vinegar",
+      "title": "Copper coin turning green after days in salty vinegar",
       "discipline": "Chemistry",
-      "bncc": "",
+      "bncc": "EM13CNT307",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T03:00:00Z",
-      "published_long": "25 December 2026, 03:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine entropy and stoichiometry in examination preparation through the lens of theory and application. The method reviews established literature in chemical systems, compares contrasting cases, and analyses how concepts, evidence and practice interact in examination preparation. The result shows that entropy and stoichiometry are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in examination preparation should plan entropy and stoichiometry together, sequence activities deliberately, assess understanding formatively, and revisit theory and application when designing future work. The article contributes a structured synthesis involving allow, increased, politically and true, practical implications and questions for further study of intellectual, particle, succession and confused in chemical systems. Attention to entropy also supports equity and sustained participation in examination preparation.",
+      "published_at": "2026-12-25T22:52:00Z",
+      "published_long": "25 December 2026, 22:52 UTC (GMT)",
+      "abstract": "A copper coin left in salty vinegar can turn green within days. The objective of this review is to explain that colour through copper corrosion chemistry. The method compares corrosion science, inorganic chemistry and conservation practice. It separates acid attack, chloride action, oxygen supply and patina formation. The results show that vinegar dissolves copper oxide and exposes fresh metal. Salt provides chloride that forms soluble copper complexes and pits. Oxygen and moisture then build green copper salts on the surface. Acetate, carbonate and chloride products mix in the crust. The coin therefore records its chemical environment in colour. Cleaning with vinegar brightens briefly but can accelerate later tarnish. The conclusion is that green patina is corrosion product, not paint or mould. This contribution offers a corrosion audit for coins, roofs, pipes and classroom experiments. It links a kitchen jar to materials selection, conservation and safe cleaning in homes, museums, schools and water systems.",
       "keywords": [
-        "entropy",
-        "stoichiometry",
-        "theory",
-        "chemistry"
+        "copper corrosion",
+        "verdigris",
+        "copper acetate",
+        "chloride corrosion",
+        "patina",
+        "vinegar cleaning"
       ],
-      "code": "6ZDuFap1Dqah"
+      "code": "PA0CJnrtZNCt"
+    },
+    {
+      "slug": "garlic-cloves-turning-blue-green-vinegar-pickle-jar",
+      "title": "Garlic cloves turning blue green inside a vinegar pickle jar",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:48:00Z",
+      "published_long": "25 December 2026, 22:48 UTC (GMT)",
+      "abstract": "Garlic cloves can turn blue or green inside a vinegar pickle jar. The objective of this review is to explain that colour change as food chemistry. The method compares allium chemistry, organic reactions and pickling practice. It separates enzyme action, sulfur compounds, acidity and pigment formation. The results show that crushing or ageing garlic releases reactive sulfur and nitrogen compounds. Those compounds react and polymerise into blue and green pigments. Acidic vinegar influences which pigments dominate and how fast colour appears. Trace metals and garlic variety also shift hue and intensity. The colour is usually harmless, though it alarms cooks. A pickle jar therefore becomes a slow pigment reactor. The conclusion is that blue garlic records chemistry, not spoilage by itself. This contribution offers a pigment audit for kitchens, classrooms and small producers. It links a startling pickle to enzymes, amino acids and consumer trust, waste reduction and the slow chemistry of preserved foods in everyday kitchens.",
+      "keywords": [
+        "garlic pigments",
+        "alliin",
+        "anthocyanin like pigments",
+        "pickling",
+        "acid reactions",
+        "food colour"
+      ],
+      "code": "esq00PpcVu9C"
     }
   ],
-  "rejected": [
-    {
-      "file": "chemistry-enthalpy-stoichiometry-vocational-training-theory-and-application-91.json",
-      "reasons": [
-        "title too similar to published 'chemistry-bases-bonding-vocational-training-evidence-and-practice-1' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'training', 'vocational']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-enthalpy-stoichiometry-vocational-training-theory-and-application-91 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-bases-bonding-vocational-training-evidence-and-practice-1' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'training', 'vocational']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-gases-stoichiometry-community-workshops-history-and-development-90.json",
-      "reasons": [
-        "title too similar to published 'making-soap-in-community-workshops-while-tracking-saponification-and-safety-routines' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'community', 'in', 'workshops']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'chemistry-chromatography-stoichiometry-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'chemistry-chromatography-stoichiometry-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-gases-stoichiometry-community-workshops-history-and-development-90 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'making-soap-in-community-workshops-while-tracking-saponification-and-safety-routines' (title word overlap 50%/27%, must be under 50%; shared words: ['and', 'community', 'in', 'workshops']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'chemistry-chromatography-stoichiometry-adult-education-history-and-development-78' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'development', 'history', 'in', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'chemistry-chromatography-stoichiometry-adult-education-history-and-development-78' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "glow-stick-brightening-warm-water-dimming-ice.json",
-      "reasons": [
-        "title too similar to published 'glow-stick-brightness-hot-water-chemiluminescence-kinetics' (title word overlap 56%/23%, must be under 50%; shared words: ['and', 'glow', 'in', 'stick', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glow-stick-brightening-warm-water-dimming-ice | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'glow-stick-brightness-hot-water-chemiluminescence-kinetics' (title word overlap 56%/23%, must be under 50%; shared words: ['and', 'glow', 'in', 'stick', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "silver-spoon-tarnishing-black-beside-freshly-boiled-egg.json",
-      "reasons": [
-        "title too similar to published 'silver-spoon-black-tarnish-silver-sulfide-egg' (title word overlap 56%/25%, must be under 50%; shared words: ['a', 'black', 'egg', 'silver', 'spoon']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: silver-spoon-tarnishing-black-beside-freshly-boiled-egg | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'silver-spoon-black-tarnish-silver-sulfide-egg' (title word overlap 56%/25%, must be under 50%; shared words: ['a', 'black', 'egg', 'silver', 'spoon']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 239227,
+  "batch_inbox_bytes": 89935,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-6ZDuFap1Dqah"
+    "Dragonfly-PA0CJnrtZNCt",
+    "Dragonfly-esq00PpcVu9C"
   ]
 }
