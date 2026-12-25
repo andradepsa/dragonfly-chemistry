@@ -1,74 +1,41 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "complexometric-titration-of-water-hardness-with-chelating-agent-and-eriochrome-indicator-dyes",
-      "title": "Complexometric titration of water hardness with chelating agent and eriochrome indicator dyes",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:12:00Z",
-      "published_long": "23 December 2026, 18:12 UTC (GMT)",
-      "abstract": "The objective is to examine complexometric titration of water hardness with chelating agent and eriochrome indicator dyes, treating hexadentate chelate ring formation and calcium magnesium competition for ligand sites as one connected chemical system rather than isolated steps. The method compares calibration curve construction, blank corrected replicate measurement and operating records against sample concentration across 0 to 500 milligrams per litre, with complexometric titration and water hardness tracked throughout. Result patterns show indicator metal complex colour transition governs how far chelate stability can advance before buffer control near alkaline reaction values limits progress in routine practice. Evidence from quality control laboratories indicates that disciplined control of measurement temperature protects eriochrome indicator better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because complexometric titration responds to sample concentration while water hardness sets the practical limit. A novel contribution is a priority order linking complexometric titration, water hardness, chelate stability and eriochrome indicator to measurable checkpoints for routine practice. Attention also falls on hexadentate chelate ring formation, indicator metal complex colour transition and measurement temperature, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "complexometric titration",
-        "water hardness",
-        "chelate stability",
-        "eriochrome indicator"
+      "file": "atomic-absorption-measurement-of-lead-traces-in-roadside-soil-extracts-after-acid-digestion.json",
+      "reasons": [
+        "title too similar to published 'atomic-absorption-signals-measuring-lead-traces-in-ceramic-glazes' (title word overlap 56%/29%, must be under 50%; shared words: ['absorption', 'atomic', 'in', 'lead', 'traces']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "bPYCtqCTIQRN"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: atomic-absorption-measurement-of-lead-traces-in-roadside-soil-extracts-after-acid-digestion | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'atomic-absorption-signals-measuring-lead-traces-in-ceramic-glazes' (title word overlap 56%/29%, must be under 50%; shared words: ['absorption', 'atomic', 'in', 'lead', 'traces']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "nitrate-reduction-over-bimetallic-palladium-copper-catalysts-in-groundwater-remediation-reactors",
-      "title": "Nitrate reduction over bimetallic palladium copper catalysts in groundwater remediation reactors",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:29:00Z",
-      "published_long": "23 December 2026, 18:29 UTC (GMT)",
-      "abstract": "The objective is to examine nitrate reduction over bimetallic palladium copper catalysts in groundwater remediation reactors, treating promoter metal nitrate activation steps and hydrogen supply controlling nitrite intermediates as one connected chemical system rather than isolated steps. The method compares batch uptake isotherm measurement, column breakthrough curve recording and operating records against inlet concentration across 0 to 500 milligrams per litre, with nitrate reduction and bimetallic catalysts tracked throughout. Result patterns show ammonium byproduct selectivity management governs how far groundwater remediation can advance before catalyst fouling by hardness deposits limits progress in routine practice. Evidence from municipal treatment works indicates that disciplined control of contact duration protects nitrogen selectivity better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because nitrate reduction responds to inlet concentration while bimetallic catalysts sets the practical limit. A novel contribution is a priority order linking nitrate reduction, bimetallic catalysts, groundwater remediation and nitrogen selectivity to measurable checkpoints for routine practice. Attention also falls on promoter metal nitrate activation steps, ammonium byproduct selectivity management and contact duration, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "nitrate reduction",
-        "bimetallic catalysts",
-        "groundwater remediation",
-        "nitrogen selectivity"
+      "file": "emulsion-stability-of-mayonnaise-droplets-coated-by-egg-yolk-lecithin-layers.json",
+      "reasons": [
+        "title too similar to published 'egg-yolk-lecithin-holding-oil-droplets-apart-in-whisked-mayonnaise' (title word overlap 50%/31%, must be under 50%; shared words: ['droplets', 'egg', 'lecithin', 'mayonnaise', 'yolk']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "a5gA8UWalDKc"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: emulsion-stability-of-mayonnaise-droplets-coated-by-egg-yolk-lecithin-layers | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'egg-yolk-lecithin-holding-oil-droplets-apart-in-whisked-mayonnaise' (title word overlap 50%/31%, must be under 50%; shared words: ['droplets', 'egg', 'lecithin', 'mayonnaise', 'yolk']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "soap-micelle-formation-and-critical-micelle-concentration-in-hard-water-solutions",
-      "title": "Soap micelle formation and critical micelle concentration in hard water solutions",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:51:00Z",
-      "published_long": "23 December 2026, 18:51 UTC (GMT)",
-      "abstract": "The objective is to examine soap micelle formation and critical micelle concentration in hard water solutions, treating hydrophobic tail aggregation above threshold and calcium precipitation of fatty acid soaps as one connected chemical system rather than isolated steps. The method compares dynamic light scattering sizing, zeta potential measurement and operating records against dispersed phase fraction across 1 to 85 volume per hundred parts, with soap micelles and critical micelle concentration tracked throughout. Result patterns show Krafft temperature solubility boundaries governs how far hard water can advance before detergency loss in mineral rich water limits progress in routine practice. Evidence from detergent formulation work indicates that disciplined control of surfactant concentration protects calcium soaps better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because soap micelles responds to dispersed phase fraction while critical micelle concentration sets the practical limit. A novel contribution is a priority order linking soap micelles, critical micelle concentration, hard water and calcium soaps to measurable checkpoints for routine practice. Attention also falls on hydrophobic tail aggregation above threshold, Krafft temperature solubility boundaries and surfactant concentration, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "soap micelles",
-        "critical micelle concentration",
-        "hard water",
-        "calcium soaps"
+      "file": "polypropylene-isotacticity-tuning-with-heterogeneous-ziegler-natta-catalyst-donor-systems.json",
+      "reasons": [
+        "title too similar to published 'polypropylene-donor-stereoregularity-ziegler-natta-catalyst-control' (title word overlap 71%/42%, must be under 50%; shared words: ['catalyst', 'donor', 'natta', 'polypropylene', 'ziegler']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "ivB6vJ1XAQFg"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: polypropylene-isotacticity-tuning-with-heterogeneous-ziegler-natta-catalyst-donor-systems | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'polypropylene-donor-stereoregularity-ziegler-natta-catalyst-control' (title word overlap 71%/42%, must be under 50%; shared words: ['catalyst', 'donor', 'natta', 'polypropylene', 'ziegler']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "titanium-dioxide-pigment-whiteness-and-photocatalytic-chalking-in-exterior-paint-coatings.json",
+      "reasons": [
+        "title too similar to published 'titanium-dioxide-photocatalysis-paint-chalking-review' (title word overlap 67%/43%, must be under 50%; shared words: ['and', 'chalking', 'dioxide', 'exterior', 'paint', 'titanium']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: titanium-dioxide-pigment-whiteness-and-photocatalytic-chalking-in-exterior-paint-coatings | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'titanium-dioxide-photocatalysis-paint-chalking-review' (title word overlap 67%/43%, must be under 50%; shared words: ['and', 'chalking', 'dioxide', 'exterior', 'paint', 'titanium']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 160442,
+  "batch_inbox_bytes": 216169,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-bPYCtqCTIQRN",
-    "Dragonfly-a5gA8UWalDKc",
-    "Dragonfly-ivB6vJ1XAQFg"
-  ]
+  "code_check": []
 }
