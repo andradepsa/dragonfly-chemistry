@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "rain-rinsing-sunscreen-swimmers-small-reservoir",
-      "title": "Rain rinsing sunscreen from swimmers into a small reservoir",
+      "slug": "candle-soot-blackening-underside-camping-pan",
+      "title": "Candle soot blackening the underside of a camping pan",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT203",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:43:00Z",
-      "published_long": "25 December 2026, 21:43 UTC (GMT)",
-      "abstract": "The objective of this review is to examine rain rinsing sunscreen from swimmers into a small reservoir as a meeting point of skin protection and aquatic chemistry. The method reviews ultraviolet filter chemistry, environmental fate, drinking water guidance and recreation management sources, then applies a declared protocol to a composite reservoir beach. The result is that sunscreen ingredients wash from skin, towels, sand and paths during storms, and small reservoirs dilute them less than open coasts. Evidence shows that some filters persist, sorb to sediment or affect aquatic organisms at sufficient concentration, while shade, clothing and timing reduce both sunburn and chemical load. The conclusion is that sun protection should continue, with product choice, application timing and beach drainage treated as environmental decisions. This contribution offers a new framework, the swimmer to reservoir audit, joining dermatology, storm runoff and water supply protection. Readers in homes, schools and workplaces can adapt the audit to local materials, budgets, seasons and responsibilities without losing the central distinction between mechanism, measurement and decision.",
+      "published_at": "2026-12-25T22:02:00Z",
+      "published_long": "25 December 2026, 22:02 UTC (GMT)",
+      "abstract": "The objective of this review is to explain candle soot blackening the underside of a camping pan as visible incomplete combustion. The method reviews combustion chemistry, soot formation, indoor air guidance and outdoor cooking sources, then applies a declared protocol to a composite campsite kitchen. The result is that a cool pan surface quenches flame reactions and collects carbon particles that would otherwise oxidise in a hotter, better mixed flame. Evidence shows that wick length, draughts, pan height and fuel quality change deposit thickness faster than cooking time alone. The conclusion is that soot is a diagnostic signal, not merely dirt, and small adjustments to flame contact and ventilation reduce both deposits and smoke exposure. This contribution offers a new framework, the soot deposit audit, joining flame structure, surface temperature and user routine. Campers, teachers and scout leaders can adapt the audit to candles, stoves and lamps without expensive instruments. The audit also separates deposit evidence from smoke exposure, so cleaning advice never substitutes for ventilation.",
       "keywords": [
-        "sunscreen",
-        "ultraviolet filters",
-        "reservoir",
-        "runoff",
-        "aquatic chemistry",
-        "photodegradation"
+        "soot",
+        "incomplete combustion",
+        "candle flame",
+        "carbon particles",
+        "camping stove",
+        "air quality"
       ],
-      "code": "WXMIfj2lXKKb"
+      "code": "a9s8qVBcD0oA"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50494,
+  "batch_inbox_bytes": 47072,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WXMIfj2lXKKb"
+    "Dragonfly-a9s8qVBcD0oA"
   ]
 }
