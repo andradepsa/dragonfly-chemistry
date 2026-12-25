@@ -1,58 +1,36 @@
 {
   "approved": [
     {
-      "slug": "green-potato-skin-solanine-light-exposure",
-      "title": "Green potato skin warning of solanine after exposure to light",
+      "slug": "whiteboard-marker-ghosting-solvent-polymer-film",
+      "title": "Whiteboard marker ghosting left by solvent and polymer film",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT104",
+      "bncc": "EM13CNT307",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:35:00Z",
       "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why green potato skin warns of solanine after exposure to light. The method compares glycoalkaloid toxicology, plant physiology and food safety guidance with a declared composite kitchen storing potatoes on a bright counter. The main result is that light triggers chlorophyll greening alongside increased glycoalkaloids, making green colour a useful warning sign rather than the poison itself. Evidence from the composite shows peeling, trimming and discarding decisions deciding safety. The conclusion is that green potatoes deserve caution, not panic or complacency. This contribution links a colour change to defensive plant chemistry and storage practice. The review also examines retail display lighting, transparent packaging, sprouting, variety differences and children's dose per body weight, and separates chlorophyll as warning signal from glycoalkaloids as the actual hazard. Therefore households should store potatoes dark and cool, peel green areas generously, and discard bitter or extensively green tubers.",
+      "abstract": "The objective of this review is to examine why whiteboard marker ghosting remains after erasing, through solvent and polymer film chemistry. The method compares ink formulation, surface science and classroom practice with a declared composite whiteboard used across a school term. The main result is that dry erase ink leaves a release film that should lift pigment cleanly, while aged ink, damaged boards and wrong markers let pigment lodge in microscopic surface defects. Evidence from the composite shows prompt erasing, correct markers and gentle cleaning preventing most ghosting. The conclusion is that ghosting is materials failure made visible. This contribution links a classroom annoyance to polymers, solvents and surface roughness. The review also compares melamine, porcelain enamel and glass boards, eraser maintenance, marker storage discipline and lifecycle purchasing, and treats legibility as accessibility infrastructure for every student. Therefore schools should use proper markers, erase promptly, and clean boards without abrasive damage.",
       "keywords": [
-        "green potato",
-        "solanine",
-        "glycoalkaloids",
-        "light exposure",
-        "food safety",
-        "chlorophyll"
+        "whiteboard marker",
+        "ghosting",
+        "dry erase ink",
+        "polymer film",
+        "solvent evaporation",
+        "surface chemistry"
       ],
-      "code": "2n4sL3EBemyB"
-    },
-    {
-      "slug": "onion-tears-propanethial-oxide-cutting-boards",
-      "title": "Onion tears from propanethial oxide rising over the cutting board",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:35:00Z",
-      "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why onion tears flow from propanethial oxide rising over the cutting board. The method compares allium biochemistry, enzyme research and kitchen practice with a declared composite cook preparing onions under different conditions. The main result is that cutting mixes enzymes with sulfur compounds to release a volatile lachrymator, and that chilling, sharp knives and ventilation reduce exposure. Evidence from the composite shows folklore remedies varying widely in effectiveness. The conclusion is that onion tears are defensive chemistry meeting human eyes. This contribution links a kitchen nuisance to enzyme catalysis and plant evolution. The review also compares onion varieties, storage effects and industrial exposure, and separates remedies that interrupt generation, transport or arrival of vapour from folklore that interrupts none of those steps. Chilling, sharp knives, ventilation and eye protection each interrupt a different step between enzyme reaction and corneal irritation. Therefore cooks should chill onions, cut efficiently, and ventilate rather than rely on myths.",
-      "keywords": [
-        "onion tears",
-        "propanethial oxide",
-        "lachrymatory factor",
-        "allium chemistry",
-        "enzyme reaction",
-        "kitchen chemistry"
-      ],
-      "code": "gN83Xpl3fQOG"
+      "code": "cB3sbPLxMS8R"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99583,
+  "batch_inbox_bytes": 50059,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2n4sL3EBemyB",
-    "Dragonfly-gN83Xpl3fQOG"
+    "Dragonfly-cB3sbPLxMS8R"
   ]
 }
