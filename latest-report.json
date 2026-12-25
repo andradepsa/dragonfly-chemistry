@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "baking-soda-fizzing-vinegar-cloth-lifting-tomato-stain",
-      "title": "Baking soda fizzing on a vinegar cloth lifting a tomato stain",
+      "slug": "mothballs-shrinking-closed-wardrobe-drawer-through-winter",
+      "title": "Mothballs shrinking in a closed wardrobe drawer through winter",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:41:00Z",
-      "published_long": "25 December 2026, 21:41 UTC (GMT)",
-      "abstract": "The objective of this review is to examine baking soda fizzing on a vinegar cloth lifting a tomato stain, and why spectacle can mislead cleaning judgement. The method reviews acid base chemistry, surfactant science and textile care guidance, then applies a declared protocol to a composite kitchen cloth and shirt. The result is that fizzing shows carbon dioxide release during neutralisation, while stain lifting depends mainly on water, rubbing, time, detergent and the chemistry of tomato pigments. Evidence shows that mixing acid and alkali together can cancel both cleaning actions. The conclusion is that households should use baking soda or vinegar separately and deliberately, test fabrics first, and judge success by the rinsed cloth rather than by bubbles. This contribution offers a new framework, the fizz audit, separating gas production from actual soil removal. The audit is deliberately modest, asking for observation, comparison and timely reversible action before expensive equipment, specialist visits or permanent alterations are considered by households or managers.",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to explain mothballs shrinking in a closed wardrobe drawer through winter as applied chemistry for household health. The method reviews sublimation, vapour pressure, indoor air guidance and toxicology sources, then applies a declared protocol to a composite wardrobe drawer. The result is that solid mothballs pass directly into vapour, so shrinkage records emission rather than disappearance, and drawer sealing, temperature, garment load and opening frequency govern exposure. Evidence shows that a strong smell signals airborne chemical, not proof that clothes moths are controlled. The conclusion is that households should treat mothballs as a pesticide source inside living space, prefer sealed storage and cleaning, and ventilate garments before wearing. This contribution offers a new framework, the drawer emission audit, joining mass loss, smell, ventilation and safer alternatives into one routine. Readers in homes, schools and workplaces can adapt the audit to local materials, budgets, seasons and responsibilities without losing the central distinction between mechanism, measurement and decision.",
       "keywords": [
-        "baking soda",
-        "vinegar",
-        "neutralisation",
-        "carbon dioxide",
-        "stain removal",
-        "acid base reaction"
+        "mothballs",
+        "naphthalene",
+        "sublimation",
+        "indoor air",
+        "wardrobe storage",
+        "vapour pressure"
       ],
-      "code": "OdzWvTdTMbD8"
+      "code": "8fFblFQcSNsY"
+    },
+    {
+      "slug": "pool-chlorine-test-strip-chart-colour-blind-attendant",
+      "title": "Pool chlorine test strip chart read by a colour blind attendant",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT302",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:42:00Z",
+      "published_long": "25 December 2026, 21:42 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a pool chlorine test strip chart read by a colour blind attendant as chemistry communication under real working conditions. The method reviews pool water guidance, indicator chemistry, accessibility standards and human factors sources, then applies a declared protocol to a composite municipal pool. The result is that colour comparison strips transfer a chemical measurement into a visual judgement that some attendants cannot make reliably, especially under glare, haste or faded charts. Evidence shows that redundant encoding through numbers, patterns, digital readers or paired checking protects both bathers and workers. The conclusion is that accessible measurement is a safety feature, not a favour, and pools should design chlorine testing so no single colour judgement carries the whole decision. This contribution offers a new framework, the redundant reading audit, for chemical tests that depend on human senses. The audit is deliberately modest, asking for observation, comparison and timely reversible action before expensive equipment, specialist visits or permanent alterations are considered by households or managers.",
+      "keywords": [
+        "pool chlorine",
+        "test strips",
+        "colour blindness",
+        "accessible design",
+        "water quality",
+        "communication"
+      ],
+      "code": "4DoQD3BzG2tU"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48911,
+  "batch_inbox_bytes": 98794,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OdzWvTdTMbD8"
+    "Dragonfly-8fFblFQcSNsY",
+    "Dragonfly-4DoQD3BzG2tU"
   ]
 }
