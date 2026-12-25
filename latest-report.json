@@ -1,110 +1,82 @@
 {
   "approved": [
     {
-      "slug": "copper-smelting-matte-conversion-toward-blister-copper-in-pierce-smith-converters",
-      "title": "Copper smelting matte conversion toward blister copper in Pierce Smith converters",
+      "slug": "borohydride-reduction-of-vanillin-toward-vanillyl-alcohol-in-alkaline-water",
+      "title": "Borohydride reduction of vanillin toward vanillyl alcohol in alkaline water",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT305",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:36:00Z",
-      "published_long": "24 December 2026, 01:36 UTC (GMT)",
-      "abstract": "The objective is to examine copper smelting matte conversion toward blister copper in Pierce Smith converters, treating copper matte oxidising in Pierce Smith converters through slag and copper blows toward blister copper as one connected chemical system rather than isolated steps. The method compares converter refractory wear profiling, matte assay copper iron sulfur and operating records against bath temperature across 1150 to 1250 degrees Celsius, with copper smelting and matte conversion tracked throughout. Result patterns show iron sulfide oxidises preferentially, while the behaviour of sulfur dioxide off gas governs how far blister copper can advance before off gas surges overload acid plant. Evidence from sulfuric acid plant gas feed indicates that disciplined control of silica flux ratio protects Pierce Smith converter better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because sulfur dioxide leaves with off gas and the behaviour of molten converter bath sets the practical limit. A novel contribution is a priority order linking copper smelting, matte conversion, blister copper and Pierce Smith converter to measurable checkpoints for routine practice. Attention also falls on blister copper product, copper iron sulfide matte and air flow rate, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T01:00:00Z",
+      "published_long": "24 December 2026, 01:00 UTC (GMT)",
+      "abstract": "The objective is to examine borohydride reduction of vanillin toward vanillyl alcohol in alkaline water, treating sodium borohydride reducing the aldehyde group of vanillin dissolved in alkaline water as one connected chemical system rather than isolated steps. The method compares thin layer chromatography on silica plates, high performance liquid chromatography purity assay and operating records against cooling rate across 2 to 20 degrees per hour, with vanillin reduction and vanillyl alcohol tracked throughout. Result patterns show borane residues hydrolyse toward borate, while the behaviour of vanillin aldehyde carbonyl governs how far sodium borohydride can advance before acid quench too fast foams over vessel. Evidence from teaching laboratory reduction exercises indicates that disciplined control of addition time protects aldehyde selectivity better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because mother liquor retains borate salts and the behaviour of vanillyl alcohol product sets the practical limit. A novel contribution is a priority order linking vanillin reduction, vanillyl alcohol, sodium borohydride and aldehyde selectivity to measurable checkpoints for routine practice. Attention also falls on methoxy substituent on aromatic ring, borohydride hydride donors and alkalinity, whose behaviour explains much variation between otherwise similar installations and batches.",
       "keywords": [
-        "copper smelting",
-        "matte conversion",
-        "blister copper",
-        "Pierce Smith converter"
+        "vanillin reduction",
+        "vanillyl alcohol",
+        "sodium borohydride",
+        "aldehyde selectivity"
       ],
-      "code": "1DjDQ9IALtG0"
+      "code": "0kD87hjk7wER"
     },
     {
-      "slug": "nitrite-curing-reactions-in-ham-and-nitrosomyoglobin-pigment-stability",
-      "title": "Nitrite curing reactions in ham and nitrosomyoglobin pigment stability",
+      "slug": "hydrazone-reduction-of-acetophenone-toward-ethylbenzene-under-strong-base",
+      "title": "Hydrazone reduction of acetophenone toward ethylbenzene under strong base",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT302",
+      "bncc": "EM13CNT202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:46:00Z",
-      "published_long": "24 December 2026, 01:46 UTC (GMT)",
-      "abstract": "The objective is to examine nitrite curing reactions in ham and nitrosomyoglobin pigment stability, treating nitrite curing converting ham myoglobin toward stable pink nitrosomyoglobin pigment during cooking and storage as one connected chemical system rather than isolated steps. The method compares pigment reflectance colour measurement, sensory cured flavour panels and operating records against cure temperature across 2 to 8 degrees Celsius, with nitrite curing and nitrosomyoglobin tracked throughout. Result patterns show ascorbate accelerates cure reactions, while the behaviour of ascorbate reducing accelerator governs how far ham pigment can advance before light fading discolours retail slices. Evidence from cooked ham manufacture lines indicates that disciplined control of ascorbate level protects cured meat chemistry better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because residual nitrite guards against botulism and the behaviour of nitric oxide reactive species sets the practical limit. A novel contribution is a priority order linking nitrite curing, nitrosomyoglobin, ham pigment and cured meat chemistry to measurable checkpoints for routine practice. Attention also falls on residual nitrite pool, myoglobin muscle pigment and nitrite dosage, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T01:04:00Z",
+      "published_long": "24 December 2026, 01:04 UTC (GMT)",
+      "abstract": "The objective is to examine hydrazone reduction of acetophenone toward ethylbenzene under strong base, treating acetophenone hydrazone decomposing under strong base and heat to ethylbenzene with nitrogen evolution as one connected chemical system rather than isolated steps. The method compares refractive index comparison, nitrogen volume evolution measurement and operating records against water content across 0 to 10 parts per hundred, with Wolff Kishner reduction and acetophenone tracked throughout. Result patterns show ketone condenses with hydrazine, while the behaviour of hydrazine reagent governs how far ethylbenzene can advance before emulsion traps product in glycol layer. Evidence from solvent grade ethylbenzene batches indicates that disciplined control of hydrazine equivalents protects hydrazone chemistry better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because ethylbenzene distils from mixture and the behaviour of nitrogen gas evolved sets the practical limit. A novel contribution is a priority order linking Wolff Kishner reduction, acetophenone, ethylbenzene and hydrazone chemistry to measurable checkpoints for routine practice. Attention also falls on ethylbenzene product, acetophenone carbonyl group and reaction temperature, whose behaviour explains much variation between otherwise similar installations and batches.",
       "keywords": [
-        "nitrite curing",
-        "nitrosomyoglobin",
-        "ham pigment",
-        "cured meat chemistry"
+        "Wolff Kishner reduction",
+        "acetophenone",
+        "ethylbenzene",
+        "hydrazone chemistry"
       ],
-      "code": "SMRR3V1rJt0x"
+      "code": "GAK3W0oZAF2w"
     },
     {
-      "slug": "selenium-removal-from-industrial-wastewater-by-iron-coprecipitation-treatment",
-      "title": "Selenium removal from industrial wastewater by iron coprecipitation treatment",
+      "slug": "solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units",
+      "title": "Solvent extraction of copper with hydroxyoxime reagents in mixer settler units",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT102",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:40:00Z",
-      "published_long": "24 December 2026, 01:40 UTC (GMT)",
-      "abstract": "The objective is to examine selenium removal from industrial wastewater by iron coprecipitation treatment, treating ferric iron dosing coprecipitating selenite species from refinery wastewater into hydroxide floc solids as one connected chemical system rather than isolated steps. The method compares turbidity clarifier performance monitoring, selenium hydride generation spectrometry and operating records against treatment alkalinity across 6 to 8 point 5 pH units, with selenium removal and iron coprecipitation tracked throughout. Result patterns show hydroxide floc adsorbs selenite, while the behaviour of iron hydroxide floc governs how far refinery wastewater can advance before reductant overdose redissolves iron. Evidence from power station ash pond treatment indicates that disciplined control of influent selenium protects trace element treatment better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because effluent selenium verified before discharge and the behaviour of discharge compliance limits sets the practical limit. A novel contribution is a priority order linking selenium removal, iron coprecipitation, refinery wastewater and trace element treatment to measurable checkpoints for routine practice. Attention also falls on reducing agents for selenate, selenite oxyanion species and reductant dose, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T01:52:00Z",
+      "published_long": "24 December 2026, 01:52 UTC (GMT)",
+      "abstract": "The objective is to examine solvent extraction of copper with hydroxyoxime reagents in mixer settler units, treating hydroxyoxime organic phase extracting copper from leach liquor and stripping into electrolyte for electrowinning as one connected chemical system rather than isolated steps. The method compares crud volume interface surveys, phase disengagement time testing and operating records against feed copper grade across 1 to 10 grams per litre, with solvent extraction and copper recovery tracked throughout. Result patterns show leach liquor meets organic phase in mixer, while the behaviour of mixer settler contactors governs how far hydroxyoxime reagent can advance before iron co extraction contaminates electrolyte. Evidence from heap leach copper recovery plants indicates that disciplined control of strip acid strength protects mixer settler better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because settler separates phases by gravity and the behaviour of loaded organic stream sets the practical limit. A novel contribution is a priority order linking solvent extraction, copper recovery, hydroxyoxime reagent and mixer settler to measurable checkpoints for routine practice. Attention also falls on acid strip electrolyte, kerosene diluent organic phase and extractant concentration, whose behaviour explains much variation between otherwise similar installations and batches.",
       "keywords": [
-        "selenium removal",
-        "iron coprecipitation",
-        "refinery wastewater",
-        "trace element treatment"
+        "solvent extraction",
+        "copper recovery",
+        "hydroxyoxime reagent",
+        "mixer settler"
       ],
-      "code": "ALeQ72L0xlDd"
-    },
-    {
-      "slug": "vacuum-distillation-separation-of-crude-oil-residue-toward-lubricant-base-stocks",
-      "title": "Vacuum distillation separation of crude oil residue toward lubricant base stocks",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT304",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:48:00Z",
-      "published_long": "24 December 2026, 01:48 UTC (GMT)",
-      "abstract": "The objective is to examine vacuum distillation separation of crude oil residue toward lubricant base stocks, treating atmospheric residue distilling under vacuum into lubricant base stock fractions without thermal cracking damage as one connected chemical system rather than isolated steps. The method compares simulated distillation gas chromatography, carbon residue Conradson assay and operating records against column pressure across 10 to 50 millimetres of mercury, with vacuum distillation and lubricant base stock tracked throughout. Result patterns show steam strips light ends from bottoms, while the behaviour of wash oil circulation loop governs how far crude residue can advance before thermal cracking darkens distillate colour. Evidence from lubricant refinery base oil units indicates that disciplined control of steam rate protects refinery separation better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because side draws collect viscosity grades and the behaviour of asphaltic bottoms product sets the practical limit. A novel contribution is a priority order linking vacuum distillation, lubricant base stock, crude residue and refinery separation to measurable checkpoints for routine practice. Attention also falls on steam stripping trays, vacuum gas oil stream and flash zone temperature, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "vacuum distillation",
-        "lubricant base stock",
-        "crude residue",
-        "refinery separation"
-      ],
-      "code": "lkr7ckPwuDhl"
+      "code": "okZrgV73fOYB"
     }
   ],
   "rejected": [
     {
-      "file": "beckmann-rearrangement-of-cyclohexanone-oxime-toward-caprolactam-monomer-production.json",
+      "file": "biochar-adsorption-of-atrazine-herbicide-residues-in-agricultural-drainage.json",
       "reasons": [
-        "title too similar to published 'beckmann-rearrangement-of-cyclohexanone-oxime-over-silicalite' (title word overlap 71%/45%, must be under 50%; shared words: ['beckmann', 'cyclohexanone', 'of', 'oxime', 'rearrangement']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution' (title word overlap 56%/38%, must be under 50%; shared words: ['caprolactam', 'cyclohexanone', 'oxime', 'rearrangement', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'biochar-surfaces-adsorbing-herbicide-residues-from-drainage-ditches' (title word overlap 50%/31%, must be under 50%; shared words: ['biochar', 'drainage', 'herbicide', 'residues']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: beckmann-rearrangement-of-cyclohexanone-oxime-toward-caprolactam-monomer-production | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'beckmann-rearrangement-of-cyclohexanone-oxime-over-silicalite' (title word overlap 71%/45%, must be under 50%; shared words: ['beckmann', 'cyclohexanone', 'of', 'oxime', 'rearrangement']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'cyclohexanone-oxime-rearrangement-in-oleum-toward-caprolactam-salt-solution' (title word overlap 56%/38%, must be under 50%; shared words: ['caprolactam', 'cyclohexanone', 'oxime', 'rearrangement', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "toluene-hydrodealkylation-toward-benzene-over-chromium-oxide-catalysts.json",
-      "reasons": [
-        "title too similar to published 'toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures' (title word overlap 62%/36%, must be under 50%; shared words: ['benzene', 'catalysts', 'over', 'toluene', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: toluene-hydrodealkylation-toward-benzene-over-chromium-oxide-catalysts | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'toluene-disproportionation-over-zeolite-catalysts-toward-xylene-and-benzene-product-mixtures' (title word overlap 62%/36%, must be under 50%; shared words: ['benzene', 'catalysts', 'over', 'toluene', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biochar-adsorption-of-atrazine-herbicide-residues-in-agricultural-drainage | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biochar-surfaces-adsorbing-herbicide-residues-from-drainage-ditches' (title word overlap 50%/31%, must be under 50%; shared words: ['biochar', 'drainage', 'herbicide', 'residues']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 318970,
+  "batch_inbox_bytes": 212205,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1DjDQ9IALtG0",
-    "Dragonfly-SMRR3V1rJt0x",
-    "Dragonfly-ALeQ72L0xlDd",
-    "Dragonfly-lkr7ckPwuDhl"
+    "Dragonfly-0kD87hjk7wER",
+    "Dragonfly-GAK3W0oZAF2w",
+    "Dragonfly-okZrgV73fOYB"
   ]
 }
