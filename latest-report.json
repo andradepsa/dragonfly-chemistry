@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "lime-stirred-muddy-water-settling-clay-before-drinking",
-      "title": "Lime stirred into muddy water settling clay before people drink",
+      "slug": "baking-soda-fizzing-vinegar-cloth-lifting-tomato-stain",
+      "title": "Baking soda fizzing on a vinegar cloth lifting a tomato stain",
       "discipline": "Chemistry",
       "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:14:00Z",
-      "published_long": "25 December 2026, 21:14 UTC (GMT)",
-      "abstract": "The objective of this review is to examine lime stirred into muddy water settling clay before people drink, and the chemistry that makes clarification helpful or harmful. The method reviews aquatic chemistry, coagulation science and drinking water guidance, then applies a declared protocol to a composite household treatment vessel. The result is that lime raises pH and calcium, helping clay particles aggregate and settle, but dose, stirring, settling time and later disinfection decide safety. Evidence shows that clear water after lime treatment may still carry microbes, excess alkalinity or dissolved contaminants that settling cannot remove. The conclusion is that lime clarification should be taught as one step in a treatment chain, never as purification by appearance. Therefore households and teachers should measure dose, test pH where possible and disinfect after settling. This contribution offers a new framework for safe household clarification of muddy water. A spoon, a cup trial, a covered storage vessel and a disinfection step turn that chemistry into a routine households can repeat after every storm.",
+      "published_at": "2026-12-25T21:41:00Z",
+      "published_long": "25 December 2026, 21:41 UTC (GMT)",
+      "abstract": "The objective of this review is to examine baking soda fizzing on a vinegar cloth lifting a tomato stain, and why spectacle can mislead cleaning judgement. The method reviews acid base chemistry, surfactant science and textile care guidance, then applies a declared protocol to a composite kitchen cloth and shirt. The result is that fizzing shows carbon dioxide release during neutralisation, while stain lifting depends mainly on water, rubbing, time, detergent and the chemistry of tomato pigments. Evidence shows that mixing acid and alkali together can cancel both cleaning actions. The conclusion is that households should use baking soda or vinegar separately and deliberately, test fabrics first, and judge success by the rinsed cloth rather than by bubbles. This contribution offers a new framework, the fizz audit, separating gas production from actual soil removal. The audit is deliberately modest, asking for observation, comparison and timely reversible action before expensive equipment, specialist visits or permanent alterations are considered by households or managers.",
       "keywords": [
-        "lime treatment",
-        "muddy water",
-        "clay settling",
-        "coagulation",
-        "drinking water"
+        "baking soda",
+        "vinegar",
+        "neutralisation",
+        "carbon dioxide",
+        "stain removal",
+        "acid base reaction"
       ],
-      "code": "3gQb6qnYZDSO"
+      "code": "OdzWvTdTMbD8"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48369,
+  "batch_inbox_bytes": 48911,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3gQb6qnYZDSO"
+    "Dragonfly-OdzWvTdTMbD8"
   ]
 }
