@@ -1,54 +1,34 @@
 {
   "approved": [
     {
-      "slug": "hydroboration-oxidation-of-1-octene-with-borane-tetrahydrofuran-and-alkaline-peroxide",
-      "title": "Hydroboration oxidation of 1 octene with borane tetrahydrofuran and alkaline peroxide",
+      "slug": "electrochemical-reduction-of-carbon-dioxide-to-formate-on-tin-oxide-electrodes",
+      "title": "Electrochemical reduction of carbon dioxide to formate on tin oxide electrodes",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
+      "bncc": "EM13CNT302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:12:00Z",
-      "published_long": "23 December 2026, 12:12 UTC (GMT)",
-      "abstract": "The objective is to examine hydroboration oxidation of 1 octene with borane tetrahydrofuran and alkaline peroxide, treating anti Markovnikov hydration of a terminal alkene through organoborane intermediates as one connected chemical system rather than isolated steps. The method compares infrared hydroxyl stretching band, gas chromatography octanol isomer ratio and operating records against alkali concentration across 2 to 6 moles per litre, with hydroboration and 1 octene tracked throughout. Result patterns show boron attaches to less hindered carbon, while the behaviour of 2 octanol Markovnikov minor product governs how far anti Markovnikov can advance before tetrahydrofuran peroxides accumulate dangerously. Evidence from teaching regioselectivity reversal concepts indicates that disciplined control of borane equivalents protects primary alcohol better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because excess peroxide destroys residual borane and the behaviour of 1 octene terminal alkene sets the practical limit. A novel contribution is a priority order linking hydroboration, 1 octene, anti Markovnikov and primary alcohol to measurable checkpoints for routine practice. Attention also falls on trialkylborane intermediate species, nitrogen blanketed reaction vessel and reaction time, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-23T12:20:00Z",
+      "published_long": "23 December 2026, 12:20 UTC (GMT)",
+      "abstract": "The objective is to examine electrochemical reduction of carbon dioxide to formate on tin oxide electrodes, treating tin oxide cathode converting dissolved carbon dioxide to formate ions as one connected chemical system rather than isolated steps. The method compares faradaic balance calculations, ion chromatography formate quantification and operating records against bicarbonate concentration across 0 point 1 to 1 moles per litre, with carbon dioxide reduction and formate tracked throughout. Result patterns show membrane crossover loses formate to anode, while the behaviour of potassium bicarbonate catholyte governs how far tin oxide can advance before tin surface restructuring changes selectivity. Evidence from teaching electrocatalytic selectivity indicates that disciplined control of current density protects electrocatalysis better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because electron transfer forms adsorbed radical intermediate and the behaviour of hydrogen evolution competing reaction sets the practical limit. A novel contribution is a priority order linking carbon dioxide reduction, formate, tin oxide and electrocatalysis to measurable checkpoints for routine practice. Attention also falls on carbon dioxide dissolved gas, formate anion product and electrolyte flow rate, whose behaviour explains much variation between otherwise similar installations and batches.",
       "keywords": [
-        "hydroboration",
-        "1 octene",
-        "anti Markovnikov",
-        "primary alcohol"
+        "carbon dioxide reduction",
+        "formate",
+        "tin oxide",
+        "electrocatalysis"
       ],
-      "code": "Yc3si6MtLHmv"
-    },
-    {
-      "slug": "lead-corrosion-scale-release-from-old-plumbing-under-orthophosphate-corrosion-control-dosing",
-      "title": "Lead corrosion scale release from old plumbing under orthophosphate corrosion control dosing",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT305",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:49:00Z",
-      "published_long": "23 December 2026, 12:49 UTC (GMT)",
-      "abstract": "The objective is to examine lead corrosion scale release from old plumbing under orthophosphate corrosion control dosing, treating orthophosphate corrosion control limiting lead release from old plumbing as one connected chemical system rather than isolated steps. The method compares particulate lead filtration fractionation, first draw lead sampling analysis and operating records against chloride sulfate ratio across 0 point 1 to 1 mass ratio, with lead corrosion and orthophosphate tracked throughout. Result patterns show galvanic couples accelerate lead corrosion, while the behaviour of first draw sampling protocols governs how far plumbing can advance before stagnant school plumbing accumulates lead. Evidence from drinking water compliance sampling indicates that disciplined control of temperature protects drinking water better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because pH control stabilises carbonate scales and the behaviour of water pH alkalinity balance sets the practical limit. A novel contribution is a priority order linking lead corrosion, orthophosphate, plumbing and drinking water to measurable checkpoints for routine practice. Attention also falls on lead service pipe walls, lead carbonate corrosion scales and orthophosphate dose, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "lead corrosion",
-        "orthophosphate",
-        "plumbing",
-        "drinking water"
-      ],
-      "code": "4D7mtRlbyU1v"
+      "code": "K6DcDN4e680L"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 106418,
+  "batch_inbox_bytes": 53198,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Yc3si6MtLHmv",
-    "Dragonfly-4D7mtRlbyU1v"
+    "Dragonfly-K6DcDN4e680L"
   ]
 }
