@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "candle-soot-blackening-underside-camping-pan",
-      "title": "Candle soot blackening the underside of a camping pan",
+      "slug": "detergent-foam-lingering-below-laundry-outflow-pipe",
+      "title": "Detergent foam lingering below a laundry outflow pipe",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT203",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:02:00Z",
-      "published_long": "25 December 2026, 22:02 UTC (GMT)",
-      "abstract": "The objective of this review is to explain candle soot blackening the underside of a camping pan as visible incomplete combustion. The method reviews combustion chemistry, soot formation, indoor air guidance and outdoor cooking sources, then applies a declared protocol to a composite campsite kitchen. The result is that a cool pan surface quenches flame reactions and collects carbon particles that would otherwise oxidise in a hotter, better mixed flame. Evidence shows that wick length, draughts, pan height and fuel quality change deposit thickness faster than cooking time alone. The conclusion is that soot is a diagnostic signal, not merely dirt, and small adjustments to flame contact and ventilation reduce both deposits and smoke exposure. This contribution offers a new framework, the soot deposit audit, joining flame structure, surface temperature and user routine. Campers, teachers and scout leaders can adapt the audit to candles, stoves and lamps without expensive instruments. The audit also separates deposit evidence from smoke exposure, so cleaning advice never substitutes for ventilation.",
+      "published_at": "2026-12-25T22:06:00Z",
+      "published_long": "25 December 2026, 22:06 UTC (GMT)",
+      "abstract": "The objective of this review is to examine detergent foam lingering below a laundry outflow pipe as a visible tracer of surfactant fate. The method reviews surfactant chemistry, wastewater treatment, environmental fate and drinking water guidance sources, then applies a declared protocol to a composite household outflow. The result is that foam persists where surfactant dose, cold water, low flow and slow biodegradation coincide, even when the wash itself performed well. Evidence shows that product formulation, load size, water hardness and drainage design change foam lifetime more than fragrance or colour suggest. The conclusion is that lingering foam is a management signal, and dosing discipline, full loads and sound drainage reduce both nuisance and aquatic load. This contribution offers a new framework, the foam persistence audit, joining product chemistry, household routine and receiving water protection. Households, laundries and municipalities can adapt the audit to local sewers, septic tanks and streams. The audit also separates foam visibility from total chemical load, so clear water is never assumed harmless.",
       "keywords": [
-        "soot",
-        "incomplete combustion",
-        "candle flame",
-        "carbon particles",
-        "camping stove",
-        "air quality"
+        "detergent foam",
+        "surfactants",
+        "laundry wastewater",
+        "biodegradation",
+        "outflow pipe",
+        "aquatic chemistry"
       ],
-      "code": "a9s8qVBcD0oA"
+      "code": "Y67XdhPJUD16"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47072,
+  "batch_inbox_bytes": 49714,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-a9s8qVBcD0oA"
+    "Dragonfly-Y67XdhPJUD16"
   ]
 }
