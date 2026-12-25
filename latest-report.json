@@ -1,36 +1,84 @@
 {
   "approved": [
     {
-      "slug": "detergent-foam-lingering-below-laundry-outflow-pipe",
-      "title": "Detergent foam lingering below a laundry outflow pipe",
+      "slug": "eggshell-dissolving-slowly-lemon-juice-overnight",
+      "title": "Eggshell dissolving slowly in lemon juice overnight",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT203",
+      "bncc": "EM13CNT301",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:06:00Z",
-      "published_long": "25 December 2026, 22:06 UTC (GMT)",
-      "abstract": "The objective of this review is to examine detergent foam lingering below a laundry outflow pipe as a visible tracer of surfactant fate. The method reviews surfactant chemistry, wastewater treatment, environmental fate and drinking water guidance sources, then applies a declared protocol to a composite household outflow. The result is that foam persists where surfactant dose, cold water, low flow and slow biodegradation coincide, even when the wash itself performed well. Evidence shows that product formulation, load size, water hardness and drainage design change foam lifetime more than fragrance or colour suggest. The conclusion is that lingering foam is a management signal, and dosing discipline, full loads and sound drainage reduce both nuisance and aquatic load. This contribution offers a new framework, the foam persistence audit, joining product chemistry, household routine and receiving water protection. Households, laundries and municipalities can adapt the audit to local sewers, septic tanks and streams. The audit also separates foam visibility from total chemical load, so clear water is never assumed harmless.",
+      "published_at": "2026-12-25T22:04:00Z",
+      "published_long": "25 December 2026, 22:04 UTC (GMT)",
+      "abstract": "The objective of this review is to explain an eggshell dissolving slowly in lemon juice overnight as acid carbonate chemistry made visible. The method reviews carbonate dissolution kinetics, eggshell structure, analytical chemistry and classroom investigation sources, then applies a declared protocol to a composite kitchen experiment. The result is that citric acid attacks calcium carbonate, releases carbon dioxide bubbles and leaves the inner membrane flexible after the mineral layer thins. Evidence shows that acid concentration, shell surface area, temperature and membrane integrity change the pace more than the mere passage of one night. The conclusion is that the familiar naked egg is a rate experiment, and careful timing, weighing and observation turn a trick into evidence. This contribution offers a new framework, the shell dissolution diary, joining reaction rate, gas release and membrane behaviour. Students and teachers can adapt the diary with vinegar, lemon juice or diluted acids under supervision. The diary also separates bubble evidence from membrane swelling, so osmosis is never confused with dissolution itself.",
       "keywords": [
-        "detergent foam",
-        "surfactants",
-        "laundry wastewater",
-        "biodegradation",
-        "outflow pipe",
-        "aquatic chemistry"
+        "eggshell",
+        "calcium carbonate",
+        "lemon juice",
+        "acid dissolution",
+        "carbon dioxide",
+        "reaction rate"
       ],
-      "code": "Y67XdhPJUD16"
+      "code": "LSRTwtxfK9Ua"
+    },
+    {
+      "slug": "expired-sunscreen-separating-inside-hot-beach-bag",
+      "title": "Expired sunscreen separating inside a hot beach bag",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:08:00Z",
+      "published_long": "25 December 2026, 22:08 UTC (GMT)",
+      "abstract": "The objective of this review is to examine expired sunscreen separating inside a hot beach bag as a product stability problem with health consequences. The method reviews emulsion science, ultraviolet filter chemistry, regulatory labelling and photoprotection guidance sources, then applies a declared protocol to a composite beach bag left in summer heat. The result is that heat, age and repeated temperature cycling destabilise the emulsion, so oil and water phases separate and ultraviolet filters distribute unevenly on skin. Evidence shows that expiry dates, storage temperature and visible separation predict unreliable protection better than fragrance, colour or remaining volume. The conclusion is that separated sunscreen should be replaced, while shade, clothing and fresh product keep protection dependable. This contribution offers a new framework, the separated sunscreen check, joining emulsion stability, storage history and application behaviour. Families, lifeguards and retailers can adapt the check to bags, cars and bathroom shelves. The check also separates cosmetic texture from protective function, so pleasant fragrance never substitutes for stability evidence.",
+      "keywords": [
+        "sunscreen expiry",
+        "emulsion separation",
+        "heat storage",
+        "ultraviolet filters",
+        "product stability",
+        "beach bag"
+      ],
+      "code": "fGfKWI2R61Gq"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "chemistry-catalysis-stoichiometry-blended-courses-methods-and-evidence-76.json",
+      "reasons": [
+        "title too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-catalysis-stoichiometry-blended-courses-methods-and-evidence-76 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-electrochemistry-stoichiometry-youth-programmes-methods-and-evidence-74.json",
+      "reasons": [
+        "title too similar to published 'chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'programmes', 'youth']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-electrochemistry-stoichiometry-youth-programmes-methods-and-evidence-74 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-catalysis-bonding-youth-programmes-concepts-and-misconceptions-14' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'programmes', 'youth']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-polymers-stoichiometry-project-weeks-methods-and-evidence-75.json",
+      "reasons": [
+        "title too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-polymers-stoichiometry-project-weeks-methods-and-evidence-75 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'methods', 'stoichiometry']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49714,
+  "batch_inbox_bytes": 244590,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Y67XdhPJUD16"
+    "Dragonfly-LSRTwtxfK9Ua",
+    "Dragonfly-fGfKWI2R61Gq"
   ]
 }
