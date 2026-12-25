@@ -1,80 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "burnt-steel-wool-pad-balance-overnight-gaining-mass",
-      "title": "A burnt steel wool pad left on a balance overnight gaining mass",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why a burnt steel wool pad, left on a balance overnight after flaming in air, can gain mass instead of losing it, and what that gain teaches about conservation of matter. The method combines oxidation chemistry, corrosion science and mass balance accounting with a declared overnight weighing comparison of burnt, unburnt and sealed steel wool pads. The result is that iron combines with oxygen from the air to form iron oxides heavier than the metal consumed, while sparks and smoke carry away only part of the product, so the pad left on the balance grows heavier as slow oxidation continues in moist air. Evidence from inorganic and corrosion chemistry supports that account. The conclusion is that the balance is not contradicting conservation of mass; it is revealing the invisible reactant, oxygen, that the flame borrowed from the room during the demonstration and through the quiet hours that followed it.",
-      "keywords": [
-        "steel wool",
-        "oxidation",
-        "mass gain",
-        "conservation of mass",
-        "iron oxide",
-        "corrosion"
-      ],
-      "code": "xFI1DWt0jEX7"
-    },
-    {
-      "slug": "indicator-paper-read-yellow-corridor-light-evening-class",
-      "title": "Indicator paper read under yellow corridor light in an evening class",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT205",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how yellow corridor light changes the reading of indicator paper in an evening chemistry class, and how that lighting error combines with the intermediate colour students already find hard to classify. The method combines pH measurement theory, indicator chemistry and colour matching practice with a declared comparison of the same strips read under daylight, white classroom light and yellow corridor light. The result is that the strip chemistry does not change, but the perceived colour shifts toward the warm end of the chart, biasing readings by about half a pH unit to one unit in borderline cases. Evidence from analytical chemistry shows that indicator endpoints are judgements, not instants. The conclusion is that evening classes should read strips against a white card under the whitest available light, record the lighting beside the result and treat intermediate colours as ranges rather than single values.",
-      "keywords": [
-        "indicator paper",
-        "pH measurement",
-        "yellow light",
-        "colour matching",
-        "uncertainty",
-        "evening class"
-      ],
-      "code": "2cCzFKO46Lcr"
-    },
-    {
-      "slug": "safety-sheet-plain-words-night-cleaners-bleach-cupboard",
-      "title": "A safety sheet rewritten in plain words for night cleaners and the bleach cupboard",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT302",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what happens when a chemical safety data sheet is rewritten in plain words for night cleaners who use the bleach cupboard after everyone else has gone home. The method combines hazard communication standards, health literacy research and disinfectant chemistry with a declared comparison of three versions of the same sheet: the original technical document, a plain language rewrite and a one page cupboard card. The result is that plain words preserve the critical warnings, never mix bleach with acids or ammonia, ventilate, wear gloves and eye protection, while removing the jargon that made the original sheet unread at midnight. Evidence from health literacy research shows that comprehension, not document completeness, protects workers. The conclusion is that every bleach cupboard should carry the plain card beside the full sheet, tested with the cleaners who actually open it at night, alone, tired and responsible for powerful chemistry in empty buildings.",
-      "keywords": [
-        "safety data sheet",
-        "plain language",
-        "night cleaners",
-        "bleach",
-        "hazard communication",
-        "health literacy"
-      ],
-      "code": "FYCzWMxCyLzg"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 131478,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-xFI1DWt0jEX7",
-    "Dragonfly-2cCzFKO46Lcr",
-    "Dragonfly-FYCzWMxCyLzg"
-  ]
+  "code_check": []
 }
