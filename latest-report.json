@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "beer-foam-proteins-bubbles-glass-head",
-      "title": "Beer foam held up by proteins in the head on a poured glass",
+      "slug": "green-potato-skin-solanine-light-exposure",
+      "title": "Green potato skin warning of solanine after exposure to light",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT301",
+      "bncc": "EM13CNT104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:35:00Z",
       "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how beer foam is held up by proteins in the head on a poured glass. The method compares colloid and surface chemistry, brewing science and pouring practice with a declared composite glass poured under different conditions. The main result is that hydrophobic proteins and hop compounds stabilise carbon dioxide bubbles, while grease, dirty glassware and poor pouring collapse the head. Evidence from the composite shows glass cleanliness and pouring angle deciding foam quality as much as recipe. The conclusion is that beer foam is applied surface chemistry visible at the table. This contribution links a familiar head of foam to films, drainage and bubble physics. The review also examines glass shape, nucleation etching, wheat proteins, alcohol free beer foam and lacing patterns as diagnostic evidence, while keeping moderation and inclusion central to serving standards. Therefore brewers and servers should protect foam proteins, clean glassware properly, and pour to build a lasting head.",
+      "abstract": "The objective of this review is to examine why green potato skin warns of solanine after exposure to light. The method compares glycoalkaloid toxicology, plant physiology and food safety guidance with a declared composite kitchen storing potatoes on a bright counter. The main result is that light triggers chlorophyll greening alongside increased glycoalkaloids, making green colour a useful warning sign rather than the poison itself. Evidence from the composite shows peeling, trimming and discarding decisions deciding safety. The conclusion is that green potatoes deserve caution, not panic or complacency. This contribution links a colour change to defensive plant chemistry and storage practice. The review also examines retail display lighting, transparent packaging, sprouting, variety differences and children's dose per body weight, and separates chlorophyll as warning signal from glycoalkaloids as the actual hazard. Therefore households should store potatoes dark and cool, peel green areas generously, and discard bitter or extensively green tubers.",
       "keywords": [
-        "beer foam",
-        "foam stability",
-        "proteins",
-        "carbon dioxide bubbles",
-        "surface chemistry",
-        "pouring technique"
+        "green potato",
+        "solanine",
+        "glycoalkaloids",
+        "light exposure",
+        "food safety",
+        "chlorophyll"
       ],
-      "code": "lbB7WUqnfYHg"
+      "code": "2n4sL3EBemyB"
+    },
+    {
+      "slug": "onion-tears-propanethial-oxide-cutting-boards",
+      "title": "Onion tears from propanethial oxide rising over the cutting board",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:35:00Z",
+      "published_long": "25 December 2026, 20:35 UTC (GMT)",
+      "abstract": "The objective of this review is to examine why onion tears flow from propanethial oxide rising over the cutting board. The method compares allium biochemistry, enzyme research and kitchen practice with a declared composite cook preparing onions under different conditions. The main result is that cutting mixes enzymes with sulfur compounds to release a volatile lachrymator, and that chilling, sharp knives and ventilation reduce exposure. Evidence from the composite shows folklore remedies varying widely in effectiveness. The conclusion is that onion tears are defensive chemistry meeting human eyes. This contribution links a kitchen nuisance to enzyme catalysis and plant evolution. The review also compares onion varieties, storage effects and industrial exposure, and separates remedies that interrupt generation, transport or arrival of vapour from folklore that interrupts none of those steps. Chilling, sharp knives, ventilation and eye protection each interrupt a different step between enzyme reaction and corneal irritation. Therefore cooks should chill onions, cut efficiently, and ventilate rather than rely on myths.",
+      "keywords": [
+        "onion tears",
+        "propanethial oxide",
+        "lachrymatory factor",
+        "allium chemistry",
+        "enzyme reaction",
+        "kitchen chemistry"
+      ],
+      "code": "gN83Xpl3fQOG"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48788,
+  "batch_inbox_bytes": 99583,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-lbB7WUqnfYHg"
+    "Dragonfly-2n4sL3EBemyB",
+    "Dragonfly-gN83Xpl3fQOG"
   ]
 }
