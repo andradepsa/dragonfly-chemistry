@@ -1,34 +1,62 @@
 {
   "approved": [
     {
-      "slug": "perkin-condensation-between-anisaldehyde-and-acetic-anhydride-toward-methoxycinnamic-acid",
-      "title": "Perkin condensation between anisaldehyde and acetic anhydride toward methoxycinnamic acid",
+      "slug": "chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells",
+      "title": "Chlorate electrosynthesis from sodium chloride brine in undivided cells",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT302",
+      "bncc": "EM13CNT103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:07:00Z",
-      "published_long": "24 December 2026, 01:07 UTC (GMT)",
-      "abstract": "The objective is to examine perkin condensation between anisaldehyde and acetic anhydride toward methoxycinnamic acid, treating anisaldehyde condensing with acetic anhydride under acetate catalysis to give methoxycinnamic acid after hydrolysis as one connected chemical system rather than isolated steps. The method compares ultraviolet absorption maximum measurement, thin layer chromatography tar check and operating records against heating time across 2 to 12 hours, with Perkin condensation and anisaldehyde tracked throughout. Result patterns show acid precipitates from aqueous mixture, while the behaviour of water workup medium governs how far methoxycinnamic acid can advance before moisture destroys acetic anhydride feed. Evidence from alkene geometry teaching examples indicates that disciplined control of reaction temperature protects acetic anhydride better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because enolate attacks aldehyde carbonyl and the behaviour of anisaldehyde aromatic aldehyde sets the practical limit. A novel contribution is a priority order linking Perkin condensation, anisaldehyde, methoxycinnamic acid and acetic anhydride to measurable checkpoints for routine practice. Attention also falls on carbon carbon double bond, trans alkene geometry and workup water ratio, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "The objective is to examine chlorate electrosynthesis from sodium chloride brine in undivided cells, treating sodium chloride brine electrolysing in undivided cells toward sodium chlorate through hypochlorite intermediate chemistry as one connected chemical system rather than isolated steps. The method compares chlorate assay iodometric titration, cell voltage trend monitoring and operating records against current efficiency across 88 to 96 parts per hundred, with sodium chlorate production and brine electrolysis tracked throughout. Result patterns show chlorine hydrolyses toward hypochlorite species, while the behaviour of sodium chloride brine feed governs how far undivided cell can advance before acidity climbs past 6 to 7 pH units without correction. Evidence from brine electrolysis trials centred on titanium coated anodes indicates that disciplined control of current density protects hypochlorite intermediate better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because chlorate crystallises on cooling solution and the behaviour of dichromate buffer additive sets the practical limit. A novel contribution is a priority order linking sodium chlorate production, brine electrolysis, undivided cell and hypochlorite intermediate to measurable checkpoints for routine practice.",
       "keywords": [
-        "Perkin condensation",
-        "anisaldehyde",
-        "methoxycinnamic acid",
-        "acetic anhydride"
+        "sodium chlorate production",
+        "brine electrolysis",
+        "undivided cell",
+        "hypochlorite intermediate"
       ],
-      "code": "flfX8LGm9ql1"
+      "code": "2phYeLj95FHJ"
+    },
+    {
+      "slug": "seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species",
+      "title": "Seawater reverse osmosis membrane rejection of dissolved boron species",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "The objective is to examine seawater reverse osmosis membrane rejection of dissolved boron species, treating seawater reverse osmosis membranes rejecting dissolved boron species toward low boron permeate water as one connected chemical system rather than isolated steps. The method compares membrane flux normalised trending, chloride titration of permeate samples and operating records against permeate boron across 0 point 3 to 1 point 2 milligrams per litre, with seawater reverse osmosis and boron rejection tracked throughout. Result patterns show membranes clean chemically on schedule, while the behaviour of permeate product water stream governs how far membrane desalination can advance before feed acidity falls below 7 point 5 to 8 point 5 pH units without correction. Evidence from seawater reverse osmosis campaigns handling polyamide thin film membranes indicates that disciplined control of feed pressure protects boric acid passage better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because permeate collects toward remineralisation stage and the behaviour of borate anion species sets the practical limit. A novel contribution is a priority order linking seawater reverse osmosis, boron rejection, membrane desalination and boric acid passage to measurable checkpoints for routine practice.",
+      "keywords": [
+        "seawater reverse osmosis",
+        "boron rejection",
+        "membrane desalination",
+        "boric acid passage"
+      ],
+      "code": "JMwAX3f2Jqvl"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "propylene-ammoxidation-over-bismuth-molybdate-toward-acrylonitrile-monomer.json",
+      "reasons": [
+        "title too similar to published 'propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate' (title word overlap 57%/36%, must be under 50%; shared words: ['acrylonitrile', 'ammoxidation', 'bismuth', 'molybdate']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: propylene-ammoxidation-over-bismuth-molybdate-toward-acrylonitrile-monomer | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate' (title word overlap 57%/36%, must be under 50%; shared words: ['acrylonitrile', 'ammoxidation', 'bismuth', 'molybdate']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 53846,
+  "batch_inbox_bytes": 163731,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-flfX8LGm9ql1"
+    "Dragonfly-2phYeLj95FHJ",
+    "Dragonfly-JMwAX3f2Jqvl"
   ]
 }
