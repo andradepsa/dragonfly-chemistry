@@ -1,58 +1,43 @@
 {
   "approved": [
     {
-      "slug": "copper-coin-turning-green-after-days-salty-vinegar",
-      "title": "Copper coin turning green after days in salty vinegar",
+      "slug": "trans-effect-platinum-substitution",
+      "title": "The Trans Effect in Square Planar Platinum Substitution Reactions",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:52:00Z",
-      "published_long": "25 December 2026, 22:52 UTC (GMT)",
-      "abstract": "A copper coin left in salty vinegar can turn green within days. The objective of this review is to explain that colour through copper corrosion chemistry. The method compares corrosion science, inorganic chemistry and conservation practice. It separates acid attack, chloride action, oxygen supply and patina formation. The results show that vinegar dissolves copper oxide and exposes fresh metal. Salt provides chloride that forms soluble copper complexes and pits. Oxygen and moisture then build green copper salts on the surface. Acetate, carbonate and chloride products mix in the crust. The coin therefore records its chemical environment in colour. Cleaning with vinegar brightens briefly but can accelerate later tarnish. The conclusion is that green patina is corrosion product, not paint or mould. This contribution offers a corrosion audit for coins, roofs, pipes and classroom experiments. It links a kitchen jar to materials selection, conservation and safe cleaning in homes, museums, schools and water systems.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review examines the Trans Effect in Square Planar Platinum Substitution Reactions, treating kinetic trans direction in square planar platinum complexes as a problem of evidence rather than memorised rules. The objective is to explain how trans labilising power, sigma donor strength and pi acceptor stabilisation jointly govern observable behaviour in cisplatin manufacture. The method compares published measurements of rate enhancements up to a million fold across tetrachloroplatinate(II), cisplatin and related systems, using explicit selection criteria. Analysis shows that directing substitution trans to strong ligands and entering associatively at square planar centres create thresholds where simple predictions fail, especially when confusing trans effect with trans influence distorts interpretation. Results indicate that associative substitution mechanism and trigonal bipyramidal intermediate explain most variance once second order rate constants is reported with its conditions. Evidence from organometallic catalysis design supports the same ordering found in laboratory studies of transplatin. The conclusion is therefore conditional: kinetic trans direction in square planar platinum complexes follows predictable patterns only inside stated boundary conditions. This contribution extends textbook accounts by naming failure modes, quantifying activation entropies negative in sign, and linking theory to practice in directed complex synthesis.",
       "keywords": [
-        "copper corrosion",
-        "verdigris",
-        "copper acetate",
-        "chloride corrosion",
-        "patina",
-        "vinegar cleaning"
+        "trans effect",
+        "platinum",
+        "square planar",
+        "substitution kinetics",
+        "directed synthesis"
       ],
-      "code": "PA0CJnrtZNCt"
-    },
-    {
-      "slug": "garlic-cloves-turning-blue-green-vinegar-pickle-jar",
-      "title": "Garlic cloves turning blue green inside a vinegar pickle jar",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:48:00Z",
-      "published_long": "25 December 2026, 22:48 UTC (GMT)",
-      "abstract": "Garlic cloves can turn blue or green inside a vinegar pickle jar. The objective of this review is to explain that colour change as food chemistry. The method compares allium chemistry, organic reactions and pickling practice. It separates enzyme action, sulfur compounds, acidity and pigment formation. The results show that crushing or ageing garlic releases reactive sulfur and nitrogen compounds. Those compounds react and polymerise into blue and green pigments. Acidic vinegar influences which pigments dominate and how fast colour appears. Trace metals and garlic variety also shift hue and intensity. The colour is usually harmless, though it alarms cooks. A pickle jar therefore becomes a slow pigment reactor. The conclusion is that blue garlic records chemistry, not spoilage by itself. This contribution offers a pigment audit for kitchens, classrooms and small producers. It links a startling pickle to enzymes, amino acids and consumer trust, waste reduction and the slow chemistry of preserved foods in everyday kitchens.",
-      "keywords": [
-        "garlic pigments",
-        "alliin",
-        "anthocyanin like pigments",
-        "pickling",
-        "acid reactions",
-        "food colour"
-      ],
-      "code": "esq00PpcVu9C"
+      "code": "ZnhNuEI0KaVy"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "transparent-wood-substance-research.json",
+      "reasons": [
+        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transparent-wood-substance-research | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.52, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 89935,
+  "batch_inbox_bytes": 89414,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-PA0CJnrtZNCt",
-    "Dragonfly-esq00PpcVu9C"
+    "Dragonfly-ZnhNuEI0KaVy"
   ]
 }
