@@ -1,94 +1,110 @@
 {
   "approved": [
     {
-      "slug": "chloramination-of-drinking-water-with-monochloramine-residual-control",
-      "title": "Chloramination of drinking water with monochloramine residual control",
+      "slug": "barium-sulphate-precipitation-toward-white-pigment-slurry-solids",
+      "title": "Barium sulphate precipitation toward white pigment slurry solids",
       "discipline": "Chemistry",
       "bncc": "EM13CNT305",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to examine chloramination of drinking water with monochloramine residual control, treating chlorine and ammonia combining toward monochloramine residual disinfectant in drinking water distribution systems as one connected chemical system rather than isolated steps. The method compares residual mapping across network points, nitrite nitrate laboratory analysis and operating records against nitrite action level across 0 point 02 to 0 point 1 milligrams per litre, with chloramination process and monochloramine residual tracked throughout. Result patterns show nitrification monitoring watches nitrite rise, while the behaviour of nitrifying bacteria colonies governs how far drinking water disinfection can advance before chlorine ammonia ratio drifts outside 3 to 5 mass ratio without correction. Evidence from monochloramine residual trials centred on ammonia feed solution indicates that disciplined control of chlorine ammonia ratio protects nitrification control better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because residual persists through distribution network and the behaviour of monochloramine residual species sets the practical limit. A novel contribution is a priority order linking chloramination process, monochloramine residual, drinking water disinfection and nitrification control to measurable checkpoints for routine practice.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective is to examine barium sulphate precipitation toward white pigment slurry solids, treating barium chloride with sodium sulphate solution converted toward white pigment slurry solids through seed nuclei surfaces inside continuous precipitation reactor as one connected chemical system rather than isolated steps. The method reads moisture Karl Fischer determination applied to white pigment slurry solids results together with campaign logs, asking how slurry solids responds when calcination temperature shifts. A repeated result emerges: heat removal protects seed nuclei surfaces from thermal ageing, provided recovery yield stays inside its proven band during barium sulphate precipitation. Evidence gathered in slurry solids operations watching seed nuclei surfaces shows early correction around continuous precipitation reactor outperforming late intervention after soluble barium traces rises. The conclusion for practice is a priority order: guard seed nuclei surfaces, watch soluble barium traces, then optimise barium sulphate precipitation throughput. A novel contribution is a priority order linking barium sulphate precipitation, white pigment, slurry solids and particle size control to measurable checkpoints for routine practice. Energy, waste and safety burdens tied to soluble barium traces are weighed beside yield claims throughout the discussion.",
       "keywords": [
-        "chloramination process",
-        "monochloramine residual",
-        "drinking water disinfection",
-        "nitrification control"
+        "barium sulphate precipitation",
+        "white pigment",
+        "slurry solids",
+        "particle size control"
       ],
-      "code": "wAv3501rZBGa"
+      "code": "GfshG8zgrJuR"
     },
     {
-      "slug": "deacon-oxidation-of-hydrogen-chloride-over-copper-chloride-toward-chlorine",
-      "title": "Deacon oxidation of hydrogen chloride over copper chloride toward chlorine",
+      "slug": "benzene-sulphonation-with-oleum-toward-benzenesulphonic-acid-intermediate",
+      "title": "Benzene sulphonation with oleum toward benzenesulphonic acid intermediate",
       "discipline": "Chemistry",
       "bncc": "EM13CNT305",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to examine deacon oxidation of hydrogen chloride over copper chloride toward chlorine, treating hydrogen chloride oxidising with air over copper chloride catalyst toward chlorine and water as one connected chemical system rather than isolated steps. The method compares dew point moisture measurement, reactor temperature profile mapping and operating records against temperature across 400 to 450 degrees Celsius, with Deacon process and hydrogen chloride oxidation tracked throughout. Result patterns show catalyst bed fluidises under gas flow, while the behaviour of air oxygen reactant stream governs how far copper chloride catalyst can advance before oxygen excess climbs past 10 to 40 parts per hundred without correction. Evidence from Deacon process campaigns handling hydrogen chloride feed gas indicates that disciplined control of oxygen excess protects chlorine recovery better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because effluent cools condensing water vapour and the behaviour of pumice support carrier material sets the practical limit. A novel contribution is a priority order linking Deacon process, hydrogen chloride oxidation, copper chloride catalyst and chlorine recovery to measurable checkpoints for routine practice.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "One objective guides the analysis of benzene sulphonation with oleum toward benzenesulphonic acid intermediate: identifying which operating lever most protects benzenesulphonic acid. The method reads gas chromatography purity assay tracking diphenyl sulphone byproduct results together with campaign logs, asking how oleum reaction responds when reaction temperature shifts. The central result is that sulphur trioxide in oleum condition predicts benzenesulphonic acid quality earlier than outlet assay of benzenesulphonic acid intermediate. Evidence gathered in oleum reaction operations watching sulphur trioxide in oleum shows early correction around jacketed sulphonation vessel outperforming late intervention after diphenyl sulphone byproduct rises. The conclusion is deliberately narrow: proven margins around jacketed sulphonation vessel beat nominal optima that ignore diphenyl sulphone byproduct. The novel contribution is a margin ledger for benzene sulphonation, recording how oleum reaction and sulphonation control drift together. Energy, waste and safety burdens tied to diphenyl sulphone byproduct are weighed beside yield claims throughout the discussion. Failure analysis covers cases where residence time climbs past 4 point 9 to 17 hours without correction, together with safeguards drawn from oleum reaction operations watching sulphur trioxide in oleum and gas chromatography purity assay tracking diphenyl sulphone byproduct.",
       "keywords": [
-        "Deacon process",
-        "hydrogen chloride oxidation",
-        "copper chloride catalyst",
-        "chlorine recovery"
+        "benzene sulphonation",
+        "benzenesulphonic acid",
+        "oleum reaction",
+        "sulphonation control"
       ],
-      "code": "S0vOQIUTlH4c"
+      "code": "RHVy7ARrVZgA"
     },
     {
-      "slug": "ethyl-acetate-synthesis-from-acetic-acid-and-ethanol-over-resin-beads",
-      "title": "Ethyl acetate synthesis from acetic acid and ethanol over resin beads",
+      "slug": "hydroformylation-of-propylene-over-rhodium-phosphine-toward-butyraldehyde-isomers",
+      "title": "Hydroformylation of propylene over rhodium phosphine toward butyraldehyde isomers",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT305",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to examine ethyl acetate synthesis from acetic acid and ethanol over resin beads, treating acetic acid reacting with ethanol over sulfonated resin beads to form ethyl acetate and water as one connected chemical system rather than isolated steps. The method compares refractive index of distillate cuts, infrared carbonyl band tracking and operating records against reflux ratio across 1 to 6 dimensionless, with ethyl acetate synthesis and acetic acid esterification tracked throughout. Result patterns show tetrahedral intermediate collapses toward ester, while the behaviour of ethanol hydroxyl oxygen governs how far ethanol feed can advance before resin beads swell and fracture under cycling. Evidence from solvent manufacture for coatings plants indicates that disciplined control of bed temperature protects resin catalyst better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because water leaves with vapour overhead and the behaviour of water coproduct molecules sets the practical limit. A novel contribution is a priority order linking ethyl acetate synthesis, acetic acid esterification, ethanol feed and resin catalyst to measurable checkpoints for routine practice. Attention also falls on ethyl acetate ester product, tetrahedral reaction intermediate and resin loading, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective here is a practical account of hydroformylation of propylene over rhodium phosphine toward butyraldehyde isomers, linking feed handling, reaction chemistry and product quality. Method steps combine pressure drop bed monitoring tracking isobutyraldehyde and propane with mass balance checks, using space velocity between 730 to 3517 per hour as the reference frame for propylene hydroformylation. A repeated result emerges: butyraldehyde isomers leaves gas liquid hydroformylation reactor toward separation and assay, provided single pass conversion stays inside its proven band during propylene hydroformylation. Evidence across aldehyde selectivity programmes testing gas liquid hydroformylation reactor favours steady operation of gas liquid hydroformylation reactor over aggressive pushes toward maximum conversion. The conclusion reached is that butyraldehyde isomers improves sustainably only when space velocity and impurity level receive joint control. A novel contribution offered here maps aldehyde selectivity warning signs onto staged responses for propylene hydroformylation operators. Energy, waste and safety burdens tied to isobutyraldehyde and propane are weighed beside yield claims throughout the discussion. Failure analysis covers cases where impurity level shifts beyond 712 to 3346 parts per million without correction, together with safeguards drawn from butyraldehyde isomers trials centred on butyraldehyde isomers and gas chromatography product assay applied to butyraldehyde isomers.",
       "keywords": [
-        "ethyl acetate synthesis",
-        "acetic acid esterification",
-        "ethanol feed",
-        "resin catalyst"
+        "propylene hydroformylation",
+        "butyraldehyde isomers",
+        "rhodium phosphine",
+        "aldehyde selectivity"
       ],
-      "code": "ecVpGcZMrAqG"
+      "code": "kw2RF7BaO9VL"
     },
     {
-      "slug": "wittig-reaction-between-benzyltriphenylphosphonium-ylide-and-benzaldehyde-toward-stilbene",
-      "title": "Wittig reaction between benzyltriphenylphosphonium ylide and benzaldehyde toward stilbene",
+      "slug": "maleic-anhydride-hydrogenation-over-nickel-toward-gamma-butyrolactone-solvent",
+      "title": "Maleic anhydride hydrogenation over nickel toward gamma butyrolactone solvent",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT202",
+      "bncc": "EM13CNT305",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to examine wittig reaction between benzyltriphenylphosphonium ylide and benzaldehyde toward stilbene, treating benzyltriphenylphosphonium ylide reacting with benzaldehyde toward stilbene and triphenylphosphine oxide as one connected chemical system rather than isolated steps. The method compares thin layer chromatography aldehyde disappearance, gas chromatography isomer ratio measurement and operating records against temperature across 0 to 40 degrees Celsius, with Wittig reaction and stilbene synthesis tracked throughout. Result patterns show phosphine oxide precipitates from mixture, while the behaviour of stilbene alkene product governs how far phosphorus ylide can advance before reaction time wanders outside 1 to 12 hours without correction. Evidence from stereochemistry demonstration experiments indicates that disciplined control of reaction time protects alkene formation better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because ylide carbon attacks aldehyde carbonyl and the behaviour of ethanol or dichloromethane solvent sets the practical limit. A novel contribution is a priority order linking Wittig reaction, stilbene synthesis, phosphorus ylide and alkene formation to measurable checkpoints for routine practice. Attention also falls on benzaldehyde carbonyl oxygen, phosphonium salt precursor and base equivalents, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective here is a practical account of maleic anhydride hydrogenation over nickel toward gamma butyrolactone solvent, linking feed handling, reaction chemistry and product quality. The method weighs evidence from temperature profile thermocouple mapping applied to gamma butyrolactone solvent beside hydrogen consumption flow metering applied to gamma butyrolactone solvent, then tests each claim against impurity level records from gamma butyrolactone trials centred on gamma butyrolactone solvent. Result patterns show recycle streams return unconverted maleic anhydride with hydrogen toward trickle bed hydrogenation reactor, while the behaviour of gamma butyrolactone solvent governs how far nickel catalyst can advance before single pass conversion wanders outside 42 to 81 parts per hundred without correction. Evidence gathered in maleic anhydride hydrogenation campaigns handling maleic anhydride with hydrogen shows early correction around trickle bed hydrogenation reactor outperforming late intervention after tetrahydrofuran and butanol rises. The conclusion is deliberately narrow: proven margins around trickle bed hydrogenation reactor beat nominal optima that ignore tetrahydrofuran and butanol. The novel contribution is a checkpoint sequence connecting nickel catalyst condition with gamma butyrolactone release decisions. Scale considerations around trickle bed hydrogenation reactor and ageing of supported nickel catalyst receive separate treatment before recommendations are drawn.",
       "keywords": [
-        "Wittig reaction",
-        "stilbene synthesis",
-        "phosphorus ylide",
-        "alkene formation"
+        "maleic anhydride hydrogenation",
+        "gamma butyrolactone",
+        "nickel catalyst",
+        "solvent synthesis"
       ],
-      "code": "QF9zRAQQzACs"
+      "code": "0oGoRWxDfKs2"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "adiponitrile-hydrogenation-over-raney-nickel-toward-hexamethylenediamine-product.json",
+      "reasons": [
+        "title too similar to published 'glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup' (title word overlap 50%/29%, must be under 50%; shared words: ['nickel', 'over', 'raney', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener' (title word overlap 50%/31%, must be under 50%; shared words: ['hydrogenation', 'nickel', 'over', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: adiponitrile-hydrogenation-over-raney-nickel-toward-hexamethylenediamine-product | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'glucose-reduction-with-hydrogen-over-raney-nickel-toward-sorbitol-syrup' (title word overlap 50%/29%, must be under 50%; shared words: ['nickel', 'over', 'raney', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener' (title word overlap 50%/31%, must be under 50%; shared words: ['hydrogenation', 'nickel', 'over', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "allyl-chloride-chlorination-of-propylene-at-high-temperature-toward-chlorinated-intermediate.json",
+      "reasons": [
+        "title too similar to published 'glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate' (title word overlap 50%/27%, must be under 50%; shared words: ['chloride', 'chlorination', 'intermediate', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: allyl-chloride-chlorination-of-propylene-at-high-temperature-toward-chlorinated-intermediate | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'glycerol-chlorination-with-hydrogen-chloride-toward-dichloropropanol-intermediate' (title word overlap 50%/27%, must be under 50%; shared words: ['chloride', 'chlorination', 'intermediate', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 220964,
+  "batch_inbox_bytes": 328271,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-wAv3501rZBGa",
-    "Dragonfly-S0vOQIUTlH4c",
-    "Dragonfly-ecVpGcZMrAqG",
-    "Dragonfly-QF9zRAQQzACs"
+    "Dragonfly-GfshG8zgrJuR",
+    "Dragonfly-RHVy7ARrVZgA",
+    "Dragonfly-kw2RF7BaO9VL",
+    "Dragonfly-0oGoRWxDfKs2"
   ]
 }
