@@ -1,36 +1,57 @@
 {
   "approved": [
     {
-      "slug": "whiteboard-marker-ghosting-solvent-polymer-film",
-      "title": "Whiteboard marker ghosting left by solvent and polymer film",
+      "slug": "bus-depot-wash-water-oil-separation-alkaline-degreasers",
+      "title": "Bus depot wash water oil separation alkaline degreasers and safe discharge chemistry",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:49:00Z",
+      "published_long": "25 December 2026, 20:49 UTC (GMT)",
+      "abstract": "The objective of this review is to examine the chemistry of bus depot wash water, where oil, road grit, alkaline degreasers and detergents mix before discharge. The method reviews environmental chemistry, surfactant science and wastewater treatment, then builds declared depot scenarios with oil separators, settling tanks, pH control and reuse for pre washing. Results show that free oil separates by density, while emulsified oil created by strong degreasers resists gravity separation and needs coalescence, flotation or membrane polishing. Excess alkali raises pH, harms biological treatment and can keep metals dissolved. In conclusion, depot wash water contributes a novel chemistry model where mixtures, surfactants, pH and separation protect city drains, workers and receiving waters. Grit traps, coalescing plates, skimmers, holding tanks, worker protection, sludge disposal, stormwater housekeeping and operator training are analysed as one treatment system. Jar tests and sampling plans translate surfactant and pH theory into depot decisions that students and workers can practise safely.",
+      "keywords": [
+        "bus depot wash water",
+        "oil separation",
+        "alkaline degreasers",
+        "surfactants",
+        "pH control",
+        "wastewater reuse"
+      ],
+      "code": "jP9kNdkQTu7u"
+    },
+    {
+      "slug": "glue-stick-drying-cap-left-off-class",
+      "title": "A glue stick drying out with its cap left off in class",
       "discipline": "Chemistry",
       "bncc": "EM13CNT307",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:35:00Z",
-      "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why whiteboard marker ghosting remains after erasing, through solvent and polymer film chemistry. The method compares ink formulation, surface science and classroom practice with a declared composite whiteboard used across a school term. The main result is that dry erase ink leaves a release film that should lift pigment cleanly, while aged ink, damaged boards and wrong markers let pigment lodge in microscopic surface defects. Evidence from the composite shows prompt erasing, correct markers and gentle cleaning preventing most ghosting. The conclusion is that ghosting is materials failure made visible. This contribution links a classroom annoyance to polymers, solvents and surface roughness. The review also compares melamine, porcelain enamel and glass boards, eraser maintenance, marker storage discipline and lifecycle purchasing, and treats legibility as accessibility infrastructure for every student. Therefore schools should use proper markers, erase promptly, and clean boards without abrasive damage.",
+      "published_at": "2026-12-25T21:19:00Z",
+      "published_long": "25 December 2026, 21:19 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a glue stick drying out with its cap left off in class, where evaporation turns a shared supply into a chemistry lesson. The method compares cap habits, overnight exposure, wet wipe revival and sealed storage through declared classroom scenarios. Results show that water loss from the exposed surface, not glue consumption, kills most classroom sticks. Evidence indicates that a dried skin can sometimes be revived, while cracked cylinders rarely recover. The conclusion is that the cap is part of the chemical system, a vapour barrier children control. A novel contribution is a glue audit weighing sticks across a term to separate use from evaporation. Therefore teachers should teach capping as chemistry, not tidiness. The review links polymer solutions, evaporation and materials stewardship, showing how one missing cap converts a polymer gel into waste. Mass loss, days until unusable, revival success and sticks wasted are weighed and counted across simulated classroom weeks.",
       "keywords": [
-        "whiteboard marker",
-        "ghosting",
-        "dry erase ink",
-        "polymer film",
-        "solvent evaporation",
-        "surface chemistry"
+        "glue stick",
+        "evaporation",
+        "polymers",
+        "classroom materials",
+        "water loss"
       ],
-      "code": "cB3sbPLxMS8R"
+      "code": "0eIWQ6fYEYhZ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50059,
+  "batch_inbox_bytes": 93352,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-cB3sbPLxMS8R"
+    "Dragonfly-jP9kNdkQTu7u",
+    "Dragonfly-0eIWQ6fYEYhZ"
   ]
 }
