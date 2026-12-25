@@ -1,62 +1,62 @@
 {
   "approved": [
     {
-      "slug": "chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells",
-      "title": "Chlorate electrosynthesis from sodium chloride brine in undivided cells",
+      "slug": "pinacol-coupling-of-benzophenone-with-magnesium-toward-benzopinacol-crystals",
+      "title": "Pinacol coupling of benzophenone with magnesium toward benzopinacol crystals",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT103",
+      "bncc": "EM13CNT203",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T02:30:00Z",
       "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to examine chlorate electrosynthesis from sodium chloride brine in undivided cells, treating sodium chloride brine electrolysing in undivided cells toward sodium chlorate through hypochlorite intermediate chemistry as one connected chemical system rather than isolated steps. The method compares chlorate assay iodometric titration, cell voltage trend monitoring and operating records against current efficiency across 88 to 96 parts per hundred, with sodium chlorate production and brine electrolysis tracked throughout. Result patterns show chlorine hydrolyses toward hypochlorite species, while the behaviour of sodium chloride brine feed governs how far undivided cell can advance before acidity climbs past 6 to 7 pH units without correction. Evidence from brine electrolysis trials centred on titanium coated anodes indicates that disciplined control of current density protects hypochlorite intermediate better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because chlorate crystallises on cooling solution and the behaviour of dichromate buffer additive sets the practical limit. A novel contribution is a priority order linking sodium chlorate production, brine electrolysis, undivided cell and hypochlorite intermediate to measurable checkpoints for routine practice.",
+      "abstract": "The objective is to examine pinacol coupling of benzophenone with magnesium toward benzopinacol crystals, treating benzophenone coupling reductively with magnesium toward benzopinacol diol crystals as one connected chemical system rather than isolated steps. The method compares melting point of diol crystals, gravimetric yield of crystal cake and operating records against reflux time across 1 to 6 hours, with pinacol coupling and benzophenone reduction tracked throughout. Result patterns show recrystallisation purifies benzopinacol solid, while the behaviour of ketyl radical anion intermediates governs how far benzopinacol crystals can advance before benzophenone concentration falls below 0 point 3 to 1 point 2 moles per litre without correction. Evidence from pinacol coupling scale up work around dry benzene solvent medium indicates that disciplined control of water content protects ketyl radical dimerisation better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because ketyl radicals dimerise forming carbon bond and the behaviour of acetic acid workup stream sets the practical limit. A novel contribution is a priority order linking pinacol coupling, benzophenone reduction, benzopinacol crystals and ketyl radical dimerisation to measurable checkpoints for routine practice.",
       "keywords": [
-        "sodium chlorate production",
-        "brine electrolysis",
-        "undivided cell",
-        "hypochlorite intermediate"
+        "pinacol coupling",
+        "benzophenone reduction",
+        "benzopinacol crystals",
+        "ketyl radical dimerisation"
       ],
-      "code": "2phYeLj95FHJ"
+      "code": "i3bvYgTDyfCI"
     },
     {
-      "slug": "seawater-reverse-osmosis-membrane-rejection-of-dissolved-boron-species",
-      "title": "Seawater reverse osmosis membrane rejection of dissolved boron species",
+      "slug": "styrene-suspension-polymerisation-toward-expandable-bead-grades",
+      "title": "Styrene suspension polymerisation toward expandable bead grades",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CNT307",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T02:30:00Z",
       "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The objective is to examine seawater reverse osmosis membrane rejection of dissolved boron species, treating seawater reverse osmosis membranes rejecting dissolved boron species toward low boron permeate water as one connected chemical system rather than isolated steps. The method compares membrane flux normalised trending, chloride titration of permeate samples and operating records against permeate boron across 0 point 3 to 1 point 2 milligrams per litre, with seawater reverse osmosis and boron rejection tracked throughout. Result patterns show membranes clean chemically on schedule, while the behaviour of permeate product water stream governs how far membrane desalination can advance before feed acidity falls below 7 point 5 to 8 point 5 pH units without correction. Evidence from seawater reverse osmosis campaigns handling polyamide thin film membranes indicates that disciplined control of feed pressure protects boric acid passage better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because permeate collects toward remineralisation stage and the behaviour of borate anion species sets the practical limit. A novel contribution is a priority order linking seawater reverse osmosis, boron rejection, membrane desalination and boric acid passage to measurable checkpoints for routine practice.",
+      "abstract": "The objective is to examine styrene suspension polymerisation toward expandable bead grades, treating styrene polymerising in aqueous suspension with pentane impregnation toward expandable polystyrene beads as one connected chemical system rather than isolated steps. The method compares molecular weight gel permeation chromatography, bead size sieve distribution analysis and operating records against water styrene ratio across 1 point 0 to 1 point 8 mass ratio, with expandable polystyrene beads and styrene suspension polymerisation tracked throughout. Result patterns show pentane impregnates beads under pressure, while the behaviour of moulding machine steam chests governs how far pentane blowing agent can advance before pentane content swings beyond 5 to 7 parts per hundred without correction. Evidence from expandable polystyrene beads scale up work around polystyrene bead particles indicates that disciplined control of initiator dose protects bead size grading better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because styrene and initiator emulsify into droplets and the behaviour of steam pre expansion equipment sets the practical limit. A novel contribution is a priority order linking expandable polystyrene beads, styrene suspension polymerisation, pentane blowing agent and bead size grading to measurable checkpoints for routine practice.",
       "keywords": [
-        "seawater reverse osmosis",
-        "boron rejection",
-        "membrane desalination",
-        "boric acid passage"
+        "expandable polystyrene beads",
+        "styrene suspension polymerisation",
+        "pentane blowing agent",
+        "bead size grading"
       ],
-      "code": "JMwAX3f2Jqvl"
+      "code": "GPTrs7bdYDLr"
     }
   ],
   "rejected": [
     {
-      "file": "propylene-ammoxidation-over-bismuth-molybdate-toward-acrylonitrile-monomer.json",
+      "file": "hydrogenation-of-soybean-oil-over-nickel-catalyst-toward-semi-solid-shortening.json",
       "reasons": [
-        "title too similar to published 'propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate' (title word overlap 57%/36%, must be under 50%; shared words: ['acrylonitrile', 'ammoxidation', 'bismuth', 'molybdate']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener' (title word overlap 56%/33%, must be under 50%; shared words: ['catalyst', 'hydrogenation', 'nickel', 'over', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: propylene-ammoxidation-over-bismuth-molybdate-toward-acrylonitrile-monomer | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'propene-ammoxidation-to-acrylonitrile-on-bismuth-molybdate' (title word overlap 57%/36%, must be under 50%; shared words: ['acrylonitrile', 'ammoxidation', 'bismuth', 'molybdate']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hydrogenation-of-soybean-oil-over-nickel-catalyst-toward-semi-solid-shortening | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'xylose-hydrogenation-over-nickel-catalyst-toward-xylitol-crystalline-sweetener' (title word overlap 56%/33%, must be under 50%; shared words: ['catalyst', 'hydrogenation', 'nickel', 'over', 'toward']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 163731,
+  "batch_inbox_bytes": 163148,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2phYeLj95FHJ",
-    "Dragonfly-JMwAX3f2Jqvl"
+    "Dragonfly-i3bvYgTDyfCI",
+    "Dragonfly-GPTrs7bdYDLr"
   ]
 }
