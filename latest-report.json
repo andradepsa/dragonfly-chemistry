@@ -1,58 +1,36 @@
 {
   "approved": [
     {
-      "slug": "antacid-tablets-compared-acid-neutralising-capacity",
-      "title": "Antacid tablets compared by how much acid each one neutralises",
+      "slug": "ph-meter-buffer-calibration-before-trusting-reading",
+      "title": "Calibrating a pH meter with buffer solutions before trusting its reading",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT301",
+      "bncc": "EM13CNT205",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how antacid tablets can be compared fairly by how much acid each one neutralises. The method compares acid base chemistry, analytical titration practice and pharmaceutical references with a declared back titration investigation of composite tablets. The result is that neutralising capacity per tablet, per gram and per dose can rank products differently, while reaction speed and side effects separate chemistry from clinical usefulness. Evidence from analytical chemistry shows that excess acid followed by back titration measures capacity reliably when tablets dissolve slowly or contain insoluble bases. The conclusion is that a fair antacid comparison reports moles of acid neutralised, time to react, dose size and cautions together, so students learn stoichiometry, experimental design and the limits of laboratory rankings for real stomachs. Capacity, speed, normalisation, uncertainty and clinical cautions must travel together in every fair ranking that students, consumers or advertisers present in classrooms, shops or advertisements.",
+      "abstract": "The objective of this review is to examine why a pH meter must be calibrated with buffer solutions before its reading can be trusted. The method compares electrochemistry, analytical chemistry textbooks and pH standardisation research with a declared laboratory scenario of a drifting electrode. The result is that calibration converts an unstable electrical potential into a meaningful pH value by fixing offset, slope and temperature response against known buffers. Evidence from measurement science shows that uncalibrated readings can err by whole pH units while looking precise on a digital display. The conclusion is that buffer calibration, slope checking and electrode care are not ritual steps before the real experiment, they are the experiment that makes every later pH number worth recording in a notebook, a report or a decision about water, soil or food safety. Offset, slope, temperature, junction condition and buffer discipline together decide whether a displayed decimal deserves trust, action or rejection.",
       "keywords": [
-        "antacid tablets",
-        "neutralisation capacity",
-        "back titration",
-        "calcium carbonate",
-        "magnesium hydroxide",
-        "acid base chemistry"
+        "pH meter",
+        "buffer calibration",
+        "glass electrode",
+        "measurement uncertainty",
+        "slope check",
+        "analytical chemistry"
       ],
-      "code": "3S9WXz8Xzttq"
-    },
-    {
-      "slug": "galvanised-bucket-zinc-coating-sacrificial-protection-steel",
-      "title": "A galvanised bucket resisting rust through its sacrificial zinc coating",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a galvanised bucket resists rust through its sacrificial zinc coating. The method compares electrochemistry, corrosion science and galvanizing standards with a declared service scenario of a bucket used daily outdoors. The result is that zinc protects steel twice, first as a barrier coating and then by corroding preferentially at scratches, because zinc is more reactive than iron. Evidence from corrosion research shows that coating thickness, environment and damage decide service life more than the mere presence of zinc. The conclusion is that galvanised steel succeeds when material selection, coating quality and use conditions align, and a humble bucket teaches electrochemistry, materials design and maintenance better than many abstract corrosion diagrams. Barrier action, sacrificial action, coating thickness, environment, damage size and owner care together decide how many years that protection lasts in real service beside a garden tap, on a fence line or across a bridge deck exposed to weather.",
-      "keywords": [
-        "galvanised steel",
-        "zinc coating",
-        "sacrificial protection",
-        "corrosion",
-        "hot dip galvanizing",
-        "materials selection"
-      ],
-      "code": "GhPYfunDrX3k"
+      "code": "UhCdD45VulUt"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100463,
+  "batch_inbox_bytes": 49893,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3S9WXz8Xzttq",
-    "Dragonfly-GhPYfunDrX3k"
+    "Dragonfly-UhCdD45VulUt"
   ]
 }
