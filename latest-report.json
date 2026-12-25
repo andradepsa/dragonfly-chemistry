@@ -1,82 +1,34 @@
 {
   "approved": [
     {
-      "slug": "borohydride-reduction-of-vanillin-toward-vanillyl-alcohol-in-alkaline-water",
-      "title": "Borohydride reduction of vanillin toward vanillyl alcohol in alkaline water",
+      "slug": "perkin-condensation-between-anisaldehyde-and-acetic-anhydride-toward-methoxycinnamic-acid",
+      "title": "Perkin condensation between anisaldehyde and acetic anhydride toward methoxycinnamic acid",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT302",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:00:00Z",
-      "published_long": "24 December 2026, 01:00 UTC (GMT)",
-      "abstract": "The objective is to examine borohydride reduction of vanillin toward vanillyl alcohol in alkaline water, treating sodium borohydride reducing the aldehyde group of vanillin dissolved in alkaline water as one connected chemical system rather than isolated steps. The method compares thin layer chromatography on silica plates, high performance liquid chromatography purity assay and operating records against cooling rate across 2 to 20 degrees per hour, with vanillin reduction and vanillyl alcohol tracked throughout. Result patterns show borane residues hydrolyse toward borate, while the behaviour of vanillin aldehyde carbonyl governs how far sodium borohydride can advance before acid quench too fast foams over vessel. Evidence from teaching laboratory reduction exercises indicates that disciplined control of addition time protects aldehyde selectivity better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because mother liquor retains borate salts and the behaviour of vanillyl alcohol product sets the practical limit. A novel contribution is a priority order linking vanillin reduction, vanillyl alcohol, sodium borohydride and aldehyde selectivity to measurable checkpoints for routine practice. Attention also falls on methoxy substituent on aromatic ring, borohydride hydride donors and alkalinity, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "published_at": "2026-12-24T01:07:00Z",
+      "published_long": "24 December 2026, 01:07 UTC (GMT)",
+      "abstract": "The objective is to examine perkin condensation between anisaldehyde and acetic anhydride toward methoxycinnamic acid, treating anisaldehyde condensing with acetic anhydride under acetate catalysis to give methoxycinnamic acid after hydrolysis as one connected chemical system rather than isolated steps. The method compares ultraviolet absorption maximum measurement, thin layer chromatography tar check and operating records against heating time across 2 to 12 hours, with Perkin condensation and anisaldehyde tracked throughout. Result patterns show acid precipitates from aqueous mixture, while the behaviour of water workup medium governs how far methoxycinnamic acid can advance before moisture destroys acetic anhydride feed. Evidence from alkene geometry teaching examples indicates that disciplined control of reaction temperature protects acetic anhydride better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because enolate attacks aldehyde carbonyl and the behaviour of anisaldehyde aromatic aldehyde sets the practical limit. A novel contribution is a priority order linking Perkin condensation, anisaldehyde, methoxycinnamic acid and acetic anhydride to measurable checkpoints for routine practice. Attention also falls on carbon carbon double bond, trans alkene geometry and workup water ratio, whose behaviour explains much variation between otherwise similar installations and batches.",
       "keywords": [
-        "vanillin reduction",
-        "vanillyl alcohol",
-        "sodium borohydride",
-        "aldehyde selectivity"
+        "Perkin condensation",
+        "anisaldehyde",
+        "methoxycinnamic acid",
+        "acetic anhydride"
       ],
-      "code": "0kD87hjk7wER"
-    },
-    {
-      "slug": "hydrazone-reduction-of-acetophenone-toward-ethylbenzene-under-strong-base",
-      "title": "Hydrazone reduction of acetophenone toward ethylbenzene under strong base",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:04:00Z",
-      "published_long": "24 December 2026, 01:04 UTC (GMT)",
-      "abstract": "The objective is to examine hydrazone reduction of acetophenone toward ethylbenzene under strong base, treating acetophenone hydrazone decomposing under strong base and heat to ethylbenzene with nitrogen evolution as one connected chemical system rather than isolated steps. The method compares refractive index comparison, nitrogen volume evolution measurement and operating records against water content across 0 to 10 parts per hundred, with Wolff Kishner reduction and acetophenone tracked throughout. Result patterns show ketone condenses with hydrazine, while the behaviour of hydrazine reagent governs how far ethylbenzene can advance before emulsion traps product in glycol layer. Evidence from solvent grade ethylbenzene batches indicates that disciplined control of hydrazine equivalents protects hydrazone chemistry better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because ethylbenzene distils from mixture and the behaviour of nitrogen gas evolved sets the practical limit. A novel contribution is a priority order linking Wolff Kishner reduction, acetophenone, ethylbenzene and hydrazone chemistry to measurable checkpoints for routine practice. Attention also falls on ethylbenzene product, acetophenone carbonyl group and reaction temperature, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "Wolff Kishner reduction",
-        "acetophenone",
-        "ethylbenzene",
-        "hydrazone chemistry"
-      ],
-      "code": "GAK3W0oZAF2w"
-    },
-    {
-      "slug": "solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units",
-      "title": "Solvent extraction of copper with hydroxyoxime reagents in mixer settler units",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T01:52:00Z",
-      "published_long": "24 December 2026, 01:52 UTC (GMT)",
-      "abstract": "The objective is to examine solvent extraction of copper with hydroxyoxime reagents in mixer settler units, treating hydroxyoxime organic phase extracting copper from leach liquor and stripping into electrolyte for electrowinning as one connected chemical system rather than isolated steps. The method compares crud volume interface surveys, phase disengagement time testing and operating records against feed copper grade across 1 to 10 grams per litre, with solvent extraction and copper recovery tracked throughout. Result patterns show leach liquor meets organic phase in mixer, while the behaviour of mixer settler contactors governs how far hydroxyoxime reagent can advance before iron co extraction contaminates electrolyte. Evidence from heap leach copper recovery plants indicates that disciplined control of strip acid strength protects mixer settler better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because settler separates phases by gravity and the behaviour of loaded organic stream sets the practical limit. A novel contribution is a priority order linking solvent extraction, copper recovery, hydroxyoxime reagent and mixer settler to measurable checkpoints for routine practice. Attention also falls on acid strip electrolyte, kerosene diluent organic phase and extractant concentration, whose behaviour explains much variation between otherwise similar installations and batches.",
-      "keywords": [
-        "solvent extraction",
-        "copper recovery",
-        "hydroxyoxime reagent",
-        "mixer settler"
-      ],
-      "code": "okZrgV73fOYB"
+      "code": "flfX8LGm9ql1"
     }
   ],
-  "rejected": [
-    {
-      "file": "biochar-adsorption-of-atrazine-herbicide-residues-in-agricultural-drainage.json",
-      "reasons": [
-        "title too similar to published 'biochar-surfaces-adsorbing-herbicide-residues-from-drainage-ditches' (title word overlap 50%/31%, must be under 50%; shared words: ['biochar', 'drainage', 'herbicide', 'residues']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biochar-adsorption-of-atrazine-herbicide-residues-in-agricultural-drainage | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'biochar-surfaces-adsorbing-herbicide-residues-from-drainage-ditches' (title word overlap 50%/31%, must be under 50%; shared words: ['biochar', 'drainage', 'herbicide', 'residues']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 212205,
+  "batch_inbox_bytes": 53846,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-0kD87hjk7wER",
-    "Dragonfly-GAK3W0oZAF2w",
-    "Dragonfly-okZrgV73fOYB"
+    "Dragonfly-flfX8LGm9ql1"
   ]
 }
