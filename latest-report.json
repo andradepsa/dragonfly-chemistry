@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "aluminium-recycling-infographic-science-fair-omissions",
-      "title": "An aluminium recycling infographic at a school science fair and what it leaves out",
+      "slug": "antacid-tablets-compared-acid-neutralising-capacity",
+      "title": "Antacid tablets compared by how much acid each one neutralises",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT302",
+      "bncc": "EM13CNT301",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine an aluminium recycling infographic at a school science fair and identify what it leaves out. The method compares aluminium metallurgy, recycling systems research and visual communication studies with a declared reading of a composite student poster. The result is that the poster correctly celebrates large energy savings from remelting, but omits alloy sorting, contamination, melt loss and collection logistics that decide real recycling rates. Evidence from materials research shows that aluminium is infinitely recyclable in principle, yet mixed alloys and dirty scrap limit closed loop recycling in practice. The conclusion is that a stronger infographic keeps the celebration, adds the sorting and loss steps, and teaches students that chemistry, design and collection systems together determine whether a drinks can truly becomes another drinks can. Alloy sorting, contamination, melt loss, collection logistics and demand growth belong on the poster beside the celebrated energy saving, because those omitted steps decide real recycling outcomes.",
+      "abstract": "The objective of this review is to examine how antacid tablets can be compared fairly by how much acid each one neutralises. The method compares acid base chemistry, analytical titration practice and pharmaceutical references with a declared back titration investigation of composite tablets. The result is that neutralising capacity per tablet, per gram and per dose can rank products differently, while reaction speed and side effects separate chemistry from clinical usefulness. Evidence from analytical chemistry shows that excess acid followed by back titration measures capacity reliably when tablets dissolve slowly or contain insoluble bases. The conclusion is that a fair antacid comparison reports moles of acid neutralised, time to react, dose size and cautions together, so students learn stoichiometry, experimental design and the limits of laboratory rankings for real stomachs. Capacity, speed, normalisation, uncertainty and clinical cautions must travel together in every fair ranking that students, consumers or advertisers present in classrooms, shops or advertisements.",
       "keywords": [
-        "aluminium recycling",
-        "infographic",
-        "science communication",
-        "remelting",
-        "alloy sorting",
-        "energy saving"
+        "antacid tablets",
+        "neutralisation capacity",
+        "back titration",
+        "calcium carbonate",
+        "magnesium hydroxide",
+        "acid base chemistry"
       ],
-      "code": "7D9wJEP7KGXk"
+      "code": "3S9WXz8Xzttq"
+    },
+    {
+      "slug": "galvanised-bucket-zinc-coating-sacrificial-protection-steel",
+      "title": "A galvanised bucket resisting rust through its sacrificial zinc coating",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a galvanised bucket resists rust through its sacrificial zinc coating. The method compares electrochemistry, corrosion science and galvanizing standards with a declared service scenario of a bucket used daily outdoors. The result is that zinc protects steel twice, first as a barrier coating and then by corroding preferentially at scratches, because zinc is more reactive than iron. Evidence from corrosion research shows that coating thickness, environment and damage decide service life more than the mere presence of zinc. The conclusion is that galvanised steel succeeds when material selection, coating quality and use conditions align, and a humble bucket teaches electrochemistry, materials design and maintenance better than many abstract corrosion diagrams. Barrier action, sacrificial action, coating thickness, environment, damage size and owner care together decide how many years that protection lasts in real service beside a garden tap, on a fence line or across a bridge deck exposed to weather.",
+      "keywords": [
+        "galvanised steel",
+        "zinc coating",
+        "sacrificial protection",
+        "corrosion",
+        "hot dip galvanizing",
+        "materials selection"
+      ],
+      "code": "GhPYfunDrX3k"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47785,
+  "batch_inbox_bytes": 100463,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-7D9wJEP7KGXk"
+    "Dragonfly-3S9WXz8Xzttq",
+    "Dragonfly-GhPYfunDrX3k"
   ]
 }
