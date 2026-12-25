@@ -1,57 +1,35 @@
 {
   "approved": [
     {
-      "slug": "bus-depot-wash-water-oil-separation-alkaline-degreasers",
-      "title": "Bus depot wash water oil separation alkaline degreasers and safe discharge chemistry",
+      "slug": "lime-stirred-muddy-water-settling-clay-before-drinking",
+      "title": "Lime stirred into muddy water settling clay before people drink",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT104",
+      "bncc": "EM13CNT101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:49:00Z",
-      "published_long": "25 December 2026, 20:49 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the chemistry of bus depot wash water, where oil, road grit, alkaline degreasers and detergents mix before discharge. The method reviews environmental chemistry, surfactant science and wastewater treatment, then builds declared depot scenarios with oil separators, settling tanks, pH control and reuse for pre washing. Results show that free oil separates by density, while emulsified oil created by strong degreasers resists gravity separation and needs coalescence, flotation or membrane polishing. Excess alkali raises pH, harms biological treatment and can keep metals dissolved. In conclusion, depot wash water contributes a novel chemistry model where mixtures, surfactants, pH and separation protect city drains, workers and receiving waters. Grit traps, coalescing plates, skimmers, holding tanks, worker protection, sludge disposal, stormwater housekeeping and operator training are analysed as one treatment system. Jar tests and sampling plans translate surfactant and pH theory into depot decisions that students and workers can practise safely.",
+      "published_at": "2026-12-25T21:14:00Z",
+      "published_long": "25 December 2026, 21:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine lime stirred into muddy water settling clay before people drink, and the chemistry that makes clarification helpful or harmful. The method reviews aquatic chemistry, coagulation science and drinking water guidance, then applies a declared protocol to a composite household treatment vessel. The result is that lime raises pH and calcium, helping clay particles aggregate and settle, but dose, stirring, settling time and later disinfection decide safety. Evidence shows that clear water after lime treatment may still carry microbes, excess alkalinity or dissolved contaminants that settling cannot remove. The conclusion is that lime clarification should be taught as one step in a treatment chain, never as purification by appearance. Therefore households and teachers should measure dose, test pH where possible and disinfect after settling. This contribution offers a new framework for safe household clarification of muddy water. A spoon, a cup trial, a covered storage vessel and a disinfection step turn that chemistry into a routine households can repeat after every storm.",
       "keywords": [
-        "bus depot wash water",
-        "oil separation",
-        "alkaline degreasers",
-        "surfactants",
-        "pH control",
-        "wastewater reuse"
+        "lime treatment",
+        "muddy water",
+        "clay settling",
+        "coagulation",
+        "drinking water"
       ],
-      "code": "jP9kNdkQTu7u"
-    },
-    {
-      "slug": "glue-stick-drying-cap-left-off-class",
-      "title": "A glue stick drying out with its cap left off in class",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:19:00Z",
-      "published_long": "25 December 2026, 21:19 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a glue stick drying out with its cap left off in class, where evaporation turns a shared supply into a chemistry lesson. The method compares cap habits, overnight exposure, wet wipe revival and sealed storage through declared classroom scenarios. Results show that water loss from the exposed surface, not glue consumption, kills most classroom sticks. Evidence indicates that a dried skin can sometimes be revived, while cracked cylinders rarely recover. The conclusion is that the cap is part of the chemical system, a vapour barrier children control. A novel contribution is a glue audit weighing sticks across a term to separate use from evaporation. Therefore teachers should teach capping as chemistry, not tidiness. The review links polymer solutions, evaporation and materials stewardship, showing how one missing cap converts a polymer gel into waste. Mass loss, days until unusable, revival success and sticks wasted are weighed and counted across simulated classroom weeks.",
-      "keywords": [
-        "glue stick",
-        "evaporation",
-        "polymers",
-        "classroom materials",
-        "water loss"
-      ],
-      "code": "0eIWQ6fYEYhZ"
+      "code": "3gQb6qnYZDSO"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93352,
+  "batch_inbox_bytes": 48369,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jP9kNdkQTu7u",
-    "Dragonfly-0eIWQ6fYEYhZ"
+    "Dragonfly-3gQb6qnYZDSO"
   ]
 }
