@@ -1,80 +1,36 @@
 {
   "approved": [
     {
-      "slug": "brass-door-handle-staying-bright-where-hands-touch-it-daily",
-      "title": "Brass door handle staying bright where hands touch it daily",
+      "slug": "photographic-print-silvering-at-the-edges-inside-a-damp-album",
+      "title": "Photographic print silvering at the edges inside a damp album",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:04:00Z",
-      "published_long": "26 December 2026, 03:04 UTC (GMT)",
-      "abstract": "Brass door handle staying bright where hands touch it daily offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how skin contact repeatedly rubs away thin oxide and sulphide tarnish from raised brass surfaces, while untouched recesses keep their dark patina. The method compares published sources with a repeatable audit that varies touch frequency, surface finish, air environment and cleaning routine in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that hands deposit a permanent golden coating that protects the touched areas from air. Contrasts between handle on a busy office door and handle on a rarely opened cupboard, and between unlacquered polished brass handle and lacquered brass handle with coating intact, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
+      "published_at": "2026-12-26T03:06:00Z",
+      "published_long": "26 December 2026, 03:06 UTC (GMT)",
+      "abstract": "Photographic print silvering at the edges inside a damp album offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how moisture and oxidising pollutants convert image silver into mobile silver ions that migrate and redeposit as a reflective metallic sheen near print edges. The method compares published sources with a repeatable audit that varies album humidity, print processing, pollutant exposure and album material in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the metallic sheen is aluminium foil from the album page rubbing onto the photograph. Contrasts between dry album in a heated archive room and damp album in an unheated attic, and between well washed and fixed gelatin silver print and poorly washed print retaining fixer residues, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
       "keywords": [
-        "brass",
-        "tarnish",
-        "copper alloy",
-        "surface oxide",
-        "hand polishing",
-        "antimicrobial copper"
+        "silver mirroring",
+        "photographic print",
+        "gelatin silver",
+        "oxidation",
+        "album storage",
+        "conservation"
       ],
-      "code": "I5SYiuL6UnQp"
-    },
-    {
-      "slug": "butter-turning-rancid-in-a-warm-pantry-after-its-foil-wrapper-opens",
-      "title": "Butter turning rancid in a warm pantry after its foil wrapper opens",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:02:00Z",
-      "published_long": "26 December 2026, 03:02 UTC (GMT)",
-      "abstract": "Butter turning rancid in a warm pantry after its foil wrapper opens offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how oxygen, light, warmth and enzymes attack butterfat, producing volatile aldehydes and free short chain fatty acids that smell stale, sharp and soapy. The method compares published sources with a repeatable audit that varies storage temperature, oxygen exposure, light exposure and storage time in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that rancid butter is simply butter that has melted and reset with a stronger natural flavour. Contrasts between sealed butter in a cold refrigerator and opened butter in a warm pantry, and between foil wrapper folded tightly over the block and cut surface exposed to pantry air, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "butter rancidity",
-        "lipid oxidation",
-        "hydrolytic rancidity",
-        "butyric acid",
-        "oxygen exposure",
-        "cold storage"
-      ],
-      "code": "8XOxF5db4Pi7"
-    },
-    {
-      "slug": "olive-oil-clouding-in-a-cold-kitchen-and-clearing-as-it-warms",
-      "title": "Olive oil clouding in a cold kitchen and clearing as it warms",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:00:00Z",
-      "published_long": "26 December 2026, 03:00 UTC (GMT)",
-      "abstract": "Olive oil clouding in a cold kitchen and clearing as it warms offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how saturated triglycerides and natural waxes crystallise into tiny light scattering solids when the oil cools, then melt again on warming. The method compares published sources with a repeatable audit that varies storage temperature, oil composition, cooling time and warming method in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the cloudiness means the oil has spoiled or water has mixed through the whole bottle. Contrasts between bottle kept in a cold pantry near five degrees and bottle kept in a warm room near twenty five degrees, and between filtered refined olive oil with little wax and unfiltered extra virgin oil rich in waxes, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "olive oil",
-        "triglyceride crystallisation",
-        "cloud point",
-        "wax esters",
-        "cold storage",
-        "reversible phase change"
-      ],
-      "code": "QYMjK65libF9"
+      "code": "mMJ48MYMWC7B"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 141775,
+  "batch_inbox_bytes": 48468,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-I5SYiuL6UnQp",
-    "Dragonfly-8XOxF5db4Pi7",
-    "Dragonfly-QYMjK65libF9"
+    "Dragonfly-mMJ48MYMWC7B"
   ]
 }
