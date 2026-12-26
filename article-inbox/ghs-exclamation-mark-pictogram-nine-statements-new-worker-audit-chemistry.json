@@ -1,0 +1,281 @@
+{
+  "slug": "ghs-exclamation-mark-pictogram-nine-statements-new-worker-audit-chemistry",
+  "title": "One Exclamation Mark, Nine Hazards: Reading GHS07 Before First Use",
+  "abstract": "A red diamond containing a black exclamation mark is the least self-explanatory symbol on a chemical label. The objective of this article is to audit what that single pictogram can and cannot tell a new worker. The method is a declared composite scenario, not a survey or a workplace measurement. It maps the pictogram coded GHS07 onto its hazard classes, hazard statements, signal word, and precedence rules. It then tests that map against published comprehension evidence and against three invented bottles. The results show one symbol covering nine common hazard statements across six health and environmental groupings. Those statements range from reversible skin irritation to allergic sensitization that can recur after tiny later contacts. Published evidence found only about one in ten laboratory technicians explaining this pictogram satisfactorily. The conclusion is that the exclamation mark works as an alarm bell, not as an instruction. The contribution is a new framework of three questions asked before first use. Safe reading therefore requires the hazard statement, the precautionary statement, and a short supervised check before first use.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT302",
+  "classification": [
+    "Chemical Safety",
+    "Hazard Communication"
+  ],
+  "keywords": [
+    "GHS07",
+    "exclamation mark pictogram",
+    "hazard communication",
+    "chemical labels",
+    "skin sensitization",
+    "worker training"
+  ],
+  "published_at": "2026-12-26T23:12:10Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A new employee is handed a bottle in a cleaning cupboard. The label shows a red diamond. Inside the diamond stands a bold black exclamation mark. The worker reasonably reads it as a general warning. That reading is not wrong, but it is dangerously incomplete. The symbol does not say which organ is at risk. It does not say whether the harm reverses after washing. It does not say whether gloves, goggles, ventilation, or all three matter most. Yet the same symbol is printed on products with very different handling needs [1][2].\n\nThis article audits that gap between seeing a symbol and knowing an action. The objective is narrow and practical. It asks how much decision-relevant information the exclamation mark pictogram carries by itself. It also asks what extra reading turns that alarm into a safe first task. The pictogram is coded GHS07 in the Globally Harmonized System. That system harmonizes classification and labelling of chemicals across many jurisdictions [1]. Brazil, the European Union, and the United States all use versions of the same visual language [2][3].\n\nThe problem matters because this symbol is common on ordinary products. Cleaners, degreasers, adhesives, paints, and laboratory reagents can all carry it. None of those products looks dramatic on a shelf. The absence of a skull or a flame can invite casual handling. A worker may therefore skip eye protection for a serious eye irritant. Another worker may wear gloves but ignore vapour that causes drowsiness. A third may treat an allergic sensitizer like a mild soap. Each error follows logically from reading one symbol as one meaning [4].\n\nPublished comprehension evidence makes the concern concrete rather than rhetorical. Rossete and Ribeiro studied fifty-four laboratory technicians in Brazilian higher education institutions. Pictograms were the label element noticed and recalled most readily. Even so, only five of the nine pictograms were explained satisfactorily. The exclamation mark scored about ten percent correct or partly correct explanations. By contrast, the flame and environment pictograms scored about ninety-six percent [4]. Attention, in other words, is not comprehension.\n\nThat contrast is the starting point for the audit developed here. A flame depicts its hazard almost literally. A dead tree and fish also point toward environmental harm. An exclamation mark depicts no chemical, no organ, and no mechanism. It is an abstract punctuation sign borrowed from ordinary writing. Its meaning must therefore be learned as a code, not guessed from a picture. Semantic distance between symbol and hazard is exactly what comprehension studies blame for weak interpretation [4][5].\n\nThe article proceeds as a theoretical audit, not as new fieldwork. No worker was interviewed for this text. No bottle was tested in a laboratory. Instead, the official mapping of the pictogram is counted and compared. Three invented bottles then expose where a symbol-only reading fails. The invented elements are declared wherever they appear. Published classification rules and comprehension results supply the external evidence [1][4][6].\n\nThree questions organize the argument. First, how many distinct hazards hide behind this one diamond? Second, how different are the protective actions those hazards require? Third, what is the smallest reading routine that closes the gap? The answers matter for induction training in schools, clinics, workshops, and cleaning services. They also matter for chemistry teaching under the Brazilian curriculum. Reading a hazard symbol is scientific communication applied to a real container [3].\n\nThe thesis can be stated before the detail. The exclamation mark is a good alarm and a poor instruction. It reliably signals that a classified hazard is present. It does not reliably identify the hazard, its route, or its remedy. Treating it as sufficient knowledge transfers risk to the least experienced person present. Treating it as a prompt to read two short sentences removes most of that transfer. The rest of this article proves that claim by counting, comparing, and stress-testing it [1][2].\n\nWorkplaces rarely announce this problem as a chemistry problem. It appears instead as a red eye after a cleaning shift. It appears as itchy hands that worsen every Monday morning. It appears as a dizzy worker who blames poor sleep. Each incident report may record carelessness as the cause. The label, however, already contained the missing instruction. The failure sits between the printed warning and the trained reader [2][4]. Naming that location matters because it can be repaired cheaply.\n\nSchools face the same gap in miniature. Students memorize pictogram names for examinations. They may still pour reagents without reading the accompanying statements. A correct name in a test is not a safe action at a bench. Chemistry education should therefore assess reading, not only recall. Given a mock label, a student should choose protection and first response. That performance reveals whether the symbol has become usable knowledge [3][4].\n\nThe contribution claimed here is deliberately modest and usable. It is not a new pictogram and not a new regulation. It is a new framework for the first two minutes with a product. That framework converts official mappings and comprehension evidence into supervisor questions. Modesty is a virtue in safety work, where adoption decides impact. A routine that fits induction will beat a poster nobody reads [2][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Globally Harmonized System separates classification from communication. Classification assigns a substance or mixture to hazard classes and categories. Communication then translates that assignment into label elements. The label elements include pictograms, a signal word, hazard statements, and precautionary statements. Each element has a distinct job in the system [1]. Confusing those jobs is the central reading error examined here. A pictogram attracts attention and flags a family of hazards. A hazard statement names the specific harm in words.\n\nNine pictograms cover the whole GHS label vocabulary. They include the exploding bomb, flame, flame over circle, and gas cylinder. They also include corrosion, skull and crossbones, health hazard, environment, and exclamation mark. Most of these images depict a physical event or a damaged body part. The exclamation mark is the striking exception in that set. It depicts emphasis itself rather than any chemical process [1][3]. That design choice explains both its versatility and its weakness.\n\nVersatility appears first in the official mapping. In the European CLP system, GHS07 covers acute toxicity in category 4. It covers skin irritation in category 2 and eye irritation in category 2. It covers skin sensitization in category 1 and its subcategories. It covers specific target organ toxicity after single exposure in category 3. That last class splits into respiratory irritation and narcotic effects. It also covers hazardousness to the ozone layer in category 1 [3].\n\nCounting statements makes the compression visible. Category 4 acute toxicity gives three statements by route of exposure. They are harmful if swallowed, in contact with skin, or if inhaled. Skin irritation adds causes skin irritation. Eye irritation adds causes serious eye irritation. Sensitization adds may cause an allergic skin reaction. Respiratory irritation and narcotic effects add two further statements. Ozone-layer harm adds harms public health and the environment by destroying ozone. One diamond therefore stands behind nine common statements [1][3].\n\nThe signal word does not resolve that ambiguity. Every grouping above normally carries the single word Warning. Warning is the less severe of the two GHS signal words. Danger marks the more severe categories in most classes. A new worker may hear Warning as mild or optional. That everyday reading understates allergic sensitization and serious eye irritation. Research also shows that signal words are poorly understood even by laboratory technicians. They ranked last in recall and in reading sequence in one Brazilian study [4].\n\nChemistry explains why these grouped hazards need different responses. Skin irritation is usually a direct, dose-related inflammatory response. Surfactants can disrupt the skin barrier and provoke redness and itching. Removing the product and washing usually allows recovery. Eye irritation involves the cornea and conjunctiva instead. Serious eye irritation is defined partly by reversibility within twenty-one days. The protective action shifts accordingly from gloves toward sealed eye protection [1][7].\n\nSkin sensitization follows a different mechanism altogether. A small reactive molecule can bind to skin proteins. The immune system may then learn to recognize that altered protein. Later contact with even a small amount can trigger allergic dermatitis. The first exposures may look uneventful while sensitization develops. That delayed and recurring pattern cannot be inferred from an exclamation mark. It also cannot be managed by the casual rule of washing after contact [1][8].\n\nFragrance terpenes illustrate the sensitization pathway in everyday products. Limonene itself is a common scent ingredient in cleaners. On exposure to air, limonene oxidizes into hydroperoxides and other products. Those oxidation products are stronger skin sensitizers than the parent compound. Storage age and air exposure therefore change the hazard profile. A pictogram printed at manufacture cannot narrate that chemical history. The hazard statement at least names allergy as the endpoint to prevent [8][9].\n\nAcute toxicity category 4 adds a dose dimension to the symbol. For oral exposure, its range lies above 300 and up to 2000 milligrams per kilogram. That range is less severe than the skull-and-crossbones categories. It still means that swallowing a mouthful can cause real harm. The relevant controls include locked storage and never decanting into drink bottles. Those controls differ from ventilation for a narcotic vapour. They also differ from goggles for an eye irritant [1][2].\n\nSpecific target organ toxicity in category 3 covers transient effects. Respiratory tract irritation can cause coughing and breathing discomfort. Narcotic effects can cause drowsiness or dizziness. Solvent vapours are the classic source of the second effect. A drowsy worker on a ladder faces a fall risk, not only a chemical risk. Ventilation, exposure time, and task choice become the controlling variables. None of those variables is pictured inside the red diamond [1][3].\n\nPrecedence rules add a further layer of hidden logic. If the skull and crossbones applies, the exclamation mark is omitted. If corrosion applies, it replaces the exclamation mark for skin or eye irritation. If the health hazard pictogram signals respiratory sensitization, it can suppress this symbol. The absence of GHS07 therefore never proves the absence of irritation. It may mean that a more severe pictogram already covers that endpoint. Reading one symbol in isolation misses that substitution rule [2][3].\n\nComprehension research predicts exactly where readers will struggle. Boelhouwer and colleagues tested pictograms on safety data sheets and labels. Their work belongs to a wider literature on hazard communication design. Abstract symbols demand more inference than figurative symbols. Training and education repeatedly emerge as the factors that raise comprehension. Ta and colleagues reached a similar conclusion with industrial workers in Malaysia. Most pictograms met comprehension criteria there, with training as a core enhancer [5][6].\n\nThe Brazilian technician study supplies the sharpest number for this symbol. About ten percent of explanations were correct or partly correct. Health hazard reached about forty-four percent in the same test. Gas cylinder reached about seventeen percent. Flame over circle reached about thirty-one percent. The figurative flame, environment, skull, exploding bomb, and corrosion symbols scored far higher. The ranking follows semantic distance almost exactly as theory predicts [4]. A punctuation mark simply carries no chemical picture.\n\nOne more finding from that study shapes the remedy proposed later. Correct identification rose when hazard statements were present on labels. Written statements are concrete messages rather than abstract codes. They helped participants identify which hazard a chemical actually presented. The label system was therefore designed as a combination, not a contest. Pictogram, signal word, hazard statement, and precautionary statement work together. Removing the words and keeping the diamond breaks the design [4].\n\nMixtures complicate the picture further for ordinary readers. A cleaner may contain surfactants, fragrance, solvent, and preservative together. Classification of the mixture reflects combined and ingredient-level hazards. The label then carries several statements under one or two pictograms. A reader who stops at the diamond loses the ingredient story entirely. A reader who continues learns which endpoints the mixture actually presents. That difference is precisely the difference between alarm and instruction [1][3].\n\nPrecautionary statements complete the communication chain. They use coded phrases for prevention, response, storage, and disposal. Wear protective gloves and wear eye protection are prevention examples. Rinse cautiously with water is a response example. Keep only in original container is a storage example. Each phrase answers a question the pictogram cannot even pose. Teaching should therefore pair every symbol with its phrases [1][2].\n\nEducational resources from chemical societies reinforce the same sequence. The Royal Society of Chemistry presents hazard symbols for teaching contexts. Such resources treat symbols as entry points to fuller label information. They do not present the diamond as a complete instruction. That pedagogical framing matches the regulatory design described above. Symbol first, statements immediately after, action last [10]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit with three steps. Step one counts the official mapping behind the pictogram. Step two compares the protective actions implied by each mapped hazard. Step three stress-tests a symbol-only reading on three invented bottles. Every invented input is labelled as invented in the text and tables. No percentage in the scenario is presented as a measured workplace rate. Published numbers are cited to their studies and kept separate [1][4].\n\nSelection criteria for sources were fixed before counting began. Official classification sources had to define the pictogram mapping directly. Comprehension sources had to test real readers rather than assert opinions. Chemical sources had to explain a mechanism behind one mapped endpoint. Sources failing those criteria were excluded from the evidence base. That exclusion rule kept vendor marketing pages out of the argument. It also kept general safety slogans from substituting for data [5][6].\n\nThe counting step used the European CLP mapping as its reference frame. That frame lists six groupings for the exclamation mark pictogram. The groupings are acute toxicity, skin irritation, eye irritation, and sensitization. They also include single-exposure target organ toxicity and ozone-layer hazard. Hazard statements were then counted within those groupings. Route-specific acute toxicity statements were counted separately. That choice reflects how a reader meets them on a label [3].\n\nA simple information calculation follows from that count. Nine statements behind one symbol give a one-in-nine naive guess. That arithmetic is illustrative, not a behavioural prediction. Real labels often carry two or three statements together. Real products also cluster certain hazards, such as skin and eye irritation. The calculation therefore bounds the ambiguity rather than measuring it. Its purpose is to show why guessing from the diamond cannot work [1].\n\nThe comparison step scored each hazard on four practical dimensions. The first dimension is the body route needing protection. The second is whether harm typically reverses after exposure stops. The third is whether later tiny contacts can retrigger harm. The fourth is the first action after accidental exposure. Those dimensions were chosen because a new worker must act on them. They also separate hazards that share the same diamond [2][7].\n\nThe stress test uses three invented bottles in one invented cupboard. Bottle A is an invented alkaline-leaning surfactant cleaner. Its invented label carries skin and eye irritation statements. Bottle B is an invented citrus degreaser with a sensitization statement. Bottle C is an invented solvent spot remover with narcotic effects. Each bottle shows only the exclamation mark pictogram. Each also shows the signal word Warning. The scenario is a reasoning device, not a product survey.\n\nA symbol-only reader is then followed through three first tasks. The reader must choose protection before opening each bottle. The reader must decide where and how long to use each product. The reader must state the first response to a splash or spill. Answers available from the diamond alone are recorded as generic caution. Answers requiring the hazard statement are recorded as statement-dependent. That distinction is the audit outcome, not a pass mark for any person.\n\nA second pass repeats the tasks with full label reading. The reader now reads the hazard statement and precautionary statement aloud. A supervisor asks three check questions before work begins. Those questions cover route, protection, and first response. Time cost is estimated as a declared scenario assumption. Two minutes per bottle is assumed for reading and questioning. That assumption is deliberately generous for two short sentences [2].\n\nUncertainty is handled by separating three kinds of claim. Official mappings are treated as definitional and checkable. Published comprehension percentages are treated as study-specific evidence. Invented bottles and times are treated as scenario arithmetic only. Conclusions must survive even if the invented details change. If a conclusion needs a precise invented number, it is rejected. That rule keeps the audit honest about its own construction [4][6].\n\nExclusion criteria also apply to the recommendations. Any remedy requiring new legislation is excluded from the proposal. Any remedy requiring redesigned pictograms is likewise excluded. Employers and teachers cannot wait for an international symbol revision. The remedy must use label elements already printed on containers. It must also fit inside ordinary induction or classroom time. Those constraints favour a reading routine over a design campaign [2][3].\n\nThe audit also compared reading time against plausible incident cost. That comparison uses declared assumptions rather than invented statistics. Two minutes of reading is assumed for each new product. One eye-rinsing episode plainly consumes far longer than two minutes. One sensitization case can restrict a worker for years. The asymmetry does not need precise monetary values to hold. It only needs the ordering of small prevention against large harm [2].\n\nConsistency checks were applied across the three invented bottles. Each bottle carried the same pictogram and signal word. Each bottle nevertheless required a different decisive control. If any bottle had shared the same control set, ambiguity would shrink. None did, which is itself an audit finding. The scenario was also checked against precedence rules. No invented bottle required a stronger pictogram that would suppress GHS07 [2][3].\n\nA final methodological guard concerns language level. Hazard statements were quoted in their standard English wording. Plain paraphrases were used only after the standard wording appeared. That order prevents friendly rewriting from softening legal meaning. It also mirrors good induction practice for multilingual teams. Workers learn the exact phrases they will meet on containers. Supervisors then explain those phrases in everyday words [1][4].\n\nThe framework was checked for failure under time pressure. A rushed supervisor might ask only one of the three questions. Route alone still improves on symbol-only guessing. Protection alone still forces a statement to be read. First action alone still prepares the worker for splashes. Partial adoption therefore degrades gracefully rather than collapsing. That property matters in real cupboards and classrooms [2][6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The count comes first because it disciplines every later claim. One pictogram covers six hazard groupings in the CLP frame. Those groupings expand into nine common hazard statements. The statements name three routes of acute poisoning. They name skin irritation, serious eye irritation, and allergic skin reaction. They name respiratory irritation, drowsiness or dizziness, and ozone destruction. No reader can derive that list from a punctuation mark [1][3]. The symbol compresses far more than it communicates.\n\nCompression itself is not a design failure. Labels have little space and must be scanned quickly. A shared alarm symbol lets a worker spot classified products at a glance. Problems begin when scanning is mistaken for understanding. The Brazilian evidence shows that mistake is common and measurable. Technicians noticed pictograms first and recalled them best. Yet nine in ten could not explain this particular pictogram satisfactorily [4]. Visibility and meaning clearly travel separately.\n\nConsider invented Bottle A, the surfactant cleaner. Its statements say causes skin irritation and causes serious eye irritation. The decisive protection is eye protection plus gloves. The decisive first response is rinsing eyes cautiously with water. A symbol-only reader knows only to be careful in general. Generic care might produce gloves without goggles. That combination protects the less vulnerable route and exposes the eye. The error is rational given the information actually used [7].\n\nInvented Bottle B, the citrus degreaser, changes the logic again. Its statement says may cause an allergic skin reaction. Gloves now matter before every contact, not only after stinging begins. Contaminated gloves and cuffs become exposure sources themselves. A worker who becomes sensitized may react to later tiny contacts. Job rotation and medical advice can become necessary consequences. Nothing in the diamond hints at immune memory or recurrence [8][9].\n\nInvented Bottle C, the solvent spot remover, shifts risk to the air. Its statement says may cause drowsiness or dizziness. Ventilation and short exposure periods become the main controls. Working alone at height becomes a poor task assignment. Gloves and goggles, however sensible, do not address vapour inhalation. A symbol-only reader could overprotect skin and underprotect breathing. The same diamond has now demanded three different control sets [1][2].\n\nTable comparisons make that divergence impossible to ignore. Skin irritation asks for gloves and washing. Eye irritation asks for goggles and immediate rinsing. Sensitization asks for strict contact avoidance and glove discipline. Narcotic effects ask for ventilation and task restriction. Acute toxicity asks for secure storage and no decanting into drink containers. Ozone harm asks for release prevention rather than personal protection. One alarm legitimately triggers six different first actions [2][3].\n\nThe signal word Warning adds urgency without adding direction. It tells the reader that severity sits below the Danger tier. It does not rank eye damage against allergy or dizziness. Everyday language may even soften the message further. Warning sounds like advice, while Danger sounds like prohibition. Technicians in the Brazilian study did not grasp that implicit ranking. They also failed to recognize signal words as hazard elements [4]. Training must therefore teach the two-word scale explicitly.\n\nPrecedence rules create a second, quieter misunderstanding. A corrosive cleaner may show the corrosion pictogram without GHS07. Its label still concerns skin and eye destruction, only more severely. A toxic product may show the skull without the exclamation mark. A respiratory sensitizer may show the health hazard pictogram instead. Workers taught only symbol names can misread those absences. They may conclude that irritation is absent when it is merely superseded. The system assumes readers compare the whole label [2][3].\n\nDecanting is where these abstractions become physical risk. A worker pours concentrate into an unlabelled spray bottle. The red diamond stays behind on the original container. The next user inherits liquid without any hazard communication at all. Even a copied pictogram without statements would preserve the ambiguity. Secondary-container labelling therefore needs the product name and statements. That requirement follows from the audit, not from bureaucratic taste [2]. The words carry the actionable content.\n\nAgeing products add a chemical twist to the communication problem. Oxidized limonene forms sensitizing hydroperoxides during storage. An old citrus cleaner can thus present more allergy risk than a fresh one. The printed pictogram looks identical in both cases. Only the statement, storage discipline, and stock rotation address the change. This example also shows why chemistry belongs in safety training. Mechanism explains why a pleasant smell is not evidence of mildness [8][9].\n\nThe comprehension literature points to a remedy with two parts. First, teach the pictogram as an alarm that triggers reading. Second, teach the hazard statement as the instruction that follows. Boelhouwer and colleagues showed pictograms can support safety documents. Ta and colleagues identified training and education as comprehension enhancers. Rossete and Ribeiro found statements improved hazard identification. All three lines of evidence favour combined elements over symbols alone [4][5][6].\n\nA three-question check operationalizes that remedy at the cupboard door. Question one asks which body route this product can harm. Question two asks which protection blocks that route. Question three asks what happens first after a splash, spill, or dizziness. The worker answers from the statements, not from memory of symbols. Wrong answers are corrected before the bottle opens. The check takes about two assumed minutes per product. That cost is trivial beside an eye injury or sensitization case.\n\nClassroom teaching can use the same routine with printed mock labels. Students first cover the statements and guess from the diamond alone. They then uncover the statements and revise their protection choices. The revision itself teaches semantic distance better than a definition. It also teaches that scientific symbols often need accompanying text. That lesson transfers to graphs, equations, and safety data sheets. Communication of chemical knowledge is itself a curriculum goal [3].\n\nSeveral objections deserve direct answers. One objection says experienced workers already know their products. Familiarity helps until formulations, suppliers, or tasks change. Another objection says statements are too technical for new staff. The nine statements here use plain verbs like causes and may cause. A third objection says training time is scarce. Two minutes at first use is cheaper than incident investigation. None of these objections restores information that the diamond lacks [2][4].\n\nLimits of this audit must stay visible. The three bottles and reading times are invented scenario devices. The ten percent comprehension figure comes from one Brazilian technician sample. Other populations and training regimes will produce different percentages. The CLP mapping also differs slightly from the United States adoption. Ozone-layer labelling, for example, is not an OSHA requirement. Those limits weaken precise prediction, not the central information argument [2][4].\n\nThe central argument survives every limit just listed. Nine statements cannot be recovered from one abstract mark. Different statements demand different protection and first responses. Published readers demonstrably fail to explain this symbol. Written statements demonstrably improve hazard identification. Therefore the symbol must be taught as a trigger for reading. Any induction that ends at naming pictograms is incomplete. That conclusion needs no invented bottle to stand [1][4].\n\nA final comparison clarifies the proper role of GHS07. A fire alarm tells occupants to act without naming the fire location. Nobody treats the alarm bell as a complete evacuation plan. Floor wardens, exit signs, and drills supply the missing directions. The exclamation mark deserves the same institutional respect. It starts the safety sequence rather than completing it. Supervisors who ask the three questions become its floor wardens. The label already contains everything they need [2].\n\nSupervisors sometimes worry that questions will embarrass new staff. The three-question check can be framed as label reading, not testing. The supervisor reads the first bottle aloud as a demonstration. The worker then reads the second bottle with support. By the third bottle, the routine belongs to the worker. That modelling sequence lowers shame while raising competence. It also reveals literacy or language needs early and kindly [4][6].\n\nProcurement decisions can reduce the burden before training begins. Buyers can prefer products with fewer hazard statements when performance allows. They can avoid sensitizers in high-contact cleaning tasks. They can choose ready-to-use dilutions over concentrates for novices. Each choice reduces the number of statements a reader must manage. The pictogram count may stay identical while real risk falls. Purchasing is therefore part of hazard communication, not separate from it [2].\n\nStorage layout can reinforce or undermine the reading routine. Products with eye irritation belong away from face height. Sensitizers belong with gloves stored beside them, not across the room. Volatile products belong where ventilation already exists. Drink bottles must never share shelves with chemical containers. These physical cues repeat the label message in space. A cupboard that contradicts its labels teaches workers to ignore both [2][7].\n\nIncident review should ask a label question every time. Was the hazard statement read before first use? Was protection matched to the route named in that statement? Was the secondary container labelled with name and statements? Those questions turn an accident into system learning. They also protect workers from blame for untrained symbol guessing. Over months, the answers show whether induction is working. That feedback loop costs nothing beyond honest recording [4][5].\n\nDigital tools do not remove the need for this routine. A phone can scan a code and display a safety data sheet. The sheet still requires reading and route-specific decisions. Connectivity, gloves, and wet hands can also block phone use. Paper statements on the container remain available at the point of action. Technology should supplement the label, never excuse skipping it. The three questions work with or without a screen [2][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The exclamation mark pictogram is best understood as an alarm bell. It announces that a classified hazard is present on the container. It does not identify the organ, route, mechanism, or remedy. Nine common hazard statements stand behind that single red diamond. They span reversible irritation, recurring allergy, acute poisoning, and dizziness. They also span respiratory irritation and ozone-layer destruction. No amount of staring at punctuation recovers those distinctions.\n\nEvidence from real readers confirms the information argument. Laboratory technicians noticed pictograms before other label elements. Only about one in ten explained the exclamation mark satisfactorily. Figurative symbols such as flame scored far higher. Hazard statements improved correct hazard identification when present. Attention without interpretation is therefore the documented failure mode. Training must close that specific gap rather than repeat symbol names.\n\nThe practical remedy is small enough for any workplace or classroom. Teach the diamond as a command to read two sentences. Read the hazard statement to learn the harm and its route. Read the precautionary statement to learn protection and first response. Then ask which route, which protection, and which first action. Correct the answers before the bottle is opened. Copy name and statements onto every secondary container.\n\nThat routine respects how the GHS label was designed to work. Pictogram, signal word, and statements each perform a separate job. Removing the words leaves the least informative element in charge. Keeping the combination gives a new worker a fair chance. The symbol still earns its place on the label. It earns that place by starting the reading, not replacing it.\n\nFor teachers, the message is equally direct. Assess the action a label demands, not only the symbol name. Let students discover ambiguity by covering the statements first. Then let the uncovered statements correct their choices. That small classroom drama mirrors real cupboard risk. It also honours the curriculum goal of communicating chemical knowledge. A symbol learned without its sentences is only half learned.\n\nFor employers, the audit leaves one measurable commitment. Every new worker reads statements aloud before first use. Every supervisor asks route, protection, and first action. Every decanted container carries name and statements. Those three habits convert an abstract diamond into protection. They cost minutes and require no new regulation. The exclamation mark finally does the job it was designed for.\n\nOne further implication concerns how success should be counted. Counting pictograms named correctly measures memory, not safety. Counting workers who choose correct protection measures usable understanding. Counting labelled secondary containers measures system discipline. Those three counts can be collected during ordinary supervision. They require no survey budget and no external evaluator. They also give managers a trend rather than an anecdote.\n\nNone of this diminishes the elegance of the harmonized system. Nine symbols travel across languages better than paragraphs do. A traveller, migrant worker, or exchange student benefits from that portability. Portability, however, was never meant to abolish local explanation. The statements, training, and supervision supply that explanation. Harmony at the symbol level must meet clarity at the sentence level. Only then does the label protect the person holding the bottle.\n\nThe final judgement is therefore conditional and constructive. Keep the exclamation mark, but demote it from answer to question. Let it ask which hazard, which route, and which protection. Let the printed statements answer in plain verbs. Let a supervisor confirm the answer before work begins. Under those conditions, one small diamond can guard nine hazards. Without them, it merely decorates the risk it was meant to reveal."
+    }
+  ],
+  "equations": [
+    "Pictogram compression: 9 hazard statements / 1 pictogram = 9 statements per symbol",
+    "Naive symbol-only guess: 1 / 9 = about 11 percent for one statement",
+    "Acute toxicity category 4, oral: 300 mg/kg < LD50 <= 2000 mg/kg",
+    "Comprehension gap: flame about 96 percent minus exclamation mark about 10 percent = 86 points",
+    "Reading routine cost: 3 bottles x 2 assumed minutes = 6 assumed minutes",
+    "Label elements: pictogram + signal word + hazard statement + precautionary statement"
+  ],
+  "tables": [
+    {
+      "caption": "Hazard groupings and statements behind the exclamation mark pictogram.",
+      "rows": [
+        [
+          "Grouping",
+          "Hazard statements",
+          "Signal word"
+        ],
+        [
+          "Acute toxicity category 4",
+          "H302, H312, H332",
+          "Warning"
+        ],
+        [
+          "Skin and eye irritation category 2",
+          "H315, H319",
+          "Warning"
+        ],
+        [
+          "Skin sensitization category 1",
+          "H317",
+          "Warning"
+        ],
+        [
+          "Target organ toxicity category 3",
+          "H335, H336",
+          "Warning"
+        ],
+        [
+          "Ozone layer hazard category 1",
+          "H420",
+          "Warning"
+        ]
+      ],
+      "source": "Mapping from cited official sources [1][3]."
+    },
+    {
+      "caption": "Invented bottles used in the declared composite scenario.",
+      "rows": [
+        [
+          "Invented bottle",
+          "Invented statement",
+          "Decisive control"
+        ],
+        [
+          "A, surfactant cleaner",
+          "Skin and eye irritation",
+          "Goggles, gloves, eye rinsing"
+        ],
+        [
+          "B, citrus degreaser",
+          "Allergic skin reaction",
+          "Strict glove and contact discipline"
+        ],
+        [
+          "C, solvent spot remover",
+          "Drowsiness or dizziness",
+          "Ventilation and task restriction"
+        ]
+      ],
+      "source": "Invented composite scenario declared in this article; statement wording from cited sources [1][3]."
+    },
+    {
+      "caption": "Published pictogram comprehension contrast in the Brazilian technician study.",
+      "rows": [
+        [
+          "Pictogram",
+          "Correct or partly correct",
+          "Reading"
+        ],
+        [
+          "Flame",
+          "About 96 percent",
+          "Figurative"
+        ],
+        [
+          "Environment",
+          "About 96 percent",
+          "Figurative"
+        ],
+        [
+          "Corrosion",
+          "About 78 percent",
+          "Figurative"
+        ],
+        [
+          "Exclamation mark",
+          "About 10 percent",
+          "Abstract"
+        ]
+      ],
+      "source": "Percentages reported in cited source [4]."
+    },
+    {
+      "caption": "Three-question check before first use of a GHS07 product.",
+      "rows": [
+        [
+          "Question",
+          "Answered from",
+          "Purpose"
+        ],
+        [
+          "Which route can be harmed?",
+          "Hazard statement",
+          "Name organ and route"
+        ],
+        [
+          "Which protection blocks it?",
+          "Precautionary statement",
+          "Choose gloves, goggles, or ventilation"
+        ],
+        [
+          "What happens first after exposure?",
+          "Precautionary statement",
+          "Rinse, wash, ventilate, or seek help"
+        ]
+      ],
+      "source": "Routine proposed in this article from label elements in cited sources [1][2]."
+    }
+  ],
+  "references": [
+    {
+      "authors": "United Nations Economic Commission for Europe",
+      "year": 2023,
+      "title": "Globally Harmonized System of Classification and Labelling of Chemicals (GHS), Tenth Revised Edition",
+      "source": "UNECE",
+      "url": "https://unece.org/transport/dangerous-goods/ghs-rev10-2023",
+      "database": "unece",
+      "source_site": "https://unece.org/"
+    },
+    {
+      "authors": "Occupational Safety and Health Administration",
+      "year": 2024,
+      "title": "Hazard Communication Standard, 29 CFR 1910.1200",
+      "source": "OSHA",
+      "url": "https://www.osha.gov/hazcom",
+      "database": "osha",
+      "source_site": "https://www.osha.gov/"
+    },
+    {
+      "authors": "European Chemicals Agency",
+      "year": 2024,
+      "title": "CLP Pictograms",
+      "source": "ECHA",
+      "url": "https://echa.europa.eu/regulations/clp/clp-pictograms",
+      "database": "echa",
+      "source_site": "https://echa.europa.eu/"
+    },
+    {
+      "authors": "Rossete, C. A.; Ribeiro, M. G.",
+      "year": 2021,
+      "title": "Laboratory Technicians' Use and Interpretation of Hazard Communication Elements on Chemical Labels",
+      "source": "ACS Chemical Health & Safety",
+      "url": "https://doi.org/10.1021/acs.chas.0c00125",
+      "doi": "10.1021/acs.chas.0c00125",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/"
+    },
+    {
+      "authors": "Boelhouwer, E.; Davis, J.; Franco-Watkins, A.; Dorris, N.; Lungu, C.",
+      "year": 2013,
+      "title": "Comprehension of Hazard Communication: Effects of Pictograms on Safety Data Sheets and Labels",
+      "source": "Journal of Safety Research",
+      "url": "https://doi.org/10.1016/j.jsr.2013.06.001",
+      "doi": "10.1016/j.jsr.2013.06.001",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Ta, G. C.; Mokhtar, M.; Mohd Mokhtar, H.; Ismail, A. R.; Abu Yazid, M. N.",
+      "year": 2010,
+      "title": "Analysis of the Comprehensibility of Chemical Hazard Communication Tools at the Industrial Workplace",
+      "source": "Industrial Health",
+      "url": "https://doi.org/10.2486/indhealth.ms1153",
+      "doi": "10.2486/indhealth.ms1153",
+      "database": "j-stage",
+      "source_site": "https://www.jstage.jst.go.jp/"
+    },
+    {
+      "authors": "Health and Safety Executive",
+      "year": 2024,
+      "title": "Hazard Symbols and Hazard Pictograms",
+      "source": "HSE",
+      "url": "https://www.hse.gov.uk/chemical-classification/labelling-packaging/hazard-symbols-hazard-pictograms.htm",
+      "database": "hse",
+      "source_site": "https://www.hse.gov.uk/"
+    },
+    {
+      "authors": "Karlberg, A.-T.; Bergstrom, M. A.; Borje, A.; Luthman, K.; Nilsson, J. L. G.",
+      "year": 2008,
+      "title": "Allergic Contact Dermatitis: Formation, Structural Requirements, and Reactivity of Skin Sensitizers",
+      "source": "Chemical Research in Toxicology",
+      "url": "https://doi.org/10.1021/tx7003367",
+      "doi": "10.1021/tx7003367",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Limonene",
+      "source": "PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/22311",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Royal Society of Chemistry",
+      "year": 2024,
+      "title": "Hazard Symbols",
+      "source": "Royal Society of Chemistry Education",
+      "url": "https://edu.rsc.org/resources/hazard-symbols/4014096.article",
+      "database": "royal society of chemistry",
+      "source_site": "https://www.rsc.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the three bottles, cupboard, worker tasks and reading times are an invented composite scenario declared as such in the text, and no survey or laboratory experiment was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
