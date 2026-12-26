@@ -1,102 +1,21 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "coffee-crema-fading-on-espresso-as-bubbles-drain-and-coalesce",
-      "title": "Coffee crema fading on espresso as bubbles drain and coalesce",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:05:00Z",
-      "published_long": "25 December 2026, 21:05 UTC (GMT)",
-      "abstract": "Coffee crema fading on espresso as bubbles drain and coalesce offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how liquid drains from bubble films while gas diffuses between bubbles, so films thin, merge and open dark patches. The method compares published sources with a repeatable audit that varies bean freshness, bean variety, cup temperature and resting time in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the crema simply evaporates into the air above the cup. Contrasts between stale ground coffee and freshly roasted beans, and between arabica rich blend and robusta rich blend, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "espresso crema",
-        "coffee foam",
-        "bubble coalescence",
-        "drainage",
-        "carbon dioxide",
-        "foam stability"
+      "file": "vinegar-acetic-acidic-preservation.json",
+      "reasons": [
+        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "abstract too similar to published 'buffer-solutions-bench-standards' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "vBYYw01x7a2i"
-    },
-    {
-      "slug": "fluorescein-dye-tracing-a-leak-through-a-cracked-aquarium-seal",
-      "title": "Fluorescein dye tracing a leak through a cracked aquarium seal",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:29:00Z",
-      "published_long": "25 December 2026, 21:29 UTC (GMT)",
-      "abstract": "Fluorescein dye tracing a leak through a cracked aquarium seal offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how fluorescein absorbs blue light and emits green fluorescence, so escaping water carries a visible glowing trail through the crack. The method compares published sources with a repeatable audit that varies dye concentration, lighting condition, water acidity and seal damage in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the green trail is algae growing instantly along the wet seam. Contrasts between very dilute dye solution and concentrated dye solution, and between ordinary room light and ultraviolet torch light, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "fluorescein",
-        "fluorescence",
-        "dye tracer",
-        "leak detection",
-        "aquarium seal",
-        "ultraviolet light"
-      ],
-      "code": "KCKGFq1Cpdo1"
-    },
-    {
-      "slug": "oil-droplets-spreading-on-soup-and-joining-into-larger-lenses",
-      "title": "Oil droplets spreading on soup and joining into larger lenses",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:05:00Z",
-      "published_long": "25 December 2026, 20:05 UTC (GMT)",
-      "abstract": "Oil droplets spreading on soup and joining into larger lenses offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how interfacial tension balances shape each floating lens while thin aqueous films drain before neighbouring droplets merge. The method compares published sources with a repeatable audit that varies oil type, soup temperature, droplet size and surface film in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that simple buoyancy alone explains the pattern without any role for interfaces. Contrasts between thin sunflower oil and viscous olive oil, and between lukewarm broth surface and steaming hot broth, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "oil lens",
-        "surface tension",
-        "coalescence",
-        "spreading coefficient",
-        "soup surface",
-        "interfacial tension"
-      ],
-      "code": "VgbZcBO1lkHP"
-    },
-    {
-      "slug": "photographic-print-appearing-in-a-developer-tray-under-a-red-safelight",
-      "title": "Photographic print appearing in a developer tray under a red safelight",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:29:00Z",
-      "published_long": "25 December 2026, 20:29 UTC (GMT)",
-      "abstract": "Photographic print appearing in a developer tray under a red safelight offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how developer reduces exposed silver halide grains far faster than unexposed grains because latent silver clusters catalyse the reaction. The method compares published sources with a repeatable audit that varies exposure level, developer temperature, development time and agitation rhythm in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the image was already fully formed on the paper before immersion. Contrasts between brief enlarger exposure and long enlarger exposure, and between cool tray solution and warm tray solution, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "silver halide",
-        "latent image",
-        "photographic developer",
-        "darkroom print",
-        "redox",
-        "safelight"
-      ],
-      "code": "Yc8sH1Cw0dy3"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vinegar-acetic-acidic-preservation | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. abstract too similar to published 'buffer-solutions-bench-standards' (abstract similarity 0.54, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 194350,
+  "batch_inbox_bytes": 42542,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-vBYYw01x7a2i",
-    "Dragonfly-KCKGFq1Cpdo1",
-    "Dragonfly-VgbZcBO1lkHP",
-    "Dragonfly-Yc8sH1Cw0dy3"
-  ]
+  "code_check": []
 }
