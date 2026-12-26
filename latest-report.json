@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "creosote-deposits-building-inside-a-wood-stove-chimney-flue",
-      "title": "Creosote deposits building inside a wood stove chimney flue",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T07:00:00Z",
-      "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "Creosote deposits building inside a wood stove chimney flue offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how unburned wood vapours and tar aerosols condense on cooler flue walls and bake into flammable creosote layers. The method compares published sources with a repeatable audit that varies fire temperature, wood moisture, flue insulation and burning duration in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the black lining is only harmless soot dust that any hot fire will clear away. Contrasts between smouldering damped fire through the night and bright hot fire with open air controls, and between freshly cut wet logs hissing in the grate and seasoned dry logs stored under cover, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "creosote",
-        "wood stove",
-        "chimney flue",
-        "incomplete combustion",
-        "tar condensation",
-        "chimney fire"
-      ],
-      "code": "5V0fIQfUfemB"
-    },
-    {
-      "slug": "gel-nail-polish-hardening-under-an-ultraviolet-lamp-in-seconds",
-      "title": "Gel nail polish hardening under an ultraviolet lamp in seconds",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T07:00:00Z",
-      "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "Gel nail polish hardening under an ultraviolet lamp in seconds offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how ultraviolet light activates photoinitiator molecules that launch radical polymerisation of acrylate monomers into a hard crosslinked network. The method compares published sources with a repeatable audit that varies lamp exposure, gel layer thickness, pigment darkness and surface oxygen in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the gel simply dries by solvent evaporation like ordinary nail polish. Contrasts between brief flash under a weak lamp and full timed cure under a matched lamp, and between thin brushed layer over the nail plate and thick pooled layer near the cuticle, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "gel nail polish",
-        "photopolymerisation",
-        "photoinitiator",
-        "acrylate monomers",
-        "ultraviolet curing",
-        "crosslinked coating"
-      ],
-      "code": "2sWtMNTviz56"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92801,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-5V0fIQfUfemB",
-    "Dragonfly-2sWtMNTviz56"
-  ]
+  "code_check": []
 }
