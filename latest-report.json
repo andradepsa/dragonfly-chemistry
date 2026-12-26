@@ -1,12 +1,80 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "blue-liquid-fading-clear-in-a-shaken-bottle-then-turning-blue-again",
+      "title": "Blue liquid fading clear in a shaken bottle then turning blue again",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:10:00Z",
+      "published_long": "26 December 2026, 01:10 UTC (GMT)",
+      "abstract": "Blue liquid fading clear in a shaken bottle then turning blue again is the classic blue bottle demonstration of reversible redox chemistry. The objective of this review is to explain how methylene blue, glucose, alkali and dissolved oxygen cooperate to switch colour repeatedly. The method compares published sources on redox indicators and codes each claim against shaking vigour, glucose amount, temperature and air space in a repeatable audit. The results show that glucose in alkaline solution reduces blue methylene blue to its colourless form, that standing exhausts dissolved oxygen, and that shaking redissolves oxygen from the air space to restore the blue colour. Contrasts between a shaken bottle and a resting bottle, and between a full bottle and a half empty bottle, separate redox cycling from the rival claim that the dye simply settles. The conclusion is that the blue bottle becomes predictable once oxygen supply, glucose excess and indicator state are named. Therefore this contribution offers a repeatable audit of the blue bottle for classroom and everyday settings.",
+      "keywords": [
+        "methylene blue",
+        "blue bottle reaction",
+        "redox indicator",
+        "glucose oxidation",
+        "dissolved oxygen",
+        "reversible colour"
+      ],
+      "code": "nwN87F68TSyR"
+    },
+    {
+      "slug": "diaper-granules-swelling-into-gel-after-absorbing-spilled-water",
+      "title": "Diaper granules swelling into gel after absorbing spilled water",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:06:00Z",
+      "published_long": "26 December 2026, 01:06 UTC (GMT)",
+      "abstract": "Diaper granules swelling into gel after absorbing spilled water turn a spoonful of white powder into a quivering mass many times its size. The objective of this review is to explain how sodium polyacrylate networks, ionised groups and osmosis drive that swelling. The method compares published sources on superabsorbent polymers and codes each claim against liquid salinity, granule amount, temperature and crosslink density in a repeatable household audit. The results show that water rushes into the polymer network to dilute trapped sodium ions, that crosslinks stop the chains dissolving, and that the gel therefore holds water under pressure. Contrasts between pure water and salty water, and between loose granules and a compressed diaper core, separate osmosis from the rival claim that granules merely soak like tiny sponges. The conclusion is that diaper gel becomes predictable once ion content, crosslinking and liquid composition are named. Therefore this contribution offers a repeatable audit of diaper granules for classroom and everyday settings.",
+      "keywords": [
+        "superabsorbent polymer",
+        "sodium polyacrylate",
+        "hydrogel swelling",
+        "osmosis",
+        "crosslinked network",
+        "absorbency"
+      ],
+      "code": "KmRqKB4ao9OP"
+    },
+    {
+      "slug": "safety-match-flaring-into-flame-when-struck-on-a-rough-strip",
+      "title": "Safety match flaring into flame when struck on a rough strip",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:02:00Z",
+      "published_long": "26 December 2026, 01:02 UTC (GMT)",
+      "abstract": "A safety match flaring into flame when struck on a rough strip looks instantaneous, yet it hides a two part chemical system split between head and striker. The objective of this review is to explain how friction, red phosphorus and a chlorate oxidiser cooperate to ignite the wooden splint reliably. The method compares published sources on match composition and codes each claim against striking speed, strip condition, humidity and head composition in a repeatable household audit. The results show that friction heats a microscopic spot where red phosphorus converts to reactive vapour, that this vapour triggers decomposition of potassium chlorate in the head, and that released oxygen then sustains burning of sulfur and wood. Contrasts between a fresh dry strip and a worn damp strip, and between a brisk strike and a slow drag, separate the mechanism from the rival claim that the head ignites by itself. The conclusion is that the safety match becomes predictable once its separated reactants, threshold temperature and background conditions are named. Therefore this contribution offers a repeatable audit of the safety match flare for classroom and everyday settings.",
+      "keywords": [
+        "safety match",
+        "red phosphorus",
+        "potassium chlorate",
+        "friction ignition",
+        "oxidiser",
+        "combustion"
+      ],
+      "code": "29xNqjDAlkqb"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 134713,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-nwN87F68TSyR",
+    "Dragonfly-KmRqKB4ao9OP",
+    "Dragonfly-29xNqjDAlkqb"
+  ]
 }
