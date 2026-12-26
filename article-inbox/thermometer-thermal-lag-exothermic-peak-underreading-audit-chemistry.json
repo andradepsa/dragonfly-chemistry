@@ -1,0 +1,335 @@
+{
+  "slug": "thermometer-thermal-lag-exothermic-peak-underreading-audit-chemistry",
+  "title": "The Peak That Arrived Late: Thermometer Thermal Lag and Underreading in an Exothermic Reaction",
+  "abstract": "A thermometer dipped into a warming liquid does not report the liquid temperature instantly. It reports its own temperature, which chases the liquid through glass, metal, and a boundary layer. The objective of this article is to audit how that thermal lag distorts the peak of an exothermic reaction. Its original contribution is a declared pulse framework linking sensor time constant, ramp rate, cooling, and enthalpy error in one ledger. The method models the liquid as rising twelve kelvin in sixty seconds, then cooling exponentially. The thermometer follows a first order response with time constants from two to ninety seconds. Results show that a fifteen second sensor indicates a peak of only 10.83 kelvin, arriving twenty five seconds late. A sixty second sensor indicates 8.42 kelvin, missing almost thirty percent of the true rise. The corresponding heat error reaches 1.50 kilojoules for one hundred grams of solution. Faster sampling cannot repair this underreading, because the missing signal never entered the sensor. The conclusion is that an exothermic peak is a race between chemistry and instrumentation. Reporting the highest displayed number without a lag budget understates both temperature and enthalpy.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT205",
+  "classification": [
+    "Chemical Measurement",
+    "Thermochemistry"
+  ],
+  "keywords": [
+    "thermometer thermal lag",
+    "time constant",
+    "exothermic peak",
+    "calorimetry",
+    "underreading",
+    "measurement uncertainty"
+  ],
+  "published_at": "2026-12-26T18:23:19Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A class mixes two clear solutions in a foam cup. The liquid warms, the display climbs, and everyone watches for the highest number. That number is written down as the temperature change. From it, the class calculates the heat released by the reaction. The procedure looks direct, almost beyond argument. Yet the instrument never touched the reaction itself. It touched only its own bulb, probe sheath, or sensing element. Heat had to cross from liquid into that hardware before any digit could move. During a slow change, the delay hardly matters. During a fast exothermic peak, the delay becomes part of the measurement. This article asks a precise question about that hidden interval. How much of a short temperature peak does a lagging thermometer fail to report? The problem is not calibration in the ordinary sense. A perfectly calibrated sensor can still underread a transient. Calibration compares readings at equilibrium, where liquid and sensor agree. A peak, by contrast, may vanish before equilibrium is reached. The gap between those situations is the subject of this audit. School calorimetry usually treats the maximum reading as the reaction temperature rise [1]. Textbooks present heat flow through q equals m c delta T, with delta T taken from the thermometer [1].\n\nThat formula is sound, but its input is only as honest as the instrument dynamics. Chemical education literature has long discussed sensor choice for calorimetry, including response time constants [2]. It has also examined how temperature rise should be calculated when heat losses bend the cooling curve [3]. Those two concerns are often taught separately. This article joins them, because lag and cooling compete during the same minute. While the sensor is still catching up, the liquid has already begun to cool. The displayed maximum is therefore neither the true peak nor a simple delayed copy. It is the meeting point of a rising instrument and a falling liquid. Understanding that meeting point changes how results should be reported. The declared scenario is deliberately plain. One hundred grams of aqueous solution starts at room temperature. Reaction heat drives the true liquid temperature upward at 0.20 kelvin per second. After sixty seconds, the true rise reaches twelve kelvin. Cooling then pulls the liquid back toward the room. The cooling follows an exponential curve with a 240 second time constant. No real class was measured for this scenario. It is a composite construction, declared openly, built to expose magnitudes. Its virtue is that every number can be checked by hand or by a short program.\n\nSeven thermometer speeds are compared inside the same liquid history. Their time constants span two seconds for a bare fast probe. They extend to ninety seconds for a sluggish, poorly immersed instrument. That range covers much of what school and undergraduate laboratories actually use. Glass thermometers, sheathed probes, and sensors resting against cup walls all sit inside it. The audit follows four quantities for each instrument. First, how far behind is the reading when the liquid peaks? Second, what maximum does the display eventually reach? Third, how late does that displayed maximum arrive? Fourth, how much enthalpy disappears when the displayed peak feeds the heat calculation? These questions matter beyond one classroom exercise. Neutralisation enthalpy, dissolution enthalpy, and reaction screening all lean on peak readings. A thirty percent temperature error becomes a thirty percent enthalpy error. Such an error dwarfs the rounding errors students are usually warned about. It also biases results in one direction only, always toward smaller magnitudes. Systematic bias is more dangerous than random scatter, because repetition cannot reveal it. Ten careful groups with the same slow probe will agree beautifully on the wrong value. Their agreement may even be mistaken for accuracy. The original contribution here is a compact lag budget for that bias.\n\nIt expresses underreading through the ratio of sensor speed to pulse duration. It also separates three remedies that are often confused. Faster sampling records the lagging curve more densely, but cannot recover the missing peak. Better immersion and stirring shrink the time constant itself. Mathematical correction can reconstruct the liquid curve, at the price of amplified noise. Each remedy attacks a different term in the ledger. Confusing them leads to expensive loggers paired with slow probes. The sections that follow build the argument in stages. Theoretical Background defines temperature, heat transfer, and first order response. Approach states the declared pulse, the sensor equation, and the error criteria. Development and Discussion reports the numerical audit and its practical consequences. The Conclusion restates the lag budget as a reporting rule. Throughout, the thermometer is treated neither as villain nor as oracle. It is a small thermal system obeying the same physics as the reaction vessel. Once that symmetry is accepted, the peak that arrived late stops looking like bad luck. It becomes a predictable, calculable, and largely preventable measurement error. A second classroom scene sharpens the stakes. Two groups run the same neutralisation on the same bench. One uses a thin probe held in the stirred centre of the liquid.\n\nThe other uses a glass thermometer resting against the cup wall. Their peak readings differ by more than a kelvin. Both groups followed the written procedure faithfully. Neither made an arithmetic mistake. The procedure simply never specified the instrument dynamics. Assessment then rewards one group for luck of hardware. Naming lag in the protocol is therefore also a fairness issue. It converts an invisible advantage into a controlled variable [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Temperature is an intensive property that settles through thermal equilibrium. Two bodies in contact exchange heat until their temperatures match. The kelvin is the SI unit, defined through the Boltzmann constant [4]. A thermometer exploits equilibrium by letting a measurable property change with its own temperature. Mercury expands, resistance shifts, or a junction voltage moves. In every case, the property belongs to the sensor, not to the liquid. The liquid temperature is inferred after heat has crossed the interface. Physical chemistry treats this inference through energy balance and heat capacity [5]. Heat capacity states how much energy raises a body by one kelvin. A sensor with larger heat capacity needs more energy to follow the liquid. A sensor with poorer thermal contact receives that energy more slowly. The ratio of those two facts sets the response speed. Heat transfer theory writes the exchange rate through a conductance term [6]. The product of heat transfer coefficient and contact area governs the flow. Stirring thins the stagnant boundary layer and raises that coefficient. Immersion depth increases the wetted area available for exchange. A sheath adds a conduction path and extra thermal mass. Each practical detail therefore enters one combined parameter. That parameter is the time constant, usually written as tau.\n\nFor a lumped sensor, tau equals heat capacity divided by thermal conductance. Its unit is seconds, which makes it easy to compare with a reaction pulse. Modern sensor handbooks describe this first order behaviour across many device families [7]. The governing equation is simple enough to state in words. The rate of change of sensor temperature equals the gap to the liquid, divided by tau. When the gap is large, the sensor moves quickly. As the gap closes, the movement slows exponentially. A sudden step in liquid temperature reveals the signature clearly. After one time constant, the sensor completes about 63.2 percent of the step. After two, it completes about 86.5 percent. After three, about 95.0 percent is complete. Five time constants bring it to roughly 99.3 percent. These fractions follow from the exponential function, not from convention [6][7]. They also expose a common misunderstanding about response time. A quoted ninety percent response time equals about 2.303 tau. Entering that figure as tau would make the sensor seem more than twice as slow. Conversely, a tau quoted from a plunge test assumes a particular medium. The same probe responds faster in stirred water than in still air. Response specifications are therefore conditional statements, not permanent labels [7].\n\nCalorimetry adds a second dynamic system, the vessel and its contents. Reaction heat raises the liquid while losses drain energy to the surroundings. The observed curve rises, bends, peaks, and decays. Extrapolation methods try to correct the cooling portion of that curve [3]. They typically project the cooling line back toward the mixing moment. Such corrections assume the thermometer faithfully tracked the liquid throughout. Thermal lag breaks that assumption at exactly the most important point. Near the peak, the liquid changes direction while the sensor still rises. The displayed maximum occurs when the two temperatures cross. Before the crossing, the sensor is colder than the liquid. After it, the sensor is warmer than the cooling liquid. The crossing value must lie below the true peak whenever lag is present. This geometric fact needs no simulation to establish. Simulation only sizes the shortfall for particular speeds and pulses. Ramp behaviour gives a second useful intuition. If liquid temperature rises at a steady rate, the sensor settles into a fixed deficit. That deficit equals the ramp rate multiplied by tau. At 0.20 kelvin per second, a fifteen second sensor trails by three kelvin. A sixty second sensor would trail by twelve kelvin on an endless ramp.\n\nReal pulses end before that extreme develops, but the direction is clear. The deficit at the liquid peak is not, however, the final underreading. Cooling grants the sensor extra time to climb while the liquid descends. Their crossing recovers part of the deficit. How much recovery occurs depends on the cooling time constant. Slow cooling is forgiving, because the liquid stays hot while the sensor catches up. Fast cooling is ruthless, because the peak evaporates before the instrument arrives. Insulated cups therefore hide lag errors better than open beakers. This interaction explains why identical probes can perform differently across protocols. Enthalpy calculations inherit whatever peak survives this race. The heat absorbed by the solution equals mass times specific heat times temperature rise [1][5]. Specific heat of dilute aqueous solution is close to that of water. Using 4.18 joules per gram per kelvin is standard in school work [1]. Any fractional error in delta T passes unchanged into q. Dividing by moles of reactant then carries the same fraction into molar enthalpy. No later arithmetic can dilute a biased peak. Measurement science distinguishes this bias from random uncertainty [8]. Random errors scatter repeated readings around a mean. Dynamic lag shifts every reading in the same direction during heating.\n\nThe Guide to the Expression of Uncertainty in Measurement treats such effects as corrections with their own uncertainty [8]. Ignoring a known correction is not conservatism. It is an unreported assumption that the correction equals zero. Temperature metrology at national laboratories guards against analogous mistakes [9]. Realising the International Temperature Scale demands equilibrium, immersion control, and stability checks [9]. A classroom peak measurement enjoys none of those protections. It must therefore budget dynamics explicitly, or accept a hidden bias. Experimental methods texts make the same point for transient measurements generally [10]. The instrument, the medium, and the sampling system form one measurement chain. The slowest link sets the fidelity of the whole record. A data logger sampling every millisecond cannot outrun a sixty second probe. It merely documents the lag with exquisite resolution. Recognising the chain reframes purchasing and protocol decisions. Money spent on sampling speed yields little without sensor speed. Attention spent on stirring and immersion often yields more. The theory thus predicts three testable patterns. Underreading should grow with tau, but less than proportionally at large tau. Displayed peaks should arrive later as tau increases. Enthalpy error should mirror temperature error in percentage terms. The audit now tests those patterns on the declared pulse.\n\nTwo time constants in series complicate the picture further. A sheath may warm quickly while the sensing element inside warms slowly. The combined response then shows a fast shoulder and a slow tail. Fitting one exponential to such a curve underestimates the tail. The tail matters most near the peak, where the liquid reverses direction. Lumped modelling remains useful as a first budget, not as a guarantee [7][10]. Its role is to flag when dynamics deserve measurement. A tau below a tenth of the pulse duration rarely dominates. A tau near half the pulse duration almost always does. Between those poles, the audit tables give the expected scale. Dimensionless thinking of this kind travels well across protocols [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared scenario audit, not a laboratory experiment. Its purpose is to size an error mechanism under transparent assumptions. Every input is stated before any result appears. The liquid mass is one hundred grams of aqueous solution. Its specific heat capacity is 4.18 joules per gram per kelvin [1]. The true temperature rise begins at zero kelvin above the room. It climbs linearly at 0.20 kelvin per second for sixty seconds. The true peak is therefore twelve kelvin at the sixty second mark. Afterward, the liquid cools exponentially toward room temperature. The cooling time constant is 240 seconds, typical of a modestly insulated cup. This pulse shape is a simplification, and the simplification is declared. Real reactions curve during the rise as reactants deplete. Real cooling blends conduction, convection, evaporation, and radiation. The linear ramp and single exponential keep the arithmetic auditable. They also isolate lag from chemical kinetics, which is the point of the exercise. Seven sensor time constants are examined in parallel. The values are 2, 5, 10, 15, 30, 60, and 90 seconds. Each sensor obeys the first order equation from Theoretical Background [6][7]. Its temperature starts equal to the liquid temperature. At each instant, it moves toward the liquid temperature at a rate set by tau.\n\nThe equation was integrated numerically with a hundredth second step. That step is far smaller than the fastest time constant. Numerical error is therefore negligible beside the kelvin scale effects reported. Four outputs were recorded for every sensor. The first is the indicated rise at the moment of the true peak. The second is the maximum indicated rise over the whole record. The third is the time at which that maximum occurs. The fourth is the enthalpy shortfall implied by the displayed peak. Heat was calculated as mass times specific heat times temperature rise [5]. The true heat is 5.02 kilojoules for the twelve kelvin pulse. Each displayed peak yields its own smaller heat figure. The difference is reported in kilojoules and as a percentage. Percentage error matters because it transfers directly to molar enthalpy. Several criteria guided the interpretation of results. An underreading below two percent was treated as negligible for school calorimetry. Between two and ten percent, it rivals other common error sources. Above ten percent, it dominates the error budget and demands correction. These thresholds are judgement criteria, stated openly rather than hidden. They reflect typical student precision in reading scales and volumes. A one percent volume error cannot excuse a thirty percent peak error.\n\nThe audit also examined three candidate remedies. Faster sampling was assessed by asking what information the sensor curve contains. Improved thermal contact was assessed through the tau equation [6]. Mathematical deconvolution was assessed through its noise amplification. Deconvolution reconstructs liquid temperature from the sensor reading plus tau times its derivative. That identity follows directly from rearranging the first order equation [7]. Its weakness is that differentiation magnifies measurement noise. A noise scenario was therefore calculated with 0.05 kelvin reading noise. One second sampling intervals were assumed for the derivative estimate. The resulting reconstruction noise grows in proportion to tau. Selection of sources followed a simple protocol. Textbook sources supplied calorimetry and heat transfer foundations [1][5][6]. Sensor and metrology sources supplied response and uncertainty framing [7][8][9]. Chemical education sources supplied classroom context and cooling corrections [2][3]. Each reference is cited where its claim is used. No unpublished data, interviews, or human participants were involved. Limitations were recorded alongside the design, not after it. The lumped sensor model ignores internal temperature gradients in glass and sheath. Real probes may show two time constants, one fast and one slow. The liquid is assumed perfectly mixed, so one true temperature exists. Poor stirring would add spatial variation on top of temporal lag.\n\nThe pulse is symmetric in neither rise nor fall, by design. Different pulse widths would change the percentages, though not the mechanism. A slower reaction would forgive a slow sensor. A faster reaction would punish even a moderate one. The governing ratio is pulse duration divided by tau. Readers can therefore rescale the conclusions to their own protocols. What the method cannot do is certify any particular commercial probe. Tau must be measured in the actual medium, depth, and stirring regime. A plunge test between two stirred baths provides that measurement [7][10]. Plotting the logarithm of the remaining gap against time yields tau from the slope. That procedure is recommended in the discussion, but was not performed here. The audit is thus an analysis of consequences, given tau. It deliberately avoids inventing a brand, a class, or a dataset. Declared scenarios earn their keep by making assumptions inspectable. Anyone disputing a number can change one input and rerun the ledger. That reproducibility is the methodological contribution of this section. Sensitivity checks varied one assumption at a time. Halving the cooling time constant deepened every underreading. Doubling it softened the shortfall without changing the ordering of sensors. Halving the ramp rate, with the same twelve kelvin peak, also softened errors.\n\nThat variant stretches the pulse to 120 seconds. The ratio of pulse duration to tau predicts the improvement. These checks were used qualitatively, to test robustness of the mechanism. Headline numbers remain tied to the single declared pulse. Mixing scenarios in one table would blur the audit trail. Reproducibility favours one clear ledger over many partial ones [8]. One further check guarded against arithmetic slips. The ramp deficit formula was compared with simulated deficits at sixty seconds. Agreement within a few hundredths of a kelvin confirmed the integration. The step response fractions were likewise checked against exponential values. Heat figures were recomputed independently from displayed peaks. Peak times were inspected for monotonic growth with tau. Any nonmonotonic result would have signalled a coding error. None appeared, which supports the internal consistency of the ledger. Consistency does not prove the declared pulse matches a given classroom. It proves the consequences follow correctly from the stated assumptions. That distinction is exactly what a scenario audit can honestly claim."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results confirm the predicted race between chemistry and instrumentation. At the true peak, sixty seconds after mixing, every sensor trails the liquid. The two second probe indicates 11.60 kelvin, only 0.40 kelvin behind. The five second probe indicates 11.00 kelvin, a full kelvin behind. The fifteen second probe indicates 9.05 kelvin at that moment. Its deficit is 2.95 kelvin, close to the ramp prediction of three kelvin. The thirty second probe indicates only 6.81 kelvin. The sixty second probe indicates 4.41 kelvin, barely a third of the rise. The ninety second probe indicates 3.24 kelvin when the liquid peaks. These deficits describe the worst instant, not the final reported peak. Cooling then lets each sensor keep climbing toward the descending liquid. Their crossing produces the displayed maximum that a student would record. The two second sensor peaks at 11.84 kelvin after 63 seconds. Its underreading is 0.16 kelvin, or 1.3 percent of the true rise. The five second sensor peaks at 11.60 kelvin after 68 seconds. It misses 0.40 kelvin, about 3.3 percent. The ten second sensor peaks at 11.21 kelvin after 76 seconds. It misses 0.79 kelvin, about 6.6 percent. The fifteen second sensor peaks at 10.83 kelvin after 85 seconds.\n\nIt misses 1.17 kelvin, about 9.8 percent. The thirty second sensor peaks at 9.84 kelvin after 108 seconds. It misses 2.16 kelvin, a full eighteen percent. The sixty second sensor peaks at 8.42 kelvin after 145 seconds. It misses 3.58 kelvin, almost thirty percent. The ninety second sensor peaks at 7.44 kelvin after 175 seconds. It misses 4.56 kelvin, about thirty eight percent. Two patterns deserve emphasis. First, the displayed peak always arrives late, and later for slower sensors. A student waiting for the maximum may believe the reaction is still heating. In truth, the liquid peaked long before and is already cooling. Second, underreading grows with tau but bends toward a ceiling. Doubling tau from thirty to sixty seconds does not double the error. The crossing geometry grants slower sensors more recovery time during cooling. That mercy is partial, and it should not breed complacency. Even the recovered peak remains far below the true value. Enthalpy figures translate the temperature shortfall into chemical error. The true heat absorbed by the solution is 5.02 kilojoules. The five second sensor implies 4.85 kilojoules, losing 0.17 kilojoules. The fifteen second sensor implies 4.53 kilojoules, losing 0.49 kilojoules. The thirty second sensor implies 4.12 kilojoules, losing 0.90 kilojoules.\n\nThe sixty second sensor implies 3.52 kilojoules, losing 1.50 kilojoules. The ninety second sensor implies 3.11 kilojoules, losing 1.90 kilojoules. If the reaction involved 0.10 moles of limiting reactant, the distortion sharpens. True molar enthalpy magnitude would be about 50.2 kilojoules per mole. The sixty second sensor would report about 35.2 kilojoules per mole. A class comparing against a data book value would hunt for other explanations. Heat loss to the cup would be blamed first. Incomplete reaction might be blamed second. The thermometer, sitting innocently in the liquid, would rarely be suspected. Yet in this ledger it accounts for the entire discrepancy. Cooling corrections cannot rescue the result on their own. Extrapolating the cooling curve backward assumes faithful tracking [3]. With a lagging sensor, the recorded cooling curve is itself distorted. Early cooling points sit above the true liquid temperature. The sensor remains warmer than the liquid while shedding its stored heat. A straight line fitted there extrapolates to a biased intercept. Correction methods must therefore handle lag and loss together. Treating either one alone leaves a residue of the other. This coupling is the analytical heart of the audit. It also explains why some protocols appear to work despite slow probes.\n\nStrong insulation slows cooling and grants recovery time. A slow reaction stretches the ramp and shrinks the ramp deficit. Generous liquid volume relative to sensor mass reduces disturbance. Each fortunate condition masks the mechanism without removing it. Change the protocol, and the hidden bias returns. Robust method design should not depend on fortunate masking. The tau equation points to the cheapest genuine remedy. Tau equals sensor heat capacity divided by thermal conductance [6]. Conductance rises with wetted area and heat transfer coefficient. Deeper immersion increases area at zero cost. Stirring raises the coefficient by thinning the boundary layer. Removing an unnecessary sheath cuts both mass and conduction path. Suppose a probe has heat capacity 2.5 joules per kelvin. Conductance of 0.50 watts per kelvin gives tau of five seconds. Conductance of 0.17 watts per kelvin gives about fifteen seconds. Conductance of 0.083 watts per kelvin gives about thirty seconds. Conductance of 0.042 watts per kelvin gives about sixty seconds. Those conductances differ by factors that stirring and depth can plausibly span. A probe resting in a stagnant corner is a different instrument from the same probe stirred. Datasheet tau values, measured in flowing liquid, flatter classroom reality [7]. The plunge test in the actual cup is therefore the honest calibration.\n\nIt takes minutes, needs two baths, and settles arguments with evidence [10]. Sampling rate, by contrast, is the most oversold remedy. A logger recording every second captures the lagging curve faithfully. Recording every millisecond captures the same curve with more points. The true peak never appears in either record. Information destroyed by thermal filtering cannot be recovered by denser sampling. Sampling still matters for a different reason. Sparse manual readings can miss even the displayed maximum. Reading every thirty seconds risks stepping over the crossing point. Near the displayed peak, however, the curve is comparatively flat. Missing it by fifteen seconds costs far less than the lag itself. The hierarchy is clear: sensor speed first, sampling second. Deconvolution offers a mathematical remedy with a sharp price. Liquid temperature equals sensor temperature plus tau times its rate of change. With exact tau and smooth data, reconstruction is nearly perfect. Real data carry noise, and differentiation amplifies that noise. Assume reading noise of 0.05 kelvin and one second sampling. The derivative noise is about 0.071 kelvin per second. Multiplying by tau gives reconstruction noise of 0.35 kelvin at five seconds. At fifteen seconds it reaches about 1.06 kelvin. At thirty seconds it reaches about 2.12 kelvin.\n\nAt sixty seconds it reaches about 4.24 kelvin, swamping the signal. Smoothing the derivative tames noise but reintroduces lag. The trade off is fundamental, not a software defect. Deconvolution suits fast sensors with modest correction, not slow sensors with heroic correction. It also demands an accurate tau in the actual medium. An error in tau becomes an error in every reconstructed point. Uncertainty guidance would require propagating that tau uncertainty as well [8]. For school purposes, prevention beats reconstruction decisively. Reporting practice should change even when equipment cannot. A result should state the sensor type, immersion, and stirring regime. It should state whether tau was measured, assumed, or ignored. It should report the time of the displayed peak, not only its value. A late peak is diagnostic evidence of lag. Comparing peak times across groups can reveal instrument differences. Groups with later peaks probably underread more, even if values look similar. That single extra column in a lab notebook carries real information. Teachers can also design the pulse to forgive the instrument. Slower addition of reactant stretches the heating ramp. Better insulation slows the cooling limb. Larger solution mass reduces the fractional disturbance by the probe. Each choice shrinks underreading without new purchases.\n\nThe trade off is a smaller, slower signal that demands reading precision. Optimising that balance is genuine experimental design, not ritual. National metrology practice reinforces the same lesson at higher stakes [9]. Equilibrium, immersion, and stability are checked because dynamics corrupt readings. Classroom chemistry need not mimic a national laboratory. It should, however, borrow the habit of asking what the instrument actually measured. The answer is always the sensor temperature, inferred under assumptions. Naming those assumptions converts a mysterious shortfall into a budgeted error. Budgeted errors can be reduced, corrected, or honestly reported. Unbudgeted errors merely accumulate in silence. The evidence here shows lag belongs in every exothermic peak budget. For fast probes it is a footnote. For slow probes it is the headline. A worked comparison shows how the budget guides equipment choices. Suppose a department can afford either faster loggers or thinner probes. The loggers would sample a sixty second sensor every millisecond. Its displayed peak would remain 8.42 kelvin, documented beautifully. Thinner probes cutting tau to ten seconds would display 11.21 kelvin. The enthalpy error would fall from 29.8 percent to 6.6 percent. No software setting on the logger achieves that gain. Procurement guided by the lag budget buys physics before electronics.\n\nThe same logic applies to free improvements in technique. Stirring during the peak minute costs nothing but attention. Holding the probe in the liquid centre costs nothing either. Waiting for a stable baseline before mixing prevents an initial offset. Recording peak time costs one extra column. Together, these habits can move a class from the bottom rows of the table upward. They also teach a transferable lesson about measurement chains [10]. Every instrument filters the world through its own dynamics. Chemistry students who grasp that lesson read all future data more critically. The peak that arrived late becomes a permanent caution against naive maxima."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how thermometer thermal lag distorts an exothermic peak. The declared pulse rose twelve kelvin in sixty seconds, then cooled exponentially. First order sensor models with time constants from two to ninety seconds traced the underreading. Results show a fifteen second thermometer reporting 10.83 kelvin, twenty five seconds late. A sixty second thermometer reported only 8.42 kelvin, missing almost thirty percent. Enthalpy error mirrored temperature error, reaching 1.50 kilojoules in that case. The displayed maximum is a crossing between a climbing sensor and a cooling liquid. It is therefore always late and always low when lag matters. Faster sampling cannot recover a peak the sensor never registered. Stirring, immersion, and thinner sheaths attack the time constant itself. Deconvolution can reconstruct the liquid curve, but noise grows with tau. Cooling corrections alone cannot fix a curve distorted by lag. The conclusion is a reporting rule for exothermic measurements. State the sensor, its immersion, the stirring, and the peak time. Measure tau by a plunge test in the actual vessel when accuracy matters. Treat any unbudgeted lag as a systematic bias, not as bad luck. A thermometer is a small thermal system, not a window into the liquid.\n\nRespecting its dynamics turns the late peak from mystery into measurement. Three practical rules summarise the audit for laboratory use. First, compare tau with pulse duration before trusting any maximum. A sensor slower than a tenth of the pulse deserves scrutiny. Second, measure tau where the measurement happens, in the actual vessel. Plunge tests in stirred baths reveal the installed response [7][10]. Third, report peak time alongside peak value in every record. A late maximum warns readers that underreading may be present. These rules cost little and protect the enthalpy calculation. They also align school practice with metrology principles [8][9]. Uncertainty budgets should include dynamic effects beside calibration and reading errors. Ignoring lag silently assumes the sensor is infinitely fast. That assumption failed by up to thirty eight percent in this audit. Even a moderate fifteen second probe lost nearly a tenth of the peak. Such losses exceed many errors that protocols already police. The remedy begins with admitting the thermometer has its own temperature history. Once admitted, the history can be shortened, measured, or corrected. Exothermic peaks will still arrive and depart quickly. Instruments prepared for that race will report them honestly. Students will then argue about chemistry, not about phantom heat losses.\n\nThat is the proper destination of a calorimetry lesson. The framework also scales beyond the foam cup. Industrial reactors, battery cells, and curing resins all produce thermal pulses. Their sensors sit in wells, pockets, and housings that add lag. Safety decisions based on displayed maxima inherit the same bias. A reactor that appears to peak at a safe value may have peaked higher. Lag budgeting is therefore not only a teaching refinement. It is a habit of quantitative honesty wherever temperature triggers action. The numbers will differ, but the crossing geometry will not. Chemistry sets the pulse, instrumentation filters it, and reporting must separate the two. That separation is the contribution this audit leaves behind."
+    }
+  ],
+  "equations": [
+    "Sensor response: dTs/dt = (Tl - Ts) / tau",
+    "Time constant: tau = C_sensor / (h x A)",
+    "Step response fraction: 1 - exp(-t/tau); at t = tau, 0.632",
+    "Ninety percent response time: t90 = 2.303 x tau",
+    "Ramp deficit: delta_T_lag = ramp_rate x tau = 0.20 K/s x tau",
+    "Declared pulse peak: 0.20 K/s x 60 s = 12.0 K",
+    "True heat: q = 100 g x 4.18 J/(g K) x 12.0 K = 5.02 kJ",
+    "Heat at 60 s sensor peak: 100 x 4.18 x 8.42 = 3.52 kJ",
+    "Enthalpy shortfall at tau 60 s: 5.02 - 3.52 = 1.50 kJ (29.8 percent)",
+    "Deconvolution: Tl_estimate = Ts + tau x dTs/dt",
+    "Reconstruction noise: sigma_T = tau x sqrt(2) x 0.05 K / 1 s",
+    "Conductance example: tau = 2.5 J/K / 0.042 W/K = 60 s"
+  ],
+  "tables": [
+    {
+      "caption": "Declared exothermic pulse and audit inputs.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value",
+          "Role in audit"
+        ],
+        [
+          "Solution mass",
+          "100 g",
+          "Heat calculation"
+        ],
+        [
+          "Specific heat capacity",
+          "4.18 J/(g K)",
+          "Heat calculation"
+        ],
+        [
+          "True heating ramp",
+          "0.20 K/s for 60 s",
+          "Twelve kelvin true peak"
+        ],
+        [
+          "Cooling time constant",
+          "240 s",
+          "Recovery during cooling"
+        ],
+        [
+          "Sensor time constants",
+          "2 to 90 s",
+          "Lag comparison"
+        ]
+      ],
+      "source": "Declared composite scenario stated in this article; calorimetry basis from cited sources [1][5]."
+    },
+    {
+      "caption": "Indicated peak, delay and underreading by sensor time constant.",
+      "rows": [
+        [
+          "Tau (s)",
+          "Reading at true peak (K)",
+          "Displayed peak (K)",
+          "Peak time (s)",
+          "Underreading"
+        ],
+        [
+          "2",
+          "11.60",
+          "11.84",
+          "63",
+          "0.16 K (1.3 percent)"
+        ],
+        [
+          "5",
+          "11.00",
+          "11.60",
+          "68",
+          "0.40 K (3.3 percent)"
+        ],
+        [
+          "15",
+          "9.05",
+          "10.83",
+          "85",
+          "1.17 K (9.8 percent)"
+        ],
+        [
+          "30",
+          "6.81",
+          "9.84",
+          "108",
+          "2.16 K (18.0 percent)"
+        ],
+        [
+          "60",
+          "4.41",
+          "8.42",
+          "145",
+          "3.58 K (29.8 percent)"
+        ],
+        [
+          "90",
+          "3.24",
+          "7.44",
+          "175",
+          "4.56 K (38.0 percent)"
+        ]
+      ],
+      "source": "Calculated in this article from the first order model in cited sources [6][7]."
+    },
+    {
+      "caption": "Heat implied by the displayed peak for one hundred grams of solution.",
+      "rows": [
+        [
+          "Tau (s)",
+          "Displayed peak (K)",
+          "Implied heat (kJ)",
+          "Heat lost (kJ)"
+        ],
+        [
+          "True liquid",
+          "12.00",
+          "5.02",
+          "0"
+        ],
+        [
+          "5",
+          "11.60",
+          "4.85",
+          "0.17"
+        ],
+        [
+          "15",
+          "10.83",
+          "4.53",
+          "0.49"
+        ],
+        [
+          "30",
+          "9.84",
+          "4.12",
+          "0.90"
+        ],
+        [
+          "60",
+          "8.42",
+          "3.52",
+          "1.50"
+        ],
+        [
+          "90",
+          "7.44",
+          "3.11",
+          "1.90"
+        ]
+      ],
+      "source": "Calculated in this article using q equals m c delta T from cited sources [1][5]."
+    },
+    {
+      "caption": "Remedies compared by the term of the lag budget they attack.",
+      "rows": [
+        [
+          "Remedy",
+          "Attacks",
+          "Limit"
+        ],
+        [
+          "Stirring and immersion",
+          "Time constant tau",
+          "Needs plunge test in actual vessel"
+        ],
+        [
+          "Faster sampling",
+          "Record density",
+          "Cannot recover unregistered peak"
+        ],
+        [
+          "Deconvolution",
+          "Curve reconstruction",
+          "Noise grows in proportion to tau"
+        ],
+        [
+          "Slower reaction pulse",
+          "Ramp rate",
+          "Smaller signal, longer run"
+        ]
+      ],
+      "source": "Synthesis in this article from cited sources [6][7][8]."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Flowers, P. et al.",
+      "database": "openstax",
+      "source": "OpenStax Chemistry 2e",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "year": 2019
+    },
+    {
+      "authors": "Muyskens, M.",
+      "database": "acs publications",
+      "source": "Journal of Chemical Education",
+      "source_site": "https://pubs.acs.org/",
+      "title": "An Integrated-Circuit Temperature Sensor for Calorimetry and Differential Temperature Measurement",
+      "url": "https://pubs.acs.org/doi/10.1021/ed074p850",
+      "doi": "10.1021/ed074p850",
+      "year": 1997
+    },
+    {
+      "authors": "Canagaratna, S. G.; Witt, J.",
+      "database": "acs publications",
+      "source": "Journal of Chemical Education",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Calculation of Temperature Rise in Calorimetry",
+      "url": "https://pubs.acs.org/jceda8/article-abstract/65/2/126/52833/Calculation-of-temperature-rise-in-calorimetry?redirectedFrom=fulltext",
+      "year": 1988
+    },
+    {
+      "authors": "Bureau International des Poids et Mesures",
+      "database": "bipm",
+      "source": "The International System of Units (SI Brochure)",
+      "source_site": "https://www.bipm.org/",
+      "title": "The International System of Units (SI)",
+      "url": "https://www.bipm.org/en/publications/si-brochure",
+      "year": 2019
+    },
+    {
+      "authors": "Atkins, P. W.; de Paula, J.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Physical Chemistry",
+      "url": "https://global.oup.com/academic/product/physical-chemistry-9780198847816",
+      "year": 2018
+    },
+    {
+      "authors": "Incropera, F. P. et al.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Fundamentals of Heat and Mass Transfer",
+      "url": "https://www.wiley.com/en-us/Fundamentals+of+Heat+and+Mass+Transfer%2C+6th+Edition-p-9780471457282",
+      "year": 2007
+    },
+    {
+      "authors": "Fraden, J.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Handbook of Modern Sensors",
+      "url": "https://link.springer.com/book/10.1007/978-3-319-19303-8",
+      "year": 2016
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "bipm",
+      "source": "JCGM 100:2008",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of Measurement Data: Guide to the Expression of Uncertainty in Measurement",
+      "url": "https://www.bipm.org/en/committees/jc/jcgm/publications",
+      "year": 2008
+    },
+    {
+      "authors": "Mangum, B. W.; Furukawa, G. T.",
+      "database": "nist",
+      "source": "NIST Technical Note 1265",
+      "source_site": "https://www.nist.gov/",
+      "title": "Guidelines for Realizing the International Temperature Scale of 1990 (ITS-90)",
+      "url": "https://www.nist.gov/publications/guidelines-realizing-international-temperature-scale-1990-its-90",
+      "year": 1990
+    },
+    {
+      "authors": "Holman, J. P.",
+      "database": "mcgraw hill",
+      "source": "McGraw-Hill Education",
+      "source_site": "https://www.mheducation.com/",
+      "title": "Experimental Methods for Engineers",
+      "url": "https://www.mheducation.com/highered/product/experimental-methods-engineers-holman/M9780073529301.html",
+      "year": 2012
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the reaction pulse, cup and thermometer scenarios are invented composite constructions declared as such in the text, and no laboratory experiment was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
