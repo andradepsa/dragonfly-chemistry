@@ -1,38 +1,80 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "interfacial-nylon-6-6-polymerisation-at-the-boundary-of-immiscible-solutions.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon' title 'Interfacial polymerisation of hexamethylenediamine with adipoyl chloride toward nylon' (title word overlap 43%/27%, must be under 40%; shared words: ['interfacial', 'nylon', 'polymerisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "alpha-tocopherol-protecting-seed-oils-from-rancid-flavours-during-warm-storage",
+      "title": "Alpha tocopherol protecting seed oils from rancid flavours during warm storage",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:52:00Z",
+      "published_long": "26 December 2026, 15:52 UTC (GMT)",
+      "abstract": "Alpha tocopherol protecting seed oils from rancid flavours during warm storage links a single phenolic molecule to the keeping quality of bottled oils. The objective of this review is to explain how tocopherol interrupts radical chains, why protection depends on dose and oil composition, and when the same molecule stops helping. The method compares kinetic studies, storage trials, frying reports and analytical measures of oxidation through declared coding categories. The result is a causal account in which a chromanol head donates hydrogen to peroxyl radicals while a phytyl tail anchors the molecule in lipid phases. Evidence also shows that heat, light, metals, oxygen headspace and prior hydroperoxides shorten the induction period despite adequate tocopherol. The conclusion is that freshness is protected by a system of dose, packaging, temperature control and low initial oxidation rather than by antioxidant addition alone. This contribution gives producers and households a chemical vocabulary for judging rancid flavours before they dominate a bottle.",
+      "keywords": [
+        "alpha tocopherol",
+        "seed oils",
+        "lipid oxidation",
+        "rancidity",
+        "peroxyl radicals",
+        "shelf life"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: interfacial-nylon-6-6-polymerisation-at-the-boundary-of-immiscible-solutions | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'interfacial-polymerisation-of-hexamethylenediamine-with-adipoyl-chloride-toward-nylon' title 'Interfacial polymerisation of hexamethylenediamine with adipoyl chloride toward nylon' (title word overlap 43%/27%, must be under 40%; shared words: ['interfacial', 'nylon', 'polymerisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "HdoBT3GGvNdj"
     },
     {
-      "file": "pentaamminechlorocobalt-iii-chloride-formation-by-peroxide-oxidation-of-cobalt-ii.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "asbestos-roof-sheet-wet-versus-dry-break-area-fibre-claim-audit-chemistry",
+      "title": "Wet Is Not Safe and Broken Is Not a Dose: Auditing Asbestos Roof Sheet Break Area and Fibre Claims",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:00:00Z",
+      "published_long": "26 December 2026, 16:00 UTC (GMT)",
+      "abstract": "An old asbestos roof sheet invites two opposite and equally careless claims. One claim says that wetting makes removal safe. The other says that any break proves a dangerous dose. The objective of this article is to audit both claims through break area, fibre release and control logic. The method uses an invented roof of ten cement sheets, declared dimensions, three asbestos fractions and three disturbance states. Intact lifting, wet handling and dry breaking are compared without pretending that airborne fibres were measured. Results show that the sheet inventory is large even when the disturbed area is small. A single sheet in the central case contains about 1.9 kilograms of asbestos. Yet inventory alone cannot give an airborne concentration or a personal dose. Wetting can suppress dust release, but it cannot repair dry cutting, dropping or sweeping. The conclusion is that break area is a warning signal, not a dose meter. Chemistry supports stopping dry disturbance, keeping material intact and wet, and using competent removal and disposal. This original audit separates what can be calculated from what must be measured or professionally controlled.",
+      "keywords": [
+        "asbestos cement",
+        "roof sheet",
+        "fibre release",
+        "wet methods",
+        "break area",
+        "exposure audit"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pentaamminechlorocobalt-iii-chloride-formation-by-peroxide-oxidation-of-cobalt-ii | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "V8RZ6Be46GTJ"
     },
     {
-      "file": "strawberry-dna-precipitation-by-detergent-lysis-salt-shielding-and-cold-ethanol.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "xanthan-gum-keeping-salad-dressing-thick-at-rest-yet-pouring-thin-under-shear",
+      "title": "Xanthan gum keeping salad dressing thick at rest yet pouring thin under shear",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:53:00Z",
+      "published_long": "26 December 2026, 15:53 UTC (GMT)",
+      "abstract": "Xanthan gum keeping salad dressing thick at rest yet pouring thin under shear explains a texture that seems contradictory in the bottle. The objective of this review is to connect xanthan molecular structure with weak gel behaviour, rapid viscosity recovery and emulsion stabilisation in dressings. The method compares fermentation, structural, rheological and food application studies through declared coding categories. The result is a causal account in which stiff ordered chains entangle and associate at rest, align under pouring shear, and rebuild structure when flow stops. Evidence also shows that salt, acid, temperature, hydration practice and competing hydrocolloids modify performance at very low use levels. The conclusion is that xanthan succeeds because its viscosity depends on deformation history and rate, not because it simply makes liquids uniformly thick. Evidence from bottle, rheometer and salad bowl converges on that rate dependent mechanism. This contribution gives formulators and cooks a chemical vocabulary for cling, pourability and separation in dressings.",
+      "keywords": [
+        "xanthan gum",
+        "shear thinning",
+        "salad dressing",
+        "polysaccharide",
+        "viscosity",
+        "emulsion stability"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: strawberry-dna-precipitation-by-detergent-lysis-salt-shielding-and-cold-ethanol | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "ctNS60J0emsy"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 147963,
+  "batch_inbox_bytes": 130815,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-HdoBT3GGvNdj",
+    "Dragonfly-V8RZ6Be46GTJ",
+    "Dragonfly-ctNS60J0emsy"
+  ]
 }
