@@ -1,46 +1,52 @@
 {
   "approved": [
     {
-      "slug": "saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny",
-      "title": "Saccharin sweetening drinks without calories through decades of safety scrutiny",
+      "slug": "coumarin-in-cassia-cinnamon-and-tonka-beans-balancing-flavour-against-liver-toxicity",
+      "title": "Coumarin in cassia cinnamon and tonka beans balancing flavour against liver toxicity",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:12:00Z",
-      "published_long": "26 December 2026, 16:12 UTC (GMT)",
-      "abstract": "Saccharin sweetening drinks without calories through decades of safety scrutiny follows the oldest artificial sweetener from accidental discovery to modern microbiome trials. The objective of this review is to explain how saccharin structure, sweetness potency, excretion and taste receptor activity relate to the bladder tumour findings in rats, regulatory limits and newer metabolic questions. The method compares toxicology, epidemiology, clinical trial and gut microbiota sources through declared coding categories for dose, species, endpoint and evidence level. The result is a layered account in which high-dose rat bladder effects are mechanistically specific, human cancer evidence is reassuring, and glucose or weight effects remain contested and probably small. The conclusion is that saccharin within acceptable daily intake remains a defensible sugar substitute, while claims of metabolic benefit or harm both need stronger human evidence. Title terms saccharin, sweetening, drinks, without calories, decades, safety and scrutiny define the scope, from rat feeding studies and warning labels to randomised human trials of glucose, weight and gut microbiota outcomes.",
+      "published_at": "2026-12-26T16:13:00Z",
+      "published_long": "26 December 2026, 16:13 UTC (GMT)",
+      "abstract": "Coumarin in cassia cinnamon and tonka beans balancing flavour against liver toxicity examines a fragrant natural compound whose dose separates seasoning from supplement risk. The objective of this review is to explain how coumarin occurrence in cinnamon species and tonka beans, human metabolism through 7-hydroxylation, and species differences in detoxification produce a tolerable daily intake. The method compares analytical, toxicological, regulatory and clinical sources through declared coding categories for source plant, dose, species and endpoint. The result is that culinary cinnamon exposure usually stays near or below the tolerable intake of 0.1 milligrams per kilogram per day, while cassia supplements, heavy seasonal consumption and sensitive individuals can exceed it. The conclusion is that species labelling, measured coumarin content and supplement restraint protect flavour enjoyment without denying liver risk. Title terms coumarin, cassia cinnamon, tonka beans, balancing, flavour, liver and toxicity define the scope, from bark analysis and urinary metabolites to seasonal foods, supplement capsules and European food limits for cinnamon products.",
       "keywords": [
-        "saccharin",
-        "low calorie sweetener",
-        "bladder tumours",
-        "acceptable daily intake",
-        "gut microbiota",
-        "sweet taste receptors"
+        "coumarin",
+        "cassia cinnamon",
+        "tonka beans",
+        "liver toxicity",
+        "tolerable daily intake",
+        "flavour regulation"
       ],
-      "code": "EtcYyqYLxnEa"
+      "code": "t4cGxvxLoTS6"
     }
   ],
   "rejected": [
     {
-      "file": "hydrolysis-blood-plasma-modelling-assumptions.json",
+      "file": "methylenetriphenylphosphorane-converting-cyclohexanone-into-methylenecyclohexane-through-oxaphosphet.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'molecular-diffusion-paper-pulp-liquor-modelling-assumptions' title 'Molecular diffusion in paper pulp liquor: modelling assumptions' (title word overlap 40%/20%, must be under 40%; shared words: ['assumptions', 'modelling']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'electrolyte-conductivity-blood-plasma-temporal-variability' title 'Electrolyte conductivity in blood plasma: temporal variability' (title word overlap 40%/22%, must be under 40%; shared words: ['blood', 'plasma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hydrolysis-blood-plasma-modelling-assumptions | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'molecular-diffusion-paper-pulp-liquor-modelling-assumptions' title 'Molecular diffusion in paper pulp liquor: modelling assumptions' (title word overlap 40%/20%, must be under 40%; shared words: ['assumptions', 'modelling']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'electrolyte-conductivity-blood-plasma-temporal-variability' title 'Electrolyte conductivity in blood plasma: temporal variability' (title word overlap 40%/22%, must be under 40%; shared words: ['blood', 'plasma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: methylenetriphenylphosphorane-converting-cyclohexanone-into-methylenecyclohexane-through-oxaphosphet | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "neutralisation-enthalpy-contrast-between-strong-acid-and-weak-ethanoic-acid-calorimetry.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neutralisation-enthalpy-contrast-between-strong-acid-and-weak-ethanoic-acid-calorimetry | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94763,
+  "batch_inbox_bytes": 146095,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-EtcYyqYLxnEa"
+    "Dragonfly-t4cGxvxLoTS6"
   ]
 }
