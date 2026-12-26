@@ -1,0 +1,244 @@
+{
+  "title": "Hot Water, Half a Spoon: Auditing the Denominator in a Table Salt Solubility Test",
+  "slug": "table-salt-hot-water-denominator-spoon-cooling-yield-audit-chemistry",
+  "discipline": "Chemistry",
+  "bncc": "EM13CNT301",
+  "journal": "Dragonfly Journal of Chemistry",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:22:55Z",
+  "article_type": "theoretical",
+  "abstract": "Heating water makes table salt disappear faster, and that speed is easily mistaken for a much larger capacity. This article audits a familiar school test that compares salt dissolving in hot and cold water. The objective is to separate dissolving rate, equilibrium solubility, spoon measurement and the denominator hidden inside solubility units. The method combines published solubility values for sodium chloride and potassium nitrate with an invented teaching case using 250 grams of water and a 6 gram spoon. Every scenario number is stated openly, so each capacity, percentage and cooling yield can be recalculated by the reader. The results show that warming from 20 to 60 degrees Celsius raises sodium chloride capacity by only 3.25 grams in that beaker. That gain is about half a level spoon, smaller than ordinary spoon variation. The same warming raises potassium nitrate capacity by 196 grams, sixty times more per unit of heating energy. Cooling therefore recovers little table salt, while modest evaporation recovers more. The conclusion is practical: report solubility with its temperature and its 100 grams of water, weigh the salt, and never read 36 grams per 100 grams of water as 36 percent.",
+  "keywords": [
+    "sodium chloride",
+    "solubility",
+    "denominator",
+    "cooling crystallisation",
+    "evaporation",
+    "measurement error"
+  ],
+  "classification": [
+    "Physical Chemistry",
+    "Chemical Education"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two beakers stand on the bench. One holds cold water, the other hot water. A student adds spoonfuls of table salt to each beaker and stirs. The hot beaker clears quickly after every spoonful. The cold beaker stays cloudy for longer, and grains linger on the bottom. Soon the class reaches the obvious verdict. Hot water dissolves much more salt. The verdict feels earned because everyone watched it happen. Yet the observation mixes together two different things. One is how fast salt dissolves. The other is how much salt the water can hold at equilibrium. Speed is visible. Capacity is quiet. This article audits the gap between them.\n\nThe distinction matters because sodium chloride is a poor witness for the general rule. Many solid solutes do become much more soluble when water is heated. Potassium nitrate is the classic school example, and its solubility curve climbs steeply. Sodium chloride behaves differently. Its curve is nearly flat across the whole liquid range of water. At 20 degrees Celsius, about 36.0 grams dissolve in 100 grams of water. At 60 degrees Celsius, the figure is about 37.3 grams. Forty extra degrees buy roughly one extra gram in every hundred grams of water. That is a real increase, but it is not a dramatic one. Thermodynamic evaluations confirm how small that temperature leverage is [1]. A test built around table salt therefore needs unusual care. Small measurement habits can easily swamp the effect being measured.\n\nThe spoon is the first suspect. A level spoon of fine table salt might hold about 6 grams in the invented case used here. A heaped spoon can hold noticeably more, and a shaken spoon noticeably less. If students count spoonfuls instead of weighing salt, their measuring unit wobbles from addition to addition. The wobble can exceed the entire temperature effect. In a beaker with 250 grams of water, warming from 20 to 60 degrees raises capacity by 3.25 grams. That is about half of one level spoon. A single generous heap can fake the whole result. A single timid spoon can erase it. Counting spoons is a fine way to start an investigation. It is a poor way to finish one.\n\nThe denominator is the second suspect, and it hides in plain sight. Solubility is usually reported as grams of solute per 100 grams of water. The denominator is water, not solution, and not volume. So 36 grams per 100 grams of water does not mean a 36 percent solution. The saturated solution weighs 136 grams, and salt is 26.5 percent of that mass. Nor does it mean 36 grams in every 100 millilitres of solution. A saturated brine is denser than water, so a measured volume contains less salt than the headline number suggests. Each misreading inflates the result in a different direction. Each one also survives casual checking, because the number 36 itself looks familiar and correct.\n\nCooling is the third suspect. School crystallisation often follows a simple script. Dissolve the solid in hot water, cool the solution, and collect the crystals. That script works beautifully for potassium nitrate. It works badly for table salt, because the flat curve gives up very little on cooling. Cooling a saturated sodium chloride solution from 60 to 20 degrees releases only about 1.3 grams per 100 grams of water. Students who expect a generous crop of crystals may blame their technique. The chemistry, not the technique, is the limiting factor. Evaporation, not cooling, is the honest recovery route for a flat-curve salt. That is why salt is won from seawater by letting water leave, not by chilling brine.\n\nThis article therefore asks a narrower question than the usual classroom one. It does not ask whether hot water dissolves more salt. It asks how much more, measured how, and compared with what error. The audit follows one invented but fully stated teaching case. Two beakers each hold 250 grams of water. One sits at 20 degrees Celsius and the other at 60 degrees. Salt is added with a spoon whose level load is 6 grams. Potassium nitrate serves as the steep-curve contrast throughout. Every number in the case can be checked with the equations and tables provided. Nothing depends on trusting a hidden dataset.\n\nThree claims are tested along the way. The first claim says that faster clearing proves much greater capacity. The second says that spoon counts can measure the temperature effect for table salt. The third says that cooling is the natural way to recover dissolved salt. Each claim contains a fragment of truth. Hot water really does speed dissolving. Spoon counts really do reveal saturation roughly. Cooling really does crystallise some salts splendidly. The audit shows where each fragment stops being true. That boundary, stated in grams rather than adjectives, is the contribution of this article.\n\nThe stakes reach beyond one bench demonstration. Solubility language appears in cooking, water treatment, fertiliser handling and medicine preparation. In each setting, a denominator error changes a dose or a design. A brine mixed by volume instead of by water mass is weaker than intended. A cooling step chosen for a flat-curve salt wastes energy and time. A percentage read straight off a solubility table overstates concentration by more than a third. Learning to audit the denominator is therefore a transferable skill. Table salt, precisely because its curve is boring, makes an excellent training case. Its small true effect forces every other error into the open."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solubility is an equilibrium quantity, not a stopwatch quantity. A saturated solution sits in balance with undissolved solid at a stated temperature. Ions leave the crystal and return to it at equal rates. The dissolved amount stays constant even though exchange continues. That is why a solubility value is incomplete without its temperature. It is also why stirring cannot raise the final capacity. Stirring only shortens the journey toward equilibrium. Published thermodynamic models of aqueous sodium chloride treat saturation in exactly this equilibrium sense, across the full range from freezing to boiling water [1]. The school beaker obeys the same definition, only with cruder instruments.\n\nDissolving rate follows different rules. Warm water moves faster at the molecular level, and diffusion quickens. Fresh solvent reaches crystal surfaces sooner when the liquid is stirred. Smaller grains expose more surface area per gram, so they vanish sooner. None of these factors changes the equilibrium limit by much for sodium chloride. They change how quickly the limit is approached. Confusing the two is a documented learning difficulty in solution chemistry. Students often merge dissolution, disappearance and conservation of mass into one vague idea [2]. The hot beaker exploits that merger. It clears fast, so it looks more capable, even when its final capacity is barely larger.\n\nThe shape of a solubility curve encodes the recovery method. A steep curve means capacity falls sharply on cooling, so crystals must leave solution. A flat curve means capacity barely falls, so cooling recovers almost nothing. Potassium nitrate rises from about 31.6 grams per 100 grams of water at 20 degrees to about 110 grams at 60 degrees [3]. Sodium chloride rises from about 36.0 to about 37.3 grams over the same interval [1][4]. The contrast is not a minor difference of degree. It is a difference of kind for practical purposes. One salt rewards cooling, the other punishes it with wasted waiting. Curve shape, read before any apparatus is touched, predicts the outcome.\n\nWhy the curves differ lies in the energetics of dissolving. Breaking a crystal lattice costs energy, while hydrating the freed ions releases energy. The balance between those terms sets the temperature response. For potassium nitrate, dissolving is strongly endothermic, so heating drives much more solid into solution. For sodium chloride, the two terms nearly cancel, and the net heat effect is small. Temperature therefore has little leverage on its equilibrium. Classic thermodynamic evaluations of aqueous sodium chloride quantify this near-cancellation with great precision [5][6]. The flat curve is not an anomaly or a measurement failure. It is the visible signature of balanced energetics. Expecting drama from it is expecting the wrong chemistry.\n\nUnits carry the next layer of theory. Solubility tables for school use usually state grams of solute per 100 grams of water. Research sources may instead use molality, mole fraction, or grams per 100 grams of solution. A recent multi-salt study, for example, reports solubility per 100 grams of solution across a wide temperature range [3]. Those numbers cannot be compared with school-table numbers until the denominator is converted. The conversion is simple arithmetic, but skipping it creates phantom disagreements. Two correct values can look contradictory when their denominators differ. Auditing a solubility claim therefore begins with one question. Per hundred grams of what, exactly?\n\nMass fraction follows directly from the school denominator. If 36.0 grams of salt saturate 100 grams of water, the solution mass is 136.0 grams. The salt fraction is 36.0 divided by 136.0, which is 26.5 percent. Reading the table value as a percentage overstates concentration by 9.5 percentage points. In relative terms, the overstatement is about 36 percent. That error dwarfs the true temperature effect studied here. It also flows into any later calculation built on the percentage. Dilution plans, dose estimates and yield predictions all inherit the inflated starting point. A denominator audit is cheap insurance against that inheritance.\n\nVolume introduces a further trap because saturated brine is dense. A litre of saturated sodium chloride solution weighs roughly 1.20 kilograms near room temperature. The salt inside it is therefore about 318 grams, not 360 grams. Anyone who scales the table value by volume overestimates the salt content. The error arises because dissolved salt adds mass while adding comparatively little volume. Volume-based recipes work for dilute solutions, where density stays near that of water. Near saturation they drift badly. Weighing water and salt separately avoids the trap entirely. Mass, unlike volume, does not expand when the beaker is heated.\n\nCritical data compilations exist because solubility values are easy to copy wrongly. The international solubility data project compiled and evaluated measurements system by system, including alkali metal chlorides in water [7]. Its evaluators checked purity, method and agreement between independent laboratories. That discipline matters even at school level, in miniature. A value copied without its temperature or denominator is not data. It is a rumour with a number attached. The present audit adopts the same discipline at bench scale. Every value used below carries its temperature, its denominator and its source or scenario status.\n\nRecrystallisation theory completes the background. Cooling a saturated solution forces out the difference between hot and cold capacities. That difference is large for potassium nitrate and tiny for sodium chloride. Evaporation forces out salt by shrinking the water mass itself. Each gram of water removed takes its share of capacity with it. For a flat-curve salt, evaporation is therefore the stronger lever. Recrystallisation studies of sodium chloride likewise rely on changing the solvent environment rather than relying on cooling alone [8]. The method must match the curve. Choosing the method first and the salt second reverses the logic.\n\nFinally, the identity of the solute deserves one clarifying note. Table salt is sodium chloride, a defined compound with a molar mass of about 58.44 grams per mole [4]. Kitchen salt may carry anti-caking agents and trace moisture. Those additions are small, but the temperature effect under audit is also small. A one percent impurity in a 90 gram addition amounts to 0.9 grams of non-salt material. That is already a visible fraction of the 3.25 gram effect. Precision claims must therefore state what was actually weighed. Pure compound, kitchen product and wet crystals are three different measurands. The audit keeps them separate."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses an invented teaching case, declared as such, with every input stated. Two beakers each contain 250 grams of water. The cold beaker is held at 20 degrees Celsius. The hot beaker is held at 60 degrees Celsius. Salt is added with a spoon whose level load is exactly 6 grams in the scenario. Students add spoonfuls, stir, and watch for undissolved residue. The scenario is invented, but the solubility values inside it are published ones. Sodium chloride capacities come from standard tabulated values consistent with thermodynamic evaluations [1][5]. Potassium nitrate provides the steep-curve contrast from the same style of table [3].\n\nFour quantities are computed for each beaker. The first is equilibrium capacity, meaning the greatest salt mass that can dissolve. Capacity equals solubility multiplied by water mass and divided by 100. The second is spoon count at saturation, meaning capacity divided by 6 grams. The third is cooling yield, meaning the crystal mass released when a hot saturated solution cools to 20 degrees. The fourth is heating energy per extra gram dissolved, which prices the temperature effect. Each quantity is defined before it is calculated. Each calculation is shown in the equations list. A reader with a pocket calculator can reproduce every result.\n\nThree error sources are then priced against the true effect. Spoon variation is modelled with heaped and shaken loads around the 6 gram level value. Denominator errors are modelled by reading the table value as a percentage and as a volume concentration. Evaporation during heating is modelled by removing a stated mass of water from a saturated solution. Each error is expressed in grams of salt, the same currency as the effect. That common currency is the heart of the method. Errors described in vague words cannot be compared with effects described in grams. Errors converted to grams can be ranked immediately.\n\nThe audit also separates observation from inference at each step. Clearing time is treated as evidence about rate only. Residue after long stirring is treated as evidence about capacity. Crystal mass after cooling is treated as evidence about curve slope. No observation is allowed to testify outside its competence. This rule sounds obvious, yet the original classroom verdict broke it. Fast clearing was allowed to testify about capacity. Much of the confusion in solubility teaching comes from exactly that promotion. Naming the competence of each observation prevents it.\n\nTemperature control receives explicit attention in the scenario design. A hot beaker cools while spoonfuls are added and stirred. Its temperature at saturation may be well below its starting temperature. The audit therefore treats 60 degrees as the temperature at the moment of saturation, not at pouring. Any real repetition should measure temperature beside the residue judgement. Evaporation is handled the same way, as a stated mass loss rather than a surprise. In the scenario, the hot beaker loses no water unless an evaporation step is declared. Real benches are less tidy, which only strengthens the audit conclusions. Uncontrolled losses add error on top of the errors already priced.\n\nThe contrast salt is chosen deliberately, not decoratively. Potassium nitrate shares the same apparatus, spoon and water mass. Only the curve shape changes. If the method were flawed, both salts would suffer equally. Instead, the steep curve produces an effect so large that spoon error becomes negligible. The flat curve produces an effect smaller than spoon error. That asymmetry proves the problem lies in the pairing of salt and instrument. It also gives teachers a constructive alternative. Use potassium nitrate to teach cooling crystallisation, and sodium chloride to teach measurement humility. Each salt teaches what its curve makes visible.\n\nRounding is handled conservatively throughout. Solubilities are used to three significant figures, matching school tables. Capacities are reported to the nearest hundredth of a gram where the arithmetic allows. Percentages are reported to one decimal place. The audit does not claim that a school balance justifies such precision. Extra digits are kept only so readers can verify the arithmetic exactly. Conclusions are drawn from differences far larger than rounding noise. Where a conclusion depends on a small difference, that dependence is stated openly. The half-spoon result, for instance, survives any reasonable rounding of the inputs.\n\nSafety and practicality bound the scenario as well. Hot water at 60 degrees can scald, so the hot beaker belongs in a water bath with handling care. Potassium nitrate is an oxidiser and must stay away from fuels and reducing agents. Those constraints are part of honest method reporting, not decoration. A teaching case that ignores them teaches the wrong lesson twice. The audit therefore recommends small masses, eye protection and teacher supervision for any live repetition. The arithmetic, however, needs no bench at all. It can be checked on paper before anyone heats water.\n\nThe selection criteria for scenario inputs were fixed before any calculation began. Each input had to be stated, sourced or declared as an assumption. The protocol then followed the same procedure for both salts and both temperatures. Analysis meant comparing each error term, in grams, against the effect size. A short review of the source values closed the protocol before results were interpreted. That order matters because criteria chosen after seeing results can flatter any conclusion. Fixing them first keeps the audit honest and repeatable by another class.\n\nThe approach deliberately avoids statistical machinery. No regression, significance test or uncertainty propagation package is required. The effects and errors differ by factors, not by borderline margins. Simple subtraction and division settle every claim. That simplicity is a feature for classroom transfer. Students can audit their own results with the same four quantities. The method scales from a worksheet to a laboratory notebook without changing its logic. What changes with scale is only the care taken with temperature and mass. The denominator question stays identical at every scale."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the cold beaker. It holds 250 grams of water at 20 degrees Celsius. Sodium chloride solubility there is about 36.0 grams per 100 grams of water. Capacity is therefore 36.0 multiplied by 2.5, which equals 90.0 grams. With a 6 gram level spoon, saturation arrives at exactly fifteen spoonfuls. The sixteenth spoonful would leave residue no matter how long the stirring continued. That residue is the true signature of capacity. Everything before it is a story about rate. The cold beaker may clear slowly, but it still holds 90.0 grams at equilibrium. Slowness is not smallness, however impatient the observer feels.\n\nNow heat the second beaker to 60 degrees. Solubility rises to about 37.3 grams per 100 grams of water. Capacity becomes 37.3 multiplied by 2.5, which equals 93.25 grams. The entire reward for forty degrees of heating is 3.25 grams. In spoon units, that is 0.54 of a level spoonful. Fifteen spoonfuls dissolve in the cold beaker, and about fifteen and a half dissolve in the hot one. A class counting whole spoonfuls would record fifteen against fifteen or sixteen. The difference would vanish into counting granularity. Worse, it might appear or disappear depending on one heap. The instrument is simply too coarse for the effect.\n\nSpoon variation makes the problem sharper. Suppose a heaped spoon carries 7.5 grams and a shaken spoon carries 4.5 grams. Those are plausible kitchen values, stated here as scenario assumptions. Fifteen heaped spoonfuls deliver 112.5 grams, far beyond either capacity. Fifteen shaken spoonfuls deliver only 67.5 grams, far below either capacity. The spread between those deliveries is 45 grams. That spread is nearly fourteen times the true temperature effect. Even a modest variation of half a gram per spoon accumulates across fifteen additions. Half a gram multiplied by fifteen equals 7.5 grams of drift. Drift alone is more than double the effect being hunted. Counting spoons cannot audit a half-spoon phenomenon.\n\nRate evidence, by contrast, is genuine and should not be discarded. The hot beaker really does clear faster after each addition. Warm water, vigorous stirring and fine grains all shorten dissolving time. A well-designed lesson can measure that honestly with a stopwatch. Students can time the disappearance of a fixed 6 gram addition at two temperatures. The result teaches kinetics with a visible, repeatable difference. What it must not do is borrow the language of capacity. Faster is not more, and the vocabulary should keep them apart. Much misconception research warns that everyday words smuggle wrong meanings into solution chemistry [2]. Precise verbs are a cheap corrective.\n\nThe denominator audit begins with the percentage misreading. A saturated solution at 20 degrees contains 36.0 grams of salt and 100 grams of water. Its total mass is 136.0 grams, so salt is 26.5 percent by mass. Reading the table as 36 percent overstates the concentration by 9.5 percentage points. Suppose a student then plans to recover salt from 500 grams of saturated brine. The wrong percentage predicts 180 grams of salt. The correct fraction predicts 132.4 grams. The shortfall is 47.6 grams, larger than the whole hot-cold effect many times over. No amount of careful stirring repairs an arithmetic error of that size. The denominator must be fixed before the bench work begins.\n\nVolume misreading produces a quieter but still serious error. Saturated brine near room temperature has a density of roughly 1.20 grams per millilitre. One hundred millilitres therefore weigh about 120 grams. Salt is 26.5 percent of that mass, giving about 31.8 grams. A student who expects 36 grams in that volume overestimates by 4.2 grams. The overestimate alone exceeds the 3.25 gram heating effect in the scenario beaker. Volume recipes also drift with temperature, because warm liquid expands. Mass recipes do not drift in that way. Weighing the water is the single most protective habit in this entire investigation. It converts a moving target into a fixed denominator.\n\nCooling yield delivers the most dramatic contrast. Cool the hot saturated sodium chloride solution from 60 back to 20 degrees. Capacity falls from 93.25 grams to 90.0 grams. Only 3.25 grams of crystals can appear, assuming equilibrium and no evaporation. That is 3.5 percent of the dissolved salt. Students expecting a sparkling crop will find a modest dusting instead. The disappointment is chemically correct and pedagogically useful. It proves the curve is flat more convincingly than any graph. But it should be predicted before the experiment, not discovered as a failure. Prediction turns disappointment into evidence.\n\nPotassium nitrate, a defined compound in its own right [9], tells the opposite story in the same apparatus. At 20 degrees, its capacity in 250 grams of water is 31.6 multiplied by 2.5, or 79.0 grams. At 60 degrees, capacity is 110 multiplied by 2.5, or 275 grams. Heating buys an extra 196 grams of capacity. That is about thirty-three level spoonfuls, an effect no spoon variation can hide. Cooling the hot saturated solution back to 20 degrees releases 196 grams of crystals. That is 71.3 percent of the dissolved salt. The same cooling script that fails for table salt triumphs here. Curve shape, not student skill, explains both outcomes. Teaching both salts side by side makes the principle unforgettable.\n\nEnergy pricing sharpens the contrast further. Heating 250 grams of water through forty degrees takes about 41,860 joules, using the standard specific heat capacity of water. For sodium chloride, that energy buys 3.25 extra grams of capacity. The price is about 12,880 joules per extra gram. For potassium nitrate, the same energy buys 196 extra grams. The price falls to about 214 joules per extra gram. The ratio between the prices is roughly sixty to one. Energy language translates curve shape into a budget students can feel. Heating brine to dissolve a half-spoon more salt is a poor bargain. Heating a potassium nitrate solution is an excellent one.\n\nEvaporation beats cooling for table salt by a wide margin. Take the cold saturated solution with 250 grams of water and 90.0 grams dissolved. Evaporate just 25 grams of water at constant temperature. The remaining 225 grams of water can hold only 81.0 grams of salt. Nine grams must crystallise, nearly three times the cooling yield. Evaporating 50 grams of water releases 18 grams of salt. The lever works because it shrinks the denominator directly. Highly soluble chloride salts have long been characterised for exactly such recovery decisions [10]. Salt producers have exploited this for millennia in evaporation ponds. The school beaker obeys the same arithmetic at smaller scale. When the curve is flat, remove water rather than heat.\n\nUncontrolled evaporation also corrupts the original hot-cold comparison. A hot open beaker loses water while students add and stir salt. Suppose it loses 10 grams of water during the test. Its water mass falls to 240 grams, and its capacity at 60 degrees becomes 89.5 grams. That is slightly less than the cold beaker capacity of 90.0 grams. Evaporation has silently eaten the entire temperature advantage. Students might then conclude that hot water dissolves less salt. The conclusion would be wrong, but the observation behind it would be real. Covering the beaker or weighing it before and after prevents the trap. Mass balance is the audit trail of the whole experiment.\n\nTemperature drift during addition causes a similar quiet corruption. Each spoonful of room-temperature salt cools the hot solution slightly. Stirring in open air cools it further. If the beaker falls from 60 to 40 degrees before saturation is judged, solubility drops to about 36.6 grams per 100 grams of water. Capacity becomes 91.5 grams instead of 93.25 grams. Nearly half the expected advantage has leaked away as heat. Reporting the starting temperature instead of the saturation temperature hides the loss. A thermometer reading taken beside the residue judgement is the honest record. Without it, the temperature label on the result is fiction.\n\nImpurity and moisture add a final layer of humility. Kitchen salt with one percent moisture and additives delivers only 89.1 grams of sodium chloride in a 90 gram addition. The missing 0.9 grams is more than a quarter of the heating effect. Wet crystals from a previous crystallisation carry adhering brine as well. Weighing them overstates the recovered pure salt. Drying to constant mass is the standard remedy in serious work. At school level, simply naming the material honestly may suffice. Results obtained with kitchen salt should be reported as kitchen-salt results. Precision language must match material reality.\n\nWhat, then, should a good classroom investigation look like? Weigh 100 grams of water into each of two beakers. Add weighed 2 gram portions of salt, stirring for a fixed time after each portion. Record temperature at the moment residue persists. Repeat at a second temperature with a covered beaker. The expected capacities differ by only about 1.3 grams, so portion size matters. Smaller portions near saturation sharpen the endpoint. A balance reading to 0.1 grams resolves the effect comfortably. Spoon counting, by contrast, should be retired to the opening demonstration. It motivates the question but cannot answer it.\n\nMulti-salt solubility measurements across temperature support the contrast used in that design [3]. The same design with potassium nitrate needs larger portions and safety care. Its capacity difference across forty degrees is about 78 grams per 100 grams of water. Even spoon counting would detect that difference easily. Comparing the two designs teaches experimental design itself. Instrument resolution must be chosen after estimating effect size. That ordering, estimate first and instrument second, is the transferable lesson. It applies to titration endpoints, temperature probes and timing gates alike. Table salt is merely the messenger. The message concerns matching measurement to magnitude.\n\nSeveral limitations bound these conclusions honestly. Solubility values vary slightly between compilations and with salt purity. The audit uses rounded school-table values, so gram-level results carry small uncertainty. Density of saturated brine was taken as approximately 1.20 grams per millilitre. Spoon loads and evaporation losses are scenario assumptions, not measurements. None of these uncertainties threatens the main findings. The effects differ from the errors by large factors, not by decimal places. Traceable sodium chloride evaluations leave little room for a different verdict [1]. A critic who prefers slightly different table values will reach the same verdict. That robustness is exactly what an audit should demonstrate.\n\nThe broader claim about hot water also deserves a fair hearing. For many solids, heating genuinely and greatly increases solubility. For gases, heating usually decreases solubility instead. For sodium chloride, heating barely matters to capacity while mattering greatly to rate. A single slogan cannot cover all three behaviours. The mature statement names the solute, the temperature interval and the denominator. Anything shorter is a mnemonic, not a measurement. Students who learn to demand those three details are protected against many later errors. They will ask per hundred grams of what, at what temperature, and measured how. Those questions are the real product of the lesson."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Hot water makes table salt dissolve faster, but it barely makes water hold more of it. In the audited case, forty degrees of heating bought 3.25 grams of extra capacity in 250 grams of water. That is about half a level spoon, smaller than ordinary spoon variation. Cooling returned the same small amount as crystals. Evaporating a modest mass of water recovered several times more. Potassium nitrate, in identical apparatus, gained 196 grams of capacity from the same heating. Curve shape explains the difference, and energy pricing makes it vivid. The salt was never misbehaving. The measurement was simply too coarse, and the language too loose.\n\nThree habits repair the investigation. First, weigh water and salt, and state solubility per 100 grams of water at a measured temperature. Second, keep rate and capacity in separate sentences, with separate evidence. Third, choose the recovery method from the curve, cooling for steep curves and evaporation for flat ones. Those habits cost nothing and prevent the largest errors found here. The percentage misreading alone overstated concentration by about 36 percent in relative terms. No refinement of stirring technique can compensate for an error of that size. Denominator first, apparatus second, adjectives last.\n\nThe lesson travels well beyond one beaker of brine. Fertiliser solutions, photographic baths, food brines and laboratory reagents all carry hidden denominators. Each rewards the reader who asks per hundred grams of what. Table salt, with its stubbornly flat curve, is an ideal teacher for that question. Its small true effect exposes every sloppy habit around it. A class that audits the half-spoon honestly has learned more chemistry than one that merely watches salt vanish. Speed is a spectacle. Capacity is a number. Science begins when the number, with its denominator attached, is allowed to speak.\n\nThis new approach to a familiar demonstration extends the usual solubility lesson in one deliberate direction. Instead of asking only what dissolves, it asks what the measurement can honestly claim. That shift turns a half-spoon effect from an embarrassment into the centre of the lesson. Students see that a small effect is not a failed experiment. It is a demand for a better instrument and cleaner language. They also see that a large effect, like potassium nitrate on cooling, forgives crude tools. Matching tool to effect size is a judgement they will reuse in every later investigation. Few school experiments teach that judgement so cheaply or so clearly.\n\nTeachers can run the audit in a single lesson without new equipment. A balance, two beakers, a thermometer and printed solubility values are enough. The calculation fits on one board and uses only multiplication and division. Discussion can then move from grams to habits, and from habits to other denominators. Percentages in food labels, concentrations on reagent bottles and doses in medicine all invite the same question. Per hundred grams of what, at what temperature, and measured how? A class that leaves asking those three questions has gained something durable. The salt will be forgotten. The denominator will not.\n\nOne final caution keeps the conclusion proportionate. This audit does not argue that heating water is useless in the kitchen or the laboratory. Hot water still speeds dissolving, cleaning and extraction in countless practical settings. It argues only that speed must not be sold as capacity for this particular salt. Where capacity is the goal, the honest levers are more water, less water or a different solute. Naming the right lever before reaching for the kettle saves energy and disappointment alike. That is a modest claim, stated in grams, and it is exactly as strong as the evidence allows. Modest claims with attached denominators are the kind that survive checking."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Equilibrium capacity in the invented case of 250 grams of water.",
+      "source": "Published solubility values stated in this article, multiplied by 2.5 for 250 grams of water.",
+      "rows": [
+        [
+          "Salt and temperature",
+          "Solubility per 100 g water",
+          "Capacity in 250 g water",
+          "Level 6 g spoons"
+        ],
+        [
+          "Sodium chloride at 20 C",
+          "36.0 g",
+          "90.0 g",
+          "15.0"
+        ],
+        [
+          "Sodium chloride at 60 C",
+          "37.3 g",
+          "93.25 g",
+          "15.5"
+        ],
+        [
+          "Potassium nitrate at 20 C",
+          "31.6 g",
+          "79.0 g",
+          "13.2"
+        ],
+        [
+          "Potassium nitrate at 60 C",
+          "110 g",
+          "275 g",
+          "45.8"
+        ]
+      ]
+    },
+    {
+      "caption": "Error and recovery terms priced in grams of salt against the 3.25 gram heating effect.",
+      "source": "Invented teaching case and equations stated in this article.",
+      "rows": [
+        [
+          "Term",
+          "Size in grams of salt",
+          "Compared with 3.25 g effect",
+          "Main remedy"
+        ],
+        [
+          "Heating gain, sodium chloride",
+          "3.25 g",
+          "The effect itself",
+          "Weigh, do not count spoons"
+        ],
+        [
+          "Spoon drift, 0.5 g over 15 spoons",
+          "7.5 g",
+          "2.3 times the effect",
+          "Weighed portions"
+        ],
+        [
+          "Percentage misreading on 500 g brine",
+          "47.6 g shortfall",
+          "14.6 times the effect",
+          "Fix the denominator"
+        ],
+        [
+          "Evaporating 25 g water",
+          "9.0 g crystals",
+          "2.8 times cooling yield",
+          "Evaporate flat-curve salts"
+        ],
+        [
+          "Cooling potassium nitrate 60 to 20 C",
+          "196 g crystals",
+          "60 times the salt gain",
+          "Cool steep-curve salts"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Cold capacity: 36.0 x 250 / 100 = 90.0 grams",
+    "Hot capacity: 37.3 x 250 / 100 = 93.25 grams",
+    "Heating gain: 93.25 - 90.0 = 3.25 grams, about 0.54 level spoons",
+    "Saturated mass fraction: 36.0 / 136.0 = 0.265 = 26.5 percent",
+    "Salt in 100 mL saturated brine: 120 x 0.265 = 31.8 grams",
+    "Potassium nitrate gain: (110 - 31.6) x 2.5 = 196 grams",
+    "Heating energy: 0.250 x 4186 x 40 = 41,860 joules",
+    "Energy per extra gram, sodium chloride: 41,860 / 3.25 = 12,880 joules per gram",
+    "Evaporation yield: 90.0 - 36.0 x 225 / 100 = 9.0 grams"
+  ],
+  "references": [
+    {
+      "authors": "Partanen, J. I.; Partanen, L. J.",
+      "year": 2020,
+      "title": "Traceable Values for Activity and Osmotic Coefficients in Aqueous Sodium Chloride Solutions at Temperatures from 273.15 to 373.15 K up to the Saturated Solutions",
+      "source": "Journal of Chemical and Engineering Data",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jced.0c00402",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/",
+      "doi": "10.1021/acs.jced.0c00402"
+    },
+    {
+      "authors": "Calik, M.; Ayas, A.",
+      "year": 2005,
+      "title": "A Cross-Age Study on the Understanding of Chemical Solutions and Their Components",
+      "source": "International Education Journal",
+      "url": "https://eric.ed.gov/?id=EJ854953",
+      "database": "eric",
+      "source_site": "https://eric.ed.gov/"
+    },
+    {
+      "authors": "Martins, M. J. N.; Sanches, M. A. R.; Polachini, T. C.; Oliveira, E. B.; Coimbra, J. S. R.; Telis-Romero, J.",
+      "year": 2023,
+      "title": "Solubility of different salts used in the control of the water activity of foods",
+      "source": "Ciencia e Agrotecnologia",
+      "url": "https://www.scielo.br/j/cagro/a/hbKdzymqxWcJkL5G7MjWJbJ/",
+      "database": "scielo",
+      "source_site": "https://www.scielo.br/",
+      "doi": "10.1590/1413-7054202347018722"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2024,
+      "title": "Sodium Chloride, PubChem Compound Summary for CID 5234",
+      "source": "PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Pitzer, K. S.; Peiper, J. C.; Busey, R. H.",
+      "year": 1984,
+      "title": "Thermodynamic properties of aqueous sodium chloride solutions",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "url": "https://doi.org/10.1063/1.555709",
+      "database": "nist",
+      "source_site": "https://www.nist.gov/",
+      "doi": "10.1063/1.555709"
+    },
+    {
+      "authors": "Clarke, E. C. W.; Glew, D. N.",
+      "year": 1985,
+      "title": "Evaluation of the thermodynamic functions for aqueous sodium chloride from equilibrium and calorimetric measurements below 154 degrees Celsius",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "url": "https://doi.org/10.1063/1.555735",
+      "database": "nist",
+      "source_site": "https://www.nist.gov/",
+      "doi": "10.1063/1.555735"
+    },
+    {
+      "authors": "Cohen-Adad, R.; Lorimer, J. W.",
+      "year": 1991,
+      "title": "Alkali Metal and Ammonium Chlorides in Water and Heavy Water, Solubility Data Series volume 47",
+      "source": "IUPAC Solubility Data Series, Pergamon Press",
+      "url": "https://iupac.org/what-we-do/databases/",
+      "database": "iupac",
+      "source_site": "https://iupac.org/"
+    },
+    {
+      "authors": "Lieser, K. H.; Pallikaris, G.",
+      "year": 1976,
+      "title": "Investigations of the mechanism of recrystallization: the example of sodium chloride crystals",
+      "source": "Faraday Discussions of the Chemical Society",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/1976/dc/dc9766100149",
+      "database": "royal society of chemistry",
+      "source_site": "https://www.rsc.org/",
+      "doi": "10.1039/DC9766100149"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2024,
+      "title": "Potassium Nitrate, PubChem Compound Summary for CID 24434",
+      "source": "PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24434",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Potter, R. W.; Clynne, M. A.",
+      "year": 1978,
+      "title": "Solubility of highly soluble salts in aqueous media, Part 1: Sodium, potassium, calcium, magnesium, and ammonium sulfates and sodium, potassium, magnesium, and calcium chlorides",
+      "source": "Journal of Research of the U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/publication/70158312",
+      "database": "usgs",
+      "source_site": "https://pubs.usgs.gov/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the beaker, spoon and evaporation scenarios are invented teaching constructions declared as such in the text.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented teaching case, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
