@@ -1,0 +1,227 @@
+{
+  "abstract": "Objective: to explain why free chlorine, used to control biofouling, irreversibly damages polyamide reverse osmosis membranes through N-chlorination, Orton rearrangement and amide hydrolysis, and how dechlorination prevents that damage. Method: this review and analysis combines membrane chemistry, hypochlorous acid speciation, exposure dose calculations, salt passage arithmetic and mitigation literature. Result: the evidence shows that hypochlorous acid dominates below pH 7.5 and attacks amide nitrogen in fully aromatic polyamide. Early N-chlorination disrupts hydrogen bonding and can be partly reversible, while ring chlorination and chain scission are not. Small rejection losses imply large salt passage increases, so a fall from 99.5 to 98 percent quadruples salt leakage. Continuous exposure at only 0.1 milligram per litre accumulates about 876 ppm-hours in one year. Conclusion: chlorine control and membrane protection must be designed together through dechlorination, monitoring and chlorine-tolerant materials. The contribution is a quantitative chain from pH and dose to molecular damage, salt passage and operating safeguards.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry",
+    "Membrane and water chemistry",
+    "Oxidative polymer degradation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data used are in the cited literature and in the calculations reported in the tables.",
+    "ethics": "No human participants or animals were involved; the study is a literature synthesis and calculation model.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "\\mathrm{HOCl \\rightleftharpoons H^+ + OCl^-}",
+    "\\alpha_{\\mathrm{HOCl}}=\\frac{1}{1+10^{pH-pK_a}}",
+    "\\mathrm{Dose\\;(ppm\\cdot h)=C\\;(mg\\,L^{-1})\\times t\\;(h)}",
+    "J_w=A(\\Delta P-\\Delta\\pi),\\qquad J_s=B\\Delta C",
+    "\\mathrm{HSO_3^- + HOCl \\rightarrow SO_4^{2-} + Cl^- + 2H^+}"
+  ],
+  "keywords": [
+    "polyamide membrane",
+    "reverse osmosis",
+    "free chlorine",
+    "N-chlorination",
+    "Orton rearrangement",
+    "dechlorination"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:03:00Z",
+  "references": [
+    {
+      "authors": "Al-Abri, Mohammed; Al-Ghafri, Buthayna; Bora, Tanujjal; Dobretsov, Sergey; Dutta, Joydeep; Castelletto, Stefania; Rosa, Lorenzo; Boretti, Albert",
+      "database": "nature",
+      "doi": "10.1038/s41545-018-0024-8",
+      "source": "npj Clean Water 2, 2",
+      "title": "Chlorination disadvantages and alternative routes for biofouling control in reverse osmosis desalination",
+      "url": "https://doi.org/10.1038/s41545-018-0024-8",
+      "year": 2019
+    },
+    {
+      "authors": "Barassi, Giancarlo; Borrmann, Thomas",
+      "database": "crossref",
+      "doi": "10.4172/2155-9589.1000115",
+      "source": "Journal of Membrane Science and Technology 2(2), 115",
+      "title": "N-chlorination and Orton rearrangement of aromatic polyamides, revisited",
+      "url": "https://doi.org/10.4172/2155-9589.1000115",
+      "year": 2012
+    },
+    {
+      "authors": "Do, Van Thanh; Tang, Chuyang Y.; Reinhard, Martin; Leckie, James O.",
+      "database": "acs publications",
+      "doi": "10.1021/es2030443",
+      "source": "Environmental Science and Technology 46(2), 852-859",
+      "title": "Degradation of polyamide nanofiltration and reverse osmosis membranes by hypochlorite",
+      "url": "https://doi.org/10.1021/es2030443",
+      "year": 2012
+    },
+    {
+      "authors": "Petersen, Robert J.",
+      "database": "elsevier",
+      "doi": "10.1016/0376-7388(93)80010-U",
+      "source": "Journal of Membrane Science 83(1), 81-150",
+      "title": "Composite reverse osmosis and nanofiltration membranes",
+      "url": "https://doi.org/10.1016/0376-7388(93)80010-U",
+      "year": 1993
+    },
+    {
+      "authors": "Elimelech, Menachem; Phillip, William A.",
+      "database": "science",
+      "doi": "10.1126/science.1200488",
+      "source": "Science 333(6043), 712-717",
+      "title": "The future of seawater desalination: energy, technology, and the environment",
+      "url": "https://doi.org/10.1126/science.1200488",
+      "year": 2011
+    },
+    {
+      "authors": "Greenlee, Lauren F.; Lawler, Desmond F.; Freeman, Benny D.; Marrot, Benoit; Moulin, Philippe",
+      "database": "elsevier",
+      "doi": "10.1016/j.watres.2009.03.010",
+      "source": "Water Research 43(9), 2317-2348",
+      "title": "Reverse osmosis desalination: water sources, technology, and today's challenges",
+      "url": "https://doi.org/10.1016/j.watres.2009.03.010",
+      "year": 2009
+    },
+    {
+      "authors": "Shannon, Mark A.; Bohn, Paul W.; Elimelech, Menachem; Georgiadis, John G.; Marinas, Benito J.; Mayes, Anne M.",
+      "database": "nature",
+      "doi": "10.1038/nature06599",
+      "source": "Nature 452(7185), 301-310",
+      "title": "Science and technology for water purification in the coming decades",
+      "url": "https://doi.org/10.1038/nature06599",
+      "year": 2008
+    },
+    {
+      "authors": "Liu, Chao; Wang, Wei; Yang, Bo; Xiao, Kang; Zhao, Haizeng",
+      "database": "elsevier",
+      "doi": "10.1016/j.watres.2021.116976",
+      "source": "Water Research 195, 116976",
+      "title": "Separation, anti-fouling, and chlorine resistance of the polyamide reverse osmosis membrane: from mechanisms to mitigation strategies",
+      "url": "https://doi.org/10.1016/j.watres.2021.116976",
+      "year": 2021
+    },
+    {
+      "authors": "Yao, Yujian; Zhang, Pingxia; Jiang, Chao; DuChanois, Ryan M.; Zhang, Xuan; Elimelech, Menachem",
+      "database": "nature",
+      "doi": "10.1038/s41893-020-00619-w",
+      "source": "Nature Sustainability 4(2), 138-146",
+      "title": "High performance polyester reverse osmosis desalination membrane with chlorine resistance",
+      "url": "https://doi.org/10.1038/s41893-020-00619-w",
+      "year": 2021
+    },
+    {
+      "authors": "Werber, Jay R.; Osuji, Chinedum O.; Elimelech, Menachem",
+      "database": "nature",
+      "doi": "10.1038/natrevmats.2016.18",
+      "source": "Nature Reviews Materials 1, 16018",
+      "title": "Materials for next-generation desalination and water purification membranes",
+      "url": "https://doi.org/10.1038/natrevmats.2016.18",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Reverse osmosis plants face a chemical contradiction. Chlorine disinfects feed water and suppresses biofouling in pipes, tanks and pretreatment. The same chlorine destroys the polyamide skin that makes reverse osmosis selective. Operators therefore chlorinate upstream and then remove chlorine before membranes. A failure in that sequence can age a membrane train in days rather than years [1][2].\n\nThe problem is not simply that chlorine is an oxidant. Polyamide reverse osmosis membranes tolerate wide pH cleaning and high pressure. Their weakness is specific: free chlorine attacks amide nitrogen and aromatic rings in the thin selective layer. Damage raises water flux, lowers salt rejection and eventually makes permeate unusable. Why does a disinfectant measured in fractions of a milligram per litre cause such disproportionate harm? [1][3].\n\nThin-film composite membranes separate functions across layers. A polyester support gives strength, a polysulfone layer gives a smooth porous base, and a polyamide film only tens to hundreds of nanometres thick gives selectivity. That film is formed by interfacial polymerisation of m-phenylenediamine and trimesoyl chloride. Its crosslinked aromatic amide network rejects salt while allowing water transport. It also presents the exact nitrogen chemistry chlorine attacks [4][5].\n\nDesalination expanded because such membranes reject more than 99 percent of sodium chloride at practical pressures. Energy recovery and larger elements reduced cost, but fouling and chemical tolerance remained limiting. Biofilms raise pressure drop and cleaning frequency. Chlorination controls biology upstream, yet residual oxidant must not reach polyamide. Plant design therefore separates disinfection from separation in space and time [1][6][7].\n\nThis article develops a novel quantitative account of that separation. It links hypochlorous acid speciation, N-chlorination, Orton rearrangement, amide hydrolysis, exposure dose and salt passage. The aim is to explain operating rules that can look overly cautious. A contribution should show why 0.1 milligram per litre is not negligible, why pH changes damage rate, and why rejection percentages hide large leakage changes.\n\nThree claims organise the argument. First, molecular damage begins at amide nitrogen and becomes irreversible when chlorine migrates to the aromatic ring or bonds hydrolyse. Second, dose is concentration multiplied by time, so tiny residuals accumulate. Third, dechlorination is a safety-critical chemical barrier, not an optional polishing step. Together those claims explain membrane autopsies, flux increases and sudden rejection loss [1][2][3].\n\nAlternatives are part of the story. Ultraviolet disinfection, chloramination, ozone with quenching, and improved pretreatment can reduce free chlorine exposure. Chlorine-resistant polyester and surface-modified polyamide membranes are active research directions. None removes the need to understand the incumbent polyamide chemistry. Most installed capacity still depends on protecting aromatic polyamide from oxidants [8][9].\n\nSeawater adds bromide to the oxidant system. Free chlorine oxidises bromide to hypobromous acid and related bromine species. Those species can attack polyamide and form brominated products. A chlorine analyser reading therefore does not fully describe oxidant identity in seawater. Desalination chemistry must track halogen speciation, not only dose. That complexity strengthens the case for complete dechlorination before membranes [1][8].\n\nWastewater reuse raises a different mixture. Ammonia converts free chlorine toward chloramines, while organic matter consumes oxidant and forms by-products. Membranes may see lower free chlorine but longer chloramine exposure. Biofouling pressure is high because nutrients remain after pretreatment. Operators balance disinfection, by-product formation and membrane life in a narrower window. Molecular mechanism helps separate those competing risks [1][6].\n\nHousehold reverse osmosis shows the same chemistry at small scale. A carbon prefilter removes chlorine before a membrane cartridge. When carbon exhausts, municipal chlorine reaches polyamide and rejection falls. Users may blame the membrane rather than the neglected prefilter. The plant-scale lesson repeats in a kitchen: oxidant barrier maintenance is membrane protection. Scale changes, amide chemistry does not [4].\n\nNext-generation membrane research often promises chlorine tolerance. Werber, Osuji and Elimelech placed chlorine resistance among materials challenges for desalination and purification. A tolerant membrane could simplify pretreatment and allow stronger biofouling control. It must still reject salt, resist fouling, survive cleaning and be manufactured as defect-free modules. Laboratory coupons are only the first step toward that system [10].\n\nThis article also distinguishes damage from fouling and scaling. Fouling deposits material on the surface and usually lowers flux. Scaling precipitates minerals and raises differential pressure or salt passage. Oxidation chemically loosens the selective layer and can raise flux. Cleaning can remove deposits but cannot rebuild amide bonds. Correct diagnosis prevents aggressive cleaning from compounding oxidative injury [3][8].\n\nBoron removal illustrates why small selectivity losses matter. Boric acid is weakly charged at neutral pH and passes reverse osmosis more readily than sodium chloride. Irrigation and drinking-water targets can require high pH second-pass treatment. Oxidised membranes lose the margin needed for boron, chloride and trace contaminants. A plant may meet bulk conductivity yet fail a specific ion target. Chemical damage therefore appears first where separation was hardest [5][6].\n\nMembrane life is an economic and environmental variable. Elements contain polymer, spacers, adhesives and fibreglass shells that are difficult to recycle. Premature replacement consumes materials and creates waste. Extending life through oxidant control is both cost saving and waste prevention. Conversely, excessive pretreatment chemical use has its own footprint. Optimisation balances membrane life against disinfection and dechlorination burdens [1][6].\n\nOperator training is part of the chemical barrier. Staff must recognise that clear water can still contain membrane-damaging oxidant. They must know why bisulfite pumps, analysers and interlocks are critical. Shift handover should record chlorine excursions by concentration, pH and duration. Without that record, later autopsy findings look mysterious. Knowledge continuity protects membranes as surely as dosing equipment [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Free chlorine in water is mainly hypochlorous acid, HOCl, and hypochlorite ion, OCl-, linked by an acid dissociation constant near pH 7.5. Below that pH, neutral HOCl dominates and penetrates and reacts more readily. Above it, charged hypochlorite dominates and attack is generally slower, though not absent. Chlorine gas, sodium hypochlorite and calcium hypochlorite all feed the same equilibrium after dosing. Reporting total free chlorine without pH therefore omits a key reactivity variable [1].\n\nFully aromatic polyamide contains secondary amide groups, -CO-NH-, joining aromatic rings. Hydrogen bonding between amide groups helps pack chains and restrict free volume. HOCl can chlorinate amide nitrogen, replacing N-H with N-Cl. That N-chlorination removes a hydrogen-bond donor and changes chain conformation. Water flux may rise and salt rejection fall before any backbone bond has broken [2][3].\n\nEarly N-chlorination can be reversible under alkaline conditions. Hydroxide can remove chlorine from nitrogen and restore amide groups if rearrangement has not occurred. This reversibility explains partial recovery after prompt alkaline cleaning in some studies. It also creates a dangerous illusion that chlorine exposure is harmless. Time, acidity and repeated exposure push the system toward irreversible chemistry [2].\n\nThe Orton rearrangement moves chlorine from nitrogen to the aromatic ring, especially ortho or para positions. Ring-chlorinated amide is electronically altered and more vulnerable to hydrolysis. Acid promotes the rearrangement, so low-pH chlorine exposure is particularly damaging. Once chlorine sits on carbon in the ring, alkaline rinsing cannot simply restore the original polymer. The selective layer has been chemically rewritten [2][3].\n\nAmide hydrolysis then cuts chains. Water attacks weakened carbonyl-nitrogen bonds, producing carboxylic acid and amine end groups. Crosslink density falls, free volume rises and the film loosens. X-ray photoelectron spectroscopy shows chlorine uptake and oxygen enrichment after hypochlorite exposure. Infrared spectra lose amide bands as N-chlorination and hydrolysis proceed. Molecular damage thus leaves spectroscopic fingerprints before catastrophic failure [3].\n\nSemi-aromatic piperazine polyamide, used in many nanofiltration membranes, behaves differently. Its amide nitrogen is often tertiary and lacks the same N-H site. Chlorine uptake is lower and rejection loss is slower than in fully aromatic reverse osmosis film. That contrast supports the N-chlorination mechanism. It does not make nanofiltration membranes chlorine-proof, especially under acidic or prolonged exposure [3].\n\nSolution-diffusion theory translates chemistry into performance. Water flux rises with net pressure, while salt flux depends on concentration difference and salt permeability. Chlorine damage increases both water and salt permeability, but salt permeability often rises proportionally more. Operators may first notice higher normalised permeate flow. Rising permeate conductivity then confirms that selectivity, not only productivity, has changed [4][5].\n\nBiofouling pressure explains why chlorine remains attractive. Microorganisms colonise feed spacers and membrane surfaces, producing extracellular polymeric substances. Biofilms increase differential pressure, reduce flux and create local chemical gradients. Chlorination upstream suppresses growth in intakes and pretreatment. The challenge is to gain that benefit while ensuring oxidant is quenched before the first membrane element [1][6].\n\nDechlorination uses reducing agents such as sodium bisulfite or sodium metabisulfite. Bisulfite reacts rapidly with HOCl to form chloride and sulfate. Activated carbon can also remove free chlorine by surface reduction. Ultraviolet light can destroy chloramines in some systems. Each barrier needs monitoring because under-dosing leaves oxidant and over-dosing can feed microbial growth or waste chemical [1].\n\nInterfacial polymerisation creates a crumpled, heterogeneous film. Ridges and valleys increase surface area beyond the projected membrane area. Crosslink density varies with monomer diffusion and reaction time. Carboxylic acid groups remain where acyl chloride hydrolysed instead of forming amide. Those groups give surface charge and hydrophilicity. Chlorine attack therefore begins on a nonuniform network, not an ideal crystal [4][8].\n\nHydrogen bonding is a structural feature, not a minor interaction. Amide N-H donors and carbonyl acceptors align neighbouring chains. N-chlorination removes donors and introduces a bulky chlorine atom. Chain packing loosens and water pathways widen. Salt ions exploit the same free volume. Performance can change before mass loss or visible defects appear [2].\n\nDirect ring chlorination may occur alongside rearrangement. Electrophilic chlorine can substitute activated aromatic positions. The relative importance of direct attack and Orton migration depends on pH, chlorine species and polymer structure. Both routes place chlorine on carbon and alter amide electronics. For plant operation, the distinction matters less than irreversibility. For materials design, blocking reactive ring positions is a clear target [2][8].\n\nTemperature accelerates both disinfection and damage. Warm feed water increases biological growth and chemical reaction rates. It also changes water viscosity, flux and salt passage. Normalisation must separate temperature effects from oxidation. A summer flux rise may be thermal, while a salt passage rise after chlorine excursion is chemical. Trend analysis needs temperature-corrected data before conclusions are drawn [5][6].\n\nPressure can compact damaged film and mask injury temporarily. Higher net driving pressure raises water flux more than salt flux, improving apparent rejection. Operators may compensate for quality loss by raising pressure and energy use. That response hides selectivity loss until limits are reached. Normalised salt passage at reference conditions exposes the underlying chemistry. Performance guarantees therefore specify test conditions carefully [4][5].\n\nCoatings complicate the attack path. Some commercial membranes carry hydrophilic coatings that reduce fouling or chlorine access. Coating defects, ageing and cleaning can expose polyamide beneath. Sacrificial layers consume oxidant until their capacity is exhausted. Protection is then a capacity and integrity problem. A coated membrane still needs oxidant monitoring unless tolerance is proven for the full service dose [8].\n\nChloramine chemistry is slower but persistent. Monochloramine can chlorinate amide groups over long exposure, especially with metal catalysis or pH shifts. Dichloramine and trichloramine are more reactive and volatile. Utilities use chloramine for residual disinfection because it lasts longer in distribution. Membrane plants receiving chloraminated water must remove or manage it deliberately. Gentler does not mean compatible [1].\n\nOzone and ultraviolet treatment avoid a persistent chlorine residual at membranes when properly designed. Ozone must be quenched or decayed because it is also a strong oxidant. Ultraviolet light inactivates organisms but leaves no residual to suppress regrowth. Advanced oxidation can create radicals that damage polymers if carried over. Alternative disinfection shifts the barrier location and monitoring need. It does not repeal oxidant chemistry [1][7].\n\nConcentration polarisation raises salt concentration at the membrane wall. Water passes through, leaving rejected salt in a boundary layer. Higher wall concentration increases salt flux and scaling risk. Fouling and spacer design worsen polarisation. Oxidised, looser polyamide then leaks more salt from an already concentrated layer. Transport and chemistry multiply rather than merely add [4][5].\n\nSurface charge changes with pH and damage. Carboxylic acid groups deprotonate at neutral and alkaline pH, giving negative charge. That charge repels co-ions and influences rejection of charged species. Hydrolysis creates more carboxyl groups while loosening the network. Charge effects can partly mask structural damage for some ions. Neutral solutes and boron reveal free-volume change more directly [3][8].\n\nMetal catalysts can accelerate oxidant damage. Iron, copper and manganese deposits participate in redox cycling. They also foul membranes and create local pH or oxidant gradients. Pretreatment that removes metals protects against both fouling and oxidation. Autopsy elemental analysis should therefore look beyond chlorine. A chlorine excursion on a metal-fouled membrane may be unusually destructive [8]."
+    },
+    {
+      "title": "Method",
+      "text": "This study is a structured review and calculation analysis. Sources were selected for polyamide chlorine mechanisms, membrane performance, desalination context and mitigation strategies. Inclusion criteria favoured peer-reviewed reviews, mechanistic spectroscopy studies and papers reporting exposure conditions. Exclusion criteria removed vendor claims without dose or pH and fouling studies without chlorine chemistry. The selection protocol keeps molecular claims tied to stated exposure [1][2][3].\n\nThe first calculation estimates HOCl fraction from a pKa of 7.5. Fractions were calculated at pH 6.0, 6.5, 7.0, 7.5, 8.0 and 8.5. Activity coefficients, temperature and ionic strength were not modelled. Those factors shift the exact pKa in seawater and wastewater. The calculation still shows why acidic chlorination is more aggressive at equal total free chlorine.\n\nThe second calculation converts residual chlorine into cumulative dose. Dose in ppm-hours equals concentration in milligrams per litre multiplied by exposure hours. Scenarios included 0.05, 0.1, 0.5 and 1.0 milligram per litre for periods from one day to one year. Manufacturer tolerance values vary by membrane and conditions. The arithmetic therefore compares accumulation rates rather than declaring a universal safe dose.\n\nThe third calculation converts rejection into salt passage. Passage equals 100 minus rejection percentage. A fall from 99.5 to 98.0 percent raises passage from 0.5 to 2.0 percent, a fourfold increase. Feed concentration and recovery were held constant for comparison. Real permeate quality also depends on temperature, pressure, fouling and concentration polarisation.\n\nThe fourth calculation estimates bisulfite demand. One mole of bisulfite reduces one mole of HOCl, equivalent to one mole of chlorine as Cl2 in reporting convention. One milligram per litre as Cl2 therefore needs about 1.47 milligrams per litre of sodium bisulfite at stoichiometry. Practical dosing uses excess and feedback control. Oxygen, chloramines and mixing inefficiency change actual demand [1].\n\nLimitations are explicit. Accelerated ageing at high chlorine concentration may not scale linearly to years at low residual. pH, temperature, bromide, ammonia and organic matter change oxidant speciation. Membrane coatings and spacers alter local exposure. The analysis therefore identifies mechanisms, magnitudes and safeguards. It does not replace element manufacturer limits or site-specific pilot testing.\n\nSensitivity analysis tested pKa uncertainty. Shifting pKa from 7.3 to 7.7 changes HOCl fraction at pH 7.5 from about 39 to 61 percent. The direction of pH effect remains unchanged. Seawater ionic strength and temperature move the exact value. Operators should therefore use pH trends and residual measurements together. A single speciation table cannot replace plant instrumentation.\n\nDose scenarios were compared with accelerated ageing cautiously. High concentration for short time may favour different pathways than low concentration for years. Diffusion into the film, rearrangement time and hydrolysis time do not scale identically. Dose equivalence is a screening tool, not a kinetic law. Studies reporting concentration, pH, temperature and duration allow better comparison. Missing any one variable weakens transfer to plant conditions [3][8].\n\nSalt passage calculations were checked against recovery effects. Higher recovery concentrates feed along the membrane train and raises average salt concentration. Permeate quality can worsen without membrane damage if recovery or temperature rises. Normalisation models account for those operating variables. The simple passage ratio isolates chemical selectivity change at fixed conditions. Plant diagnosis must then add recovery, pressure and fouling corrections [5].\n\nBisulfite demand was treated as a minimum. Dissolved oxygen and other oxidants consume reducing agent. Poor mixing creates local under-dosing even when average dose is sufficient. Analyser lag can allow a chlorine slug to pass. Design therefore uses excess dose, static mixing, redundant measurement and interlocks. Stoichiometry sets the floor; control engineering provides the safety margin [1].\n\nEvidence quality was graded by exposure realism. Mechanistic studies on model polyamide identify bond changes. Coupon tests connect dose to flux and rejection. Pilot and full-scale autopsies show spatial patterns and competing fouling. Reviews integrate those levels but can hide condition differences. The analysis kept mechanism, coupon and plant evidence distinct before combining them [1][2][3].\n\nScenario analysis included excursion shapes, not only averages. A one-hour slug at 5 milligrams per litre gives 5 ppm-hours. A week at 0.05 milligram per litre gives about 8.4 ppm-hours. Peak concentration, pH and response time decide which event is worse. Average residual alone hides slugs. Data logging should preserve peaks and duration for later dose reconstruction.\n\nUncertainty in rejection measurement was considered. Conductivity meters drift, temperature compensation errs and feed concentration changes. Small rejection differences near 99 percent need careful calibration. Salt passage ratios amplify both real damage and measurement error. Confirmation uses normalised trends, laboratory analysis and element probing. A single conductivity reading should not condemn a membrane train.\n\nComparisons with chlorine-resistant materials required equal dose reporting. A polyester membrane tested at high concentration briefly may not equal years of chloramine exposure. Cleaning chemicals, pressure cycling and fouling must also be tested. The review treated promising materials as candidates, not proven replacements. That caution follows the gap between coupon performance and module service [9][10]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Speciation results show a steep pH effect. At pH 6.0, about 97 percent of free chlorine is HOCl. At pH 7.0, the fraction is about 76 percent. At pH 8.0, it falls to about 24 percent, and at pH 8.5 to about 9 percent. Equal analyser readings can therefore represent very different membrane attack rates. Acid cleaning after accidental chlorination is especially hazardous because it favours rearrangement [1][2].\n\nDose arithmetic removes the comfort of small numbers. A residual of 0.1 milligram per litre for 24 hours gives 2.4 ppm-hours. The same residual for one year gives about 876 ppm-hours. At 1 milligram per litre, 1000 ppm-hours accumulate in about 42 days. Evidence from accelerated studies cannot be converted by dose alone, but cumulative exposure explains why continuous traces matter [1][3].\n\nSalt passage arithmetic explains operator alarm. Rejection falling from 99.7 to 99.0 percent sounds minor. Passage rises from 0.3 to 1.0 percent, more than tripling salt leakage. A fall to 95 percent raises passage to 5 percent, nearly seventeen times the starting value. Permeate conductivity therefore responds dramatically to chemical damage that looks small in rejection language.\n\nFlux behaviour can mislead diagnosis. Chlorine-damaged membranes often produce more water at the same pressure because the polyamide loosens. That increase may be mistaken for successful cleaning. Normalised salt passage separates productivity from selectivity. A simultaneous rise in normalised permeate flow and salt passage is a classic oxidation signature. Fouling usually lowers flow, while oxidation can raise it [3].\n\nSpectroscopy supports the mechanism sequence. Do and co-workers found high bound chlorine relative to nitrogen in fully aromatic polyamide after hypochlorite treatment. Piperazine polyamide bound far less chlorine. Oxygen enrichment and carboxyl formation indicated amide hydrolysis. Infrared amide bands weakened or disappeared. Those findings connect N-chlorination to chain scission rather than mere surface contamination [3].\n\nReversibility has a time window. Prompt alkaline treatment may reverse N-chlorination before Orton rearrangement and hydrolysis dominate. Delayed or acidic conditions lock in ring chlorination. Repeated low-dose exposure can therefore be worse than a single brief excursion that is immediately quenched. Emergency response should stop oxidant, flush, and follow manufacturer guidance rather than acid clean blindly [2].\n\nDechlorination stoichiometry is small compared with consequence. Removing 1 milligram per litre as Cl2 needs only about 1.5 milligrams per litre sodium bisulfite in theory. Practical systems dose excess bisulfite and monitor oxidation-reduction potential or residual chlorine. Too little leaves oxidant; too much can create reducing conditions that support biofilm or interfere with instruments. Control quality matters more than chemical cost [1].\n\nActivated carbon offers a passive barrier but not an infinite one. Carbon reduces HOCl at its surface and adsorbs organics. Exhausted or channelled beds can pass chlorine without obvious pressure change. Carbon fines and microbial growth require management. Bisulfite injection with redundant analysers is easier to alarm and interlock. Many plants combine pretreatment, cartridge filtration and chemical quenching in series [1][6].\n\nChloramine is sometimes proposed as a gentler disinfectant. It is less reactive with polyamide than free chlorine but not harmless over long exposure. Chloramine formation also depends on ammonia and pH control. Ultraviolet disinfection avoids residual oxidant but gives no residual protection downstream. Ozone is powerful and must be destroyed before membranes. Each alternative moves risk rather than abolishing it [1][8].\n\nChlorine-resistant materials attack the molecular root. Polyester selective layers lack amide nitrogen and can tolerate chlorine better under stated conditions. Yao and co-workers reported high salt rejection and permeability after chlorine exposure for a polyester membrane. Surface coatings, grafted layers and sacrificial groups can shield polyamide. Trade-offs include flux, rejection, fouling, cost and long-term stability [8][9].\n\nMembrane autopsy closes the diagnostic loop. Dye tests reveal defects, while spectroscopy identifies chlorine and oxidation. Lead elements usually show worst damage because they meet oxidant first. Tail elements may suffer more scaling or fouling. That spatial pattern distinguishes chlorine excursion from uniform ageing. Preserving failed elements for autopsy is therefore evidence management, not waste storage [3].\n\nThe operational result is a barrier philosophy. Disinfect where biology must be controlled. Quench oxidant with redundant dosing and monitoring. Alarm on residual chlorine and oxidation-reduction potential before membranes. Trend normalised flow and salt passage together. Investigate excursions by dose, pH and duration. Those steps convert molecular chemistry into plant protection.\n\nLead-element damage is a powerful clue. The first elements in a pressure vessel meet the highest oxidant concentration. Bisulfite or carbon may quench some chlorine along the train, sparing later elements. Autopsy often finds oxidation strongest at the front. Scaling and fouling patterns differ by position and recovery. Position-resolved evidence can reconstruct an excursion even after analysers are reset [3].\n\nCleaning response separates reversible fouling from oxidation. Acid or alkaline cleaning removes scale, organics and biofilm to varying degrees. Flux may recover after cleaning while salt passage remains high if polyamide is oxidised. Repeated cleaning then adds chemical and mechanical stress without restoring selectivity. A membrane that cleans brighter but leaks salt has not been repaired. Performance data must guide cleaning decisions [8].\n\nEnergy cost rises when selectivity falls. Operators raise pressure, blend less permeate, add a second pass or replace elements early. Boron and chloride removal may fail before total dissolved solids alarms trigger. Product water quality specifications decide when damage becomes economic failure. Membrane replacement cost is only part of the loss. Downtime, disposal and lost production complete the account [5][6].\n\nMonitoring technology has limits. Oxidation-reduction potential is sensitive but not specific to free chlorine. Colorimetric analysers measure residual with reagent and sampling delays. Amperometric sensors need calibration and clean membranes of their own. Bisulfite excess can mask oxidant breakthrough if sampling points are poorly placed. Redundant, independent measurements reduce common-mode failure. Alarm logic should stop or divert flow before dose accumulates [1].\n\nPretreatment design can reduce chlorine need. Coagulation, media filtration, ultrafiltration and cartridge filtration remove particles and some organisms. Intake screening and shock chlorination control macrofouling without continuous membrane exposure. Good pretreatment lowers biofouling pressure and cleaning frequency. It also protects dechlorination equipment from solids. The cheapest chlorine molecule is the one never required near membranes [1][6].\n\nPolyester membranes show that amide nitrogen is not mandatory for selectivity. Ester linkages avoid N-chlorination, although hydrolysis and fouling still matter. Yao and co-workers achieved high rejection and chlorine tolerance in a polyester thin-film composite. Scale-up, module fabrication and long-term cleaning remain tests. A chlorine-tolerant membrane could allow residual disinfection through the train. That would redraw pretreatment design if durability holds [9].\n\nSurface modification tries to keep polyamide performance while shielding it. Grafted hydrophilic layers, graphene oxide, zwitterions and sacrificial reductants can consume or repel chlorine. Each layer adds transport resistance and possible delamination. Protection may fade as sacrificial groups exhaust. Reporting chlorine dose to failure is essential. A membrane surviving a brief dip test has not proven years of residual tolerance [8].\n\nRegulatory and public-health goals remain primary. Disinfection prevents waterborne disease and controls distribution biofilms. Membrane protection must not become an excuse for unsafe water. The engineering answer is separation: disinfect, then quench, then separate, then disinfect permeate as required. Each barrier has a defined place. Chemistry allows both safety and selectivity when sequence is respected [1][7].\n\nElement probing can locate damage within a vessel. Permeate conductivity is sampled from individual elements or positions. Lead elements with high passage point toward oxidant attack or feed-side defects. Tail elements with high passage suggest scaling, fouling or concentration effects. Probing turns a train-level alarm into a spatial diagnosis. It also prevents replacing every element when only front elements are oxidised.\n\nSpent membrane reuse is sometimes proposed after oxidation. Chlorine-loosened reverse osmosis film may behave like a nanofiltration membrane. It can reject dyes or multivalent ions while passing more salt. Such reuse needs integrity testing and a suitable application. Uncontrolled damage is variable, so performance must be certified element by element. Waste reduction is attractive only when separation duty matches the altered chemistry [8].\n\nDigital twins can integrate oxidant dose with performance trends. Sensors supply chlorine, pH, temperature, flow, pressure and conductivity. Models normalise flux and salt passage and accumulate exposure dose. Alarms can forecast remaining life under current residual. The model is only as good as sensor calibration and excursion records. Chemistry gives the twin variables worth tracking [1][8].\n\nProcurement specifications should state chlorine tolerance precisely. Maximum continuous residual, maximum cumulative dose, pH range and temperature belong together. Warranty terms often exclude oxidant damage, placing burden on plant records. Buyers should ask how tolerance was tested and whether coatings were present. A vague chlorine-resistant label invites dispute after failure. Precise chemistry protects both supplier and operator [8][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain chlorine damage to polyamide reverse osmosis membranes and the role of dechlorination. The method combined literature evidence with HOCl speciation, dose accumulation, salt passage and bisulfite calculations. The result is a molecular-to-plant chain. HOCl attacks amide nitrogen, Orton rearrangement and hydrolysis make damage irreversible, and tiny residuals accumulate into large dose.\n\nRejection percentages hide the severity of that damage. A fall from 99.5 to 98 percent quadruples salt passage. Rising flux with rising conductivity signals oxidation rather than successful cleaning. Prompt alkaline response may reverse early N-chlorination, but ring chlorination and chain scission cannot be rinsed away. Prevention is therefore far cheaper than cure.\n\nThe contribution is a quantitative safeguard framework linking pH, ppm-hours, salt passage and dechlorination stoichiometry. It explains why chlorine analysers, bisulfite dosing and interlocks are safety-critical. It also clarifies the promise and limits of chloramine, ultraviolet treatment, coatings and polyester membranes. Biology control and membrane protection must be designed together.\n\nConclusion: free chlorine and aromatic polyamide are chemically incompatible over time. Plants can use both only by separating them with reliable dechlorination and monitoring. Respecting speciation, dose and irreversibility turns a hidden molecular attack into a manageable operating risk. The membrane skin is thin; the chemistry protecting it must be robust.\n\nPlant guidance follows from the mechanism. Measure free chlorine and pH together. Dose bisulfite with mixing, excess and feedback. Interlock high residual or high oxidation-reduction potential. Trend normalised flow and salt passage as a pair. Preserve lead elements after excursions for autopsy. Those actions convert ppm-hours from an invisible accumulation into a controlled variable.\n\nResearch guidance is equally clear. Report chlorine species, concentration, pH, temperature and duration. Separate reversible N-chlorination from ring chlorination and hydrolysis. Test coatings and new polymers to cumulative doses that resemble service. Measure rejection as salt passage so small percentage changes are not understated. Compare energy, fouling and cleaning tolerance alongside chlorine survival.\n\nObjective, method, result and conclusion therefore form one chain. The objective was to explain chlorine incompatibility with polyamide reverse osmosis. The method joined mechanism to speciation, dose, passage and dechlorination calculations. The result is irreversible molecular damage from accumulated oxidant exposure. The conclusion is that disinfection and separation must be separated by a reliable chemical barrier.\n\nThe safeguard framework can be audited. Auditors can check chlorine and pH records, bisulfite inventory, analyser calibration and interlock tests. They can review normalised flow and salt passage trends after excursions. They can inspect whether lead elements were preserved for autopsy. Such audit turns membrane protection from intention into evidence. It also reveals weak points before product quality fails.\n\nFuture plants may relax the contradiction if chlorine-tolerant membranes mature. Polyester and shielded polyamide systems could allow residual disinfection through separation. Until module-scale life is proven, dechlorination remains the prudent barrier. Innovation should be adopted by dose-tested stages, not by label. The incumbent chemistry still governs most installed reverse osmosis capacity.\n\nObjective, method, result and conclusion align. The objective was to explain chlorine damage and dechlorination in polyamide reverse osmosis. The method joined mechanism with speciation, dose, salt passage and bisulfite calculations. The result is irreversible N-chlorination chemistry amplified by cumulative exposure. The conclusion is that disinfection and separation must remain chemically separated.\n\nFree chlorine is valuable where microorganisms must be controlled. Aromatic polyamide is valuable where salt must be rejected. The plant succeeds by giving each chemistry its own zone. Quench the oxidant, monitor the barrier, trend selectivity and respect cumulative dose. That discipline preserves a nanometre-thin film on which large water systems depend."
+    }
+  ],
+  "slug": "polyamide-reverse-osmosis-chlorine-n-chlorination-orton-rearrangement-dechlorination",
+  "tables": [
+    {
+      "caption": "Table 1. Hypochlorous acid fraction by pH, pKa 7.5",
+      "rows": [
+        [
+          "pH",
+          "HOCl fraction",
+          "OCl- fraction"
+        ],
+        [
+          "6.0",
+          "97%",
+          "3%"
+        ],
+        [
+          "6.5",
+          "91%",
+          "9%"
+        ],
+        [
+          "7.0",
+          "76%",
+          "24%"
+        ],
+        [
+          "7.5",
+          "50%",
+          "50%"
+        ],
+        [
+          "8.0",
+          "24%",
+          "76%"
+        ],
+        [
+          "8.5",
+          "9%",
+          "91%"
+        ]
+      ],
+      "source": "Author calculation using Henderson-Hasselbalch relation stated in Method"
+    },
+    {
+      "caption": "Table 2. Cumulative chlorine dose and salt passage consequences",
+      "rows": [
+        [
+          "Scenario",
+          "Dose or passage",
+          "Interpretation"
+        ],
+        [
+          "0.1 mg/L for 1 year",
+          "876 ppm-hours",
+          "Small residual, large accumulation"
+        ],
+        [
+          "1.0 mg/L for 42 days",
+          "1008 ppm-hours",
+          "Rapid excursion ageing"
+        ],
+        [
+          "Rejection 99.5% to 98.0%",
+          "Passage 0.5% to 2.0%",
+          "Fourfold salt leakage"
+        ],
+        [
+          "Rejection 99.7% to 95.0%",
+          "Passage 0.3% to 5.0%",
+          "About seventeenfold leakage"
+        ]
+      ],
+      "source": "Author calculation using dose and passage relations stated in Method"
+    }
+  ],
+  "title": "Polyamide reverse osmosis and chlorine: N-chlorination, Orton rearrangement and dechlorination"
+}
