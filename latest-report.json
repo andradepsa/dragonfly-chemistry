@@ -1,44 +1,36 @@
 {
   "approved": [
     {
-      "slug": "banana-peel-browning-faster-warm-fruit-bowl-beside-ripe-apples",
-      "title": "Banana peel browning faster in a warm fruit bowl beside ripe apples",
+      "slug": "salt-crystals-creeping-up-damp-brick-wall-through-winter",
+      "title": "Salt crystals creeping up a damp brick wall through winter",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
+      "bncc": "EM13CNT307",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:32:00Z",
-      "published_long": "25 December 2026, 23:32 UTC (GMT)",
-      "abstract": "A yellow banana left beside ripe apples in a warm bowl turns speckled and brown within two days. The objective of this review is to explain banana peel browning faster in a warm fruit bowl beside ripe apples through mechanism rather than folklore. The method compares established scientific sources, codes their claims against named variables and checks each prediction against ordinary observation. It separates temperature, ethylene exposure, oxygen access, peel damage so that cause is not confused with accompaniment. The results show that warmth and apple ethylene accelerate peel browning, while cool separated storage slows it markedly. Enzymes oxidise phenolic compounds in the peel, and brown polymers accumulate as membranes lose their careful compartmentation. Refrigeration slows the chemistry but can darken peel through chilling injury, a useful warning against simple rules. The conclusion is that separating bananas from ethylene sources and keeping them cool preserves peel colour longest. This contribution offers a ripening audit for bananas and neighbouring fruit for classrooms, households and curious observers. It links a familiar sight to measurable variables, declared uncertainty and decisions that can be improved. Safety, patience and honest recording are treated as part of the science, not as optional extras added afterwards.",
+      "published_at": "2026-12-25T23:34:00Z",
+      "published_long": "25 December 2026, 23:34 UTC (GMT)",
+      "abstract": "White salt crystals creep across a damp brick wall as winter heating dries its inner face. The objective of this review is to explain salt crystals creeping up a damp brick wall through winter through mechanism rather than folklore. The method compares established scientific sources, codes their claims against named variables and checks each prediction against ordinary observation. It separates ground moisture supply, salt load in brick and mortar, evaporation rate at the surface, pore size in the masonry so that cause is not confused with accompaniment. The results show that capillary water carries dissolved salts to the evaporation front, where crystals grow and damage surfaces. The white crust is called efflorescence when it forms on the surface. Crystals growing inside pores are more destructive, because their pressure can split brick and mortar. The conclusion is that controlling moisture entry matters more than brushing away the crystals it leaves behind. This contribution offers a moisture and salt audit for masonry walls for classrooms, households and curious observers. It links a familiar sight to measurable variables, declared uncertainty and decisions that can be improved. Safety, patience and honest recording are treated as part of the science, not as optional extras added afterwards.",
       "keywords": [
-        "banana ripening",
-        "ethylene",
-        "polyphenol oxidase",
-        "enzymatic browning",
-        "fruit storage",
-        "climacteric fruit"
+        "efflorescence",
+        "capillary rise",
+        "soluble salts",
+        "brick masonry",
+        "crystallisation",
+        "building moisture"
       ],
-      "code": "OcAmIOiNckMe"
+      "code": "mBLrt0rUiD48"
     }
   ],
-  "rejected": [
-    {
-      "file": "red-cabbage-juice-turning-pink-lemon-green-soap-water.json",
-      "reasons": [
-        "title too similar to published 'red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins' (title word overlap 64%/44%, must be under 50%; shared words: ['and', 'cabbage', 'green', 'juice', 'pink', 'red', 'soap']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: red-cabbage-juice-turning-pink-lemon-green-soap-water | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'red-cabbage-juice-colour-changes-vinegar-soap-anthocyanins' (title word overlap 64%/44%, must be under 50%; shared words: ['and', 'cabbage', 'green', 'juice', 'pink', 'red', 'soap']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 107655,
+  "batch_inbox_bytes": 53677,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-OcAmIOiNckMe"
+    "Dragonfly-mBLrt0rUiD48"
   ]
 }
