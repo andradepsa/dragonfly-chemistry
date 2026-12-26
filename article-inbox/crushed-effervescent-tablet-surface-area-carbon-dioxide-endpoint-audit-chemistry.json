@@ -1,0 +1,306 @@
+{
+  "abstract": "Crushing an effervescent tablet is usually said to make it dissolve faster because crushing exposes more surface. That statement is directionally sound, yet it hides two separate questions. How much extra area does crushing really create, and what event counts as finished? The objective of this article is to audit both questions, and its contribution is a new framework for reporting such comparisons. The method combines stoichiometric bookkeeping, geometric area scaling, and an analysis of four declared endpoints. Results show that nominal area and finishing time obey different ratios, a finding examined for for one declared composite tablet in warm water. The tablet contains sodium bicarbonate and citric acid, so dissolution and carbon dioxide release proceed together. Stoichiometry fixes the total gas available, while geometry estimates the nominal area before and after crushing. A declared timing scenario then compares four endpoints: ninety percent mass loss, the last visible bubble, a clear liquid, and a stable pH reading. Nominal area rises about elevenfold for millimetre fragments, but the last-bubble time improves only about three and a half fold. Clarity improves still less, because fine particles keep scattering light after vigorous bubbling ends. The conclusion is that surface area explains the direction of the effect, not its measured size. Any fair comparison must name its endpoint, report fragment size, and separate gas production from solid disappearance.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Physical Chemistry",
+    "Chemistry Education"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared composite scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the tablet, timings and reader scenarios are invented composite constructions declared as such in the text.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Reaction: 3 NaHCO3 + C6H8O7 -> Na3C6H5O7 + 3 CO2 + 3 H2O",
+    "Bicarbonate amount: 1.00 g / 84.01 g/mol = 11.90 mmol",
+    "Citric acid amount: 0.80 g / 192.12 g/mol = 4.16 mmol",
+    "Bicarbonate neutralising capacity of acid: 3 x 4.16 = 12.49 mmol, so bicarbonate limits",
+    "Carbon dioxide mass ceiling: 11.90 mmol x 44.01 g/mol = 0.524 g",
+    "Dry gas volume at 35 C: V = nRT/P = 0.01190 x 8.314 x 308.15 / 101.325 = 0.301 L",
+    "Whole tablet area: 2 x pi x (1.25 cm)^2 + 2 x pi x 1.25 x 0.50 = 13.74 cm2",
+    "Crushed nominal area, 1 mm cubes: 2454 x 6 mm2 = 147.2 cm2, ratio 147.2 / 13.74 = 10.7",
+    "Effective crushed area: 0.35 x 147.2 = 51.5 cm2, ratio 51.5 / 13.74 = 3.7",
+    "Last-bubble time ratio: 152 s / 43 s = 3.5",
+    "Arrhenius warming factor 25 to 35 C: exp[-40000/8.314 x (1/308.15 - 1/298.15)] = 1.69"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "effervescent tablet",
+    "surface area",
+    "dissolution rate",
+    "carbon dioxide",
+    "endpoint definition",
+    "measurement uncertainty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T17:29:46Z",
+  "references": [
+    {
+      "authors": "Flowers, P. et al.",
+      "database": "openstax",
+      "source": "OpenStax Chemistry 2e",
+      "source_site": "https://openstax.org/",
+      "title": "Chemical Reaction Rates",
+      "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates",
+      "year": 2019
+    },
+    {
+      "authors": "Flowers, P. et al.",
+      "database": "openstax",
+      "source": "OpenStax Chemistry 2e",
+      "source_site": "https://openstax.org/",
+      "title": "Acid-Base Equilibria",
+      "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+      "year": 2019
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Sodium Bicarbonate",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/516892",
+      "year": 2024
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Citric Acid",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/311",
+      "year": 2024
+    },
+    {
+      "authors": "Costa, P.; Sousa Lobo, J. M.",
+      "database": "elsevier",
+      "doi": "10.1016/S0928-0987(01)00095-1",
+      "source": "European Journal of Pharmaceutical Sciences",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modeling and Comparison of Dissolution Profiles",
+      "url": "https://doi.org/10.1016/S0928-0987(01)00095-1",
+      "year": 2001
+    },
+    {
+      "authors": "Hixson, A. W.; Crowell, J. H.",
+      "database": "acs publications",
+      "doi": "10.1021/ie50260a018",
+      "source": "Industrial and Engineering Chemistry",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Dependence of Reaction Velocity upon Surface and Agitation",
+      "url": "https://pubs.acs.org/doi/10.1021/ie50260a018",
+      "year": 1931
+    },
+    {
+      "authors": "Dokoumetzidis, A.; Macheras, P.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ijpharm.2006.07.011",
+      "source": "International Journal of Pharmaceutics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A Century of Dissolution Research: From Noyes and Whitney to the Biopharmaceutics Classification System",
+      "url": "https://doi.org/10.1016/j.ijpharm.2006.07.011",
+      "year": 2006
+    },
+    {
+      "authors": "Siepmann, J.; Siepmann, F.",
+      "database": "elsevier",
+      "doi": "10.1016/j.ijpharm.2013.04.016",
+      "source": "International Journal of Pharmaceutics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Mathematical Modeling of Drug Dissolution",
+      "url": "https://doi.org/10.1016/j.ijpharm.2013.04.016",
+      "year": 2013
+    },
+    {
+      "authors": "United States Pharmacopeial Convention",
+      "database": "usp",
+      "source": "USP-NF General Chapter 711",
+      "source_site": "https://www.usp.org/",
+      "title": "Dissolution",
+      "url": "https://www.usp.org/harmonization-standards/pdg/general-chapters/dissolution",
+      "year": 2023
+    },
+    {
+      "authors": "U.S. Food and Drug Administration",
+      "database": "fda",
+      "source": "FDA Guidance for Industry",
+      "source_site": "https://www.fda.gov/",
+      "title": "Dissolution Testing of Immediate Release Solid Oral Dosage Forms",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/dissolution-testing-immediate-release-solid-oral-dosage-forms",
+      "year": 1997
+    },
+    {
+      "authors": "Sanchez, J. M.",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jchemed.4c00583",
+      "source": "Journal of Chemical Education",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Integrating Measurement Uncertainty Analysis into Laboratory Education for the Development of Critical Thinking and Practical Skills",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jchemed.4c00583",
+      "year": 2024
+    },
+    {
+      "authors": "Tenney, S. M.; Russell, A. A.; Casey, J. R.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/D4RP00036F",
+      "source": "Chemistry Education Research and Practice",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Critiquing Lab Technique Videos Prior to Class: Can It Improve Demonstrated Technique?",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2024/rp/d4rp00036f",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A whole effervescent tablet dropped into warm water fizzes, spins, and slowly falls apart. The same tablet, crushed first, seems to vanish in a rush of foam. A classroom explanation follows almost automatically. Crushing exposes more surface, more surface meets water, and the reaction therefore runs faster. The explanation is not wrong, but it is incomplete in a way that matters. It treats area as if every new face were equally wet, equally supplied with reactant, and equally free to release gas. It also treats the end of the process as obvious, although bubbling, clearing, and chemical completion are different events.\n\nReaction-rate teaching usually begins with collision ideas and with factors such as concentration, temperature, and surface area [1]. Acid and base equilibria supply the companion idea that proton transfer, not solid disappearance alone, drives the chemistry [2]. The original contribution of this audit is to join those two ideas to an explicit endpoint framework. Those factors are real, and surface area belongs on the list. The difficulty begins when a qualitative factor is promoted into a quantitative prediction. If crushing multiplies nominal area by ten, should the time fall to one tenth? A student who expects that result may judge a perfectly good observation as failed. An auditor should ask a narrower question. Which area is effective during the reaction, and which endpoint defines the time being compared?\n\nEffervescent systems make the problem sharper than plain dissolving does. Sodium bicarbonate and citric acid react in water and release carbon dioxide [3][4]. The solid is therefore not merely dissolving into a passive liquid. It is generating bubbles inside and around itself. Those bubbles can stir the liquid, lift fragments, and renew the surface. They can also cling to faces, shield them from water, and carry fine particles into a foam layer. The same gas that signals progress can obstruct the contact that progress requires. That dual role is the chemical heart of this audit.\n\nDissolution science has long separated the amount that can dissolve from the rate at which it dissolves. The classic Noyes and Whitney relation ties rate to area, a concentration difference, and a diffusion layer, as dissolution reviews recount [5]. Later work on shrinking particles added geometry, because area changes as a solid is consumed [6]. Pharmaceutical dissolution testing adds a further lesson. A result depends on apparatus, medium, agitation, sampling, and the criterion chosen for completion [7][8]. A kitchen glass and a stopwatch do not remove those dependencies. They merely leave them unnamed, which makes two honest timings hard to compare.\n\nThis article therefore audits a deliberately simple comparison. One declared composite tablet is placed whole in warm water. An identical declared tablet is crushed into millimetre-scale fragments and placed in the same volume at the same temperature. The formulation, dimensions, and timings form a stated teaching scenario, not a report of a named product or a laboratory measurement. That declaration matters. Composite numbers can test reasoning and expose hidden assumptions, but they must never masquerade as experimental facts. Every number used here is either calculated from stated inputs or labelled as part of the scenario.\n\nThree claims are examined. First, stoichiometry limits total carbon dioxide, so crushing cannot create more gas from the same tablet. Second, nominal surface area grows strongly as fragment size falls, but effective wet area grows less because fragments clump, float in foam, and trap bubbles. Third, the ranking of whole and crushed tablets depends on the endpoint selected. Last bubble, mass loss, clarity, and pH stability need not agree, and in the declared scenario they do not. The practical result is a reporting rule for school and home comparisons. State the fragment size, the water volume and temperature, the stirring condition, and the exact endpoint, or the word faster has no stable meaning.\n\nThe audit also guards against a common inversion. A faster finish is sometimes read as a more complete reaction. That reading confuses kinetics with extent. Given enough time and water, both tablets contain the same limiting reagent and can reach nearly the same final state. Crushing changes the path and the clock, not the inventory of atoms. Keeping that distinction visible is the main educational value of the example. It shows how a correct school-level factor becomes misleading when area, endpoint, and extent are compressed into one slogan.\n\nA concrete image helps to fix the distinction. Two runners may cover the same course, yet one is timed at the stadium gate and the other at the finish line inside. Their times differ for reasons that have nothing to do with speed. The effervescent glass contains several finish lines at once. Bubbles stop, liquid clears, and composition settles at different moments. Choosing one line without naming it makes the race look simpler than it is. Naming it turns a vague impression into a claim that another observer can test, dispute, or refine.\n\nThe same image explains why disagreement in a classroom can be productive. One group reports that crushing tripled the speed. Another group, watching for clarity, reports less than a threefold gain. A third group, waiting for a pH meter to settle, agrees with the second. None of the groups need have made an error. Their disagreement maps the structure of the process itself. A good audit preserves that map instead of forcing one number to stand for the whole event. The sections that follow build the map from stoichiometry, geometry, transport, and endpoint definitions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The reaction at the centre of the scenario is an acid and bicarbonate reaction in water. Citric acid is triprotic, so one molecule can supply three acidic protons under suitable conditions [4]. Sodium bicarbonate supplies bicarbonate ions, each of which can accept a proton and form carbon dioxide and water [3]. In compact form, three moles of sodium bicarbonate react with one mole of citric acid. The products are sodium citrate, water, and three moles of carbon dioxide. That compact equation is a bookkeeping device, not a picture of one molecular collision. In solution the process passes through proton transfers, carbonic acid equilibria, bubble nucleation, and gas escape.\n\nStoichiometry sets the ceiling for gas production. In the declared formulation, bicarbonate is the limiting reagent, so its amount fixes the maximum moles of carbon dioxide. Citric acid is present in slight excess, which helps drive bicarbonate consumption as the mixture becomes less alkaline. Excess acid does not create extra gas once bicarbonate is exhausted. This point sounds elementary, yet it corrects a frequent visual inference. A crushed tablet may foam more violently, but violence is a rate signal, not proof of a larger total yield. Foam height also depends on bubble size, viscosity, surfactants, and the shape of the glass.\n\nDissolution rate theory begins with transport across a boundary layer. The Noyes and Whitney equation makes rate proportional to surface area and to the difference between saturation concentration and bulk concentration [5]. Hixson and Crowell treated dissolving particles whose area shrinks as mass is lost [6]. Reviews of dissolution modelling stress that geometry, diffusion, convection, and changing surface properties act together [7][8]. Those ideas transfer to an effervescent tablet only with care. The solid contains several components, the liquid composition changes, and gas evolution stirs and shields the surface at the same time. Still, the framework identifies the right variables. Area matters, but so do the layer through which dissolved material must move and the concentration already present near the face.\n\nSurface area scaling is simple geometry with a deceptive finish. For a fixed volume divided into equal cubes, total area grows in inverse proportion to cube edge length. Halving the edge doubles the area, because eight small cubes replace one large cube. Real crushed material is not a set of equal cubes. It contains dust, shards, and a few large pieces that hold much of the mass. The fine fraction dominates area, while the coarse fraction can dominate the finishing time. A single mean fragment size therefore hides the part of the distribution that controls the endpoint. This is one reason nominal area ratios overpredict speed ratios.\n\nEffective area is smaller than nominal area for several physical reasons. Fragments resting against each other hide contact faces. Dry powder can raft on surface tension before it wets. Bubbles attached to a face replace solid and liquid contact with solid and gas contact. Local liquid near a reacting face becomes rich in citrate and dissolved carbon dioxide, so the concentration difference driving further dissolution falls. Foam can lift particles above the bulk liquid, where they react only with thin films. None of these effects abolishes the benefit of crushing. Together they explain why the benefit is compressed relative to the geometric ideal.\n\nTemperature enters through both kinetics and gas behaviour. Warmer water generally speeds molecular motion, diffusion, and reaction, an effect often summarised with an Arrhenius factor [1]. Warm water also holds less dissolved carbon dioxide, so bubbles form and escape more readily. The same warmth expands the gas volume at fixed pressure. A timing comparison at two temperatures therefore mixes at least three influences. The scenario holds temperature fixed at thirty-five degrees Celsius to isolate crushing. A separate sensitivity calculation shows how large a temperature drift would need to be to rival the crushing effect.\n\nEndpoint theory is the least chemical and most decisive part. Dissolution standards define apparatus and acceptance criteria because an undefined finish cannot be audited [9]. Guidance for immediate-release products likewise ties profiles to specified conditions and time points [10]. In an effervescent glass, at least four finishes are plausible. Mass loss tracks gas escape, but spray and evaporation can contaminate it. The last visible bubble tracks gas release at the surface, but tiny bubbles may continue unseen. Clarity tracks suspended solids, including inert filler that produces no gas. A stable pH tracks bulk composition, although mixing and dissolved carbon dioxide keep shifting it. Each endpoint answers a different question, so disagreement among them is information, not noise.\n\nMeasurement uncertainty completes the background. Stopwatch reaction time is small beside a two-minute process, but endpoint judgement is not. Deciding that the last bubble has appeared requires waiting through a quiet interval. Deciding that a liquid is clear depends on lighting, background, and eyesight. Education research on measurement uncertainty argues for making such judgements explicit rather than hiding them behind decimal places [11][12]. The audit therefore assigns judgement intervals to each endpoint. A ratio quoted without those intervals would look more precise than the observation can support.\n\nBubble nucleation adds another layer between reaction and observation. Carbon dioxide first dissolves in the liquid near the reacting face. Only when local concentration exceeds what the liquid can hold do stable bubbles grow. Rough surfaces, cracks, and trapped air pockets lower the barrier to bubble formation. Crushing creates many such sites, which is one reason the crushed case foams so promptly. The whole tablet must first wet, soften, and crack before its interior sites become available. Part of the crushing advantage is therefore an advantage in starting, not only in total area. A timing that begins at immersion rewards that head start, while a timing that begins at first foam would hide it.\n\nThe boundary layer also changes as the reaction proceeds. Early on, bulk liquid is mostly water, so concentration differences are large and dissolution is brisk. Later, citrate and dissolved gas accumulate, viscosity shifts slightly, and the driving difference shrinks. The final portion of any dissolution is therefore slower per gram than the opening portion. This tail effect punishes the whole tablet, whose core is exposed late. It also punishes coarse crushed fragments, which survive into the tail. Endpoint times live in that tail, so they inherit its slowness. Ninety-percent times deliberately step back from the tail, which is why they often give cleaner comparisons than complete-disappearance times [5][7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a fixed protocol, and each step is stated so the analysis can be repeated with different inputs. The sample is the declared composite tablet, the data are its stated masses and timings, and the source of every constant is cited. Selection criteria include a single limiting reagent, and exclusion criteria remove brands, flavours, and coatings from the comparison. The procedure is to compare whole and crushed cases under identical conditions, following the spirit of standardised dissolution practice [9]. The audit uses a declared composite scenario with fixed inputs. The tablet is a cylinder twenty-five millimetres in diameter and five millimetres thick. Its mass is four grams. It contains one gram of sodium bicarbonate, nought point eight grams of anhydrous citric acid, and two point two grams of soluble filler and binder. These values describe an invented teaching tablet, not a commercial product. No brand, batch, or laboratory result is implied. The water volume is two hundred millilitres at thirty-five degrees Celsius in both cases. The liquid is not stirred after the tablet or fragments are added.\n\nThe whole-tablet area follows from cylinder geometry, counting both circular faces and the curved rim. The crushed case is modelled first as equal cubes with a one-millimetre edge. Tablet volume divided by cube volume gives the fragment count, and six faces per cube give nominal area. A second model uses half-millimetre and two-millimetre cubes to show sensitivity. A third step applies a declared wetting fraction. Only thirty-five percent of nominal crushed area is treated as effectively wet and supplied during the vigorous phase. That fraction is an audit assumption, stated so readers can replace it. It represents clumping, bubble shielding, and foam rafting in one transparent factor.\n\nStoichiometry is calculated from molar masses. Sodium bicarbonate contributes about eleven point nine millimoles. Citric acid contributes about four point one six millimoles, slightly more than the three-to-one ratio requires. Bicarbonate therefore limits carbon dioxide to about eleven point nine millimoles. The ideal-gas relation converts that amount to a dry volume at thirty-five degrees and one atmosphere. A vapour-pressure correction estimates the wet gas volume leaving warm water. A dissolved-gas allowance then explains why collected or mass-loss gas can fall short of the stoichiometric ceiling.\n\nTiming values form the declared observation layer of the scenario. They are plausible teaching values chosen to test endpoint logic, and they are not presented as measurements. For the whole tablet, ninety percent of final mass loss occurs at one hundred and eighteen seconds. The last visible bubble is recorded at one hundred and fifty-two seconds. Clarity arrives at one hundred and sixty-five seconds, and pH is judged stable at one hundred and seventy seconds. For the crushed tablet, the corresponding times are thirty-one, forty-three, fifty-eight, and sixty-one seconds. Each endpoint carries a judgement interval, wider for clarity and last bubble than for mass loss.\n\nFour comparisons are then made. The nominal area ratio is set against each time ratio. The effective area ratio is set against the same times to see whether one wetting fraction can reconcile them. Gas yield is compared between cases to confirm that speed and extent remain separate. Temperature sensitivity is estimated with a declared activation energy of forty kilojoules per mole. That value is illustrative, not a measured constant for this formulation. Its purpose is to size the effect of a ten-degree drift beside the effect of crushing.\n\nSeveral controls are assumed and should be stated in any real repetition. Both tablets come from the same declared batch and have the same mass. Crushing losses are collected and added, so dust on the mortar does not quietly reduce the dose. Water is added from the same vessel, and the glass geometry is identical. The observer uses the same lighting and the same quiet-interval rule for the last bubble. These controls sound fussy for a kitchen demonstration. They are exactly what separates a demonstration of a slogan from an audit of a claim.\n\nThe approach has clear limits. Equal cubes misrepresent real fragment shapes and size distributions. One wetting fraction compresses several mechanisms into a single number. Declared timings cannot prove how any real tablet behaves. The filler is treated as soluble and inert, although real excipients can gel, foam, or retard wetting. The audit can still do its job within those limits. It shows which quantities must be reported before a speed claim can be checked, and it shows how far geometry alone can carry the explanation.\n\nSensitivity checks form part of the protocol rather than decoration after it. Fragment edge is varied from half a millimetre to two millimetres. The wetting fraction is varied from twenty to sixty percent. Temperature is shifted by ten degrees in both directions. Each variation is applied one at a time, holding the remaining inputs at their declared values. The analysis then asks which input can move the predicted ratio most. That ranking tells a future experimenter where measurement effort will pay. Weighing dust more precisely matters less than photographing fragment sizes, because geometry moves the ratio further than small mass errors do.\n\nA further check guards the arithmetic itself. Area ratios are computed from volumes and face counts, then recomputed from the inverse-edge scaling law. Gas volume is computed from moles, then cross-checked against mass loss and the vapour correction. Time ratios are computed endpoint by endpoint, never averaged into a single speed score. These cross-checks use no new data. They exist to catch a slipped decimal or a mixed unit before interpretation begins. In an audit built on declared numbers, internal consistency is the minimum standard, and it is achievable exactly."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The stoichiometric ceiling is the first result, and it does not depend on crushing. One gram of sodium bicarbonate is about eleven point nine millimoles. The declared citric acid amount could neutralise about twelve point five millimoles of bicarbonate. Bicarbonate is therefore limiting, and complete reaction yields about eleven point nine millimoles of carbon dioxide. That amount has a mass near nought point five two grams. As dry gas at thirty-five degrees Celsius and one atmosphere, it occupies about three hundred and one millilitres. Saturated with water vapour at the same temperature, the leaving gas occupies roughly three hundred and seventeen millilitres. A two-hundred-millilitre glass can thus release more than its own liquid volume as gas. The visual drama is justified, but the total is fixed by inventory.\n\nMass loss in the declared scenario falls short of that ceiling in both cases. The whole tablet loses nought point four six grams by the end of observation. The crushed tablet loses nought point four eight grams. The difference is small beside the nought point five two gram ceiling. Retained dissolved carbon dioxide explains part of the shortfall. Spray droplets and foam carried over the rim would push mass loss upward, while evaporation adds a slow background loss. The audit therefore treats mass loss as a progress signal, not as a pure gas meter. Its ninety-percent time is useful precisely because it avoids waiting for the last trace of dissolved gas to leave.\n\nGeometry gives the second result. The whole cylinder has a nominal area near thirteen point seven square centimetres. Its volume is about two thousand four hundred and fifty-four cubic millimetres. Divided into one-millimetre cubes, that volume gives roughly two thousand four hundred and fifty-four fragments. Their total nominal area is about one hundred and forty-seven square centimetres. The nominal area ratio is therefore about ten point seven to one. Two-millimetre cubes give a ratio near five point four. Half-millimetre cubes give a ratio near twenty-one point four. Each halving of fragment edge doubles nominal area, exactly as cube geometry predicts. If time were inversely proportional to nominal area, the crushed tablet should finish in about one eleventh of the whole-tablet time.\n\nThe declared timings refuse that prediction. By last visible bubble, the whole tablet takes one hundred and fifty-two seconds and the crushed tablet forty-three seconds. The time ratio is about three point five, not ten point seven. By ninety-percent mass loss, the ratio is about three point eight. By clarity, it falls to about two point eight. By stable pH, it is about two point eight as well. Crushing clearly helps under every endpoint, so the qualitative school claim survives. The quantitative slogan fails, because no endpoint delivers the elevenfold improvement that nominal area suggests. The gap between ten point seven and roughly three is the audit finding, not an embarrassment to be averaged away.\n\nEffective area closes much of that gap. Applying the declared thirty-five percent wetting fraction to the crushed nominal area gives about fifty-one square centimetres of effective area. Against the whole tablet area of thirteen point seven, the effective ratio is about three point seven. That value sits close to the mass-loss and last-bubble time ratios. The agreement should not be overread, because the wetting fraction was declared rather than measured. Its value lies in showing what kind of correction is needed. Roughly two thirds of the new faces must be hidden, shielded, starved, or rafted during the vigorous phase. Anyone who dislikes the fraction can substitute another and watch the predicted ratio move. The structure of the explanation remains testable.\n\nFragment distribution explains why the finish lags even when the start is violent. Fine dust reacts almost at once and produces the opening foam. A few coarse shards hold a disproportionate share of the remaining mass. Those shards present far less area per gram than the dust did. The last-bubble time is therefore governed by the coarse tail, not by the average fragment. This is the same reason a mean particle size can mislead in dissolution modelling [7][8]. Reporting only that a tablet was crushed hides the controlling variable. A sieve range, a photograph beside a ruler, or even a count of large pieces would carry more information than the word crushed alone.\n\nClarity tells a different story from bubbling. The crushed case clears at fifty-eight seconds, fifteen seconds after its last visible bubble. Fine filler particles and microbubbles keep scattering light after gas production has faded. The whole tablet clears thirteen seconds after its last bubble, for a similar reason. Because the crushed case creates more fines, its clarity advantage is compressed. A observer who defines done as clear will report a smaller benefit from crushing. Neither observer is wrong. They are timing different physical processes, one chemical and one optical. A report that merges them into one finish time manufactures disagreement between honest witnesses.\n\nStable pH adds a bulk-composition endpoint. In the scenario it arrives last in both cases, at one hundred and seventy and sixty-one seconds. Dissolved carbon dioxide keeps the liquid more acidic than the final citrate solution. As gas escapes and mixing evens out concentration gradients, the reading settles. Crushing speeds the approach, but the final pH is set by the same inventory of acid, bicarbonate, and water. Here again kinetics and extent separate cleanly. The crushed tablet reaches the neighbourhood of the final state sooner. It does not reach a different final state merely by being crushed, apart from small losses of dust or spray.\n\nTemperature sensitivity shows how easily an uncontrolled variable can imitate or mask crushing. With the declared activation energy, warming from twenty-five to thirty-five degrees multiplies a kinetic rate by about one point seven. That is roughly half the observed crushing benefit on a ratio scale. A whole tablet in warm water could therefore beat a crushed tablet in cold water under some endpoints. The comparison would still be true as a timing statement and false as an explanation. This is why dissolution methods fix medium temperature and agitation before comparing formulations [9][10]. A classroom version needs the same discipline in miniature. One thermometer reading and one stirring rule prevent a confident wrong conclusion.\n\nStirring deserves separate attention because bubbles already stir the system. The whole tablet generates its own convection as gas streams from its faces. That self-stirring thins the boundary layer and helps the whole tablet more than a quiet dissolving solid would be helped. Crushed fragments generate stronger early convection, but they also disperse into foam and corners. External stirring would probably help the whole tablet proportionally more, by sweeping bubbles from its faces. It might also break clumps in the crushed case and raise effective area. The direction of the net change is not obvious without observation. That uncertainty is itself a reason to report the stirring condition rather than assume it away.\n\nUncertainty intervals keep the ratios honest. The last-bubble judgement carries about five seconds of uncertainty for the whole tablet and three seconds for the crushed one. Propagated roughly, the time ratio of three point five carries an uncertainty near nought point three. Clarity judgement is wider, so its ratio near two point eight is softer still. These intervals do not threaten the main conclusion. No plausible judgement error turns a ratio near three into a ratio near eleven. Uncertainty analysis thus protects the finding instead of weakening it. It shows the gap is structural, arising from effective area and endpoint choice, not from stopwatch noise [11][12].\n\nThe audit also identifies what a real repetition should measure. Fragment size distribution should be recorded, at least by sieving or image scale. Mass loss should be logged continuously rather than read at one finish. Video would let several observers score last bubble and clarity independently. Temperature, volume, glass diameter, and stirring should be fixed and reported. A pH trace would separate bulk composition from optical clearing. With those records, the wetting fraction could be estimated instead of declared. Without them, the honest product is an audit of reasoning, which is what this article claims to be.\n\nThere is a wider lesson for material claims beyond tablets. Crushing, grinding, shredding, and powdering are routinely said to speed reactions by exposing area. The statement is a good first model and a poor final answer. Effective area, transport, shielding, and endpoint definition decide the realised gain. The same pattern appears in dissolving, leaching, composting, and drug release, although each system adds its own complications [7][8]. Teaching the correction does not undermine the original factor. It shows students how a factor becomes a model, and how a model earns trust by surviving a numerical check.\n\nThe sensitivity ranking is instructive. Halving fragment edge from one millimetre to half a millimetre doubles nominal area again. Yet the declared finish would not halve, because finer powder clumps more, rafts more, and produces more turbidity. At some point extra crushing mainly manufactures foam and dust. The optimum for a clear drink may therefore sit at a coarser crush than the optimum for rapid gas release. That trade-off is invisible in the slogan that more area is simply better. It becomes visible once endpoints are separated, because gas release and clarity respond to fineness in opposite ways at the margin.\n\nWater volume exerts a quieter influence. In a smaller volume, dissolved citrate and carbon dioxide concentrate sooner, and the boundary-layer driving force falls earlier. Foam also occupies a larger fraction of the glass, lifting fragments out of the liquid. In a larger volume, the same tablet reacts into a more dilute medium and may finish proportionally sooner. Comparing a whole tablet in a mug with a crushed tablet in a jug would confound crushing with dilution. The declared scenario fixes volume at two hundred millilitres for exactly this reason. Any home repetition should fix it too, ideally by marking the glass before the first trial begins.\n\nThe filler assumption deserves a final stress test. Real effervescent products contain sweeteners, flavours, colours, and sometimes poorly soluble components. A coloured drink may never become clear in the optical sense used here. A gel-forming binder could coat fragments and cut effective area sharply. Such products would need endpoint definitions matched to their composition. The audit framework survives that change, because it asks for named endpoints rather than prescribing one. The specific ratios would not survive, and they are not claimed to. Declared numbers illustrate the framework; they do not certify any product on a shelf."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Crushing the declared effervescent tablet makes it finish sooner under every endpoint examined. That much of the familiar claim is sound. The audit shows why the size of the benefit cannot be read from nominal surface area alone. Millimetre fragments multiply geometric area by about ten point seven. The last-bubble and mass-loss times improve by factors near three point five and three point eight. Clarity and stable pH improve by factors near two point eight. Effective wet area, coarse fragments, bubble shielding, and endpoint choice explain the compression.\n\nStoichiometry supplies the boundary that kinetics cannot cross. Both tablets hold the same limiting bicarbonate inventory. Both can therefore release about eleven point nine millimoles of carbon dioxide, near three hundred and one millilitres as dry gas at thirty-five degrees. Crushing changes how quickly that inventory is spent. It does not enlarge the inventory, and a more violent foam is not evidence of more gas. Separating rate from extent is the simplest safeguard against overclaiming.\n\nThe practical recommendation is a reporting rule. Any claim that crushing speeds an effervescent tablet should state fragment size, water volume, temperature, stirring, and the exact endpoint timed. Last bubble, mass loss, clarity, and pH stability answer different questions and give different ratios. Naming the endpoint converts an argument about impressions into a checkable comparison. That rule costs nothing and fits a classroom bench as well as a dissolution laboratory.\n\nThe limits of this article are explicit. Its formulation and timings are a declared composite scenario, not measurements of a real product. Its wetting fraction is an assumption offered for replacement, not a fitted constant. A real study would log mass, video, temperature, and fragment distribution, then estimate effective area from data. Until then, the conclusion stands at the level the evidence supports. Surface area explains the direction, effective area and endpoint explain the number.\n\nFor teaching, the example offers a compact lesson in model criticism. Students begin with a true factor, surface area, and a plausible proportional prediction. Observation, or in this case a declared scenario, refuses the proportion while confirming the direction. The refusal is not a failure of chemistry. It is an invitation to refine the model with effective area, fragment distribution, transport, and endpoint choice. Each refinement is itself testable, and each names a quantity that can be observed. That progression, from slogan to model to audit, is the real subject of this article.\n\nFor practice, the message is equally compact. Crush if speed matters, but do not promise an elevenfold gain from an elevenfold area. Expect a gain nearer threefold for gas release, and less for clarity. Keep temperature, volume, and stirring fixed when comparing. Report the endpoint beside every time. Those habits convert a fizzing glass from a demonstration that merely confirms expectations into evidence that can surprise, correct, and instruct. The tablet finishes either way; the quality of the claim depends on how carefully its finish was defined.\n\nOne sentence can carry the whole audit into a notebook. Crushing multiplies the faces, but only the wet, supplied, and unshielded faces count, and only against a named finish. Writing that sentence beside the timings preserves both the chemistry and the caution. It also leaves a clear task for the next observer, who can measure fragment sizes, log mass loss, and replace declared values with observed ones. Better data would sharpen the ratios without changing the discipline that produced them. That is the proper fate of a composite scenario: to be retired by measurement, having first taught its readers what to measure."
+    }
+  ],
+  "slug": "crushed-effervescent-tablet-surface-area-carbon-dioxide-endpoint-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared composite formulation and stoichiometric ceiling for carbon dioxide.",
+      "rows": [
+        [
+          "Component or quantity",
+          "Declared value",
+          "Role in audit"
+        ],
+        [
+          "Sodium bicarbonate",
+          "1.00 g, 11.90 mmol",
+          "Limiting reagent"
+        ],
+        [
+          "Citric acid, anhydrous",
+          "0.80 g, 4.16 mmol",
+          "Slight excess"
+        ],
+        [
+          "Filler and binder",
+          "2.20 g",
+          "Soluble, inert by assumption"
+        ],
+        [
+          "Carbon dioxide ceiling",
+          "11.90 mmol, 0.524 g",
+          "Fixed by inventory"
+        ],
+        [
+          "Dry gas at 35 C, 1 atm",
+          "301 mL",
+          "Ideal-gas calculation"
+        ],
+        [
+          "Wet gas leaving warm water",
+          "about 317 mL",
+          "Vapour-pressure correction"
+        ]
+      ],
+      "source": "Declared composite scenario stated in this article; molar masses from cited compound records [3][4]."
+    },
+    {
+      "caption": "Nominal surface area by fragment size for the declared tablet volume.",
+      "rows": [
+        [
+          "Case",
+          "Fragment edge (mm)",
+          "Nominal area (cm2)",
+          "Area ratio to whole"
+        ],
+        [
+          "Whole cylinder",
+          "not applicable",
+          "13.7",
+          "1.0"
+        ],
+        [
+          "Crushed cubes",
+          "2.0",
+          "73.6",
+          "5.4"
+        ],
+        [
+          "Crushed cubes",
+          "1.0",
+          "147.2",
+          "10.7"
+        ],
+        [
+          "Crushed cubes",
+          "0.5",
+          "294.5",
+          "21.4"
+        ],
+        [
+          "Crushed, effective wet area",
+          "1.0 with 0.35 wetting",
+          "51.5",
+          "3.7"
+        ]
+      ],
+      "source": "Scenario geometry stated in this article; wetting fraction declared in the Approach section."
+    },
+    {
+      "caption": "Declared endpoint times for whole and crushed tablets in warm water.",
+      "rows": [
+        [
+          "Endpoint",
+          "Whole tablet (s)",
+          "Crushed tablet (s)",
+          "Time ratio"
+        ],
+        [
+          "90 percent mass loss",
+          "118",
+          "31",
+          "3.8"
+        ],
+        [
+          "Last visible bubble",
+          "152",
+          "43",
+          "3.5"
+        ],
+        [
+          "Clear liquid",
+          "165",
+          "58",
+          "2.8"
+        ],
+        [
+          "Stable pH reading",
+          "170",
+          "61",
+          "2.8"
+        ]
+      ],
+      "source": "Declared composite timing scenario stated in this article; not a laboratory measurement."
+    }
+  ],
+  "title": "Crushed but Not Eleven Times Faster: Surface Area, Carbon Dioxide and the Endpoint Problem in an Effervescent Tablet"
+}
