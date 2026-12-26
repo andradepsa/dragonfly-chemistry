@@ -1,102 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "nail-polish-remover-softening-foam-cup-into-sticky-puddle",
-      "title": "Nail polish remover softening a foam cup into a sticky puddle",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:14:00Z",
-      "published_long": "26 December 2026, 00:14 UTC (GMT)",
-      "abstract": "A bulky foam cup can collapse into a spoonful of sticky residue after a splash of remover. The objective of this review is to explain that collapse as acetone dissolving polystyrene rather than melting it. The method involves comparing polymer and solvent sources, then coding each claim against named variables such as solvent type, acetone concentration, foam density, temperature, contact area and polymer type. The results show that solvent separates polymer chains, the trapped gas escapes, and only the small polymer mass remains. Contrasts between plain water and acetone based remover, and between diluted remover and pure acetone, separate the proposed mechanism from rival explanations, while foam density marks a further boundary condition. The conclusion is that solvent compatibility predicts which plastics survive which household liquids. Therefore this contribution offers a solvent compatibility audit that turns a startling collapse into a testable prediction table for household plastics in ordinary household and classroom settings.",
-      "keywords": [
-        "acetone",
-        "polystyrene foam",
-        "dissolution",
-        "solvent polarity",
-        "polymer",
-        "expanded polystyrene"
-      ],
-      "code": "1iQ5qagh8KTS"
-    },
-    {
-      "slug": "onion-slices-making-eyes-water-while-chopping-for-dinner",
-      "title": "Onion slices making eyes water while chopping for dinner",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT104",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:12:00Z",
-      "published_long": "26 December 2026, 00:12 UTC (GMT)",
-      "abstract": "A freshly cut onion can summon tears from across the chopping board within seconds. The objective of this review is to explain how cutting releases a volatile irritant that reaches the eyes through air. The method involves comparing sources on allium sulfur chemistry and enzyme pathways, then coding each claim against named variables such as knife sharpness, onion temperature, ventilation, chopping speed and onion variety. The results show that ruptured cells mix enzymes with sulfur precursors, generating a gas that dissolves in tear film and triggers nerve endings. Contrasts between razor sharp blade and blunt crushing blade, and between chilled onion from the fridge and warm onion from the counter, separate the proposed mechanism from rival explanations, while ventilation marks a further boundary condition. The conclusion is that effective remedies interrupt gas formation, divert the plume or shield the eyes. Therefore this contribution offers a chopping board audit that ranks tear remedies by the chemical step each one interrupts in ordinary household and classroom settings.",
-      "keywords": [
-        "onion tears",
-        "syn-propanethial-S-oxide",
-        "lachrymator",
-        "allium chemistry",
-        "enzyme reaction",
-        "sulfur compounds"
-      ],
-      "code": "x4y0jPdG8ykF"
-    },
-    {
-      "slug": "soap-scum-ring-forming-around-bathtub-in-hard-water",
-      "title": "Soap scum ring forming around a bathtub in hard water",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT307",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:16:00Z",
-      "published_long": "26 December 2026, 00:16 UTC (GMT)",
-      "abstract": "A grey white band at the bath waterline can survive rinsing in hard water districts. The objective of this review is to explain how washing itself manufactures that stubborn ring. The method involves comparing surfactant and water chemistry sources, then coding each claim against named variables such as water hardness, soap type, bath temperature, waterline stillness, cleaning acidity and tub surface. The results show that calcium and magnesium convert soap anions into insoluble salts that float and strand at the surface line. Contrasts between soft rainwater supply and hard well water rich in calcium, and between synthetic detergent bar and traditional fatty acid soap, separate the proposed mechanism from rival explanations, while bath temperature marks a further boundary condition. The conclusion is that prevention removes hardness, changes surfactant or dissolves the precipitate with acid. Therefore this contribution offers a bathtub ring audit that separates true soap scum from body soil, limescale and mildew by simple chemical tests in ordinary household and classroom settings.",
-      "keywords": [
-        "soap scum",
-        "hard water",
-        "calcium stearate",
-        "precipitation",
-        "surfactant",
-        "bathtub ring"
-      ],
-      "code": "mwmOo1j8d2wP"
-    },
-    {
-      "slug": "sugar-grains-caramelising-into-amber-syrup-in-a-hot-pan",
-      "title": "Sugar grains caramelising into amber syrup in a hot pan",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:10:00Z",
-      "published_long": "26 December 2026, 00:10 UTC (GMT)",
-      "abstract": "White crystals in a dry pan liquefy, blush gold and deepen into amber syrup with toasted aroma. The objective of this review is to explain that colour and flavour journey as sucrose decomposition under heat. The method involves comparing food chemistry sources on sucrose melting, dehydration and polymerisation, then coding each claim against named variables such as pan temperature, heating time, added water, acidity and stirring. The results show that melting triggers bond breaking, water loss and polymer formation, so temperature and time jointly set colour depth. Contrasts between gentle heat below melting and fierce heat well above 200 degrees, and between seconds after melting and several minutes at amber stage, separate the proposed mechanism from rival explanations, while added water marks a further boundary condition. The conclusion is that the cook steers reaction pathways, and amber marks controlled breakdown rather than simple melting. Therefore this contribution offers a pan side caramelisation audit that separates melting, caramelisation, Maillard browning and burning by observable checkpoints in ordinary household and classroom settings.",
-      "keywords": [
-        "caramelisation",
-        "sucrose",
-        "thermal decomposition",
-        "amber syrup",
-        "Maillard reaction",
-        "sugar chemistry"
-      ],
-      "code": "UWrSOeSlGZdY"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 184725,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-1iQ5qagh8KTS",
-    "Dragonfly-x4y0jPdG8ykF",
-    "Dragonfly-mwmOo1j8d2wP",
-    "Dragonfly-UWrSOeSlGZdY"
-  ]
+  "code_check": []
 }
