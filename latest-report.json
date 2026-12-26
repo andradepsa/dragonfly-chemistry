@@ -1,12 +1,144 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "candle-flame-shrinking-and-dying-under-an-upturned-glass-jar",
+      "title": "Candle flame shrinking and dying under an upturned glass jar",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T10:45:00Z",
+      "published_long": "26 December 2026, 10:45 UTC (GMT)",
+      "abstract": "A candle flame shrinking and dying under an upturned glass jar turns a birthday ritual into visible combustion chemistry. The objective of this review is to explain how oxygen depletion, carbon dioxide accumulation and heat loss extinguish the flame. The method compares combustion science sources with a declared audit varying jar volume, candle size, seal quality and starting temperature. The results show that larger jars sustain flames longer, and the evidence separates oxygen consumption from rival claims about suffocating smoke or melting wax. Contrasts between sealed jars and vented jars, and between single candles and paired candles, make the mechanism testable safely. The conclusion is that prediction improves once air volume, flame size and seal integrity are measured separately. Therefore this contribution provides an original audit framework for teachers, hosts and chemistry demonstrators. Careful comparison also corrects the common slogan that flames consume every last trace of oxygen before dying.",
+      "keywords": [
+        "candle flame",
+        "combustion",
+        "oxygen",
+        "carbon dioxide",
+        "glass jar",
+        "fire triangle"
+      ],
+      "code": "WhdWQMpva4TI"
+    },
+    {
+      "slug": "dry-ice-fog-spilling-over-a-punch-bowl-across-a-party-table",
+      "title": "Dry ice fog spilling over a punch bowl across a party table",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T10:45:00Z",
+      "published_long": "26 December 2026, 10:45 UTC (GMT)",
+      "abstract": "Dry ice fog spilling over a punch bowl across a party table turns a drink into theatre while hiding serious cold. The objective of this review is to explain how solid carbon dioxide sublimes, chills moist air and produces a dense white fog that flows downward. The method compares physical chemistry sources with a declared audit varying water temperature, pellet size, bowl depth and room ventilation. The results show that warm liquid and still air intensify fog, and the evidence separates condensed water droplets from rival claims about smoke or boiling. Contrasts between open bowls and sealed bottles, and between still corners and draughty doorways, make the mechanism testable safely. The conclusion is that prediction improves once sublimation rate, humidity and ventilation are measured separately. Therefore this contribution provides an original audit framework for hosts, teachers and chemistry demonstrators who want spectacle without cold burns, burst bottles or stale crowded rooms.",
+      "keywords": [
+        "dry ice",
+        "sublimation",
+        "carbon dioxide",
+        "phase change",
+        "cold vapour",
+        "party safety"
+      ],
+      "code": "AmBiyIn1SOWL"
+    },
+    {
+      "slug": "oil-droplets-beading-on-a-waxed-car-bonnet-after-light-rain",
+      "title": "Oil droplets beading on a waxed car bonnet after light rain",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T10:45:00Z",
+      "published_long": "26 December 2026, 10:45 UTC (GMT)",
+      "abstract": "Oil droplets beading on a waxed car bonnet after light rain turn car care into visible surface chemistry. The objective of this review is to explain how hydrophobic wax, surface tension and contact angle shape spherical droplets. The method compares surface science sources with a declared audit varying wax freshness, panel slope, droplet size and surface contamination. The results show that fresh wax on sloped panels beads and sheds water fastest, and the evidence separates hydrophobic beading from rival claims about oil repelling rain magically. Contrasts between waxed and unwaxed panels, and between clean and dusty surfaces, make the mechanism testable safely. The conclusion is that prediction improves once contact angle, roughness and contamination are measured separately. Therefore this contribution provides an original audit framework for drivers, detailers and chemistry teachers. Careful comparison also connects driveway beading to lotus leaves, windscreens, paint protection and honest product evaluation. That connection makes a driveway experiment useful far beyond one polished car bonnet panel.",
+      "keywords": [
+        "oil droplets",
+        "waxed bonnet",
+        "hydrophobic surface",
+        "contact angle",
+        "surface tension",
+        "rain beading"
+      ],
+      "code": "Y9A1BHaY1AC7"
+    },
+    {
+      "slug": "salt-crust-forming-on-a-clay-pot-left-filled-with-seawater",
+      "title": "Salt crust forming on a clay pot left filled with seawater",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T10:45:00Z",
+      "published_long": "26 December 2026, 10:45 UTC (GMT)",
+      "abstract": "A salt crust forming on a clay pot left filled with seawater turns a seaside souvenir into visible solution chemistry. The objective of this review is to explain how evaporation, capillary wicking and crystallisation deposit white salts on porous clay. The method compares physical chemistry sources with a declared audit varying pot porosity, sunlight exposure, seawater salinity and air movement. The results show that porous pots in moving air crust fastest, and the evidence separates efflorescence from rival claims about mould or leaking glaze. Contrasts between glazed and unglazed pots, and between seawater and fresh water, make the mechanism testable safely. The conclusion is that prediction improves once evaporation rate, pore structure and humidity are measured separately. Therefore this contribution provides an original audit framework for teachers, potters and coastal households. Careful comparison also connects souvenir pots to salt damage in coastal bricks, stone walls and garden terracotta. That connection makes a windowsill experiment useful far beyond one souvenir pot.",
+      "keywords": [
+        "salt crust",
+        "seawater",
+        "evaporation",
+        "crystallisation",
+        "efflorescence",
+        "clay pot"
+      ],
+      "code": "3l12psYj84hb"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "biodiesel-transesterification-methanol-ratio.json",
+      "reasons": [
+        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'biodiesel-production-through-methanol-reacting-with-seed-oils' (title word overlap 50%/27%, must be under 50%; shared words: ['biodiesel', 'methanol', 'production']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: biodiesel-transesterification-methanol-ratio | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'biodiesel-production-through-methanol-reacting-with-seed-oils' (title word overlap 50%/27%, must be under 50%; shared words: ['biodiesel', 'methanol', 'production']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-catalysis-titration-adult-education-language-and-representation-138.json",
+      "reasons": [
+        "title too similar to published 'chemistry-chromatography-stoichiometry-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['adult', 'and', 'education', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'in', 'language', 'representation', 'titration']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-catalysis-titration-adult-education-language-and-representation-138 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-chromatography-stoichiometry-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['adult', 'and', 'education', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'in', 'language', 'representation', 'titration']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-polymers-titration-online-courses-language-and-representation-137.json",
+      "reasons": [
+        "title too similar to published 'chemistry-catalysis-solutions-online-courses-challenges-and-responses-107' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'courses', 'in', 'online']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'in', 'language', 'representation', 'titration']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-polymers-titration-online-courses-language-and-representation-137 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-catalysis-solutions-online-courses-challenges-and-responses-107' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'courses', 'in', 'online']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'in', 'language', 'representation', 'titration']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-spectroscopy-titration-tutoring-programmes-language-and-representation-139.json",
+      "reasons": [
+        "title too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'in', 'language', 'representation', 'titration']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-spectroscopy-titration-tutoring-programmes-language-and-representation-139 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'in', 'language', 'representation', 'titration']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "freeze-drying-sublimation-pharmaceuticals.json",
+      "reasons": [
+        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: freeze-drying-sublimation-pharmaceuticals | discipline: Chemistry | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 431262,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-WhdWQMpva4TI",
+    "Dragonfly-AmBiyIn1SOWL",
+    "Dragonfly-Y9A1BHaY1AC7",
+    "Dragonfly-3l12psYj84hb"
+  ]
 }
