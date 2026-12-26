@@ -1,36 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "photographic-print-silvering-at-the-edges-inside-a-damp-album",
-      "title": "Photographic print silvering at the edges inside a damp album",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:06:00Z",
-      "published_long": "26 December 2026, 03:06 UTC (GMT)",
-      "abstract": "Photographic print silvering at the edges inside a damp album offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how moisture and oxidising pollutants convert image silver into mobile silver ions that migrate and redeposit as a reflective metallic sheen near print edges. The method compares published sources with a repeatable audit that varies album humidity, print processing, pollutant exposure and album material in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the metallic sheen is aluminium foil from the album page rubbing onto the photograph. Contrasts between dry album in a heated archive room and damp album in an unheated attic, and between well washed and fixed gelatin silver print and poorly washed print retaining fixer residues, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "silver mirroring",
-        "photographic print",
-        "gelatin silver",
-        "oxidation",
-        "album storage",
-        "conservation"
-      ],
-      "code": "mMJ48MYMWC7B"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48468,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-mMJ48MYMWC7B"
-  ]
+  "code_check": []
 }
