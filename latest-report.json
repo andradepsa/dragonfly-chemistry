@@ -1,65 +1,58 @@
 {
   "approved": [
     {
-      "slug": "chalk-fizzing-vinegar-limestone-chip-barely-bubbles",
-      "title": "Chalk fizzing in vinegar while a limestone chip barely bubbles",
+      "slug": "household-bleach-fading-blue-dye-cotton-cloth",
+      "title": "Household bleach fading blue dye on a cotton cloth",
       "discipline": "Chemistry",
-      "bncc": "EM13CNT301",
+      "bncc": "EM13CNT104",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:35:00Z",
-      "published_long": "25 December 2026, 23:35 UTC (GMT)",
-      "abstract": "Chalk fizzes vigorously in vinegar while a dense limestone chip releases only a slow stream of bubbles. The objective of this review is to explain chalk fizzing in vinegar while a limestone chip barely bubbles through mechanism rather than folklore. The method compares established scientific sources, codes their claims against named variables and checks each prediction against ordinary observation. It separates surface area exposed, acid concentration, temperature of the vinegar, purity of the carbonate so that cause is not confused with accompaniment. The results show that surface area and porosity, not different chemistry, explain the contrasting fizzing rates. Both materials are mainly calcium carbonate and both release carbon dioxide with acid. Powdered limestone fizzes like chalk, which proves the point elegantly. The conclusion is that reaction rate follows exposed surface and conditions, while the underlying carbonate reaction stays the same. This contribution offers a reaction rate audit for carbonate rocks and acid for classrooms, households and curious observers. It links a familiar sight to measurable variables, declared uncertainty and decisions that can be improved. Safety, patience and honest recording are treated as part of the science, not as optional extras added afterwards.",
+      "published_at": "2026-12-25T23:58:00Z",
+      "published_long": "25 December 2026, 23:58 UTC (GMT)",
+      "abstract": "A drop of household bleach on blue cotton cloth can erase the colour in minutes, leaving a pale patch with sharp edges. The objective of this review is to explain that household bleach fading blue dye through oxidative destruction of chromophores rather than through washing the dye away intact. The method compares established sources on sodium hypochlorite chemistry, dye structure and textile fibres, then codes each claim against variables such as bleach concentration, contact time, temperature, dye type and rinsing. The results show that hypochlorite attacks the conjugated bonds that give dye molecules their colour, fragmenting them into colourless products. Cotton itself survives brief exposure but weakens under strong or prolonged bleach, so colour loss and fibre damage are separate outcomes. The conclusion is that bleach edits molecules, not merely dirt, and its effects are largely irreversible. Therefore this contribution offers a bleach audit separating stain removal, dye destruction and fabric harm for household decisions.",
       "keywords": [
-        "calcium carbonate",
-        "reaction rate",
-        "surface area",
-        "acetic acid",
-        "carbon dioxide",
-        "limestone"
+        "household bleach",
+        "sodium hypochlorite",
+        "dye fading",
+        "oxidation",
+        "cotton cloth",
+        "colour removal"
       ],
-      "code": "YlCo3XVAHMij"
+      "code": "M4RZBpm52oPQ"
+    },
+    {
+      "slug": "turmeric-stain-turning-reddish-brown-soap-suds-cotton-shirt",
+      "title": "Turmeric stain turning reddish brown under soap suds on a cotton shirt",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT205",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:58:00Z",
+      "published_long": "25 December 2026, 23:58 UTC (GMT)",
+      "abstract": "A yellow turmeric stain on a cotton shirt can turn reddish brown where alkaline soap suds touch it, then fade back toward yellow under a rinse with lemon juice. The objective of this review is to explain that turmeric stain colour change through curcumin chemistry rather than through dirt, bleaching or fabric damage. The method compares established sources on curcumin structure, acid base equilibria and textile staining, then codes each claim against named variables such as alkalinity, contact time, temperature and rinsing. The results show that curcumin behaves as a natural indicator: its protonated form is yellow, while deprotonation in alkaline solution shifts absorption toward red brown tones. Soap suds supply that alkalinity, cotton fibres hold the pigment where the colour can be seen, and mild acid reverses the shift when the pigment has not yet degraded. The conclusion is that the stain is reporting solution chemistry, not announcing permanent ruin of the shirt. Therefore this contribution offers a kitchen table indicator audit that separates reversible colour change from true stain removal.",
+      "keywords": [
+        "turmeric stain",
+        "curcumin",
+        "acid base indicator",
+        "soap alkalinity",
+        "cotton fabric",
+        "colour change"
+      ],
+      "code": "6sLwCScJ4XRH"
     }
   ],
-  "rejected": [
-    {
-      "file": "triplet-ground-state-respiration-molecule.json",
-      "reasons": [
-        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: triplet-ground-state-respiration-molecule | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tungsten-filament-lamp-metal.json",
-      "reasons": [
-        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tungsten-filament-lamp-metal | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "umami-culinary.json",
-      "reasons": [
-        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: umami-culinary | discipline: Chemistry | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "uranium-isotopes-fission-fuel.json",
-      "reasons": [
-        "title too similar to published 'baking-soda-vinegar-gas-volume' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'slogans', 'understanding', 'without']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: uranium-isotopes-fission-fuel | discipline: Chemistry | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'baking-soda-vinegar-gas-volume' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'slogans', 'understanding', 'without']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 225814,
+  "batch_inbox_bytes": 92834,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-YlCo3XVAHMij"
+    "Dragonfly-M4RZBpm52oPQ",
+    "Dragonfly-6sLwCScJ4XRH"
   ]
 }
