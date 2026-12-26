@@ -1,98 +1,73 @@
 {
   "approved": [
     {
-      "slug": "cisplatin-aquation-chloride-switch-dna-platination-resistance-nephrotoxicity",
-      "title": "Cisplatin aquation as a chloride switch: DNA platination, resistance and nephrotoxicity",
+      "slug": "lithium-sulfur-polysulfide-shuttle-lean-electrolyte-specific-energy-accounting",
+      "title": "Lithium-sulfur batteries: polysulfide shuttle control under lean-electrolyte mass accounting",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:40:00Z",
+      "published_long": "26 December 2026, 16:40 UTC (GMT)",
+      "abstract": "Objective: to determine when lithium-sulfur batteries genuinely exceed lithium-ion specific energy once shuttle remedies are honestly weighed. Method: a transparent stack model follows one gram of sulfur through cathode composite, electrolyte, lithium excess, separator and current collectors, varying electrolyte-to-sulfur ratio, sulfur loading, utilisation and negative-to-positive ratio across scenarios from flooded coin cells to lean pouch targets. Results: at an electrolyte ratio of five microlitres per milligram, specific energy is only about 240 watt-hours per kilogram at stack level, merely matching lithium-ion. A ratio near three raises it toward 330, while flooded ratios of ten or twenty collapse it below 150. Lean electrolyte also caps dissolved polysulfide inventory and structurally starves the shuttle, but invites dry-out and lithium nitrate depletion. Conclusion: lithium-sulfur wins only when lean electrolyte, high loading, modest lithium excess and good utilisation are achieved simultaneously, and every shuttle remedy should be judged by mass-normalised benefit. Reporting standards are proposed for comparable claims across laboratories and manufacturers worldwide.",
+      "keywords": [
+        "lithium-sulfur battery",
+        "polysulfide shuttle",
+        "lean electrolyte",
+        "specific energy",
+        "lithium metal anode",
+        "sulfur cathode"
+      ],
+      "code": "WDB62calNP7j"
+    },
+    {
+      "slug": "serpentinization-olivine-hydration-hydrogen-methane-iron-partitioning-alkaline-fluids",
+      "title": "Serpentinization of olivine: iron partitioning, hydrogen and methane generation and alkaline fluids",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:28:00Z",
-      "published_long": "26 December 2026, 16:28 UTC (GMT)",
-      "abstract": "Objective: to explain cisplatin aquation as a chloride switch that links DNA platination, platinum resistance and nephrotoxicity within one coordination chemistry framework. Method: this review and calculation analysis combines published aquation kinetics, acid dissociation constants, adduct distributions and transporter evidence with explicit equilibrium arithmetic. The analysis compares blood, cytosol and kidney tubule environments rather than treating activation as a single intracellular event. Results: with an illustrative first aquation constant near 3 millimolar, equilibrium monoaqua formation rises from about 3 percent at 100 millimolar chloride to about 43 percent at 4 millimolar chloride. Evidence also shows that aquation rate, hydroxo speciation, sulfur capture and protein binding narrow that thermodynamic window in practice. DNA platination therefore reflects a kinetic race among aquation, transport, detoxification and repair, not chloride concentration alone. Conclusion: the chloride switch remains the organising principle of cisplatin action, but resistance and nephrotoxicity emerge where transport and speciation redirect the same reactive platinum species. This contribution gives a quantitative map for comparing cisplatin, carboplatin, oxaliplatin and platinum(IV) prodrug design.",
+      "published_at": "2026-12-26T16:29:00Z",
+      "published_long": "26 December 2026, 16:29 UTC (GMT)",
+      "abstract": "Objective: to explain serpentinization of olivine as an iron partitioning reaction that generates hydrogen, methane and alkaline fluids under water rock conditions. Method: this review and calculation analysis combines experimental serpentinization, thermodynamic modelling, fluid inclusion evidence and natural hydrogen studies with explicit stoichiometric arithmetic. The analysis compares magnesium rich and iron rich olivine, open flow and closed inclusion systems, and low and high temperature reaction paths. Results: complete oxidation of ferrous iron to magnetite yields at most about 0.9 gram of hydrogen per kilogram of Fo90 olivine and about 2.2 grams per kilogram of Fo75 olivine. Evidence shows real yields fall below that ceiling when iron enters serpentine or brucite instead of ferric products, when silica activity rises, or when surfaces passivate. Methane generation additionally requires carbon supply, catalysts and time, so hydrogen abundance alone does not prove abiotic methane synthesis. Conclusion: serpentinization is best understood as coupled hydration, iron oxidation and fluid transport, with alkaline fluids emerging only where reaction outpaces mixing and carbonation. This contribution provides a quantitative ceiling and a set of falsifiable controls for natural hydrogen exploration, origin of life models and planetary serpentinization.",
       "keywords": [
-        "cisplatin aquation",
-        "chloride switch",
-        "DNA platination",
-        "platinum resistance",
-        "nephrotoxicity",
-        "coordination chemistry"
+        "serpentinization",
+        "olivine hydration",
+        "hydrogen generation",
+        "abiotic methane",
+        "iron partitioning",
+        "alkaline fluids"
       ],
-      "code": "K15uC1TpDsfP"
-    },
-    {
-      "slug": "isotope-fractionation-silica-gel-calibration-strategy",
-      "title": "Isotope fractionation in silica gel: calibration strategy",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T20:26:00Z",
-      "published_long": "24 December 2026, 20:26 UTC (GMT)",
-      "abstract": "The objective of this article is to explain isotope fractionation in silica gel, with calibration strategy treated as a controlling influence. The system studied is silica gel, encountered in porous silica desiccants and supports, where fractionation factor and delta notation interact. The method is a structured review and quantitative analysis of recognised scientific sources, selected by explicit criteria. Results show that delta value centres near -41.961 per mil under reference conditions, shifting measurably as calibration design varies across single-point to multi-point calibration. Evidence from independent methods agrees on the direction and approximate magnitude of the effect in silica gel. The analysis also identifies boundary conditions where simple models of isotope fractionation fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts isotope fractionation in silica gel reliably inside stated limits. Therefore practitioners should demand conditions and uncertainty alongside every claim about delta value. This account contributes a reusable evidential discipline for isotope fractionation, joining fractionation factor, isotope ratio and calibration strategy in one chain.",
-      "keywords": [
-        "isotope fractionation",
-        "silica gel",
-        "calibration strategy",
-        "fractionation factor",
-        "chemistry"
-      ],
-      "code": "QysFzA3G0Ibq"
-    },
-    {
-      "slug": "struvite-precipitation-magnesium-ratio-calcium-competition-ph-window",
-      "title": "Struvite precipitation window: magnesium dose, calcium competition and pH control",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:21:00Z",
-      "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: this study defines the operating window in which struvite precipitation from anaerobic digestate liquor recovers phosphorus as a saleable crystal rather than as a contaminated sludge. Method: the analysis combines stoichiometric magnesium and alkali balances, phosphate and ammonium speciation, solubility and supersaturation reasoning, and published evidence on calcium interference, crystal kinetics and product quality. Results show that a liquor containing 100 milligrams per litre of phosphorus needs about 102 milligrams per litre of magnesium at a magnesium to phosphorus molar ratio of 1.3, yielding roughly 674 milligrams per litre of struvite at 85 percent recovery, while recovering only about 38 milligrams per litre of nitrogen. Calcium above roughly half the magnesium molar concentration increasingly diverts phosphate into amorphous calcium phosphates and coats struvite crystals, so phosphorus removal can stay high while product purity collapses. Conclusion: the defensible window pairs pH 8.2 to 8.8 with a magnesium ratio near 1.2 to 1.4, calcium screening before design, and product purity testing, and this framework contributes a screening calculation that separates genuine recovery from mere precipitation.",
-      "keywords": [
-        "struvite precipitation",
-        "phosphorus recovery",
-        "magnesium dose",
-        "calcium competition",
-        "supersaturation",
-        "digestate liquor"
-      ],
-      "code": "lW7dzG7Cpzmw"
+      "code": "yEfRUWm4xqG5"
     }
   ],
   "rejected": [
     {
-      "file": "alkali-silica-reaction-concrete-gel-swelling-calcium-alkali-recycling-mitigation.json",
+      "file": "enamel-remineralisation-fluoride-cpp-acp-saturation-critical-ph-diffusion.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates' title 'Alkali silica reaction gel expansion in dam concrete aggregates' (title word overlap 62%/38%, must be under 40%; shared words: ['alkali', 'concrete', 'gel', 'reaction', 'silica']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "repeated series theme: title starts with 'alkali silica' like 2 already published in this discipline ['alkali-silica-reactions-expanding-ageing-dam-concrete-from-within', 'alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+        "theme already published or too similar to published 'fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph' title 'Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH' (title word overlap 56%/38%, must be under 40%; shared words: ['critical', 'enamel', 'fluoride', 'ph', 'remineralisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: alkali-silica-reaction-concrete-gel-swelling-calcium-alkali-recycling-mitigation | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates' title 'Alkali silica reaction gel expansion in dam concrete aggregates' (title word overlap 62%/38%, must be under 40%; shared words: ['alkali', 'concrete', 'gel', 'reaction', 'silica']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. repeated series theme: title starts with 'alkali silica' like 2 already published in this discipline ['alkali-silica-reactions-expanding-ageing-dam-concrete-from-within', 'alkali-silica-reaction-gel-expansion-in-dam-concrete-aggregates']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enamel-remineralisation-fluoride-cpp-acp-saturation-critical-ph-diffusion | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph' title 'Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH' (title word overlap 56%/38%, must be under 40%; shared words: ['critical', 'enamel', 'fluoride', 'ph', 'remineralisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "catalysis-fermentation-broth-pressure-dependence.json",
+      "file": "slaked-lime-acid-spill-neutralisation-dose-heat-endpoint-audit-chemistry.json",
       "reasons": [
-        "theme already published or too similar to published 'fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review' title 'Carbon dioxide escaping through a fermentation bottle valve: pressure, solubility and conservation of matter' (title word overlap 40%/14%, must be under 40%; shared words: ['fermentation', 'pressure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'raman-spectra-baseline-drift-in-turbid-fermentation-broth' title 'Raman spectra baseline drift in turbid fermentation broth' (title word overlap 40%/20%, must be under 40%; shared words: ['broth', 'fermentation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'solvent-extraction-fermentation-broth-energy-cost' title 'Solvent extraction in fermentation broth: energy cost' (title word overlap 40%/22%, must be under 40%; shared words: ['broth', 'fermentation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'acid-spill-lime-neutralisation-floor-cleaning-chemistry-review' title 'Lime on a spilled acid: neutralisation chemistry, heat, residues and safer floor cleaning' (title word overlap 40%/20%, must be under 40%; shared words: ['acid', 'heat', 'lime', 'neutralisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: catalysis-fermentation-broth-pressure-dependence | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review' title 'Carbon dioxide escaping through a fermentation bottle valve: pressure, solubility and conservation of matter' (title word overlap 40%/14%, must be under 40%; shared words: ['fermentation', 'pressure']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'raman-spectra-baseline-drift-in-turbid-fermentation-broth' title 'Raman spectra baseline drift in turbid fermentation broth' (title word overlap 40%/20%, must be under 40%; shared words: ['broth', 'fermentation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'solvent-extraction-fermentation-broth-energy-cost' title 'Solvent extraction in fermentation broth: energy cost' (title word overlap 40%/22%, must be under 40%; shared words: ['broth', 'fermentation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: slaked-lime-acid-spill-neutralisation-dose-heat-endpoint-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'acid-spill-lime-neutralisation-floor-cleaning-chemistry-review' title 'Lime on a spilled acid: neutralisation chemistry, heat, residues and safer floor cleaning' (title word overlap 40%/20%, must be under 40%; shared words: ['acid', 'heat', 'lime', 'neutralisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 239682,
+  "batch_inbox_bytes": 191572,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-K15uC1TpDsfP",
-    "Dragonfly-QysFzA3G0Ibq",
-    "Dragonfly-lW7dzG7Cpzmw"
+    "Dragonfly-WDB62calNP7j",
+    "Dragonfly-yEfRUWm4xqG5"
   ]
 }
