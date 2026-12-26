@@ -1,0 +1,240 @@
+{
+  "abstract": "Objective: to explain why mycelium-bound packaging can protect a product when dry yet fail after rain, condensation or damp storage. Method: published moisture uptake values were combined with a pore-volume budget and a diffusion estimate for the dense fungal skin. Substrate chemistry, species choice, pressing, density and cut edges were compared across controlled studies and reviews. Results: a representative cushion at 250 kilograms per cubic metre is about 82 percent porous. Complete pore filling could add roughly 328 percent of its dry mass as water. Reported uptake values of 25, 78, 144 and above 300 percent therefore describe very different wet masses, staining risks and cushioning behaviour. An intact skin can delay entry for minutes to hours, but cut edges, holes and cracks bypass that protection and expose hydrophilic substrate. Conclusion: sustainable cushioning should be specified by wet mass, humidity history and wet compression, not by dry strength alone. Grow-to-shape parts, protected edges, route-matched degradable coatings and honest service limits offer the most credible path to replacing plastic foam without increasing breakage.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry",
+    "Sustainable materials",
+    "Mycelium composites and moisture"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the sources, built the moisture-budget model, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All input values, assumptions and calculations are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a literature synthesis and calculation model.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "\\phi = 1 - \\rho_{bulk}/\\rho_{skeleton}",
+    "WA(\\%) = 100\\,(m_{wet}-m_{dry})/m_{dry}",
+    "t \\sim L^{2}/D_{eff}"
+  ],
+  "keywords": [
+    "mycelium composite",
+    "moisture uptake",
+    "fungal skin",
+    "biodegradable packaging",
+    "cushioning",
+    "water absorption"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T12:45:00Z",
+  "references": [
+    {
+      "authors": "Jones, Mitchell; Mautner, Andreas; Luenco, Stefan; Bismarck, Alexander; John, Sabu",
+      "database": "elsevier",
+      "doi": "10.1016/j.matdes.2019.108397",
+      "source": "Materials and Design",
+      "title": "Engineered mycelium composite construction materials from fungal biorefineries: a critical review",
+      "url": "https://doi.org/10.1016/j.matdes.2019.108397",
+      "year": 2020
+    },
+    {
+      "authors": "Cerimi, Kustrim; Akkaya, Kerem Can; Pohl, Christin; Schmidt, Bernhard; Neubauer, Peter",
+      "database": "springer",
+      "doi": "10.1186/s40694-019-0080-y",
+      "source": "Fungal Biology and Biotechnology",
+      "title": "Fungi as source for new bio-based materials: a patent review",
+      "url": "https://doi.org/10.1186/s40694-019-0080-y",
+      "year": 2019
+    },
+    {
+      "authors": "Appels, Freek V. W.; Camere, Serena; Montalti, Maurizio; Karana, Elvin; Jansen, Kaspar M. B.; Dijksterhuis, Jan; Krijgsheld, Pauline; Wosten, Han A. B.",
+      "database": "elsevier",
+      "doi": "10.1016/j.matdes.2018.11.027",
+      "source": "Materials and Design",
+      "title": "Fabrication factors influencing mechanical, moisture- and water-related properties of mycelium-based composites",
+      "url": "https://doi.org/10.1016/j.matdes.2018.11.027",
+      "year": 2019
+    },
+    {
+      "authors": "Haneef, Muhammad; Ceseracciu, Luca; Canale, Claudio; Bayer, Ilker S.; Heredia-Guerrero, Jose A.; Athanassiou, Athanassia",
+      "database": "scientific reports",
+      "doi": "10.1038/srep41292",
+      "source": "Scientific Reports",
+      "title": "Advanced materials from fungal mycelium: fabrication and tuning of physical properties",
+      "url": "https://doi.org/10.1038/srep41292",
+      "year": 2017
+    },
+    {
+      "authors": "Elsacker, Elise; Vandelook, Simon; Brancart, Joost; Peeters, Eveline; De Laet, Lars",
+      "database": "plos one",
+      "doi": "10.1371/journal.pone.0213954",
+      "source": "PLOS ONE",
+      "title": "Mechanical, physical and chemical characterisation of mycelium-based composites with different types of lignocellulosic substrates",
+      "url": "https://doi.org/10.1371/journal.pone.0213954",
+      "year": 2019
+    },
+    {
+      "authors": "Elsacker, Elise; Vandelook, Simon; Van Wylick, Aurelie; Ruytinx, Joske; De Laet, Lars; Peeters, Eveline",
+      "database": "elsevier",
+      "doi": "10.1016/j.scitotenv.2020.138431",
+      "source": "Science of the Total Environment",
+      "title": "A comprehensive framework for the production of mycelium-based lignocellulosic composites",
+      "url": "https://doi.org/10.1016/j.scitotenv.2020.138431",
+      "year": 2020
+    },
+    {
+      "authors": "Jones, Mitchell; Huynh, Tien; Dekiwadia, Chaitali; Daver, Fugen; John, Sabu",
+      "doi": "10.1166/jbns.2017.1440",
+      "source": "Journal of Bionanoscience",
+      "title": "Mycelium composites: a review of engineering characteristics and growth kinetics",
+      "url": "https://doi.org/10.1166/jbns.2017.1440",
+      "year": 2017
+    },
+    {
+      "authors": "Dong, Zhiyong; Li, Dong; Li, Yuxin; Xiao, Shuai; Han, Xuerong",
+      "database": "pubmed central",
+      "doi": "10.3390/biology14040322",
+      "source": "Biology",
+      "title": "The influences of different mixing methods for fungi and substrates on the mechanical and physicochemical properties of mycelium composites",
+      "url": "https://doi.org/10.3390/biology14040322",
+      "year": 2025
+    },
+    {
+      "authors": "Aiduang, Wiphawee; Chanthaluck, Aekkhaluck; Kumla, Jaturong; Jatuwong, Kritsana; Srinuanpan, Sureeporn; Waroonkun, Thanongsak; Oranratmanee, Rungtiwa; Lumyong, Saisamorn; Suwannarach, Nakarin",
+      "database": "mdpi",
+      "doi": "10.3390/jof8080842",
+      "source": "Journal of Fungi",
+      "title": "Amazing fungi for eco-friendly composite materials: a comprehensive review",
+      "url": "https://doi.org/10.3390/jof8080842",
+      "year": 2022
+    },
+    {
+      "authors": "Sratong-on, Pakkawadee; Puttawongsakul, Kittipong; Kantawee, Nattaya",
+      "doi": "10.55003/cast.2024.262650",
+      "source": "Current Applied Science and Technology",
+      "title": "Physical and mechanical properties of Indian oyster mushroom mycelium/sawdust composites for biodegradable packaging materials",
+      "url": "https://doi.org/10.55003/cast.2024.262650",
+      "year": 2024
+    },
+    {
+      "authors": "de Anda-Rodriguez, Fernando A.; Romero-Cano, Luis A.",
+      "database": "mdpi",
+      "doi": "10.3390/fermentation11090500",
+      "source": "Fermentation",
+      "title": "Mycomaterials from agave bagasse: a valorization strategy for sustainable tequila packaging",
+      "url": "https://doi.org/10.3390/fermentation11090500",
+      "year": 2025
+    },
+    {
+      "authors": "Aiduang, Wiphawee; Kumla, Jaturong; Srinuanpan, Sureeporn; Thamjaree, Waraporn; Lumyong, Saisamorn; Suwannarach, Nakarin",
+      "database": "mdpi",
+      "doi": "10.3390/jof8111125",
+      "source": "Journal of Fungi",
+      "title": "Mechanical, physical, and chemical properties of mycelium-based composites produced from various lignocellulosic residues and fungal species",
+      "url": "https://doi.org/10.3390/jof8111125",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A moulded cushion that protects a bottle in a dry warehouse can become a heavy, soft sponge after one rainy delivery. That contrast is the everyday problem behind mycelium-bound packaging. The material is grown rather than foamed from petroleum. A filamentous fungus colonises straw, sawdust, husks or another lignocellulosic residue. Its hyphae bind the particles into a light solid that can replace expanded polystyrene in some protective inserts [1]. Reviews describe low density, useful cushioning and a production route based on agricultural by-products [1][2]. The same reviews also warn that water uptake remains a central weakness [1][2]. The question of this paper is therefore narrow and practical. How much water can such a cushion hold, how fast does it enter, and which chemical features slow the loss of wet strength?\n\nThe gap is not a lack of enthusiasm for fungal materials. Patent activity and commercial trials already show that the idea has moved beyond the laboratory bench [2]. The gap is a design gap between dry specifications and humid service. A supplier may report density, compressive strength and biodegradation under controlled conditions. A parcel, however, meets condensation in a truck, a wet doorstep and a damp storeroom. If the insert absorbs several times its own mass in water, its cushioning curve changes. It may also stain the product, feed mould growth or collapse under a stacking load. Appels and colleagues showed that substrate, fungal species and pressing change moisture behaviour as strongly as they change stiffness [3]. A useful specification must therefore state humidity history, not only dry strength.\n\nThe objective here is to build a transparent moisture budget for a representative cushion. The analysis combines published uptake values with pore-volume arithmetic and a simple diffusion estimate for the fungal skin. It does not claim a new laboratory experiment. Its contribution is a new approach to reading scattered results as one service problem. Dry mass, pore space, skin resistance and substrate chemistry are placed in the same calculation. That makes the trade-offs visible. A denser, heat-pressed part may resist water and carry more load. It may also lose the softness and low mass that made the foam attractive. A hydrophobic surface may delay wetting. It may also slow composting after disposal.\n\nThree ideas organise the argument. First, most absorbed water occupies pores and cell-wall voids, so uptake percentages above one hundred are physically unsurprising. Second, the dense fungal skin formed at an air interface can act as a rate-limiting layer, even when the core remains hydrophilic. Third, chemistry matters at two scales. Hydroxyl-rich cellulose and hemicellulose invite water into the substrate. Chitin, proteins, lipids and hydrophobins in hyphal walls can make the surface less wettable. Haneef and colleagues reported water contact angles above 120 degrees for some pure mycelium materials [4]. That result does not make a straw composite waterproof. It shows why surface composition and core composition must be judged separately.\n\nThe intended reader is a packaging designer, a teacher of materials chemistry or a small producer choosing a residue stream. Each needs a rule that survives contact with weather. The paper therefore ends with testable design rules rather than a slogan about sustainability. Keep the skin intact where possible. Specify uptake after defined immersion and humidity exposure. Report wet compression, not only dry compression. Treat coatings as a life-cycle decision, because a barrier that saves the parcel may delay biological breakdown. These rules follow from evidence and arithmetic developed below. They also define what a future experiment should measure first.\n\nEveryday chemistry is visible in the contrast between a droplet and a soaked pad. A droplet may bead on the fungal skin and roll away. A pad standing in a puddle drinks through its cut edge. Both observations can be true for the same object. Marketing photographs usually show the droplet. Delivery routes test the puddle. This difference explains many disappointed trials of grown packaging. The material did not suddenly change its nature. The exposure changed from surface wetting to capillary filling. A serious evaluation must name the exposure before praising or condemning the cushion.\n\nThe stakes are larger than one wet parcel. Protective packaging exists to prevent breakage, returns and wasted products. A broken bottle wastes glass, liquid, transport and the replacement shipment. A cushion that fails in humidity can therefore increase environmental burden. At the same time, plastic foam persists long after a short journey. The comparison is not between a perfect natural material and a perfect synthetic one. It is between two imperfect systems with different failure modes. Moisture behaviour is where the fungal system must prove itself. Dry laboratory success is only the first gate."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A mycelium composite is a two-phase material with a living history. The dispersed phase is usually chopped plant residue. The continuous binder is a network of hyphae that grew through and around those particles. During growth the fungus secretes enzymes that partly depolymerise lignocellulose. It consumes accessible sugars and modifies fibre surfaces. After moulding, drying or heat treatment stops growth and stabilises the part [5][6]. The final solid therefore contains plant cell walls, fungal cell walls, air pores and interfaces between them. Its properties cannot be read from one ingredient alone. Jones and colleagues emphasise that hyphal architecture, cell-wall composition and growth kinetics jointly govern performance [7]. Elsacker and colleagues likewise treat substrate chemistry and process variables as one framework [6].\n\nPlant residue brings the main hydrophilic reservoir. Cellulose chains carry many hydroxyl groups. Hemicelluloses are branched, amorphous and especially ready to sorb water. Lignin is more aromatic and less polar, although it still contains phenolic and ether oxygen atoms. Straw, cotton, sawdust and agave bagasse differ in these fractions and in particle geometry. Appels and colleagues found straw-based composites stiffer but less moisture resistant than cotton-based ones [3]. That pairing is chemically plausible. A rigid, open straw skeleton can carry load while offering connected capillaries. A finer cotton network can pack differently and present another pore-size distribution. Species choice adds a second lever. In the same study, fungal species changed colonisation and the thickness of the air-exposed fungal skin [3].\n\nThe fungal skin deserves separate attention. Hyphae at a surface exposed to air can form a denser mat than hyphae inside the substrate. This skin changes appearance, touch and water entry. Appels and colleagues linked skin thickness and colonisation to stiffness and water resistance [3]. Dong and colleagues later reported that a surface mycelium layer helped limit absorption to about 25 percent after sixty minutes of immersion in their best preparation [8]. The number should not be universalised. It shows a kinetic effect, however. A skin can delay the arrival of water at the core even if the equilibrium uptake remains high. Scratches, cut edges and moulding defects then become preferential entry points. A cushion trimmed after growth may behave worse than one grown to final shape.\n\nHyphal wall chemistry explains part of that surface effect. Fungal walls contain chitin and glucans, often with proteins and lipids at the outer surface. Hydrophobins are small amphiphilic proteins that can assemble at interfaces and reduce wettability. Haneef and colleagues grew Ganoderma lucidum and Pleurotus ostreatus on cellulose-rich substrates [4]. Materials grown on the harder-to-digest substrate contained more chitin and were stiffer. All of their fibrous materials were hydrophobic by contact-angle measurement [4]. A composite core is different from a pure mycelium sheet. Exposed straw ends and broken fibres interrupt the hydrophobic layer. The measured contact angle of a skin therefore predicts droplet behaviour, not immersion uptake of the whole part.\n\nWater enters by several routes that operate on different time scales. Vapour sorption begins at polar sites in cell walls. Capillary suction pulls liquid into connected pores and fibre lumens. Swelling then opens new pathways and can crack brittle interfaces. At high relative humidity, capillary condensation fills the smallest pores first. The Kelvin relation links that condensation to pore radius and surface tension. Small pores can therefore hold liquid water even without rain. Once liquid continuity forms, dissolved extractives and salts can move with it. Drying reverses only part of the damage. Fibres may hornify, interfaces may debond and the part may keep a permanent set after compression.\n\nMechanical behaviour follows the water. Dry hyphal bonds and fibre contacts transmit load through a porous network. Sorbed water plasticises amorphous polysaccharides and weakens hydrogen bonding at interfaces. The cushion becomes more compliant and may creep under a steady stack load. Moderate moisture can improve energy absorption by allowing controlled crushing. Excess water adds mass without adding useful resilience. It also raises thermal conductivity and can support microbial growth on nutrient residues. Reviews of mycelium composites repeatedly pair promising insulation and cushioning with high water absorption as a limitation [1][9]. The design problem is thus not to maximise dryness at any cost. It is to keep the part inside a moisture window where it still protects the product.\n\nProcessing can move that window. Cold pressing mainly rearranges particles and reduces large voids. Heat pressing adds softening, closer contact and possible chemical changes at fibre surfaces. Appels and colleagues reported that heat pressing improved homogeneity, strength and stiffness [3]. Their heat-pressed materials approached the density and modulus of cork or wood rather than a soft foam [3]. That shift may suit a panel more than a bottle cushion. Drying temperature also matters. Gentle drying preserves shape but may leave viable fungus or residual moisture. Strong heating inactivates the organism and can darken or embrittle the matrix. Aiduang and colleagues, reviewing eco-friendly fungal composites, stress that species, substrate and treatment must be reported together [9]. Without that context, uptake percentages from different studies are not directly comparable.\n\nCoatings create the sharpest sustainability trade-off. Waxes, natural resins, chitosan films or thin biopolymer layers can reduce liquid entry. Each coating adds material, process energy and a possible barrier to compost microbes. A coating that cracks during cushioning may give little protection where deformation is greatest. Conversely, a short-lived parcel insert may need only hours of rain resistance. It does not need the durability of outdoor furniture. The correct target is therefore service-matched resistance. Cerimi and colleagues found a broad patent landscape for fungal materials, including packaging uses [2]. Patent breadth does not prove field durability. It does show that surface treatment and product form are active design variables, not afterthoughts.\n\nBiodegradation also depends on moisture, but in the opposite direction. A dry insert in a warehouse should remain stable for months. The same insert in compost should wet, fragment and be colonised. Water is both the enemy during service and the trigger after disposal. This duality is chemically elegant and commercially awkward. If a hydrophobic treatment is too persistent, end-of-life claims weaken. If it is too weak, one wet journey can destroy the product and its contents. The analysis below therefore separates rate from capacity. Skin and coating mainly change rate. Pore volume and hydrophilic mass mainly set capacity. Good design delays entry long enough for the journey, then allows eventual breakdown.\n\nSorption isotherms add another layer to the theory. At low relative humidity, water binds to the most polar sites. At intermediate humidity, multilayers form on internal surfaces. At high humidity, capillary condensation and swelling dominate. The curve often shows hysteresis, so drying does not retrace wetting. A cushion moved from a humid truck to a dry room may keep more moisture than expected. Temperature shifts can also move water inside a sealed parcel. Warm moist air meeting a cold bottle condenses exactly where protection matters. The cushion then acts as a wick between condensate and cardboard. This transport role is rarely captured by a simple immersion percentage.\n\nInterface chemistry decides whether swelling becomes damage. Hyphae bond to fibres through physical entanglement and surface interactions. Water competes for hydrogen-bonding sites at those interfaces. It also softens hemicellulose-rich regions that transfer stress between particles. Repeated cycles can ratchet the structure into a denser, weaker state. Salts from residues may crystallise during drying and pry apart contacts. Oils from a leaking product can block some pores and weaken others. These coupled effects explain why two composites with similar uptake can age differently. Uptake mass is a necessary measurement, not a complete durability theory."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a structured evidence synthesis with an explicit calculation model. The search and selection step used peer-reviewed studies and reviews on mycelium composites, packaging performance and moisture uptake. Inclusion criteria favoured papers that reported substrate, fungal species, density, absorption, pressing or surface condition. Exclusion criteria removed purely promotional claims and studies with no usable material description. The final source set contains critical reviews, controlled fabrication studies and recent packaging examples [1][3][5][6][8][10][11]. Each source was read for the variable it could actually support. A review was used for mechanism and range. A single-substrate experiment was used for that substrate, not as a universal constant.\n\nThe first calculation is a pore-volume budget. A representative dry cushion density of 250 kilograms per cubic metre was chosen. That value sits near the sawdust composites reported by Sratong-on and colleagues, at 272 and 292 kilograms per cubic metre [10]. It is above the very light agave-bagasse material reported by de Anda-Rodriguez and Romero-Cano, near 110 kilograms per cubic metre [11]. The solid skeleton density was set at 1400 kilograms per cubic metre. This is a modelling assumption for a lignocellulosic and fungal solid, not a measured constant. Porosity then follows from one minus the ratio of bulk density to skeleton density. Water capacity at complete pore filling follows from pore volume per dry mass.\n\nThe second calculation converts reported uptake percentages into wet mass. Water absorption was defined in the usual gravimetric way. It is wet mass minus dry mass, divided by dry mass, multiplied by one hundred. Four scenarios were compared for a 100 gram dry insert. The scenarios were 25, 78, 144 and 300 percent uptake. They were anchored in published values rather than invented for effect. Dong and colleagues reported about 25 percent after sixty minutes for a surface-protected preparation [8]. The agave-bagasse packaging absorbed 78.1 percent in its reported test [11]. Sratong-on and colleagues reported 144.04 percent final mass gain for the better sawdust composite [10]. Older cellulosic mycelium composites exceeded 300 percent after prolonged immersion, as summarised in the wider literature [1][7].\n\nThe third calculation estimates diffusion delay across a fungal skin. A one-dimensional characteristic time was used, with time proportional to thickness squared divided by effective diffusivity. Skin thicknesses of 0.5, 1 and 2 millimetres were tested. Effective diffusivities from 10^-10 to 10^-9 square metres per second were used as an order-of-magnitude band. These are not claimed as measured constants for a named product. Their purpose is sensitivity analysis. If a conclusion changes completely across the band, it is reported as uncertain. If the ranking of design choices survives, it is treated as robust. Capillary entry through cracks was considered separately, because a crack bypasses the skin model.\n\nThe comparison step then linked numbers to failure modes. Wet mass was compared with the mass of a typical protected object. Pore filling was compared with the point where free liquid can drain or stain. Diffusion time was compared with a rainy delivery, an overnight depot stay and a week in a damp room. Mechanical evidence was taken from studies that varied pressing, substrate or mixing method [3][8][12]. Aiduang and colleagues reported mechanical, physical and chemical properties across residues and species, reinforcing that no single recipe defines the class [12]. Where studies disagreed, the disagreement was kept visible. The analysis protocol therefore has three layers. Literature supplies ranges. Arithmetic supplies consequences. Design rules are accepted only when both layers point the same way.\n\nSeveral limits are explicit. Immersion tests exaggerate rain exposure but reveal capacity. Humidity sorption tests are gentler and slower. Contact angle describes a droplet on a surface, not a soaked core. Compressive strength at one strain rate does not guarantee drop protection. Biodegradation in industrial compost does not guarantee breakdown in a dry landfill. The model also ignores salts, detergents and product oils that can change wetting. It treats the cushion as homogeneous after the skin, although real parts have density gradients. These limits do not invalidate the budget. They define the measurements a producer should add before making a public claim.\n\nA further step was to define failure in operational terms. Three thresholds were used in the discussion. The first was visible dampness without free liquid. The second was enough held water to stain cardboard or add a tenth to parcel mass. The third was pore filling large enough to change cushioning and stacking behaviour. These thresholds are design conventions, not natural constants. Their value is that they connect a percentage to a decision. A producer can replace them with stricter limits for electronics or looser limits for robust goods. The calculation remains the same, while the acceptance line moves.\n\nSensitivity checks covered density, skeleton density and skin thickness. Bulk density was varied from 110 to 350 kilograms per cubic metre. Skeleton density was varied from 1300 to 1500 kilograms per cubic metre. The pore-filling ceiling stayed in the hundreds of percent across that range. Skin delay remained proportional to thickness squared. These checks protect the argument from depending on one chosen number. They also show which measurements deserve priority. Finished-part density and edge condition matter more than a third decimal place in a contact angle. The method therefore ranks evidence by consequence, not by ease of measurement."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The pore budget explains why very large uptake percentages are credible. At a bulk density of 250 kilograms per cubic metre and a skeleton density of 1400, porosity is about 82 percent. One litre of cushion then contains about 0.82 litre of pore space and 250 grams of dry solid. Complete filling of those pores would add about 820 grams of water. That equals roughly 328 percent uptake on a dry-mass basis. The result is a finding about geometry before it is a finding about chemistry. A light foam is mostly air, and air space can become water space. Reported values above 300 percent after long immersion are therefore consistent with pore filling plus cell-wall sorption [1][7]. They are not evidence that the solid itself tripled in mass by chemical reaction.\n\nThe scenario table turns percentages into parcel consequences. A 100 gram dry insert weighs 125 grams at 25 percent uptake. It weighs 178 grams at 78 percent and 244 grams at 144 percent. At 300 percent it weighs 400 grams, with 300 grams of that mass being water. The evidence shows three different products hidden inside one specification. The first is a damp cushion that may still work. The second is a heavy insert that can stain cardboard and shift the centre of mass. The third is effectively a water carrier with a fibrous skeleton. Sratong-on and colleagues found that the better sawdust composite still gained 144.04 percent, while the alternative absorbed faster and more [10]. Species and substrate choice matter, but neither result resembles a waterproof foam.\n\nDensity changes the ceiling in a predictable direction. The agave-bagasse material near 110 kilograms per cubic metre has even more pore volume per dry mass [11]. Its reported absorption was 78.1 percent, well below complete pore filling [11]. That gap indicates partial filling, closed or poorly connected pores, surface resistance or a test duration too short for equilibrium. It also warns against using density alone as a quality score. A very light part can show moderate uptake in a short test and still fail in a long wet week. Conversely, a denser heat-pressed part has less pore space and stronger contacts. Appels and colleagues showed the accompanying move toward cork-like or wood-like behaviour [3]. The designer must decide whether the product is still a cushion after that move.\n\nThe skin calculation shows why short tests can flatter a material. For a 1 millimetre skin, the characteristic diffusion time is about 0.28 hour at the faster diffusivity and 2.8 hours at the slower one. For a 2 millimetre skin, the range rises to about 1.1 to 11 hours. A half-millimetre skin gives only minutes to about forty minutes. These values are illustrative, yet the scaling is robust. Doubling thickness quadruples delay. Dong and colleagues observed the practical side of this effect when a surface mycelium layer limited sixty-minute absorption [8]. A parcel caught in rain for twenty minutes may survive because of the skin. The same parcel left overnight on a wet porch is a different test. Time, not only total rainfall, belongs in the specification.\n\nCut edges weaken the skin argument. A grown-to-shape insert can keep its dense surface over most faces. A sheet cut into pads exposes the hydrophilic core on every cut side. Holes for cables, ribs and sharp corners also interrupt the layer. Capillary suction through an exposed straw bundle can bypass slow diffusion through intact skin. This helps explain why laboratory coupons and finished packaging may disagree. Elsacker and colleagues characterised composites across lignocellulosic substrates and found strong substrate dependence [5]. A coupon result should therefore be transferred to a product only when surface condition is preserved. Producers should test the finished insert, including edges, after the same trimming used in production.\n\nSubstrate chemistry sets the second line of defence. Straw gave stiffness with poorer moisture resistance in the Appels comparison [3]. Cotton gave a different balance. Sawdust composites in the Sratong-on study reached densities close to low-density polyurethane foam, yet still absorbed large amounts of water [10]. Agave bagasse valorisation is attractive because it uses a tequila-industry residue and showed lower environmental impact than expanded polystyrene in its life-cycle assessment [11]. That benefit does not remove the need for wet testing. A residue with soluble sugars or salts may also attract microbes faster after wetting. Washing or heat treatment can reduce nutrients, but adds water and energy to production. The sustainable choice is the one that survives the route with the least total material and damage.\n\nWet strength is the property most often missing from public claims. Dry compressive modulus tells a designer how the cushion begins to deform. It does not tell how the part creeps after absorbing 80 percent of its mass in water. Dong and colleagues reported compressive strength of at least 0.08 megapascals and flexural strength of at least 11 newtons for their better preparations [8]. Those values are useful benchmarks for a light packaging composite. They still need a wet counterpart. Aiduang and colleagues show that residue and species changes move several properties at once [12]. A formulation chosen for dry strength may be the wrong choice for a humid route. The minimum data set should include dry compression, compression after humidity conditioning and compression after brief immersion and draining.\n\nThe results also reveal a possible advantage hidden inside the weakness. A cushion that absorbs a small amount of water can damp vibration and conform to an object. Controlled moisture may reduce brittle fracture during impact. The problem begins when absorption passes from plasticisation to pore filling and mass gain. There may therefore be an optimum moisture window for some products. Glass bottles need separation and shock absorption more than softness. Electronics need dryness and dimensional stability. Fresh produce packaging may tolerate humidity but not free liquid. One universal claim about mycelium packaging cannot cover these cases. The material should be sold with a service envelope, much as a paperboard grade is sold with humidity limits.\n\nCoating decisions follow from the rate-versus-capacity distinction. A thin wax or resin layer mainly buys time. It does not change the pore volume waiting behind a crack. If the journey is short and the main risk is splash, buying time may be enough. If storage is long and humid, vapour will eventually equilibrate through defects and uncoated faces. A thicker barrier may then be needed, with a larger end-of-life penalty. Haneef and colleagues show that fungal surfaces themselves can be hydrophobic [4]. Enhancing that native skin may be preferable to adding a foreign plastic film. Longer surface growth, species selection and gentle heat treatment are process levers. Each lever must be checked against cycle time and energy use.\n\nThe evidence supports a practical ranking of interventions. First, grow to final shape and protect edges. Second, choose substrate and species for the humid route, not only for growth speed. Third, press only as much as the cushioning function allows. Fourth, add a degradable surface treatment when the route requires extra hours. Fifth, specify a maximum wet mass and a wet compression limit. This ranking is a contribution because it orders familiar ideas by mechanism. It also prevents a common error. Adding coating to a cut, open-pored pad treats the symptom while leaving the main entry route open. Fixing geometry and skin continuity addresses the source.\n\nUncertainty remains largest for long-term humidity cycling. Repeated wetting and drying can fatigue interfaces in ways a single immersion misses. Mould risk depends on nutrient residue, temperature and spore load. Odour can become a consumer problem before strength fails. Fire behaviour, dust release and food-contact status require separate tests. None of these uncertainties cancels the main finding. Pore geometry sets a high capacity, skin sets a delay and substrate chemistry sets affinity. A producer who reports those three quantities gives buyers a real basis for comparison. A producer who reports only that a cushion is natural and biodegradable has not yet described a packaging material.\n\nA worked parcel example makes the ranking concrete. Consider a one kilogram glass bottle protected by two 100 gram inserts. At 25 percent uptake the inserts add 50 grams of water. The parcel gains five percent in mass and the cardboard may stay dry. At 144 percent uptake the inserts hold 288 grams of water. That water can migrate into the outer box and weaken its stacking strength. The bottle may survive the first drop and fail later under a pile of parcels. Failure has then moved from the cushion to the box. System testing must follow the water through the whole package.\n\nHumidity without liquid rain can still cross the first threshold. A week at high relative humidity lets vapour sorb into cell walls. Condensation during temperature cycling adds liquid at cold spots. The insert may never look soaked, yet its compression curve can drift. This is why a short immersion test and a humidity-conditioning test answer different questions. Immersion reveals capacity and edge entry. Conditioning reveals service drift in warehouses and containers. Both belong in a specification for export packaging. A local same-day delivery may need only the splash test. The route defines the honest test battery."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain when grown packaging stops behaving like a dry cushion. The method combined published moisture uptake, pore-volume arithmetic and a skin diffusion estimate. The main result is simple enough to print on a specification sheet. A light mycelium insert is mostly pore space, so complete wetting can add several times its dry mass in water. A 100 gram insert becomes about 178 grams at 78 percent uptake and about 400 grams at 300 percent. Those are not minor quality variations. They describe different parcels, different stacking loads and different risks to the protected object.\n\nThe fungal skin is the second central finding. An intact, denser surface can delay water entry for minutes to hours, depending on thickness and effective diffusivity. That delay can save a parcel in brief rain. It cannot repeal equilibrium during a wet night or a damp week. Cut edges, holes and cracks bypass the skin and expose hydrophilic substrate. Grow-to-shape production and edge protection therefore matter as much as species choice. Substrate chemistry then sets how eagerly the core sorbs water once entry occurs. Straw, cotton, sawdust and agave residues should not be treated as interchangeable fillers.\n\nThe contribution of this analysis is a service-matched way to judge sustainable cushioning. Dry density and dry strength remain necessary, but they are not sufficient. Producers should report uptake after defined immersion, uptake after humidity conditioning and wet compression after draining. Buyers should ask for maximum wet mass, not only a biodegradation claim. Coatings should be chosen to buy the hours the route actually needs. A barrier that is stronger than the journey requires may weaken the end-of-life advantage. A barrier weaker than the route invites product damage, which is also an environmental cost.\n\nFuture work should test finished inserts through wetting and drying cycles. It should measure skin thickness, edge uptake, creep under stack load and mould growth on the same specimens. It should compare native skin enhancement with wax, chitosan and other degradable surface treatments. Life-cycle assessment should include failed parcels and replacement products, not only the insert. With those data, mycelium packaging can move from a promising natural material to an engineered cushion with honest limits. That is the condition for replacing plastic foam without replacing one problem with another.\n\nThe same reasoning helps teachers and buyers ask better questions. Ask what the dry insert weighs and what it weighs after the route. Ask whether the skin is intact on every face. Ask which residue and fungus were used, and how the part was pressed and dried. Ask for wet compression at the strain expected in a drop. These questions are chemical, mechanical and commercial at once. They also reward producers who measure honestly. A clear service envelope is a sign of maturity, not an admission of defeat.\n\nThere is a wider lesson for sustainable materials. Renewable origin does not remove the need for engineering limits. Biodegradability is valuable only when the product first does its job. The fungal cushion is attractive because it grows from residues and can return to biological cycles. Its weakness is written into the same pore structure that makes it light. Managing that weakness is a design task, not a public-relations task. Skin continuity, substrate choice and route-matched testing can manage it.\n\nThe final recommendation is therefore conditional and practical. Use mycelium cushioning where the route is short, the load is modest and humidity is controlled. Add edge protection or a degradable barrier where rain exposure is likely. Avoid unprotected inserts for long humid storage or heavy stacking. Report wet performance beside every dry claim. Under those conditions, grown packaging can replace plastic foam credibly. Without them, the first wet doorstep will decide the matter instead."
+    }
+  ],
+  "slug": "mycelium-packaging-moisture-uptake-fungal-skin-wet-strength",
+  "tables": [
+    {
+      "caption": "Table 1. Wet mass of a 100 gram dry mycelium cushion under reported uptake scenarios",
+      "rows": [
+        [
+          "Scenario",
+          "Uptake (% of dry mass)",
+          "Water held (g)",
+          "Wet mass (g)",
+          "Service reading"
+        ],
+        [
+          "Surface-protected, 60 min immersion",
+          "25",
+          "25",
+          "125",
+          "Damp cushion, may still protect"
+        ],
+        [
+          "Agave-bagasse packaging test",
+          "78",
+          "78",
+          "178",
+          "Heavy insert, staining risk"
+        ],
+        [
+          "Better sawdust composite, final gain",
+          "144",
+          "144",
+          "244",
+          "Water carrier with fibrous skeleton"
+        ],
+        [
+          "Prolonged immersion, cellulosic composite",
+          "300",
+          "300",
+          "400",
+          "Pore filling dominates, cushion lost"
+        ]
+      ],
+      "source": "Author calculation from uptake values in references [8], [10] and [11]"
+    },
+    {
+      "caption": "Table 2. Characteristic diffusion delay across a fungal skin of different thickness",
+      "rows": [
+        [
+          "Skin thickness (mm)",
+          "Delay at faster diffusivity (h)",
+          "Delay at slower diffusivity (h)",
+          "Practical meaning"
+        ],
+        [
+          "0.5",
+          "0.07",
+          "0.7",
+          "Splash protection only"
+        ],
+        [
+          "1.0",
+          "0.28",
+          "2.8",
+          "Short rainy delivery"
+        ],
+        [
+          "2.0",
+          "1.1",
+          "11",
+          "Overnight damp exposure borderline"
+        ]
+      ],
+      "source": "Author sensitivity calculation, time proportional to thickness squared over effective diffusivity"
+    }
+  ],
+  "title": "When grown packaging gets wet: moisture uptake, fungal skin and wet strength in mycelium-bound cushioning"
+}
