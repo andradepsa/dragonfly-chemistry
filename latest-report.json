@@ -1,12 +1,36 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "mint-sweets-dropped-into-cola-sending-a-foam-fountain-skyward",
+      "title": "Mint sweets dropped into cola sending a foam fountain skyward",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:14:00Z",
+      "published_long": "26 December 2026, 01:14 UTC (GMT)",
+      "abstract": "Mint sweets dropped into cola sending a foam fountain skyward turned a party trick into a physics and chemistry lesson. The objective of this review is to explain how dissolved carbon dioxide, rough candy surfaces and bubble nucleation cooperate to launch the fountain. The method compares published sources on nucleation and carbonated drinks and codes each claim against drink type, sweet surface, temperature and bottle opening in a repeatable audit. The results show that cola holds supersaturated carbon dioxide, that microscopic pits on the sweet give bubbles places to form, and that rising bubbles drag liquid upward in a foam jet. Contrasts between diet cola and sugared cola, and between rough sweets and smooth sweets, separate nucleation from the rival claim that a violent chemical reaction creates new gas. The conclusion is that the fountain becomes predictable once gas content, nucleation sites and bottle geometry are named. Therefore this contribution offers a repeatable audit of the cola fountain for classroom and everyday settings.",
+      "keywords": [
+        "nucleation",
+        "carbon dioxide",
+        "cola fountain",
+        "surface roughness",
+        "supersaturated solution",
+        "bubble growth"
+      ],
+      "code": "cCXGnJuwe3us"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 44774,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-cCXGnJuwe3us"
+  ]
 }
