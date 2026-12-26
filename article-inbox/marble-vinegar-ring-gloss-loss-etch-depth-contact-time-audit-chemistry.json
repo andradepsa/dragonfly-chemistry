@@ -1,0 +1,292 @@
+{
+  "slug": "marble-vinegar-ring-gloss-loss-etch-depth-contact-time-audit-chemistry",
+  "title": "The Vinegar Ring on Marble: Gloss Loss, Etch Depth, and Contact Time",
+  "abstract": "A vinegar ring on polished marble can look dramatic while removing almost no stone. The objective of this article is to audit that apparent contradiction through acid reserve, etch depth, and surface roughness. The method is a declared composite scenario, not a measurement. It places 15 millilitres of 5 percent vinegar over 80 square centimetres of calcitic marble. Stoichiometry, weak-acid equilibrium, reaction-fraction scenarios, and a specular reflection model are then combined transparently. The results show a full-reaction ceiling of 0.63 grams of calcium carbonate. Spread evenly, that ceiling equals about 30 micrometres of mean depth. Yet only 1 percent of that reaction already gives a 300 nanometre depth scale. Such roughness is comparable to visible wavelengths and can scatter reflected light strongly. The conclusion is that gloss loss is an early optical signal, not proof of deep damage. Blotting away the acid reservoir therefore matters more than flooding the surface with rinse water. Contact time, puddle area, stone composition, and finish decide how far the visible ring progresses.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Materials Chemistry",
+    "Carbonate Chemistry"
+  ],
+  "keywords": [
+    "marble etching",
+    "vinegar",
+    "calcium carbonate",
+    "gloss loss",
+    "etch depth",
+    "contact time"
+  ],
+  "published_at": "2026-12-26T18:39:51Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A polished marble countertop announces damage in a very unfair way. A bottle base leaves a pale ring after lunch. A splash of salad dressing leaves a dull patch by evening. The stone has not cracked, thinned visibly, or changed colour through its bulk. Yet the reflection that made the surface look expensive has locally disappeared. That mismatch between appearance and mass is the problem examined here [1].\n\nHousehold advice usually compresses the event into one warning. Vinegar etches marble, so keep vinegar away from marble. The warning is chemically sound but quantitatively incomplete. It does not say how much stone a spill can remove. It does not say why a shallow attack can look so severe. It also does not rank blotting, rinsing, sealing, and waiting against one another.\n\nThe question matters because the wrong response can extend the damage. Rubbing spreads acid into a wider film. Flooding dilutes the acid but may leave most of it on the stone. Abrasive powders can remove the ring by removing surrounding polish as well. Each response acts on a different variable in the same small chemical system. A useful audit must separate those variables before recommending an order of action.\n\nMarble is mostly calcium carbonate in the calcitic varieties considered here. Acetic acid converts that carbonate into soluble calcium acetate, water, and carbon dioxide [1]. The reaction is familiar from eggshell and limestone demonstrations. On a countertop, however, geometry changes the meaning of the equation. The acid arrives as a thin reservoir over a nearly flat mineral surface. Only the first micrometres of that surface control the visible reflection.\n\nThis article therefore treats the vinegar ring as an audit problem. The declared scenario uses 15 millilitres of 5 percent vinegar. The liquid covers 80 square centimetres of polished calcitic marble. Those numbers are invented for calculation and are declared as such. No countertop was measured, sampled, or photographed for this article. The value of the model lies in bounding what such a spill could do.\n\nThree quantities carry the argument from chemistry to appearance. The first is total acid reserve, which sets a stoichiometric ceiling. The second is reacted fraction, which depends on contact time and transport. The third is roughness scale, which connects nanometres of relief to gloss. Keeping those quantities separate prevents a common exaggeration. A visible ring need not imply millimetres of missing stone.\n\nThe contribution is a new framing of a familiar kitchen accident. Earlier accounts rightly stress that acid attacks carbonate stone. This audit asks how little attack can already be visible. It also asks which emergency action reduces the ceiling fastest. That shift turns a warning label into a decision rule. The rule can be checked with a balance, a gloss meter, and controlled coupons.\n\nThe scope is deliberately narrow and should stay narrow. Dolomitic marble, limestone, travertine, and engineered quartz behave differently. Strong descalers and citrus concentrates are not household vinegar. Sealers vary too much for one universal protection factor. The calculations below apply to the declared calcitic scenario only. Wider claims would require measurements that this theoretical article does not invent.\n\nKitchens concentrate several acid sources near stone surfaces. Vinegar dressings, pickles, citrus juice, wine, and tomato sauce all appear daily. Their acid strengths and buffering differ, so one rule cannot fit all. Vinegar is the cleanest test case because its strength is labelled. A bottle marked 5 percent gives the audit a known starting concentration [2].\n\nThe ring shape itself carries diagnostic information. A circular boundary points to a bottle, jar, or glass base. A diffuse splash points to pouring or wiping motion. Sharp edges suggest evaporation concentrated acid at a drying front. Reading that geometry helps reconstruct contact time and liquid movement. The shape is evidence, even though it is not a measurement.\n\nOwners often ask whether the mark is a stain or an etch. A stain adds foreign material into pores or onto the surface. An etch removes mineral and roughens the original finish. The distinction decides whether cleaning can possibly succeed. No cleaner can replace calcium carbonate that has already dissolved away.\n\nThat distinction also explains disappointing cleaning attempts. Alkaline cleaners may neutralise remaining acid and lift grease. They cannot rebuild the polished crystal surface underneath. Acidic descalers make the underlying problem worse while appearing to clean. Abrasive creams blur the boundary by dulling a wider region. Each failed remedy follows predictably from the wrong diagnosis.\n\nThe audit therefore speaks to three audiences at once. Homeowners need an emergency order of operations they can remember. Installers need honest language about sealers, finishes, and acid limits. Students need a bridge from balanced equations to visible material change. One declared scenario can serve all three without pretending to be a survey.\n\nThe stakes are modest but the chemistry is exact. Nobody's safety depends on a countertop ring. Yet the same reserve-versus-rate confusion appears in descaling, soil treatment, and conservation. A kitchen-scale audit makes the distinction tangible and checkable. That pedagogical clarity justifies the narrow scenario chosen here."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Calcium carbonate is sparingly soluble in pure water but reactive toward acid. Its carbonate ion accepts protons in two successive steps. The first proton gives bicarbonate, and the second gives carbonic acid. Carbonic acid then decomposes into water and carbon dioxide gas. Escape of that gas pulls the overall reaction forward [1]. This is why fizzing is evidence of reaction, not merely wetting.\n\nAcetic acid is a weak acid, which creates an important subtlety. Only a small fraction is dissociated at any instant in the spill. PubChem records its identity, formula, and acid properties in a structured entry [2]. The undissociated molecules nevertheless form a large proton reserve. As carbonate consumes free protons, more acetic acid dissociates to replace them. Total acidity therefore matters more than the initial pH alone.\n\nThe pH of 5 percent vinegar is still low enough to matter. The concentration is about 0.83 moles per litre. With a dissociation constant near 1.8 times ten to the minus five, pH is about 2.4. That value describes free proton activity at the start. It does not cap the total amount of carbonate that can react. Confusing intensity with capacity is the first error this audit avoids [1][2].\n\nCalcium carbonate itself is catalogued as a distinct compound with known molar mass [3]. Its molar mass is close to 100.09 grams per mole. Acetic acid has a molar mass close to 60.05 grams per mole. The balanced reaction needs two acid molecules per carbonate unit. That two-to-one ratio converts a kitchen volume into a stone-mass ceiling. Stoichiometry gives the ceiling even when kinetics remain uncertain.\n\nEquilibrium studies show why carbonate dissolution depends on carbon dioxide pressure. Plummer and Busenberg measured solubilities of calcite, aragonite, and vaterite systematically [4]. Their work separates mineral polymorph, temperature, and gas pressure effects. A countertop spill is far from their controlled reactors. Still, the same chemical potentials govern both settings. Local carbon dioxide bubbles can temporarily slow or redirect attack.\n\nKinetics decide how much of the stoichiometric ceiling is reached. Morse and Arvidson reviewed dissolution rates of major sedimentary carbonate minerals [5]. Rates vary with pH, saturation state, temperature, and surface structure. Acidic conditions generally accelerate calcite dissolution strongly. A thin stagnant film also becomes enriched in calcium and acetate. That enrichment can reduce the driving force near the surface.\n\nSurface heterogeneity makes the attack uneven at small scales. Agrawal and coauthors modelled hydrodynamic effects on rough calcite dissolution rates [6]. Their rate spectra show that neighbouring patches need not retreat equally. Steps, pits, defects, and grain boundaries react at different speeds. Polished marble is polycrystalline, so crystal orientation changes across grains. The resulting relief is exactly what an optical surface cannot tolerate.\n\nPolycrystalline calcite also changes its reactivity with time. Bollermann and Fischer followed dissolution kinetics of polycrystalline calcite over hours [7]. They found multiple rate contributors without simple steady behaviour. Grain boundaries and kink sites helped explain the variability. A vinegar ring should therefore not be modelled as uniform shaving. Mean depth is a bookkeeping scale, not a picture of the surface.\n\nOptics explains why tiny relief has an outsized visual effect. A polished surface reflects light mainly in the specular direction. Roughness comparable to visible wavelengths scatters light into other directions. The eye reads that scattered patch as dull, pale, or white. No pigment needs to form for the ring to appear. The colour change is largely a change in reflection geometry.\n\nA simple specular model captures the scale of that effect. The reflected fraction falls roughly as an exponential of roughness over wavelength. At 30 nanometres root-mean-square roughness, the model keeps about 63 percent. At 50 nanometres, it keeps only about 27 percent. At 100 nanometres, specular reflection is nearly destroyed in the model. These are illustrative values, not gloss-meter readings from a real countertop.\n\nCalcite cleavage adds another source of uneven retreat. The mineral breaks preferentially along well-defined crystallographic planes. Polishing cuts across grains with different orientations to the surface. Acid attack then reveals that hidden orientation map as relief. Veins and fossil fragments can respond differently again [8]. A ring may therefore show internal stone structure that polish concealed.\n\nTransport inside the liquid film limits reaction after the first moments. Fresh acid must diffuse toward the mineral surface. Calcium and acetate ions must diffuse away from it. Bubbles can shield small patches while stirring neighbouring ones. A still puddle is chemically stratified, not perfectly mixed. Rate laws from stirred reactors transfer only with caution [5][6].\n\nSaturation state links those transport effects to equilibrium. As calcium accumulates near the surface, dissolution driving force falls. Acetate also buffers the film as acid is consumed. The local pH at the interface can exceed the bulk spill pH. Bulk measurements alone would overstate the attack rate. Interface chemistry is where the ring is actually decided [4].\n\nTemperature plays a supporting rather than leading role indoors. Warmer kitchens generally speed molecular motion and reaction steps. A hot pan ring adds thermal stress to any chemical exposure. Cold vinegar from a refrigerator reacts somewhat more slowly. These effects modify timing, not the stoichiometric ceiling. Contact time usually dominates the household outcome.\n\nWavelength sets the optical yardstick for roughness. Visible light spans roughly 400 to 700 nanometres. Relief far below that range barely disturbs specular reflection. Relief approaching that range scatters strongly and looks matte. The transition explains the apparent suddenness of visible etching. Small additional attack can cross a perceptual threshold quickly.\n\nGloss measurement would formalise what the eye reports. A gloss meter compares reflected light at a fixed geometry. Etched patches return less light to the detector direction. Readings depend on angle, finish, colour, and instrument calibration. Relative change on the same coupon is more meaningful than absolute values. The present model predicts direction and scale, not meter units.\n\nAcetate formation also changes what rinsing must remove. Calcium acetate is soluble and leaves with rinse water. Undissolved carbonate remains as the stone surface itself. No hard crust needs to be scraped from an etched ring. Residue removal and surface restoration are separate tasks with separate tools.\n\nCrystal size adds one more texture variable. Coarse-grained marble shows larger orientation patches after attack. Fine-grained marble roughens more uniformly at the same depth. Uniform roughening can look like a clean matte circle. Patchy roughening looks speckled under raking light. Both patterns record the same underlying dissolution chemistry [7][8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite scenario with explicit inputs. The spill volume is 15 millilitres of vinegar at 5 percent weight per volume. The wetted area is 80 square centimetres, roughly a broad bottle ring. The marble is 95 percent calcium carbonate by mass. Its density is taken as 2710 kilograms per cubic metre. Every later number follows from those stated choices.\n\nStone conservation literature warns against treating marble as a uniform block. Siegesmund and Snethlage collect properties of stone in architecture across many varieties [8]. Porosity, grain size, veins, and finish all modify surface response. The declared 95 percent carbonate content is therefore a scenario value. A real countertop could sit above or below it. Sensitivity cases below show how much that uncertainty matters.\n\nConservation practice also distinguishes cleaning from surface loss. Doehne and Price discuss stone conservation methods and their risks in detail [9]. Removing a stain can be legitimate while removing original surface is not. Etching belongs to the second category because mineral has dissolved. Repolishing hides the ring by lowering the surrounding surface. That remedy should not be confused with reversing the chemistry.\n\nThe first calculation converts vinegar volume into acid amount. Fifteen millilitres at 5 percent contain 0.75 grams of acetic acid. Dividing by 60.05 grams per mole gives 0.0125 moles. Half that amount, 0.00624 moles, is the carbonate ceiling. Multiplying by 100.09 grams per mole gives 0.625 grams. That mass is the most calcium carbonate the spill could dissolve.\n\nThe second calculation converts dissolved mass into mean depth. Dividing by carbonate fraction and density gives stone volume removed. Spreading that volume over 80 square centimetres gives about 30 micrometres. The same ceiling over 20 square centimetres gives about 121 micrometres. Over 200 square centimetres it gives only about 12 micrometres. Area is therefore a protective variable when acid amount is fixed.\n\nThe third calculation introduces reacted fraction as a scenario dial. Fractions of 0.1, 1, 10, and 100 percent are examined. They are not measured rates and must not be read as predictions. Their purpose is to map contact outcomes onto depth scales. Even the smallest fraction reaches tens of nanometres. That scale already enters the optical roughness argument.\n\nThe fourth calculation compares blotting with dilution. Blotting that removes 90 percent of liquid removes 90 percent of acid reserve. Rinsing with ten times the volume lowers concentration tenfold. Rinsing without removal leaves the total acid amount unchanged. Weak-acid pH then rises by only about half a unit. The comparison exposes why removal beats dilution as a first move.\n\nUncertainty is handled by bounds rather than false precision. Vinegar strength, spill volume, area, and carbonate fraction are varied. Reaction fraction is scanned instead of assigned a single rate. Roughness is treated as an order-of-magnitude proxy for relief. No gloss value is claimed for any real product or stone. The audit conclusion must survive across those bounds to be trusted.\n\nCitation practice follows the same transparency rule. Textbook and database sources support identities, molar masses, and equilibrium ideas [1][2][3]. Peer-reviewed carbonate studies support solubility and kinetic variability [4][5][6][7]. Stone references support conservation distinctions and material variability [8][9]. The scenario arithmetic is original to this article and fully stated. Readers can rerun every number from the tables and equations.\n\nScenario inputs were chosen to be ordinary rather than extreme. A tablespoon holds about 15 millilitres of liquid. A bottle ring of 80 square centimetres is large but plausible. Five percent vinegar is a common labelled household strength [2]. Extreme inputs would inflate the ceiling and weaken the lesson. Ordinary inputs make the optical sensitivity more instructive.\n\nEach calculation was kept reversible for checking. Volumes, masses, moles, areas, and depths appear with units throughout. Rounding is applied only after the arithmetic is complete. Readers using 4 or 6 percent vinegar can rescale linearly. Readers with a smaller ring can rescale by area. The tables expose those proportionalities instead of hiding them.\n\nNo kinetic constant was imported from a dissimilar reactor. Published calcite rates span wide ranges with conditions [5][6][7]. Choosing one rate would create precision the scenario cannot support. Reacted fraction scanning avoids that false authority. It also shows which conclusions are rate-independent. The ceiling and the blotting benefit are among them.\n\nThe optical model was likewise kept deliberately simple. A full scattering treatment would need measured surface topography. Root-mean-square roughness and wavelength give the correct scale comparison. The exponential specular factor is a standard first approximation. Its role is to locate thresholds, not to certify gloss values. That limitation is stated wherever the model is used.\n\nComparisons were restricted to actions available in a kitchen. Blotting, rinsing, drying, sealing, and repolishing cover the realistic options. Professional poultices and resurfacing belong to a different decision class. They cost money and remove or add material deliberately. The audit asks what the first five minutes should look like. That is where most preventable damage is decided.\n\nFinally, every claim was sorted by evidence type. Stoichiometric ceilings follow from declared inputs and molar masses [1][3]. Kinetic variability rests on peer-reviewed carbonate studies [5][6][7]. Conservation distinctions rest on stone literature [8][9]. Scenario predictions are labelled as predictions awaiting coupon tests. Mixing those categories would overstate what theory alone proves.\n\nRounding choices were tested against the conclusions drawn. Using 0.63 instead of 0.625 grams changes nothing qualitatively. Using 30 instead of 30.3 micrometres changes nothing either. Conclusions that depend on the third significant figure would be fragile. The audit conclusions depend on orders of magnitude instead.\n\nThe scenario deliberately excludes mechanical abrasion during the spill. Wiping with gritty cloths would add a second removal mechanism. That exclusion isolates chemical etching for clean accounting. Real incidents may combine both mechanisms in unknown proportions. The ceiling then bounds only the chemical part of the damage."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a ceiling, not a typical outcome. Fifteen millilitres of vinegar could dissolve at most 0.63 grams of carbonate. That sounds substantial until it is spread over the wetted area. The mean depth ceiling is about 30 micrometres over 80 square centimetres. A human hair is several times thicker than that depth. The countertop has not been hollowed out in any structural sense [1][3].\n\nThe optical result points in the opposite direction. One percent of the ceiling gives a mean depth near 300 nanometres. That is already comparable to half a visible wavelength. Uneven attack concentrates relief at pits and grain boundaries [6][7]. Local roughness can therefore exceed the mean depth scale. A clearly visible dull ring is chemically plausible after modest reaction.\n\nEven 0.1 percent reaction deserves attention in this model. It corresponds to roughly 30 nanometres of mean removal. The specular model then retains only about 63 percent of reflection. A trained eye can notice that contrast against surrounding polish. The ring may appear before any scale could detect mass loss. Appearance is a sensitive but badly calibrated instrument here.\n\nCarbon dioxide production gives another scale check. Full reaction of the declared spill would release about 0.15 litres of gas. That volume is roughly ten times the liquid volume. Real spills rarely fizz that dramatically for long. The modest observed fizz suggests incomplete reaction or gas retention. It also warns against treating the ceiling as the expected case [4][5].\n\nFilm thickness helps explain why contact time matters so much. Fifteen millilitres over 80 square centimetres forms a layer about 1.9 millimetres thick. That layer is a reservoir, not a molecular film. It can keep supplying acid while the surface reacts. Evaporation slowly concentrates what remains if the spill is ignored. A ring left overnight is a different exposure from a splash wiped at once.\n\nThe bottle-ring geometry concentrates risk at the edge. Liquid trapped under a bottle base spreads into a narrow annulus. The same acid amount then covers a smaller area. Mean depth ceiling rises in inverse proportion to that area. Evaporation and capillary flow can also feed the edge preferentially. This geometry explains why rings often look sharper than broad splashes.\n\nBlotting changes the ceiling immediately and proportionally. Removing 90 percent of the liquid leaves about 1.5 millilitres behind. The remaining carbonate ceiling falls to roughly 0.063 grams. Mean depth ceiling over the same area falls to about 3 micrometres. No chemistry knowledge is needed to obtain that benefit. A dry cloth is, in effect, an acid-reserve removal device.\n\nRinsing alone performs worse in the audit. Adding 150 millilitres of water dilutes acetic acid about elevenfold. The weak-acid pH rises from about 2.4 to about 2.9. Total acid moles on the stone remain almost unchanged, however. Reaction can continue, only more slowly and over a wider area. Rinsing helps most after blotting has removed the reservoir.\n\nThe order of operations is therefore not a matter of taste. First lift the bottle and blot without rubbing. Then rinse with clean water and dry the surface. Rubbing during the first step spreads acid and may scratch softened polish. Flooding first spreads the same reserve over fresh stone. The audit supports removal, then dilution, then drying [8][9].\n\nSealers modify timing rather than repealing chemistry. An impregnating sealer can slow liquid entry into pores and veins. It does not make calcite insoluble in acid at the surface. Worn traffic lanes and cut edges may have little protection left. A sealed countertop can still etch where acid sits long enough. Sealer claims should be read as delay claims, not immunity claims.\n\nStone composition shifts the numbers but not the conclusion. Dolomitic marble contains magnesium carbonate alongside calcium carbonate. Its dissolution is generally slower under comparable conditions [5]. The Royal Society of Chemistry element page summarises calcium chemistry for reference [10]. Slower kinetics buy time for blotting, which is valuable. They do not remove the optical sensitivity to shallow relief.\n\nFinish matters as much as mineralogy in daily perception. A honed matte surface already scatters light broadly. Additional roughness changes its appearance far less dramatically. A high polish has the most specular reflection to lose. The same chemical attack can be obvious on one countertop and subtle on another. Complaints about etching therefore track finish as well as exposure.\n\nSensitivity analysis shows which inputs dominate the ceiling. Doubling spill volume doubles dissolved-mass ceiling exactly. Halving wetted area doubles mean depth ceiling exactly. Changing carbonate fraction from 90 to 98 percent moves depth by under 10 percent. Vinegar at 4 or 6 percent moves the ceiling by about 20 percent. Volume and area are the variables worth estimating carefully.\n\nReaction fraction remains the largest unknown in any real incident. Temperature, agitation, sealer state, and stone texture all affect it. Carbonate kinetics literature shows wide rate variability even in laboratories [5][6][7]. A kitchen audit should not pretend to know that fraction. Scenario scanning is the honest alternative to invented precision. The optical conclusion survives because even small fractions matter.\n\nThe model also clarifies what repolishing actually does. Abrasive polishing removes a surface layer until roughness is uniform again. It sacrifices original material to restore reflection geometry. That may be cosmetically justified for a severe ring. It is not a chemical reversal and cannot restore dissolved mineral. Prevention and fast blotting remain cheaper than resurfacing [9].\n\nA testable prediction follows for controlled coupon experiments. Gloss should fall measurably before mass loss becomes easy to weigh. Rings should sharpen where evaporation concentrates acid at edges. Blotted coupons should retain more gloss than rinsed-only coupons. Honed coupons should show smaller visual contrast than polished ones. Those predictions can be falsified with ordinary laboratory instruments.\n\nA smaller spill does not become harmless by proportion alone. Five millilitres over 20 square centimetres keeps the same depth ceiling. The area shrinks with the volume in a narrow ring. Depth depends on volume per unit area, not volume alone. That ratio is the household variable worth watching. Thin wide films are safer than compact trapped puddles.\n\nA larger spill spread thinly can be less damaging than expected. Fifty millilitres over 400 square centimetres gives a modest depth ceiling. Prompt blotting of a visible flood is also more likely. Hidden liquid under objects escapes attention for hours. Visibility is therefore a protective feature of big spills. The dangerous spill is often the one nobody sees.\n\nEvaporation complicates long exposures in two directions. Water loss concentrates the remaining acetic acid. Acetic acid itself also evaporates, slowly reducing reserve. Which effect wins depends on airflow, temperature, and film geometry. A drying edge can still concentrate attack locally. Overnight rings should not be modelled as constant-strength baths.\n\nBuffering by the stone itself deserves emphasis. Every dissolved carbonate unit consumes two acid molecules. The film gradually becomes a calcium acetate solution. Its acidity falls as reaction proceeds toward the ceiling. Attack is therefore self-limiting in a closed puddle. Fresh vinegar added later restarts the process with new reserve.\n\nRepeated small exposures accumulate like one larger exposure. Daily dressing splashes on the same spot add reacted fractions. Each event roughens the surface a little further. Rougher surfaces hold liquid films more readily afterwards. That feedback makes favourite preparation spots age fastest. Rotating cutting boards breaks the repetition cycle cheaply.\n\nCutting boards and trivets work by geometry, not chemistry. They intercept acid before it reaches the carbonate surface. They also prevent trapped rings under bottles and jars. Their benefit does not depend on sealer condition or stone variety. Physical separation is the most robust prevention in the audit. It removes the reservoir term entirely.\n\nColour contrast can mislead severity judgements between stones. White marble shows dull rings against bright polish clearly. Dark marble may hide roughness until raking light reveals it. Veined stone camouflages boundaries that plain stone exposes. Absence of a visible ring is not proof of no attack. Touch and angled light sometimes detect what frontal viewing misses.\n\nRaking light is a useful household diagnostic for that reason. A low lamp angle emphasises specular differences across the surface. Etched patches scatter the reflected band visibly. Stains, by contrast, may keep a similar reflection profile. The test is qualitative and costs nothing to perform. It supports the stain-versus-etch distinction before any cleaner is chosen [9].\n\nProfessional assessment becomes worthwhile when rings multiply. Widespread dullness suggests finish failure, sealer wear, or repeated exposure. A fabricator can measure gloss and test inconspicuous areas. Repolishing then becomes a planned resurfacing decision with known cost. Spot abrasion by owners usually widens the affected region. The audit boundary between emergency care and restoration matters.\n\nThe educational value of the scenario extends beyond marble. It separates amount, concentration, rate, and visible effect. Those four ideas are routinely confused in everyday chemistry claims. The vinegar ring gives each idea a concrete household meaning. Students can compute the ceiling before discussing kinetics. That order prevents pH from being mistaken for total capacity [1].\n\nInsurance and warranty language often excludes etching explicitly. Manufacturers classify acid damage as misuse rather than defect. Owners who understand the mechanism can contest that framing intelligently. They can also document exposure, finish, and sealer maintenance. Knowledge of scale improves both prevention and any later dispute.\n\nA final comparison puts the depth ceiling in household units. Thirty micrometres is about one third of a sheet of paper thickness. Three hundred nanometres is far below anything fingers can feel. Yet the smaller scale already changes what the eye sees. Touch is the wrong instrument for judging etch severity."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit why a vinegar ring looks severe while removing little marble. The method combined a declared spill scenario with stoichiometry and roughness optics. The main result is a separation of scales. Full reaction could remove about 30 micrometres mean depth in the scenario. Yet 1 percent reaction already reaches an optically important roughness scale.\n\nThe conclusion is that gloss loss is an early warning, not a depth gauge. A visible ring does not prove deep or structural damage. It does prove that surface mineral has probably dissolved unevenly. That distinction should calm owners without encouraging neglect. Fast action still matters because the acid reservoir keeps working.\n\nThe practical rule follows directly from acid reserve accounting. Blot first to remove most of the liquid and its reserve. Rinse second to dilute and carry away the remainder. Dry last so evaporation cannot concentrate a forgotten film. Avoid rubbing, abrasive powders, and further acidic cleaners on the spot.\n\nThe contribution is a quantitative bridge between kitchen advice and carbonate chemistry. It links vinegar volume, wetted area, reacted fraction, and reflection loss. It also declares its limits as a theoretical scenario without measurements. Real countertops vary in composition, finish, sealer, and exposure history. Those variations move numbers, but they preserve the central scale argument.\n\nFuture work should test the predictions on matched marble coupons. Gloss, mass, roughness, and contact time can be measured together. Polished and honed finishes deserve separate treatment in such a study. Blotting delay can then become an evidence-based household guideline. Until then, the audit rule stands: remove the reservoir first.\n\nThree numbers summarise the audit for practical memory. Fifteen millilitres of vinegar hold a 0.63 gram carbonate ceiling. One percent reaction already reaches about 300 nanometres mean depth. Blotting away 90 percent of liquid cuts the ceiling tenfold. Those figures belong to the declared scenario, not every countertop. Their proportions, however, travel well to similar spills.\n\nThe objective, method, and result should be read together. The objective was to explain gloss loss without exaggerating stone loss. The method bounded reaction by stoichiometry and scanned reacted fraction. The result separates optical sensitivity from structural severity. That separation is the article's main contribution to household guidance.\n\nUncertainty remains where the model says it remains. Reacted fraction in a real incident is rarely known. Stone composition, finish, and sealer history vary by installation. Gloss response depends on viewing geometry and surface colour. None of those uncertainties overturns the removal-first rule. They only limit how precisely a single ring can be reconstructed.\n\nPrevention deserves the final emphasis over repair. Boards, trivets, and prompt blotting cost almost nothing. Repolishing costs money and removes original surface material. Sealers help by buying time, not by granting immunity. Honest expectations protect both stone and owner. The chemistry is unforgiving, but it is also predictable.\n\nA vinegar ring is thus a small lesson in scale. Molecules decide the ceiling, kinetics decides the fraction, and optics decides visibility. Keeping those levels distinct turns panic into a short procedure. Lift, blot, rinse, and dry, in that order. The marble keeps its polish because the reservoir never got its time.\n\nThe ring on the countertop is therefore readable evidence. It records acid reserve, contact time, geometry, and finish in one mark. Reading it correctly prevents both panic and neglect. That reading, more than any product, protects the stone."
+    }
+  ],
+  "equations": [
+    "Reaction: CaCO3 + 2 CH3COOH -> Ca(CH3COO)2 + CO2 + H2O",
+    "Acid mass: 15 mL x 0.05 g/mL = 0.75 g acetic acid",
+    "Acid amount: 0.75 g / 60.05 g/mol = 0.0125 mol",
+    "Carbonate ceiling: 0.0125 / 2 x 100.09 g/mol = 0.625 g CaCO3",
+    "Mean depth ceiling: (0.625 / 0.95 / 2.71 g/cm3) / 80 cm2 = 30 micrometres",
+    "Film thickness: 15 cm3 / 80 cm2 = 1.9 mm",
+    "Vinegar concentration: 50 g/L / 60.05 g/mol = 0.83 mol/L",
+    "Initial pH: -log10(sqrt(1.8e-5 x 0.83)) = 2.4",
+    "Carbon dioxide ceiling: 0.00624 mol x 24.5 L/mol = 0.15 L",
+    "One percent reaction depth: 0.01 x 30 micrometres = 300 nanometres",
+    "Specular factor: exp[-(4 pi sigma / lambda)^2]; sigma 50 nm, lambda 550 nm gives 0.27",
+    "Blotting 90 percent: remaining ceiling 0.10 x 0.625 g = 0.063 g CaCO3"
+  ],
+  "tables": [
+    {
+      "caption": "Declared vinegar spill and marble audit inputs.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value",
+          "Role in audit"
+        ],
+        [
+          "Vinegar volume",
+          "15 mL",
+          "Acid reserve"
+        ],
+        [
+          "Vinegar strength",
+          "5 percent w/v",
+          "0.75 g acetic acid"
+        ],
+        [
+          "Wetted area",
+          "80 cm2",
+          "Mean depth"
+        ],
+        [
+          "Carbonate fraction",
+          "95 percent",
+          "Stone volume"
+        ],
+        [
+          "Marble density",
+          "2710 kg/m3",
+          "Depth conversion"
+        ]
+      ],
+      "source": "Declared composite scenario stated in this article; compound basis from cited sources [2][3]."
+    },
+    {
+      "caption": "Stoichiometric ceiling by wetted area for the declared spill.",
+      "rows": [
+        [
+          "Wetted area",
+          "Carbonate ceiling",
+          "Mean depth ceiling"
+        ],
+        [
+          "20 cm2",
+          "0.625 g",
+          "121 micrometres"
+        ],
+        [
+          "80 cm2",
+          "0.625 g",
+          "30 micrometres"
+        ],
+        [
+          "200 cm2",
+          "0.625 g",
+          "12 micrometres"
+        ]
+      ],
+      "source": "Calculated in this article from the declared scenario and molar masses in cited sources [1][3]."
+    },
+    {
+      "caption": "Reacted fraction scenarios mapped onto depth and optical scale.",
+      "rows": [
+        [
+          "Reacted fraction",
+          "Mean depth",
+          "Optical reading"
+        ],
+        [
+          "0.1 percent",
+          "30 nanometres",
+          "Noticeable gloss contrast possible"
+        ],
+        [
+          "1 percent",
+          "300 nanometres",
+          "Strong scattering expected"
+        ],
+        [
+          "10 percent",
+          "3 micrometres",
+          "Severe dull patch"
+        ],
+        [
+          "100 percent",
+          "30 micrometres",
+          "Stoichiometric ceiling"
+        ]
+      ],
+      "source": "Scenario calculations in this article; uneven calcite attack basis from cited sources [6][7]."
+    },
+    {
+      "caption": "Emergency responses compared by acid reserve remaining.",
+      "rows": [
+        [
+          "Response",
+          "Acid reserve left",
+          "Audit reading"
+        ],
+        [
+          "Blot 90 percent",
+          "10 percent",
+          "Ceiling cut tenfold"
+        ],
+        [
+          "Rinse only, 150 mL",
+          "About 100 percent",
+          "Diluted but not removed"
+        ],
+        [
+          "Blot then rinse",
+          "Under 10 percent",
+          "Preferred order"
+        ],
+        [
+          "Leave overnight",
+          "100 percent, concentrating",
+          "Longest contact time"
+        ]
+      ],
+      "source": "Calculated in this article from the declared scenario; conservation basis from cited source [9]."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Flowers, P. et al.",
+      "database": "openstax",
+      "source": "OpenStax Chemistry 2e",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "year": 2019
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Acetic Acid",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/176",
+      "year": 2025
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Calcium Carbonate",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/10112",
+      "year": 2025
+    },
+    {
+      "authors": "Plummer, L. N.; Busenberg, E.",
+      "database": "elsevier",
+      "source": "Geochimica et Cosmochimica Acta",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Solubilities of Calcite, Aragonite and Vaterite (CaCO3) in CO2-H2O Solutions Between 0 and 90 C, and an Evaluation of the Aqueous Model for the System CaCO3-CO2-H2O",
+      "url": "https://doi.org/10.1016/0016-7037(82)90056-4",
+      "doi": "10.1016/0016-7037(82)90056-4",
+      "year": 1982
+    },
+    {
+      "authors": "Morse, J. W.; Arvidson, R. S.",
+      "database": "elsevier",
+      "source": "Earth-Science Reviews",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Dissolution Kinetics of Major Sedimentary Carbonate Minerals",
+      "url": "https://doi.org/10.1016/S0012-8252(01)00083-6",
+      "doi": "10.1016/S0012-8252(01)00083-6",
+      "year": 2002
+    },
+    {
+      "authors": "Agrawal, P. et al.",
+      "database": "elsevier",
+      "source": "Geochimica et Cosmochimica Acta",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Contribution of Hydrodynamic Processes to Calcite Dissolution Rates and Rate Spectra",
+      "url": "https://doi.org/10.1016/j.gca.2021.05.003",
+      "doi": "10.1016/j.gca.2021.05.003",
+      "year": 2021
+    },
+    {
+      "authors": "Bollermann, T.; Fischer, C.",
+      "database": "american journal of science",
+      "source": "American Journal of Science",
+      "source_site": "https://www.ajsonline.org/",
+      "title": "Temporal Evolution of Dissolution Kinetics of Polycrystalline Calcite",
+      "url": "https://doi.org/10.2475/01.2020.04",
+      "doi": "10.2475/01.2020.04",
+      "year": 2020
+    },
+    {
+      "authors": "Siegesmund, S.; Snethlage, R. (eds.)",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Stone in Architecture: Properties, Durability",
+      "url": "https://link.springer.com/book/10.1007/978-3-642-45155-3",
+      "year": 2014
+    },
+    {
+      "authors": "Doehne, E.; Price, C. A.",
+      "database": "getty conservation institute",
+      "source": "Getty Conservation Institute",
+      "source_site": "https://www.getty.edu/",
+      "title": "Stone Conservation: An Overview of Current Research",
+      "url": "https://www.getty.edu/conservation/publications_resources/pdf_publications/stone_conservation.html",
+      "year": 2010
+    },
+    {
+      "authors": "Royal Society of Chemistry",
+      "database": "royal society of chemistry",
+      "source": "Royal Society of Chemistry",
+      "source_site": "https://www.rsc.org/",
+      "title": "Calcium",
+      "url": "https://www.rsc.org/periodic-table/element/20/calcium",
+      "year": 2024
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the vinegar spill scenario is an invented composite construction declared as such in the text, and no laboratory experiment was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
