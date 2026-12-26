@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip",
-      "title": "Ammonia cracking over ruthenium: hydrogen inhibition, heat duty and ammonia slip",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:12:00Z",
-      "published_long": "26 December 2026, 16:12 UTC (GMT)",
-      "abstract": "Objective: to explain why catalytic ammonia cracking over ruthenium is thermodynamically easy yet kinetically and thermally demanding, and what that means for delivering fuel cell grade hydrogen. Method: this review and calculation analysis combines reaction enthalpy and entropy, equilibrium conversion, Temkin type kinetics with hydrogen inhibition, ruthenium structure sensitivity, heat supply options and residual ammonia polishing, checked against recent catalyst and reactor reviews. Result: the evidence shows equilibrium conversion above ninety nine percent near four hundred degrees Celsius at atmospheric pressure, while practical rates require ruthenium sites that bind nitrogen neither too weakly nor too strongly and are poisoned by their own hydrogen product. Reaction heat alone equals about thirteen percent of the lower heating value of the hydrogen produced, before sensible heat and losses, and even ninety nine point nine percent conversion leaves roughly five hundred parts per million of ammonia, far above fuel cell tolerance. Conclusion: therefore an ammonia cracker is a heated chemical reactor with a purification train, not a passive tank accessory, and designs must budget heat, catalyst inventory and polishing together. The contribution is a transparent energy and purity balance linking conversion, temperature, pressure and hydrogen yield for realistic system sizing.",
-      "keywords": [
-        "ammonia cracking",
-        "ruthenium catalyst",
-        "hydrogen inhibition",
-        "heat duty",
-        "ammonia slip",
-        "hydrogen carrier"
-      ],
-      "code": "vClj09ZSPzc8"
-    },
-    {
-      "slug": "thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics",
-      "title": "Thioglycolate permanent wave: keratin disulfide reduction, reshaping and neutralisation kinetics",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:03:00Z",
-      "published_long": "26 December 2026, 16:03 UTC (GMT)",
-      "abstract": "Objective: to explain how a thioglycolate permanent wave reshapes hair by reducing keratin disulfide bonds, holding the fibre in a new geometry, and then neutralising thiol groups back into disulfide crosslinks. Method: this review and analysis combines perm chemistry, hair structure, thiol acid dissociation, diffusion scaling and tensile evidence. Simple calculations estimate thiolate fraction across alkaline pH, reagent demand against cystine content, and penetration time across fibre radii. Result: the evidence shows that only a minority of thioglycolate is present as reactive thiolate near pH 9. That minority still suffices because formulations carry a large stoichiometric excess over accessible cystine. Processing is therefore governed less by total dose than by swelling, transport, reaction kinetics and prior fibre history. Under-processing leaves too few bonds rearranged, while over-processing converts useful reshaping into weakness, porosity and breakage. Neutralisation is not a rinse that merely stops the perm. It rebuilds a different disulfide network in the imposed shape. Conclusion: a successful permanent wave is a controlled partial reduction followed by oxidative relocking. The contribution is a quantitative window linking pH, thiolate, diffusion, cystine stoichiometry and mechanical outcome. That window explains resistant hair, uneven curl, colour fade and damage within one chemical framework.",
-      "keywords": [
-        "thioglycolate",
-        "permanent wave",
-        "keratin disulfide",
-        "cystine reduction",
-        "neutralisation",
-        "hair chemistry"
-      ],
-      "code": "EkgeUtWSy8eM"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 89410,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-vClj09ZSPzc8",
-    "Dragonfly-EkgeUtWSy8eM"
-  ]
+  "code_check": []
 }
