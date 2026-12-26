@@ -1,102 +1,44 @@
 {
   "approved": [
     {
-      "slug": "ammonia-smell-rising-from-an-old-cat-litter-tray-in-a-warm-hallway",
-      "title": "Ammonia smell rising from an old cat litter tray in a warm hallway",
+      "slug": "water-molecule-bent-geometry",
+      "title": "The bent water molecule in Explaining Ice, Solubility And Climate",
       "discipline": "Chemistry",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:32:00Z",
-      "published_long": "26 December 2026, 02:32 UTC (GMT)",
-      "abstract": "Ammonia smell rising from an old cat litter tray in a warm hallway offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how bacterial urease hydrolyses urea from urine into ammonia that escapes faster from warm, alkaline, drying litter. The method compares published sources with a repeatable audit that varies tray age, room temperature, litter type and cleaning routine in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the smell is simply the original urine evaporating unchanged into the hallway. Contrasts between freshly cleaned litter tray and tray left unchanged for days, and between cool ventilated hallway and warm closed hallway air, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
+      "published_at": "2026-12-20T00:06:00Z",
+      "published_long": "20 December 2026, 00:06 UTC (GMT)",
+      "abstract": "The objective of this article is to explain the bent water molecule within chemical bonding, using bond order, bond enthalpy and coordinate bond as organising ideas. The system studied is two O-H bonds and two lone pairs around oxygen in a tetrahedral arrangement, encountered in explaining ice, solubility and climate. The method is a structured review of recognised scientific sources, selected by explicit criteria and checked quantitatively against theory. Results show that the benchmark bond angle of 104.5 degrees (dipole moment 1.85 D) follows from the mechanism once conditions are stated. Evidence from independent methods agrees on the direction and approximate magnitude of the effect. The analysis also identifies boundary conditions where simple models fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts the bent water molecule reliably inside stated limits, and this account contributes a reusable evidential discipline for chemical bonding. Therefore teachers, practitioners and decision makers should demand conditions and uncertainty alongside every chemical claim.",
       "keywords": [
-        "cat litter",
-        "ammonia",
-        "urea hydrolysis",
-        "urease bacteria",
-        "nitrogen cycle",
-        "odour control"
+        "the bent water molecule",
+        "chemical bonding",
+        "molecular geometry",
+        "hybridisation",
+        "chemical bonding and molecular geometry"
       ],
-      "code": "CMx0QGvEPHOT"
-    },
-    {
-      "slug": "newspaper-yellowing-at-the-edges-of-a-stack-kept-by-a-sunny-window",
-      "title": "Newspaper yellowing at the edges of a stack kept by a sunny window",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:34:00Z",
-      "published_long": "26 December 2026, 02:34 UTC (GMT)",
-      "abstract": "Newspaper yellowing at the edges of a stack kept by a sunny window offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how sunlight and oxygen oxidise lignin remaining in newsprint into yellow chromophores, fastest where light reaches exposed edges. The method compares published sources with a repeatable audit that varies light exposure, paper type, air access and humidity in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the yellow colour is dust settling evenly over the whole stack. Contrasts between stack stored in a dark drawer and stack kept beside a sunny window, and between lignin rich newsprint sheets and bleached lignin free book paper, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "newsprint yellowing",
-        "lignin oxidation",
-        "photooxidation",
-        "paper ageing",
-        "cellulose",
-        "ultraviolet light"
-      ],
-      "code": "zUm4AHRyNDFX"
-    },
-    {
-      "slug": "paint-skin-thickening-on-an-opened-tin-of-oil-based-gloss",
-      "title": "Paint skin thickening on an opened tin of oil based gloss",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:30:00Z",
-      "published_long": "26 December 2026, 02:30 UTC (GMT)",
-      "abstract": "Paint skin thickening on an opened tin of oil based gloss offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how oxygen at the exposed surface crosslinks unsaturated drying oil chains into a solid skin while paint below stays liquid. The method compares published sources with a repeatable audit that varies lid seal, storage temperature, surface exposure and paint age in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the skin is merely solvent evaporating evenly from the whole tin. Contrasts between tightly sealed full tin and loosely closed half empty tin, and between cool shaded cupboard and warm sunny workshop shelf, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "oil based paint",
-        "skin formation",
-        "oxidative curing",
-        "drying oils",
-        "metal driers",
-        "oxygen diffusion"
-      ],
-      "code": "ISGH57stQ7jw"
-    },
-    {
-      "slug": "wine-bottle-cork-crumbling-after-years-stored-upright-in-dry-air",
-      "title": "Wine bottle cork crumbling after years stored upright in dry air",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:36:00Z",
-      "published_long": "26 December 2026, 02:36 UTC (GMT)",
-      "abstract": "Wine bottle cork crumbling after years stored upright in dry air offers a clear window into everyday chemistry because the visible pattern hides a precise mechanism. The objective of this review is to explain how dry air draws moisture from an upright cork so its cellular walls shrink, crack and crumble while oxygen leakage rises. The method compares published sources with a repeatable audit that varies bottle orientation, cellar humidity, cork quality and storage duration in declared contrasts. The results show graded change rather than uniform behaviour, and the evidence separates the mechanism from the rival claim that the cork crumbles only because the corkscrew was twisted carelessly. Contrasts between bottle stored on its side and bottle stored upright for years, and between humid stable wine cellar and dry heated room air, make the explanation testable with modest equipment. The conclusion is that prediction improves once variables, thresholds and failure modes are named before observation begins. Therefore this contribution provides an original audit framework that teachers, students and curious readers can repeat, challenge and extend in new settings.",
-      "keywords": [
-        "wine cork",
-        "suberin",
-        "cork drying",
-        "oxygen ingress",
-        "cellular structure",
-        "bottle storage"
-      ],
-      "code": "W1Me2mSN7nT1"
+      "code": "6ycawAOSTyew"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "water-electrolysis-green-hydrogen-economy.json",
+      "reasons": [
+        "title too similar to published 'brine-electrolysis-chlorine-hydrogen-caustic-soda-chemistry-review' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'electrolysis', 'water']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-electrolysis-green-hydrogen-economy | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'brine-electrolysis-chlorine-hydrogen-caustic-soda-chemistry-review' (title word overlap 50%/20%, must be under 50%; shared words: ['and', 'electrolysis', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 192452,
+  "batch_inbox_bytes": 86133,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-CMx0QGvEPHOT",
-    "Dragonfly-zUm4AHRyNDFX",
-    "Dragonfly-ISGH57stQ7jw",
-    "Dragonfly-W1Me2mSN7nT1"
+    "Dragonfly-6ycawAOSTyew"
   ]
 }
