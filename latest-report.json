@@ -1,8 +1,29 @@
 {
   "approved": [
     {
-      "slug": "tonic-water-glowing-blue-under-ultraviolet-torch-light",
-      "title": "Tonic water glowing blue under ultraviolet torch light",
+      "slug": "lemon-juice-writing-turning-brown-when-paper-is-warmed",
+      "title": "Lemon juice writing turning brown when paper is warmed",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:40:00Z",
+      "published_long": "26 December 2026, 00:40 UTC (GMT)",
+      "abstract": "Invisible strokes on dry paper turn brown when the sheet is warmed gently near a lamp. The objective of this review is to explain why treated strokes darken before the surrounding paper shows any scorching. The method compares published sources on lemon juice invisible ink and codes each claim against juice concentration, paper type, heating temperature and heating time. The results show that lemon juice deposits citric acid, sugars and ascorbic compounds on the fibres, and that gentle heat accelerates dehydration and oxidation of the residue. Contrasts between juice diluted with water and fresh undiluted lemon juice, and between coated glossy paper and plain absorbent writing paper, separate the proposed mechanism from rival accounts such as lemon pigment already present. The conclusion is that lemon juice invisible ink becomes predictable once controlling variables, thresholds and background conditions are named and measured. Therefore this contribution offers a repeatable household audit of lemon juice writing turning brown when paper is warmed for classroom and everyday settings.",
+      "keywords": [
+        "invisible ink",
+        "citric acid",
+        "cellulose hydrolysis",
+        "Maillard browning",
+        "thermal decomposition",
+        "paper chemistry"
+      ],
+      "code": "XBhQ4icMhsOf"
+    },
+    {
+      "slug": "phosphorescent-ceiling-stars-glowing-after-bedroom-lights-go-out",
+      "title": "Phosphorescent ceiling stars glowing after bedroom lights go out",
       "discipline": "Chemistry",
       "bncc": "EM13CNT307",
       "article_type": "review",
@@ -10,27 +31,28 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T00:40:00Z",
       "published_long": "26 December 2026, 00:40 UTC (GMT)",
-      "abstract": "A clear glass of tonic turns luminous blue when an ultraviolet torch crosses a darkened kitchen. The objective of this review is to explain why an almost colourless drink emits visible blue light only while invisible radiation strikes it. The method compares published sources on tonic water fluorescence and codes each claim against excitation wavelength, quinine concentration, acidity and path length. The results show that quinine molecules absorb near ultraviolet photons most strongly around 350 nanometres, and that the remaining energy leaves as blue fluorescence near 450 nanometres. Contrasts between visible phone light and 365 nanometre torch, and between tonic diluted with soda and undiluted tonic, separate the proposed mechanism from rival accounts such as blue dye reflecting the torch. The conclusion is that tonic water fluorescence becomes predictable once controlling variables, thresholds and background conditions are named and measured. Therefore this contribution offers a repeatable household audit of tonic water glowing blue under ultraviolet torch light for classroom and everyday settings.",
+      "abstract": "Plastic stars keep glowing green for hours after the bedroom light is switched off. The objective of this review is to explain how a toy stores daylight and releases it slowly through the night. The method compares published sources on phosphorescent ceiling stars and codes each claim against charging light, charging time, pigment type and temperature. The results show that modern stars use strontium aluminate doped with europium and dysprosium, and that room temperature thermal energy releases trapped carriers gradually. Contrasts between dim hallway light and bright daylight or ultraviolet torch, and between brief flash of light and ten minutes under a lamp, separate the proposed mechanism from rival accounts such as simple reflection. The conclusion is that phosphorescent ceiling stars becomes predictable once controlling variables, thresholds and background conditions are named and measured. Therefore this contribution offers a repeatable household audit of phosphorescent ceiling stars glowing after bedroom lights go out for classroom and everyday settings.",
       "keywords": [
-        "quinine fluorescence",
-        "ultraviolet excitation",
-        "Stokes shift",
-        "tonic water",
-        "photoluminescence",
-        "quenching"
+        "phosphorescence",
+        "strontium aluminate",
+        "afterglow",
+        "electron traps",
+        "luminescent materials",
+        "dark adaptation"
       ],
-      "code": "we7wevc1Oagq"
+      "code": "Nb7W2rZHQjer"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48725,
+  "batch_inbox_bytes": 95821,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-we7wevc1Oagq"
+    "Dragonfly-XBhQ4icMhsOf",
+    "Dragonfly-Nb7W2rZHQjer"
   ]
 }
