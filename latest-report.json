@@ -1,80 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "diffusive-gradients-thin-films-labile-metals-passive-sampling-diffusion-layer-kinetics",
-      "title": "Diffusive gradients in thin films: labile metals, diffusion layers and the kinetic window of passive sampling",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:40:00Z",
-      "published_long": "26 December 2026, 20:40 UTC (GMT)",
-      "abstract": "The objective of this study is to explain what diffusive gradients in thin films actually measure when they are deployed in natural waters. The method combines the passive-sampling literature with worked calculations for accumulated mass, deployment time, diffusive boundary layers and complex dissociation time. The results show that 50 nanograms accumulated over 24, 72 and 168 hours corresponds to time-averaged concentrations of 2.95, 0.98 and 0.42 micrograms per litre under the stated geometry. A 0.02 centimetre diffusive boundary layer beside a 0.08 centimetre gel layer biases an uncorrected result about 20 percent low. The characteristic diffusion time across the gel is about 21 minutes, which defines a kinetic window for labile metal complexes. The conclusion is that the technique measures a time-averaged, kinetically defined labile fraction, not total metal and not an instantaneous free-ion concentration. This contribution provides a screening framework for deployment design, blank control and honest interpretation. in field deployments.",
-      "keywords": [
-        "diffusive gradients in thin films",
-        "passive sampling",
-        "labile metals",
-        "speciation",
-        "diffusive boundary layer",
-        "trace metals"
+      "file": "marble-vinegar-ring-gloss-loss-etch-depth-contact-time-audit-chemistry.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "code": "mBWUhcOhR9Uk"
-    },
-    {
-      "slug": "ferrihydrite-arsenate-adsorption-phosphate-competition-aging-goethite-water-treatment",
-      "title": "Ferrihydrite and arsenate adsorption: phosphate competition, mineral aging and the dose that actually matters",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:42:00Z",
-      "published_long": "26 December 2026, 20:42 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why ferrihydrite can remove arsenate effectively in laboratory tests yet disappoint in real water treatment. The method combines iron oxide surface chemistry with worked calculations for adsorbent dose, phosphate competition and arsenic speciation. The results show that lowering arsenic from 100 to 10 micrograms per litre requires 45, 18 or 9 milligrams of adsorbent per litre when usable capacity at the residual concentration is 2, 5 or 10 milligrams per gram. A capacity quoted at high concentration can therefore understate dose by an order of magnitude. Phosphate at 1 milligram per litre as phosphorus is about 24 times the molar concentration of arsenic at 100 micrograms per litre, so competition cannot be treated as a footnote. Aging toward goethite or hematite reduces surface area and reactive sites. The conclusion is that design must use capacity at the target residual, in the actual water matrix, with aged rather than fresh solid. This contribution provides a screening framework for honest adsorbent comparison.",
-      "keywords": [
-        "ferrihydrite",
-        "arsenate adsorption",
-        "phosphate competition",
-        "iron oxides",
-        "water treatment",
-        "mineral aging"
-      ],
-      "code": "Fj14JWijAVGT"
-    },
-    {
-      "slug": "silica-aerogel-ambient-pressure-drying-capillary-stress-spring-back-hydrophobisation",
-      "title": "Silica aerogels dried at ambient pressure: capillary stress, spring-back and surface hydrophobisation",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:38:00Z",
-      "published_long": "26 December 2026, 20:38 UTC (GMT)",
-      "abstract": "The objective of this study is to explain when silica aerogels can be dried at ambient pressure without losing their nanoporous structure. The method combines the established sol-gel and aerogel literature with a transparent capillary-stress calculation for water, ethanol and hexane in pores of 5, 10 and 20 nanometres. The results show that replacing water by ethanol cuts the ideal capillary pressure from 28.8 to 8.8 megapascals in a 5 nanometre pore, while hexane lowers it further to 7.4 megapascals. Surface hydrophobisation changes the sign and magnitude of the wetting term, so a gel may shrink during evaporation and then spring back instead of collapsing irreversibly. Porosity calculations also show that bulk densities of 0.08 to 0.20 grams per cubic centimetre still correspond to 96.4 to 90.9 percent pore volume. The conclusion is that ambient-pressure drying is a coupled solvent, surface-chemistry and network-strength problem, not a simple evaporation step. This contribution offers a screening framework for choosing exchange solvents and silylation conditions before costly drying trials.",
-      "keywords": [
-        "silica aerogel",
-        "ambient pressure drying",
-        "capillary pressure",
-        "spring-back",
-        "hydrophobisation",
-        "sol-gel"
-      ],
-      "code": "JZuZO7TBgraO"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: marble-vinegar-ring-gloss-loss-etch-depth-contact-time-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 132016,
+  "batch_inbox_bytes": 44166,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-mBWUhcOhR9Uk",
-    "Dragonfly-Fj14JWijAVGT",
-    "Dragonfly-JZuZO7TBgraO"
-  ]
+  "code_check": []
 }
