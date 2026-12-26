@@ -1,12 +1,36 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "tonic-water-glowing-blue-under-ultraviolet-torch-light",
+      "title": "Tonic water glowing blue under ultraviolet torch light",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T00:40:00Z",
+      "published_long": "26 December 2026, 00:40 UTC (GMT)",
+      "abstract": "A clear glass of tonic turns luminous blue when an ultraviolet torch crosses a darkened kitchen. The objective of this review is to explain why an almost colourless drink emits visible blue light only while invisible radiation strikes it. The method compares published sources on tonic water fluorescence and codes each claim against excitation wavelength, quinine concentration, acidity and path length. The results show that quinine molecules absorb near ultraviolet photons most strongly around 350 nanometres, and that the remaining energy leaves as blue fluorescence near 450 nanometres. Contrasts between visible phone light and 365 nanometre torch, and between tonic diluted with soda and undiluted tonic, separate the proposed mechanism from rival accounts such as blue dye reflecting the torch. The conclusion is that tonic water fluorescence becomes predictable once controlling variables, thresholds and background conditions are named and measured. Therefore this contribution offers a repeatable household audit of tonic water glowing blue under ultraviolet torch light for classroom and everyday settings.",
+      "keywords": [
+        "quinine fluorescence",
+        "ultraviolet excitation",
+        "Stokes shift",
+        "tonic water",
+        "photoluminescence",
+        "quenching"
+      ],
+      "code": "we7wevc1Oagq"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 48725,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-we7wevc1Oagq"
+  ]
 }
