@@ -1,28 +1,58 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "diethyl-malonate-conjugate-addition-to-methyl-vinyl-ketone-under-basic-catalysis.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      "slug": "ammonia-cracking-ruthenium-hydrogen-inhibition-heat-duty-ammonia-slip",
+      "title": "Ammonia cracking over ruthenium: hydrogen inhibition, heat duty and ammonia slip",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:12:00Z",
+      "published_long": "26 December 2026, 16:12 UTC (GMT)",
+      "abstract": "Objective: to explain why catalytic ammonia cracking over ruthenium is thermodynamically easy yet kinetically and thermally demanding, and what that means for delivering fuel cell grade hydrogen. Method: this review and calculation analysis combines reaction enthalpy and entropy, equilibrium conversion, Temkin type kinetics with hydrogen inhibition, ruthenium structure sensitivity, heat supply options and residual ammonia polishing, checked against recent catalyst and reactor reviews. Result: the evidence shows equilibrium conversion above ninety nine percent near four hundred degrees Celsius at atmospheric pressure, while practical rates require ruthenium sites that bind nitrogen neither too weakly nor too strongly and are poisoned by their own hydrogen product. Reaction heat alone equals about thirteen percent of the lower heating value of the hydrogen produced, before sensible heat and losses, and even ninety nine point nine percent conversion leaves roughly five hundred parts per million of ammonia, far above fuel cell tolerance. Conclusion: therefore an ammonia cracker is a heated chemical reactor with a purification train, not a passive tank accessory, and designs must budget heat, catalyst inventory and polishing together. The contribution is a transparent energy and purity balance linking conversion, temperature, pressure and hydrogen yield for realistic system sizing.",
+      "keywords": [
+        "ammonia cracking",
+        "ruthenium catalyst",
+        "hydrogen inhibition",
+        "heat duty",
+        "ammonia slip",
+        "hydrogen carrier"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: diethyl-malonate-conjugate-addition-to-methyl-vinyl-ketone-under-basic-catalysis | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "vClj09ZSPzc8"
     },
     {
-      "file": "magnesium-oxide-formation-enthalpy-assembled-through-a-hess-cycle-of-solution-reactions.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "thioglycolate-permanent-wave-keratin-disulfide-reduction-neutralisation-kinetics",
+      "title": "Thioglycolate permanent wave: keratin disulfide reduction, reshaping and neutralisation kinetics",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:03:00Z",
+      "published_long": "26 December 2026, 16:03 UTC (GMT)",
+      "abstract": "Objective: to explain how a thioglycolate permanent wave reshapes hair by reducing keratin disulfide bonds, holding the fibre in a new geometry, and then neutralising thiol groups back into disulfide crosslinks. Method: this review and analysis combines perm chemistry, hair structure, thiol acid dissociation, diffusion scaling and tensile evidence. Simple calculations estimate thiolate fraction across alkaline pH, reagent demand against cystine content, and penetration time across fibre radii. Result: the evidence shows that only a minority of thioglycolate is present as reactive thiolate near pH 9. That minority still suffices because formulations carry a large stoichiometric excess over accessible cystine. Processing is therefore governed less by total dose than by swelling, transport, reaction kinetics and prior fibre history. Under-processing leaves too few bonds rearranged, while over-processing converts useful reshaping into weakness, porosity and breakage. Neutralisation is not a rinse that merely stops the perm. It rebuilds a different disulfide network in the imposed shape. Conclusion: a successful permanent wave is a controlled partial reduction followed by oxidative relocking. The contribution is a quantitative window linking pH, thiolate, diffusion, cystine stoichiometry and mechanical outcome. That window explains resistant hair, uneven curl, colour fade and damage within one chemical framework.",
+      "keywords": [
+        "thioglycolate",
+        "permanent wave",
+        "keratin disulfide",
+        "cystine reduction",
+        "neutralisation",
+        "hair chemistry"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: magnesium-oxide-formation-enthalpy-assembled-through-a-hess-cycle-of-solution-reactions | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "EkgeUtWSy8eM"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98273,
+  "batch_inbox_bytes": 89410,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-vClj09ZSPzc8",
+    "Dragonfly-EkgeUtWSy8eM"
+  ]
 }
