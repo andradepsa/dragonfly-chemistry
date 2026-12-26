@@ -1,35 +1,104 @@
 {
   "approved": [
     {
-      "slug": "molecular-polarity-cement-pore-solution-calibration-strategy",
-      "title": "Molecular polarity in cement pore solution: calibration strategy",
+      "slug": "ferrate-vi-oxidation-exposure-self-decay-ph-speciation-iron-solids-dosing-window",
+      "title": "Ferrate(VI) oxidation exposure under self-decay: pH speciation, contact time and iron solids dosing window",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T20:31:00Z",
-      "published_long": "24 December 2026, 20:31 UTC (GMT)",
-      "abstract": "The objective of this article is to explain molecular polarity in cement pore solution, with calibration strategy treated as a controlling influence. The system studied is cement pore solution, encountered in alkaline pore fluid in hardening concrete, where dielectric constant and solvent polarity scale interact. The method is a structured review and quantitative analysis of recognised scientific sources, selected by explicit criteria. Results show that dipole moment centres near 8.61 debye under reference conditions, shifting measurably as calibration design varies across single-point to multi-point calibration. Evidence from independent methods agrees on the direction and approximate magnitude of the effect in cement pore solution. The analysis also identifies boundary conditions where simple models of molecular polarity fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts molecular polarity in cement pore solution reliably inside stated limits. Therefore practitioners should demand conditions and uncertainty alongside every claim about dipole moment. This account contributes a reusable evidential discipline for molecular polarity, joining dielectric constant, dipole moment and calibration strategy in one chain.",
+      "published_at": "2026-12-26T16:59:00Z",
+      "published_long": "26 December 2026, 16:59 UTC (GMT)",
+      "abstract": "Objective: to define a dosing window for ferrate(VI) oxidation that separates useful oxidant exposure from wasteful self-decay. Method: this study combines pH speciation, first-order self-decay, second-order micropollutant kinetics and iron solids accounting in a transparent calculation model. Doses of 2, 5 and 10 milligrams per litre as potassium ferrate were compared across pH 6 to 9. Contact times and decay constants were varied over ranges reported for treated waters. Result: at 5 milligrams per litre, exposure over 600 seconds fell from 13063 to 504 micromolar seconds as decay accelerated. A compound reacting at 100 per molar per second then dropped from 72.9 percent removal to only 4.9 percent. The protonated ferrate fraction fell from 95.2 percent at pH 6 to 2.0 percent at pH 9. Iron hydroxide solids reached 2.7 milligrams per litre at the middle dose. Conclusion: ferrate dosing should therefore be specified by exposure, pH and solids together, not by nominal dose alone. This contribution gives operators a novel screening framework before pilot testing.",
       "keywords": [
-        "molecular polarity",
-        "cement pore solution",
-        "calibration strategy",
-        "dielectric constant",
+        "ferrate(VI)",
+        "oxidant exposure",
+        "self-decay",
+        "pH speciation",
+        "iron coagulation",
+        "micropollutant kinetics"
+      ],
+      "code": "IJBg9PISUwQW"
+    },
+    {
+      "slug": "geothermal-brine-lithium-extraction-manganese-oxide-ion-sieve-inventory-regeneration-cycle-life",
+      "title": "Direct lithium extraction from geothermal brine with manganese oxide ion sieves: inventory, regeneration and cycle-life thresholds",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:53:00Z",
+      "published_long": "26 December 2026, 16:53 UTC (GMT)",
+      "abstract": "Objective: to assess direct lithium extraction from geothermal brine with manganese oxide ion-sieve adsorbents through sorbent inventory, regeneration chemistry and cycle-life accounting. Method: a transparent calculation model combines brine flow and lithium concentration, working adsorption capacity, recovery fraction, acid equivalents for desorption and exponential capacity-retention scenarios. Results: a brine flowing at 10 litres per second and containing 180 mg of lithium per litre carries about 156 kg of lithium per day. Recovering 70 percent captures about 109 kg daily, equivalent to roughly 580 kg of lithium carbonate equivalent. At a working capacity of 15 mg per gram and three cycles per day, the required adsorbent inventory is about 2.4 tonnes. Halving working capacity or cycle frequency approximately doubles that inventory. Desorption needs at least one proton equivalent per lithium ion recovered, before excess acid and washing losses. Conclusion: geothermal lithium extraction is governed less by theoretical ion-sieve capacity than by working capacity in real brine, manganese dissolution, competing-ion accumulation and regeneration volume. The novel contribution is an inventory and reagent threshold framework for comparing adsorbent claims on a common plant basis.",
+      "keywords": [
+        "geothermal brine",
+        "direct lithium extraction",
+        "ion sieve",
+        "manganese oxide",
+        "adsorption capacity",
+        "regeneration"
+      ],
+      "code": "2qq2cAL4URB2"
+    },
+    {
+      "slug": "molecular-diffusion-aluminium-alloy-surface-ph-dependence",
+      "title": "Molecular diffusion in aluminium alloy surface: pH dependence",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T20:31:20Z",
+      "published_long": "24 December 2026, 20:31 UTC (GMT)",
+      "abstract": "The objective of this article is to explain molecular diffusion in aluminium alloy surface, with pH dependence treated as a controlling influence. The system studied is aluminium alloy surface, encountered in anodised and bare alloy surfaces, where concentration gradient and Fick law interact. The method is a structured review and quantitative analysis of recognised scientific sources, selected by explicit criteria. Results show that diffusion coefficient centres near 1.01e-10 square metres per second under reference conditions, shifting measurably as pH varies across pH 2 to pH 12. Evidence from independent methods agrees on the direction and approximate magnitude of the effect in aluminium alloy surface. The analysis also identifies boundary conditions where simple models of molecular diffusion fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts molecular diffusion in aluminium alloy surface reliably inside stated limits. Therefore practitioners should demand conditions and uncertainty alongside every claim about diffusion coefficient. This account contributes a reusable evidential discipline for molecular diffusion, joining concentration gradient, diffusion coefficient and pH dependence in one chain.",
+      "keywords": [
+        "molecular diffusion",
+        "aluminium alloy surface",
+        "pH dependence",
+        "concentration gradient",
         "chemistry"
       ],
-      "code": "odPcni8pRxq1"
+      "code": "TZ3sKkn0rofS"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "carbon-dioxide-hydrogenation-methanol-indium-oxide-zirconia-oxygen-vacancy-window-recycle-inventory.json",
+      "reasons": [
+        "repeated series theme: title starts with 'carbon dioxide' like 2 already published in this discipline ['fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review', 'carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-dioxide-hydrogenation-methanol-indium-oxide-zirconia-oxygen-vacancy-window-recycle-inventory | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'carbon dioxide' like 2 already published in this discipline ['fermentation-carbon-dioxide-bottle-valve-pressure-chemistry-review', 'carbon-dioxide-capture-by-aqueous-monoethanolamine-scrubbing-in-packed-absorption-towers']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "electrochemical-nitrate-reduction-ammonia-copper-mass-transfer-charge-concentration-thresholds.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
+        "theme already published or too similar to published 'nitrate-electrochemical-reduction-ammonia-selectivity-on-copper' title 'Nitrate electrochemical reduction ammonia selectivity on copper' (title word overlap 83%/38%, must be under 40%; shared words: ['ammonia', 'copper', 'electrochemical', 'nitrate', 'reduction']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: electrochemical-nitrate-reduction-ammonia-copper-mass-transfer-charge-concentration-thresholds | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'nitrate-electrochemical-reduction-ammonia-selectivity-on-copper' title 'Nitrate electrochemical reduction ammonia selectivity on copper' (title word overlap 83%/38%, must be under 40%; shared words: ['ammonia', 'copper', 'electrochemical', 'nitrate', 'reduction']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "vanadium-redox-flow-membrane-crossover-capacity-fade-rebalancing-interval.json",
+      "reasons": [
+        "theme already published or too similar to published 'vanadium-redox-flow-battery-solar-storage-chemistry-review' title 'Vanadium Redox Flow Battery Storage of Solar Electricity' (title word overlap 43%/21%, must be under 40%; shared words: ['flow', 'redox', 'vanadium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling' title 'Vanadium redox battery membrane crossover and capacity imbalance during long cycling' (title word overlap 50%/33%, must be under 40%; shared words: ['capacity', 'crossover', 'membrane', 'redox', 'vanadium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "repeated series theme: title starts with 'vanadium redox' like 3 already published in this discipline ['vanadium-redox-flow-battery-solar-storage-chemistry-review', 'vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling', 'vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: vanadium-redox-flow-membrane-crossover-capacity-fade-rebalancing-interval | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'vanadium-redox-flow-battery-solar-storage-chemistry-review' title 'Vanadium Redox Flow Battery Storage of Solar Electricity' (title word overlap 43%/21%, must be under 40%; shared words: ['flow', 'redox', 'vanadium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling' title 'Vanadium redox battery membrane crossover and capacity imbalance during long cycling' (title word overlap 50%/33%, must be under 40%; shared words: ['capacity', 'crossover', 'membrane', 'redox', 'vanadium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. repeated series theme: title starts with 'vanadium redox' like 3 already published in this discipline ['vanadium-redox-flow-battery-solar-storage-chemistry-review', 'vanadium-redox-battery-membrane-crossover-and-capacity-imbalance-during-long-cycling', 'vanadium-redox-battery-electrolyte-crossover-through-ion-exchange-membranes']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47547,
+  "batch_inbox_bytes": 276198,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-odPcni8pRxq1"
+    "Dragonfly-IJBg9PISUwQW",
+    "Dragonfly-2qq2cAL4URB2",
+    "Dragonfly-TZ3sKkn0rofS"
   ]
 }
