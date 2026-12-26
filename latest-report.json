@@ -1,52 +1,36 @@
 {
   "approved": [
     {
-      "slug": "coumarin-in-cassia-cinnamon-and-tonka-beans-balancing-flavour-against-liver-toxicity",
-      "title": "Coumarin in cassia cinnamon and tonka beans balancing flavour against liver toxicity",
+      "slug": "warm-crucible-analytical-balance-convection-apparent-mass-drift-audit-chemistry",
+      "title": "The Warm Crucible That Gains Mass: Convection Drift on an Analytical Balance",
       "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
+      "bncc": "EM13CNT205",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:13:00Z",
-      "published_long": "26 December 2026, 16:13 UTC (GMT)",
-      "abstract": "Coumarin in cassia cinnamon and tonka beans balancing flavour against liver toxicity examines a fragrant natural compound whose dose separates seasoning from supplement risk. The objective of this review is to explain how coumarin occurrence in cinnamon species and tonka beans, human metabolism through 7-hydroxylation, and species differences in detoxification produce a tolerable daily intake. The method compares analytical, toxicological, regulatory and clinical sources through declared coding categories for source plant, dose, species and endpoint. The result is that culinary cinnamon exposure usually stays near or below the tolerable intake of 0.1 milligrams per kilogram per day, while cassia supplements, heavy seasonal consumption and sensitive individuals can exceed it. The conclusion is that species labelling, measured coumarin content and supplement restraint protect flavour enjoyment without denying liver risk. Title terms coumarin, cassia cinnamon, tonka beans, balancing, flavour, liver and toxicity define the scope, from bark analysis and urinary metabolites to seasonal foods, supplement capsules and European food limits for cinnamon products.",
+      "published_at": "2026-12-26T16:35:30Z",
+      "published_long": "26 December 2026, 16:35 UTC (GMT)",
+      "abstract": "A warm crucible placed on an analytical balance can appear to gain mass while it cools. The display drift looks like chemistry, yet much of it is moving air. This article audits that apparent mass drift for a school and undergraduate chemistry laboratory. The objective is to separate convection lift, air buoyancy, repeatability and sample size in one transparent budget. The method combines weighing guidance and uncertainty literature with an invented teaching case. The case uses a crucible starting 35 kelvin above room temperature. It also uses a balance with 0.1 milligram readability and stated scenario coefficients. The results show that a 0.70 milligram initial lift falls to about 0.13 milligram after 15 minutes. The same drift is 5.0 percent of a 10 milligram sample but only 0.05 percent of a 1 gram sample. Air buoyancy adds a separate correction near 1.05 milligrams per gram for a sample density near water. The conclusion is that cooling time, weighing by difference and a minimum sample mass matter more than extra display digits. A warm crucible should rest in a desiccator until repeat readings stop marching in one direction.",
       "keywords": [
-        "coumarin",
-        "cassia cinnamon",
-        "tonka beans",
-        "liver toxicity",
-        "tolerable daily intake",
-        "flavour regulation"
+        "analytical balance",
+        "convection drift",
+        "air buoyancy",
+        "measurement uncertainty",
+        "minimum sample mass",
+        "warm crucible"
       ],
-      "code": "t4cGxvxLoTS6"
+      "code": "U5WWFC0802AT"
     }
   ],
-  "rejected": [
-    {
-      "file": "methylenetriphenylphosphorane-converting-cyclohexanone-into-methylenecyclohexane-through-oxaphosphet.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: methylenetriphenylphosphorane-converting-cyclohexanone-into-methylenecyclohexane-through-oxaphosphet | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "neutralisation-enthalpy-contrast-between-strong-acid-and-weak-ethanoic-acid-calorimetry.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neutralisation-enthalpy-contrast-between-strong-acid-and-weak-ethanoic-acid-calorimetry | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 146095,
+  "batch_inbox_bytes": 42693,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-t4cGxvxLoTS6"
+    "Dragonfly-U5WWFC0802AT"
   ]
 }
