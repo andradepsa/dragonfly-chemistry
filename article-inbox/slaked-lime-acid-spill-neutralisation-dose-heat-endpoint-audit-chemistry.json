@@ -1,0 +1,304 @@
+{
+  "slug": "slaked-lime-acid-spill-neutralisation-dose-heat-endpoint-audit-chemistry",
+  "title": "White Powder Is Not Proof: Dose, Heat, Reservoir and Endpoint in Slaked Lime Neutralisation of a Hydrochloric Acid Spill",
+  "abstract": "A white powder spread over a spilled acid looks like a simple remedy. The visible fizzing stops, the floor turns pale, and the scene appears solved. The objective of this article is to audit that appearance for a declared spill of one litre of hydrochloric acid at one mole per litre. Its original contribution is a four ledger framework separating equivalents, heat, solid reservoir, and endpoint evidence. The method combines reaction stoichiometry, neutralisation enthalpy, calcium hydroxide solubility, pH arithmetic, and diffusion estimates for liquid held in grout pores. Results show that only about thirty seven grams of pure slaked lime match the acid in equivalents. The same reaction releases about fifty six kilojoules, enough for a large local temperature rise if heat stays in the liquid. Less than five percent of the dose can dissolve at once, so most lime waits as a solid reservoir. That reservoir keeps the surface alkaline long after free acid disappears, which makes colour and a single pH reading weak proof. The conclusion is that neutralisation is an accounting problem with a delayed endpoint, not a contest to add the most powder.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Acid-Base Chemistry",
+    "Chemical Safety"
+  ],
+  "keywords": [
+    "slaked lime",
+    "neutralisation",
+    "hydrochloric acid spill",
+    "calcium hydroxide",
+    "endpoint",
+    "neutralisation enthalpy"
+  ],
+  "published_at": "2026-12-26T18:17:14Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bottle tips over on a tiled floor. A clear liquid spreads between the tiles and into the grout lines. Someone remembers an old rule from school chemistry. Acid plus base gives salt plus water. A bag of slaked lime is fetched from a storeroom. White powder is scattered over the shining pool. Bubbles or steam may appear where the powder lands. Within minutes the surface looks dry, pale, and calm. The room is then declared safe by appearance alone. This article asks whether that declaration is chemically justified. The question matters because neutralisation is often taught as a clean equation. Real spills are not clean equations. They have unknown concentration, uneven depth, porous grout, and a powder that barely dissolves. Hydrochloric acid is a strong, corrosive acid whose hazards and spill measures are documented in safety data sheets [1][2]. Those documents, not improvisation, govern any real response. The present text is therefore an audit of quantities, not a cleaning protocol. It declares one composite scenario and follows its numbers to the end. The declared spill is one litre of hydrochloric acid solution. Its declared concentration is one mole per litre. That is weaker than many commercial muriatic acid products. It is still far too corrosive for casual handling. The declared neutralising agent is slaked lime, calcium hydroxide. Its formula is Ca(OH)2 and its molar mass is about 74.09 grams per mole [3].\n\nEach formula unit carries two hydroxide ions. Each hydroxide can consume one hydrogen ion from the acid. The school equation is therefore Ca(OH)2 plus 2 HCl giving CaCl2 plus 2 H2O. Nothing in that equation mentions heat. Nothing mentions solubility. Nothing mentions the liquid hidden below the tile surface. Nothing mentions what excess powder does after the acid is gone. Those four omissions are the subject of this audit. The first omission is dose. People judge powder by handfuls, buckets, and coverage. Chemistry judges it by equivalents, the moles of reactive charge. A thin white blanket can already contain several times the required equivalents. A thick blanket can still miss acid trapped in a crack. Coverage and neutralisation are related, but they are not the same variable. The second omission is heat. Neutralising a strong acid with a strong base releases roughly fifty six kilojoules per mole of water formed [4][5]. One litre at one mole per litre contains one mole of hydrogen ions. Complete neutralisation therefore releases roughly fifty six kilojoules. Spread through a whole floor, that heat is modest. Concentrated in a shallow pocket, it can warm liquid sharply. The third omission is the solid reservoir. Calcium hydroxide dissolves only sparingly in water, near 1.73 grams per litre at twenty degrees Celsius [3]. The stoichiometric dose for the declared spill is about thirty seven grams.\n\nOnly a small fraction of that dose can be dissolved at any instant. The rest sits as solid and dissolves as hydroxide is consumed. That slow release is useful, but it also delays the endpoint. The fourth omission is evidence. A pH strip pressed on white slurry mostly tests the slurry. It may say little about acid still diffusing out of grout. It may stay alkaline because excess lime remains, not because acid remains. A single colour therefore cannot separate three different states. Those states are acid remaining, balance reached, and base in excess. The audit separates them with arithmetic before any judgement is made. It also compares three look alike white powders. Slaked lime is calcium hydroxide. Quicklime is calcium oxide, a different and more violent material with water [6]. Limestone powder is calcium carbonate, which releases carbon dioxide with acid [7]. All three are sold under names containing the word lime. Their equivalent masses, heat effects, and gas effects differ substantially. Confusing them changes the dose and the hazard at the same time. The article proceeds in a deliberate order. The theoretical background establishes equivalents, enthalpy, solubility, and pH. The approach declares every input and every simplifying assumption. The development then works through dose, heat, reservoir, endpoint, residue, and uncertainty. A grading rule closes the argument. That rule states what evidence would justify calling a surface neutral.\n\nIt also states what evidence would not justify that claim. The central finding can be stated early. The chemistry is favourable, but the proof is slow. Lime can neutralise the declared acid with a surprisingly small mass. The difficulty is knowing, from the surface, that it has finished everywhere. A school laboratory version of the same reaction looks deceptively tidy. There, acid sits in a flask and base arrives drop by drop from a burette. An indicator changes colour within a fraction of a millilitre. Students learn that neutralisation has a sharp, observable endpoint. That lesson is correct inside glassware designed for mixing. A floor offers none of that design. It has slope, grout, dust, cracks, and furniture legs. It hides part of the liquid below the visible surface. Transferring the flask intuition to the floor is the core mistake. The equation survives the transfer. The endpoint observability does not. This distinction between reaction and observation runs through the whole audit. It also explains why experienced responders distrust first appearances. They have seen surfaces pass inspection and fail an hour later. The chemistry had not changed its mind during that hour. Acid had simply travelled back from where nobody was looking."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Acid base neutralisation is first a matter of equivalents. Hydrochloric acid is monoprotic, so one mole supplies one mole of hydrogen ions [1][4]. Calcium hydroxide is dibasic, so one mole supplies two moles of hydroxide ions [3]. The equivalence condition is therefore simple to state. Moles of hydroxide supplied must equal moles of hydrogen ions present. Half a mole of calcium hydroxide balances one mole of hydrochloric acid. Multiplying by molar masses converts that statement into grams. Half a mole of calcium hydroxide has a mass near 37.0 grams. One mole of hydrochloric acid solute has a mass near 36.5 grams. The near equality of those masses is a coincidence of molar masses. It hides the two to one mole ratio behind a one to one mass impression. Equivalent mass makes the comparison cleaner. The equivalent mass of calcium hydroxide is 74.09 divided by two, or 37.05 grams per equivalent. The equivalent mass of calcium carbonate is 100.09 divided by two, or 50.04 grams per equivalent [7]. The equivalent mass of calcium oxide is 56.08 divided by two, or 28.04 grams per equivalent [6]. Sodium bicarbonate, a common alternative, needs 84.01 grams per equivalent. A gram of one white powder is therefore not a gram of another. Labels that say only lime do not specify the equivalent mass. That ambiguity is a chemical error waiting for a spill to reveal it.\n\nThe second theoretical pillar is enthalpy. The net ionic reaction is hydrogen ion plus hydroxide ion giving water. For dilute strong acid and strong base, its enthalpy is about minus 55.8 kilojoules per mole [4][5]. The negative sign means heat is released to the surroundings. The value is nearly independent of which strong acid and base are chosen. Spectator ions such as chloride and calcium remain in solution. They do not appear in the net ionic equation. They still matter for residue, ionic strength, and later rinsing. Heat released scales with moles of water formed. It does not scale with powder added beyond the equivalence point. Excess lime cannot release neutralisation heat without acid to consume. It can still cause harm through alkalinity and dust. Temperature rise depends on where the heat goes. The relation is heat divided by mass times specific heat capacity. Water has a specific heat capacity near 4.18 kilojoules per kilogram per kelvin. Fifty six kilojoules in one kilogram of water gives about thirteen kelvin. The same heat in five kilograms gives under three kelvin. A floor adds thermal mass, but contact with that mass is imperfect. Shallow liquid over grout couples poorly to the slab below. Local temperature can therefore approach the adiabatic estimate. The bulk average can look harmless at the same time. The third pillar is solubility equilibrium.\n\nCalcium hydroxide dissolves according to Ca(OH)2 solid in equilibrium with calcium ions and hydroxide ions [3]. Its solubility product is about 5.0 times ten to the minus six at twenty five degrees. For a pure saturated solution, solubility follows from that constant. If s is the molar solubility, the product equals four s cubed. Solving gives s near 0.011 moles per litre. Hydroxide concentration is then near 0.022 moles per litre. That corresponds to pOH near 1.67 and pH near 12.33. Measured saturated limewater is usually quoted near pH 12.4 [3]. The small difference reflects ion pairing and activity effects. Total dissolved calcium exceeds the free ion estimate. Calcium hydroxide also shows retrograde solubility. It dissolves less in hot water than in cold water. Warming during neutralisation therefore does not help it dissolve faster through solubility. Reaction still proceeds because acid consumes hydroxide and pulls dissolution forward. That pull is Le Chatelier reasoning applied to a solid reservoir. As long as solid remains and acid reaches it, dissolution continues. Where acid cannot reach the solid, the reservoir is chemically idle. The fourth pillar is the pH scale itself. pH is the negative logarithm of hydrogen ion activity [4]. Each pH unit represents a factor of ten in acidity. Neutralising ninety percent of one molar acid leaves about 0.1 molar acid.\n\nThe pH moves only from zero to about one. Neutralising ninety nine percent leaves about 0.01 molar acid and pH near two. Neutralising 99.99 percent leaves pH near four. The last fraction of acid dominates the pH journey. Conversely, a tiny excess of strong base jumps pH upward sharply. Saturated limewater sits above pH twelve. The equivalence region is therefore a cliff, not a gentle slope. Indicator paper with one unit resolution cannot locate balance precisely. It can separate strongly acid from strongly alkaline with confidence. It cannot prove that every pore has reached neutrality. Activity effects add another layer of caution. The product solution contains about half a mole of calcium chloride. Calcium chloride is highly soluble and hygroscopic [8]. Its ionic strength in one litre is about 1.5 moles per litre. At that strength, activity coefficients depart strongly from one. pH readings become operational values, not exact concentrations. The common ion effect also appears near the endpoint. Dissolved calcium near half molar suppresses further lime dissolution. With calcium at 0.5 molar, the solubility product limits hydroxide near 0.0032 molar. That still gives pH near 11.5 in the ideal calculation. Excess solid can thus hold a surface alkaline for a long time. Carbon dioxide from air slowly carbonates exposed lime. Calcium hydroxide plus carbon dioxide gives calcium carbonate plus water.\n\nThe white crust that forms is therefore not proof of neutrality. It may be unreacted lime, carbonate, dried calcium chloride, or a mixture. Appearance cannot assign those identities. Only equivalents, time, and sampled pH together can do so. Mass conservation adds a final theoretical check. Nothing disappears during neutralisation. Hydrogen and hydroxide become water, but chloride remains. Calcium remains, either dissolved as salt or solid as excess lime. The declared spill begins with about 36.5 grams of hydrogen chloride solute. It ends with 55.5 grams of calcium chloride if fully neutralised. The product salt outweighs the original acid solute. Rinsing therefore moves more dissolved mass than the spill contained as acid. Conservation of matter, the theme behind the curricular code used here, forbids magical disappearance. Every gram must be accounted for in liquid, solid, gas, or drain. Carbonate agents send part of the mass away as carbon dioxide. Slaked lime sends none away as gas. Its entire product burden stays on the floor until removed. That is a genuine disadvantage beside its small dose. It is also predictable from the equation alone. Reading equations as mass ledgers, not slogans, is the theoretical habit this article recommends. The habit transfers to fertiliser, water treatment, and industrial effluent. In each setting, neutral pH and clean output are different claims. Confusing them exports the problem downstream."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared scenario audit with four ledgers. The first ledger counts equivalents in and equivalents required. The second ledger counts heat released and heat capacity available. The third ledger counts dissolved lime against solid lime. The fourth ledger asks what endpoint evidence can actually prove. No laboratory spill was performed for this article. No person, animal, or real floor was exposed to acid. Every number follows from declared inputs and cited constants. The base scenario is one litre of hydrochloric acid at one mole per litre. Its hydrogen ion amount is therefore exactly one mole in the model. Its solute mass is about 36.5 grams. Its total solution mass is taken as about one kilogram. That approximation is adequate for heat estimates at this scale. The neutraliser is slaked lime of declared purity scenarios. Purity cases of one hundred, ninety, eighty five, and seventy percent are examined. The remainder is treated as inert filler or carbonate. Real products vary, which is precisely why purity belongs in the audit. Excess factors of zero, twenty five, and fifty percent are also examined. Those factors describe equivalents supplied beyond the stoichiometric need. Sensitivity cases vary acid concentration and spilled volume. Concentrations of 0.5, 1.0, and 3.0 moles per litre are used. Volumes of 0.5, 1.0, and 2.0 litres are used.\n\nThe resulting dose matrix shows how quickly handful reasoning fails. Heat calculations use 55.8 kilojoules per mole of water formed. Adiabatic temperature rises are computed for one, two, and five kilograms. A floor coupling case adds tile thermal mass as an upper bound on cooling. That case assumes perfect contact, which real spills do not achieve. It is presented as a bound, not as a prediction. Solubility calculations use 1.73 grams per litre at twenty degrees. They also use the solubility product near 5.0 times ten to the minus six. Both routes are shown because they answer different questions. Total solubility answers how much lime water can carry. The solubility product answers how alkaline the saturated liquid becomes. Diffusion estimates use a pore diffusion coefficient near ten to the minus nine square metres per second. That value is an order of magnitude choice for liquid in cementitious pores. Diffusion length is estimated as the square root of coefficient times time. Times of ten minutes, one hour, and one day are examined. The estimate is deliberately simple. It ignores cracks, capillary suction, and evaporation. Those omissions are stated so the reader can judge direction of error. Cracks and suction generally move acid deeper than diffusion alone. The simple estimate is therefore optimistic about how fast pores clear. Residue calculations follow calcium chloride into rinse volumes.\n\nRinse cases of five and twenty litres are used. Chloride mass is tracked separately from salt mass. That separation matters for drains, plants, and metal fixtures. Comparisons with quicklime, limestone, and sodium bicarbonate use equivalent masses. Gas volumes use 24.45 litres per mole at twenty five degrees. Quicklime hydration heat uses about sixty five kilojoules per mole of calcium oxide. That figure is an approximate standard value, declared as such. All calculations are rounded to sensible precision. Inputs carry at most two or three significant figures. Outputs are therefore quoted to two or three figures as well. False precision would itself be a quality failure in this audit. Safety framing is part of the method, not decoration. Real hydrochloric acid spills require the product safety data sheet [2]. They may require trained responders, ventilation, and protective equipment [9]. This article supplies no step by step cleaning instructions. It supplies the arithmetic that explains why professional guidance is cautious. The grading rule at the end follows from the four ledgers. A surface earns the label neutral only when all four ledgers close. Three quality checks guard the arithmetic itself. First, every equation was checked for atom and charge balance. Second, every derived number was recomputed from its stated inputs. Third, limiting cases were tested for sanity. Zero acid requires zero lime and releases zero heat.\n\nDoubling acid doubles dose, heat, and salt mass. Infinite rinse water drives salt concentration toward zero. Those trivial limits catch sign and factor errors early. Units were carried through each calculation explicitly. Grams per equivalent times equivalents gives grams. Kilojoules divided by kilojoules per kelvin gives kelvin. Square metres per second times seconds gives square metres. A result with wrong units was treated as wrong, however plausible. Citation practice follows the same discipline. Constants taken from literature carry a reference marker. Numbers derived in the text carry their inputs beside them. Declared assumptions are labelled as declared, never as measured. The reader can therefore rebuild every figure without trusting the author. That rebuildability is the methodological standard of this journal. It matters more here because the topic touches safety. A safety adjacent claim that cannot be rebuilt should not be believed. The procedure followed five explicit steps. Step one selected the catalogue theme and declared the scenario. Step two gathered source data for constants and hazards. Step three applied inclusion criteria to references. Recognised chemical databases and safety documents were included. Anonymous summaries and unsourced product claims were excluded. Step four ran the analysis ledger by ledger. Step five compared each result against limiting cases. This protocol is reported so another analyst can repeat it. Sample selection here means scenario selection, since no experiment ran.\n\nThe declared sample is one composite spill, not a population. Generalisation beyond the sensitivity matrix is therefore limited. That limitation is stated rather than hidden. A review of the four ledgers against the references closes the method."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The equivalents ledger closes with a surprisingly small mass. One mole of hydrogen ions needs one mole of hydroxide ions. Half a mole of calcium hydroxide supplies that amount. Its mass is 0.5 times 74.09, which equals 37.0 grams. A kitchen scale could weigh the stoichiometric dose easily. A handful of powder can easily exceed it several times over. Purity changes the product mass, not the chemistry. At ninety percent purity, the required product mass is 41.2 grams. At eighty five percent purity, it is 43.6 grams. At seventy percent purity, it rises to 52.9 grams. Adding twenty five percent excess at eighty five percent purity gives 54.5 grams. Adding fifty percent excess gives 65.4 grams of product. Even the largest of those figures is a modest heap. The visual language of covering a spill therefore misleads. A one litre pool spread over two square metres is half a millimetre deep on average. Covering it with a visible white layer can mean hundreds of grams. That may be ten times the equivalent need. Excess is not free of consequence, as later ledgers show. The sensitivity matrix widens the picture. Half a litre at 0.5 molar contains 0.25 moles of acid. It needs only 9.3 grams of pure slaked lime. Two litres at 3.0 molar contains six moles of acid. It needs 222 grams of pure slaked lime.\n\nThe dose range across plausible household and workshop products spans a factor of twenty four. No fixed handful rule can cover that range honestly. Concentration must be read from the label before dose is judged. Volume must be estimated from the container, not from the stain. The stain area depends on floor slope and grout absorption. Two spills of equal volume can paint very different areas. Area based dosing is therefore the weakest rule available. Equivalent based dosing is the only rule tied to the reaction. The heat ledger is less comforting than the dose ledger. Neutralising one mole of acid releases about 55.8 kilojoules. If that heat stayed in one kilogram of liquid, temperature would rise about 13.4 kelvin. A spill starting at twenty five degrees could approach thirty eight degrees locally. That is not boiling, but it is enough to increase vapour and discomfort. If five kilograms of liquid shared the heat, the rise would be about 2.7 kelvin. Dilution is thus a powerful thermal lever. The floor offers another lever, but a slower one. Two square metres of tile, ten millimetres thick, has a mass near forty kilograms. Its heat capacity is roughly thirty six kilojoules per kelvin. Perfect coupling would limit the rise to about 1.4 kelvin. Perfect coupling never happens in the first minutes. Liquid sits on glaze and grout with limited contact area.\n\nSteam wisps above a treated spill are therefore plausible. They signal local heating, not necessarily a runaway reaction. The concentrated case deserves separate attention. One litre at 3.0 molar contains three moles of acid. Its neutralisation releases about 167 kilojoules. Confined to about one kilogram, the adiabatic rise approaches forty kelvin. Local boiling and spattering become credible in that bound. This is why safety data sheets warn about heat during neutralisation [2]. It is also why adding powder quickly to strong acid is hazardous. Rate matters as much as total heat. The same fifty six kilojoules released over an hour is gentle. Released over a minute in a pocket, it is a thermal event. Powder clumps create exactly such pockets. Dry cores react late, after liquid penetrates the clump. The heat ledger therefore has a time dimension. Total kilojoules set the budget. Contact geometry sets the spending rate. The reservoir ledger explains the delay. At 1.73 grams per litre, one litre of water dissolves about 1.73 grams of lime. The stoichiometric dose is 37.0 grams. Only about 4.7 percent of the dose can be dissolved at once. More than ninety five percent waits as solid. Neutralisation must therefore proceed in about twenty one saturation turnovers. Each turnover dissolves a little lime, consumes it, and dissolves more. Stirring, spreading, and time control that cycle.\n\nWithout mixing, the liquid near powder becomes alkaline quickly. Liquid a few centimetres away can remain strongly acid. A pH strip then reports the neighbourhood of the powder. It does not report the whole spill. The common ion effect slows the final stage further. Product calcium chloride raises dissolved calcium toward half molar. Hydroxide in equilibrium with solid lime then falls toward 0.0032 molar. The liquid remains alkaline, near pH 11.5 in the ideal estimate. Dissolution driving force nevertheless shrinks. The last acid pockets face the slowest supply of base. Endpoint patience is thus built into the chemistry. It is not bureaucratic caution added afterward. Temperature adds a twist through retrograde solubility. Warm limewater holds less dissolved calcium hydroxide than cold limewater. The heat of neutralisation slightly reduces carrying capacity. The effect is small beside the turnover count. It still points in the unhelpful direction. The endpoint ledger is where appearance fails most clearly. Consider neutralisation fractions for the declared spill. At ninety percent neutralised, residual acid is about 0.1 molar. The pH is near one, still fiercely corrosive. At ninety nine percent, residual acid is about 0.01 molar and pH near two. At 99.99 percent, pH is near four. Only the final hundredth of a percent carries pH toward seven. A process that looks finished can be one percent short.\n\nOne percent short still means pH near two in the remaining liquid. That liquid may be only the film inside grout pores. Its volume is small, but its acidity is undiluted. Skin, eyes, and metal do not care about total volume. They care about concentration at the contact point. Excess lime creates the mirror problem. Once acid is exhausted, solid lime holds surface liquid near pH twelve. That liquid is itself corrosive to skin and eyes [3][9]. The surface has swapped an acid hazard for an alkaline one. Calling it neutral because fizzing stopped is simply wrong. Fizzing, in any case, belongs mainly to carbonate powders. Slaked lime neutralisation produces water, not carbon dioxide. Bubbles over slaked lime suggest carbonate impurity or boiling. Their absence proves nothing about remaining acid. Their presence proves nothing about completion either. Diffusion sets the waiting time for pore acid. With a pore diffusion coefficient near ten to the minus nine, ten minutes gives a length near 0.8 millimetres. One hour gives about 1.9 millimetres. One day gives about 9.3 millimetres. Grout pores and microcracks easily reach those depths. Acid that entered during the first minute can re-emerge for hours. Surface pH can therefore drift back downward after cleaning. A single early reading cannot exclude that rebound. Repeated readings after waiting carry far more information.\n\nThe residue ledger follows what neutralisation leaves behind. Half a mole of calcium chloride has a mass of 55.5 grams. It contains 35.5 grams of chloride. Dissolved in five litres of rinse water, the salt concentration is about 11.1 grams per litre. In twenty litres, it falls to about 2.8 grams per litre. Neutral pH does not mean clean water. Chloride promotes corrosion of steel and harms some plants. Calcium chloride is also hygroscopic, attracting moisture from air [8]. A floor can feel damp and slippery after it is chemically neutral. White residue after drying may be this salt. It may also be excess lime or its carbonate. Each residue asks for a different response. Salt asks for rinsing and drainage control. Excess lime asks for removal as alkaline waste. Carbonate crust asks mainly for mechanical cleaning. Treating all white films alike repeats the original error. Calcium itself is an alkaline earth metal whose compounds dominate this story [10]. The comparison powders sharpen every ledger. Quicklime needs only 28.0 grams for the declared spill. That smaller mass hides a larger heat release. Hydration of half a mole of calcium oxide adds roughly thirty two kilojoules. Total heat approaches eighty eight kilojoules, against fifty six for slaked lime. The adiabatic rise in one kilogram approaches twenty one kelvin. Quicklime also reacts violently with the water already present.\n\nSubstituting it gram for gram is a serious mistake. Limestone powder needs 50.0 grams and releases carbon dioxide. Half a mole of gas occupies about 12.2 litres at twenty five degrees. That gas foams through the liquid and can spread contamination. It also gives a visible signal that slaked lime lacks. When bubbling truly stops everywhere, carbonate neutralisation may be complete. Foam can still shield pockets from fresh powder. Sodium bicarbonate needs 84.0 grams and releases about 24.5 litres of gas. Its mild alkalinity makes overshoot less corrosive. Its gas volume makes spreading more likely. Each agent trades dose, heat, gas, and endpoint clarity differently. The word lime alone specifies none of those trades. Uncertainty ties the ledgers together. Volume estimates from a tipped bottle can err by twenty percent. Concentration may be unknown if the label is lost. Purity of stored lime falls as it carbonates in air. A bag opened for years may contain much calcium carbonate. Its equivalent mass drifts from 37 toward 50 grams per equivalent. Dose arithmetic using fresh lime values then underdoses. Temperature, mixing, and pore depth add further spread. A prudent audit therefore reports ranges, not a single magic gram figure. For the declared spill, the honest dose statement is conditional. About thirty seven grams of pure calcium hydroxide match the acid. Product mass rises with impurity and chosen excess.\n\nProof of completion requires time separated pH evidence. Anything shorter is a guess wearing a white coat. A worked grading example shows how the ledgers combine. Suppose the treated floor is sampled after ten minutes. Slurry pH reads twelve, and the surface looks uniformly white. Equivalents supplied were twice the calculated need. The dose ledger closes, with excess declared. The heat ledger closed without incident. The reservoir ledger warns that solid lime still dominates the reading. The endpoint ledger cannot close on a ten minute slurry sample. Grout diffusion over ten minutes reaches under a millimetre. Acid deeper than that has not yet reported itself. The correct grade at that moment is treated, not neutral. Suppose sampling repeats after several hours and after rinsing. Readings from grout lines, low corners, and crack mouths all sit near neutral. No alkaline slurry remains to mask the result. Only then does the endpoint ledger close. The distinction between treated and neutral is the practical output. It costs nothing but patience and a few extra test strips. It prevents the most dangerous error, which is early confidence. The same grading logic exposes a second common failure. A responder adds lime until the floor is thickly white. Equivalents supplied reach ten times the need. Acid is certainly consumed where contact occurred. The floor now holds hundreds of grams of alkaline solid.\n\nRemoving that solid becomes the larger task. Dust, slippery slurry, and alkaline rinse water follow. More powder bought certainty in one ledger. It bought a new problem in three others. Optimal dosing is therefore a balance, not a maximum. The audit numbers locate that balance near modest excess. Twenty five to fifty percent excess covers purity and mixing losses. Tenfold excess covers nothing that patience would not. Education is the final implication worth stating. This scenario teaches conservation of matter with unusual clarity. Atoms are counted, weighed, heated, hidden, and recovered. Students can predict the dose before any demonstration. They can predict heat, salt mass, and pH trajectory as well. Each prediction can be checked against a safe, dilute analogue. The floor version belongs to professionals with data sheets. The arithmetic version belongs in every chemistry classroom. It shows that equations are accounting instruments. Used that way, they prevent both underdosing and theatrical overdosing."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The declared spill can be neutralised by a small mass of lime. Thirty seven grams of pure calcium hydroxide match one mole of hydrochloric acid. That sentence is true and dangerously incomplete. The same reaction releases about fifty six kilojoules of heat. Less than five percent of the dose dissolves at any moment. The solid reservoir delays the endpoint and then overshoots it. Surface liquid can sit near pH twelve while pore liquid remains acid. One percent of acid left behind still means pH near two. White residue may be salt, excess lime, or carbonate crust. Each possibility carries a different hazard and a different remedy. The four ledger framework keeps those facts separate. Equivalents set the dose. Heat sets the pace. The reservoir sets the waiting time. Endpoint evidence, repeated after waiting, sets the verdict. A surface should be called neutral only when all four ledgers close. Fizzing stopped is not evidence. White coverage is not evidence. One pH strip on slurry is not evidence. For real spills, the safety data sheet and trained responders govern [2][9]. Chemistry explains why their caution is justified. Neutralisation is easy to start and slow to prove. The grading rule can be carried in one sentence. Dose by equivalents, respect the heat, wait for the reservoir, and sample after waiting. Each clause answers a failure documented in this audit.\n\nTogether they replace appearance with evidence. That replacement is the article's contribution beyond its numbers. Future work could measure pore rebound in real tile assemblies. It could also map pH across a treated spill over time. Such data would test the diffusion estimates used here. Until then, the declared model stands as a transparent bound. Its inputs are visible and its arithmetic is rebuildable. A reader who disputes a figure can change an input and recompute. That is how a small chemistry claim should behave. Three limitations bound the conclusions honestly. First, the scenario is declared, not measured. Real concentration, volume, and purity can differ from every case shown. The sensitivity matrix brackets plausible values, but cannot guarantee coverage. Second, mixing and pore geometry were modelled simply. Real floors have cracks, sealants, and previous contamination. Those features can trap more acid than diffusion estimates suggest. They can also block lime contact in ways no ledger here captures. Third, pH was treated with idealised activity assumptions. Concentrated salt solutions bend electrode and strip readings. The direction of every conclusion survives those bends. Exact pH figures should be read as estimates, not promises. None of these limitations rescues appearance based judgement. Each one widens uncertainty, and wider uncertainty demands more evidence. That is the opposite of declaring victory at first whiteness. The educational value survives the limitations as well.\n\nStudents learn to separate reaction, observation, and proof. They learn that excess reagent is a variable with costs. They learn that conservation of matter tracks chloride to the drain. Those lessons transfer far beyond one spilled bottle. They apply to water treatment, soil liming, and effluent control. In soil liming, the same calcium hydroxide raises pH slowly. Farmers wait months because the reservoir dissolves slowly. The floor spill compresses that patience into hours. The chemistry has not changed between field and floor. Only the timescale and the stakes have changed. Recognising the same equilibrium in both settings is real understanding. It is also the standard this audit sets for itself. Numbers first, appearance last, evidence before verdict. A final word concerns the bag in the storeroom. Its label, age, and storage history are part of the chemistry. Sealed, dry, correctly named lime behaves near the model values. Old, damp, carbonated powder behaves like a different reagent. Reading the label is therefore the first calculation, not paperwork. It fixes equivalent mass before a single gram is weighed. It also warns when the powder is quicklime instead. That one reading prevents the largest errors in this audit. No equation can rescue a misidentified reagent. Identity, equivalents, heat, reservoir, and evidence form the full chain. Break any link and the white floor proves nothing."
+    }
+  ],
+  "equations": [
+    "Neutralisation: Ca(OH)2 + 2 HCl -> CaCl2 + 2 H2O",
+    "Stoichiometric lime dose: 0.5 mol x 74.09 g/mol = 37.0 g",
+    "Dose at 85 percent purity: 37.0 / 0.85 = 43.6 g of product",
+    "Neutralisation heat: 1.0 mol x 55.8 kJ/mol = 55.8 kJ released",
+    "Adiabatic rise in 1 kg: 55.8 / (1.0 x 4.18) = 13.4 K",
+    "Adiabatic rise in 5 kg: 55.8 / (5.0 x 4.18) = 2.7 K",
+    "Dissolved fraction at saturation: 1.73 / 37.0 = 0.047, about 4.7 percent",
+    "Saturation turnovers required: 37.0 / 1.73 = 21.4",
+    "Molar solubility from Ksp: s = (5.02e-6 / 4)^(1/3) = 0.0108 mol/L",
+    "Saturated hydroxide: 2 x 0.0108 = 0.0216 mol/L, pH about 12.33",
+    "Common ion limit at 0.5 mol/L calcium: [OH-] = sqrt(5.02e-6 / 0.5) = 0.0032 mol/L",
+    "Calcium chloride formed: 0.5 mol x 110.98 g/mol = 55.5 g",
+    "Carbonate alternative gas: 0.5 mol x 24.45 L/mol = 12.2 L of CO2",
+    "Pore diffusion length in one hour: sqrt(1e-9 x 3600) = 1.9 mm"
+  ],
+  "tables": [
+    {
+      "caption": "Declared spill scenario and audit inputs.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared value",
+          "Role in audit"
+        ],
+        [
+          "Acid volume",
+          "1.0 L",
+          "Equivalents and heat"
+        ],
+        [
+          "Acid concentration",
+          "1.0 mol/L HCl",
+          "One mole of hydrogen ions"
+        ],
+        [
+          "Neutraliser",
+          "Slaked lime, Ca(OH)2",
+          "Two hydroxides per formula unit"
+        ],
+        [
+          "Purity scenarios",
+          "70 to 100 percent",
+          "Product mass correction"
+        ],
+        [
+          "Excess scenarios",
+          "0, 25 and 50 percent",
+          "Overshoot analysis"
+        ]
+      ],
+      "source": "Declared composite scenario stated in this article; compound data from cited sources [1][3]."
+    },
+    {
+      "caption": "Equivalent masses and consequences for the declared one mole spill.",
+      "rows": [
+        [
+          "Agent",
+          "Grams per equivalent",
+          "Dose for 1 mol acid",
+          "Main side effect"
+        ],
+        [
+          "Calcium hydroxide",
+          "37.05",
+          "37.0 g",
+          "Alkaline solid reservoir"
+        ],
+        [
+          "Calcium oxide",
+          "28.04",
+          "28.0 g",
+          "Extra hydration heat"
+        ],
+        [
+          "Calcium carbonate",
+          "50.04",
+          "50.0 g",
+          "12.2 L carbon dioxide"
+        ],
+        [
+          "Sodium bicarbonate",
+          "84.01",
+          "84.0 g",
+          "24.5 L carbon dioxide"
+        ]
+      ],
+      "source": "Calculated in this article from molar masses in cited sources [3][7][6]."
+    },
+    {
+      "caption": "Neutralisation fraction and residual acidity in one litre.",
+      "rows": [
+        [
+          "Fraction neutralised",
+          "Residual acid (mol/L)",
+          "Approximate pH",
+          "Interpretation"
+        ],
+        [
+          "90 percent",
+          "0.1",
+          "1",
+          "Still fiercely corrosive"
+        ],
+        [
+          "99 percent",
+          "0.01",
+          "2",
+          "Looks finished, is not"
+        ],
+        [
+          "99.99 percent",
+          "0.0001",
+          "4",
+          "Approaching safety"
+        ],
+        [
+          "100 percent plus excess lime",
+          "Saturated limewater",
+          "About 12.4",
+          "Alkaline hazard instead"
+        ]
+      ],
+      "source": "Calculated in this article from pH definition and lime solubility in cited sources [3][4]."
+    },
+    {
+      "caption": "Heat ledger for complete neutralisation of the declared spill.",
+      "rows": [
+        [
+          "Heat sink",
+          "Heat capacity basis",
+          "Adiabatic rise",
+          "Reading"
+        ],
+        [
+          "1 kg liquid",
+          "4.18 kJ/K",
+          "13.4 K",
+          "Local pocket bound"
+        ],
+        [
+          "5 kg liquid",
+          "20.9 kJ/K",
+          "2.7 K",
+          "Dilution lever"
+        ],
+        [
+          "Tile plus liquid, perfect coupling",
+          "About 40 kJ/K",
+          "About 1.4 K",
+          "Optimistic bound only"
+        ]
+      ],
+      "source": "Calculated in this article using neutralisation enthalpy from cited sources [4][5]."
+    }
+  ],
+  "references": [
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Hydrochloric Acid",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/313",
+      "year": 2024
+    },
+    {
+      "authors": "Columbus Chemical Industries",
+      "database": "sds",
+      "source": "Safety Data Sheet: Hydrochloric Acid 10% FCC",
+      "source_site": "https://www.columbuschemical.com/",
+      "title": "Hydrochloric Acid 10% FCC Safety Data Sheet",
+      "url": "https://www.columbuschemical.com/MSDS/SDS/Hydrochloric%20Acid%2010%25%20FCC%202768.pdf",
+      "year": 2024
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Calcium Hydroxide",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6093208",
+      "year": 2024
+    },
+    {
+      "authors": "Flowers, P. et al.",
+      "database": "openstax",
+      "source": "OpenStax Chemistry 2e",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "year": 2019
+    },
+    {
+      "authors": "Atkins, P. W.; de Paula, J.",
+      "database": "oxford",
+      "source": "Oxford University Press",
+      "source_site": "https://global.oup.com/",
+      "title": "Physical Chemistry",
+      "url": "https://global.oup.com/academic/product/physical-chemistry-9780198847816",
+      "year": 2018
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Calcium Oxide",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14778",
+      "year": 2024
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Calcium Carbonate",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/10112",
+      "year": 2024
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Calcium Chloride",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5284359",
+      "year": 2024
+    },
+    {
+      "authors": "National Institute for Occupational Safety and Health",
+      "database": "cdc",
+      "source": "NIOSH Pocket Guide to Chemical Hazards",
+      "source_site": "https://www.cdc.gov/niosh/",
+      "title": "Hydrogen Chloride",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0330.html",
+      "year": 2019
+    },
+    {
+      "authors": "Royal Society of Chemistry",
+      "database": "rsc",
+      "source": "Royal Society of Chemistry Periodic Table",
+      "source_site": "https://www.rsc.org/",
+      "title": "Calcium",
+      "url": "https://www.rsc.org/periodic-table/element/20/calcium",
+      "year": 2024
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the spill, floor and lime scenarios are invented composite constructions declared as such in the text, and no real spill was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
