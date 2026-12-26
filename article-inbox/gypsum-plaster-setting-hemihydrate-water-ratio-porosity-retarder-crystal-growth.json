@@ -1,0 +1,230 @@
+{
+  "abstract": "Objective: to explain gypsum plaster setting as hydration, crystal interlocking and pore formation, and to connect mixing water with density, strength, absorption and retarder action. Method: literature on plaster-to-water ratio, alpha and beta hemihydrate, citric and tartaric retarders, moisture behaviour and ageing was combined with a stoichiometric pore-budget model. Results show that water beyond the eighteen point six percent stoichiometric demand becomes pore volume after drying. Raising water-to-plaster ratio from zero point five to zero point nine lowers estimated dry density and raises porosity from about thirty-eight to fifty-eight percent, buying workability and mould absorption while costing strength. Retarders delay nucleation and growth by surface adsorption, but citric acid can flatten crystals and reduce long-term performance in some binders. Conclusion: choose ratio and retarder by application, weigh additives, distinguish setting from drying, and test the actual powder. The contribution is an auditable model linking bucket arithmetic to crystal architecture. Powder storage, seed contamination, entrained air, drying gradients and surface sealing are treated as part of the same crystallisation system. The paper therefore links studio protocol to measurable pore structure and failure diagnosis.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry",
+    "Materials and crystal chemistry",
+    "Gypsum hydration and pore structure"
+  ],
+  "declarations": {
+    "author_contributions": "The author selected the sources, built the pore-budget model, analysed the results, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All input values, assumptions and calculations are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a literature synthesis and calculation model.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "CaSO_4\\cdot\\frac{1}{2}H_2O + \\frac{3}{2}H_2O \\rightarrow CaSO_4\\cdot2H_2O",
+    "m_{water,stoich}/m_{hemihydrate} \\approx 27.0/145.1 = 0.186",
+    "\\phi \\approx V_{excess}/(V_{dihydrate}+V_{excess})"
+  ],
+  "keywords": [
+    "gypsum plaster",
+    "hemihydrate",
+    "water ratio",
+    "porosity",
+    "citric acid retarder",
+    "crystal growth"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:19:11Z",
+  "references": [
+    {
+      "authors": "Palhares, Luciana B.; Paiva, Pollyanna R. P. de; Galvao, Daniel F.",
+      "database": "scielo",
+      "doi": "10.1590/0366-69132022683863221",
+      "source": "Ceramica",
+      "title": "Effects of plaster to water ratio on physical and mechanical properties of ceramic pieces produced by the slip casting process",
+      "url": "https://doi.org/10.1590/0366-69132022683863221",
+      "year": 2022
+    },
+    {
+      "authors": "Rocha, Douglas; Faria, Paulina; Lucas, Sandra S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.heliyon.2026.e45607",
+      "source": "Heliyon",
+      "title": "Citric-, tartaric- and sucrose-based retarders in clay-gypsum and air lime-gypsum mortars: effects on setting kinetics and long-term mechanical performance",
+      "url": "https://doi.org/10.1016/j.heliyon.2026.e45607",
+      "year": 2026
+    },
+    {
+      "authors": "Gomes, Carlos Eduardo Marmorato; et al.",
+      "database": "scielo",
+      "doi": "10.1590/1980-5373-MR-2018-0119",
+      "source": "Materials Research",
+      "title": "Mechanical and Microstructural Properties of Redispersible Polymer-Gypsum Composites",
+      "url": "https://doi.org/10.1590/1980-5373-MR-2018-0119",
+      "year": 2019
+    },
+    {
+      "authors": "Koslowski, Thomas",
+      "doi": "10.1520/STP30274S",
+      "source": "ASTM Special Technical Publication",
+      "title": "Retardation of Gypsum Plasters with Citric Acid: Mechanism and Properties",
+      "url": "https://doi.org/10.1520/STP30274S",
+      "year": 1984
+    },
+    {
+      "authors": "Pritzel, Christian; Trettin, Reinhard",
+      "database": "springer",
+      "doi": "10.1007/978-3-642-27682-8_64",
+      "source": "Springer Proceedings in Physics",
+      "title": "Influencing the Morphology of Gypsum",
+      "url": "https://doi.org/10.1007/978-3-642-27682-8_64",
+      "year": 2012
+    },
+    {
+      "authors": "Zhang, Jixiu; Zhang, Ye; Miao, Yuanchao; Duan, Saihong",
+      "database": "iop publishing",
+      "doi": "10.1088/1742-6596/1904/1/012002",
+      "source": "Journal of Physics: Conference Series",
+      "title": "Comparative Analysis of Hydration Expansion Performance of Desulfurized Gypsum-Based Alpha and Beta Gypsum",
+      "url": "https://doi.org/10.1088/1742-6596/1904/1/012002",
+      "year": 2021
+    },
+    {
+      "authors": "Lira, Marcela Cristine de Alencar; Neiva, Laedna Souto",
+      "doi": "10.29215/pecen.v4i0.1516",
+      "source": "Pesquisa e Ensino em Ciencias Exatas e da Natureza",
+      "title": "Investigative study of the potentialities of noble applications for the Brazilian calcium sulfate alpha-hemihydrate",
+      "url": "https://doi.org/10.29215/pecen.v4i0.1516",
+      "year": 2020
+    },
+    {
+      "authors": "Ranesi, Alessandra; Veiga, Maria Rosario; Faria, Paulina",
+      "database": "elsevier",
+      "doi": "10.1016/j.conbuildmat.2021.124595",
+      "source": "Construction and Building Materials",
+      "title": "Laboratory characterization of relative humidity dependent properties for plasters: a systematic review",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2021.124595",
+      "year": 2021
+    },
+    {
+      "authors": "Rodrigues, S. D. S.; Silva, M. A.; Sousa, J. G. G.; Olivier, N. C.",
+      "database": "scielo",
+      "doi": "10.1590/0366-69132022683873270",
+      "source": "Ceramica",
+      "title": "Behavior of plaster with water-repellent additive under natural aging",
+      "url": "https://doi.org/10.1590/0366-69132022683873270",
+      "year": 2022
+    },
+    {
+      "authors": "Santos, Thais; Gomes, Maria Idalia; Santos Silva, Antonio; Ferraz, Emanuel; Faria, Paulina",
+      "database": "elsevier",
+      "doi": "10.1016/j.conbuildmat.2020.119222",
+      "source": "Construction and Building Materials",
+      "title": "Comparison of mineralogical, mechanical and hygroscopic characteristics of earthen, gypsum and cement-based plasters",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2020.119222",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Plaster begins as a powder that appears to need only water and confidence. Mix it, pour it, and within minutes the slurry stiffens into a white solid that can hold a mould, a wall finish, a fossil replica or a broken bone in alignment. The transformation looks like drying, but the first setting stage is a chemical hydration. Calcium sulfate hemihydrate dissolves, the solution becomes supersaturated with respect to calcium sulfate dihydrate, and needle-like gypsum crystals nucleate, grow and interlock. Excess water later evaporates and leaves pores. Those pores are not an accidental blemish. They are the memory of every extra spoonful added to make the mix pour more easily. Studies of plaster-to-water ratio show density and strength falling as water content rises [1].\n\nThe problem addressed here is the trade-off hidden inside a bucket. Too little water gives a stiff, poorly wetted mix with entrapped air and incomplete mould detail. Too much water gives a fluid slurry that sets into a weak, porous solid and may shrink or dust as it dries. Retarders such as citric acid can buy working time, yet they also change crystal habit and long-term strength. Recent mortar research shows that citric, tartaric and sucrose retarders behave differently in clay-gypsum and air lime-gypsum systems, so a universal recipe is unsafe [2]. The user needs a model that connects stoichiometry, rheology, crystal growth and pore structure before choosing a ratio or additive.\n\nThis paper asks four questions. How much water does the hydration reaction actually consume, and where does the rest go? Why do alpha and beta hemihydrate demand different amounts of water even though their chemistry is closely related? How do retarders delay setting at crystal surfaces, and why can a longer working time produce a weaker solid? Finally, how should a maker choose water ratio for a mould, a cast, a repair mortar or a porous slip-casting tool, where the desired pore structure is not the same? The objective is to turn plaster mixing from folklore into an auditable materials calculation.\n\nThe contribution is a pore-budget model joined to crystal-growth chemistry. It calculates dry density and porosity from water-to-plaster ratio, compares the result with measured mould properties, and explains why strength falls faster than density alone might suggest. It also separates setting, hardening and drying. Setting is the loss of fluidity as crystals percolate. Hardening is continued hydration and strength gain. Drying is removal of excess pore water. Confusing those stages causes common errors, such as demoulding by the clock, painting over damp plaster, or adding water after stiffening has begun and breaking the crystal network that had already formed.\n\nGypsum plaster occupies a distinctive place among binders. It sets rapidly without firing the finished object, reproduces detail well, buffers indoor humidity to some extent and can be recycled by recalcination in principle. It is also vulnerable to prolonged wetting, loses strength when saturated, and can corrode embedded steel under damp conditions. Alpha hemihydrate, produced under steam pressure or in solution, forms denser and more regular particles and usually needs less mixing water. Beta hemihydrate, produced by dry calcination, is more porous and irregular and needs more water for the same flow. The distinction is morphological before it is chemical, yet it controls the pore structure of everything made from the powder.\n\nSafety and waste deserve early mention. Dry plaster dust irritates eyes and airways, and mixing large batches can generate heat as hydration proceeds. Plaster should never be poured into drains, where it sets into a blockage that water will not dissolve quickly. Mould-making with body parts carries additional risks if a rigid cast traps heat or restricts circulation. Those cautions follow from the same rapid hydration that makes plaster useful. Respect for setting time includes respecting the point at which the material stops being a workable slurry and becomes a solid that should not be forced.\n\nA studio example shows why the calculation matters. Two makers cast the same small relief. One mixes beta plaster at a water ratio of zero point eight because it pours like cream. The other uses zero point six, vibrates the mould and accepts a shorter working time. The first cast releases easily but chips at the nose and ears. The second is heavier, sharper and harder to demould. Neither maker is simply careless. They have chosen different pore structures, whether or not they used that language. The model makes the choice visible before the bucket is mixed.\n\nPlaster also records the history of making. Moulds multiply sculpture, ceramics, dentistry, orthopaedics, theatre props and architectural ornament. Each trade developed names and recipes that encode water demand and setting behaviour. Modern makers inherit those recipes without always inheriting the powder they were written for. A ratio copied from a dental manual, a pottery forum or a historic mortar specification may fail because hemihydrate morphology and additives differ. Translating recipes through stoichiometry and porosity is safer than copying numbers by authority.\n\nThe checklist also explains why two batches from one bag can behave differently. Warm water, a seeded bucket, humid powder storage or a heavier hand with retarder changes nucleation before the maker notices. By the time the slurry stiffens, the crystal network has already recorded those choices. Plaster gives rapid feedback, but feedback is useful only when variables are recorded. Otherwise every success becomes luck and every failure becomes a mystery attributed to the material."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The core reaction converts calcium sulfate hemihydrate to calcium sulfate dihydrate. One mole of hemihydrate, about one hundred forty-five grams, reacts with one and a half moles of water, about twenty-seven grams. The stoichiometric water demand is therefore near eighteen point six grams per one hundred grams of plaster. Practical mixes use far more because powder must be wetted, air must escape and the slurry must flow. Palhares and co-workers tested one hundred parts plaster with fifty, sixty, seventy and eighty parts water and found fluidity, density and strength decreasing as water rose [1]. The stoichiometric number is a floor for chemistry, not a recipe for workability. Every gram above it must later leave pores, remain in capillaries or be absorbed by a substrate.\n\nDissolution and precipitation explain the timing. Hemihydrate is more soluble than dihydrate under ordinary conditions. When powder meets water, calcium and sulfate ions enter solution until the liquid is supersaturated with respect to gypsum. Nuclei form, then crystals grow by consuming ions, which drives further hemihydrate dissolution. The process is often described in three stages: dissolution, nucleation and growth, followed by stiffening as crystals impinge [3]. An induction period can occur while nuclei are scarce. Once crystal surface area expands, hydration accelerates and heat is released. Seed crystals of set gypsum shorten the induction period, which is why dirty buckets and old lumps make a fresh batch set unpredictably fast.\n\nCrystal habit controls interlocking. Gypsum commonly grows as needles or prisms whose entanglement creates a rigid network at relatively low solid fraction. If crystals are long, well distributed and firmly in contact, the cast gains strength. If growth is poisoned on fast-growing faces, crystals become shorter, flatter or blockier and contacts change. Citric acid retardation has long been attributed to citrate adsorption affecting nucleation and crystal growth [4]. Morphology studies likewise describe citric acid poisoning fast-growing gypsum surfaces, producing shorter crystals with larger diameter [5]. A retarder is therefore not a neutral pause button. It edits the architecture that must later carry load.\n\nAlpha and beta hemihydrate differ in particle shape, surface area and water demand. Alpha material consists of denser, more prismatic particles formed under pressurised steam or aqueous conditions. Beta material consists of irregular, porous aggregates from dry calcination. Comparative hydration studies report different expansion, strength and dimensional behaviour for alpha and beta gypsum [6]. Characterisation of Brazilian alpha hemihydrate found high purity and particles around sixty micrometres in the sample studied [7]. The practical consequence is that a water ratio suitable for beta plaster may make alpha plaster soupy, while a ratio suitable for alpha may leave beta plaster unworkable. Product names such as dental stone, casting plaster and pottery plaster encode those differences imperfectly.\n\nPorosity is the bridge between mixing and performance. Excess water occupies volume in the fresh slurry. After hydration, the dihydrate solid occupies its own volume and the remaining water sits in pores. Drying empties much of that pore space. A simple model assumes that one hundred grams of hemihydrate become about one hundred eighteen point six grams of dihydrate. At a dihydrate density near two point three two grams per cubic centimetre, the solid volume is about fifty-one cubic centimetres. Excess water volume is added to estimate total cast volume. The model ignores entrained air, expansion and incomplete hydration, yet it predicts densities close to measured values. That agreement makes it useful for teaching and for first-pass mix design.\n\nStrength depends on pores in two ways. Pores remove load-bearing material, and their size and shape concentrate stress. A cast with many small, evenly distributed pores behaves differently from one with a few large voids at a thin section. Water ratio changes both pore volume and crystal spacing. As excess water rises, crystals grow farther apart and contacts become fewer. Flexural strength is especially sensitive because cracks start at surface flaws. The measured fall in flexural and compressive strength with increasing water in slip-casting moulds is therefore expected [1]. It is not a mysterious quality issue. It is the mechanical signature of a more open crystal network.\n\nRetarders act by adsorption, complexation or both. Citrate can bind calcium and attach to growing gypsum surfaces, delaying nucleation and altering habit. Tartaric acid and sucrose show different balances of delay, fluidity and strength depending on binder alkalinity and accompanying clay or lime [2]. In clay-gypsum mortar, citric acid strongly delayed setting but reduced crystal interlocking and later strength. In air lime-gypsum mortar, tartaric acid performed better in the reported comparison [2]. The lesson is that pH and companion materials change retarder chemistry. A dose borrowed from a dental, ceramic or construction context may behave differently in a studio plaster or historic repair mortar.\n\nAccelerators and seeds push the system the other way. Fine set gypsum, potassium sulfate and some salts can shorten setting by providing nuclei or changing solubility. Warm water generally speeds dissolution and reaction, while cold water slows it, although temperature also changes solubility and crystal habit. Mixing energy matters because it disperses powder, breaks agglomerates and distributes nuclei, but overmixing after stiffening begins fractures early crystal bridges. The common advice not to retemper plaster with extra water follows directly. Added water may restore apparent fluidity by lubricating broken fragments, yet the final network is weaker and less coherent. Workability recovered by violence is not the same as workability designed into the mix.\n\nMoisture behaviour after setting is equally important. Gypsum plasters exchange water vapour with indoor air and can buffer relative humidity, but their properties depend strongly on moisture state. A systematic review of plaster characterisation emphasises that relative humidity affects measured properties and that test conditions must be reported [8]. Water-repellent additives can reduce absorption during natural ageing, although ratio and exposure still matter [9]. Comparisons of earthen, gypsum and cement plasters show different hygroscopic and mechanical balances [10]. A plaster cast that feels dry to the touch may still hold pore water. Painting, sealing or packing it too early traps moisture and invites blistering, mould or salt movement.\n\nSalt contamination adds another layer. Soluble salts in water, aggregate or old plaster can change nucleation, effloresce during drying and damage surfaces as crystals grow in pores. Historic repair mortars are especially sensitive because new gypsum must coexist with old lime, earth, brick or stone. Compatibility is chemical, mechanical and hygric at once. A strong, dense repair can trap moisture in a weaker historic substrate and shift decay into the original fabric. Lower strength is sometimes the correct conservation choice. Plaster science therefore includes humility about where water and salts will travel after the repair looks finished.\n\nNucleation explains why a small amount of set gypsum has an outsized effect. A seed crystal removes the need to form a stable nucleus from solution. Growth can begin immediately on its surface, shortening induction and changing crystal distribution. The same principle is used deliberately in some accelerated products and accidentally in dirty buckets. Retarders oppose seeds by poisoning surfaces, but a heavy seed load can overwhelm a modest retarder dose. Cleanliness is therefore a kinetic variable. Washing a bucket is not housekeeping separate from chemistry. It resets the nucleation state of the next batch."
+    },
+    {
+      "title": "Method",
+      "text": "The method combines literature synthesis with a stoichiometric pore-budget calculation. Sources were selected for water ratio, crystal morphology, retarder action, alpha and beta differences, moisture behaviour and ageing. Inclusion required calcium sulfate hemihydrate or gypsum plaster as the binder. Exclusion removed Portland cement systems except where comparison clarified gypsum behaviour. The analysis treats ceramic moulds, casts and repair mortars as related but distinct applications. A mould for slip casting needs controlled absorption, so porosity can be a function rather than a defect. A thin cast needs strength and detail. A repair mortar needs compatibility with historic fabric. The same water ratio cannot be optimal for all three.\n\nThe calculation uses one hundred grams of hemihydrate as the basis. Stoichiometric water is eighteen point six grams. Water-to-plaster ratios of zero point four, zero point five, zero point six, zero point seven, zero point eight and zero point nine are compared. Excess water is total water minus stoichiometric water. Dihydrate mass is one hundred eighteen point six grams if hydration is complete. Solid volume is mass divided by two point three two grams per cubic centimetre. Estimated cast volume is solid volume plus excess water volume, taking water density as one gram per cubic centimetre. Dry density is dihydrate mass divided by estimated volume. Porosity is excess water volume divided by estimated volume.\n\nThe model assumptions are stated plainly. No air is entrained. No plaster is lost on the bucket or sieve. Hydration is complete. Setting expansion is ignored. Pores left by excess water neither collapse nor enlarge during drying. Real casts violate every assumption to some degree. Beta plaster particles contain internal porosity, mixing traps bubbles, and some hemihydrate may remain unreacted in a very dry mix. The model is still useful because it predicts the direction and approximate magnitude of density change. Comparison with measured mould densities from Palhares and co-workers provides a check rather than a decorative citation [1]. Where model and measurement diverge, the divergence itself diagnoses air, incomplete compaction or product differences.\n\nRetarder analysis uses dose by mass of gypsum. A dose of zero point one percent equals one gram per kilogram of plaster, or one tenth of a gram in a one hundred gram test batch. That small mass can have a large effect because it acts at crystal surfaces rather than as a bulk filler. The method therefore recommends weighing retarders rather than adding spoonfuls. It also requires a control batch without retarder, mixed at the same water ratio and temperature. Setting time is recorded by loss of gloss, needle penetration or a consistent tilt test. Strength comparison requires specimens dried to constant mass, because a retarded specimen tested damp may appear weak for reasons unrelated to crystal habit.\n\nApplication cases are scored against different criteria. For a slip-casting mould, absorption rate, release, surface quality and enough strength to handle are primary. For a solid cast, detail, edge strength and low dusting matter. For a thin shell or mother mould, flexural resistance and weight matter. For a repair mortar, vapour openness, adhesion, shrinkage and compatibility with the substrate matter. For dental or precision casting uses, dimensional accuracy and surface hardness dominate. Each case receives a water-ratio recommendation as a range, not a point, because plaster grade and temperature vary. The range must be narrowed by a test tile made with the actual powder and water supply.\n\nTemperature and mixing protocol are treated as variables. Powder is sifted into water rather than water dumped onto powder, reducing dry lumps. The slurry rests briefly to wet particles, then mixes gently to a uniform cream. Vigorous whipping is avoided where bubbles would mar detail. Moulds are tapped or vibrated only enough to release air. The clock starts when powder meets water, not when pouring begins. Those steps follow from dissolution and nucleation. Dry lumps hydrate late and become weak inclusions. Old set plaster in the bucket seeds rapid setting. Excess mixing after crystal percolation breaks bridges. A reproducible protocol is therefore part of the chemistry, not studio ritual.\n\nUncertainty is reported through sensitivity cases. Entrained air of five percent by volume lowers density and strength beyond the water calculation. Incomplete hydration in a dry mix leaves hemihydrate that may later react with ambient moisture. A retarder that changes crystal habit can reduce strength more than porosity alone predicts. Water-repellent additives change absorption without removing pores [9]. Hygroscopic buffering can make mass appear stable while internal moisture redistributes [8][10]. The method therefore avoids universal strength predictions. It predicts pore volume from ratio, then requires measurement for strength, absorption and setting time in the actual system.\n\nA test tile protocol closes the gap between model and material. Three small batches are mixed at ratios bracketing the intended value, with the same powder, water temperature and mixing time. Each tile is weighed wet, demoulded at a recorded time, dried to constant mass and tested for edge chipping, absorption and surface dusting. One tile is broken to inspect bubbles and crystal texture. The chosen ratio is the one that meets the application criteria with the least excess water. That protocol costs little plaster and prevents a large cast from becoming the experiment.\n\nWater quality is specified because dissolved ions and suspended solids enter the nucleation system. Hard water, clay-contaminated water and water reused from washing moulds can change setting and surface quality. For ordinary studio work, clean potable water at a recorded temperature is a reasonable standard. For conservation or precision work, the water source should be stated and kept constant across tests. A change in setting time after moving studio or season may be a water and temperature effect rather than a defective bag of plaster."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The pore-budget calculation gives the first result. At a water-to-plaster ratio of zero point five, excess water is thirty-one point four grams per one hundred grams of plaster. Estimated dry density is about one point four four grams per cubic centimetre and porosity about thirty-eight percent. At zero point seven, excess water is fifty-one point four grams, density falls to about one point one six and porosity rises to about fifty percent. At zero point nine, excess water is seventy-one point four grams, density is near zero point nine seven and porosity approaches fifty-eight percent. These values align well with measured mould densities falling from about one point four to zero point nine as water increased in the slip-casting study [1]. The bucket arithmetic is therefore not abstract. It predicts the lightness of a wet mix after drying.\n\nThe second result is that workability is bought with pore volume. Moving from zero point five to zero point seven adds twenty grams of water per one hundred grams of plaster. That water makes pouring easier, improves mould filling and reduces dry lumps. It also adds roughly twenty cubic centimetres of pore space to a cast whose solid volume is only about fifty-one cubic centimetres. Strength falls because crystals are farther apart and flaws are larger. A maker who adds water to rescue a stiff mix should know the price. Sometimes the price is worth paying for a porous mould. Sometimes a plasticiser, a different plaster grade, better mould design or a smaller batch is the correct answer. Water is the most familiar additive and often the most expensive in performance.\n\nSlip casting reverses the usual judgement. A plaster mould must absorb water from clay slip to build a cast wall. Higher porosity and larger pore volume can increase absorption and casting rate, within limits. Palhares and co-workers found that moulds made with more water had higher porosity and absorption but lower strength, while ceramic pieces from lower-water moulds were denser after sintering [1]. The optimum is therefore a compromise between mould life, casting speed and piece quality. A very dense mould may be strong but slow. A very porous mould may cast quickly and crumble at edges. Naming the application changes the verdict on the same microstructure. Porosity is a defect in a statue and a tool in a mould.\n\nRetarders produce the fourth result: time and architecture trade against each other. Citric acid can extend working time by poisoning nucleation and growth surfaces [4][5]. In clay-gypsum mortar, zero point one percent citric acid stretched initial setting from ten to fifty-three minutes in the reported system, but crystals became flatter and long-term strength suffered [2]. That is a dramatic gain in time with a real mechanical cost. Tartaric acid behaved differently in air lime-gypsum mortar, delaying set while preserving needle-like crystals and strength more effectively [2]. The general rule is not that retarders weaken plaster. The rule is that retarder, dose, pH and companion binder must be tested together. A borrowed recipe is an uncontrolled experiment.\n\nAlpha and beta plaster explain why recipes travel badly. Alpha hemihydrate particles are denser and need less water to flow, so a cast can reach lower porosity at the same workability. Beta hemihydrate demands more water and therefore builds more pore space into the dried solid. Comparative studies of alpha and beta gypsum report differences in expansion and strength that follow from those particle and hydration differences [6]. A dental stone ratio applied to pottery plaster may produce an unmixable paste. A pottery plaster ratio applied to dental stone may produce a weak, over-wet cast. The powder name matters less than particle morphology, surface area and manufacturer water demand. Test tiles should record brand, batch, ratio and temperature.\n\nSetting expansion and surface detail form another result. Gypsum crystals growing against a mould can reproduce fine detail and may expand slightly, helping release from some moulds while stressing others. If the mould is rigid and undercut, expansion becomes a liability. If the cast is thin, crystal interlocking must occur before drainage or evaporation changes the surface. A mix that is too wet can segregate, with water rising and fines settling, leaving a weak, dusty face. A mix that is too dry can trap bubbles against detail. The best surface usually comes from the lowest water ratio that still wets the mould and releases air under gentle vibration. Detail is therefore a rheology problem before it is a sculptural one.\n\nDrying is slower than setting and should not be confused with it. A cast may demould in an hour yet hold substantial pore water for days. Mass loss during drying is the honest measure. Sealing or painting early can trap moisture, reduce adhesion and encourage mould in a damp room. Humidity-dependent property reviews warn that plaster measurements change with relative humidity, so a strength value without conditioning is incomplete [8]. Water-repellent additives can slow liquid absorption during ageing, but they do not turn gypsum into an exterior waterproof binder [9]. Comparisons with earthen and cement plasters reinforce the need to match binder to exposure [10]. Gypsum belongs in dry or protected environments unless a tested system proves otherwise.\n\nFailure diagnosis follows the model. A cast that is light, dusty and weak at edges was probably mixed too wet, retarded too heavily or dried before hydration completed. A cast with dry pockets and poor detail was mixed too dry, added in the wrong order or poured after stiffening began. Rapid setting in a clean system suggests warm water, seed contamination or an accelerator in the product. Slow setting suggests cold water, retarder overdose, old powder that has partly hydrated in storage, or contamination. Cracks can arise from demoulding stress, uneven drying, expansion against a rigid mould or a thin section with large pores. Each symptom points to a stage: dissolution, nucleation, growth, percolation, drying or service exposure.\n\nStorage of powder is part of reproducibility. Hemihydrate exposed to humid air slowly converts at particle surfaces to dihydrate. Those seeds shorten setting and reduce strength. A bag left open in a damp studio is not the same material months later. Sealed, dry storage and first-in-first-out use protect the ratio calculation. Similarly, water containing dissolved salts, clay, retarder or old plaster changes nucleation. Reusing wash water to save material can seed a batch unpredictably. The chemistry is sensitive because crystal surfaces are the control points. Small contaminations have large effects when they occupy those surfaces or provide ready-made nuclei.\n\nThe broader discussion is about choosing the right kind of porosity. Dense plaster gives strength, hardness and detail but weighs more and absorbs slowly. Porous plaster gives absorption, lightness and humidity buffering but chips and dusts. Retarded plaster gives time but may alter crystal habit. Alpha plaster gives performance at higher cost. Beta plaster gives economy and absorbency. None is universally best. The pore-budget model makes the choice explicit by converting a mixing ratio into density and porosity before the batch is poured. Literature on retarders, moisture behaviour and ageing then warns where the simple model stops [2][8][9][10]. Good plaster work is applied crystallisation under time pressure.\n\nRecycling plaster is attractive but not automatic. Set gypsum can be ground and recalcined to hemihydrate, yet contamination with paint, fibres, retarders and other binders changes performance. Energy for drying and calcination must be counted. In a studio, clean offcuts can become filler, mould material for rough work or a source of seed crystals, although seed use must be deliberate because it accelerates setting. Waste plaster sent to landfill with biodegradable material can generate hydrogen sulfide under anaerobic conditions, which is one reason gypsum waste is regulated separately in some places. The pore model does not solve waste policy, but it does reduce failed casts.\n\nFibre and polymer additions modify the crystal network rather than replacing it. Glass fibre, hessian or synthetic fibres can bridge cracks in thin shells. Redispersible polymers can change setting, microstructure and bending behaviour, sometimes at the cost of structural robustness if water is not reduced [3]. Those composites should be judged by the same criteria as plain plaster: ratio, porosity, crystal habit, moisture state and failure mode. A fibre that saves a shell from catastrophic fracture may still leave a surface too weak for detail. Additives are tools with signatures, not magic dust.\n\nA numerical sensitivity case shows the effect of entrained air. The pore model for a zero point six ratio predicts about forty-five percent porosity from excess water alone. If mixing traps air equal to five percent of cast volume, total porosity rises toward fifty percent and density falls further. Strength can drop disproportionately if bubbles sit at a surface or thin section. Vacuum mixing, careful sifting and gentle vibration therefore improve performance without changing ratio. Conversely, a dense-looking cast with large internal voids may fail suddenly. Cutting a test tile reveals what surface inspection hides.\n\nShrinkage and expansion must be distinguished. Fresh plaster can expand slightly as crystals grow, then lose mass and sometimes shrink or warp during drying if moisture leaves unevenly. A thick cast dries from the outside, creating gradients that stress the surface. Slow, even drying on a rack with air circulation reduces cracking. Direct heat can dry the skin, trap moisture and weaken the surface. The goal is not the fastest water removal. It is controlled removal after hydration has built a network strong enough to tolerate capillary stresses.\n\nPainting and sealing plaster require the same moisture discipline. A porous cast drinks primer unevenly, which can be useful for a matte ground or disastrous for a glossy finish. Shellac, acrylic size and other sealers change absorption and may trap residual water if applied early. Test areas reveal whether the surface powders, darkens or blisters. For moulds, sealers must not destroy absorption or release properties. Surface treatment is therefore another pore-engineering step. It should be chosen after the cast has dried and its function is clear."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this paper was to explain plaster setting as hydration, crystal interlocking and pore formation rather than simple drying. The method combined literature on water ratio, alpha and beta hemihydrate, retarder action, moisture behaviour and ageing with a stoichiometric pore-budget calculation. The main result is that water beyond the eighteen point six percent stoichiometric demand becomes pore volume after drying. Raising the water-to-plaster ratio from zero point five to zero point nine lowers estimated dry density from about one point four four to zero point nine seven grams per cubic centimetre and raises porosity from about thirty-eight to fifty-eight percent. That change buys workability and absorption while costing strength and edge durability.\n\nThe conclusion for practice is to design the mix for the application. Use the lowest water ratio that wets, flows and releases air for a strong cast. Accept higher porosity where a slip-casting mould needs absorption. Weigh retarders, test them with the actual binder and pH, and remember that citric acid can buy time by changing crystal habit. Distinguish setting, hardening and drying, and dry to constant mass before sealing or painting. Store powder dry, keep buckets clean and never retemper a stiffening batch into false fluidity. Gypsum contributes speed, detail and reversibility when its crystal network is respected. When water is added by habit rather than calculation, the pores remember the decision.\n\nPlaster rewards makers who respect time. Powder, water, temperature, retarder and mould must be ready before mixing because crystallisation will not wait for improvisation. The reward is a material that captures detail, sets without a kiln and can be tuned from dense stone-like casts to absorbent moulds. That tunability is the real subject of this paper. Water ratio is the dial, crystal growth is the mechanism and porosity is the record left in the solid.\n\nThe maker who records ratio, temperature, retarder dose, setting time and dry mass owns a transferable recipe. The maker who records only that the mix looked like cream owns a memory that changes with powder batch and season. Plaster is forgiving enough to invite improvisation and sensitive enough to punish it. Measurement keeps the forgiveness while reducing the punishment. That balance is why a simple white powder remains a serious material.\n\nA compact mixing checklist follows. Confirm the plaster grade and its water demand. Weigh powder and water rather than scooping by eye. Sift powder into water, allow wetting, mix gently and start timing at first contact. Pour before stiffening, vibrate only enough to release bubbles and leave the cast undisturbed while crystals percolate. Demould by strength and detail risk, not by impatience. Dry to constant mass before sealing, painting or packing. Record ratio, temperature, retarder and outcome so the next batch can be adjusted from evidence. That sequence respects dissolution, nucleation, growth and drying as separate stages.\n\nThe broader contribution is a habit of treating mixing water as a structural ingredient rather than a convenience. Every gram either reacts, carries powder into place, leaves a pore or must be dried away. That accounting transfers to clay bodies, lime mortars, cement pastes and other mineral systems, although their reactions differ. It prevents the common studio cycle in which a weak cast is blamed on the bag, a slow mould on the clay and a cracked repair on the weather, while the ratio that created the pore network goes unrecorded. Plaster sets quickly, but its microstructure is decided before the bucket is lifted. Weighing water is therefore not pedantry. It is the first act of crystal engineering, and the dried cast keeps the result. That weighing also makes collaboration easier, because another maker can repeat the batch, challenge the ratio and improve it from shared numbers. A recipe written in grams travels farther than a gesture toward cream-like consistency. The solid that results is evidence, and evidence can be compared."
+    }
+  ],
+  "slug": "gypsum-plaster-setting-hemihydrate-water-ratio-porosity-retarder-crystal-growth",
+  "tables": [
+    {
+      "caption": "Table 1. Pore budget for 100 grams of calcium sulfate hemihydrate",
+      "rows": [
+        [
+          "Water/plaster ratio",
+          "Excess water (g)",
+          "Estimated dry density (g/cm3)",
+          "Estimated porosity (%)"
+        ],
+        [
+          "0.4",
+          "21.4",
+          "1.64",
+          "30"
+        ],
+        [
+          "0.5",
+          "31.4",
+          "1.44",
+          "38"
+        ],
+        [
+          "0.6",
+          "41.4",
+          "1.28",
+          "45"
+        ],
+        [
+          "0.7",
+          "51.4",
+          "1.16",
+          "50"
+        ],
+        [
+          "0.8",
+          "61.4",
+          "1.05",
+          "55"
+        ],
+        [
+          "0.9",
+          "71.4",
+          "0.97",
+          "58"
+        ]
+      ],
+      "source": "Author calculation assuming complete hydration and dihydrate density 2.32 grams per cubic centimetre"
+    },
+    {
+      "caption": "Table 2. Choosing plaster water ratio by application",
+      "rows": [
+        [
+          "Application",
+          "Desired pore structure",
+          "Main risk"
+        ],
+        [
+          "strong cast",
+          "low porosity, dense crystal network",
+          "poor flow and trapped air if too dry"
+        ],
+        [
+          "slip-casting mould",
+          "controlled porosity and absorption",
+          "edge crumbling if too wet"
+        ],
+        [
+          "repair mortar",
+          "compatible vapour-open structure",
+          "retarder or ratio harming adhesion and strength"
+        ],
+        [
+          "precision model",
+          "low porosity and dimensional stability",
+          "expansion, bubbles and surface defects"
+        ]
+      ],
+      "source": "Author synthesis from references [1], [2], [6], [8] and [10]"
+    }
+  ],
+  "title": "Plaster setting is crystallisation: hemihydrate hydration, water ratio, porosity and retarder control"
+}
