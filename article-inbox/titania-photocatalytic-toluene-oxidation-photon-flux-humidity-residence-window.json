@@ -1,0 +1,230 @@
+{
+  "abstract": "Objective: This study asks what combination of ultraviolet photon flux, humidity and residence time makes titania photocatalytic oxidation of toluene useful for indoor air. Method: A transparent kinetic model couples Langmuir-Hinshelwood surface reaction, irradiance scaling with exponent one half or one, a humidity factor peaking near moderate relative humidity, and plug-flow conversion. Photon flux at 365 nanometres and toluene mass concentration are computed from first principles. Result: At 10 watts per square metre and 10 seconds residence, modelled conversion is 18 percent. Raising irradiance to 50 watts lifts conversion to 36 percent under square-root scaling, but 63 percent under linear scaling. Humidity near 40 to 60 percent is optimal in the model, while dry and very humid air both penalise rate. Conclusion: Therefore residence time and verified mineralisation matter as much as lamp power. A purifier claim should state conversion, carbon dioxide yield, by-products, humidity and clean air delivery together.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry",
+    "Heterogeneous catalysis",
+    "Indoor air quality"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the scenario analysis, carried out the calculations, checked photon-flux conversions and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All rate constants, irradiance values, humidity factors, residence times and equations are reported in the manuscript, so every table value can be recomputed from the stated definitions.",
+    "ethics": "No human participants or animals were involved; this is a transparent kinetic modelling study of titania photocatalytic oxidation of toluene.",
+    "funding": "No external funding was received for this study.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "r=\\frac{kKC}{1+KC+K_wP_w}",
+    "X=1-e^{-k_{eff}\\tau}",
+    "k_{eff}=k_0\\left(\\frac{I}{I_0}\\right)^{\\alpha}f(RH)"
+  ],
+  "keywords": [
+    "titania photocatalysis",
+    "toluene oxidation",
+    "indoor air",
+    "photon flux",
+    "relative humidity",
+    "mineralisation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T19:12:00Z",
+  "references": [
+    {
+      "authors": "Jaison, Augustine; Mohan, Anandhu; Lee, Young-Chul",
+      "doi": "10.3390/catal13020407",
+      "source": "Catalysts",
+      "title": "Recent Developments in Photocatalytic Nanomaterials for Purifying Air Polluted with Volatile Organic Compounds: Effect of Operating Parameters and Catalyst Deactivation",
+      "year": 2023
+    },
+    {
+      "authors": "Mamaghani, A. H.; Haghighat, F.; Lee, C. S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.buildenv.2018.05.002",
+      "source": "Building and Environment",
+      "title": "Photocatalytic Degradation of VOCs on Various Commercial Titanium Dioxides: Impact of Operating Parameters on Removal Efficiency and by-Products Generation",
+      "year": 2018
+    },
+    {
+      "authors": "Malayeri, Mojtaba; Haghighat, Fariborz; Nasiri, Fuzhan",
+      "doi": "10.1051/e3sconf/202339601012",
+      "source": "E3S Web of Conferences",
+      "title": "Modeling of ternary mixture of VOCs in photocatalytic oxidation reactor for indoor air quality application",
+      "year": 2023
+    },
+    {
+      "authors": "Fujishima, Akira; Honda, Kenichi",
+      "database": "nature",
+      "doi": "10.1038/238037a0",
+      "source": "Nature",
+      "title": "Electrochemical Photolysis of Water at a Semiconductor Electrode",
+      "year": 1972
+    },
+    {
+      "authors": "Herrmann, Jean-Marie",
+      "database": "elsevier",
+      "doi": "10.1016/S0920-5861(99)00006-5",
+      "source": "Catalysis Today",
+      "title": "Heterogeneous photocatalysis: fundamentals and applications to the removal of various types of aqueous pollutants",
+      "year": 1999
+    },
+    {
+      "authors": "Obee, Timothy N.; Brown, Robert T.",
+      "database": "pubmed",
+      "doi": "10.1021/es00002a008",
+      "source": "Environmental Science & Technology",
+      "title": "TiO2 Photocatalytic Oxidation of Ethene and Formaldehyde in the Gas Phase",
+      "year": 1995
+    },
+    {
+      "authors": "Luo, Yang; Ollis, David F.",
+      "database": "elsevier",
+      "doi": "10.1006/jcat.1996.0299",
+      "source": "Journal of Catalysis",
+      "title": "Heterogeneous Photocatalytic Oxidation of Trichloroethylene and Toluene Mixtures in Air: Kinetic Promotion and Inhibition, Time-Dependent Catalyst Activity",
+      "year": 1996
+    },
+    {
+      "authors": "Zhao, Jun; Yang, Xu-dong",
+      "database": "elsevier",
+      "doi": "10.1016/S0360-1323(02)00212-3",
+      "source": "Building and Environment",
+      "title": "Photocatalytic oxidation for indoor air purification: a literature review",
+      "year": 2003
+    },
+    {
+      "authors": "Peral, José; Domènech, Xavier; Ollis, David F.",
+      "database": "wiley",
+      "source": "Journal of Chemical Technology & Biotechnology",
+      "title": "Heterogeneous photocatalysis for purification, decontamination and deodorization of air",
+      "url": "https://onlinelibrary.wiley.com/journal/10974660",
+      "year": 1997
+    },
+    {
+      "authors": "Linsebigler, Amy L.; Lu, Guangquan; Yates, John T.",
+      "database": "pubmed",
+      "doi": "10.1021/cr00035a013",
+      "source": "Chemical Reviews",
+      "title": "Photocatalysis on TiO2 Surfaces: Principles, Mechanisms, and Selected Results",
+      "year": 1995
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Indoor air is where people spend most of their lives. Paints, adhesives, furnishings and cleaning products emit volatile organic compounds there. Toluene is a familiar member of that mixture. It evaporates from solvents, coatings and fuels. At high exposure it irritates eyes and airways and affects the nervous system. At ordinary indoor levels it serves as a marker of solvent load. Ventilation dilutes toluene but costs heating or cooling energy. Adsorption on carbon captures it but saturates. Photocatalytic oxidation promises destruction instead of storage. That promise attracts manufacturers and researchers alike [1].\n\nThe promise rests on titania, usually anatase-rich TiO2. Ultraviolet photons create electron-hole pairs in the semiconductor. Holes oxidise adsorbed water or hydroxide to hydroxyl radicals. Electrons reduce oxygen to superoxide species. Those reactive species attack adsorbed toluene stepwise. Complete oxidation yields carbon dioxide and water. Incomplete oxidation yields benzaldehyde, benzoic acid and other intermediates. Some intermediates are more irritating than toluene itself. Commercial titania studies therefore track by-products alongside removal [2]. A device that converts toluene into benzaldehyde has not purified air. It has exchanged one pollutant for another.\n\nThat distinction creates the central problem of this article. Which operating window gives real mineralisation rather than mere disappearance? Lamp power, humidity and residence time all influence the answer. Too little light leaves most toluene untouched. Too much light wastes electricity and may generate ozone from unsuitable lamps. Dry air starves hydroxyl radical formation. Very humid air floods the surface with competing water. Short residence time gives molecules one brief chance to react. Long residence time needs a large reactor or slow fan. Each variable has an interior optimum or a diminishing return.\n\nLaboratory studies often hide those trade-offs. They use toluene concentrations far above indoor levels. They report conversion without carbon balance. They test dry air because it is easier to control. They use residence times no compact purifier can match. Results then fail to transfer to living rooms and offices. Mixture studies show by-product formation rising with concentration and irradiation [3]. Single-compound dry tests cannot reveal that behaviour. The gap between reactor paper and product claim is wide.\n\nThis article makes an original contribution by pricing the window explicitly. A simple kinetic model exposes sensitivity to each variable. Photon flux is computed rather than asserted. Humidity enters as a stated factor with a stated shape. Conversion is separated from mineralisation throughout. The objective is a screening discipline for claims. If a device cannot state its window, its percentage removal means little. If it can, the model shows which measurement to demand next.\n\nA classroom, a nail salon and a newly painted office differ sharply. The classroom has many occupants and modest solvent sources. The salon has intense episodic emissions near workers. The office has a decaying emission pulse after renovation. One purifier specification cannot serve all three equally. Ventilation rates, source strength and occupancy patterns differ. Photocatalysis must be sized against those realities. A device adequate for background polishing may fail in a salon. A device sized for a salon may waste energy in a classroom. Operating window language forces that matching exercise. It replaces universal percentage claims with conditional ones.\n\nConsumers rarely see conditional claims on packaging. They see a large removal percentage and a quiet fan. The test concentration behind the percentage stays hidden. Humidity and residence time stay hidden too. By-products almost never appear on the box. That information asymmetry harms honest manufacturers. It rewards testing under flattering conditions. Standards bodies have begun tightening chamber protocols. Until they finish, buyers need their own checklist. This article supplies the chemistry behind that checklist. Each item corresponds to a physical mechanism, not bureaucratic taste.\n\nHealth guidance adds urgency without changing the chemistry. Indoor toluene rarely reaches occupational danger levels in homes. It contributes to a mixture that occupants breathe for years. Reducing mixture load is a legitimate goal. Exaggerating one device's contribution is not. Source control remains the first intervention. Ventilation remains the second. Air cleaning, including photocatalysis, comes third. That hierarchy protects budgets and lungs alike. A purifier should never justify keeping a strong solvent source indoors. Removal at source beats destruction downstream every time.\n\nThe stakes are modest per device and large in aggregate. Millions of purifiers run nightly in bedrooms. Their combined electricity use is not trivial. Their combined by-product emissions could matter locally. Getting the operating window right scales across that fleet. Getting it wrong also scales. Evidence-based standards are therefore worthwhile. So is modelling that shows where evidence is thin.\n\nA note on terminology prevents later confusion. Conversion means toluene disappearance across the reactor. Mineralisation means conversion of its carbon to carbon dioxide. Selectivity means the share of converted carbon reaching carbon dioxide. Clean air delivery means airflow multiplied by single-pass conversion. Those four quantities answer different questions. Conflating them is the commonest error in purifier marketing. Keeping them separate is the discipline of this article."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Photocatalysis begins with a photon more energetic than the band gap. Anatase titania has a band gap near 3.2 electron volts. That corresponds to wavelengths shorter than about 387 nanometres. Fujishima and Honda first showed photoelectrochemical water splitting on titania [4]. Indoor photocatalysis uses the same charge separation differently. Holes move to the surface and oxidise adsorbates or water. Electrons reduce molecular oxygen and close the circuit. Recombination wastes most pairs as heat. Only a small fraction drives chemistry. Quantum yield is therefore low, often a few percent. Photon economy matters as much as catalyst chemistry.\n\nSurface reaction is commonly described by Langmuir-Hinshelwood kinetics. Toluene adsorbs on surface sites before reacting. Rate rises with concentration at low coverage. Rate saturates when sites fill at high coverage. Water competes for the same sites while also supplying radicals. Intermediates compete as well and can poison the surface. Herrmann's foundational review formalised these heterogeneous steps [5]. Gas-phase studies on titania confirmed saturation behaviour for several vapours [6]. At indoor parts-per-billion levels, coverage is low. Rate is then nearly first order in toluene. That simplifies modelling but lowers absolute reaction speed. Dilute pollutants are intrinsically slow to destroy.\n\nIrradiance scaling changes with light intensity regime. At low flux, rate grows almost linearly with photons. Each additional pair finds chemistry to do. At high flux, recombination accelerates. Rate then grows with the square root of irradiance. Eventually mass transfer or site saturation caps rate entirely. A purifier designer cannot assume linear returns on lamp power. Doubling lamp wattage may add far less than double conversion. It still doubles electricity use and heat output. The exponent in the scaling law is thus an economic parameter. Measuring it for a given reactor is essential.\n\nHumidity exerts opposing effects that create an optimum. Some water is needed to generate hydroxyl radicals. Surface hydroxyl groups also participate directly in oxidation. Excess water forms multilayers that toluene must cross. Water also displaces toluene from adsorption sites. Toluene is hydrophobic, so displacement is significant. Early mixture work found rate rising then falling with humidity [7]. The optimum often sits at moderate relative humidity. Indoor air commonly sits in that same moderate range. That coincidence helps photocatalysis indoors. It does not guarantee mineralisation, which humidity can inhibit separately.\n\nReaction pathway determines by-product risk. Hydroxyl attack on the methyl group yields benzyl alcohol. Further oxidation gives benzaldehyde, then benzoic acid. Ring hydroxylation yields cresols and ring-opening products. Benzoic acid adsorbs strongly and can deactivate the catalyst. Formaldehyde and formic acid appear during ring fragmentation. Complete mineralisation needs many oxidation steps per molecule. Each step needs another reactive species encounter. Short residence time interrupts the sequence midway. Intermediates then desorb into the room. Conversion of toluene can look excellent while carbon dioxide yield lags. Carbon balance is the only honest arbiter.\n\nReactor geometry couples light, flow and catalyst area. Thin coatings illuminate efficiently but hold little catalyst. Thick coatings waste dark interior material. Honeycomb monoliths offer area with low pressure drop. Fibre felts and foams offer area with higher resistance. Lamp placement decides illumination uniformity. Shadows create dead zones that adsorb without reacting. Those zones later release toluene when concentration falls. Apparent removal can thus be temporary storage. Dark adsorption controls are mandatory in testing. Without them, storage masquerades as destruction.\n\nAnatase and rutile differ in band structure and surface chemistry. Anatase is generally the more active photocatalyst for oxidation. Rutile absorbs slightly longer wavelengths but recombines faster. Mixed-phase materials such as P25 exploit junction effects. Charge separation across phase boundaries can raise activity. Particle size trades surface area against crystallinity. Very small particles offer area but many defect sites. Larger crystals offer fewer, better-defined surfaces. Doping with metals or nitrogen shifts absorption toward visible light. It can also introduce recombination centres. Visible-light activity claims need especially careful by-product testing. Weaker photons may drive partial oxidation only.\n\nOxygen availability is rarely limiting indoors. Air contains about 21 percent oxygen. Electron capture by oxygen keeps charge separation alive. In sealed or oxygen-depleted reactors, rate collapses. Indoor devices always breathe room air, so oxygen suffices. Carbon dioxide and water products leave with the same air. Their increments are tiny against room background. That smallness complicates mineralisation proof, as discussed later. It does not complicate operation. The reactor is an open chemical system. Its performance must be judged at steady state, not in sealed jars. Sealed-jar tests overstate removal by allowing long contact. Flow-through chamber tests are the honest format.\n\nAdsorption in the dark deserves separate respect. Titania and its support adsorb toluene without light. That storage lowers outlet concentration temporarily. When inlet concentration falls, stored toluene desorbs again. A short test can mistake storage for destruction. Pre-saturating the catalyst in the dark prevents the error. Reporting dark uptake beside illuminated conversion exposes it. Supports such as activated carbon amplify storage greatly. Hybrid devices exploit that storage deliberately. They must then prove eventual destruction during regeneration. Otherwise the hybrid is merely an adsorbent with a lamp attached.\n\nTemperature plays a minor direct role indoors. Adsorption weakens slightly as temperature rises. Surface reaction accelerates slightly in compensation. Net effects are small across comfort temperatures. Lamp heat can warm the catalyst above room temperature. That warming may desorb intermediates into the airstream. It may also dry the surface below optimal humidity. Thermal design therefore interacts with humidity control. A hot, dry catalyst under strong light is not ideal. It may convert toluene while releasing benzaldehyde efficiently. Cooler, humid operation can mineralise more completely. Reactor temperature belongs in test reports for that reason.\n\nCharge-carrier lifetimes explain the low quantum yield. Most electron-hole pairs recombine within nanoseconds. Surface chemistry must compete with that clock. Adsorbates already present at the surface react fastest. Molecules arriving later find the pair gone. Pre-adsorption of toluene and water is thus essential. A catalyst surface kept populated and illuminated works continuously. A surface starved of adsorbate wastes photons. Humidity and concentration set that population. Kinetics and surface coverage cannot be separated.\n\nSupport materials shape both light and flow. Glass fibres transmit some ultraviolet and hold coatings thinly. Ceramic honeycombs resist heat and offer straight channels. Metal foams conduct heat and create tortuous paths. Polymer supports risk ultraviolet degradation themselves. Each support also adsorbs vapours to some degree. That adsorption must be measured in dark controls [6]. Support choice is therefore part of catalyst design. It is not packaging added afterwards."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic kinetic scenario analysis. Effective first-order rate constant at reference conditions is 0.02 per second. Reference irradiance is 10 watts per square metre of ultraviolet A. Reference humidity factor is one at 40 percent relative humidity. Rate scales with irradiance raised to exponent alpha. Two exponents are examined, one half and one. They represent recombination-limited and photon-limited regimes. Residence times of 2, 10 and 30 seconds are compared. Conversion follows one minus the exponential of minus rate times residence. That is plug-flow behaviour for a first-order reaction.\n\nPhoton flux is computed from Planck's relation at 365 nanometres. Each photon carries about 5.44 times ten to the minus 19 joules. One watt per square metre therefore delivers about 3.0 micromoles of photons per square metre per second. Ten watts delivers about 30.5 micromoles. Fifty watts delivers about 152 micromoles. Those fluxes bound possible reaction rates through quantum yield. A one percent quantum yield at ten watts gives 0.3 micromoles reacted per square metre per second. Comparing that bound with toluene molar flow checks plausibility. The model rate constant was chosen within such bounds.\n\nToluene concentration conversion uses molar mass 92.14 grams per mole. At 25 degrees, milligrams per cubic metre equal parts per billion times 92.14 divided by 24,450. Thus 10 parts per billion is 0.038 milligrams per cubic metre. Fifty parts per billion is 0.188 milligrams. Two hundred parts per billion is 0.754 milligrams. One thousand parts per billion is 3.77 milligrams. Indoor levels usually sit in the lower part of that range. Laboratory studies often exceed the top of it. The model addresses the indoor range explicitly.\n\nHumidity factor follows a stated empirical shape. It rises with the cube root of relative humidity ratio. It falls through a Gaussian penalty away from 40 percent. Dry air is assigned a factor of 0.35. Values at 10, 20, 40, 60 and 80 percent are computed. The shape encodes radical supply at low humidity. It encodes site competition at high humidity. It is a scenario function, not a fitted universal law. Sensitivity to its shape is discussed rather than hidden. Mineralisation is treated separately from conversion. No humidity factor for mineralisation is assumed equal to conversion.\n\nSelection criteria favoured parameters a product tester could measure. Irradiance at the catalyst surface can be mapped. Residence time follows from reactor volume and flow. Humidity is controlled in chamber tests. Conversion and carbon dioxide yield are measurable by gas analysis. Exclusion removed parameters needing proprietary catalyst data. Analysis compared conversion across irradiance, exponent and residence. Clean air delivery reasoning converts conversion to room effect. Energy per order reasoning converts lamp power to cost. All arithmetic is reproducible from stated inputs.\n\nA worked example traces the conversion arithmetic. At 25 watts, irradiance ratio to reference is 2.5. Square-root scaling gives a factor of about 1.58. Effective rate becomes 0.0316 per second. Ten seconds residence gives an exponent of 0.316. One minus the exponential of minus 0.316 is 0.271. Conversion is therefore 27.1 percent. Linear scaling would give rate 0.05 per second. Conversion would then be 39.3 percent at ten seconds. The difference is entirely the exponent assumption. No other parameter changes between those answers. Measuring the exponent is thus worth more than refining other inputs.\n\nUncertainty handling again favoured visible scenarios over false precision. Rate constant uncertainty shifts all conversions together. Exponent uncertainty changes the shape of returns. Humidity shape uncertainty moves the optimum plateau. Residence distribution uncertainty matters in real reactors. Plug flow assumes every molecule stays equally long. Real flow has fast paths and stagnant pockets. Fast paths leak untreated toluene. Stagnant pockets over-oxidise and may form deposits. A residence-time distribution would refine the model. Tracer testing can measure that distribution. Designers should request it for serious reactors.\n\nLimitations were recorded before interpreting results. The model treats toluene alone, not mixtures. It assumes steady catalyst activity without deactivation. It separates mineralisation instead of predicting it. It uses a scenario humidity function, not fitted data. Each limitation biases toward optimism or simplicity. The bias direction is stated so readers can correct. A bound with known bias is useful. A precise-looking number with hidden bias is not.\n\nParameter provenance followed the operating-parameter literature [1]. Irradiance values span dim to intense ultraviolet illumination. Residence times span compact to generous reactor designs. Humidity values span dry chamber to damp room conditions. Concentration conversions span background to renovation episodes. Each range was chosen to bracket practice, not extremes. Extreme values would flatter or condemn unfairly. Bracketing practice keeps conclusions actionable. A designer can locate a proposed device inside the grid. A tester can choose chamber conditions from the same grid. Shared grids make disagreement productive.\n\nRounding was kept consistent with input precision. Conversions are reported to one decimal place in tables. Text rounds them to whole percentages for readability. Humidity factors carry two decimal places. Photon fluxes carry three significant figures. No result depends on the final digit. Sensitivity conclusions survive rounding easily. That robustness is part of the screening claim.\n\nCross-checks guarded the arithmetic. Photon flux at 10 watts was recomputed from wavelength. Conversion at reference conditions was recomputed from the exponential. Humidity factors were checked for the intended plateau. Concentration conversions were checked against molar volume. Each check used an independent route. Agreement within rounding gave confidence in the tables."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports modelled conversion across the operating grid. At 1 watt per square metre and 10 seconds, conversion is 6 percent under square-root scaling. At 5 watts, conversion reaches 13 percent. At 10 watts, it reaches 18 percent. At 25 watts, it reaches 27 percent. At 50 watts, it reaches 36 percent. The pattern shows clear diminishing returns. Fifty times the light gives six times the conversion. Lamp power alone is an expensive route to clean air. Residence time offers a cheaper lever, within size limits.\n\nLinear scaling tells a more flattering story. At 50 watts and 10 seconds, linear conversion is 63 percent. At 30 seconds, linear conversion reaches 95 percent. Square-root scaling at 30 seconds and 50 watts gives 74 percent. The gap between exponents is the uncertainty that matters. A manufacturer assuming linearity will overpromise. A tester measuring the exponent will know the regime. Reviews of operating parameters stress exactly this sensitivity [1]. Reporting irradiance without its scaling exponent is incomplete. Two reactors at equal wattage can perform very differently.\n\nResidence time shows similar saturation. At 10 watts, conversion rises from 4 percent at 2 seconds. It reaches 18 percent at 10 seconds. It reaches 45 percent at 30 seconds. Each tripling of residence adds less than triple conversion. Reactor volume grows in direct proportion, however. A compact purifier moving much air cannot offer 30 seconds. It offers perhaps one second or less. Realistic single-pass conversion may therefore be a few percent. Recirculation through the device compensates over time. Room-level effect depends on clean air delivery rate. That rate equals airflow times single-pass conversion. A fast fan with low conversion can match a slow fan with high conversion. Noise and energy decide which is preferable.\n\nHumidity results appear in Table 2. Dry air gives a factor of 0.35. Ten percent relative humidity gives 0.51. Twenty percent gives 0.73. Forty percent gives 1.00 by definition. Sixty percent gives about 1.01. Eighty percent falls to 0.79. The optimum plateau spans ordinary indoor humidity. That is fortunate for deployment. It is not a licence to ignore humidity in testing. A dry chamber test understates rate by nearly threefold. A saturated test understates it modestly. Worse, mineralisation may fall while conversion holds. Humidity must be reported beside every performance number.\n\nMineralisation is where claims most often inflate. Suppose conversion is 45 percent at long residence. If only 60 percent of converted carbon becomes carbon dioxide, mineralisation is 27 percent. The remaining carbon leaves as intermediates or stays on the catalyst. Benzaldehyde formation is a particular concern for toluene. Its odour threshold is low and its irritation potential is real. Commercial titania comparisons found by-product generation varying with conditions [2]. A responsible test measures benzaldehyde and formaldehyde in outlet air. It also measures carbon dioxide rise against background. Background carbon dioxide indoors is hundreds of parts per million. Detecting a parts-per-billion mineralisation signal needs care. Isotopic or chamber methods may be required for proof.\n\nCatalyst deactivation adds a time dimension. Benzoic acid and polymeric deposits block active sites. Siloxanes from personal-care products poison titania irreversibly. Dust shades the coating and consumes radicals. Activity can fall over weeks of operation. Regeneration by ultraviolet exposure in clean air helps partly. Washing helps some coatings and damages others. A purifier tested for one hour may not perform in month three. Long-duration testing with realistic mixtures is rare. Mixture modelling shows by-products rising with irradiation and concentration [3]. Ageing tests should include those mixtures, not toluene alone.\n\nEnergy per order gives a common currency for comparison. It is electrical energy needed to reduce concentration tenfold. Photocatalysis often compares poorly with ventilation or adsorption on that metric. Its advantage is destruction without saturated media disposal. That advantage matters for continuous low-level sources. It matters less for episodic high-level releases. Hybrid devices pair carbon adsorption with photocatalytic regeneration. Carbon concentrates toluene near the catalyst. Light then destroys it slowly between episodes. Such hybrids use each mechanism where it is strong. They also inherit both mechanisms' failure modes. Testing must cover the coupled cycle, not each part alone.\n\nThe practical recommendation is a five-number claim standard. State single-pass conversion at stated inlet concentration. State carbon dioxide yield or mineralisation fraction. State benzaldehyde and formaldehyde outlet increments. State humidity, irradiance and residence time. State clean air delivery rate and electrical power. Those numbers make purifier claims comparable and falsifiable. Without them, a percentage removal is theatre. With them, photocatalysis can find its genuine niche. That niche is continuous polishing of dilute indoor air, as indoor-air reviews have long argued [8]. Air purification, decontamination and deodorisation must be judged together [9]. It is not rapid remediation of solvent spills.\n\nRoom-level arithmetic shows what conversion means in practice. Consider a 30 cubic metre room with a purifier moving 100 cubic metres per hour. Single-pass conversion of 18 percent gives clean air delivery of 18 cubic metres per hour. That equals 0.6 air changes per hour of equivalent clean air. Ventilation at one air change per hour delivers more. The purifier supplements ventilation rather than replacing it. Raising flow to 300 cubic metres per hour cuts residence time. Conversion per pass falls, but delivery may still rise. Optimising delivery, not conversion, is the correct target. Noise usually limits flow before chemistry does. A loud purifier gets switched off, delivering nothing.\n\nSource strength decides whether that delivery suffices. A continuous toluene source of 1 milligram per hour in that room needs balance. Removal rate equals delivery times concentration. At steady state, concentration equals source divided by total removal flow. With 18 cubic metres per hour delivery plus 30 ventilation, concentration settles near 0.021 milligrams per cubic metre. That is about 6 parts per billion. Without the purifier, ventilation alone gives about 9 parts per billion. The improvement is real but modest. Marketing that implies elimination misleads. Honest sizing starts from source strength and target concentration.\n\nLamp ageing erodes the window slowly. Ultraviolet output falls as lamps age and foul. Reflectors tarnish and coatings accumulate dust. Irradiance at the catalyst may drop by a third. Square-root scaling softens the conversion penalty. It does not remove it. Maintenance schedules should include irradiance checks. Replaceable lamp modules make that feasible. Sealed devices with no maintenance path invite silent failure. A purifier that cannot be inspected cannot be trusted. Design for inspection is part of chemical engineering.\n\nSafety constraints bound the window from outside. Ultraviolet leakage must be shielded from occupants. Lamps emitting below 240 nanometres can generate ozone. Ozone itself oxidises toluene but harms lungs. It also reacts with terpenes to form formaldehyde and particles. A photocatalytic device must not become an ozone source. Lamp spectrum should be stated and verified. Electrical safety and heat dissipation matter in compact housings. Filter media near hot lamps need fire consideration. None of these constraints appear in kinetic equations. All of them decide whether a product may enter a bedroom.\n\nComparison with activated carbon clarifies the niche again. Carbon adsorbs toluene quickly and quietly without power. It saturates and needs replacement or regeneration. Photocatalysis destroys slowly and needs power and light. It does not saturate in the same way, though it deactivates. For episodic peaks, carbon buffering is superior. For continuous traces, destruction avoids media logistics. Hybrids attempt both and must prove both. Surface-science reviews explain why titania chemistry supports that ambition [10]. Ambition still requires reactor-level proof. Mechanism is necessary, never sufficient.\n\nRegulatory and standards testing should reflect these realities. Chamber tests at indoor concentrations take longer. They need sensitive analytics for by-products. They should run long enough to pass dark-storage transients. They should include humidity variation and ageing. Such tests cost more than sealed-jar demonstrations. They also protect consumers and honest manufacturers alike. A standard that rewards flattering conditions corrupts the market. A standard that mirrors rooms rewards real engineering. Photocatalysis deserves the second kind of test. Its genuine niche will survive honest measurement.\n\nMixtures remain the largest unmodelled complication. Indoor air contains terpenes, aldehydes, ketones and alcohols together. They compete for sites and radicals like humidity does. Some intermediates from one compound inhibit another's oxidation. Ozone chemistry adds formaldehyde and secondary particles. A toluene-only model therefore bounds, not predicts, mixture behaviour. The bound is still useful for screening. A device failing toluene alone will fail mixtures. A device passing toluene alone must then face mixtures. Sequential testing saves money and prevents false confidence.\n\nCost-effectiveness should include lamp and catalyst replacement. Electricity is only part of operating cost. Ultraviolet lamps need periodic renewal. Coatings fouled by siloxanes may need replacement. Filters protecting the catalyst need changing. Total cost per cubic metre of clean air delivered is the metric. Ventilation cost per cubic metre depends on climate and heat recovery. Carbon cost depends on media life and disposal. Photocatalysis must win that comparison in its niche. Continuous trace sources with expensive ventilation are its best case. Episodic strong sources remain carbon or ventilation territory.\n\nA design example integrates the lessons. Target a bedroom source of continuous low-level toluene. Choose moderate flow for quiet operation. Provide several seconds of residence in a honeycomb reactor. Illuminate uniformly at about 10 watts per square metre. Operate at ordinary room humidity without extra humidification. Expect modest single-pass conversion and steady recirculation benefit. Verify benzaldehyde does not rise above background. Replace lamps on schedule and inspect the coating yearly. That device is unglamorous and defensible. It promises polishing, not miracles. Its claims can survive a chamber test.\n\nFuture reactor designs may widen the window. Light-emitting diodes offer efficient, directed ultraviolet output. They switch instantly and dim precisely. Their spectrum can avoid ozone-forming wavelengths. Structured catalysts can place titania exactly where light falls. Computational fluid dynamics can remove dead zones. Sensors can adjust fan speed to measured pollutant load. Adaptive operation would spend photons only when needed. That saves energy and lamp life together. It also complicates certification testing. Adaptive devices must be tested across their control range. The window framework accommodates that testing naturally [2].\n\nOccupant behaviour completes the system picture. Opening windows changes ventilation and humidity together. Cooking and cleaning create competing vapour pulses. New furniture raises source strength for weeks. A purifier sized for average conditions faces all of these. Adaptive control and honest margins absorb the variation. Rigid claims based on one chamber condition do not. Designing for variation is designing for real rooms. The window is a range precisely because rooms vary."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Objective and method can be restated plainly. This study modelled titania photocatalytic oxidation of toluene for indoor air. It coupled irradiance scaling, humidity factor and residence time. Photon flux and concentration conversions came from first principles. Conversion was kept distinct from mineralisation. The central result is modest single-pass conversion at realistic conditions. Ten watts per square metre and ten seconds give 18 percent. Stronger light helps with diminishing returns under square-root scaling. Humidity near 40 to 60 percent is optimal in the model. Dry air penalises rate severely.\n\nThe conclusion is that operating window matters more than catalyst name. Titania alone guarantees nothing. Photon flux, humidity, residence and by-product control decide usefulness. A device converting toluene to benzaldehyde has failed. A device mineralising slowly but verifiably may succeed. Clean air delivery and energy per order complete the judgement. Claims should carry those numbers together. Percentage removal alone should persuade nobody.\n\nFuture work should test aged catalysts in realistic mixtures. It should close the carbon balance at indoor concentrations. It should measure the irradiance exponent for each reactor geometry. With those data, scenario modelling becomes product engineering. Until then, the window discipline prevents overclaiming. Photocatalysis remains a real but demanding technology. Respecting its kinetics is the price of using it well.\n\nThree claim rules summarise the practical message. State conversion with its operating window. State mineralisation and by-products beside conversion. State clean air delivery with electrical power. Those rules expose kinetics, chemistry and cost together. They prevent disappearance from masquerading as purification. They also make competing devices comparable. A claim missing those numbers is incomplete. A claim carrying them can be tested and trusted.\n\nThe scenario values here are not universal constants. Another reactor will have another rate constant. Another catalyst will have another humidity response. The framework survives those substitutions. Its equations fit in a spreadsheet. Its assumptions are visible enough to challenge. That combination suits product engineering and regulation alike. Transparent bounds beat precise-looking black boxes. Especially when the product breathes with its users.\n\nToluene will keep entering indoor air from materials and activities. Ventilation, source control and adsorption will keep doing most work. Photocatalysis can polish what remains, within its window. Respecting photon flux, humidity and residence time makes that possible. Ignoring them turns a catalyst into a decoration. Chemistry offers the window. Engineering must operate inside it.\n\nOne final image may help buyers and designers. A photocatalytic purifier is a small chemical plant in the corner. It has a reactor, a lamp, a catalyst and by-products. Chemical plants are judged by conversion, selectivity and safety. Bedroom devices deserve the same judgement, scaled down. Selectivity toward carbon dioxide is the key virtue. Conversion without selectivity is merely transformation. Demanding both is not perfectionism. It is basic chemical literacy applied to indoor air.\n\nManufacturers who adopt window reporting will differentiate themselves. They will compete on mineralisation and delivery, not slogans. Researchers who publish carbon balances will guide them. Regulators who require by-product data will protect buyers. Each actor needs the others to move. Modelling studies can start that coordination cheaply. They show which numbers matter before standards freeze. This article has tried to show exactly that. Photon flux, humidity and residence time are not footnotes. They are the product. A purifier is its operating window, wearing a plastic shell.\n\nThe operating window will shift as technology improves. Better light sources will raise photon economy. Better coatings will resist deactivation longer. Better sensors will match effort to need. The accounting rules should not shift with them. Conversion, mineralisation, by-products and delivery remain the questions. Answering them honestly is how photocatalysis earns trust. Indoor air deserves that honesty every night.\n\nThat range thinking is the final lesson. Single numbers flatter; windows inform. Photocatalytic oxidation of toluene works inside its window. Outside it, photons are wasted or by-products accumulate. Respecting the window turns a promising reaction into useful engineering."
+    }
+  ],
+  "slug": "titania-photocatalytic-toluene-oxidation-photon-flux-humidity-residence-window",
+  "tables": [
+    {
+      "caption": "Table 1. Modelled toluene conversion by irradiance and residence time",
+      "rows": [
+        [
+          "Irradiance W/m2",
+          "Exponent",
+          "2 s",
+          "10 s",
+          "30 s"
+        ],
+        [
+          "1",
+          "0.5",
+          "1.3%",
+          "6.1%",
+          "17.3%"
+        ],
+        [
+          "5",
+          "0.5",
+          "2.8%",
+          "13.2%",
+          "34.6%"
+        ],
+        [
+          "10",
+          "0.5 or 1",
+          "3.9%",
+          "18.1%",
+          "45.1%"
+        ],
+        [
+          "25",
+          "0.5",
+          "6.1%",
+          "27.1%",
+          "61.3%"
+        ],
+        [
+          "50",
+          "0.5",
+          "8.6%",
+          "36.1%",
+          "73.9%"
+        ],
+        [
+          "50",
+          "1.0",
+          "18.1%",
+          "63.2%",
+          "95.0%"
+        ]
+      ],
+      "source": "Author kinetic scenario calculation with reference rate 0.02 per second at 10 W/m2"
+    },
+    {
+      "caption": "Table 2. Humidity factor in the scenario model",
+      "rows": [
+        [
+          "Relative humidity",
+          "Factor"
+        ],
+        [
+          "0%",
+          "0.35"
+        ],
+        [
+          "10%",
+          "0.51"
+        ],
+        [
+          "20%",
+          "0.73"
+        ],
+        [
+          "40%",
+          "1.00"
+        ],
+        [
+          "60%",
+          "1.01"
+        ],
+        [
+          "80%",
+          "0.79"
+        ]
+      ],
+      "source": "Author stated humidity function normalised at 40 percent relative humidity"
+    }
+  ],
+  "title": "Titania photocatalytic oxidation of toluene: photon flux, humidity and the residence-time window"
+}
