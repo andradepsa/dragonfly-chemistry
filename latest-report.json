@@ -1,12 +1,141 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing",
+      "title": "Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:29:00Z",
+      "published_long": "26 December 2026, 15:29 UTC (GMT)",
+      "abstract": "Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing describe a surface chemistry that protects teeth between acid attacks. The objective of this review is to explain how fluoride in saliva and plaque fluid shifts demineralisation and remineralisation toward a less soluble fluoridated apatite. The method compares mechanistic studies, clinical trials and systematic reviews through declared coding categories for fluoride source, concentration, lesion stage and outcome. Results show that frequent low level fluoride exposure matters more than a single large dose for most caries prevention. Evidence also shows that fluorapatite formation is partial, dynamic and dependent on calcium, phosphate, pH and biofilm behaviour. The conclusion is that brushing works as repeated chemical maintenance of a mineral surface, not as simple cleaning alone. This contribution helps readers judge toothpaste claims, varnish use and public health advice with mechanism, dose, frequency and lesion stage clearly in view for everyday decisions.",
+      "keywords": [
+        "fluoride",
+        "fluorapatite",
+        "tooth enamel",
+        "hydroxyapatite",
+        "remineralisation",
+        "dental caries"
+      ],
+      "code": "8Kry3a9Y8Hbl"
+    },
+    {
+      "slug": "prussian-blue-pigment-forming-from-iron-salts-and-ferrocyanide-in-paint-workshops",
+      "title": "Prussian blue pigment forming from iron salts and ferrocyanide in paint workshops",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:27:00Z",
+      "published_long": "26 December 2026, 15:27 UTC (GMT)",
+      "abstract": "Prussian blue pigment forming from iron salts and ferrocyanide in paint workshops joins a vivid colour to a porous crystal lattice. The objective of this review is to explain how ferric ions, ferrocyanide units, vacancies, water and alkali cations together control hue, tinting strength and fading. The method compares historical recipes, structural studies, spectroscopic evidence and conservation research through declared coding categories for synthesis route, composition, particle character and light exposure. Results show that the deep blue colour arises mainly from intervalence charge transfer between iron in two oxidation states linked by cyanide bridges. Evidence also shows that preparation history changes vacancy disorder, trapped water, impurities and particle size, so chemically similar pigments can behave differently in oil, watercolour and mixtures with white pigments. The conclusion is that Prussian blue should be treated as a family of related materials rather than one fixed compound. This contribution helps painters, conservators and chemists read colour change as structural information instead of simple decay.",
+      "keywords": [
+        "Prussian blue",
+        "iron ferrocyanide",
+        "intervalence charge transfer",
+        "pigment synthesis",
+        "ferric hexacyanoferrate",
+        "paint conservation"
+      ],
+      "code": "UovQQ0mDd3hp"
+    },
+    {
+      "slug": "sunset-yellow-orange-ice-lolly-drink-child-daily-intake-audit-chemistry",
+      "title": "One Orange Afternoon, Two Labels: Auditing Sunset Yellow in an Ice Lolly and a Drink for a Child",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:30:45Z",
+      "published_long": "26 December 2026, 15:30 UTC (GMT)",
+      "abstract": "An orange ice lolly and an orange drink can share one afternoon and one colour. Each label may name Sunset Yellow FCF, also called E110, without stating how many milligrams a child receives. The objective of this article is to audit that paired intake against a daily budget for a child. The method builds an invented teaching case with stated drink volume, lolly mass, assumed colour concentrations and body mass. It compares one pairing, a repeated pairing, a half drink and water replacing the drink. The results show that one 350 millilitre drink plus one 80 gram ice lolly deliver 32 milligrams of Sunset Yellow in the case. That amount uses 40 percent of the daily budget for a 20 kilogram child. Repeating the pairing reaches 64 milligrams and 80 percent of that budget. The drink supplies most of the colour, while the lolly supplies only one eighth. The conclusion is that families should count the drink first, treat repetition as the real multiplier, and read the acceptable daily intake as a lifetime daily budget rather than a single-afternoon alarm. This new framework turns two orange labels into one countable chemical decision.",
+      "keywords": [
+        "Sunset Yellow FCF",
+        "E110",
+        "food colouring",
+        "acceptable daily intake",
+        "children",
+        "exposure audit"
+      ],
+      "code": "qpkhGOAbbC1W"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "buffer-capacity-textile-dye-bath-energy-cost.json",
+      "reasons": [
+        "already published as Dragonfly-2goJOaZzf7Sk; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "cisplatin-geometry-set-by-the-trans-effect-during-stepwise-ammination-of-tetrachloroplatinate.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cisplatin-geometry-set-by-the-trans-effect-during-stepwise-ammination-of-tetrachloroplatinate | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "copper-sulfate-electrolysis-mass-gain-verifying-faraday-charge-stoichiometry.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: copper-sulfate-electrolysis-mass-gain-verifying-faraday-charge-stoichiometry | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "dpph-radical-scavenging-assay-comparing-ascorbic-acid-and-plant-polyphenols.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dpph-radical-scavenging-assay-comparing-ascorbic-acid-and-plant-polyphenols | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ferrocene-assembly-from-cyclopentadienyl-sodium-and-iron-ii-chloride-under-inert-atmosphere.json",
+      "reasons": [
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ferrocene-assembly-from-cyclopentadienyl-sodium-and-iron-ii-chloride-under-inert-atmosphere | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "hydrogen-peroxide-foam-erupting-faster-around-manganese-dioxide-catalyst-grains.json",
+      "reasons": [
+        "repeated series theme: title starts with 'hydrogen peroxide' like 5 already published in this discipline ['hydrogen-peroxide-decomposition-oxygen-wound-catalase-chemistry-review', 'hydrogen-peroxide-contact-lens-disinfection-and-the-catalytic-neutralising-disc', 'hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hydrogen-peroxide-foam-erupting-faster-around-manganese-dioxide-catalyst-grains | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'hydrogen peroxide' like 5 already published in this discipline ['hydrogen-peroxide-decomposition-oxygen-wound-catalase-chemistry-review', 'hydrogen-peroxide-contact-lens-disinfection-and-the-catalytic-neutralising-disc', 'hydrogen-peroxide-bleaching-tea-stains-through-catalase-rich-potato-tissue']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "solvent-extraction-glacier-meltwater-interference-effects.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'solvent-extraction-fermentation-broth-energy-cost' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'solvent extraction' like 2 already published in this discipline ['solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units', 'solvent-extraction-fermentation-broth-energy-cost']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: solvent-extraction-glacier-meltwater-interference-effects | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[3]', '[4]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'solvent-extraction-fermentation-broth-energy-cost' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'solvent extraction' like 2 already published in this discipline ['solvent-extraction-of-copper-with-hydroxyoxime-reagents-in-mixer-settler-units', 'solvent-extraction-fermentation-broth-energy-cost']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "spectroscopy-river-estuary-sensitivity-analysis.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'complex-formation-pharmaceutical-formulation-sensitivity-analysis' title 'Complex formation in pharmaceutical formulation: sensitivity analysis' (title word overlap 40%/22%, must be under 40%; shared words: ['analysis', 'sensitivity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: spectroscopy-river-estuary-sensitivity-analysis | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'complex-formation-pharmaceutical-formulation-sensitivity-analysis' title 'Complex formation in pharmaceutical formulation: sensitivity analysis' (title word overlap 40%/22%, must be under 40%; shared words: ['analysis', 'sensitivity']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 527245,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-8Kry3a9Y8Hbl",
+    "Dragonfly-UovQQ0mDd3hp",
+    "Dragonfly-qpkhGOAbbC1W"
+  ]
 }
