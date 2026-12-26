@@ -1,89 +1,46 @@
 {
   "approved": [
     {
-      "slug": "eugenol-from-clove-oil-easing-toothache-while-irritating-skin-at-high-dose",
-      "title": "Eugenol from clove oil easing toothache while irritating skin at high dose",
+      "slug": "saccharin-sweetening-drinks-without-calories-through-decades-of-safety-scrutiny",
+      "title": "Saccharin sweetening drinks without calories through decades of safety scrutiny",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:11:00Z",
-      "published_long": "26 December 2026, 16:11 UTC (GMT)",
-      "abstract": "Eugenol from clove oil easing toothache while irritating skin at high dose captures a molecule whose benefit and harm rise along the same dose curve. The objective of this review is to explain how eugenol structure, volatility, membrane activity and metabolism produce analgesic, antiseptic and antioxidant effects at low exposure and irritation or toxicity at high exposure. The method compares dental, pharmacological, toxicological and food safety sources through declared coding categories for dose, route, formulation and outcome. The result is a coherent account in which local concentration and contact time, rather than natural origin, decide whether eugenol helps or harms. The conclusion is that clove oil and zinc oxide eugenol materials remain useful when dose is measured and skin contact is controlled, while undiluted home use deserves clear warnings. Title terms eugenol, clove oil, toothache, irritating, skin and high dose define the exposure range examined, from culinary traces through dental materials to concentrated essential oil and occupational contact.",
+      "published_at": "2026-12-26T16:12:00Z",
+      "published_long": "26 December 2026, 16:12 UTC (GMT)",
+      "abstract": "Saccharin sweetening drinks without calories through decades of safety scrutiny follows the oldest artificial sweetener from accidental discovery to modern microbiome trials. The objective of this review is to explain how saccharin structure, sweetness potency, excretion and taste receptor activity relate to the bladder tumour findings in rats, regulatory limits and newer metabolic questions. The method compares toxicology, epidemiology, clinical trial and gut microbiota sources through declared coding categories for dose, species, endpoint and evidence level. The result is a layered account in which high-dose rat bladder effects are mechanistically specific, human cancer evidence is reassuring, and glucose or weight effects remain contested and probably small. The conclusion is that saccharin within acceptable daily intake remains a defensible sugar substitute, while claims of metabolic benefit or harm both need stronger human evidence. Title terms saccharin, sweetening, drinks, without calories, decades, safety and scrutiny define the scope, from rat feeding studies and warning labels to randomised human trials of glucose, weight and gut microbiota outcomes.",
       "keywords": [
-        "eugenol",
-        "clove oil",
-        "toothache",
-        "zinc oxide eugenol",
-        "skin irritation",
-        "phenylpropanoid"
+        "saccharin",
+        "low calorie sweetener",
+        "bladder tumours",
+        "acceptable daily intake",
+        "gut microbiota",
+        "sweet taste receptors"
       ],
-      "code": "CicsobuXIHyN"
-    },
-    {
-      "slug": "ninhydrin-revealing-latent-fingerprints-through-purple-amino-acid-reactions-on-paper",
-      "title": "Ninhydrin revealing latent fingerprints through purple amino acid reactions on paper",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:10:00Z",
-      "published_long": "26 December 2026, 16:10 UTC (GMT)",
-      "abstract": "Ninhydrin revealing latent fingerprints through purple amino acid reactions on paper explains how an almost invisible sweat deposit becomes a readable ridge pattern. The objective of this review is to connect the condensation chemistry of ninhydrin with amino acids to practical choices about solvent, humidity, heating, sequencing and storage. The method compares foundational reports, residue composition studies, analogue reagents and recent collaborative evaluations through declared coding categories. The result is a causal account in which amino acid supply, paper porosity, water activity and reaction time jointly govern colour intensity and ridge detail. Fluorescent successors such as DFO and indanedione often reveal weaker marks, yet ninhydrin remains robust, inexpensive and readable under white light. The conclusion is that laboratories should treat ninhydrin as a controlled chemical system rather than a simple spray, recording formulation and development conditions for every exhibit. Keywords in the title, namely ninhydrin, latent fingerprints, purple, amino acid, reactions and paper, mark the scope of the evidence reviewed here.",
-      "keywords": [
-        "ninhydrin",
-        "latent fingerprints",
-        "amino acids",
-        "Ruhemann purple",
-        "forensic chemistry",
-        "porous surfaces"
-      ],
-      "code": "HPnknA2t5eH5"
-    },
-    {
-      "slug": "wood-ash-soil-acidity-calcium-carbonate-equivalent-dose-audit-chemistry",
-      "title": "Ash Is Not Lime by Weight: Auditing the Calcium Carbonate Equivalent Denominator",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT203",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:29:27Z",
-      "published_long": "26 December 2026, 16:29 UTC (GMT)",
-      "abstract": "Wood ash can raise the pH of an acid farm soil, yet a tonne of ash is not a tonne of lime. This article audits the denominator hidden inside that comparison. The objective is to convert an invented lime requirement into ash doses using calcium carbonate equivalent, moisture, reaction efficiency and side loads of potassium and calcium. The method combines published reviews of wood ash chemistry with a transparent teaching case. The case uses a target of 2 tonnes of calcium carbonate equivalent per hectare on a plot of 1000 square metres. The results show that ash with a 40 percent equivalent needs 5 tonnes of dry ash per hectare. The same ash at 20 percent moisture needs 6.25 wet tonnes per hectare. If only 70 percent reacts in the first season, the dry dose rises to about 7.14 tonnes. That dose also carries hundreds of kilograms of potassium per hectare. The conclusion is that ash should be dosed by neutralising value on a dry basis, never by bucket, colour or wet weight alone.",
-      "keywords": [
-        "wood ash",
-        "soil acidity",
-        "calcium carbonate equivalent",
-        "liming",
-        "denominator",
-        "potassium load"
-      ],
-      "code": "oG5p37Sj8jB0"
+      "code": "EtcYyqYLxnEa"
     }
   ],
   "rejected": [
     {
-      "file": "iodine-clock-timing-controlled-by-persulfate-oxidation-and-thiosulfate-scavenging.json",
+      "file": "hydrolysis-blood-plasma-modelling-assumptions.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'molecular-diffusion-paper-pulp-liquor-modelling-assumptions' title 'Molecular diffusion in paper pulp liquor: modelling assumptions' (title word overlap 40%/20%, must be under 40%; shared words: ['assumptions', 'modelling']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'electrolyte-conductivity-blood-plasma-temporal-variability' title 'Electrolyte conductivity in blood plasma: temporal variability' (title word overlap 40%/22%, must be under 40%; shared words: ['blood', 'plasma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: iodine-clock-timing-controlled-by-persulfate-oxidation-and-thiosulfate-scavenging | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hydrolysis-blood-plasma-modelling-assumptions | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'molecular-diffusion-paper-pulp-liquor-modelling-assumptions' title 'Molecular diffusion in paper pulp liquor: modelling assumptions' (title word overlap 40%/20%, must be under 40%; shared words: ['assumptions', 'modelling']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'electrolyte-conductivity-blood-plasma-temporal-variability' title 'Electrolyte conductivity in blood plasma: temporal variability' (title word overlap 40%/22%, must be under 40%; shared words: ['blood', 'plasma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 182600,
+  "batch_inbox_bytes": 94763,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-CicsobuXIHyN",
-    "Dragonfly-HPnknA2t5eH5",
-    "Dragonfly-oG5p37Sj8jB0"
+    "Dragonfly-EtcYyqYLxnEa"
   ]
 }
