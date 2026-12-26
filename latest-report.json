@@ -1,12 +1,44 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "xray-diffraction-bragg-crystal-identification",
+      "title": "X Ray Diffraction and Bragg Law in Crystal Phase Identification",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review examines x Ray Diffraction and Bragg Law in Crystal Phase Identification, treating diffraction based identification of crystalline phases as a problem of evidence rather than memorised rules. The objective is to explain how Bragg law geometry, powder diffraction patterns and preferred orientation effects jointly govern observable behaviour in cement quality control. The method compares published measurements of two theta angles in degrees across quartz powders, cement phases and related systems, using explicit selection criteria. Analysis shows that diffracting X rays from lattice planes and matching patterns to databases create thresholds where simple predictions fail, especially when identifying phases from single peaks distorts interpretation. Results indicate that unit cell indexing and Rietveld refinement explain most variance once d spacings in picometres is reported with its conditions. Evidence from pharmaceutical polymorph screening supports the same ordering found in laboratory studies of pharmaceutical polymorphs. The conclusion is therefore conditional: diffraction based identification of crystalline phases follows predictable patterns only inside stated boundary conditions. This contribution extends textbook accounts by naming failure modes, quantifying crystallite sizes in nanometres, and linking theory to practice in geological mineral identification.",
+      "keywords": [
+        "X ray diffraction",
+        "Bragg law",
+        "powder diffraction",
+        "phase identification",
+        "crystallography"
+      ],
+      "code": "F5ADycYA4FOt"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "xray-structural.json",
+      "reasons": [
+        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper",
+        "title too similar to published 'xray-diffraction-bragg-crystal-identification' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'in', 'ray', 'x']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: xray-structural | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n2. title too similar to published 'xray-diffraction-bragg-crystal-identification' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'in', 'ray', 'x']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 90397,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-F5ADycYA4FOt"
+  ]
 }
