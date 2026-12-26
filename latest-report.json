@@ -1,43 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "uv-calibration-method-validation-linearity",
-      "title": "Calibration and Method Validation: Linearity, Accuracy and Precision",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "This review examines calibration and Method Validation: Linearity, Accuracy and Precision, treating validation of quantitative analytical methods as a problem of evidence rather than memorised rules. The objective is to explain how linearity assessment by residuals, accuracy through recovery studies and repeatability and intermediate precision jointly govern observable behaviour in pharmaceutical quality control. The method compares published measurements of recovery percentages near 100 across pharmaceutical assays, standard reference materials and related systems, using explicit selection criteria. Analysis shows that preparing calibration series and spiking samples for recovery create thresholds where simple predictions fail, especially when judging linearity by correlation alone distorts interpretation. Results indicate that specificity against placebo and range and quantitation limits explain most variance once relative standard deviations below 2 percent is reported with its conditions. Evidence from clinical assay validation supports the same ordering found in laboratory studies of spiked recovery samples. The conclusion is therefore conditional: validation of quantitative analytical methods follows predictable patterns only inside stated boundary conditions. This contribution extends textbook accounts by naming failure modes, quantifying correlation coefficients approaching unity, and linking theory to practice in food contaminant methods.",
-      "keywords": [
-        "method validation",
-        "calibration",
-        "linearity",
-        "accuracy",
-        "precision"
-      ],
-      "code": "vel8mVsQTQi4"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "urea-organic-fertiliser-molecule.json",
-      "reasons": [
-        "abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: urea-organic-fertiliser-molecule | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'abs-polymeric-toy-bricks' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91465,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-vel8mVsQTQi4"
-  ]
+  "code_check": []
 }
