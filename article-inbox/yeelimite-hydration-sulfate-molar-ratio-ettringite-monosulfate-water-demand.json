@@ -1,0 +1,257 @@
+{
+  "abstract": "Objective: This study examines how the calcium sulfate to ye'elimite molar ratio, denoted M, controls ye'elimite hydration, the ettringite and monosulfate balance, and the stoichiometric water demand of calcium sulfoaluminate binders. Method: The analysis combines the two limiting hydration reactions with a lever-rule inventory per kilogram of ye'elimite for M values from zero to 2.5, using gypsum as the sulfate source and checking mass closure at each ratio. Results: The evidence shows that each increment of M converts a fixed fraction of ye'elimite from the monosulfate route to the ettringite route, raising bound water from 0.531 to 1.004 kilograms per kilogram of ye'elimite while aluminium hydroxide output stays constant. Full ettringite formation at M equal to 2 needs a water to binder ratio near 0.64 before any pore water is allowed. Conclusion: Sulfate dosage is therefore a water and volume decision as much as a phase decision, and binders designed only by strength risk self-desiccation, delayed expansion or residual gypsum. The inventory gives a transparent first screen before calorimetry, diffraction and expansion testing.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry",
+    "Cement chemistry",
+    "Calcium sulfoaluminate binders"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data used are in the cited literature and in the calculations reported in the tables.",
+    "ethics": "No human participants or animals were involved; the study is a literature synthesis and calculation model.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "\\mathrm{C_4A_3\\bar{S}+2C\\bar{S}H_2+34H\\rightarrow C_6A\\bar{S}_3H_{32}+2AH_3}",
+    "\\mathrm{C_4A_3\\bar{S}+18H\\rightarrow C_4A\\bar{S}H_{12}+2AH_3}",
+    "\\mathrm{M=n_{CaSO_4}/n_{ye'elimite},\\qquad f_{ettringite}=\\min(M/2,1)}"
+  ],
+  "keywords": [
+    "ye'elimite hydration",
+    "calcium sulfoaluminate cement",
+    "ettringite",
+    "monosulfate",
+    "sulfate molar ratio",
+    "water demand"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:07:00Z",
+  "references": [
+    {
+      "authors": "Winnefeld, Frank; Lothenbach, Barbara",
+      "database": "elsevier",
+      "doi": "10.1016/j.cemconres.2010.03.013",
+      "source": "Cement and Concrete Research 40, 1239-1247",
+      "title": "Hydration of calcium sulfoaluminate cements: experimental findings and thermodynamic modelling",
+      "url": "https://doi.org/10.1016/j.cemconres.2010.03.013",
+      "year": 2010
+    },
+    {
+      "authors": "Mrak, Marusa; Winnefeld, Frank; Lothenbach, Barbara; Dolenec, Sabina",
+      "database": "springer",
+      "doi": "10.1617/s11527-021-01811-w",
+      "source": "Materials and Structures 54, 212",
+      "title": "The influence of calcium sulfate content on the hydration of belite-calcium sulfoaluminate cements with different clinker phase compositions",
+      "url": "https://doi.org/10.1617/s11527-021-01811-w",
+      "year": 2021
+    },
+    {
+      "authors": "Lothenbach, Barbara; Durdzinski, Pawel; De Weerdt, Klaartje",
+      "database": "taylor francis",
+      "source": "A Practical Guide to Microstructural Analysis of Cementitious Materials, CRC Press",
+      "title": "Thermogravimetric analysis",
+      "url": "https://www.taylorfrancis.com/books/edit/10.1201/9781315385802/practical-guide-microstructural-analysis-cementitious-materials-karen-scrivener-ruben-snelling-barbara-lothenbach",
+      "year": 2016
+    },
+    {
+      "authors": "Jeong, Yeonung; Kang, Seong-Tae; Choi, Sung-Chul; Lee, Jae-Sung",
+      "database": "mdpi",
+      "doi": "10.3390/ma12071072",
+      "source": "Materials 12, 1072",
+      "title": "The effect of elevated curing temperatures on high ye'elimite calcium sulfoaluminate cement mortars",
+      "url": "https://doi.org/10.3390/ma12071072",
+      "year": 2019
+    },
+    {
+      "authors": "Winnefeld, Frank; Barlag, Simone",
+      "database": "springer",
+      "doi": "10.1007/s10973-009-0582-6",
+      "source": "Journal of Thermal Analysis and Calorimetry 101, 949-957",
+      "title": "Calorimetric and thermogravimetric study on the influence of calcium sulfate on the hydration of calcium sulfoaluminate cement",
+      "url": "https://doi.org/10.1007/s10973-009-0582-6",
+      "year": 2010
+    },
+    {
+      "authors": "Padilla-Encinas, Patricia; Palomo, Angel; Blanco-Varela, Maria Teresa; Fernandez-Jimenez, Ana",
+      "database": "elsevier",
+      "doi": "10.1016/j.cemconres.2020.106251",
+      "source": "Cement and Concrete Research 138, 106251",
+      "title": "Calcium sulfoaluminate clinker hydration at different alkali concentrations",
+      "url": "https://doi.org/10.1016/j.cemconres.2020.106251",
+      "year": 2020
+    },
+    {
+      "authors": "Hargis, Craig W.; Muller, Christian J.; Lothenbach, Barbara; Winnefeld, Frank",
+      "database": "ice publishing",
+      "doi": "10.1680/jadcr.18.00124",
+      "source": "Advances in Cement Research 31, 160-177",
+      "title": "Further insights into calcium sulfoaluminate cement expansion",
+      "url": "https://doi.org/10.1680/jadcr.18.00124",
+      "year": 2019
+    },
+    {
+      "authors": "Tuinukuafe, Atolo; Noor, Lamiya; Ideker, Jason H.; Isgor, O. Burkan",
+      "database": "edp sciences",
+      "doi": "10.1051/matecconf/202236402005",
+      "source": "MATEC Web of Conferences 364, 02005",
+      "title": "Factors influencing the electrical properties of ettringite binders as repair materials",
+      "url": "https://doi.org/10.1051/matecconf/202236402005",
+      "year": 2022
+    },
+    {
+      "authors": "Winnefeld, Frank; Martin, Lea H. J.; Muller, Christian J.; Lothenbach, Barbara",
+      "database": "elsevier",
+      "doi": "10.1016/j.conbuildmat.2017.07.217",
+      "source": "Construction and Building Materials 155, 154-163",
+      "title": "Using gypsum to control hydration kinetics of CSA cements",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2017.07.217",
+      "year": 2017
+    },
+    {
+      "authors": "Li, Lin; Peng, Yu; Wang, Ru; Zhang, Shaokang",
+      "database": "springer",
+      "doi": "10.1007/s10973-019-08413-3",
+      "source": "Journal of Thermal Analysis and Calorimetry 139, 319-331",
+      "title": "The effect of polymer dispersions on the early hydration of calcium sulfoaluminate cement",
+      "url": "https://doi.org/10.1007/s10973-019-08413-3",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Calcium sulfoaluminate cement is often sold on speed. It sets quickly, gains early strength and can compensate shrinkage, yet each of those virtues traces back to one clinker mineral, ye'elimite, and to how much calcium sulfate the formulator adds beside it [1]. Change that sulfate dose and the same clinker becomes a rapid-hardening binder, an expansive binder or a self-stressing system. The problem is that sulfate is still frequently specified by mass percentage of cement, a unit that hides the chemistry. Two cements with equal gypsum percentages but different ye'elimite contents are not chemically equivalent, and treating them as equivalent is a recurring source of surprise in setting, expansion and water demand.\n\nThe research question of this study is therefore precise: what does the molar ratio M, defined as moles of calcium sulfate divided by moles of ye'elimite, commit the binder to, in phases, in bound water and in solid volume, before kinetics and microstructure enter the argument? The question matters because ye'elimite hydration has two clean limiting routes. With abundant sulfate it forms ettringite plus aluminium hydroxide. Without added sulfate it forms monosulfate plus the same aluminium hydroxide [2]. Real binders live between those limits, and the position between them is set, to first order, by M alone.\n\nA gap remains between thermodynamic phase diagrams and plant-floor dosing. Thermodynamic modelling predicts assemblages well when the full clinker composition is known [3], but a formulator comparing gypsum, bassanite and anhydrite additions needs a quicker accounting tool. Mass percentages blur the distinction because the three sulfate carriers have different molar masses and different water contents. The molar ratio removes that blur. One mole of sulfate is one mole of sulfate, whether it arrives as gypsum, hemihydrate or anhydrite, although its dissolution speed differs sharply.\n\nThis article makes an original contribution by turning the two limiting reactions into a complete inventory per kilogram of ye'elimite. The new framework reports ettringite, monosulfate and aluminium hydroxide output, gypsum consumption, chemically bound water and the minimum water to binder ratio for complete reaction at each M. It then reads those numbers against the known failure modes of sulfoaluminate binders: self-desiccation at low water content, expansion when ettringite forms after stiffening, and strength loss when sulfate is overdosed or when curing temperature destabilises ettringite [4].\n\nThe scope is deliberately bounded. Belite, ferrite, free lime and calcium aluminates also hydrate in commercial clinker, and they modify pore solution chemistry over days to months [5]. They are treated here as context, not as part of the stoichiometric core, because ye'elimite reacts first and fastest. Isolating its balance exposes the sulfate decision in its purest form. Later sections show where the simple inventory must yield to calorimetry, diffraction and length-change measurement, and where it already settles the argument on paper.\n\nA second reason to prefer the molar ratio is comparability across clinkers. Commercial sulfoaluminate clinkers range from roughly thirty to seventy percent ye'elimite, with belite making up much of the remainder [4]. A fixed gypsum addition of fifteen percent therefore means M near 1 in one clinker and M above 2 in another. Literature that reports only gypsum percentage cannot be pooled without reconstructing clinker mineralogy, and many apparent contradictions between studies dissolve once M is recovered. The ratio is the smallest unit of honest reporting for this binder family.\n\nThe stakes are practical, not taxonomic. Sulfoaluminate binders are chosen for repairs that must reopen quickly, for precast elements that must demould early and for floors where shrinkage cracking is expensive. Each application sits at a different point on the M scale, and each fails differently when M drifts. A repair mortar overdosed with sulfate can expand against the substrate it was meant to bond. A shrinkage-compensating slab underdosed with sulfate simply shrinks, and the premium paid for the binder is wasted.\n\nWater curing practice also changes with M, a point site teams rarely hear. High-M binders continue consuming water after setting, so moist curing is a chemical requirement, not a courtesy. Sealed or dry curing starves the ettringite route and leaves the latent inventory described earlier. Conversely, flooding a high-M element after months of dry service can restart ettringite formation in a stiff matrix. The same water that cures early can damage late, and M tells the engineer how much reactive material remains to be fed.\n\nCarbonate exposure adds a further twist that the molar view clarifies. Limestone filler or atmospheric carbonation supplies carbonate that competes for AFm interlayers, converting monosulfate to monocarboaluminate and releasing sulfate to form more ettringite. A binder designed at M equal to 1 with limestone present behaves, in phase terms, like a higher-M binder without it. Ignoring carbonate therefore understates ettringite formation, while counting it as effective sulfate restores the balance [3].\n\nFinally, the carbon account favours getting M right first time. Sulfoaluminate clinker burns at lower temperature than Portland clinker and needs less limestone, so its production emissions are lower per tonne [6]. That advantage evaporates if elements crack, are repaired or are replaced early because sulfate was misjudged. Durability is the multiplier on every embodied-carbon claim. A stoichiometric screen that prevents one failed repair does more for the footprint than marginal kiln savings.\n\nOne further audience deserves mention: standards and specification writers. Sulfoaluminate binders enter codes through performance clauses on expansion, setting and strength, yet the chemical variable that organises those properties, M, rarely appears in the clause. A performance specification without M invites suppliers to meet early tests with recipes whose latent inventory differs. Naming M in submittals would cost nothing and would make test results interpretable across suppliers and seasons.\n\nInternational practice shows the same lesson in different climates. Hot-climate precast yards cure sulfoaluminate elements at temperatures where ettringite stability is marginal, and shade and water curing decide success. Cold-climate repair work values rapid strength but must protect young ettringite from frost and drying. The M value that succeeds in one climate can fail in another through temperature and water alone, which is why transfer of recipes between regions needs the full chemical description, not only the product name."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ye'elimite, written C4A3S-bar in cement notation, is calcium sulfoaluminate, Ca4Al6O12SO4, sometimes called Klein's compound. Its structure holds sulfate inside the crystal, which distinguishes it from tricalcium aluminate in Portland clinker. That internal sulfate is exactly enough for one monosulfate unit per ye'elimite, but only one third of the sulfate needed for one ettringite unit. External calcium sulfate must supply the remainder. This single structural fact explains why M, rather than total sulfur trioxide content, is the controlling variable [1].\n\nEttringite, C6AS3-barH32, is a columnar hydrate with thirty-two water equivalents per formula unit. Its crystals are needle-like, its density is low, near 1.78 grams per cubic centimetre, and its formation consumes large amounts of water. Monosulfate, C4AS-barH12, belongs to the AFm family of layered hydrates. It carries twelve waters, packs more densely and can exchange its interlayer anion for carbonate or hydroxide when conditions change. Aluminium hydroxide, AH3, precipitates in both routes, initially poorly crystalline, and later contributes to strength and to reactions with belite-derived silicate [2].\n\nThe two limiting reactions frame the whole system. With two moles of gypsum, one mole of ye'elimite plus thirty-four moles of water yields one mole of ettringite and two moles of aluminium hydroxide. With no added sulfate, one mole of ye'elimite plus eighteen moles of water yields one mole of monosulfate and two moles of aluminium hydroxide. The aluminium hydroxide term is identical, a detail with practical weight: sulfate dosage does not change the AH3 inventory from ye'elimite, it changes only how calcium, sulfate and water are partitioned between AFt and AFm phases [3].\n\nBetween the limits, sulfate is consumed first by the ettringite route because ettringite is the stable phase while dissolved sulfate remains available. Experiments with belite-calcium sulfoaluminate clinkers confirm that raising gypsum content increases the ettringite to monosulfate ratio, lowers pore solution volume and delays belite and ferrite dissolution [5]. Once sulfate is exhausted, remaining ye'elimite follows the monosulfate route. The assemblage at intermediate M is therefore a mixture whose proportions follow a lever rule, not a new compound.\n\nKinetics complicate the timing without changing the destination. Gypsum dissolves faster than anhydrite, so a gypsum-bearing binder reaches high sulfate concentration early, while an anhydrite-bearing binder may pass through a monosulfate-forming interval before sulfate catches up. Alkali concentration also shifts the path: moderate alkali accelerates ye'elimite dissolution, whereas very high sodium hydroxide suppresses ettringite and favours thenardite and other phases [6]. Temperature matters as well, because ettringite decomposes under hot curing and may reform later with expansion [4].\n\nExpansion is the property most often misread. Ettringite formation is not intrinsically expansive; expansion depends on when and where crystals grow, on supersaturation and on whether the paste can still accommodate volume change. Crystallisation pressure calculations show that monosulfate, aluminium hydroxide and other hydrates can also contribute pressure, so blaming ettringite alone is too simple [7]. Nevertheless, binders at M near 2 have shown high expansion and cracking within a day when water is plentiful, while lower M systems expand less [7].\n\nWater is the quiet constraint. Complete conversion to ettringite binds roughly one kilogram of water per kilogram of ye'elimite, a demand far above Portland cement practice. At ordinary water to binder ratios the reaction therefore stops early, internal relative humidity falls and self-desiccation begins. Unreacted ye'elimite and gypsum then remain as a latent inventory that later moisture can activate. That latency, not the nominal recipe, is what durability assessment must capture [8].\n\nThe crystal chemistry of ye'elimite deserves one more detail, because it explains the speed. Ye'elimite occurs in cubic and orthorhombic polymorphs, and iron substitution in industrial clinker stabilises forms with different reactivity. Dissolution releases calcium, aluminium and sulfate together, so the pore solution reaches ettringite supersaturation within minutes when external sulfate is present. Few cement reactions announce themselves so quickly in calorimetry, and the first heat peak is often a dissolution and ettringite precipitation signal combined [9].\n\nEttringite stability is bounded on several sides. It needs high pH, available sulfate and sufficient water activity, and it decomposes on heating or drying to meta-ettringite and eventually monosulfate. The decomposition is partly reversible, which is precisely the danger: a binder can pass early tests, lose ettringite during hot curing or a warm season, then regain it under moist conditions with volume change. Thermodynamic models capture these boundaries when temperature and solution composition are supplied [1][3].\n\nMonosulfate is not a passive filler in this story. As an AFm phase it exchanges anions readily, taking up carbonate, hydroxide or chloride and releasing sulfate. In chloride exposure, Friedel's salt formation can liberate sulfate that then forms ettringite, coupling two durability mechanisms that are usually assessed separately. The AFm inventory set by M therefore governs not only early assemblage but also the binder's later chemical buffering capacity.\n\nAluminium hydroxide, constant across M in the inventory, is reactive in its own right. Poorly crystalline AH3 reacts with belite-derived silicate to form stratlingite, a phase associated with later strength in belite-rich systems [5]. It also reacts with calcium hydroxide from any Portland cement blending to form additional AFm or hydrogarnet. Holding AH3 constant while M varies thus isolates the sulfate effect, but in blended systems AH3 is a shared resource that several reactions compete for.\n\nPore solution chemistry links phases to steel and to admixtures. Sulfoaluminate pastes typically show lower pH than Portland pastes once ye'elimite has reacted, because little calcium hydroxide is produced. That lower alkalinity affects reinforcement passivation margins and the stability of some admixtures. Alkali sulfates in the clinker raise early pH and accelerate dissolution, yet the same alkali, pushed too far, suppresses ettringite entirely [6]. The safe alkali window is therefore part of sulfate design, not an afterthought.\n\nShrinkage behaviour follows from the same balance. Ettringite formation offsets drying and autogenous shrinkage while it proceeds, but high bound water means high self-desiccation once external water is cut off. The net length change is a race between expansive crystal growth and capillary contraction. M sets the fuel for the first process and, through water demand, the severity of the second. Reporting expansion without reporting curing humidity and water to binder ratio leaves the race undescribed [7][8].\n\nMeasurement methods each see a different slice of this system. X-ray diffraction quantifies crystalline ettringite and monosulfate but undercounts poorly crystalline AH3. Thermogravimetry measures bound water and can track AH3, yet overlapping decomposition ranges demand care [3]. Calorimetry times the reactions without naming them. A credible M study therefore combines at least two methods and closes the mass balance, which is exactly the discipline the inventory imposes before any instrument is switched on.\n\nGrinding and storage complete the theoretical picture. Gypsum dehydrates toward bassanite in hot mills, changing dissolution and early stiffening without changing M. Clinker ye'elimite can prehydrate during storage in humid silos, consuming the most reactive fraction before batching. Both effects move a binder off its design point while its certificate composition stays constant. Freshness and mill temperature therefore belong in the same conversation as sulfate ratio, and unexplained setting drift should trigger those checks first.\n\nRetardation chemistry interacts with sulfate in ways worth stating. Citrate and borate retarders complex calcium and aluminium and delay ye'elimite dissolution, extending workability for transport [10]. If retardation outlasts gypsum dissolution, sulfate waits in solution and ettringite forms later, in a stiffer paste. Retarder dose and M must consequently be qualified together at placement temperature, not optimised separately in the laboratory.\n\nAging under carbonation deserves separate attention. Carbon dioxide ingress converts ettringite and monosulfate toward calcite, gypsum and aluminium hydroxide, lowering pH and changing volume. In reinforced elements that pH fall threatens steel passivation sooner than in Portland systems, because initial alkalinity is lower. Cover depth, curing and M together set carbonation resistance, and accelerated carbonation tests should report all three."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a stoichiometric inventory with explicit selection criteria. Step one defines the basis: one kilogram of pure ye'elimite, molar mass 610.3 grams per mole, reacting completely. Step two fixes the sulfate source as gypsum, CaSO4.2H2O, molar mass 172.2 grams per mole, because gypsum is the commonest addition and its two waters enter the balance transparently. Bassanite and anhydrite variants are handled by substituting their molar masses, and the analysis notes where dissolution rate, not stoichiometry, separates them.\n\nStep three applies the lever rule. For M between zero and two, the fraction of ye'elimite following the ettringite route is M divided by two, because each ettringite-bound ye'elimite consumes two external sulfates. The remaining fraction follows the monosulfate route. For M above two, ettringite formation is capped and surplus gypsum is reported as residual. This procedure assumes complete reaction and no competing sulfate sinks, an idealisation stated openly so that deviations in real pastes can be attributed to kinetics or to other clinker phases.\n\nStep four computes the data table. Molar masses used are 1255 grams per mole for ettringite, 622.5 for monosulfate and 156 for aluminium hydroxide as Al2O3.3H2O. Bound water counts only the mixing water consumed in the two reactions, excluding the crystal water already inside gypsum, which is reported through the gypsum mass itself. The minimum water to binder ratio divides bound water by the combined mass of ye'elimite and gypsum. Mass closure is checked at every M: inputs of ye'elimite, gypsum and water must equal hydrate outputs within rounding.\n\nStep five compares the inventory against published behaviour. Inclusion criteria for the comparison sources were direct measurement of sulfoaluminate hydration, reported M values or sulfate contents, and phase identification by diffraction or thermal analysis. Sources on alkali effects, curing temperature and expansion were included where they test a prediction of the inventory, such as residual sulfate or ettringite instability [4][6][7]. Exclusion criteria removed studies of Portland cement sulfate attack, where ettringite forms in a hardened matrix by a different mechanism.\n\nThe protocol has known limits. It ignores solid solution in AFm phases, carbonate uptake that converts monosulfate to monocarboaluminate, and the aluminium hydroxide consumed when stratlingite forms with belite. It also treats AH3 as a single product although its crystallinity varies. These omissions are acceptable for a first screen because they shift results by percentages, whereas M shifts them by factors. The analysis section keeps that hierarchy visible throughout.\n\nTwo sensitivity checks accompany the inventory. First, the sulfate carrier is varied: replacing gypsum with anhydrite at equal M reduces binder mass and removes crystal water, so the minimum water to binder ratio rises even though bound mixing water is unchanged. Bassanite sits between the two. Reporting all three carriers prevents a formulator from copying a gypsum recipe into an anhydrite plant and unknowingly tightening the water budget. Second, ye'elimite purity is varied, because clinker ye'elimite carries iron and alkali substitutions that shift molar mass slightly.\n\nA worked translation to clinker basis is also provided in the analysis. If a clinker contains fifty percent ye'elimite, then M equal to 1 requires gypsum equal to 0.282 kilograms per kilogram of ye'elimite, or about 14.1 kilograms per hundred kilograms of clinker. M equal to 2 doubles that to 28.2 kilograms, a large addition that dilutes clinker content and must be counted in strength and carbon calculations. This translation is where molar design meets commercial reality, since cement is sold and batched by mass.\n\nUncertainty is treated by bounding rather than by false precision. Molar masses are exact enough that rounding contributes under one percent. The larger uncertainty is behavioural: incomplete reaction, competing sulfate sinks and carbonate uptake. The analysis therefore reports the complete-reaction inventory and then asks, for each published deviation, which single mechanism explains its direction. That discipline keeps the framework falsifiable. If a paste at M equal to 2 and ample water shows monosulfate as the major phase, something in the assumed chemistry is wrong and must be found.\n\nReproducibility is straightforward. Every number in Table 1 follows from the two reactions, the five molar masses and the lever rule, all stated in the text. A reader with a spreadsheet can rebuild the table in minutes and extend it to other carriers or clinker compositions. That transparency is deliberate: a screening tool that cannot be checked will not be trusted at the dosing desk, where it is most needed.\n\nReporting standards for the inventory are fixed in advance. Every scenario states M, carrier, ye'elimite basis and water assumption, and Table 1 is reproduced from those inputs without fitted parameters. Where literature values are compared, their M is reconstructed from clinker mineralogy and sulfate addition, and reconstructions with uncertain mineralogy are flagged rather than silently averaged.\n\nThe inventory also guides laboratory programme design. A minimal matrix varies M at three levels, carrier at two, and water to binder ratio at two, with calorimetry, diffraction at one and twenty-eight days, and length change under sealed and moist curing. Twelve mixtures so chosen test every prediction in Table 1. Larger matrices that vary admixtures before establishing that baseline generate data that cannot be interpreted."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The inventory results are striking in their linearity. At M equal to zero, one kilogram of ye'elimite binds 0.531 kilograms of water and produces 1.020 kilograms of monosulfate plus 0.511 kilograms of aluminium hydroxide. At M equal to 1, half the ye'elimite takes each route, bound water rises to 0.768 kilograms, and the solid output is 1.028 kilograms of ettringite, 0.510 of monosulfate and the same 0.511 of AH3. At M equal to 2, bound water reaches 1.004 kilograms and ettringite output reaches 2.057 kilograms per kilogram of ye'elimite. Every step of 0.5 in M adds about 0.118 kilograms of bound water and 0.514 kilograms of ettringite, a regularity the evidence in Table 1 makes plain.\n\nThe first finding is that sulfate dosage is a water dosage in disguise. A binder at M equal to 2 needs a water to binder ratio of about 0.64 merely to supply reaction water, leaving nothing for workability or pore filling. Practical mixtures at water to binder ratios of 0.40 to 0.50 therefore cannot complete the ettringite route. They self-desiccate, hydration stalls with ye'elimite and gypsum still present, and measured strength reflects a partially reacted system. Studies of high ye'elimite cements report exactly this pattern, with incomplete hydration and strong self-desiccation at low water content [8].\n\nThe second finding concerns solid volume. Ettringite is voluminous: 2.057 kilograms at a density near 1.78 occupies about 1.16 litres, against roughly 0.39 litres for the monosulfate it replaces at the other limit. Even after accounting for the water and gypsum consumed, the ettringite route fills space aggressively. That filling explains early strength and shrinkage compensation when it happens while the paste is plastic. It also explains cracking when the same volume arrives after the matrix has stiffened and tensile strength is still low [7].\n\nTiming therefore decides whether a given M is a feature or a defect. Gypsum accelerates early ettringite formation and harmonises it with setting, which is why gypsum is used to control hydration kinetics of these cements [9]. Anhydrite dissolves slowly, so an M equal to 2 binder built on anhydrite may set through monosulfate first and form ettringite later, in a stiffer matrix, with greater expansion risk. The inventory says both binders end at the same assemblage; the calendar says they behave differently. Specification by M must consequently name the sulfate carrier, not just its amount.\n\nResidual sulfate is the mirror risk at high M. At M equal to 2.5, a quarter of the gypsum, 0.141 kilograms per kilogram of ye'elimite, has no ye'elimite left to react with. In a real clinker that sulfate can react with calcium aluminates or belite-derived phases, but if it survives into the hardened binder it remains available for later ettringite formation upon wetting. Self-stressing cements exploit this deliberately, with M values well above two and restrained expansion doing useful work. Unrestrained elements with the same chemistry simply crack.\n\nAlkali and temperature bound the safe window from other sides. Moderate alkali accelerates ye'elimite reaction and can improve early strength, but at 4 to 8 molar sodium hydroxide ettringite disappears from the assemblage and thenardite, hydrogarnet and carboaluminates take its place [6]. Hot curing above roughly 70 degrees Celsius decomposes ettringite, reducing strength; on return to moist ambient conditions ettringite reforms and strength partly recovers in high-sulfate systems, while low-sulfate monosulfate systems lose later strength [4]. The inventory predicts the inventory at risk in both cases: the more ettringite the recipe promises, the more performance depends on keeping it stable.\n\nBelite changes the long game. In belite-calcium sulfoaluminate clinkers, extra gypsum delayed belite dissolution and suppressed stratlingite, because aluminium hydroxide was tied up while sulfate remained available [5]. A formulator raising M for early strength may thus mortgage later strength from belite and stratlingite. The trade is sometimes correct, for repair mortars and precast elements, and sometimes wasteful, for mass concrete. Either way it should be chosen knowingly, with the M value stated, rather than discovered at ninety days.\n\nA practical reading of the table follows. For rapid hardening with modest expansion, M between 0.5 and 1 keeps bound water near 0.65 to 0.77 kilograms and leaves monosulfate as a major phase. For shrinkage compensation, M between 1.5 and 2 maximises ettringite but demands curing water and expansion testing under restraint. Above M equal to 2, the burden of proof shifts to the designer, who must show where the surplus sulfate goes. In all cases the water to binder ratio must be checked against bound water, not against Portland cement habit.\n\nThe inventory also clarifies a common laboratory artefact. Paste studies at high water to binder ratio, often 0.8 or above for diffraction convenience, allow complete reaction and report assemblages that site concrete at 0.45 never reaches. Comparing such studies with field performance without correcting for water availability manufactures disagreement. Reporting M, sulfate carrier and water to binder ratio together would remove much of that confusion, and the present framework shows why those three numbers are the minimum honest description.\n\nLimitations remain. Carbonate from limestone filler converts monosulfate toward monocarboaluminate and stabilises ettringite, shifting effective M upward. Ferrite hydration consumes sulfate and water on its own schedule. Admixtures retard ye'elimite dissolution and can decouple setting from ettringite formation [10]. None of these effects overturns the lever rule; they move a real binder around the inventory lines. The correct use of the table is as a baseline from which measured deviations become informative, pointing to the specific competing reaction at work.\n\nThe clinker-basis translation sharpens the commercial picture. At fifty percent ye'elimite, moving from M equal to 1 to M equal to 2 raises gypsum from about 14 to about 28 kilograms per hundred kilograms of clinker. The binder being sold is then more than one fifth calcium sulfate by mass. Early strength may rise, but clinker factor, grinding energy and transport mass all change with it. Comparing such a cement with a Portland cement on price or carbon per tonne, without normalising by performance, misleads in both directions.\n\nStrength data in the literature align with the inventory once water is accounted for. Ye'elimite-rich systems gained strength as gypsum increased toward M equal to 2, because ettringite filled space and pore solution volume fell [2]. Belite-rich systems behaved differently, since sulfate delayed the belite reaction that supplies later strength. The same M increment is thus beneficial or costly depending on which clinker phase carries the strength at the age that matters. Design age and M must be chosen together.\n\nSetting time follows sulfate availability in a way the inventory predicts qualitatively. With gypsum present, ettringite needles form early and stiffen the paste, yet gypsum also moderates the flash reactions of calcium aluminates, harmonising setting [9]. Without sulfate, monosulfate and AH3 formation can still set the binder quickly, but with different workability loss. Retarders such as citrate or borate extend the window by slowing ye'elimite dissolution, at the cost of delaying the very ettringite formation the recipe intends [10].\n\nDurability in sulfate-bearing ground is a special case worth separating. A sulfoaluminate binder already contains its sulfate, so external sulfate ingress adds to an internal inventory rather than attacking a sulfate-free matrix. If M was set near 2 and reaction completed, little ye'elimite or monosulfate remains to convert, and resistance can be good. If reaction stalled for lack of water, external sulfate and moisture together can restart ettringite formation in service. Completeness of reaction, again, is the durability variable.\n\nFreeze-thaw and carbonation resistance trace back to pore structure, which M influences through ettringite volume and self-desiccation. A well-cured high-M binder can be dense and low in capillary porosity. The same binder dry-cured can be microcracked by expansion and thirsty for water. Specifications that fix M but leave curing vague therefore control only half the outcome. The inventory argues for curing clauses written in chemical terms: water supplied must cover bound water at the chosen M.\n\nBlending with Portland cement complicates the balance in a predictable direction. Portland clinker adds tricalcium aluminate, which also consumes sulfate to form ettringite, and calcium hydroxide, which reacts with AH3. The effective M for ye'elimite falls because sulfate is shared. Ternary binders that perform well have usually, knowingly or not, rebalanced sulfate for both aluminate sources. Applying the inventory to each aluminate phase separately, then summing sulfate demand, is the natural extension of the present framework.\n\nSupplementary cementitious materials pull the balance the other way over time. Fly ash and slag consume calcium hydroxide and supply alumina, which can react with monosulfate and sulfate to form additional ettringite or AFm phases. A binder that was sulfate-balanced at one day may be alumina-rich at ninety days. Long-term phase modelling is needed for such blends [3], but the inventory still frames the question: where will the sulfate for late ettringite come from, and is that source intended?\n\nQuality control can use the inventory in reverse. If a production cement shows unexpected expansion, measuring residual gypsum, unreacted ye'elimite and ettringite content locates it on the M map and indicates whether the fault is dosing, carrier dissolution or curing water. Each cause has a different correction, and guessing among them wastes production. The table thus serves the plant laboratory as well as the design office, provided phase quantification is honest about amorphous content.\n\nEnvironmental assessment benefits from the same clarity. Gypsum from flue-gas desulfurisation is an industrial by-product, and using it at M near 2 in a durable binder is a genuine valorisation route. Using it in a binder that cracks and is replaced is not. The inventory cannot settle life-cycle questions alone, but it identifies the condition, complete and stable reaction, on which any favourable assessment depends.\n\nThe strongest objection to a stoichiometric screen is that real binders are kinetic systems, and the objection is correct but incomplete. Kinetics decides when phases form; stoichiometry decides how much can form and how much water it will take. Engineering failures in this family usually involve amounts and timing together: too much ettringite, too late, with too little water early and too much later. A framework that quantifies amounts exposes the timing questions worth testing, instead of testing blindly.\n\nTransport properties follow phase assemblage and curing together. Ettringite-rich, well-cured binders show low permeability and good resistance to chloride ingress, while the same recipe dry-cured microcracks and admits chlorides quickly. Electrical resistivity measurements on ettringite binders confirm that saturation state dominates readings, warning against importing Portland cement durability thresholds uncritically [8]. Durability claims for sulfoaluminate systems should therefore always carry curing and M alongside the test result.\n\nRepair compatibility is a final practical test. A high-M repair mortar bonded to old Portland concrete expands against a stiff substrate and can delaminate if expansion is restrained unevenly. A low-M mortar may shrink away from the interface. The correct M for repair is the one whose length change matches the substrate and exposure, verified in composite specimens, not the one with highest cube strength. The inventory frames that choice by linking M to volume filling and water demand before composite testing begins.\n\nCost and carbon comparisons should be made per unit of performance delivered over service life. A high-M binder that compensates shrinkage and avoids joints may justify its gypsum content and curing demand. A low-M binder that needs no special curing may win for ordinary elements. The inventory supplies the chemical quantities, bound water, phase volumes and residual sulfate, that such comparisons need in order to be more than price per tonne."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to show what the calcium sulfate to ye'elimite molar ratio M commits a calcium sulfoaluminate binder to, in ettringite, monosulfate, aluminium hydroxide and bound water. The method combined the two limiting ye'elimite hydration reactions with a lever-rule inventory per kilogram of ye'elimite, using gypsum as sulfate source and checking mass closure at each ratio. The results show a linear exchange: raising M converts ye'elimite from the monosulfate route to the ettringite route in fixed proportion, while aluminium hydroxide output stays constant.\n\nThe central result is the water demand. Bound water climbs from 0.531 kilograms per kilogram of ye'elimite at M equal to zero to 1.004 kilograms at M equal to 2, where full ettringite formation needs a water to binder ratio near 0.64 before pore water. Sulfate dosage is therefore a water and volume decision as much as a phase decision. Binders designed only by strength, at ordinary water contents, risk self-desiccation with unreacted ye'elimite and gypsum held in reserve.\n\nThe conclusion for practice is that M, sulfate carrier and water to binder ratio form one inseparable specification. Gypsum and anhydrite at equal M reach the same assemblage on different calendars, with different expansion risk. Surplus sulfate above M equal to 2 must be justified by restraint or by a demonstrated secondary sink. Alkali level and curing temperature bound the window in which ettringite, once promised by the recipe, actually survives.\n\nThis inventory contributes a transparent first screen before calorimetry, diffraction and expansion testing. It will not replace thermodynamic modelling of a full clinker, nor length-change measurement under restraint. Its value is earlier and simpler: it stops chemically impossible expectations at the dosing desk. A formulator who states M, checks bound water against mixing water and names the sulfate carrier has already avoided the commonest sulfoaluminate failures. The remaining questions, of timing, temperature and belite interaction, then become experiments with a clear baseline rather than surprises.\n\nThree design rules summarise the contribution. First, state M and the sulfate carrier whenever a sulfoaluminate binder is specified, because mass percentage alone does not define the chemistry. Second, check mixing and curing water against bound water at that M, remembering that full ettringite formation binds about one kilogram of water per kilogram of ye'elimite. Third, treat any sulfate above M equal to 2, and any unreacted ye'elimite left by water starvation, as a latent expansion inventory that must be justified or removed.\n\nThe study also clarifies why the literature sometimes disagrees with itself. Studies at different M, with different carriers, water contents, alkali levels and curing temperatures are studies of different binders, even when the clinker name is shared. Replotting reported assemblages against M would test the lever rule across laboratories and expose where carbonate, belite or admixtures move systems off the line. That meta-analysis is a natural next step, and the inventory supplies its axes.\n\nFuture work should couple the inventory to measured kinetics for each carrier, so that the calendar of ettringite formation can be predicted alongside its amount. Expansion under restraint, at controlled humidity, remains the decisive performance test for high-M systems. Alkali limits deserve the same treatment, since moderate alkali accelerates reaction while extreme alkali abolishes ettringite. Each extension starts from the same balance sheet rather than replacing it.\n\nIn closing, ye'elimite hydration rewards those who count in moles. The sulfate molar ratio decides whether the binder builds ettringite or monosulfate, how much water it will bind, how much volume it will fill and how much reactive material it may carry into service. Those are the decisions on which strength, expansion and durability all depend. Counting them first is not a substitute for testing; it is what makes testing interpretable.\n\nFor the specification writer, the message compresses to one line: no sulfoaluminate binder is fully described until its sulfate molar ratio, carrier and curing water are stated. Those three entries predict the phase assemblage, bound water and latent inventory that every performance test then samples. Omitting them makes results irreproducible in principle, however carefully the tests themselves are performed.\n\nOne sentence can carry the whole argument to a design meeting: sulfate molar ratio decides what the binder becomes, water decides whether it finishes becoming it, and temperature decides whether it stays that way. Every detailed clause in a specification is an elaboration of those three decisions."
+    }
+  ],
+  "slug": "yeelimite-hydration-sulfate-molar-ratio-ettringite-monosulfate-water-demand",
+  "tables": [
+    {
+      "caption": "Table 1. Lever-rule inventory per kilogram of ye'elimite with gypsum as sulfate source",
+      "rows": [
+        [
+          "M ratio",
+          "Gypsum kg",
+          "Bound water kg",
+          "Ettringite kg",
+          "Monosulfate kg",
+          "AH3 kg",
+          "Minimum water/binder"
+        ],
+        [
+          "0",
+          "0.000",
+          "0.531",
+          "0.000",
+          "1.020",
+          "0.511",
+          "0.531"
+        ],
+        [
+          "0.5",
+          "0.141",
+          "0.649",
+          "0.514",
+          "0.765",
+          "0.511",
+          "0.569"
+        ],
+        [
+          "1.0",
+          "0.282",
+          "0.768",
+          "1.028",
+          "0.510",
+          "0.511",
+          "0.599"
+        ],
+        [
+          "1.5",
+          "0.423",
+          "0.886",
+          "1.542",
+          "0.255",
+          "0.511",
+          "0.622"
+        ],
+        [
+          "2.0",
+          "0.564",
+          "1.004",
+          "2.057",
+          "0.000",
+          "0.511",
+          "0.642"
+        ],
+        [
+          "2.5",
+          "0.705",
+          "1.004",
+          "2.057",
+          "0.000",
+          "0.511",
+          "0.589 plus residual gypsum"
+        ]
+      ],
+      "source": "Author stoichiometric calculation from the two limiting hydration reactions stated in Theoretical Background"
+    },
+    {
+      "caption": "Table 2. Design reading of the sulfate molar ratio",
+      "rows": [
+        [
+          "M range",
+          "Dominant assemblage",
+          "Main opportunity",
+          "Main risk"
+        ],
+        [
+          "0 to 0.5",
+          "Monosulfate and AH3",
+          "Rapid hardening, low water demand",
+          "Low shrinkage compensation"
+        ],
+        [
+          "0.5 to 1.5",
+          "Ettringite plus monosulfate",
+          "Balanced strength and volume filling",
+          "Partial self-desiccation at low water content"
+        ],
+        [
+          "1.5 to 2",
+          "Ettringite dominant",
+          "Shrinkage compensation, early strength",
+          "Expansion after stiffening, high water demand"
+        ],
+        [
+          "Above 2",
+          "Ettringite plus residual gypsum",
+          "Self-stressing under restraint",
+          "Delayed expansion on wetting"
+        ]
+      ],
+      "source": "Author synthesis of the inventory in Table 1 with expansion, alkali and temperature evidence cited in the text"
+    }
+  ],
+  "title": "Ye'elimite hydration and the sulfate molar ratio: ettringite, monosulfate and water demand"
+}
