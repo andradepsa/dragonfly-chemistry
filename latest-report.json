@@ -1,44 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "redox-potential-paint-coating-environmental-fate",
-      "title": "Redox potential in paint coating: environmental fate",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T20:54:20Z",
-      "published_long": "24 December 2026, 20:54 UTC (GMT)",
-      "abstract": "The objective of this article is to explain redox potential in paint coating, with environmental fate treated as a controlling influence. The system studied is paint coating, encountered in cured polymer coatings outdoors, where electron transfer and oxidation state interact. The method is a structured review and quantitative analysis of recognised scientific sources, selected by explicit criteria. Results show that electrode potential centres near 0.877 volts under reference conditions, shifting measurably as release pathway varies across contained use to open discharge. Evidence from independent methods agrees on the direction and approximate magnitude of the effect in paint coating. The analysis also identifies boundary conditions where simple models of redox potential fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts redox potential in paint coating reliably inside stated limits. Therefore practitioners should demand conditions and uncertainty alongside every claim about electrode potential. This account contributes a reusable evidential discipline for redox potential, joining electron transfer, standard electrode potential and environmental fate in one chain.",
-      "keywords": [
-        "redox potential",
-        "paint coating",
-        "environmental fate",
-        "electron transfer",
-        "chemistry"
-      ],
-      "code": "8AuzWqozl7I9"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "enzyme-kinetics-lake-sediment-scale-up-constraints.json",
-      "reasons": [
-        "theme already published or too similar to published 'catalysis-lake-sediment-reproducibility' title 'Catalysis in lake sediment: reproducibility' (title word overlap 50%/22%, must be under 40%; shared words: ['lake', 'sediment']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'catalysis-glacier-meltwater-scale-up-constraints' title 'Catalysis in glacier meltwater: scale-up constraints' (title word overlap 50%/30%, must be under 40%; shared words: ['constraints', 'scale', 'up']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enzyme-kinetics-lake-sediment-scale-up-constraints | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'catalysis-lake-sediment-reproducibility' title 'Catalysis in lake sediment: reproducibility' (title word overlap 50%/22%, must be under 40%; shared words: ['lake', 'sediment']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'catalysis-glacier-meltwater-scale-up-constraints' title 'Catalysis in glacier meltwater: scale-up constraints' (title word overlap 50%/30%, must be under 40%; shared words: ['constraints', 'scale', 'up']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94406,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-8AuzWqozl7I9"
-  ]
+  "code_check": []
 }
