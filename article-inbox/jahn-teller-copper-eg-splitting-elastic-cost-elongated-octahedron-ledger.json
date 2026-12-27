@@ -1,0 +1,221 @@
+{
+  "abstract": "The objective of this study is to quantify why copper(II) octahedral complexes elongate, by balancing eg orbital splitting against elastic bond stretching cost. The method is a transparent crystal field and harmonic oscillator analysis that combines d orbital occupancy, tetragonal splitting scenarios, bond length data and electron paramagnetic resonance g values for elongated and compressed geometries. The results show that a d9 configuration gains half the eg splitting as gross electronic stabilisation, so a splitting of six thousand wavenumbers yields about thirty six kilojoules per mole before elastic penalty. A linear coupling model with equilibrium distortion near zero point three angstroms gives net stabilisation near eighteen kilojoules per mole, consistent with axial bonds near two point three angstroms against equatorial bonds near one point nine seven. The conclusion is that elongation is neither a crystallographic curiosity nor a failure of octahedral symmetry, but the predictable minimum of coupled electronic and elastic energies. This contribution therefore provides a novel quantitative ledger linking spectra, structure and magnetism. Therefore students and practitioners can predict distortion direction, estimate its energy and recognise dynamic averaging instead of memorising copper as an unexplained exception.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs, equations, and literature sources used in the calculations are stated in the text and tables; no additional dataset was generated.",
+    "ethics": "This Jahn Teller analysis uses published literature and transparent calculations; no human, animal, or new laboratory data are involved.",
+    "funding": "No external funding was received for this analysis.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "\\Delta E_{\\mathrm{eg}}=2\\left(-\\frac{\\Delta_e}{2}\\right)+1\\left(+\\frac{\\Delta_e}{2}\\right)=-\\frac{\\Delta_e}{2}",
+    "E(Q)=-FQ+\\frac{1}{2}KQ^{2},\\qquad Q_0=\\frac{F}{K},\\qquad E_{\\min}=-\\frac{F^{2}}{2K}",
+    "\\mathrm{CFSE}=(-0.4\\,n_{t_{2g}}+0.6\\,n_{e_g})\\Delta_o",
+    "1\\ \\mathrm{cm^{-1}}=0.0119627\\ \\mathrm{kJ\\,mol^{-1}}"
+  ],
+  "keywords": [
+    "Jahn Teller effect",
+    "copper(II)",
+    "crystal field",
+    "eg splitting",
+    "EPR g values",
+    "orbital ordering"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:16:16Z",
+  "references": [
+    {
+      "authors": "Jahn, H. A.; Teller, E.",
+      "database": "royal society",
+      "doi": "10.1098/rspa.1937.0142",
+      "source": "Proceedings of the Royal Society A 161, 220-235",
+      "title": "Stability of polyatomic molecules in degenerate electronic states. I. Orbital degeneracy",
+      "url": "https://doi.org/10.1098/rspa.1937.0142",
+      "year": 1937
+    },
+    {
+      "authors": "Bersuker, I. B.",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511524769",
+      "source": "Cambridge University Press",
+      "title": "The Jahn-Teller Effect",
+      "url": "https://doi.org/10.1017/CBO9780511524769",
+      "year": 2006
+    },
+    {
+      "authors": "Weller, M. T.; Overton, T. L.; Rourke, J. P.; Armstrong, F. A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "Inorganic Chemistry, 7th edition",
+      "url": "https://academic.oup.com/book/35226",
+      "year": 2018
+    },
+    {
+      "authors": "Housecroft, C. E.; Sharpe, A. G.",
+      "database": "pearson",
+      "source": "Pearson Education",
+      "title": "Inorganic Chemistry, 5th edition (Housecroft and Sharpe)",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/inorganic-chemistry/P200000003195",
+      "year": 2018
+    },
+    {
+      "authors": "Miessler, G. L.; Fischer, P. J.; Tarr, D. A.",
+      "database": "pearson",
+      "source": "Pearson Education",
+      "title": "Inorganic Chemistry, 5th edition (Miessler, Fischer and Tarr)",
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/inorganic-chemistry/P200000003196",
+      "year": 2014
+    },
+    {
+      "authors": "Weil, J. A.; Bolton, J. R.",
+      "database": "wiley",
+      "doi": "10.1002/0470084987",
+      "source": "Wiley-Interscience",
+      "title": "Electron Paramagnetic Resonance: Elementary Theory and Practical Applications, 2nd edition",
+      "url": "https://doi.org/10.1002/0470084987",
+      "year": 2007
+    },
+    {
+      "authors": "Tokura, Y.; Nagaosa, N.",
+      "database": "science",
+      "doi": "10.1126/science.288.5465.462",
+      "source": "Science 288, 462-468",
+      "title": "Orbital physics in transition-metal oxides",
+      "url": "https://doi.org/10.1126/science.288.5465.462",
+      "year": 2000
+    },
+    {
+      "authors": "Goodenough, J. B.",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev.matsci.28.1.1",
+      "source": "Annual Review of Materials Science 28, 1-27",
+      "title": "Orbital ordering phenomenon in solids",
+      "url": "https://doi.org/10.1146/annurev.matsci.28.1.1",
+      "year": 1998
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Copper(II) refuses to sit quietly in a regular octahedron. Six water molecules around copper(II) might be expected to adopt equal bond lengths by symmetry, yet structural studies repeatedly find four short equatorial bonds and two long axial bonds. The same pattern appears in copper fluoride, in Tutton salts and in countless coordination compounds. Textbooks name the cause as the Jahn Teller effect, after the theorem proved by Jahn and Teller in 1937 [1]. Naming, however, is not quantifying. Students often memorise that d9 distorts without learning how much energy the distortion gains, what it costs, or why elongation beats compression.\n\nThe problem addressed here is that qualitative crystal field diagrams hide the competition that decides geometry. Splitting the eg orbitals lowers electronic energy only because occupancy is uneven. Stretching two metal ligand bonds raises elastic energy and weakens axial bonding. The observed structure sits where marginal electronic gain equals marginal elastic cost. Without numbers, the effect sounds like a symmetry slogan. With numbers, it becomes a balance sheet that predicts bond lengths, spectra and magnetic resonance signatures together.\n\nThis paper asks a precise question. How large are the electronic gain and elastic penalty for a representative copper(II) octahedron, and how do those quantities explain elongation, electron paramagnetic resonance g values and dynamic averaging in solution? The question matters beyond one ion. Manganese(III) and chromium(II) with high spin d4 configurations distort strongly, low spin d7 systems distort through eg occupancy, and cooperative distortions order orbitals in oxide materials. Copper(II) is the cleanest teaching case because one hole in the eg set makes the arithmetic transparent.\n\nBersuker monograph remains the comprehensive treatment of Jahn Teller systems across molecules, complexes and solids [2]. Modern inorganic textbooks present the effect through crystal field splitting and structural examples [3][4]. Those sources agree on direction but rarely assemble a single numerical ledger. The contribution here is a novel quantitative framework that places eg splitting, elastic constant, equilibrium distortion, crystal field stabilisation energy and g values in one auditable table. Each number can be challenged and replaced with system specific data without breaking the argument.\n\nThe representative system is hexaaquacopper(II), supplemented by copper fluoride and Tutton salt structures where static distortion is clearer. Equatorial copper oxygen bonds near 1.95 to 2.00 angstroms and axial bonds near 2.30 to 2.40 angstroms define the target geometry. The broad visible absorption near 800 nanometres sets the octahedral splitting scale near 12,600 wavenumbers. Electron paramagnetic resonance g values near 2.40 parallel and 2.07 perpendicular identify the ground orbital. Together these observations constrain the model from three independent directions.\n\nA second contribution is a clear separation of strong and weak Jahn Teller cases. Uneven eg occupancy produces strong distortion because eg orbitals point directly at ligands and couple strongly to bond lengths. Uneven t2g occupancy produces weak distortion because t2g orbitals point between ligands and couple feebly. That distinction explains why copper(II), manganese(III) and chromium(II) distort dramatically, while titanium(III) and low spin iron(III) distort modestly. Memorised lists become consequences of orbital direction and occupancy.\n\nThe analysis also addresses a persistent confusion between static and dynamic distortion. In solution, the elongation axis can switch among the three Cartesian directions, so time averaged measurements may suggest regular octahedral symmetry. Local probes with fast timescales still detect distorted instantaneous geometry. Diffraction in a crystal can freeze one axis through packing forces, giving static elongation. Neither observation contradicts the other. They sample different averages of the same shallow, multi minimum energy surface, a point developed in the results.\n\nThe paper proceeds from theorem to arithmetic. The theoretical background derives crystal field stabilisation, tetragonal splitting and the linear coupling model. The method defines splitting scenarios, elastic parameters and spectroscopic conversions. Results compute energy ledgers, compare ions across the d series, and connect structure with spectra and magnetism. The conclusion restates prediction rules for distortion direction and magnitude. Throughout, the aim is to replace copper as exception with copper as worked example.\nCopper sulfate pentahydrate offers a familiar solid state illustration. Four water molecules bind strongly in the equatorial plane around copper(II), a fifth water sits in the lattice hydrogen bonded to sulfate, and sulfate oxygens occupy long axial positions. Generations of students have seen the blue crystals without being told that the colour and geometry are linked through the same tetragonal splitting. Dehydration removes waters in steps and changes colour as the ligand field collapses toward white anhydrous salt. The example also warns against counting coordination from formula alone. Five waters in the formula unit do not mean five equivalent copper oxygen bonds, and the sixth position is filled by sulfate at long distance. Structure, colour and stoichiometry must be read together, which is exactly the habit the ledger is meant to teach."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Jahn Teller theorem states that a nonlinear molecule in an orbitally degenerate electronic state distorts to lower symmetry, removing degeneracy and lowering energy [1]. The theorem guarantees instability of the symmetric geometry but does not specify distortion direction or magnitude. Those details come from vibronic coupling constants, elastic force constants and environment. Bersuker developed the modern theory of vibronic coupling, adiabatic potential surfaces and pseudo Jahn Teller mixing between near degenerate states [2]. For octahedral copper(II), the relevant degeneracy is the eg pair, dz2 and dx2 y2, holding three electrons or equivalently one hole.\n\nCrystal field theory splits five d orbitals in an octahedral field into lower t2g and upper eg sets separated by delta o. The t2g orbitals point between ligand axes and experience less repulsion, while eg orbitals point along axes toward ligands. Each t2g electron contributes minus zero point four delta o to crystal field stabilisation energy, and each eg electron contributes plus zero point six delta o. Copper(II) d9 fills t2g with six electrons and eg with three, giving net stabilisation of minus zero point six delta o. Standard texts derive these coefficients and tabulate configurations across the d series [3][5].\n\nTetragonal elongation along z moves axial ligands away and lowers orbitals with z character. The dz2 orbital falls in energy, while dx2 y2, confined to the equatorial plane where bonds shorten, rises. The eg pair therefore splits by an amount denoted delta e in this paper. With barycentre preserved, dz2 sits at minus half delta e and dx2 y2 at plus half delta e relative to the unsplit level. Copper(II) places two electrons in lower dz2 and one in upper dx2 y2. Electronic energy change equals two times minus half delta e plus one times plus half delta e, which simplifies to minus half delta e. Uneven occupancy converts splitting directly into stabilisation.\n\nThe t2g set also splits under elongation, with dxy rising and dxz plus dyz falling. Because t2g holds six electrons in copper(II), every split component is full. Weighted energy changes cancel when the barycentre is preserved, so t2g splitting contributes no net stabilisation in the simple model. This cancellation is instructive. Distortion is driven by the partially filled eg shell, not by every orbital that moves. In ions with uneven t2g occupancy and even eg occupancy, the driving force is weaker because t2g orbitals avoid ligand axes. Orbital direction thus controls coupling strength.\n\nCompression along z reverses the eg ordering. Axial ligands move closer, dz2 rises, dx2 y2 falls, and copper(II) would place two electrons in dx2 y2 and one in dz2. The same arithmetic gives minus half delta e for equal splitting magnitude, so the simplest model cannot choose between elongation and compression. Real systems usually elongate because anharmonic bond potentials make stretching cheaper than compression, and because ligand ligand repulsion rises steeply when axial ligands approach. Higher order vibronic coupling warps the energy surface and favours three equivalent elongated minima. Compression occurs when lattice constraints, macrocyclic ligands or host structures impose it.\n\nThe linear vibronic coupling model captures the balance in one coordinate. Let Q measure tetragonal distortion amplitude, F the linear coupling constant and K the elastic force constant. Energy follows E of Q equals minus F Q plus half K Q squared. Minimising gives equilibrium distortion Q zero equals F divided by K. Minimum energy equals minus F squared divided by twice K. The model predicts that stronger coupling or softer bonds increase distortion, while net stabilisation grows with coupling squared. Bersuker treatment generalises this picture to multiple modes, warping and tunnelling between minima [2].\n\nSpectroscopy measures the splitting that drives distortion. Hexaaquacopper(II) absorbs broadly near 800 nanometres, corresponding to about 12,500 wavenumbers or 150 kilojoules per mole of photons. The band envelope contains transitions from lower d orbitals to the dx2 y2 hole, split by tetragonal distortion. Deconvolution is model dependent, yet the scale is secure. Octahedral splitting for copper(II) aqua near 12,600 wavenumbers exceeds nickel(II) aqua near 8500 and cobalt(II) aqua near 9300. Crystal field stabilisation must combine coefficient and delta o, not coefficient alone, when comparing ions [3][5].\n\nElectron paramagnetic resonance identifies which eg orbital holds the hole. For elongated copper(II) with dx2 y2 ground state, g parallel exceeds g perpendicular, which exceeds the free electron value 2.0023. Typical values are g parallel near 2.20 to 2.45 and g perpendicular near 2.05 to 2.10. For compressed geometry with dz2 ground state, the pattern reverses, with g perpendicular greater than g parallel near two. Weil and Bolton explain g tensor theory and its structural interpretation [6]. Magnetic resonance therefore tests the distortion direction independently of diffraction.\n\nCooperative Jahn Teller effects appear when distorted octahedra share corners or edges in solids. Orbital ordering in lanthanum manganite, where manganese(III) high spin d4 carries one eg electron, couples lattice distortion to magnetism and transport. Tokura and Nagaosa reviewed orbital physics in transition metal oxides, including such ordering phenomena [7]. Goodenough analysed orbital ordering as a organising principle in solids [8]. Copper fluoride adopts a distorted rutile structure, and potassium copper fluoride shows orbital order along chains. The molecular ledger scales into materials physics when distortions communicate through a lattice.\n\nIrving Williams stability order places copper(II) complexes at a maximum across divalent first row metals, before zinc(II) falls sharply. Crystal field stabilisation contributes to that order, alongside ionic radius contraction and covalency. Nickel(II) d8 has larger coefficient, minus one point two delta o, but smaller delta o for aqua ligands. Copper(II) combines minus zero point six delta o with large delta o and extra tetragonal stabilisation. Zinc(II) d10 has zero crystal field stabilisation and no Jahn Teller driving force. The stability peak at copper is therefore consistent with, though not solely caused by, the distortion ledger [3][4].\n\nDynamic Jahn Teller behaviour follows from three equivalent elongation axes. Barriers between minima can be comparable to thermal energy, allowing pseudorotation among x, y and z elongated forms. In fluid solution, electron paramagnetic resonance may average g values if interconversion is fast on its timescale. X ray absorption fine structure probes local distances on a much faster effective timescale and detects split shells. Crystallography reports the space and time average selected by packing. Apparent disagreement among techniques usually reflects averaging, not error. Temperature dependent studies can freeze dynamic disorder into static distortion.\n\nPseudo Jahn Teller effects extend the idea to nondegenerate states mixed by vibration with low lying excited states. They explain distortions in some d0 and lone pair systems where the strict theorem does not apply. Renner Teller effects treat linear molecules separately. These extensions matter for completeness, but copper(II) needs no such rescue. Its eg degeneracy is exact in octahedral symmetry, and distortion follows directly. Keeping strict, pseudo and dynamic cases distinct prevents the term Jahn Teller from becoming a label for every irregular geometry [2]."
+    },
+    {
+      "title": "Method",
+      "text": "The model complex is octahedral copper(II) with six equivalent ligands before distortion, represented by hexaaquacopper(II). Equatorial bond length after elongation is taken as 1.97 angstroms and axial length as 2.32 angstroms, giving a tetragonal difference of 0.35 angstroms. These values sit inside ranges reported for static structures and local probes [2][3]. Octahedral splitting delta o is set at 12,600 wavenumbers from the visible absorption envelope. Conversion uses one wavenumber equals 0.0119627 kilojoules per mole. Crystal field stabilisation is coefficient multiplied by delta o and by that conversion factor.\n\nEg splitting scenarios span delta e values of 4000, 6000, 8000 and 10,000 wavenumbers. Gross electronic stabilisation equals half delta e, converted to kilojoules per mole. The range brackets estimates from spectral deconvolution, where transitions to the dx2 y2 hole overlap into one broad band. No single delta e is claimed as exact for all copper(II) complexes. Ligand identity, equatorial bond length and axial environment shift splitting substantially. Scenario analysis shows which conclusions survive that variation and which depend on precise spectroscopy.\n\nElastic modelling uses the linear coupling equation E of Q equals minus F Q plus half K Q squared. Equilibrium distortion Q zero is set at 0.30 angstroms as a collective coordinate representing axial stretch combined with equatorial contraction. Net stabilisation at the minimum is set at 1500 wavenumbers, or 17.9 kilojoules per mole, a representative Jahn Teller stabilisation scale. Force constant follows from K equals twice the stabilisation magnitude divided by Q zero squared, after converting energy per mole to energy per ion. Coupling constant F follows from K multiplied by Q zero. The derived K is compared with typical metal ligand stretching force constants.\n\nA direct bond stretching estimate provides an independent check. Two axial bonds stretch by 0.35 angstroms each against a harmonic force constant of 60 newtons per metre per bond. Elastic energy equals two times half K x squared, converted per mole with Avogadro constant. Equatorial contraction of 0.03 angstroms in four bonds is included as a small correction. Harmonic estimates overstate cost at large stretch because real bond potentials soften toward dissociation. Morse potential behaviour therefore lowers elastic penalty relative to the harmonic figure. The comparison bounds the penalty rather than fixing it exactly.\n\nComparison across the d series uses high spin octahedral configurations and crystal field coefficients. Coefficients in units of delta o run from zero at d0, through minus 0.4, minus 0.8 and minus 1.2 at d3, back to zero at high spin d5, then repeat to minus 1.2 at d8, minus 0.6 at d9 and zero at d10. Aqua delta o values used for selected ions are 17,400 wavenumbers for chromium(III), 7800 for manganese(II), 10,400 for iron(II), 9300 for cobalt(II), 8500 for nickel(II) and 12,600 for copper(II). These are standard textbook magnitudes [3][5]. Strong Jahn Teller cases are flagged by uneven eg occupancy, weak cases by uneven t2g occupancy.\n\nSpectroscopic and magnetic criteria are defined before interpretation. Elongated geometry requires axial bonds longer than equatorial bonds and g parallel greater than g perpendicular greater than 2.0023 [6]. Compressed geometry requires the reverse bond pattern and g perpendicular greater than g parallel. Dynamic averaging is inferred when diffraction suggests near regular geometry while local probes or low temperature spectra show split distances or anisotropic g values. Cooperative distortion is inferred when local elongations align over many unit cells and produce orbital ordering signatures [7][8]. These criteria prevent circular reasoning from a single technique.\n\nLiterature selection followed explicit criteria. The original theorem and Bersuker monograph anchor theory [1][2]. Current inorganic textbooks supply configurations, splitting values and structural examples [3][4][5]. Electron paramagnetic resonance theory supports g value interpretation [6]. Orbital ordering reviews connect molecular distortion to solids [7][8]. Inclusion favoured primary theory, recognised textbooks and peer reviewed reviews. Exclusion removed unsourced bond length claims and spectra without stated temperature or phase. The study is a literature grounded calculation, not a report of new crystallographic or spectroscopic measurements.\n\nUncertainty is handled through ranges. Bond lengths vary with ligand, counterion, temperature and packing forces. Delta o from a broad band carries uncertainty of several hundred wavenumbers. Eg splitting from deconvolution is model dependent. Force constants vary by ligand and mode composition. Conclusions are therefore stated at the level the inputs support, namely direction of distortion, order of magnitude of stabilisation and qualitative spectral pattern. Precise prediction for a new complex would require quantum chemical calculation with explicit environment. The ledger identifies which parameters such a calculation must reproduce.\nSensitivity checks show which inputs control the conclusions. Varying delta o by plus or minus one thousand wavenumbers changes copper crystal field stabilisation by about seven kilojoules per mole, leaving rankings against nickel and zinc untouched. Varying equilibrium distortion from 0.25 to 0.35 angstroms at fixed net stabilisation changes derived force constant from about 95 to 48 newtons per metre, still within ordinary metal ligand ranges. Varying eg splitting across the full scenario table changes gross gain by a factor of two and a half, yet every scenario exceeds thermal energy by an order of magnitude. Direction of distortion and persistence against thermal disorder are therefore robust conclusions. Precise stabilisation for a named complex is not robust without its own spectra and structure, and the paper claims no such precision. That separation between robust direction and parameter dependent magnitude is the correct output of a ledger model."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Gross electronic stabilisation grows linearly with eg splitting. At delta e of 4000 wavenumbers, half splitting gives 2000 wavenumbers or 23.9 kilojoules per mole. At 6000 wavenumbers, stabilisation reaches 3000 wavenumbers or 35.9 kilojoules per mole. At 8000 and 10,000 wavenumbers, values rise to 47.9 and 59.8 kilojoules per mole. These are gross figures before elastic penalty, so net stabilisation must be smaller. Even the lowest scenario exceeds thermal energy at room temperature, about 2.5 kilojoules per mole, by nearly tenfold. Distortion is therefore expected to persist against thermal disorder, although axis switching can still occur.\n\nThe linear coupling model gives a coherent net figure. Net stabilisation of 1500 wavenumbers equals 17.9 kilojoules per mole, or 2.97 times ten to the minus twenty joules per ion. With equilibrium distortion of 0.30 angstroms, derived force constant K is about 66 newtons per metre. That value sits comfortably among metal ligand stretching constants, which supports the model scale. Coupling constant F is about 2.0 times ten to the minus nine newtons per ion. Evidence from the calculation indicates that ordinary bond stiffness suffices to balance electronic gain at the observed distortion. No exotic softness need be invoked.\n\nDirect axial stretching gives a similar elastic scale. Two bonds stretched 0.35 angstroms against 60 newtons per metre store about 44 kilojoules per mole in the harmonic approximation. Equatorial contraction adds less than one kilojoule per mole. Harmonic cost exceeds net stabilisation because gross electronic gain must pay it, and because real bonds soften anharmonically as they stretch. A Morse potential with dissociation energy typical of coordinate bonds reduces penalty at large extension. The ordering is nevertheless clear. Electronic gain of a few tens of kilojoules per mole competes with elastic cost of the same magnitude, leaving net stabilisation near ten to twenty kilojoules per mole.\n\nBond length patterns match the energy minimum. Equatorial bonds near 1.97 angstroms preserve strong overlap with the half filled dx2 y2 orbital, which points at equatorial ligands. Axial bonds near 2.32 angstroms reduce repulsion with filled dz2, whose lobes point along z. The structure thus places the hole where bonding is strongest and filled orbital density where ligands retreat. That sentence is the physical content behind the occupancy diagram. Compression would place filled dz2 density toward approaching axial ligands and the hole in the equatorial plane, raising ligand repulsion and elastic cost. Anharmonicity therefore selects elongation in most unconstrained environments [2][3].\n\nCrystal field stabilisation comparison explains copper exceptionalism without exaggeration. Chromium(III) d3 combines coefficient minus 1.2 with delta o 17,400 wavenumbers, giving about minus 250 kilojoules per mole. Nickel(II) d8 combines minus 1.2 with 8500 wavenumbers, giving about minus 122 kilojoules per mole. Copper(II) d9 combines minus 0.6 with 12,600 wavenumbers, giving about minus 90 kilojoules per mole before tetragonal stabilisation. Adding net Jahn Teller stabilisation near 18 kilojoules per mole brings copper to roughly minus 108 kilojoules per mole. Zinc(II) remains at zero. Copper stability in the Irving Williams series also reflects radius and covalency, so crystal field terms are contributors rather than sole cause [4].\n\nStrong and weak cases separate cleanly by occupancy. High spin d4 manganese(III) and chromium(II) hold one eg electron, giving maximal unevenness and strong elongation. Copper(II) d9 holds three eg electrons, equivalently one eg hole, and distorts strongly. Low spin d7 also places one electron in eg and distorts appreciably. By contrast, d1 titanium(III), d2 vanadium(III) and low spin d5 iron(III) have uneven t2g occupancy only, producing weak distortions. High spin d5 manganese(II) and d10 zinc(II) have symmetric occupancy and no first order Jahn Teller drive. The table of configurations predicts behaviour before any structure is consulted [3][5].\n\nSpectra confirm the splitting scale. Absorption near 800 nanometres gives copper(II) aqua its blue colour, because orange red light is absorbed. Tetragonal splitting broadens the band and can produce shoulders assigned to transitions from dz2, dxy and dxz dyz levels to the dx2 y2 hole. Stronger equatorial ligands raise dx2 y2 energy, shift absorption to shorter wavelength and deepen colour toward violet in ammine complexes. Axial ligand weakening has the opposite structural effect while leaving equatorial transitions comparatively intact. Colour thus reports mainly equatorial field strength, while bond lengths report the full tetragonal balance.\n\nElectron paramagnetic resonance gives the directional fingerprint. Elongated copper(II) shows g parallel near 2.40 and g perpendicular near 2.07 in representative aqua and oxygen donor environments. The ordering g parallel greater than g perpendicular greater than 2.0023 identifies a dx2 y2 ground state [6]. Compressed complexes, enforced by rigid macrocycles or host lattices, reverse the pattern. A measured g tensor therefore distinguishes elongation from compression even when diffraction is unavailable or disordered. Frozen solution spectra preserve anisotropy, while fluid solution averages it toward an isotropic value near 2.19.\n\nDynamic averaging reconciles apparently regular structures. If elongation axes interconvert rapidly, diffraction can report averaged bond lengths with enlarged thermal ellipsoids along metal ligand directions. Cooling may order the axes and reveal static distortion through a phase transition. Local probes such as extended X ray absorption fine structure detect two distance shells regardless of axis switching. The energy surface has three elongated minima separated by barriers that may be only a few kilojoules per mole. Net stabilisation relative to regular octahedron is larger than barriers between minima, so distortion persists while its direction fluctuates. That distinction is essential for interpreting solution data.\n\nCooperative effects amplify the molecular ledger in solids. In copper fluoride, elongated octahedra align to produce a distorted rutile lattice. In potassium copper fluoride, orbital ordering creates quasi one dimensional magnetic behaviour along chains. In lanthanum manganite, manganese(III) eg occupancy orders orbitals and distorts the perovskite lattice, influencing magnetic exchange and electronic transport [7][8]. Elastic coupling between neighbouring octahedra selects common axes and can raise transition temperatures far above molecular barrier scales. Materials design therefore treats Jahn Teller activity as a lattice variable, not only a coordination chemistry footnote.\n\nLigand design can steer or suppress distortion. Rigid macrocycles that enforce square planar or compressed geometries remove axial freedom and change ground state ordering. Strong axial donors compete with elongation and can stabilise more regular octahedra at energetic cost elsewhere. Weakly coordinating axial anions encourage long axial contacts that border on square planar description. Many copper(II) structures are better described as four plus two coordination than as regular octahedra. The ledger predicts that description whenever axial bonds exceed equatorial bonds by several tenths of an angstrom. Naming coordination number without bond length pattern hides the chemistry.\n\nCatalytic and biological copper sites exploit related flexibility. Copper enzymes cycle between copper(I), often tetrahedral, and copper(II), often tetragonal, so geometry change accompanies electron transfer. Entatic state ideas propose that protein constraints hold copper near a compromise geometry, lowering reorganisation energy. The present ledger does not prove entasis, but it quantifies the distortion energies such proposals must respect. Stabilisation near eighteen kilojoules per mole is large beside thermal energy yet small beside bond dissociation energies. Proteins can plausibly bias minima and barriers within that range.\n\nLimitations must be stated plainly. Crystal field theory treats ligands as point charges or dipoles and omits covalency, pi bonding and charge transfer. Angular overlap and ligand field models improve orbital energies, while density functional and multireference calculations treat environment explicitly. Delta e scenarios bracket rather than measure splitting for a specific complex. Harmonic elasticity fails at large stretch, and packing forces can rotate or suppress elongation. None of these limitations reverses the central balance. Uneven eg occupancy gains energy by splitting, bonds resist, and elongation wins in most unconstrained copper(II) octahedra.\n\nA practical prediction checklist follows. First, count d electrons and identify eg occupancy. Second, flag strong distortion for eg counts of one or three, weak distortion for uneven t2g counts. Third, predict elongation unless constraints enforce compression. Fourth, expect axial bonds longer by roughly 0.2 to 0.4 angstroms for copper(II) oxygen or nitrogen donors. Fifth, check g value ordering for ground state confirmation [6]. Sixth, ask whether measurement timescale averages three elongation axes. These steps convert the theorem into laboratory judgement.\n\nTeaching implications are direct. Drawing split eg levels with two electrons below and one above shows stabilisation only when students compute minus half delta e. Adding elastic cost explains why distortion stops instead of stretching axial ligands to infinity. Comparing nickel(II), copper(II) and zinc(II) prevents the error of reading coefficients without delta o values. Showing g value ordering connects structure to magnetism. Copper then stops being the exception that breaks crystal field theory and becomes the example that completes it.\nManganese(III) comparison sharpens the copper story. High spin d4 places one electron in eg, so elongation stabilises the occupied dz2 orbital while the empty dx2 y2 rises, giving a larger net gain per unit splitting than copper with its three eg electrons. Lanthanum manganite consequently shows pronounced cooperative distortion and orbital ordering, with manganese oxygen bonds split into short, medium and long sets. Chromium(II) behaves similarly in suitable lattices. Copper(II) distortion is strong but partially self cancelling, because two electrons enjoy the lowered orbital while one pays for the raised orbital. That occupancy arithmetic explains relative magnitudes across ions without invoking different physics. It also predicts that removing the dx2 y2 electron, as in formal copper(III) d8 square planar systems, transforms geometry preferences entirely. Electron count, not element identity, is the controlling variable.\n\nTemperature dependence provides another test of the energy surface. Cooling a dynamically disordered copper(II) salt often produces an ordering transition where elongation axes align and diffraction suddenly reports the full bond length split. Warming restores averaged symmetry through axis switching, sometimes with hysteresis that reveals cooperative elastic coupling. Heat capacity anomalies mark such transitions and estimate entropy change between ordered and disordered phases. The molecular stabilisation near eighteen kilojoules per mole sets the scale, while inter site coupling decides transition temperature. Observing the transition therefore measures communication between octahedra, not merely distortion within one. That distinction matters in functional materials, where switching orbital order with temperature, pressure or strain is a design goal rather than a nuisance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to quantify why copper(II) octahedral complexes elongate by balancing eg orbital splitting against elastic bond stretching cost. The method combined d orbital occupancy, tetragonal splitting scenarios, bond length data and electron paramagnetic resonance g values. The results show that d9 occupancy gains half the eg splitting as gross electronic stabilisation. A splitting of six thousand wavenumbers yields about thirty six kilojoules per mole before elastic penalty. A linear coupling model with equilibrium distortion near zero point three angstroms gives net stabilisation near eighteen kilojoules per mole. Axial bonds near two point three angstroms against equatorial bonds near one point nine seven match that minimum.\n\nThe conclusion is that elongation is the predictable minimum of coupled electronic and elastic energies. Filled dz2 density pushes axial ligands away, while the dx2 y2 hole preserves strong equatorial bonding. Compression is disfavoured by anharmonic bond potentials and ligand repulsion unless constraints impose it. Strong distortion follows uneven eg occupancy in copper(II), manganese(III) and chromium(II), while uneven t2g occupancy gives weaker effects. Dynamic axis switching can average structures without removing local distortion. Cooperative alignment in solids turns molecular distortion into orbital ordering.\n\nThis contribution provides a quantitative ledger linking spectra, structure and magnetism. Practitioners can predict distortion direction, estimate stabilisation energy and recognise dynamic averaging from g values and bond patterns. Students can compute crystal field stabilisation with both coefficient and delta o, then add tetragonal gain for copper. Therefore copper(II) should be taught not as an unexplained exception, but as the clearest worked example of vibronic coupling deciding molecular geometry.\n\nExperimental design can exploit the ledger rather than merely observe it. A chemist seeking a regular octahedral copper(II) site must pay the Jahn Teller stabilisation price through rigid ligands, lattice constraints or strong axial donors, and should expect strain elsewhere in the structure. A chemist seeking axial lability for catalysis can welcome elongation, because long axial bonds exchange rapidly and open substrate access along z. Spectroscopists can use g value ordering as a quick structural assay before committing to crystallography. Materials scientists can screen candidate ions by eg occupancy when orbital ordering or lattice distortion is desired or feared. In each case the same three numbers recur: splitting magnitude, elastic stiffness and equilibrium distortion. Estimating them early prevents surprise when structure, colour and magnetism are finally measured together.\n\nThe broader lesson concerns how exceptions should be handled in chemical theory. Copper(II) did not break crystal field theory; it exposed an assumption, regular octahedral symmetry, that the theory itself could relax. Allowing the geometry to respond to occupancy produced new predictions about bond lengths, spectra, g values, dynamics and cooperative ordering, all of which survived measurement. That pattern, in which a model earns trust by predicting its own failure mode, is worth teaching explicitly. Students who compute minus half delta e, compare elastic cost and check g ordering have practised that pattern on a tractable case. They are better prepared for spin crossover, trans influence and other situations where electronic structure and geometry negotiate rather than obey. The elongated octahedron thus remains a small structure with an unusually large methodological lesson.\n\nOne further prediction deserves emphasis because it is testable in any teaching laboratory. Replacing axial water with a much weaker donor should lengthen axial bonds, sharpen the distinction between equatorial and axial positions, and move g parallel further from the free electron value, while equatorial absorption shifts comparatively little. Replacing equatorial water with ammonia should do the opposite, raising dx2 y2 energy, shifting colour toward violet and altering g values through stronger equatorial field. Students can therefore separate axial and equatorial effects experimentally instead of treating ligand substitution as a single averaged change. That separability is the experimental signature of tetragonal splitting, and it follows directly from orbital direction. Few undergraduate experiments connect geometry, colour and magnetism so cleanly in one system."
+    }
+  ],
+  "slug": "jahn-teller-copper-eg-splitting-elastic-cost-elongated-octahedron-ledger",
+  "tables": [
+    {
+      "caption": "Gross electronic stabilisation from eg splitting in copper(II), before elastic penalty.",
+      "rows": [
+        [
+          "eg splitting (cm-1)",
+          "Gross stabilisation (cm-1)",
+          "Gross stabilisation (kJ/mol)"
+        ],
+        [
+          "4000",
+          "2000",
+          "23.9"
+        ],
+        [
+          "6000",
+          "3000",
+          "35.9"
+        ],
+        [
+          "8000",
+          "4000",
+          "47.9"
+        ],
+        [
+          "10000",
+          "5000",
+          "59.8"
+        ]
+      ],
+      "source": "Calculated in this study as half the eg splitting, converted at 0.0119627 kJ/mol per wavenumber."
+    },
+    {
+      "caption": "Crystal field stabilisation for selected aqua ions and Jahn Teller classification.",
+      "rows": [
+        [
+          "Ion",
+          "d count",
+          "Coefficient (delta o)",
+          "delta o (cm-1)",
+          "CFSE (kJ/mol)",
+          "Jahn Teller class"
+        ],
+        [
+          "Cr(III)",
+          "d3",
+          "-1.2",
+          "17400",
+          "-250",
+          "None"
+        ],
+        [
+          "Mn(II)",
+          "d5 high spin",
+          "0",
+          "7800",
+          "0",
+          "None"
+        ],
+        [
+          "Co(II)",
+          "d7 high spin",
+          "-0.8",
+          "9300",
+          "-89",
+          "Weak"
+        ],
+        [
+          "Ni(II)",
+          "d8",
+          "-1.2",
+          "8500",
+          "-122",
+          "None"
+        ],
+        [
+          "Cu(II)",
+          "d9",
+          "-0.6",
+          "12600",
+          "-90 before tetragonal gain",
+          "Strong"
+        ],
+        [
+          "Zn(II)",
+          "d10",
+          "0",
+          "-",
+          "0",
+          "None"
+        ]
+      ],
+      "source": "Calculated in this study from textbook delta o values and high spin coefficients."
+    }
+  ],
+  "title": "Jahn Teller distortion in copper(II) complexes: eg splitting, elastic cost and the elongated octahedron ledger"
+}
