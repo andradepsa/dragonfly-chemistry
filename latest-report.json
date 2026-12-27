@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger",
+      "title": "Critical micelle concentration of surfactants: chain length, salt, Krafft temperature and measurement method",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:35:00Z",
+      "published_long": "27 December 2026, 00:35 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how critical micelle concentration depends on surfactant chain length, headgroup charge, added salt, temperature, and measurement method. The method combines micellisation thermodynamics, Gibbs adsorption, packing geometry, and published evidence for ionic and nonionic surfactants, with sodium dodecyl sulfate as a worked example. The analysis converts critical micelle concentration into mole fraction and free energy, tests the effect of each methylene group, and compares surface tension, conductivity, and fluorescence breakpoints. Results show that lengthening an ionic alkyl chain by two carbons lowers the critical micelle concentration by roughly a factor of four. Evidence indicates that added salt screens headgroup repulsion and can reduce the value several-fold, while operation below the Krafft temperature prevents micelle formation altogether. The conclusion is that critical micelle concentration is a conditional transition range rather than a universal constant for a named surfactant. Therefore, reporting should state temperature, electrolyte, purity, method, and fitting procedure. This framework contributes a practical ledger for formulation, cleaning, solubilisation, and interpretation of apparently conflicting literature values.",
+      "keywords": [
+        "critical micelle concentration",
+        "surfactant",
+        "micellisation thermodynamics",
+        "Krafft temperature",
+        "surface tension"
+      ],
+      "code": "SDG14WFo65lV"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 47696,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-SDG14WFo65lV"
+  ]
 }
