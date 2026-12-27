@@ -1,0 +1,330 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-pgYEgtsTGh3c
+% Published: 27 December 2026, 00:55 UTC (GMT) (2026-12-27T00:55:09Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Stern-Volmer fluorescence quenching: dynamic and static mechanisms, lifetimes and inner-filter artefacts},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={Stern-Volmer equation, fluorescence quenching, fluorescence lifetime, static quenching, inner filter effect, diffusion control}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Stern-Volmer fluorescence quenching: dynamic and static mechanisms, lifetimes and inner-filter artefacts\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 00:55 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to show when a Stern-Volmer plot identifies a quenching mechanism and when it only describes data. The method derives dynamic, static and combined quenching from excited-state kinetics and ground-state association. Intensity ratios and lifetime ratios are then compared over a common quencher concentration grid. The results show that dynamic quenching moves both ratios together. Static quenching moves intensity while leaving the lifetime of uncomplexed fluorophore unchanged. Combined quenching curves the intensity plot upward. With a dynamic constant of 20 per molar and a static constant of 15 per molar, intensity falls sevenfold at 0.10 molar quencher. The lifetime ratio at that point is only threefold. Inner-filter absorption can imitate quenching and inflate apparent constants. A combined absorbance of 0.30 already needs a correction factor near 1.41. The conclusion is that mechanism claims require lifetime data, absorbance checks and temperature or viscosity tests in practice.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Stern-Volmer equation, fluorescence quenching, fluorescence lifetime, static quenching, inner filter effect, diffusion control}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-pgYEgtsTGh3c} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger/})\\[3pt]
+\textbf{Published:} 27 December 2026, 00:55 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Stern-Volmer fluorescence quenching: dynamic and static mechanisms, lifetimes and inner-filter artefacts. Dragonfly Journal of Chemistry. Published 27 December 2026, 00:55 UTC (GMT). \texttt{Dragonfly-pgYEgtsTGh3c}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Fluorescence quenching is a loss of emission caused by another species. The quencher may collide with an excited fluorophore. It may bind the fluorophore before excitation. It may accept energy or an electron. It may simply absorb the excitation or emission light. All five processes dim the measured signal. Only some of them report molecular interaction kinetics. Separating them is the central analytical task \cite{ref1}.
+
+The Stern-Volmer equation is the standard first plot. It relates fluorescence without quencher to fluorescence with quencher. For simple dynamic quenching, the ratio grows linearly. The slope is the Stern-Volmer constant. That slope combines a rate constant and a lifetime. It is not itself a rate constant. Confusing slope with speed is a common error \cite{ref1}\cite{ref2}.
+
+A straight line is weaker evidence than it looks. Static association can also give a straight intensity plot. The equation form is similar in the simplest cases. Intensity alone cannot separate collision from complex formation. Lifetime measurement breaks the degeneracy. Dynamic quenching shortens the excited-state lifetime. Static quenching removes fluorophores from the emitting pool. The survivors keep their normal lifetime \cite{ref2}\cite{ref3}.
+
+Curvature carries information too. Upward curvature suggests combined static and dynamic quenching. It can also reflect a sphere-of-action effect. Downward curvature suggests heterogeneous fluorophore populations. Some emitters are accessible and others are buried. Proteins often show that pattern with ionic quenchers \cite{ref3}. Each curvature direction has several possible causes. Model choice needs independent evidence.
+
+Artefacts compete with real quenching. A coloured quencher absorbs excitation light. It may also absorb emitted fluorescence. This inner-filter effect lowers observed intensity. No molecular quenching need occur. Correction formulas exist, but geometry matters \cite{ref4}\cite{ref5}. High absorbance makes correction fragile. Dilution or front-face geometry may be safer.
+
+Temperature and viscosity provide further tests. Diffusion-controlled quenching speeds up when temperature rises. It slows when viscosity rises. Static association often weakens on heating. Its constant then falls with temperature. These trends are guides, not proofs. Binding enthalpy can occasionally reverse the static trend. Combined evidence still beats a single plot \cite{ref1}\cite{ref6}.
+
+This paper builds a quantitative comparison. Dynamic, static and combined cases share one concentration grid. Intensity and lifetime ratios are calculated side by side. Inner-filter factors are tabulated separately. The aim is a diagnostic ledger for experimental design. It shows which measurement decides which question. It also shows how large an artefact can become.
+
+Three questions organise the analysis. What does a Stern-Volmer slope actually measure? Which observations separate static from dynamic quenching? When does absorption masquerade as quenching? The answers use classical kinetics and modern correction studies \cite{ref1}\cite{ref4}\cite{ref7}. Numerical examples use round, stated constants. They are illustrations, not fitted experimental claims.
+
+Quenching measurements appear across chemistry and biology. Oxygen sensing uses dynamic quenching deliberately. Drug binding studies use protein fluorescence loss. Nanoparticle sensors report analyte through dimming. Environmental assays track pollutants by emission change. Each application assumes a mechanism, explicitly or not. Wrong assumptions produce wrong constants. The plot itself cannot warn the user. Only controls can do that \cite{ref1}\cite{ref8}.
+
+Terminology is a frequent source of confusion. The Stern-Volmer constant is a slope. The quenching rate constant is a speed. The association constant is an equilibrium property. All three can share similar units. Papers sometimes swap their names freely. Readers then compare unlike quantities. Precise naming is part of measurement quality. This paper keeps the three quantities separate throughout.
+
+Concentration units deserve equal care. Molar, millimolar and mass-per-volume slopes differ numerically. A slope quoted without units is meaningless. Nanoparticle quenchers add further ambiguity. Particle molarity and mass loading describe different things. Surface area may be the relevant dose metric. Comparing slopes across quencher types needs conversion. The ledger approach forces those conversions into the open.
+
+Historical context explains the equation's simplicity. Stern and Volmer worked before modern photophysics existed. Excited states were poorly characterised in 1919. Their kinetic reasoning nevertheless proved durable. A century of applications followed \cite{ref1}. Simplicity invites both use and misuse. The equation fits on one line. Its assumptions fill several pages. This paper restores those assumptions to view.
+
+Fluorophore choice shapes every quenching study. Bright, photostable dyes give precise intensities. Long lifetimes favour dynamic sensitivity. Short lifetimes favour static or optical dominance. Spectral position decides inner-filter risk. A dye absorbing where quencher absorbs invites artefacts. Choosing wavelengths away from quencher absorption helps. Experimental design begins before the first titration.
+
+The paper's stance is deliberately strict. Mechanism words carry evidential obligations. Calling quenching dynamic obliges lifetime evidence. Calling it static obliges binding evidence. Calling it collisional obliges diffusion plausibility. Loose language lets weak data sound strong. Strict language protects readers and authors. It also makes literature searchable by mechanism.
+
+Readers can apply the checklist to any quenching paper. Find the lifetime data first. Find absorbance values second. Find the diffusion check third. Absence of all three limits conclusions severely. Presence of all three supports mechanism claims. The checklist takes minutes to apply. It separates description from explanation reliably.
+
+\section{Theoretical Background}
+Fluorescence begins with absorption into an excited singlet state. The molecule then relaxes by several competing pathways. Emission is only one of those pathways. Internal conversion and intersystem crossing also drain population. The fluorescence lifetime summarises all depopulation rates. Quantum yield is the fraction leaving as emitted photons. Quenching adds another depopulation route \cite{ref6}.
+
+Dynamic quenching acts during the excited-state lifetime. A quencher encounter deactivates the excited fluorophore. The added rate is proportional to quencher concentration. Lifetime therefore falls as quencher is added. Quantum yield falls in the same proportion. Intensity ratio and lifetime ratio stay equal. That equality is the dynamic signature \cite{ref1}\cite{ref2}.
+
+The Stern-Volmer constant packages two quantities. It equals the bimolecular quenching rate constant times the unquenched lifetime. A long-lived fluorophore is easier to quench dynamically. It has more time to meet a quencher. A short-lived fluorophore needs higher quencher concentration. Comparing slopes between dyes without lifetimes misleads. Dividing slope by lifetime gives the rate constant \cite{ref6}.
+
+Diffusion sets an upper speed limit in solution. In water near room temperature, that limit is near ten billion per molar per second. Oxygen quenching often approaches this regime \cite{ref2}. An apparent rate far above the limit signals trouble. Static association or inner-filter absorption may be present. Alternatively, the assumed lifetime may be wrong. The diffusion check is a powerful sanity test.
+
+Static quenching acts before excitation. Fluorophore and quencher form a ground-state complex. The complex is dark or weakly emissive. Excitation then produces fewer emitting molecules. Those that remain free behave normally. Their lifetime is unchanged by quencher addition. Intensity falls while lifetime ratio stays at one \cite{ref1}\cite{ref3}.
+
+The static constant is an association constant. It reports binding strength, not encounter speed. Its units still look like inverse concentration. That dimensional similarity causes confusion. A large static constant means strong complex formation. It says nothing about diffusion. Temperature dependence follows binding thermodynamics. Absorption spectra often change when a complex forms \cite{ref6}.
+
+Combined quenching multiplies the two effects. Free fluorophore is dynamically quenched after excitation. Complexed fluorophore never enters the emitting pool. The intensity ratio becomes a product of two linear terms. Expansion gives a quadratic concentration term. The plot curves upward at high concentration. Lifetime ratio follows only the dynamic term \cite{ref2}. Separation of the constants is then possible.
+
+Sphere-of-action quenching mimics part of that behaviour. A quencher already beside the fluorophore at excitation acts instantly. No stable complex need exist. The effect grows exponentially with concentration. It also curves the intensity plot upward. Lifetime of the remaining emitters is less affected. Distinguishing it from static binding needs care \cite{ref1}\cite{ref6}.
+
+Heterogeneity bends plots the other way. Suppose only part of the fluorescence is accessible. Accessible emitters quench normally with added quencher. Buried emitters keep emitting regardless. Total intensity approaches a nonzero plateau. The ratio plot curves downward. Modified Stern-Volmer analysis estimates the accessible fraction \cite{ref3}. Protein tryptophan residues often behave this way \cite{ref8}.
+
+Energy and electron transfer add distance dependence. Forster transfer operates over nanometre distances. It needs spectral overlap between donor and acceptor. Photoinduced electron transfer needs favourable redox energetics. Both can appear as dynamic quenching in a plot. Neither is simple collisional deactivation. Mechanistic labels should name the transfer process. A slope alone cannot choose between them \cite{ref6}.
+
+Inner-filter effects are optical, not photophysical. Primary filtering absorbs excitation before it reaches fluorophore. Secondary filtering absorbs emission before detection. Both scale with absorbance at the relevant wavelengths. Correction factors grow exponentially with absorbance \cite{ref4}\cite{ref5}. Microplate geometry complicates the path lengths \cite{ref7}. Front-face illumination reduces the effective path. Dilution remains the simplest defence.
+
+Lifetime instrumentation decides many disputes. Time-correlated single photon counting resolves nanosecond decays. Phase fluorometry gives complementary frequency-domain data. Multiexponential decays need careful global analysis. A mean lifetime can hide population changes. Amplitude changes may reveal static complex formation. Reporting only a fitted mean wastes information \cite{ref6}.
+
+Excited-state kinetics can be written as competing rates. Radiative decay emits a photon. Nonradiative decay wastes the energy as heat. Quenching adds a concentration-dependent rate. Lifetime is the reciprocal of the total rate. Quantum yield is the radiative share of that total. Adding quencher raises the total rate. Both lifetime and yield fall together. That shared fall is the dynamic signature \cite{ref6}.
+
+Ground-state association follows mass action instead. Free fluorophore and complex coexist at equilibrium. Only free fluorophore contributes normal emission. The emitting fraction falls hyperbolically with quencher. Intensity ratio nevertheless grows linearly in the simple model. That algebraic coincidence causes the degeneracy. Two mechanisms, one straight line. Lifetime measurement is the standard resolution \cite{ref1}\cite{ref2}.
+
+Complex fluorescence complicates the static model. Some complexes emit weakly at shifted wavelengths. Spectra then change shape as quencher rises. Single-wavelength intensity mixes two emitters. Spectral decomposition becomes necessary. Excitation spectra reveal ground-state changes directly. A shifting absorption band signals complex formation. Dynamic quenching leaves absorption spectra unchanged. That contrast is a cheap and powerful test \cite{ref6}.
+
+Electron transfer quenching follows redox energetics. Excited fluorophores are stronger oxidants and reductants. Quenchers with suitable potentials accept or donate electrons. Rate depends on driving force and reorganisation energy. Marcus theory predicts an inverted region at high driving force. A Stern-Volmer slope hides all of that structure. It reports efficiency, not electron-transfer parameters. Mechanistic claims need electrochemical support.
+
+Energy transfer quenching follows spectral overlap. Donor emission must overlap acceptor absorption. Distance dependence is steep and predictable. Orientation also matters through the kappa factor. Apparent quenching constants then reflect geometry. Tethering donor and acceptor changes everything. Intermolecular slopes cannot describe intramolecular transfer. Naming the transfer mechanism prevents category errors \cite{ref6}.
+
+Heavy-atom and paramagnetic quenchers act differently again. Iodide enhances intersystem crossing through spin-orbit coupling. Oxygen quenches through exchange interactions. Both can look dynamic in a plot. Their molecular mechanisms are entirely distinct. Temperature and viscosity responses may still resemble diffusion. Spectroscopy of triplet formation can separate them. Mechanism labels should stay at the proven level.
+
+Self-quenching occurs at high fluorophore concentration. Excited molecules interact with ground-state partners. Dimers and aggregates may be dark. Intensity then falls as dye concentration rises. Dilution tests reveal the effect quickly. Quencher studies must first exclude self-quenching. Otherwise added quencher gets blamed for dye aggregation. Baseline characterisation is not optional \cite{ref6}.
+
+Scattering samples add another optical layer. Turbid solutions redirect excitation and emission light. Apparent intensity depends on particle size and geometry. Quencher addition may change aggregation state. The signal then reports colloid chemistry, not quenching. Absorbance readings include scattering losses. Correction formulas assume true absorption. Front-face geometry mitigates but does not cure scattering \cite{ref5}.
+
+Quantum yield and lifetime are linked but distinct. Yield counts photons out per photon absorbed. Lifetime measures excited-state persistence. Dynamic quenching reduces both proportionally. Static quenching reduces yield without touching lifetime. Inner-filter absorption reduces apparent yield only. Three mechanisms, three signatures across two observables. Measuring both observables is therefore decisive. Measuring one invites ambiguity \cite{ref6}.
+
+Diffusion theory quantifies the encounter limit. The Smoluchowski relation uses diffusion coefficients and encounter radius. Viscosity enters through Stokes-Einstein behaviour. Temperature enters both diffusion and viscosity. Predicted limits in water sit near ten billion units. Organic solvents of low viscosity allow faster encounters. Viscous media slow them markedly. Comparing rates across solvents needs this correction \cite{ref1}\cite{ref6}.
+
+Electrostatics modify encounter rates for ions. Opposite charges attract and accelerate quenching. Like charges repel and slow it. Ionic strength screens both effects. Protein surface charge steers ionic quenchers. Iodide accessibility maps electrostatic landscapes. Salt controls separate screening from binding. Without them, charge effects masquerade as structure \cite{ref8}.
+
+Transient effects appear at very high quencher levels. The nearest quencher reacts before diffusion equilibrates. Decay curves become nonexponential at early times. Steady-state plots curve upward. Sphere-of-action models approximate this regime. Time-resolved data reveal it directly. Ignoring transients inflates apparent constants. High-concentration points need special scrutiny \cite{ref1}.
+
+Fluorescence anisotropy adds rotational information. Quenching shortens lifetime and changes anisotropy. Binding to large partners slows rotation instead. Combined measurements separate size from quenching. Protein-ligand studies benefit from that separation. Anisotropy alone cannot prove binding either. Viscosity changes mimic size changes. Controls remain the common thread \cite{ref6}\cite{ref8}.
+
+Phosphorescence quenching follows parallel logic. Triplet lifetimes are far longer than singlet ones. Oxygen quenching of triplets is extremely efficient. Stern-Volmer analysis applies with longer lifetimes. Slopes become enormous at low oxygen levels. That sensitivity powers oxygen sensing. It also demands rigorous degassing for baselines. The same equations span both regimes \cite{ref1}.
+
+Binding isotherms and quenching plots intersect here. Static quenching with one binding site gives simple forms. Multiple sites give curved binding plots. Scatchard transformations linearise some cases. They also distort error structure badly. Direct nonlinear fitting is preferable now. Software makes that routine. Old linearisations survive mainly in textbooks \cite{ref8}.
+
+Fluorescence correlation spectroscopy watches fluctuations instead. Quenching changes brightness per molecule. Diffusion time reports molecular size. Combined analysis separates binding from dimming. Single-molecule methods resolve subpopulations directly. Ensemble Stern-Volmer plots average those subpopulations. Heterogeneity hidden in ensembles becomes visible. Method choice should match heterogeneity expectations \cite{ref6}.
+
+\section{Method}
+This study is a model-based diagnostic analysis. No new fluorescence measurements are claimed. Published equations were evaluated on a shared grid. Quencher concentrations ran from zero to 0.10 molar. That range suits small-molecule quenchers like acrylamide or iodide. It is high for a binding ligand study. The arithmetic scales to any concentration unit. Constants carry the corresponding inverse units.
+
+The dynamic case used a Stern-Volmer constant of 20 per molar. The static case used an association constant of 15 per molar. The combined case multiplied both terms. Intensity ratios were calculated for all three cases. Lifetime ratios were calculated from the dynamic term only. Static-only lifetime ratio stayed at unity by construction. These choices make mechanism signatures directly comparable.
+
+A lifetime example converted slope to rate constant. An unquenched lifetime of 4 nanoseconds was assumed. That value is typical for many organic fluorophores. Dividing 20 per molar by that lifetime gives the rate. The result is five billion per molar per second. That sits below the aqueous diffusion limit. The example is therefore physically plausible. A tenfold larger slope would not be.
+
+Inner-filter factors used the standard correction form. The factor is ten raised to half the absorbance sum. Absorbance at excitation and emission wavelengths were added. Sums from 0.02 to 1.00 were tabulated. The formula assumes a conventional right-angle cuvette. It approximates the average excitation and emission paths \cite{ref4}. Real instruments deviate from that ideal geometry.
+
+Temperature and viscosity effects were treated qualitatively. Diffusion coefficients scale with temperature over viscosity. Static constants follow van't Hoff behaviour. No universal numerical trend was imposed. Binding enthalpy sign decides the static direction. The discussion therefore gives decision rules, not constants. Each rule is paired with its exception.
+
+Literature anchors were chosen for complementary roles. Gehlen reviews a century of Stern-Volmer theory \cite{ref1}. Lakowicz and Weber test oxygen quenching rigorously \cite{ref2}\cite{ref3}. Valeur and Berberan-Santos supply the textbook framework \cite{ref6}. Inner-filter studies supply correction limits \cite{ref4}\cite{ref5}\cite{ref7}. Lehrer-style accessible-fraction analysis is represented through protein work \cite{ref3}. Every equation used here appears in those sources.
+
+Uncertainty enters through model assumptions. Real decays may be multiexponential. Quencher activity may differ from concentration at high salt. Complexes may retain weak fluorescence. Absorbance corrections depend on beam geometry. The tables therefore show ideal signatures. Deviations from them are diagnostic clues. They should trigger model revision, not forced fitting.
+
+Grid spacing was chosen for diagnostic contrast. Low concentrations test initial slope behaviour. High concentrations expose curvature. Real studies should span a similar ratio range. Intensity falling only ten percent gives noisy slopes. Intensity falling ninety percent invites artefacts. A threefold to tenfold range is practical. The grid here covers that window. Design of the concentration axis is part of the method.
+
+Error propagation favours ratio plots with care. Both intensities carry measurement noise. Ratio noise grows as quenched intensity falls. Weighted regression should reflect that growth. Unweighted fits overweight the noisiest points. Curvature can appear from noise structure alone. Replicates at each concentration are essential. Error bars belong on Stern-Volmer plots. Their absence should lower reader confidence.
+
+Lifetime fitting choices were treated as assumptions. Single-exponential decay suits the model fluorophore. Real samples often need two or three components. Mean lifetime definitions differ between software packages. Amplitude-weighted and intensity-weighted means diverge. Comparing ratios across definitions misleads. The fitting model must accompany every lifetime claim. Raw decay curves are the ultimate evidence \cite{ref6}.
+
+Unit consistency was enforced throughout the model. Concentrations are molar, constants inverse molar. Lifetimes are nanoseconds, rates per molar per second. Mixing millimolar slopes with molar rates is a classic error. The conversion factor is one thousand. Published constants sometimes hide that factor. Checking units is the fastest peer review. This paper states units beside every constant.
+
+Replicate structure was considered in design terms. Single titrations cannot estimate slope uncertainty. Independent repeats reveal preparation errors. Randomised measurement order exposes drift. Photobleaching checks bracket each titration. These practices cost little time. They convert a plot into evidence. The model tables assume such discipline exists.
+
+Baseline stability was assumed in the model. Real fluorimeters drift over hours. Reference standards correct that drift. Ratio measurements within one session are safer. Comparing intensities across days is risky. Quencher-free controls should bracket titrations. Drift correction belongs in methods sections. Its absence undermines small slopes.
+
+Model constants were chosen to be memorable. Twenty and fifteen per molar are round numbers. Their sum and product are easy to verify. Combined curvature is visible but not extreme. Real constants vary by orders of magnitude. The diagnostic logic is scale-free. Ratios of ratios carry the meaning. Memorable numbers serve teaching and checking alike.
+
+Worked examples were checked against known quenchers. Oxygen rates near the diffusion limit anchor the dynamic case. Iodide association in proteins anchors the static discussion. Acrylamide accessibility studies anchor the heterogeneity model. Illustrative constants sit inside those real ranges. That placement keeps the ledger realistic. Readers can map their systems onto the same anchors confidently.
+
+\section{Results and Discussion}
+At 0.01 molar quencher, dynamic intensity ratio reaches 1.20. Static-only ratio reaches 1.15 at the same point. Combined ratio reaches 1.38. The three cases are already separable with good data. At 0.02 molar, the values are 1.40, 1.30 and 1.82. At 0.05 molar, they reach 2.00, 1.75 and 3.50. At 0.10 molar, they reach 3.00, 2.50 and 7.50. Curvature in the combined case is unmistakable.
+
+Lifetime ratios tell a cleaner story. Dynamic and combined cases share the same lifetime ratio. It equals 1.20, 1.40, 2.00 and 3.00 across the grid. Static-only lifetime ratio remains 1.00 everywhere. A single lifetime measurement at high quencher therefore decides. If lifetime falls with intensity, dynamic quenching operates. If lifetime is flat, static or optical effects dominate. That test should precede mechanistic language \cite{ref2}.
+
+The gap between ratios quantifies the static part. At 0.10 molar, intensity ratio is 7.50 in the combined case. Lifetime ratio is only 3.00 there. Dividing intensity ratio by lifetime ratio gives 2.50. That quotient equals the static term, one plus fifteen times 0.10. The decomposition is exact within the model. Real data will scatter around it. Systematic deviation suggests another process.
+
+Rate conversion guards against impossible claims. The dynamic slope of 20 per molar looks modest. With a 4 nanosecond lifetime, the rate is 5 x 10\textasciicircum{}9 per molar per second. That is fast but diffusion-plausible in water \cite{ref2}. If the lifetime were 0.4 nanoseconds instead, the rate would be tenfold larger. It would exceed the diffusion limit several times. Static binding or filtering would then be suspected. Lifetime accuracy thus controls mechanistic credibility.
+
+Oxygen is the classic dynamic quencher. It is small, mobile and paramagnetic. Lakowicz and Weber showed near-diffusion-controlled rates \cite{ref2}. Protein interiors slow oxygen access measurably \cite{ref3}. Quenching constants then report structural fluctuations. That application works because the mechanism was verified. Lifetime and intensity ratios agreed in those studies. The verification step is what licenses interpretation.
+
+Iodide and acrylamide serve as accessibility probes. Iodide is charged and stays near protein surfaces. Acrylamide is neutral and penetrates more deeply. Different slopes map different residue environments. Static binding of iodide can complicate the picture. High ionic strength also changes activity coefficients. Controls with inert salt are essential. Probe chemistry is part of the measurement.
+
+Inner-filter factors grow faster than intuition suggests. An absorbance sum of 0.02 needs a factor of only 1.02. A sum of 0.10 needs 1.12. A sum of 0.30 needs 1.41. A sum of 0.60 needs 2.00. A sum of 1.00 needs 3.16. Uncorrected data at high absorbance invent quenching. The invented effect also curves upward with concentration. It can masquerade as combined quenching \cite{ref4}\cite{ref5}.
+
+Correction is not a licence to measure opaque samples. The standard formula assumes idealised beam paths. Real cuvettes and microplates deviate from that model \cite{ref7}. Scattering samples break the absorbance logic entirely. Front-face geometry shortens both optical paths. It suits concentrated or turbid samples better. Dilution is preferable whenever sensitivity allows. Absorbance spectra should accompany quenching data.
+
+Temperature tests add an independent axis. Warming speeds diffusion and raises dynamic constants. It usually weakens static association. Opposite trends help assign the dominant mechanism. Viscosity tests are equally informative. Glycerol slows encounters and lowers dynamic quenching. It barely affects a preformed complex directly. Solvent changes may also shift binding, though. Each perturbation needs its own control \cite{ref1}\cite{ref6}.
+
+Downward curvature deserves equal respect. It signals inaccessible fluorophore populations. Fitting a single straight line then underestimates quenching. The accessible fraction becomes the interesting parameter. In proteins, that fraction reports burial and folding. Denaturant should raise accessibility toward unity. That prediction is testable. A model that predicts a control experiment earns trust \cite{ref3}.
+
+Reporting standards follow from the analysis. State quencher concentration range and units. Report absorbance at excitation and emission wavelengths. Give the unquenched lifetime and fitting model. Show intensity and lifetime ratios on one plot. Convert slope to a rate constant with units. Compare that rate with the diffusion limit. Name the mechanism only after those checks.
+
+Sensor papers need the same discipline. A calibration slope can be useful without mechanism. Calling it binding requires static evidence. Calling it collisional requires lifetime evidence. Analytical utility and mechanistic truth are separate claims. Both are valuable when labelled correctly. Confusing them weakens otherwise sound sensing work. The Stern-Volmer plot is a starting point, not a verdict \cite{ref1}.
+
+Initial slopes can mislead when curvature is present. A combined system looks almost linear at low concentration. Its initial slope equals the sum of both constants. Here that sum is 35 per molar. Fitting only low points reports that sum as one constant. Extrapolation then underestimates high-concentration quenching. Wide concentration ranges protect against this error. Curvature is visible only if the range allows it.
+
+The accessible-fraction model gives the opposite warning. Downward curvature means some emitters never quench. A linear fit through curved data averages two populations. The resulting slope describes neither population. Modified plots extract the accessible fraction instead \cite{ref8}. That fraction often carries the biological meaning. Burial, binding pockets and aggregation all register there. Model choice decides which parameter gets reported.
+
+Binding studies face a specific trap. Protein fluorescence loss is often fitted as binding. The fitted constant is then called an association constant. That interpretation assumes purely static quenching. Dynamic contribution inflates the apparent affinity. Inner-filter absorption inflates it further. Lifetime data can remove the dynamic part. Absorbance correction can remove the optical part. Uncorrected affinities may be wrong by orders of magnitude.
+
+Nanoparticle quenching needs surface thinking. Fluorophores adsorb onto particle surfaces. Adsorbed molecules may be fully dark. Free molecules emit normally. That is static-like behaviour with a capacity limit. Saturation appears when surface sites fill. Stern-Volmer linearity then breaks down. Adsorption isotherms describe the system better. Forcing a quenching slope hides the capacity parameter.
+
+Oxygen sensing shows the method at its best. Dynamic quenching is verified and reversible. Lifetime-based readout resists intensity artefacts. Calibration uses known oxygen partial pressures. Temperature compensation handles diffusion changes. The same physics that confuses binding studies powers sensors. Verification is what converts phenomenon into instrument. Unverified quenching remains only a phenomenon \cite{ref2}.
+
+Ratiometric designs reduce optical artefacts. A reference emitter insensitive to quencher normalises intensity. Lamp drift and alignment errors cancel in the ratio. Inner-filter effects may not cancel, though. Reference and sensor wavelengths absorb differently. Correction still needs absorbance data. Ratiometry helps precision, not mechanism. Lifetime readout remains the stronger defence.
+
+Reporting checklists would raise field standards quickly. Authors should state absorbance at both wavelengths. They should show lifetime ratios beside intensity ratios. They should convert slopes into rate constants. They should compare rates with diffusion limits. They should name mechanisms at the proven level. Reviewers can request each item cheaply. The data usually already exist in the laboratory.
+
+Teaching laboratories can use the degeneracy directly. Students plot intensity data and propose a mechanism. Lifetime data then overturn half the proposals. The lesson generalises beyond fluorescence. A good fit is not a proven mechanism. Competing models often share algebraic forms. Decisive measurements must be designed, not assumed. Stern-Volmer analysis is an ideal teaching case \cite{ref1}.
+
+Photobleaching imitates quenching during long titrations. Excitation light destroys fluorophore gradually. Intensity falls with time, not quencher. Sequential additions confound time with concentration. Reverse-order titrations expose the artefact. Low excitation flux reduces it. Stirring refreshes the illuminated volume. A no-quencher time control is mandatory. Without it, slow bleaching inflates every slope.
+
+pH shifts during titration cause similar trouble. Quencher stock may be acidic or basic. Fluorophore quantum yield often depends on pH. Apparent quenching then reports protonation. Buffers and pH checks prevent the error. Ionic quenchers also change ionic strength. Matched salt controls isolate that effect. Solution chemistry surrounds the photophysics. Ignoring it corrupts constants quietly.
+
+Temperature control matters more than often admitted. Diffusion, binding and quantum yield all drift with temperature. A few degrees change slopes measurably. Cuvette holders with thermostatting are standard. Equilibration time after each addition matters. Reporting temperature to one degree is reasonable. Omitting it prevents replication. The constant belongs to stated conditions \cite{ref1}.
+
+Global analysis strengthens lifetime conclusions. Fitting all quencher concentrations simultaneously shares parameters. The unquenched lifetime stays common across curves. Dynamic rate emerges as one shared constant. Static amplitude loss appears separately. That structure mirrors the mechanism directly. Curve-by-curve fitting wastes the shared information. Global fitting is the modern standard \cite{ref6}.
+
+Sensor calibration benefits from lifetime readout. Intensity sensors drift with lamp and alignment. Lifetime sensors resist those drifts. Oxygen optodes exploit exactly that robustness \cite{ref2}. Calibration still needs temperature compensation. Quencher partitioning into sensor films adds complexity. The underlying Stern-Volmer physics remains visible. Verified mechanism enables engineering. Unverified dimming enables only claims.
+
+Meta-analysis across studies needs mechanism labels. Pooling static and dynamic constants is meaningless. Databases should record lifetime verification status. Absorbance correction status matters equally. Without those fields, constants cannot be compared. The field's literature is rich but uneven. Structured reporting would unlock its value. This paper's checklist is a step toward that.
+
+Detection limits follow from slope and noise. Steeper quenching gives lower detection limits. Noise in blank intensity sets the floor. Inner-filter effects can fake steep slopes. Apparent sensitivity then collapses in real samples. Matrix absorbance varies between samples. Calibration in clean buffer misleads. Validation in the real matrix is essential \cite{ref4}\cite{ref7}.
+
+Selectivity claims need interferent testing. Other species may quench the same fluorophore. Absorbing species may filter the light. A sensor responding to everything senses nothing. Stern-Volmer slopes for interferents quantify cross-talk. Lifetime readout may reject some interferents. Optical filtering affects intensity only. Mechanism knowledge thus improves sensor design.
+
+Data presentation shapes reader judgement. Plots with truncated axes exaggerate curvature. Points without error bars imply false precision. Fitted lines through curved data hide misfit. Residual plots expose systematic deviation. Authors should show residuals routinely. Reviewers should request them. The extra panel costs little space. It buys substantial credibility.
+
+Archiving raw spectra and decays enables reanalysis. Future models can refit old data. Meta-studies can harmonise constants. Repositories make that possible now. Supplementary files should include numerical tables. Figures alone lock data away. Open data is especially valuable for classic methods. A century of quenching data awaits harmonisation \cite{ref1}.
+
+Clinical and environmental matrices test robustness. Serum proteins bind dyes and quenchers alike. Humic substances absorb broadly and quench nonspecifically. Calibration curves shift between matrices. Standard additions handle some matrix effects. Lifetime readout resists absorption artefacts. Method validation must use realistic matrices. Buffer-only validation overstates performance \cite{ref4}\cite{ref7}.
+
+Food and beverage analysis faces coloured samples. Anthocyanins absorb where many dyes emit. Inner-filter effects dominate naive measurements. Dilution and front-face geometry help. Lifetime methods help more. Quenching sensors for contaminants must prove matrix tolerance. The physics in this paper predicts the pitfalls. Designers who ignore it rediscover them expensively.
+
+Interlaboratory comparison would expose reporting gaps. Identical samples measured with different protocols diverge. Intensity-only constants scatter widely. Lifetime-verified constants converge better. That convergence is testable across laboratories. Round-robin studies suit classic methods. Stern-Volmer analysis is a prime candidate. Standardisation would follow naturally \cite{ref1}.
+
+Instrument geometry quietly shapes constants. Right-angle and front-face configurations sample different volumes. Slit widths change effective path lengths. Correction factors assume one geometry only. Transferring constants between instruments needs care. Reporting configuration is part of reporting method. Two laboratories can both be right yet differ. Geometry explains many such disagreements \cite{ref5}\cite{ref7}.
+
+Excitation wavelength choice is another lever. Moving excitation away from quencher absorption reduces filtering. Emission wavelength choice does the same for secondary effects. Spectral scans before titration identify safe windows. That five-minute check prevents hours of confusion. Quencher absorbance spectra belong in supplements. They prove the window was safe. Absence of the scan invites doubt.
+
+\section{Conclusion}
+A Stern-Volmer slope measures quenching efficiency, not mechanism alone. Dynamic quenching moves intensity and lifetime together. Static quenching moves intensity while lifetime stays flat. Combined quenching curves intensity upward. The ratio gap quantifies the static contribution \cite{ref1}\cite{ref2}.
+
+Numerical checks expose impossible interpretations. Slopes must convert to rates below the diffusion limit. Absorbance sums above 0.30 need large optical corrections. Uncorrected inner-filter effects imitate real quenching \cite{ref4}\cite{ref5}.
+
+The minimum convincing dataset is clear. It pairs intensity ratios with lifetime ratios. It records absorbance at both wavelengths. It adds a temperature or viscosity perturbation. With those controls, quenching becomes a molecular probe. Without them, it remains only a dimming curve.
+
+The diagnostic hierarchy is simple to state. Intensity shows that something dims emission. Lifetime shows whether excited states are involved. Absorbance shows whether optics explain the loss. Temperature and viscosity test diffusion control. Together they identify mechanism credibly \cite{ref1}\cite{ref4}.
+
+Constants should be named by what they are. Slopes, rates and association constants are different quantities. Mixing them corrupts comparisons across studies. Precise language costs nothing and prevents real errors. Quenching then becomes a quantitative molecular probe.
+
+A century after its proposal, the equation endures \cite{ref1}. Its power comes from kinetic clarity. Its danger comes from algebraic degeneracy. Lifetime and absorbance controls resolve that degeneracy. Modern instrumentation makes those controls routine. There is little excuse for mechanism claims without them. Quenching data deserve the full diagnostic treatment.
+
+Strict mechanism language is the cheapest improvement available. It requires no new instruments. Lifetime and absorbance controls require modest effort. Together they convert dimming curves into evidence. The Stern-Volmer equation deserves that respect. Its next century should be better documented than its first.
+
+The checklist is short enough to memorise. Intensity, lifetime, absorbance, diffusion check. Four items decide mechanism credibility. Applying them raises every quenching study. The equation itself needs no improvement. Practice around it does.
+
+One sentence carries the whole argument. Dimming is data, mechanism is inference, and controls connect them. Skipping controls breaks that connection silently. Keeping them makes quenching a trustworthy molecular probe.
+
+The contribution of this analysis is a compact diagnostic framework. It is a new framework only in arrangement, not in physics. The equations are classical and the constants are illustrative. Arranging them into one ledger exposes the decisive comparisons. That arrangement is what practitioners can reuse directly. Future work can populate the ledger with measured constants. The structure will hold whatever numbers arrive.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Intensity and lifetime ratios for dynamic, static and combined quenching on a shared quencher grid. Source: Calculated in this study with a dynamic constant of 20 per molar and a static association constant of 15 per molar.}\begin{tabularx}{\linewidth}{>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=1.096\hsize\raggedright\arraybackslash}X}\toprule Quencher (mol/L) & Dynamic F0/F & Static F0/F & Combined F0/F & Lifetime ratio tau0/tau \\ 0 & 1.00 & 1.00 & 1.00 & 1.00 \\ 0.01 & 1.20 & 1.15 & 1.38 & 1.20 \\ 0.02 & 1.40 & 1.30 & 1.82 & 1.40 \\ 0.05 & 2.00 & 1.75 & 3.50 & 2.00 \\ 0.10 & 3.00 & 2.50 & 7.50 & 3.00 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Inner-filter correction factor as a function of summed absorbance at excitation and emission wavelengths. Source: Calculated in this study from the standard right-angle cuvette correction factor.}\begin{tabularx}{\linewidth}{>{\hsize=1.072\hsize\raggedright\arraybackslash}X>{\hsize=0.928\hsize\raggedright\arraybackslash}X}\toprule Absorbance sum Aex + Aem & Correction factor \\ 0.02 & 1.02 \\ 0.10 & 1.12 \\ 0.30 & 1.41 \\ 0.60 & 2.00 \\ 1.00 & 3.16 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}\frac{F_0}{F}=1+K_{SV}[Q]=1+k_q\tau_0[Q]\end{equation}
+\begin{equation}\frac{\tau_0}{\tau}=1+k_q\tau_0[Q]\end{equation}
+\begin{equation}\frac{F_0}{F}=(1+K_D[Q])(1+K_S[Q])\end{equation}
+\begin{equation}F_{\mathrm{corr}}=F_{\mathrm{obs}}\,10^{(A_{\mathrm{ex}}+A_{\mathrm{em}})/2}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} This fluorescence quenching analysis uses published literature and transparent model calculations; no human, animal, or new laboratory data are involved.
+\paragraph{Funding} No external funding was received for this analysis.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical inputs, equations, and literature sources used in the calculations are stated in the text and tables; no additional dataset was generated.
+\paragraph{Author Contributions} The author conceived the analysis, performed the calculations, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Gehlen, M. H. (2020). The centenary of the Stern-Volmer equation of fluorescence quenching: from the single line plot to the SV quenching map. \textit{Journal of Photochemistry and Photobiology C 42, 100338}. \href{https://doi.org/10.1016/j.jphotochemrev.2019.100338}{https://doi.org/10.1016/j.jphotochemrev.2019.100338}
+\bibitem{ref2} Lakowicz, J. R.; Weber, G. (1973). Quenching of fluorescence by oxygen: a probe for structural fluctuations in macromolecules. \textit{Biochemistry 12, 4161-4170}. \href{https://doi.org/10.1021/bi00745a020}{https://doi.org/10.1021/bi00745a020}
+\bibitem{ref3} Lakowicz, J. R.; Weber, G. (1973). Quenching of protein fluorescence by oxygen: detection of structural fluctuations in proteins on the nanosecond time scale. \textit{Biochemistry 12, 4171-4179}. \href{https://doi.org/10.1021/bi00745a021}{https://doi.org/10.1021/bi00745a021}
+\bibitem{ref4} Ceresa, L.; Kimball, J.; Chavez, J.; Kitchner, E.; Nurekeyev, Z.; Doan, H.; Borejdo, J.; Gryczynski, I.; Gryczynski, Z. (2020). On the origin and correction for inner filter effects in fluorescence. Part I: primary inner filter effect. \textit{Methods and Applications in Fluorescence 8, 033002}. \href{https://doi.org/10.1088/2050-6120/ab947c}{https://doi.org/10.1088/2050-6120/ab947c}
+\bibitem{ref5} Ceresa, L.; Kimball, J.; Chavez, J.; Kitchner, E.; Nurekeyev, Z.; Doan, H.; Borejdo, J.; Gryczynski, I.; Gryczynski, Z. (2021). On the origin and correction for inner filter effects in fluorescence. Part II: secondary inner filter effect. \textit{Methods and Applications in Fluorescence 9, 025001}. \href{https://doi.org/10.1088/2050-6120/ac0243}{https://doi.org/10.1088/2050-6120/ac0243}
+\bibitem{ref6} Valeur, B.; Berberan-Santos, M. N. (2012). Molecular Fluorescence: Principles and Applications, second edition. \textit{Wiley-VCH, Weinheim}. \href{https://doi.org/10.1002/9783527650002}{https://doi.org/10.1002/9783527650002}
+\bibitem{ref7} Friganovic, T.; Weitner, T. (2023). Reducing the inner filter effect in microplates by increasing absorbance. \textit{Analytical Chemistry 95, 13036-13045}. \href{https://doi.org/10.1021/acs.analchem.3c01295}{https://doi.org/10.1021/acs.analchem.3c01295}
+\bibitem{ref8} Eftink, M. R.; Ghiron, C. A. (1981). Fluorescence quenching studies with proteins. \textit{Analytical Biochemistry 114, 199-227}. \href{https://doi.org/10.1016/0003-2697(81)90474-7}{https://doi.org/10.1016/0003-2697(81)90474-7}
+\end{thebibliography}
+\end{document}
