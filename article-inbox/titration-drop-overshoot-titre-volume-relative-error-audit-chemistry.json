@@ -1,0 +1,272 @@
+{
+  "slug": "titration-drop-overshoot-titre-volume-relative-error-audit-chemistry",
+  "title": "Three Extra Drops and the Denominator: Titre Volume, Overshoot and Relative Error in Titration",
+  "abstract": "This article audits the extra drops that turn an indicator suddenly pink during a titration. The objective is to show why one drop is not a fixed error. The method uses a declared invented teaching scenario with a drop of 0.05 millilitres. It compares titre volumes of 5, 25 and 40 millilitres under identical overshoot. It also separates drop error from burette reading, indicator blank and repeatability. The results show that three extra drops add 3.0 percent at a 5 millilitre titre. The same three drops add only 0.60 percent at 25 millilitres. At 40 millilitres, they add about 0.38 percent. A half-drop technique halves each of those figures. A larger titre therefore protects the result before any clever statistics begins. The audit also shows that a strong acid and strong base jump can cross four pH units with one drop. Dilute solutions give a smaller jump and a fainter warning. The conclusion is practical. Design the titre volume first. Calibrate the drop. Approach the endpoint slowly. Correct the blank. Report the overshoot budget beside the concentration, not hidden inside it.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT205",
+  "classification": [
+    "Chemistry"
+  ],
+  "keywords": [
+    "titration endpoint",
+    "drop overshoot",
+    "titre volume",
+    "relative error",
+    "indicator blank",
+    "analytical chemistry teaching"
+  ],
+  "published_at": "2026-12-27T02:41:07Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The colour changes all at once. One moment the flask is clear. The next moment it is pink from wall to wall. A student looks at the burette and feels cheated. The last drop seemed to do everything. In truth, the last drop did very little chemistry. It merely crossed a visible threshold. The earlier drops did almost all the neutralisation. Yet the reported concentration depends on the final reading. That reading includes every drop, including the careless ones. Analytical chemistry therefore treats the endpoint as a measurement problem, not a magic instant [1].\n\nThis article starts from a simple catalogue scene. Extra drops fall into a flask. The indicator changes colour suddenly. The class records a volume and calculates a concentration. The usual lesson stops at the colour change. This audit continues past it. It asks how large the overshoot error really is. It also asks when that error matters. The answer depends less on the drop than on the titre. A drop is a numerator. The titre volume is the denominator. Relative error lives in the ratio between them [2].\n\nConsider three declared flasks. Each receives three extra drops after the true endpoint. Each drop is invented as exactly 0.05 millilitres. The overshoot is therefore 0.15 millilitres in every flask. Nothing else changes. The first titre is only 5.00 millilitres. The second is 25.00 millilitres. The third is 40.00 millilitres. The same hand movement produces three different errors. At 5 millilitres, the error is 3.0 percent. At 25 millilitres, it is 0.60 percent. At 40 millilitres, it is about 0.38 percent. The drop did not shrink. The denominator grew.\n\nThat contrast is the centre of this paper. It is easy to teach students to add dropwise near the endpoint. That advice is sound. It is also incomplete. Good technique cannot rescue a badly designed titre. If the expected titre is tiny, even perfect dropwise work carries a large relative step. Each drop is a coarse quantum of volume. The measurement cannot resolve finer than that quantum without a half-drop method. Design must therefore precede dexterity [3].\n\nThe problem appears far beyond school laboratories. A quality control analyst titrates a small sample to save reagent. A field kit uses a miniature burette for portability. A microtitration conserves a precious standard. Each choice shrinks the denominator. Each choice magnifies every drop, every meniscus misreading and every blank correction. Miniaturisation has real benefits. It also has a price. This article prices that trade in plain arithmetic [4].\n\nThree questions organise the audit. First, how does relative overshoot error scale with titre volume? Second, how does it compare with reading uncertainty, indicator blank and replicate scatter? Third, which remedies actually reduce the total error? The remedies include larger aliquots, more dilute titrant, half-drops, blank correction and potentiometric detection. Each remedy has a cost. Some costs are time. Some are sample consumption. Some are new sources of bias. A remedy that merely moves the error is not a remedy [5].\n\nThe scenario is invented and declared. No flask was filled for this article. No student was observed. The numbers are round teaching constructions. Their purpose is transparency. Any reader can recompute every percentage by hand. That recomputability matters more than realism in the third decimal place. Real drops vary with tip geometry, surface tension and delivery speed. Real endpoints fade, return and deceive. The audit handles those complications after the clean arithmetic is established [6].\n\nA word on vocabulary prevents later confusion. The equivalence point is the stoichiometric point. There, titrant and analyte match the reaction ratio. The endpoint is the observed signal. There, the indicator changes colour. The two points should coincide. They rarely coincide exactly. The difference is the titration error. Overshoot is one part of that difference. Indicator blank is another part. Reading error is a third part. Keeping the parts separate is the first act of honest measurement [1].\n\nThe thesis can now be stated plainly. Drop overshoot is a design variable before it is a personal failure. Teachers often blame the hand. The hand deserves some blame. But the worksheet chose the aliquot. The worksheet chose the titrant concentration. Together, those choices fixed the titre volume. They also fixed the price of one drop. A fair audit therefore examines the worksheet as closely as the wrist. It asks what error the design made inevitable. It then asks what technique can still recover.\n\nThis framing also protects beginners. A student who overshoots a 5 millilitre titre by three drops has not made a 3 percent moral error. The design handed that student a coarse instrument. The same student at 40 millilitres would look careful. Skill did not change between the flasks. Only the denominator changed. Assessment should notice that difference. So should laboratory manuals. Otherwise, we grade arithmetic luck and call it technique [2].\n\nThe rest of the article proceeds in order. The theoretical background explains equivalence, indicators, pH jumps and uncertainty. The approach defines the declared scenario and its equations. The development works through overshoot, competing errors and remedies. The conclusion converts the audit into a short protocol. Readers who want only the headline can keep one sentence. Never judge a drop without its denominator. The contribution of this article is that denominator rule, stated as a budget. Its novel angle is to price the same extra drops at several titre volumes. That pricing turns a familiar colour change into a design decision. It also gives teachers a fair tolerance before the practical begins. Students can then be judged against an error budget they were shown. The rule extends standard titration teaching without new equipment. It asks only for arithmetic before judgement."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Titration rests on a known reaction. A measured volume of titrant reacts with the analyte. The stoichiometry converts volume into amount. For a one-to-one acid and base reaction, moles of base equal moles of acid at equivalence. Concentration then follows from amount divided by sample volume. Every later refinement decorates that simple skeleton. If the volume is wrong, the concentration inherits the error directly. There is no downstream step that can forgive a biased titre [1].\n\nThe equivalence point is defined by amounts, not by colour. Indicator colour is only a signal. A good indicator changes near the equivalence pH. Phenolphthalein changes roughly between pH 8.2 and 10.0. It suits many strong base titrations of weak acids. Methyl orange changes in acidic solution. It would signal far too early in that same titration. Indicator choice is therefore a matching problem. The signal window must overlap the steep part of the curve [3].\n\nThe steepness of the pH curve explains the sudden colour. Near equivalence, tiny additions swing the pH violently. Consider 25 millilitres of 0.100 molar strong acid. It is titrated with 0.100 molar strong base. One drop before equivalence, excess acid remains. One drop after equivalence, excess base remains. With a declared drop of 0.05 millilitres, the excess amount is tiny. Yet the resulting pH moves from about 4 to about 10. The indicator does not exaggerate. The chemistry really does jump [2].\n\nThat jump shrinks when solutions are dilute. At 0.001 molar, the same relative overshoot gives a gentler swing. The pH may move only from about 6 to about 8. The colour then develops gradually. Students add another drop, seeking certainty. Certainty arrives, but accuracy leaves. Dilution thus attacks the endpoint twice. It can shrink the titre, and it can soften the signal. Both effects push the analyst toward extra drops [4].\n\nWeak acids add another layer. Acetic acid has a pKa near 4.76. Its equivalence point with strong base is alkaline. The acetate ion hydrolyses and produces hydroxide. The equivalence pH sits near 8.7 in a typical teaching titration. Phenolphthalein matches that region well. The pH jump is smaller than for a strong acid. Carbon dioxide absorbed from air can also fade the pink colour. The student then adds more base to restore it. Each restoration is another overshoot [5].\n\nDrop formation is physical, not arbitrary. A burette tip delivers liquid until gravity defeats surface tension. Tip diameter matters. Liquid density matters. Delivery speed matters. A fast stream does not form countable drops at all. It forms a jet with momentum and splashing. Near the endpoint, the stopcock must be barely open. The drop should grow slowly and detach cleanly. Even then, drop volume varies between burettes. Counting drops per millilitre calibrates a given tip. That calibration turns folklore into a number [1].\n\nThe half-drop technique exploits surface tension deliberately. A partial drop is formed at the tip. It is touched to the flask wall. A wash bottle rinses it into the solution. The delivered increment is roughly half a normal drop. Skilled analysts use it for the final approach. It halves the quantisation step of the measurement. It does not remove indicator blank or reading error. It addresses only the increment size. Naming which error a remedy addresses prevents magical thinking [3].\n\nUncertainty theory separates random scatter from systematic bias. Overshoot is usually a bias. Extra drops always push the titre upward. They never push it downward. Averaging replicates cannot cancel a one-sided error. It only estimates the biased value more precisely. This distinction is central to measurement science. Precision without trueness is confident error. The Guide to the Expression of Uncertainty in Measurement formalises the budget approach [7]. Eurachem guidance applies the same logic to analytical methods [6].\n\nA blank correction attacks a different bias. The indicator itself consumes a little titrant. The solvent and glassware may also contribute. A blank titration measures that consumption without analyte. Subtracting the blank removes its average effect. It does not remove variation in the blank. Nor does it remove overshoot during the sample titration. Blank and overshoot can partly offset or partly add. They must still be budgeted separately [8].\n\nReading the burette adds its own uncertainty. The meniscus must be read at eye level. Parallax shifts the apparent level. Drainage leaves a film on the wall. Waiting time therefore matters. Temperature changes liquid volume slightly. A typical teaching burette is graduated in 0.1 millilitre divisions. Reading to 0.01 millilitres is an interpolation. Two readings are needed, initial and final. Their uncertainties combine. At a large titre, that combination is minor. At a small titre, it rivals the drop itself [2].\n\nIndicator theory also warns against excess indicator. More indicator gives a stronger colour. It also consumes more titrant. The blank grows with the dose. Some indicators also change colour over a range, not at a point. The analyst must define the target shade. First permanent faint pink is a common convention. Deep pink is already overshoot. The convention must be taught before the practical begins. Otherwise each student titrates to a private endpoint. Their scatter then reflects vocabulary, not chemistry [9].\n\nPhenolphthalein illustrates the chemistry of signalling. It is colourless in acidic solution. It turns pink as its structure ionises in base. Public compound records summarise that behaviour and its identity [10]. The molecule does not know the stoichiometry. It only reports pH. Any process that changes pH can move the signal. Dissolved carbon dioxide is the classic intruder. It forms carbonic acid and consumes hydroxide. The pink fades. The analyst adds base. The titre creeps upward. Time itself becomes a reagent.\n\nThese theoretical pieces assemble into one warning. The endpoint is a chain of approximations. Reaction stoichiometry is exact in principle. Signal matching is approximate. Drop delivery is quantised. Reading is interpolated. Blank is estimated. The final concentration carries every link. A serious audit prices each link in the same currency. That currency is relative error in the reported result. Only then can remedies be ranked honestly [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared arithmetic audit. It invents one teaching scenario and varies one factor at a time. The drop volume is fixed at 0.05 millilitres. That value means twenty drops per millilitre. It is plausible for a teaching burette. It is not claimed as a measurement. Every table repeats its declared status. Readers with a different burette can rescale the results linearly [1].\n\nThree titre volumes anchor the comparison. They are 5.00, 25.00 and 40.00 millilitres. The first represents a miniature or badly designed titration. The second represents a standard teaching titre. The third represents a generous titre near burette capacity. Overshoot levels are one, two and three drops. A half-drop case is included as a remedy. Relative error equals overshoot divided by true titre, times one hundred. That single equation generates the main table [2].\n\nA concentration example makes the error concrete. The aliquot is 25.00 millilitres of acid. The titrant is 0.1000 molar sodium hydroxide. The true equivalence titre is 24.80 millilitres. The observed titre is 24.95 millilitres. The difference is three declared drops. True concentration is 0.09920 molar. Reported concentration is 0.09980 molar. The absolute gap looks tiny. The relative gap is 0.60 percent. Both statements are true. Only the relative one guides judgement [3].\n\nCompeting errors enter with declared sizes. Burette reading uncertainty is set at 0.02 millilitres per reading. Two readings combine in quadrature. The combined value is about 0.028 millilitres. Indicator blank is set at 0.03 millilitres. Replicate standard deviation is set at 0.04 millilitres. These are teaching values, not universal constants. Their role is comparison. Each is converted to relative terms at the same three titres [7].\n\nThe pH jump calculation uses strong acid and strong base. Both concentrations are 0.100 molar. The flask volume near equivalence is about 50 millilitres. One drop of excess titrant carries 0.000005 moles of hydroxide. Spread through 50 millilitres, that is 0.0001 molar. The pOH is therefore about 4. The pH is about 10. One drop before equivalence gives pH about 4 by symmetry. A dilute case repeats the logic at 0.001 molar [4].\n\nRemedies are tested against the same budget. A larger aliquot raises the titre proportionally. A more dilute titrant does the same. The half-drop halves the increment. Blank correction removes the declared blank. Potentiometric detection replaces colour judgement with a curve. Replicate averaging reduces random scatter only. Each remedy is scored by which budget line it shrinks. Side effects are recorded beside the benefit [8].\n\nSensitivity checks vary the drop itself. Drops of 0.03, 0.05 and 0.08 millilitres are compared. That range covers fine tips and coarse tips. It also covers slow and hurried delivery. The titre is held at 25.00 millilitres. Three drops then span 0.36 to 0.96 percent error. The lesson is that drop calibration matters. A class that never counts drops per millilitre is guessing its own resolution [5].\n\nThe audit has explicit limits. It does not model activity coefficients. It does not model temperature drift during a lesson. It does not measure real student behaviour. It assumes the reaction is fast and complete. It assumes no side reaction consumes titrant. Those assumptions fit a teaching acid and base titration. They would not fit every industrial method. The conclusion therefore claims a design rule, not a universal constant [6].\n\nQuality checks were applied to the arithmetic. Each percentage was recomputed from its fraction. Each table row was checked against the governing equation. Concentration values were recalculated from moles and volume. The pH values were checked by symmetry around neutrality. Units were tracked through every step. Invented inputs are labelled wherever they appear. No number in the tables pretends to be field data. That labelling is part of the method, not a disclaimer added later.\n\nThe protocol followed five explicit steps. Step one fixed the declared drop volume. Step two varied the titre volume across the three anchor values. Step three converted every absolute error into relative terms. Step four compared remedies against the same baseline. Step five checked each result by an independent recomputation. The selection criteria were transparency and recomputability. A scenario was included only if a reader could verify it by hand. Values needing proprietary software were excluded by design. The data source for every table is the declared scenario itself. No external sample was analysed. That exclusion is stated so the audit is never mistaken for fieldwork. The analysis therefore compares designs, not laboratories. Its conclusions travel only where the assumptions travel. A different drop volume rescales the percentages linearly. A different blank shifts one budget line. The structure of the comparison survives both changes. That robustness is why a simple scenario can still guide real method design [6]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scaling law itself. One drop at a 5 millilitre titre costs 1.0 percent. Two drops cost 2.0 percent. Three drops cost 3.0 percent. At 25 millilitres, the same sequence costs 0.20, 0.40 and 0.60 percent. At 40 millilitres, it costs about 0.13, 0.25 and 0.38 percent. The pattern is exact inverse proportion. Doubling the titre halves the relative price of every drop. No statistical treatment can repeal that arithmetic [1].\n\nThis result reframes many laboratory arguments. A teacher may demand results within one percent. That demand is reasonable at a 25 millilitre titre. One or two drops of overshoot still pass. The same demand is harsh at a 5 millilitre titre. A single drop consumes the entire tolerance. Reading error and blank then guarantee failure. The tolerance, not the student, is miscalibrated. Specifications must be written against the design that must meet them [2].\n\nThe concentration example shows how bias hides. The reported value was 0.09980 molar. The true value was 0.09920 molar. Both round to about 0.100 molar at three significant figures. A casual glance sees agreement. A customer specification at half a percent sees failure. Significant figures can therefore conceal a real bias. Reporting more digits does not create accuracy. It merely reveals whether accuracy exists. The audit recommends reporting the overshoot budget with the result [3].\n\nComparison with reading uncertainty sharpens the picture. Combined reading uncertainty is about 0.028 millilitres. At 25 millilitres, that is about 0.11 percent. One drop of overshoot is 0.20 percent. The drop is roughly twice the reading term. At 5 millilitres, reading uncertainty is about 0.57 percent. One drop is 1.0 percent. The ranking survives, but both terms swell. Small titres inflate every absolute error together. That is why design dominates technique [7].\n\nThe indicator blank tells a similar story. A declared blank of 0.03 millilitres is 0.12 percent at 25 millilitres. It is 0.60 percent at 5 millilitres. Uncorrected, it adds to overshoot in the same direction. Both push the titre upward. Together with three drops at 5 millilitres, the bias reaches 3.6 percent. Blank correction removes the average blank. It cannot remove the overshoot. Students who correct the blank but rush the endpoint keep most of their error [8].\n\nReplicate scatter behaves differently. The declared standard deviation is 0.04 millilitres. Averaging four replicates halves the standard error of the mean. That helps random variation. It does nothing to one-sided overshoot. Four rushed titrations agree beautifully around the wrong value. Their tight cluster can impress a marker. It should not. Agreement among replicates proves precision. It never proves trueness. The distinction belongs in every laboratory report template [6].\n\nThe pH jump explains why overshoot feels unavoidable. At 0.100 molar, one drop crosses from about pH 4 to about pH 10. The flask gives no gentle warning. The drop before the endpoint may show only a fading blush. The next drop paints the whole solution. Students reasonably feel ambushed. The remedy is anticipation, not faster eyesight. A rough first titration locates the neighbourhood. Later titrations slow down before that neighbourhood. Speed is safe far from equivalence. Slowness is mandatory near it [4].\n\nDilute titrations reverse the problem. At 0.001 molar, the jump spans roughly pH 6 to pH 8. Colour develops in stages. The student waits for a convincing pink. Each confirming drop adds bias. The endpoint convention becomes decisive. First permanent faint pink must mean exactly that. If the class targets a strong pink, bias is built into the instructions. Manuals should print the target shade in words. Better still, they should show it [9].\n\nWeak acid titrations sit between those extremes. The equivalence pH is alkaline. Phenolphthalein is well matched. The jump is real but narrower. Carbon dioxide then erodes the endpoint with time. The pink fades as the flask stands. Students often add base to restore the colour. That restoration is pure overshoot. The correct response is to accept the first permanent colour. Boiled and cooled water reduces dissolved carbon dioxide. Fresh standardisation limits carbonate in the titrant [5].\n\nDrop size sensitivity deserves its own warning. A fine tip delivering 0.03 millilitre drops gives three-drop error of 0.36 percent at 25 millilitres. A coarse tip at 0.08 millilitres gives 0.96 percent. The same student, with the same care, differs by nearly a factor of three. Equipment choice is therefore part of method validation. Counting drops per millilitre takes one minute. It converts an unknown into a budget line. Few laboratory habits pay so well for so little time [1].\n\nThe half-drop remedy is powerful and cheap. It halves every overshoot figure. Three half-drops at 25 millilitres cost 0.30 percent instead of 0.60. At 5 millilitres, they cost 1.5 percent instead of 3.0. The technique needs practice and a wash bottle. It also needs patience at the final approach. It does not fix blank, reading or carbonate bias. It fixes increment size only. That specificity is its virtue. Each remedy should claim only its own territory [3].\n\nEnlarging the titre is the strongest design remedy. A larger aliquot consumes more sample. A more dilute titrant consumes more volume and time. Both raise the denominator. Moving from 5 to 25 millilitres cuts relative drop error fivefold. No hand technique matches that gain. The costs are real but modest in teaching. Sample is usually plentiful. Titrant is usually cheap. Where sample is precious, microtitration remains justified. Its larger uncertainty must then be declared, not hidden [2].\n\nThere is an upper limit to titre enlargement. A 50 millilitre burette refilled mid-titration adds readings. Each refill adds uncertainty and interruption. Very large volumes also dilute the indicator colour. The practical sweet spot is roughly 20 to 40 millilitres. That range keeps one filling. It keeps colour visible. It keeps one drop at or below about a quarter percent. Method design should aim for that window deliberately [4].\n\nPotentiometric detection changes the signal, not the stoichiometry. A pH electrode records the curve. The inflection point estimates equivalence. Colour judgement disappears. Indicator blank disappears with it. Drop quantisation remains, because titrant still arrives in increments. Smaller increments near the inflection help. Automated burettes deliver microlitre steps. Their advantage is finer quantisation, not electronic glamour. The budget logic of this audit still applies [8].\n\nBack titration offers another route for awkward endpoints. A known excess of reagent is added. The remainder is titrated. This suits slow reactions and volatile analytes. It also adds a second titre and its errors. The total budget can grow even as the endpoint improves. Back titration is therefore a trade, not a gift. It should be chosen for chemical reasons. It should not be chosen to escape drop discipline [5].\n\nTemperature and drainage are quieter terms. Warm solutions occupy more volume. A burette calibrated at one temperature reads slightly differently at another. Drainage film also depends on waiting time. Reading immediately after delivery understates the delivered volume. Waiting a fixed interval standardises the film. These effects are small at teaching precision. They matter when tolerances tighten below half a percent. The budget tells the analyst when to care [7].\n\nCarbonate contamination in sodium hydroxide is a classic hidden bias. The titrant absorbs carbon dioxide from air. Its effective strength for some indicators changes. Standardisation against a primary standard absorbs part of the problem. The indicator used in standardisation should match the analysis. Otherwise the correction points at the wrong endpoint. Fresh titrant, protected storage and matched indicators form one system. Treating them separately invites creeping bias [1].\n\nThe teaching implications are direct. Worksheets should state the expected titre range. They should state the drop calibration. They should define the endpoint shade. They should require a rough titration first. They should set tolerances from the error budget. Marking should reward a declared overshoot discussion. A student who explains a 0.6 percent bias understands more than one who hides it. Assessment can either punish honesty or cultivate it [2].\n\nIndustrial laboratories face the same arithmetic with higher stakes. A small titre saves expensive standard. It also magnifies every drop. Method validation should quantify that magnification. Fitness for purpose is the governing question [8]. If the specification allows two percent, a small titre may serve. If it allows two tenths of a percent, it cannot. The decision belongs in validation documents. It should not be discovered during an audit of failed batches.\n\nA final comparison gathers the remedies. At the 25 millilitre baseline, three drops cost 0.60 percent. Half-drops cut that to 0.30 percent. A 40 millilitre titre cuts it to about 0.38 percent. Combining both gives about 0.19 percent. Blank correction removes a further 0.12 percent of bias. Together, design, technique and correction approach a fivefold improvement. None of the steps needs new equipment. All of them need intention. That is the practical heart of this audit [6].\n\nLimits must accompany these claims. Real drop volume varies during delivery. Real endpoints depend on lighting and eyesight. Real samples contain interfering substances. The declared scenario omits those realities by design. Its percentages are therefore a floor for discussion, not a guarantee. A laboratory that needs tighter numbers must measure its own drops. It must run its own blanks. It must estimate its own repeatability. The audit supplies the structure. Local data must supply the final values [7].\n\nOne more scenario tests the rule at the bench edge. Suppose a class must use a 10 millilitre titre. Sample shortage forces that choice. Three drops then cost 1.5 percent. Half-drops reduce the cost to 0.75 percent. Blank correction removes another 0.30 percent of bias. The remaining overshoot term is still the largest line. A tolerance of one percent is achievable with care. A tolerance of half a percent is not. The budget predicts that verdict before any flask is touched. That prediction protects both students and markers. It also tells the teacher where to spend effort. Coaching the final approach matters more than neater handwriting. Equipment money, if any exists, should buy finer delivery. A microburette would shrink the increment itself. That purchase attacks the dominant term directly. Spending on prettier glassware would not [3].\n\nThe same logic ranks errors in a research setting. A precious analyte may allow only a 2 millilitre titre. One drop then costs 2.5 percent. No indicator technique can make that precise. The honest options are finer delivery or a different method. Coulometric titration generates titrant electrically. It replaces drop quantisation with charge measurement. Spectrophotometric endpoints can track smaller increments. Each alternative exists because the denominator problem is real. Naming the problem clearly points to the right instrument. Vague complaints about careless hands point nowhere. Measurement science begins when blame becomes a budget [7].\n\nThere is also a communication duty after the result. A concentration reported without its budget invites false confidence. Two laboratories may disagree by one percent. Each may accuse the other of sloppy work. Their titre volumes may explain the whole gap. One used 5 millilitres. The other used 40 millilitres. Their drops were identical. Their designs were not. Reporting titre volume, drop calibration and blank handling prevents that sterile dispute. Methods sections should carry those three facts routinely. They cost one sentence each. They save hours of argument. Good reporting is part of good measurement, not decoration after it [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit extra drops at a titration endpoint. The method used a declared invented scenario. One drop was fixed at 0.05 millilitres. Titre volumes of 5, 25 and 40 millilitres were compared. Reading uncertainty, indicator blank and replicate scatter entered the same budget. The results were unambiguous. Three extra drops cost 3.0 percent at 5 millilitres. They cost 0.60 percent at 25 millilitres. They cost about 0.38 percent at 40 millilitres. The drop is constant. The denominator decides its price.\n\nSeveral conclusions follow for practice. Design the titre into the 20 to 40 millilitre window where possible. Calibrate drops per millilitre for the actual burette. Run a rough titration before accurate ones. Slow to single drops, then half-drops, near the endpoint. Define the target colour shade in advance. Correct the indicator blank. Accept the first permanent colour before carbon dioxide fades it. Report the overshoot budget beside the concentration.\n\nThe theoretical lesson is equally clear. Equivalence is stoichiometry. The endpoint is only a signal. Overshoot is a one-sided bias. Averaging cannot cancel it. Precision cannot excuse it. Each remedy repairs one named term in the budget. Half-drops shrink the increment. Larger titres grow the denominator. Blank correction removes indicator consumption. Potentiometry replaces colour judgement. Honest method design assigns each tool to its proper term.\n\nFor teaching, the audit changes where blame belongs. A small titre makes one drop expensive. Tolerances written without a budget punish students for design choices. Better worksheets state the expected titre and the price of a drop. Better marking rewards students who quantify their bias. The sudden pink flask then teaches measurement, not merely colour change. That is a richer lesson, and a fairer one.\n\nFuture work should replace declared values with local measurements. Classes can count drops per millilitre for every burette. They can measure blank distributions across indicator doses. They can record overshoot against titre volume in real practicals. Those data would test the scaling law in the wild. Until then, the arithmetic stands on its own. Never judge a drop without its denominator. The extra drops were never the whole story. The titre volume was quietly writing the error all along.\n\nA short protocol captures the whole audit for daily use. First, predict the titre and keep it between 20 and 40 millilitres. Second, count drops per millilitre for the burette in hand. Third, run one rough titration to locate the endpoint neighbourhood. Fourth, approach that neighbourhood dropwise, then by half-drops. Fifth, stop at the first permanent faint colour and record the reading after a fixed drainage wait. Sixth, subtract a measured blank and state the overshoot budget with the result. Each step is cheap. Together they convert a sudden colour change into a controlled measurement. The protocol also gives beginners a visible path to competence. They can see which step failed when a result drifts. That visibility is kinder and more instructive than a single unexplained mark. Chemistry teaching should prize it. The flask turns pink in an instant. Understanding why that instant costs what it costs takes a little arithmetic. This article has shown that the arithmetic is simple, general and worth doing every time."
+    }
+  ],
+  "equations": [
+    "Relative overshoot error (percent) = overshoot volume / true titre volume x 100",
+    "Three declared drops: 3 x 0.05 mL = 0.15 mL overshoot",
+    "At 5.00 mL titre: 0.15 / 5.00 x 100 = 3.0 percent",
+    "At 25.00 mL titre: 0.15 / 25.00 x 100 = 0.60 percent",
+    "At 40.00 mL titre: 0.15 / 40.00 x 100 = 0.375 percent, about 0.38 percent",
+    "True concentration: 0.1000 mol/L x 24.80 mL / 25.00 mL = 0.09920 mol/L",
+    "Reported concentration: 0.1000 mol/L x 24.95 mL / 25.00 mL = 0.09980 mol/L",
+    "Combined reading uncertainty: square root of (0.02^2 + 0.02^2) = 0.028 mL",
+    "One excess drop at 0.100 mol/L: 0.05 mL x 0.100 mol/L = 0.000005 mol hydroxide",
+    "Excess hydroxide concentration: 0.000005 mol / 0.050 L = 0.0001 mol/L, so pOH = 4 and pH = 10"
+  ],
+  "tables": [
+    {
+      "caption": "Declared overshoot error by titre volume, with invented drops of 0.05 millilitres.",
+      "rows": [
+        [
+          "True titre",
+          "One drop",
+          "Two drops",
+          "Three drops",
+          "Three half-drops"
+        ],
+        [
+          "5.00 mL",
+          "1.0 percent",
+          "2.0 percent",
+          "3.0 percent",
+          "1.5 percent"
+        ],
+        [
+          "25.00 mL",
+          "0.20 percent",
+          "0.40 percent",
+          "0.60 percent",
+          "0.30 percent"
+        ],
+        [
+          "40.00 mL",
+          "0.13 percent",
+          "0.25 percent",
+          "0.38 percent",
+          "0.19 percent"
+        ]
+      ],
+      "source": "Declared composite teaching scenario computed in this article; no titration was performed."
+    },
+    {
+      "caption": "Declared competing error terms converted to relative error at three titre volumes.",
+      "rows": [
+        [
+          "Error term",
+          "Absolute size",
+          "At 5 mL",
+          "At 25 mL",
+          "At 40 mL"
+        ],
+        [
+          "Three-drop overshoot",
+          "0.15 mL",
+          "3.0 percent",
+          "0.60 percent",
+          "0.38 percent"
+        ],
+        [
+          "Indicator blank, uncorrected",
+          "0.03 mL",
+          "0.60 percent",
+          "0.12 percent",
+          "0.08 percent"
+        ],
+        [
+          "Combined reading uncertainty",
+          "0.028 mL",
+          "0.57 percent",
+          "0.11 percent",
+          "0.07 percent"
+        ],
+        [
+          "Replicate standard deviation",
+          "0.04 mL",
+          "0.80 percent",
+          "0.16 percent",
+          "0.10 percent"
+        ]
+      ],
+      "source": "Declared composite teaching scenario computed in this article; no titration was performed."
+    },
+    {
+      "caption": "Declared remedies compared from the 25 millilitre, three-drop baseline of 0.60 percent.",
+      "rows": [
+        [
+          "Remedy",
+          "Overshoot error",
+          "Budget term repaired"
+        ],
+        [
+          "Baseline, three full drops",
+          "0.60 percent",
+          "none"
+        ],
+        [
+          "Three half-drops",
+          "0.30 percent",
+          "increment size"
+        ],
+        [
+          "Titre enlarged to 40 mL",
+          "0.38 percent",
+          "denominator"
+        ],
+        [
+          "Half-drops at 40 mL",
+          "0.19 percent",
+          "increment and denominator"
+        ],
+        [
+          "Blank correction added",
+          "removes 0.12 percent bias",
+          "indicator consumption"
+        ]
+      ],
+      "source": "Declared composite teaching scenario computed in this article; no titration was performed."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Skoog, D. A.; West, D. M.; Holler, F. J.; Crouch, S. R.",
+      "year": 2022,
+      "title": "Fundamentals of Analytical Chemistry, 10th edition",
+      "source": "Cengage",
+      "url": "https://www.cengage.com/",
+      "database": "cengage",
+      "source_site": "https://www.cengage.com/"
+    },
+    {
+      "authors": "Harris, D. C.; Lucy, C. A.",
+      "year": 2020,
+      "title": "Quantitative Chemical Analysis, 10th edition",
+      "source": "W. H. Freeman",
+      "url": "https://www.macmillanlearning.com/",
+      "database": "macmillan learning",
+      "source_site": "https://www.macmillanlearning.com/"
+    },
+    {
+      "authors": "Christian, G. D.; Dasgupta, P. K.; Schug, K. A.",
+      "year": 2014,
+      "title": "Analytical Chemistry, 7th edition",
+      "source": "Wiley",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Mendham, J.; Denney, R. C.; Barnes, J. D.; Thomas, M. J. K.",
+      "year": 2000,
+      "title": "Vogel's Textbook of Quantitative Chemical Analysis, 6th edition",
+      "source": "Prentice Hall",
+      "url": "https://www.pearson.com/",
+      "database": "pearson",
+      "source_site": "https://www.pearson.com/"
+    },
+    {
+      "authors": "Harvey, D.",
+      "year": 2000,
+      "title": "Modern Analytical Chemistry",
+      "source": "McGraw Hill",
+      "url": "https://www.mheducation.com/",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/"
+    },
+    {
+      "authors": "Ellison, S. L. R.; Williams, A. (eds.)",
+      "year": 2012,
+      "title": "Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition",
+      "source": "Eurachem",
+      "url": "https://www.eurachem.org/",
+      "database": "eurachem",
+      "source_site": "https://www.eurachem.org/"
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "year": 2008,
+      "title": "Evaluation of Measurement Data: Guide to the Expression of Uncertainty in Measurement, JCGM 100:2008",
+      "source": "BIPM",
+      "url": "https://www.bipm.org/",
+      "database": "bipm",
+      "source_site": "https://www.bipm.org/"
+    },
+    {
+      "authors": "Magnusson, B.; Ornemark, U. (eds.)",
+      "year": 2014,
+      "title": "Eurachem Guide: The Fitness for Purpose of Analytical Methods, 2nd edition",
+      "source": "Eurachem",
+      "url": "https://www.eurachem.org/",
+      "database": "eurachem",
+      "source_site": "https://www.eurachem.org/"
+    },
+    {
+      "authors": "Bishop, E. (ed.)",
+      "year": 1972,
+      "title": "Indicators",
+      "source": "Pergamon Press",
+      "url": "https://www.elsevier.com/",
+      "database": "elsevier",
+      "source_site": "https://www.elsevier.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Phenolphthalein Compound Summary CID 4764",
+      "source": "PubChem Compound Summary, CID 4764",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/4764",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; all drop volumes, titres and error terms are invented declared composite teaching constructions, and no titration was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
