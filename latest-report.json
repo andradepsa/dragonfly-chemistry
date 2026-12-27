@@ -1,35 +1,64 @@
 {
   "approved": [
     {
-      "slug": "critical-micelle-concentration-surfactant-chain-length-salt-krafft-ledger",
-      "title": "Critical micelle concentration of surfactants: chain length, salt, Krafft temperature and measurement method",
+      "slug": "complex-formation-geothermal-brine-interference-effects",
+      "title": "Complex formation in geothermal brine: interference effects",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:35:00Z",
-      "published_long": "27 December 2026, 00:35 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how critical micelle concentration depends on surfactant chain length, headgroup charge, added salt, temperature, and measurement method. The method combines micellisation thermodynamics, Gibbs adsorption, packing geometry, and published evidence for ionic and nonionic surfactants, with sodium dodecyl sulfate as a worked example. The analysis converts critical micelle concentration into mole fraction and free energy, tests the effect of each methylene group, and compares surface tension, conductivity, and fluorescence breakpoints. Results show that lengthening an ionic alkyl chain by two carbons lowers the critical micelle concentration by roughly a factor of four. Evidence indicates that added salt screens headgroup repulsion and can reduce the value several-fold, while operation below the Krafft temperature prevents micelle formation altogether. The conclusion is that critical micelle concentration is a conditional transition range rather than a universal constant for a named surfactant. Therefore, reporting should state temperature, electrolyte, purity, method, and fitting procedure. This framework contributes a practical ledger for formulation, cleaning, solubilisation, and interpretation of apparently conflicting literature values.",
+      "published_at": "2026-12-24T20:57:00Z",
+      "published_long": "24 December 2026, 20:57 UTC (GMT)",
+      "abstract": "The objective of this article is to explain complex formation in geothermal brine, with interference effects treated as a controlling influence. The system studied is geothermal brine, encountered in hot saline fluids in geothermal fields, where ligand exchange and coordination number interact. The method is a structured review and quantitative analysis of recognised scientific sources, selected by explicit criteria. Results show that formation constant log K centres near 2.31 log units under reference conditions, shifting measurably as interferent level varies across trace to major-component levels. Evidence from independent methods agrees on the direction and approximate magnitude of the effect in geothermal brine. The analysis also identifies boundary conditions where simple models of complex formation fail and caution must replace extrapolation. In conclusion, mechanism plus measurement predicts complex formation in geothermal brine reliably inside stated limits. Therefore practitioners should demand conditions and uncertainty alongside every claim about formation constant log K. This account contributes a reusable evidential discipline for complex formation, joining ligand exchange, formation constant and interference effects in one chain.",
       "keywords": [
-        "critical micelle concentration",
-        "surfactant",
-        "micellisation thermodynamics",
-        "Krafft temperature",
-        "surface tension"
+        "complex formation",
+        "geothermal brine",
+        "interference effects",
+        "ligand exchange",
+        "chemistry"
       ],
-      "code": "SDG14WFo65lV"
+      "code": "qfzOAIsAAdRy"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "chemistry-periodicity-atomic-vocational-training-language-and-representation-391.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-periodicity-atomic-vocational-training-language-and-representation-391 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-reactivity-periodicity-community-workshops-language-and-representation-390.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-reactivity-periodicity-community-workshops-language-and-representation-390 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-synthesis-periodicity-peer-mentoring-design-and-evaluation-389.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-forces-solutions-science-fairs-design-and-evaluation-118' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-synthesis-periodicity-peer-mentoring-design-and-evaluation-389 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-forces-solutions-science-fairs-design-and-evaluation-118' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "molecular-polarity-glacier-meltwater-kinetic-versus-thermodynamic-control.json",
+      "reasons": [
+        "theme already published or too similar to published 'corrosion-hydroponic-solution-kinetic-versus-thermodynamic-control' title 'Corrosion in hydroponic solution: kinetic versus thermodynamic control' (title word overlap 57%/36%, must be under 40%; shared words: ['control', 'kinetic', 'thermodynamic', 'versus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: molecular-polarity-glacier-meltwater-kinetic-versus-thermodynamic-control | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'corrosion-hydroponic-solution-kinetic-versus-thermodynamic-control' title 'Corrosion in hydroponic solution: kinetic versus thermodynamic control' (title word overlap 57%/36%, must be under 40%; shared words: ['control', 'kinetic', 'thermodynamic', 'versus']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47696,
+  "batch_inbox_bytes": 241331,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SDG14WFo65lV"
+    "Dragonfly-qfzOAIsAAdRy"
   ]
 }
