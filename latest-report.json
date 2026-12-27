@@ -1,58 +1,44 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger",
-      "title": "The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:55:09Z",
-      "published_long": "27 December 2026, 00:55 UTC (GMT)",
-      "abstract": "The objective of this study is to explain what a Hammett reaction constant can and cannot prove about mechanism. The method combines the linear free-energy derivation with calculated rate ratios for seven para substituents. Reaction constants of plus two and minus three are compared on the same substituent scale. The results show that a rho of plus two makes a nitro substituent react about 36 times faster than hydrogen. A rho of minus three makes a dimethylamino substituent react about 309 times faster. Sign therefore reports the direction of charge development. Magnitude reports sensitivity, not charge quantity alone. Curvature, outliers and resonance demand carry further information. Sigma-plus and Yukawa-Tsuno treatments handle direct conjugation with cationic centres. The conclusion is that Hammett analysis is strongest as a falsifiable pattern. It needs a coherent series, honest residuals and independent mechanistic evidence from kinetics, spectroscopy, isotope effects, computation and careful residual analysis of every fitted point.",
-      "keywords": [
-        "Hammett equation",
-        "substituent constant",
-        "reaction constant",
-        "linear free energy",
-        "physical organic chemistry",
-        "resonance demand"
+      "file": "chemistry-chromatography-atomic-peer-mentoring-collaboration-and-dialogue-419.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'chromatography and' like 2 already published in this discipline ['chemistry-chromatography-stoichiometry-adult-education-history-and-development-78', 'chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "code": "w1m65aeLJTzL"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-chromatography-atomic-peer-mentoring-collaboration-and-dialogue-419 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'chromatography and' like 2 already published in this discipline ['chemistry-chromatography-stoichiometry-adult-education-history-and-development-78', 'chemistry-chromatography-electrochemistry-secondary-schools-creativity-and-problem-solving-171']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "stern-volmer-fluorescence-quenching-dynamic-static-lifetime-inner-filter-ledger",
-      "title": "Stern-Volmer fluorescence quenching: dynamic and static mechanisms, lifetimes and inner-filter artefacts",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:55:09Z",
-      "published_long": "27 December 2026, 00:55 UTC (GMT)",
-      "abstract": "The objective of this study is to show when a Stern-Volmer plot identifies a quenching mechanism and when it only describes data. The method derives dynamic, static and combined quenching from excited-state kinetics and ground-state association. Intensity ratios and lifetime ratios are then compared over a common quencher concentration grid. The results show that dynamic quenching moves both ratios together. Static quenching moves intensity while leaving the lifetime of uncomplexed fluorophore unchanged. Combined quenching curves the intensity plot upward. With a dynamic constant of 20 per molar and a static constant of 15 per molar, intensity falls sevenfold at 0.10 molar quencher. The lifetime ratio at that point is only threefold. Inner-filter absorption can imitate quenching and inflate apparent constants. A combined absorbance of 0.30 already needs a correction factor near 1.41. The conclusion is that mechanism claims require lifetime data, absorbance checks and temperature or viscosity tests in practice.",
-      "keywords": [
-        "Stern-Volmer equation",
-        "fluorescence quenching",
-        "fluorescence lifetime",
-        "static quenching",
-        "inner filter effect",
-        "diffusion control"
+      "file": "chemistry-reactivity-atomic-vocational-training-collaboration-and-dialogue-421.json",
+      "reasons": [
+        "theme already published or too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' title 'Kinetics and Electrochemistry in Workplace Training: Collaboration And Dialogue' (title word overlap 50%/33%, must be under 40%; shared words: ['collaboration', 'dialogue', 'training']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "pgYEgtsTGh3c"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-reactivity-atomic-vocational-training-collaboration-and-dialogue-421 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' title 'Kinetics and Electrochemistry in Workplace Training: Collaboration And Dialogue' (title word overlap 50%/33%, must be under 40%; shared words: ['collaboration', 'dialogue', 'training']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-synthesis-atomic-community-workshops-collaboration-and-dialogue-420.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-synthesis-atomic-community-workshops-collaboration-and-dialogue-420 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-kinetics-electrochemistry-workplace-training-collaboration-and-dialogue-160' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "oleic-acid-esterification-with-methanol-over-acid-resin-toward-methyl-oleate.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate' title 'Turpentine isomerisation over acid clay toward camphene resin intermediate' (title word overlap 44%/29%, must be under 40%; shared words: ['acid', 'over', 'resin', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: oleic-acid-esterification-with-methanol-over-acid-resin-toward-methyl-oleate | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'turpentine-isomerisation-over-acid-clay-toward-camphene-resin-intermediate' title 'Turpentine isomerisation over acid clay toward camphene resin intermediate' (title word overlap 44%/29%, must be under 40%; shared words: ['acid', 'over', 'resin', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94860,
+  "batch_inbox_bytes": 194672,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-w1m65aeLJTzL",
-    "Dragonfly-pgYEgtsTGh3c"
-  ]
+  "code_check": []
 }
