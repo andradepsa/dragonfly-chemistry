@@ -1,12 +1,81 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "frustrated-lewis-pair-dihydrogen-activation-imine-hydrogenation-catalyst-inventory-ledger",
+      "title": "Frustrated Lewis pair dihydrogen activation for imine hydrogenation: pressure, turnover and catalyst inventory ledger",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:44:00Z",
+      "published_long": "26 December 2026, 23:44 UTC (GMT)",
+      "abstract": "Frustrated Lewis pairs split dihydrogen without a metal, yet their heavy fluorinated components raise an inventory question that yield alone cannot answer. The objective of this study is to quantify catalyst inventory per kilogram of amine product from imine hydrogenation. The method combines a hydrogen-cleavage equilibrium illustration with turnover-based mass accounting for three catalyst pair masses. Results show that activation saturates between twenty and sixty bar for a mildly uphill pair. At turnover number twenty, a standard borane-phosphine pair contributes about 172 grams per kilogram of product. Turnover one hundred lowers the figure to roughly 34 grams, while ninety percent recovery cuts fresh inventory tenfold. A lighter pair halves inventory but cannot substitute for turnover gains. Evidence from the sensitivity analysis ranks turnover first, recovery second, and molar mass third. The conclusion sets a practical threshold of one hundred turnovers with recovery, or one thousand without, for single-digit gram inventory. Reporting grams of catalyst per kilogram of product would make progress comparable across laboratories. This ledger therefore reframes metal-free hydrogenation claims around measurable inventory rather than the absence of a metal alone.",
+      "keywords": [
+        "frustrated Lewis pair",
+        "dihydrogen activation",
+        "imine hydrogenation",
+        "tris(pentafluorophenyl)borane",
+        "turnover number",
+        "catalyst inventory"
+      ],
+      "code": "LppkFL0StlYq"
+    },
+    {
+      "slug": "malvidin-glucoside-anthocyanin-flavylium-hydration-copigmentation-ph-colour-ledger",
+      "title": "Malvidin glucoside anthocyanin colour: flavylium hydration equilibrium, copigmentation and pH ledger",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:17:19Z",
+      "published_long": "26 December 2026, 23:17 UTC (GMT)",
+      "abstract": "Anthocyanin colour depends on a pH-driven equilibrium between coloured and colourless molecular forms. This study builds a quantitative ledger for malvidin-3-glucoside as a model anthocyanin. The objective was to separate hydration, deprotonation and copigmentation effects on visible colour. A three-state equilibrium model used a quinoidal base pKa of 4.25 and an effective hydration constant corresponding to pKh 2.8. Copigmentation was modelled with published caffeine binding constants for flavylium and quinoidal forms. Temperature sensitivity was estimated with Arrhenius activation energies from 60 to 80 kilojoules per mole. At pH 1, about 98 percent of pigment is flavylium cation. At pH 3.5, flavylium falls to about 16 percent and colourless hydrated forms reach about 81 percent. At pH 4.5, coloured forms total only about 5 percent without copigment. Caffeine at 0.05 molar raises coloured forms at pH 3.5 to about 68 percent in the model. The same copigment level at pH 4.5 raises coloured forms to about 42 percent. Warming from 25 to 40 degrees Celsius multiplies degradation rate by roughly four at the central activation energy. The ledger shows that pH control is the primary colour lever. Copigmentation can partly rescue colour at beverage pH. Therefore heat then decides how long that rescued colour survives.",
+      "keywords": [
+        "anthocyanin",
+        "malvidin-3-glucoside",
+        "flavylium cation",
+        "copigmentation",
+        "hydration equilibrium",
+        "food colour"
+      ],
+      "code": "WfX5hRxwUZQz"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "copper-azide-alkyne-cycloaddition-triazole-copper-residue-ligand-azide-inventory-ledger.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: percentage over 100 in column 'After 90% removal (ppm)': '135' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '1350' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '270' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '2700' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '540' (swapped indicator); percentage over 100 in column 'After 99% removal (ppm)': '135' (swapped indicator); percentage over 100 in column 'After 99% removal (ppm)': '270' (swapped indicator); fix the table values/labels)",
+        "theme already published or too similar to published 'copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature' title 'Copper catalysed azide alkyne cycloaddition in aqueous ethanol at ambient temperature' (title word overlap 56%/33%, must be under 40%; shared words: ['alkyne', 'azide', 'catalysed', 'copper', 'cycloaddition']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: copper-azide-alkyne-cycloaddition-triazole-copper-residue-ligand-azide-inventory-ledger | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: percentage over 100 in column 'After 90% removal (ppm)': '135' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '1350' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '270' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '2700' (swapped indicator); percentage over 100 in column 'After 90% removal (ppm)': '540' (swapped indicator); percentage over 100 in column 'After 99% removal (ppm)': '135' (swapped indicator); percentage over 100 in column 'After 99% removal (ppm)': '270' (swapped indicator); fix the table values/labels)\n2. theme already published or too similar to published 'copper-catalysed-azide-alkyne-cycloaddition-in-aqueous-ethanol-at-ambient-temperature' title 'Copper catalysed azide alkyne cycloaddition in aqueous ethanol at ambient temperature' (title word overlap 56%/33%, must be under 40%; shared words: ['alkyne', 'azide', 'catalysed', 'copper', 'cycloaddition']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "ponceau-4r-red-sweet-low-adi-body-mass-budget-audit-chemistry.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: ponceau-4r-red-sweet-low-adi-body-mass-budget-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tyre-rubber-sun-hardening-ozone-crack-depth-durometer-audit-chemistry.json",
+      "reasons": [
+        "theme already published or too similar to published 'tyre-rubber-sunlight-hardening-ozone-oxidation-chemistry-review' title 'Tyre rubber hardening in sunlight: ozone, oxidation, antioxidants and safer storage' (title word overlap 44%/25%, must be under 40%; shared words: ['hardening', 'ozone', 'rubber', 'tyre']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tyre-rubber-sun-hardening-ozone-crack-depth-durometer-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'tyre-rubber-sunlight-hardening-ozone-oxidation-chemistry-review' title 'Tyre rubber hardening in sunlight: ozone, oxidation, antioxidants and safer storage' (title word overlap 44%/25%, must be under 40%; shared words: ['hardening', 'ozone', 'rubber', 'tyre']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 224086,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-LppkFL0StlYq",
+    "Dragonfly-WfX5hRxwUZQz"
+  ]
 }
