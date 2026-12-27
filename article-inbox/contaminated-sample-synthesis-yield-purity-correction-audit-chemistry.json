@@ -1,0 +1,240 @@
+{
+  "slug": "contaminated-sample-synthesis-yield-purity-correction-audit-chemistry",
+  "title": "The Yield That Lied Politely: Auditing a Contaminated Sample in a Simple Synthesis",
+  "abstract": "A synthesis can look successful for the wrong reason when the starting sample, or the isolated solid, is not what its label claims. The objective of this article is to audit how contamination distorts the percentage yield of a simple preparation. The approach uses the esterification of salicylic acid to aspirin as a declared numerical model, with no laboratory work performed. Stoichiometric ceilings, inert and reactive impurities, retained solvent, transfer losses and purity corrections are separated in one mass ledger. The analysis shows that ten percent inert contamination can hide almost exactly behind a normal-looking yield. It also shows that wet product can push an apparent yield upward while the amount of pure compound falls. A yield above one hundred percent is therefore evidence against the assumed composition, never evidence of extra product. The conclusion is that yield should be reported with feed purity, product purity, drying state and the limiting reagent named. Without those four items, a single percentage mixes chemistry, housekeeping and weighing into one ambiguous number. With them, the same percentage becomes a checkable statement that another chemist can reproduce, challenge or improve.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT205",
+  "classification": [
+    "Chemistry"
+  ],
+  "keywords": [
+    "percentage yield",
+    "contamination",
+    "purity correction",
+    "aspirin synthesis",
+    "mass balance",
+    "limiting reagent"
+  ],
+  "published_at": "2026-12-27T01:05:10Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Weigh two grams of a white powder, run a familiar reaction, and collect a white solid. The balance gives one mass before the reaction and another mass afterwards. Dividing the second mass by a stoichiometric ceiling produces the percentage yield. That single percentage is often treated as a verdict on the whole experiment. A high value suggests careful hands and a reaction that behaved. A low value suggests losses, incomplete conversion or a technique that needs practice. Both readings assume that the starting powder was pure. Both also assume that the collected solid was the named product, dry and alone. Contamination breaks those assumptions quietly, sometimes in opposite directions at once. The Royal Society of Chemistry microscale aspirin preparation is a useful reference case [1]. It starts from salicylic acid, uses ethanoic anhydride in excess, and ends with white crystals [1]. Nothing in that short description guarantees that either solid is perfectly pure.\n\nThe catalogue variant behind this article is a contaminated sample changing the yield of a simple synthesis. That wording matters because contamination is not one effect with one sign. An inert impurity in the feed lowers the amount of reactant actually present. The nominal calculation still credits the flask with the full weighed mass. The ceiling is therefore too high, and the apparent yield falls. An inert impurity carried into the product does the opposite. It adds mass to the numerator while adding no product molecules. Retained solvent, unreacted starting material and inorganic salts can do the same. A reactive impurity may consume reagent, generate a second product, or seed crystallisation. Each mechanism moves the reported percentage through a different term of the equation. Treating every surprising yield as a skill problem misses that structure.\n\nPercentage yield has a precise core and a fragile perimeter. The core is a ratio between an obtained amount and a stoichiometric maximum. IUPAC defines chemical yield through the fraction of a compound obtained after a specified reaction or separation [2]. The perimeter is everything needed to make the two amounts comparable. The feed amount must refer to the limiting reactant, not to powder plus guests. The obtained amount must refer to product, not to product plus solvent. The reaction equation must describe the transformation that actually occurred. The molar masses must match the forms weighed, including hydrates where relevant. When any perimeter item fails, arithmetic still returns a number. The number simply stops meaning what its name promises.\n\nAspirin synthesis makes the arithmetic concrete without needing exotic chemistry. Salicylic acid has a molar mass near 138.12 grams per mole. Aspirin, or acetylsalicylic acid, has a molar mass near 180.16 grams per mole. One mole of the acid can therefore give at most one mole of aspirin. Two grams of pure salicylic acid correspond to about 2.61 grams of aspirin. The product ceiling is heavier than the feed because an acetyl group is added. Students sometimes find that increase suspicious, as if mass had been created. It is ordinary stoichiometry, since part of the anhydride joins the product. The rest leaves as ethanoic acid in the reaction mixture. Contamination enters this clean picture through both weighed solids. A ten percent error in either solid is large beside typical yield differences.\n\nThe central claim of this audit is deliberately narrow. Yield is not a direct observation; it is an inference from masses and assumed identities. Contamination attacks the identities before it attacks the masses. A balance can be accurate to a milligram while the inference is wrong by ten percent. Better weighing cannot repair an unknown purity. Conversely, a modest balance with honest purity checks can support a sound conclusion. This distinction matters in teaching laboratories and in small production settings alike. It also matters when results are compared between groups, days or suppliers. Two groups may report the same yield for chemically different reasons. One may have converted well and isolated badly. Another may have converted poorly and weighed wet, impure crystals. The percentages agree while the chemistry does not.\n\nThis article separates those possibilities with declared scenarios rather than invented measurements. Every mass in the model is stated, and every assumption can be changed by the reader. The scenarios use round contamination levels so that the direction of each effect is visible. Real samples are less tidy, but the bookkeeping rules are identical. The argument proceeds from definitions to a mass ledger, then to worked cases. It ends with a reporting protocol that fits on one laboratory notebook page. The protocol asks for feed purity, product purity, drying state and the limiting reagent. Those four items cost little and rescue the meaning of the percentage. A yield reported without them should be read as provisional, however many decimal places it carries.\n\nThe contribution of this article is a compact audit framework for a familiar classroom number. Its novel element is not the aspirin reaction, which is thoroughly documented [1]. The original step is to treat contamination as movement between named ledger terms. Each contaminant class is assigned to the ceiling, the numerator, or both. That assignment predicts whether the apparent yield rises, falls or stays deceptively normal. It also predicts which diagnostic check will reveal the problem. Teachers can apply the framework before grading, not only after a dispute. Students can apply it while the funnel is still on the bench. The framework therefore turns a retrospective excuse into a prospective checklist. That shift in timing is where its practical value lies."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Stoichiometry begins with an equation and a limiting reactant. In the aspirin preparation, salicylic acid is normally the limiting reactant [1]. Ethanoic anhydride is used in excess, so its exact amount rarely sets the ceiling. The theoretical yield follows from the moles of salicylic acid actually present. Multiplying those moles by the molar mass of aspirin gives the ceiling mass. Physical chemistry texts present this ceiling as a consequence of the balanced equation, not as a target promised by nature [3]. Side reactions, equilibrium limits and isolation losses all act below the ceiling. Nothing legitimate acts above it for pure product from the stated feed. An apparent value above one hundred percent therefore falsifies an assumption. The false assumption may concern purity, dryness, identity or the recorded mass.\n\nPurity is a mass fraction before it is a compliment. A sample described as ninety percent pure contains ninety parts of named substance per hundred parts weighed. The remaining ten parts may be water, solvent, salts or another organic compound. Analytical chemistry treats that fraction as a quantity to be measured, not guessed [4]. Titration, chromatography, spectroscopy and drying tests each interrogate a different aspect of composition [4]. No single quick test certifies every possible contaminant. A melting range can reveal some impurities and miss others entirely. A colour test can detect residual salicylic acid in aspirin with useful sensitivity. It cannot weigh retained ethanol hiding inside a crystal mass. The audit therefore distinguishes what each check can and cannot establish.\n\nPubChem records aspirin under compound identifier 2244, with formula C9H8O4 [5]. The same database records salicylic acid under compound identifier 338, with formula C7H6O3 [6]. Those formulas explain the molar mass increase during acetylation. The product gains C2H2O relative to the starting acid. The net gain is forty-two mass units per molecule, approximately. That gain is why the ceiling mass exceeds the feed mass. It also creates a trap for intuition based on conservation of mass. Total mass is conserved across all products, including ethanoic acid. The isolated product alone may still outweigh the limiting reactant. Conservation arguments must include every stream, not only the crystals in the funnel. Contamination analysis follows the same rule and tracks every stream separately.\n\nThree yields should be distinguished in careful reporting. The crude yield uses the mass first isolated, before purification or full drying. The isolated yield uses purified, dried product and the nominal ceiling. The purity-corrected yield multiplies the isolated mass by the product purity fraction. A fourth quantity, the feed-corrected ceiling, uses the true limiting reactant amount. Combining both corrections gives the most defensible percentage. Many laboratory reports silently use crude mass over a nominal ceiling. That ratio is easy to compute and hard to interpret. It rewards wet crystals and punishes honest drying. It also rewards a contaminated feed when the contaminant travels into the product. Naming which yield is reported removes most of that ambiguity.\n\nGreen chemistry metrics add a second lens, but they do not replace purity bookkeeping. The E-factor compares waste mass with product mass [7]. Process mass intensity compares total input mass with product mass [8]. Both metrics inherit any error in the product mass placed in the denominator. Wet or impure product makes waste look smaller than it really is. Contaminated feed makes input mass look more useful than it really is. A process can therefore appear greener through sloppy isolation alone. Sheldon emphasised that waste metrics must be read with their boundaries stated [7]. The same discipline applies to yield, which is the oldest metric in the flask. Boundaries, purity and dryness belong beside every headline number.\n\nContaminants fall into useful classes according to their behaviour. Inert soluble impurities dissolve and usually leave with the mother liquor. Inert insoluble impurities may be filtered with the product and weighed as product. Reactive impurities consume reagent or form additional compounds. Volatile impurities, especially water and solvents, may leave during drying. Hygroscopic impurities gain mass from humid air after drying. Coloured impurities announce themselves, while white impurities hide in white products. Salicylic acid and aspirin are both white solids, so appearance settles little. A contaminant that is also the product creates a special case. It inflates the numerator without any reaction having occurred. Each class needs a different correction, and some need measurement rather than algebra.\n\nWater deserves separate attention because it plays several roles. In the feed, water is inert mass that dilutes the limiting reactant. It can also hydrolyse ethanoic anhydride, consuming the excess reagent. With a large anhydride excess, that consumption may not limit the reaction. In the product, retained water or ethanol inflates the weighed mass. During storage, moisture can hydrolyse aspirin back toward salicylic acid. The same contaminant can thus lower conversion, raise apparent mass and degrade purity. Drying to constant mass addresses only the volatile part of that story. Two successive weighings that agree within balance precision support dryness. They say nothing about non-volatile salts mixed through the crystals. A complete audit pairs drying evidence with at least one composition check.\n\nUncertainty language also needs discipline in yield discussions. Random weighing uncertainty is usually tiny beside purity uncertainty in teaching preparations. A balance readable to 0.01 grams contributes about half a percent on two grams. Ten percent contamination contributes twenty times more, and it is systematic. Repeating the preparation with the same contaminated bottle repeats the bias. Averaging those repeats gives a precise estimate of the wrong quantity. Changing the bottle, drying the feed or assaying the product attacks the bias itself. This is why replication alone cannot validate a yield. Replication must vary the suspected source of error to be informative. The scenarios below therefore vary composition while holding technique constant.\n\nHydrates and salt forms add another identity trap to the ledger. A reagent weighed as a hydrate contains water as part of its formula unit. Using the anhydrous molar mass overstates the moles actually charged. The ceiling then rises above what the flask can deliver. Product isolated as a hydrate creates the mirror error in the numerator. Its mass includes water that the anhydrous product formula does not claim. Drying conditions decide which form is finally weighed. Reports should therefore name the form, not only the compound. Formula, hydration state and drying method belong together in the record. Omitting any one of them leaves the molar mass ambiguous.\n\nEquilibrium and kinetics set separate ceilings that contamination can confuse. A reversible reaction may stop short of full conversion at equilibrium. A slow reaction may simply need more time or better mixing. Neither limitation is contamination, yet both lower the isolated amount. Adding a contaminated feed on top makes attribution still harder. The observed shortfall could belong to thermodynamics, kinetics or composition. Experiments that vary only one factor can separate those causes. Fresh feed, longer reaction time and product assay form a minimal diagnostic set. Each test answers a different question about the same disappointing percentage. Running all three is cheaper than repeating the whole preparation blindly. Diagnosis should precede repetition whenever the ledger does not close."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared numerical audit, not a laboratory experiment. No synthesis was performed for this article, and no sample was weighed. The reference case uses 2.00 grams of nominal salicylic acid feed. Ethanoic anhydride is assumed to be in sufficient excess throughout. The molar masses used are 138.12 and 180.16 grams per mole. The nominal ceiling is therefore 2.61 grams of aspirin, rounded to three significant figures. A baseline overall recovery of eighty percent of the true ceiling is assumed. That baseline bundles conversion and isolation losses into one transparent factor. Contamination scenarios then change composition while holding that factor fixed. Any reader can substitute other values and repeat the ledger.\n\nFour quantities are tracked for every scenario. The first is the true amount of salicylic acid in the feed. The second is the true ceiling that follows from that amount. The third is the pure aspirin actually isolated. The fourth is the total solid placed on the balance. Apparent yield divides total solid by the nominal ceiling. Corrected yield divides pure aspirin by the true ceiling. The gap between those percentages measures the bookkeeping distortion. When the gap is near zero, contamination has cancelled or is absent. Cancellation is not the same as cleanliness, as one scenario will show. Reporting both percentages exposes the difference immediately.\n\nScenario design follows the contaminant classes described earlier. One case uses pure feed and dry pure product as the baseline. A second case puts ten percent inert insoluble material in the feed. That material is assumed to be collected with the crystals. A third case makes the same feed impurity soluble and washed away. A fourth case keeps the feed pure but leaves solvent in the product. A fifth case mixes unreacted salicylic acid into the isolated solid. A sixth case loses part of the weighed feed during transfer. A seventh case combines contaminated feed with wet product. The levels are round numbers chosen for legibility, not estimates of typical samples.\n\nThe audit also examines checks that a real laboratory could apply. Drying to constant mass tests volatile contamination in the product. A ferric chloride colour test screens for residual salicylic acid. Melting range measurement screens for some crystalline impurities. Titration can assay acidic content, though aspirin and salicylic acid both respond. Chromatography can separate and quantify the two compounds properly. Solvent selection and work-up design influence which impurities travel with the product [9]. Green chemistry principles favour preventing contamination over correcting for it afterwards [10]. Prevention and correction are complements, not rivals, in a sound protocol. Each check is matched to the contaminant class it can actually detect.\n\nSeveral limits are declared before the results are read. The eighty percent baseline recovery is illustrative, not a measured property. Real conversion and isolation losses need not scale exactly with feed purity. Impurities can change crystallisation behaviour in ways algebra cannot predict. A contaminant may inhibit reaction, catalyse side reactions or alter solubility. The model also treats purity fractions as exact, which real assays never are. Those limits affect magnitudes, not the direction of the bookkeeping effects. The purpose is to show which term each contaminant moves. A laboratory facing a surprising yield can then choose the right diagnostic test. That diagnostic value survives even when exact percentages differ.\n\nRounding is handled conservatively throughout the audit. Masses are shown to two decimal places, matching a common teaching balance. Percentages are shown to one decimal place at most. Extra digits would imply knowledge that the scenarios do not contain. The nominal ceiling of 2.61 grams is used consistently in apparent yields. Small differences in the last digit do not change any conclusion. Readers repeating the calculation with unrounded values will match within rounding. That reproducibility is part of the point. A yield claim should be recomputable from the numbers printed beside it. Hidden assumptions are where contamination does its quietest work.\n\nThe procedure followed explicit selection criteria for scenarios and sources. Scenario selection required one contaminant class to change at a time. Inclusion criteria favoured effects a teaching laboratory could plausibly meet. Exclusion criteria removed exotic side reactions and multi-step sequences. Source selection favoured the preparation protocol, terminology and analytical references [1][2][4]. Data for the model came from stated molar masses and declared masses. No unpublished measurements were introduced at any step. The analysis compared apparent and corrected yields for every scenario. That compare step is the heart of the method. It converts a list of anecdotes into a controlled contrast.\n\nA second protocol step checked the arithmetic independently of the narrative. Each scenario was recomputed from feed mass, purity and recovery factor. Table values were then matched against those recomputations. Discrepancies beyond rounding would have forced a scenario to be rewritten. The review step also checked that every reference was cited in order. Citation order matters because readers trace claims through numbered sources. Finally, the text was screened for sentences carrying two claims at once. Splitting such sentences keeps each mechanism attached to one ledger term. That discipline mirrors the chemistry: one effect, one term, one test. The method is deliberately plain so that other teachers can reuse it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline case is intentionally unexciting. Pure feed gives a true ceiling equal to the nominal ceiling, 2.61 grams. Eighty percent overall recovery isolates 2.09 grams of pure dry aspirin. Apparent and corrected yields both equal eighty percent. This agreement is what a clean preparation looks like on paper. It does not prove that conversion was eighty percent. Conversion could have been higher, with more product lost in filtration. It could also have been lower, with excellent recovery of what formed. Yield alone cannot separate reaction performance from isolation performance. That separation needs analysis of mother liquors or residual starting material. Even the clean case therefore carries an interpretation limit.\n\nThe insoluble inert impurity case is the audit's central warning. The feed weighs 2.00 grams but contains only 1.80 grams of salicylic acid. The true ceiling falls to 2.35 grams of aspirin. Eighty percent recovery gives 1.88 grams of pure aspirin. The 0.20 grams of inert material is collected with the crystals. Total solid on the balance is therefore 2.08 grams. Dividing by the nominal ceiling gives an apparent yield near eighty percent. The contaminated preparation looks identical to the clean baseline. Two errors have cancelled: a smaller true ceiling and a padded numerator. Nothing in the headline percentage reveals that anything went wrong. Only a purity check on feed or product can expose the cancellation.\n\nChanging the impurity to a soluble one removes the disguise. The feed again contains 1.80 grams of salicylic acid and 0.20 grams of impurity. This time the impurity dissolves and leaves with the mother liquor. Pure aspirin isolated remains 1.88 grams at the same recovery factor. Total solid is now just that aspirin, assuming clean drying. Apparent yield falls to about seventy-two percent. The chemistry performed exactly as well as in the previous case. Only the travel itinerary of the contaminant changed. A group comparing these two results might praise one technique over the other. The praise would really belong to an impurity that stayed in the funnel. Yield comparisons without purity data invite exactly that mistake.\n\nRetained solvent produces the opposite distortion. The feed is pure, and 2.09 grams of aspirin are truly isolated. The crystals also retain solvent equal to eight percent of the weighed mass. Total solid rises to about 2.27 grams. Apparent yield climbs to roughly eighty-seven percent. Drying the same crystals properly would lower the reported yield. That creates a perverse incentive in any setting that rewards high percentages. The honest group looks worse than the hurried group. A requirement to dry to constant mass removes the incentive at its root. Two agreeing weighings are cheap evidence, and they should be recorded. Without them, the last step of the preparation is unaudited.\n\nUnreacted starting material in the product is a subtler padding. Suppose conversion stops early and salicylic acid crystallises with the aspirin. The isolated solid then contains both white compounds. Its mass can approach the ceiling even though aspirin formation was incomplete. A ferric chloride test would flag residual salicylic acid through its purple complex [1]. Melting range would likely broaden or shift downward. Recrystallisation should reduce this contamination, at some cost in recovered mass. The yield after recrystallisation may fall while the product improves. Reporting crude and recrystallised yields separately keeps that trade visible. A single final percentage hides whether purification helped or merely shrank the sample. Both numbers together tell a more useful story.\n\nTransfer loss attacks the denominator from the other side. A student weighs 2.00 grams of feed but leaves 0.15 grams in the weighing boat. Only 1.85 grams enter the flask, giving a true ceiling near 2.41 grams. At eighty percent recovery, pure aspirin isolated is about 1.93 grams. Apparent yield against the nominal ceiling is roughly seventy-four percent. The reaction and isolation performed at the baseline standard. The missing six points were lost before the reaction began. Weighing by difference, and rinsing the boat, prevents most of this error. Recording the transferred mass rather than the scooped mass also helps. Contamination and transfer loss are cousins: both make nominal feed differ from real feed.\n\nCombined contamination can push the apparent yield above one hundred percent. Take the insoluble impurity case and add retained solvent to the crystals. Pure aspirin is 1.88 grams and inert material adds 0.20 grams. Solvent retention of ten percent of weighed mass lifts the total near 2.31 grams. Apparent yield is then about eighty-nine percent, still below the ceiling. Stronger solvent retention or a larger impurity fraction crosses one hundred percent. That crossing is diagnostically valuable precisely because it is impossible for pure product. It proves that at least one assumption about identity or mass is false. The correct response is investigation, not celebration or quiet rounding down. Values above one hundred percent should trigger drying, assay and reweighing.\n\nPurity correction converts these surprises back into chemistry. If product purity is measured as a mass fraction, corrected product mass follows directly. Multiplying total solid by that fraction removes padding from the numerator. If feed purity is also known, the ceiling can be corrected as well. The fully corrected yield then reflects conversion and isolation performance. In the insoluble impurity case, product purity is about ninety percent. Correcting the numerator gives 1.88 grams of aspirin. Correcting the ceiling gives 2.35 grams. Their ratio returns to the eighty percent baseline. The correction does not create information; the purity measurements supply it. Algebra merely stops the two errors from cancelling in silence.\n\nChoosing the right assay matters as much as choosing to assay. Drying to constant mass detects volatile padding and nothing else. Ferric chloride screening detects salicylic acid, a likely and important impurity [1]. It does not quantify inert salts or retained solvent. Acid-base titration measures total acidic groups, which both compounds carry. Interpreting a titre as aspirin purity requires assumptions about the impurity. Chromatographic separation avoids that ambiguity by resolving the compounds [4]. Spectroscopy can quantify mixtures when signals are distinct and calibrated. A teaching laboratory may reasonably combine drying, colour test and melting range. That trio covers volatile, phenolic and crystalline contamination classes. It still leaves some inorganic contamination undetected, and reports should say so.\n\nThe same ledger scales beyond the teaching bench. In process development, feed assay determines how much reagent to charge. Product assay determines whether a batch meets specification. Yield, E-factor and process mass intensity all depend on those assays [7][8]. A contaminated intermediate carried forward can poison later steps. It can also inflate the apparent yield of the next transformation. Telescoped sequences without isolation are especially exposed to this drift. Mass balance closure across a sequence is the industrial version of this audit. Inputs, products, by-products and waste streams must reconcile. When they do not, an unmeasured stream or impurity is usually responsible. The aspirin example is small, but the bookkeeping is the same.\n\nThere is also a fairness consequence for assessment and comparison. Grading a preparation mainly by percentage yield rewards padding and punishes purification. It also punishes students whose feed bottle happened to be contaminated. Assessing the ledger instead rewards the habits that make yields meaningful. Those habits include drying evidence, purity checks and honest crude yields. A lower corrected yield with a complete ledger shows more chemistry. A higher apparent yield with no checks shows mainly a heavier funnel. The same logic applies to supplier comparisons and literature procedures. A reported yield without purity context is an incomplete claim. Readers should ask what was weighed, what it contained, and how dry it was.\n\nSensitivity analysis shows how little contamination is needed to matter. Five percent insoluble impurity in the feed already shifts both ledger terms. The true ceiling falls by five percent of the nominal value. The collected impurity returns most of that mass to the numerator. Apparent yield therefore moves by only a fraction of a point. A routine preparation would never notice the substitution from yield alone. Product purity, however, has fallen to roughly ninety-five percent. For a medicine intermediate, that difference could decide acceptance or rejection. For a teaching exercise, it decides what the result actually demonstrates. Small percentages in composition are not small in consequence.\n\nThe audit also clarifies when a low yield deserves trust. A low corrected yield with dry, assayed product is informative. It points toward conversion, equilibrium or isolation losses. Those causes suggest concrete improvements for the next attempt. Longer reaction time, better crystallisation or mother-liquor recovery can be tested. A low apparent yield with unknown purity suggests nothing specific. It might reflect excellent chemistry under a contaminated ceiling. Improvement efforts then chase the wrong variable. Trustworthy low numbers are therefore more valuable than flattering high ones. They tell the chemist where the material actually went. That is the beginning of process understanding, not an admission of failure."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Contamination changes yield through identifiable terms, not through mystery. Inert feed impurity lowers the true ceiling below the nominal one. Impurity or solvent in the product pads the numerator. Transfer loss shrinks the real feed while the record keeps the scooped mass. These effects can cancel, compound or cross the hundred percent boundary. The declared aspirin scenarios show each behaviour with ordinary numbers. Ten percent insoluble contamination reproduced the clean baseline almost exactly. That cancellation is the strongest reason to distrust an unsupported percentage. A normal-looking yield is compatible with a materially impure preparation.\n\nThe remedy is a short reporting protocol, not heavier machinery. State the limiting reagent and the feed purity or its source. State whether the product was dried to constant mass. State product purity and the method used to estimate it. Report crude and purified yields separately when both exist. Give the ceiling calculation so readers can recompute it. Those five items fit in a notebook margin or a table footnote. They convert yield from a verdict into evidence. They also make disagreements productive, because the disputed term becomes visible [2].\n\nThe limits of this audit should be kept in view. Scenario magnitudes are illustrative and will differ in real preparations. Impurities can alter kinetics and crystallisation beyond simple mass fractions. Purity assays carry their own uncertainties and blind spots. None of that weakens the central bookkeeping conclusion. Mass ratios mean only what their identities allow them to mean. Chemistry begins when the substances are known, not when the balance settles. A contaminated sample does not merely change a yield; it changes what the yield is about. Reporting the composition restores the subject of the sentence.\n\nThis contribution extends yield reporting from a percentage to a small evidence package. The package contains feed identity, product identity, dryness and the ceiling calculation. A novel claim is not required for that package to be useful. Its value lies in making ordinary claims checkable by ordinary means. Another chemist can recompute the ceiling and question each purity figure. Disagreement then focuses on a measurable term instead of on competence. That focus protects students, suppliers and collaborators alike. It also protects the literature from numbers that cannot be reproduced. Reproducibility begins with knowing what was in the flask.\n\nFuture work could test the framework against real teaching-laboratory records. Archived yields could be regraded with purity and drying evidence included. The prediction is that some celebrated results would fall and some modest ones rise. Such a study would need consent, anonymisation and careful handling of assessment fairness. It would also show which contaminant class dominates in practice. Until then, the declared scenarios stand as a transparent model. Their arithmetic is public, their assumptions are named, and their limits are stated. That is exactly the standard the article asks of yield reports themselves.\n\nOne final habit costs nothing and prevents most disputes. Write the expected ceiling in the notebook before starting the reaction. Record the feed source and any purity statement from its label. After isolation, record drying weighings beside the product mass. Those contemporaneous notes are harder to reconstruct later from memory. They also show an examiner exactly how the percentage was earned."
+    }
+  ],
+  "equations": [
+    "Theoretical ceiling: m_ceiling = (m_feed x purity_feed / 138.12) x 180.16, in grams",
+    "Nominal ceiling for 2.00 g pure salicylic acid: (2.00 / 138.12) x 180.16 = 2.61 g aspirin",
+    "Apparent yield: 100 x m_total_solid / m_nominal_ceiling",
+    "Corrected yield: 100 x (m_total_solid x purity_product) / m_true_ceiling",
+    "Insoluble impurity case: pure aspirin 1.88 g plus inert 0.20 g gives 2.08 g, apparent yield about 80 percent",
+    "Wet product case: 2.09 g aspirin at 92 percent of weighed mass gives 2.27 g, apparent yield about 87 percent"
+  ],
+  "tables": [
+    {
+      "caption": "Declared contamination scenarios for 2.00 g nominal salicylic acid feed at eighty percent baseline recovery.",
+      "rows": [
+        [
+          "Scenario",
+          "True ceiling",
+          "Pure aspirin",
+          "Total solid",
+          "Apparent yield"
+        ],
+        [
+          "Pure feed, dry product",
+          "2.61 g",
+          "2.09 g",
+          "2.09 g",
+          "80 percent"
+        ],
+        [
+          "10 percent insoluble inert in feed",
+          "2.35 g",
+          "1.88 g",
+          "2.08 g",
+          "80 percent"
+        ],
+        [
+          "10 percent soluble inert in feed",
+          "2.35 g",
+          "1.88 g",
+          "1.88 g",
+          "72 percent"
+        ],
+        [
+          "Pure feed, 8 percent solvent in product",
+          "2.61 g",
+          "2.09 g",
+          "2.27 g",
+          "87 percent"
+        ],
+        [
+          "0.15 g feed lost in transfer",
+          "2.41 g",
+          "1.93 g",
+          "1.93 g",
+          "74 percent"
+        ]
+      ],
+      "source": "Declared scenario calculation in this article; no laboratory synthesis was performed."
+    },
+    {
+      "caption": "Diagnostic checks matched to contaminant classes in an aspirin preparation.",
+      "rows": [
+        [
+          "Check",
+          "Detects",
+          "Misses"
+        ],
+        [
+          "Drying to constant mass",
+          "Retained water or solvent",
+          "Non-volatile salts, salicylic acid"
+        ],
+        [
+          "Ferric chloride colour test",
+          "Residual salicylic acid",
+          "Inert salts, retained solvent"
+        ],
+        [
+          "Melting range",
+          "Many crystalline impurities",
+          "Trace or soluble impurities"
+        ],
+        [
+          "Chromatography",
+          "Separated organic impurities, quantified",
+          "Unretained inorganic material"
+        ]
+      ],
+      "source": "Author synthesis of standard analytical practice described in the cited references."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Royal Society of Chemistry",
+      "year": 2018,
+      "title": "Synthesis of Aspirin on a Microscale",
+      "source": "RSC Education",
+      "url": "https://edu.rsc.org/experiments/synthesis-of-aspirin-on-a-microscale/556.article",
+      "database": "royal society of chemistry",
+      "source_site": "https://edu.rsc.org/"
+    },
+    {
+      "authors": "International Union of Pure and Applied Chemistry",
+      "year": 2019,
+      "title": "Chemical Yield",
+      "source": "Compendium of Chemical Terminology (Gold Book)",
+      "url": "https://doi.org/10.1351/goldbook.C01041",
+      "doi": "10.1351/goldbook.C01041",
+      "database": "iupac",
+      "source_site": "https://goldbook.iupac.org/"
+    },
+    {
+      "authors": "Atkins, P.; de Paula, J.; Keeler, J.",
+      "year": 2023,
+      "title": "Atkins Physical Chemistry, Twelfth Edition",
+      "source": "Oxford University Press",
+      "url": "https://global.oup.com/academic/product/atkins-physical-chemistry-9780198867879",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Harris, D. C.; Lucy, C. A.",
+      "year": 2020,
+      "title": "Quantitative Chemical Analysis, Tenth Edition",
+      "source": "Macmillan Learning",
+      "url": "https://www.macmillanlearning.com/college/us/product/Quantitative-Chemical-Analysis/p/1319324503",
+      "database": "macmillan learning",
+      "source_site": "https://www.macmillanlearning.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Aspirin Compound Summary CID 2244",
+      "source": "PubChem Compound Summary, CID 2244",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/2244",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Salicylic Acid Compound Summary CID 338",
+      "source": "PubChem Compound Summary, CID 338",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/338",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Sheldon, R. A.",
+      "year": 2017,
+      "title": "The E Factor 25 Years On: The Rise of Green Chemistry and Sustainability",
+      "source": "Green Chemistry",
+      "url": "https://doi.org/10.1039/C6GC02157C",
+      "doi": "10.1039/C6GC02157C",
+      "database": "royal society of chemistry",
+      "source_site": "https://pubs.rsc.org/"
+    },
+    {
+      "authors": "Jimenez-Gonzalez, C.; Ponder, C. S.; Broxterman, Q. B.; Manley, J. B.",
+      "year": 2011,
+      "title": "Using the Right Green Yardstick: Why Process Mass Intensity Is Used in the Pharmaceutical Industry to Drive More Sustainable Processes",
+      "source": "Organic Process Research & Development",
+      "url": "https://doi.org/10.1021/op200097d",
+      "doi": "10.1021/op200097d",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/"
+    },
+    {
+      "authors": "Constable, D. J. C.; Jimenez-Gonzalez, C.; Henderson, R. K.",
+      "year": 2007,
+      "title": "Perspective on Solvent Use in the Pharmaceutical Industry",
+      "source": "Organic Process Research & Development",
+      "url": "https://doi.org/10.1021/op060170t",
+      "doi": "10.1021/op060170t",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/"
+    },
+    {
+      "authors": "Anastas, P. T.; Warner, J. C.",
+      "year": 1998,
+      "title": "Green Chemistry: Theory and Practice",
+      "source": "Oxford University Press",
+      "url": "https://global.oup.com/academic/product/green-chemistry-9780198506980",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; all masses, contamination levels and yields are invented declared scenarios, and no laboratory synthesis was performed for this article.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenarios, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
