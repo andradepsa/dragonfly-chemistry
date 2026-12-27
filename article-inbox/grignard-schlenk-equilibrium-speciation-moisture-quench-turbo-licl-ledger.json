@@ -1,0 +1,245 @@
+{
+  "abstract": "The objective of this study is to explain why a Grignard reagent label states an inventory rather than a single dissolved species. The method combines the Schlenk equilibrium with exact mass balance, a moisture quench ledger for tetrahydrofuran, and published evidence on lithium chloride activation. Results show that even a modest equilibrium constant moves a large share of organic groups into dialkylmagnesium, while magnesium halide accumulates as a Lewis acidic partner. At an equilibrium constant of 0.25, only half of the magnesium remains as the nominal heteroleptic reagent. Water at 100 parts per million destroys about 0.5 percent of a 1 molar reagent, but nearly 5 percent of a 0.1 molar solution. Lithium chloride therefore changes aggregation, solubility and exchange kinetics, not merely the nominal formula. The conclusion is that reproducible Grignard chemistry requires reporting solvent, concentration, halide, salt content, temperature and active titre together. Speciation, quench losses and salt effects form one coupled ledger, and treating any entry in isolation invites irreproducible yields.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical inputs, equations, and literature sources used in the calculations are stated in the text and tables; no additional dataset was generated.",
+    "ethics": "This Grignard speciation analysis uses published literature and transparent calculations; no human, animal, or new laboratory data are involved.",
+    "funding": "No external funding was received for this analysis.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "2\\,\\mathrm{RMgX}\\rightleftharpoons\\mathrm{R_2Mg}+\\mathrm{MgX_2}",
+    "K=\\frac{[\\mathrm{R_2Mg}][\\mathrm{MgX_2}]}{[\\mathrm{RMgX}]^2}=\\frac{x^2}{(C_0-2x)^2}",
+    "\\frac{x}{C_0}=\\frac{\\sqrt{K}}{1+2\\sqrt{K}}",
+    "c_{\\mathrm{water}}(\\mathrm{mmol\\,L^{-1}})=\\frac{\\mathrm{ppm}\\times0.889}{18.015}"
+  ],
+  "keywords": [
+    "Grignard reagent",
+    "Schlenk equilibrium",
+    "organomagnesium speciation",
+    "lithium chloride",
+    "moisture quench",
+    "tetrahydrofuran"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:00:00Z",
+  "references": [
+    {
+      "authors": "Seyferth, D.",
+      "database": "acs publications",
+      "doi": "10.1021/om900088z",
+      "source": "Organometallics 28, 1598-1605",
+      "title": "The Grignard reagents",
+      "url": "https://doi.org/10.1021/om900088z",
+      "year": 2009
+    },
+    {
+      "authors": "Schlenk, W.; Schlenk, W., Jr.",
+      "database": "wiley",
+      "doi": "10.1002/cber.19290620422",
+      "source": "Berichte der Deutschen Chemischen Gesellschaft 62, 920-924",
+      "title": "Über die Konstitution der Grignardschen Magnesiumverbindungen",
+      "url": "https://doi.org/10.1002/cber.19290620422",
+      "year": 1929
+    },
+    {
+      "authors": "Cascella, M.; Bore, S. L.; Eisenstein, O.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/D5SC01078K",
+      "source": "Chemical Science 16, 8196-8216",
+      "title": "The fellowship of the Grignard: 21st century computational tools for hundred-year-old chemistry",
+      "url": "https://doi.org/10.1039/D5SC01078K",
+      "year": 2025
+    },
+    {
+      "authors": "Peltzer, R. M.; Eisenstein, O.; Nova, A.; Cascella, M.",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jpcb.7b02716",
+      "source": "Journal of Physical Chemistry B 121, 4226-4237",
+      "title": "How solvent dynamics controls the Schlenk equilibrium of Grignard reagents: a computational study of CH3MgCl in tetrahydrofuran",
+      "url": "https://doi.org/10.1021/acs.jpcb.7b02716",
+      "year": 2017
+    },
+    {
+      "authors": "Curtis, E. R.; Hannigan, M. D.; Vitek, A. K.; Zimmerman, P. M.",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jpca.9b09985",
+      "source": "Journal of Physical Chemistry A 124, 1480-1488",
+      "title": "Quantum chemical investigation of dimerization in the Schlenk equilibrium of thiophene Grignard reagents",
+      "url": "https://doi.org/10.1021/acs.jpca.9b09985",
+      "year": 2020
+    },
+    {
+      "authors": "Krasovskiy, A.; Knochel, P.",
+      "database": "wiley",
+      "doi": "10.1002/anie.200454084",
+      "source": "Angewandte Chemie International Edition 43, 3333-3336",
+      "title": "A LiCl-mediated Br/Mg exchange reaction for the preparation of functionalized aryl- and heteroarylmagnesium compounds from organic bromides",
+      "url": "https://doi.org/10.1002/anie.200454084",
+      "year": 2004
+    },
+    {
+      "authors": "de Giovanetti, M.; Hopen Eliasson, S. H.; Castro, A. C.; Eisenstein, O.; Cascella, M.",
+      "database": "acs publications",
+      "doi": "10.1021/jacs.3c04238",
+      "source": "Journal of the American Chemical Society 145, 16305-16309",
+      "title": "Morphological plasticity of LiCl clusters interacting with Grignard reagent in tetrahydrofuran",
+      "url": "https://doi.org/10.1021/jacs.3c04238",
+      "year": 2023
+    },
+    {
+      "authors": "Kremsmair, A.; Harenberg, J. H.; Schwarzer, K.; Hess, A.; Knochel, P.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/D1SC00685A",
+      "source": "Chemical Science 12, 6011-6019",
+      "title": "Preparation and reactions of polyfunctional magnesium and zinc organometallics in organic synthesis",
+      "url": "https://doi.org/10.1039/D1SC00685A",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bottle labelled phenylmagnesium bromide appears to promise one compound. The solution inside rarely honours that simple promise. Magnesium, bromide, phenyl groups and ether solvent distribute themselves among several exchanging species. Historical accounts stress how slowly this complexity became clear [1]. The reagent nevertheless remains a central carbon nucleophile in synthesis. It adds to aldehydes, ketones, esters and carbon dioxide. It also exchanges halogen for magnesium in functionalised arenes. Those uses depend on species that the label does not name.\n\nThe problem is therefore practical as well as conceptual. Two solutions with equal nominal molarity can behave differently. Their age, solvent history and salt content may differ. One may contain more dialkylmagnesium and magnesium halide. Another may hold larger halide bridged aggregates. A third may have lost active reagent to moisture. Yield differences then look mysterious unless speciation is measured. The research question is direct: how large are these hidden shifts? Which entries in the ledger deserve routine reporting?\n\nSchlenk and Schlenk proposed ligand redistribution almost a century ago [2]. Their equilibrium interconverts two heteroleptic units with homoleptic partners. Modern simulations and spectroscopy have enriched that early picture [3]. Solvent molecules enter and leave magnesium coordination spheres. Chloride bridges assemble and break during exchange. Lithium chloride adds mixed aggregates with distinct reactivity. The nominal formula survives as bookkeeping, not as structure.\n\nThis article makes an original contribution by joining three calculations. First, exact mass balance converts an equilibrium constant into speciation. Second, a moisture ledger converts solvent water content into titre loss. Third, salt activation is interpreted through the same inventory. The aim is a compact diagnostic framework for laboratory decisions. It does not claim one universal equilibrium constant. Organic group, halide and solvent all move the position. Instead, the framework shows sensitivity across plausible constants. Small thermodynamic changes can produce large compositional changes.\n\nThe distinction matters during carbonyl addition and halogen exchange. Dialkylmagnesium carries two transferable organic groups per magnesium. Magnesium halide can activate carbonyl oxygen as a Lewis acid. Heteroleptic reagent combines nucleophile and halide in one unit. Aggregates may react slowly until they dissociate. A rate measurement therefore samples a moving population. Product yield alone cannot identify the reacting species. Careful interpretation needs equilibrium and kinetic evidence together.\n\nMoisture adds a second, irreversible drain on the inventory. Water protonates carbon magnesium bonds and releases hydrocarbon. The resulting magnesium hydroxide halide may precipitate or aggregate. Oxygen and carbon dioxide create additional ageing pathways. Peroxides in ether solvents introduce safety and selectivity hazards. Titration measures surviving active base, not original charge. A low titre can reflect quenching rather than poor formation. Separating those causes guides the correct remedy.\n\nLithium chloride complicates and improves the system simultaneously. It can solubilise aggregates and accelerate bromine magnesium exchange. It can also shift redistribution toward dialkylmagnesium species. Calling it an innocent additive is therefore inaccurate. Its equivalents belong in the experimental record. So do addition order, ageing time and temperature. The following sections quantify each effect with transparent arithmetic. The goal is not decorative theory. It is fewer failed reactions and clearer mechanistic claims.\n\nThe historical delay in understanding these solutions is instructive for modern practice. Early workers could isolate crystalline etherates and analyse elemental composition with considerable care, yet crystallisation selects the least soluble or best packing species rather than the dominant solute. A crystal structure therefore proves that a species can exist, not that it carries the reaction flux in solution. Seyferth emphasised this distinction when reviewing a century of structural claims [1]. Schlenk redistribution already implied that isolation and solution population are different questions [2]. Contemporary simulation adds time resolution, showing exchange events that averaged spectra conceal [3]. The lesson is methodological: every technique samples the network through its own filter, and disagreement between techniques often reveals dynamics rather than error.\n\nA second motivation comes from scale translation, where hidden speciation becomes a process variable. A discovery reaction run at 0.05 molar with freshly opened reagent may fail at pilot scale for reasons unrelated to substrate quality. Larger vessels change addition time, local concentration, heat removal and exposure to headspace gas. Magnesium halide precipitation can foul heat transfer surfaces and alter mixing. Lithium chloride can improve solubility while increasing salt load during quench. None of these effects appears in a scheme that draws one arrow from RMgX to product. A ledger approach forces them into the design conversation before scale exposes them expensively.\n\nEducation also benefits from replacing a static formula with an inventory model. Students often memorise Grignard addition as nucleophilic attack by a carbanion equivalent, which is useful for predicting connectivity but misleading for predicting rates. The carbon magnesium bond is polarised rather than fully ionic, and magnesium coordination organises the transition state. Asking where the halide, solvent and second organic group reside turns a memorised transformation into chemical reasoning. That question also prepares students for organolithium aggregation, organozinc speciation and transition metal catalysis, where resting states and active species routinely differ.\n\nThe contribution claimed here is deliberately modest and testable. No new reagent is proposed, and no universal constant is fitted. Instead, familiar equilibria are converted into numbers that expose decision points. A chemist can ask whether measured speciation, moisture exposure or salt loading plausibly explains an observed yield change. If the arithmetic says the effect is too small, attention moves elsewhere. If it says the effect is large, targeted measurement follows. That triage function is valuable in troubleshooting, teaching and scale translation alike, where vague appeals to reagent quality waste time."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Schlenk equilibrium is written for a generic organic group R. Two equivalents of RMgX exchange ligands reversibly. The products are R2Mg and MgX2, each solvated [2]. The equation conserves magnesium, organic groups and halide. It does not conserve the number of distinct solute particles. Two reactant units become two product units. In the idealised form, concentration cancels from the ratio. Real solutions depart from ideality through aggregation and activity effects.\n\nMagnesium prefers approximately tetrahedral coordination in many ether solutions. A monomer such as RMgX bound to two ether oxygens fits that preference. Dialkylmagnesium can likewise bind two solvent molecules. Magnesium halide may bind more solvent or form bridges. Halide bridges let two magnesium centres share ligands. Such dimers reduce exposed Lewis acidic sites. They also create pathways for ligand exchange between centres. Dissociation and reassociation continually scramble identities.\n\nSolvent donor strength shapes every step in this network. Tetrahydrofuran coordinates more strongly than diethyl ether. Stronger coordination can stabilise separated monomeric species. It can also stabilise magnesium halide selectively. Either effect moves the apparent equilibrium position. Simulations of methylmagnesium chloride show solvent dynamics driving exchange [4]. Asymmetric solvation precedes bond cleavage in those trajectories. The solvent is thus a reactant in a mechanistic sense.\n\nTemperature acts through enthalpy, entropy and solvent structure. Cooling slows exchange and may favour aggregates. Warming accelerates addition but also side reactions. Beta hydride pathways can reduce hindered carbonyl compounds. Enolisation competes when alpha protons are acidic. Coupling products arise from oxidation or radical pathways. A speciation model cannot predict selectivity by itself. It must sit beside substrate structure and reaction kinetics.\n\nThe organic group strongly influences redistribution thermodynamics. Aryl, alkyl, alkynyl and heteroaryl ligands differ electronically. Steric bulk can disfavour crowded dialkylmagnesium species. Chelating substituents can stabilise one partner selectively. Thiophene Grignard calculations found several bridged dimers close in energy [5]. Pi contacts with the ring stabilised particular intermediates. Such results warn against transferring constants between reagents. Methyl, phenyl and isopropyl systems need separate evidence.\n\nHalide identity matters for bridging and solubility. Chloride bridges are compact and often strongly associated. Bromide and iodide are larger and more polarisable. Magnesium bromide and iodide have distinct ether solubilities. Precipitation removes one partner and pulls redistribution forward. Dioxane addition classically precipitates magnesium halide complexes. That preparative trick enriches dialkylmagnesium in solution. It demonstrates equilibrium control through phase separation.\n\nLithium chloride introduces heterobimetallic aggregates into the network. Krasovskiy and Knochel showed dramatic acceleration of bromine magnesium exchange [6]. Isopropylmagnesium chloride with lithium chloride became the turbo reagent. Functional groups survived conditions that older reagents tolerated poorly. Explanations invoke deaggregation and magnesiate like species. Negative charge density at magnesium may increase nucleophilicity. Chloride rich coordination can also open exchange pathways.\n\nRecent molecular dynamics examined lithium chloride clusters in tetrahydrofuran [7]. Compact lithium chloride aggregates reorganised around magnesium chloride. Mixed lithium magnesium chloride rings and chains appeared. The simulations support a synergistic rather than passive salt role. Lithium chloride shifts speciation while becoming more soluble itself. That coupling explains why equivalents near one often matter. Substoichiometric salt may leave much reagent unactivated. Large excess can change ionic strength and downstream compatibility.\n\nFormation from magnesium metal adds surface chemistry to solution chemistry. Oxide layers passivate turnings and delay initiation. Iodine, dibromoethane or mechanical activation expose fresh metal. Once reaction starts, exotherm can boil ether rapidly. Local overheating promotes coupling and solvent cleavage. Industrial preparation therefore controls feed rate and heat removal. Laboratory initiation failures often reflect surface state, not stoichiometry. A clear solution still does not prove complete formation.\n\nTitration methods estimate active organomagnesium concentration. Acid titration after hydrolysis measures total base. Menthol with an indicator can estimate carbon magnesium bonds. Iodine based methods rely on quantitative consumption. Each method has interferences from alkoxides and hydroxides. Comparing methods can reveal inactive basic impurities. The titre should accompany any serious kinetic comparison. Nominal concentration from starting halide is insufficient evidence.\n\nCoordination geometry links speciation to reactivity in a concrete way. Tetrahedral magnesium can accept an additional donor only by expanding coordination or displacing solvent, so carbonyl binding competes with ether and halide bridges. A strongly donating additive may break aggregates yet block the site needed for substrate activation. A weakly donating medium may preserve Lewis acidity while causing precipitation. Optimum reactivity therefore sits between over-solvation and under-solvation, and that optimum shifts with substrate basicity. Esters, nitriles, epoxides and imines each present different donor atoms and steric profiles. Solvent screens that vary donor strength systematically are more informative than random solvent substitution.\n\nEntropy also deserves explicit attention in redistribution discussions. Converting two heteroleptic monomers into two homoleptic monomers changes particle count very little, so translational entropy is not the main driver in the idealised equation. Solvent release or uptake can dominate instead, because each partner binds a different number of ether molecules. Aggregation reverses that balance by reducing particle count while releasing solvent. Temperature dependence consequently reports the whole solvation network, not a single bond exchange enthalpy. Van't Hoff analysis of an apparent constant remains useful, provided the constant is labelled apparent and the concentration range is stated.\n\nSpectroscopic signatures require similar caution. Nuclear magnetic resonance chemical shifts average rapidly exchanging environments, so one resonance does not prove one species. Cooling can slow exchange and split signals, but cooling also moves the equilibrium being measured. Diffusion ordered spectroscopy estimates hydrodynamic size, yet shape and solvation shell complicate conversion into aggregation number. Infrared bands for coordinated ether or carbonyl report local binding rather than total population. Combining variable temperature, concentration and diffusion data constrains models far better than any single spectrum. Simulation then tests whether proposed structures exchange on plausible timescales [4][5].\n\nLewis acidity of magnesium halide is not a side detail. Coordination to carbonyl oxygen lowers the acceptor orbital energy and organises nucleophile delivery, while coordination to product alkoxide can sequester reagent. Halide identity and solvation tune that acidity, and lithium chloride can generate chloride rich magnesium centres with altered acceptor behaviour. In cross coupling, magnesium salts additionally influence transmetalation and catalyst resting states. Removing or adding MgX2 is therefore an intervention on both nucleophile and activator. Mechanistic conclusions drawn from such interventions need controls that restore one component at a time.\n\nInner sphere and outer sphere pathways further complicate carbonyl addition. In an inner sphere picture, carbonyl oxygen coordinates magnesium before carbon carbon bond formation, organising a cyclic or clustered transition state. In an outer sphere picture, nucleophilic attack occurs without prior coordination, although magnesium still polarises the carbon ligand. Real systems may move between these descriptions with substrate, solvent and aggregation state. Chelating aldehydes, alpha heteroatom substituents and chiral ligands exploit coordination to control diastereoselectivity. Additives that break aggregates can therefore change stereochemical outcome, not only rate. Speciation is a stereochemical variable.\n\nSingle electron transfer provides a competing channel for easily reduced substrates. Ketones with extended conjugation, some heteroarenes and sterically hindered carbonyls can accept an electron from organomagnesium species. Radical coupling, pinacol formation and reduction products then appear beside normal addition. Magnesium halide coordination shifts substrate reduction potential, while dialkylmagnesium may be a stronger reductant than heteroleptic reagent. Redistribution can thus switch mechanism, not merely change rate. Product analysis should look for reduction signatures before blaming moisture or titre.\n\nTransmetalation extends the same inventory logic to catalysis. Grignard reagents transfer organic groups to zinc, copper, iron, nickel and palladium centres, generating new nucleophiles and magnesium salts. The salt coproduct can activate or inhibit the catalyst, precipitate, or alter ligand exchange. Lithium chloride carried from a turbo reagent enters that catalytic mixture as well. Optimising a cross coupling therefore optimises a salt network, not an isolated organometallic. Reporting magnesium and lithium equivalents helps others reproduce catalyst behaviour.\n\nChelation and intramolecular coordination can overturn trends drawn from simple reagents. An ortho methoxy, amino or sulfide substituent may bind magnesium and stabilise a particular monomer or dimer, changing both equilibrium position and facial selectivity in addition. Heteroaryl reagents add ring nitrogen coordination and possible ring opening pathways. Protecting groups on the substrate can likewise recruit magnesium halide and redirect attack. These effects explain why constants measured for methylmagnesium chloride cannot be assigned to a functionalised aryl reagent. The correct response is not despair but local measurement: compare the actual reagent, in the actual solvent, at the actual concentration and temperature, with and without salt. Theory supplies the variables; experiment must supply their values."
+    },
+    {
+      "title": "Method",
+      "text": "This study uses analytical mass balance rather than new experiments. The selection criteria were transparency, reproducibility and chemical interpretability. A nominal initial concentration C0 of RMgX defines the inventory. Extent x forms x of R2Mg and x of MgX2. Remaining heteroleptic reagent equals C0 minus 2x. The equilibrium constant K equals x squared over that remainder squared. Solving gives x over C0 from the square root of K. The derivation assumes ideal activities and monomeric partners.\n\nThat assumption is deliberately visible and limited. Aggregates would require additional equilibrium constants and stoichiometries. Activity coefficients would enter at high concentration. Precipitation would cap dissolved magnesium halide concentration. Lithium chloride would add mixed aggregate terms. The simple model still supplies a sensitivity baseline. It answers how composition responds if K changes. Published simulations justify treating speciation as dynamic [3]. They do not justify one universal numerical constant.\n\nNine K values span 0.001 to 100 on a logarithmic grid. For each value, magnesium distribution was calculated exactly. The share of organic groups in R2Mg was also calculated. That second metric matters for nucleophile inventory. One R2Mg molecule carries two organic groups. Counting molecules alone understates its synthetic weight. Conversely, MgX2 carries no transferable carbon group. Its Lewis acidity can still influence reaction rate.\n\nThe moisture ledger uses tetrahydrofuran density near 0.889 kilograms per litre. Water content in parts per million is treated as mass fraction. Multiplying by density gives milligrams of water per litre. Dividing by 18.015 grams per mole gives millimoles per litre. Each water molecule is assumed to quench one carbon magnesium bond. Real quenching may stop at hydroxide formation. Further reaction can consume a second equivalent under some conditions. The one to one assumption is therefore conservative.\n\nSix water levels from 10 to 1000 parts per million were compared. Losses were expressed against 1 molar and 0.1 molar reagent. This contrast exposes dilution risk during storage and transfer. A concentrated stock tolerates a given solvent impurity better. Dilute working solutions inherit the same absolute water load. Syringe, septum and headspace moisture add further losses. Karl Fischer analysis measures solvent, not the whole apparatus. The ledger is a lower bound for total exposure.\n\nSalt effects were assessed by comparing published mechanistic claims. Evidence included exchange acceleration and cluster simulations [6][7]. No attempt was made to fit a universal lithium chloride constant. Instead, equivalents, solubility and speciation were treated qualitatively. That restraint avoids false precision across unlike reagents. Criteria for a useful report were then assembled. They include solvent, halide, concentration, salt and titre. Temperature, age and preparation route complete the minimum record.\n\nAll calculations can be checked with a hand calculator. Equations and table sources state every input explicitly. Rounding follows the precision of the illustrative constants. Percentages are not presented as measurements of a specific reagent. They are conditional results: if K has a value, composition follows. That conditional form is the honest output of the method. It also makes the analysis reusable when measured constants appear.\n\nSensitivity analysis was chosen over parameter fitting for a deliberate reason. Published equilibrium constants are sparse, condition dependent and often apparent rather than thermodynamic. Fitting one constant to heterogeneous literature would manufacture precision that the evidence cannot support. A logarithmic grid instead maps consequences across the plausible range and identifies where measurement would matter most. If a conclusion survives from K equal to 0.01 to K equal to 1, it is robust. If it reverses inside that interval, the experiment must measure speciation under its own conditions. That decision rule is the main methodological output.\n\nUncertainty in the moisture ledger was handled by stating the quench stoichiometry. One water molecule protonates one carbon magnesium bond in the first step, producing hydrocarbon and a hydroxy magnesium halide. That hydroxy species may react with a second organomagnesium equivalent, especially during prolonged storage or warming. The table therefore gives a minimum loss, and real ageing can exceed it. Density variation with temperature changes the conversion by only a few percent, far less than uncertainty in actual water exposure. Septum permeation, wet syringes and humid headspace gas are unmeasured additions. Karl Fischer titration of solvent is necessary but not sufficient for a full exposure audit.\n\nReporting criteria were selected by asking which variables change the calculated inventory. Solvent identity changes solvation and apparent K. Concentration changes aggregation and moisture sensitivity. Halide changes bridging and solubility. Lithium chloride changes cluster composition and exchange rate. Temperature changes both equilibrium and kinetics. Preparation route changes coproducts and salt load. Active titre measures surviving nucleophile after all losses. A report containing those items lets another chemist reconstruct the ledger, whereas a bare molarity does not.\n\nA worked reading of the tables illustrates the intended use. Suppose a 0.1 molar reagent loses 20 percent titre during a week of storage. Solvent water near 400 parts per million could explain that loss alone, before headspace exposure is counted. Suppose instead that titre is unchanged but addition rate doubles after lithium chloride addition. Moisture is then excluded, and deaggregation or redistribution becomes the leading explanation. Suppose rate changes with concentration while titre stays constant. Aggregation equilibria move to the foreground. Each pattern points to a different measurement, which is precisely the diagnostic value."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is the steepness of speciation change. At K equal to 0.001, heteroleptic reagent holds 94.1 percent of magnesium. At K equal to 0.01, that share falls to 83.3 percent. At K equal to 0.1, only 61.3 percent remains heteroleptic. At K equal to 0.25, the share reaches exactly one half. These are not exotic constants requiring extreme thermodynamics. A free energy difference near zero gives K near one. At K equal to one, each magnesium species holds one third.\n\nOrganic group distribution shifts even faster than magnesium distribution. At K equal to 0.01, dialkylmagnesium already holds 16.7 percent of R groups. At K equal to 0.1, it holds 38.7 percent. At K equal to 0.25, it holds half of all R groups. At K equal to one, it holds two thirds. A minor looking molecular population can dominate nucleophile delivery. Conversely, magnesium halide accumulates without delivering carbon. Its Lewis acid role may compensate by activating electrophiles.\n\nThis arithmetic reframes familiar mechanistic arguments. Suppose dialkylmagnesium reacts ten times faster than RMgX. Even a modest population could dominate product formation. Suppose instead that magnesium halide activates the carbonyl partner. Then redistribution could accelerate reaction indirectly. Removing magnesium halide might slow addition despite enriching R2Mg. Dioxane precipitation experiments therefore need careful controls. They change both nucleophile and Lewis acid inventories. Yield changes alone cannot assign the active species.\n\nAggregation adds a kinetic filter over thermodynamic populations. A thermodynamically abundant dimer may react slowly. A scarce monomer may react rapidly after dissociation. Curtin Hammett reasoning applies when exchange is fast. Product ratios then reflect transition state energies, not ground populations. When exchange is slow, preparation history matters. Ageing can change aggregate distribution before substrate addition. Temperature jumps can trap non-equilibrium mixtures briefly. Reporting mixing order is thus mechanistically meaningful.\n\nSolvent choice changes both equilibrium and exchange rate. Tetrahydrofuran solvates magnesium halide and lithium chloride effectively. Diethyl ether gives different aggregation and precipitation behaviour. 2-Methyltetrahydrofuran offers another donor and solubility profile. Hydrocarbon cosolvents reduce polarity and may precipitate salts. Each change can alter apparent order in reagent. Kinetic orders measured in one solvent should not travel uncritically. The solvent belongs inside the mechanistic statement.\n\nThe moisture results show a clear concentration asymmetry. At 100 parts per million, water equals 4.93 millimoles per litre. That destroys 0.49 percent of a 1 molar reagent. The same solvent destroys 4.9 percent of a 0.1 molar solution. At 500 parts per million, losses reach 2.47 and 24.7 percent. Dilute reagents are therefore fragile during storage. Preparing them immediately before use reduces exposure. Concentrated stocks with verified titre are safer inventories.\n\nWater also creates basic magnesium hydroxide halide impurities. Those species can deprotonate substrates or alter aggregation. Protonated organic product contaminates the reaction mixture. For aryl reagents, arene formation signals quenching. For alkyl reagents, alkane may escape unnoticed. Gas evolution during preparation hints at protic contamination. A titre drop without visible precipitate remains possible. Karl Fischer data and active titre answer different questions. Both belong in troubleshooting records.\n\nOxygen ageing deserves separate attention from moisture. Oxygen insertion gives peroxide and alkoxide products after workup. Phenylmagnesium reagents can form phenol derived impurities. Radical pathways may also produce coupled biaryl material. Inert gas quality and headspace volume therefore matter. Repeated septum punctures admit air in small increments. A bottle near empty has a large gas reservoir. Transfer technique becomes part of reagent quality. These mundane variables explain many irreproducible yields.\n\nLithium chloride changes the ledger in a productive direction. Krasovskiy and Knochel enabled exchange on functionalised aryl bromides [6]. Ester and nitrile groups survived low temperature metalation. The resulting arylmagnesium reagents reacted with varied electrophiles. Kremsmair and co-workers later surveyed polyfunctional magnesium organometallics [8]. Their perspective shows salt assisted preparation as a general strategy. Turbo conditions widen scope but add compositional complexity. Equivalents of lithium chloride must be treated as reagent.\n\nCluster simulations explain why salt effects saturate and shift. Lithium chloride alone forms compact aggregates in tetrahydrofuran [7]. Magnesium chloride helps break those aggregates apart. Mixed rings place chloride bridges between lithium and magnesium. Dialkylmagnesium concentration rises as redistribution shifts. The active mixture is therefore heterobimetallic and dynamic. Drawing one magnesiate structure is a useful shorthand. It should not be mistaken for a complete census. Spectroscopy and simulation must be read together.\n\nSalt can also create downstream problems. Lithium chloride increases ionic load during aqueous workup. It may affect crystallisation and emulsion behaviour. Residual lithium can contaminate products for electronic applications. Halide exchange can alter cross coupling catalyst speciation. Extra salt sometimes promotes elimination or epimerisation. Optimisation should vary lithium chloride equivalents deliberately. A screen at zero, half, one and two equivalents is informative. Recording only presence or absence wastes that information.\n\nPreparation route leaves fingerprints on the final mixture. Direct insertion generates magnesium halide during formation. Halogen magnesium exchange generates isopropyl bromide as coproduct. Deprotonation routes generate hydrocarbon or amine coproducts. Commercial solutions may contain stabilising salts or cosolvents. Each route gives a different impurity and aggregate profile. Comparing reagents by label alone ignores those fingerprints. Route, supplier grade and lot titre deserve reporting. Mechanistic papers should state them explicitly.\n\nTitration closes the loop between inventory and use. A measured titre converts volume into active equivalents. It does not identify which species delivers the group. Combining titre with nuclear magnetic resonance can narrow speciation. Diffusion measurements estimate aggregate size in favourable cases. Cryoscopy historically revealed association in ether solutions. Modern simulation supplies structures that experiments average over [3]. No single technique sees the whole network. Triangulation is the credible standard.\n\nFor synthesis planning, three rules follow from the numbers. First, assume redistribution until evidence shows otherwise. Second, protect dilute solutions from moisture with special care. Third, treat lithium chloride as a stoichiometric design variable. A fourth rule concerns excess reagent. Using 1.2 equivalents can hide a 15 percent titre loss. It can also cause overaddition to esters or nitriles. Excess is a blunt remedy with selectivity costs. Measuring titre is usually cheaper than purifying byproducts.\n\nThe framework also suggests better publication practice. Report solvent water content when yield is moisture sensitive. State reagent concentration after titration, not before. Give salt equivalents and ageing time. Note whether solution was clear, hazy or precipitated. Mention initiation method for in situ preparation. These details cost one sentence in a procedure. They can save another laboratory days of troubleshooting. Reproducibility improves when hidden inventories become visible.\n\nThe concentration independence of the idealised equilibrium deserves emphasis because it is often misread. In the simple monomer model, diluting the solution does not change fractional speciation, since two particles form two particles. Real dilution nevertheless changes behaviour through aggregation equilibria, where particle count does change. Dilution favours smaller aggregates and can increase the fraction of reactive monomer even while total rate falls. It also magnifies moisture losses, as the table shows. Opposing effects can produce non-monotonic yield against concentration, a pattern that looks erratic without a speciation model. Concentration screens should therefore be interpreted as speciation screens, not merely as rate adjustments.\n\nHalide effects provide another testable prediction. If chloride bridges stabilise aggregates more than bromide bridges, chloride reagents should show stronger concentration dependence and larger lithium chloride responses. Iodide reagents may exchange faster yet suffer more coupling or precipitation problems. Comparing RMgCl, RMgBr and RMgI at equal active titre, solvent and temperature isolates halide from organic group. Adding the corresponding magnesium halide to each system tests Lewis acid contributions. Such matrix experiments are more informative than comparing commercial bottles of different age and provenance. They also generate data that simulation can validate.\n\nFunctional group tolerance under turbo conditions follows from kinetics as much as thermodynamics. Rapid bromine magnesium exchange at low temperature outruns addition to ester or nitrile groups present in the substrate. The product arylmagnesium species is itself stabilised by lithium chloride coordination and consumed before side reactions accumulate [6][8]. Warming or delaying electrophile addition erodes that kinetic window. Procedure details such as exchange time and temperature ramp are therefore part of selectivity. A yield reported without those details hides the reason the method works.\n\nSafety analysis also belongs in the ledger. Formation exotherm, ether flammability, peroxide contamination and quench gas evolution scale with inventory, not with nominal scheme stoichiometry. Accumulated unreacted halide during a delayed initiation can react suddenly when the magnesium surface activates. Salt precipitation can impair stirring and create local hot spots. Moisture ingress during quench of excess reagent releases hydrocarbon gas and heat. Process design uses calorimetry and controlled addition for these reasons. Laboratory chemists should apply the same respect at smaller scale, especially with concentrated stocks and lithium chloride mixtures that react faster than expected.\n\nAnalytical closure would strengthen future studies considerably. A complete experiment might report active titre, total magnesium, halide content, lithium content and water content for one solution. Nuclear magnetic resonance integrals against an internal standard can track organic groups, while quench gas chromatography measures protonated hydrocarbon. Comparing those inventories reveals inactive fractions that titre alone cannot assign. Repeating the audit after ageing separates formation inefficiency from storage decay. Such data would let apparent equilibrium constants be fitted honestly for specific reagents. Until then, sensitivity tables remain the responsible quantitative tool.\n\nA concise decision sequence emerges for the bench. Verify active titre first, because every later inference depends on surviving equivalents. Check solvent water and storage history when titre has fallen. Vary lithium chloride and concentration when titre is sound but rate or selectivity drifts. Compare halide and preparation route when those variables fail to explain the pattern. This ordering moves from cheapest measurement to deepest mechanistic change."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to replace a misleading single species picture. A Grignard label states an inventory of magnesium, halide and organic groups. The Schlenk equilibrium redistributes that inventory among exchanging species. Mass balance shows how quickly composition changes with equilibrium constant. At K equal to 0.25, half the magnesium leaves the nominal form. Dialkylmagnesium then holds half of all transferable organic groups. When the constant reaches unity, two thirds of those groups reside there. Small thermodynamic preferences therefore carry large synthetic consequences.\n\nThe moisture ledger adds an irreversible drain to redistribution. Water at 100 parts per million costs little in concentrated stock. The same water removes nearly 5 percent of dilute reagent. At 500 parts per million, dilute losses approach one quarter. Solvent dryness, transfer technique and headspace control are quantitative variables. Titration measures what survived those exposures. Nominal molarity from preparation charge does not. Reporting active titre should be routine practice.\n\nLithium chloride completes the coupled ledger. It deaggregates, solubilises and shifts redistribution toward reactive species. Mixed lithium magnesium chloride clusters embody that synergy. Turbo reagents gain scope precisely because composition changes. Salt equivalents, solvent, halide, concentration and temperature belong together. Age, preparation route and physical appearance add essential context. Omitting them makes yields hard to reproduce or interpret.\n\nThe conclusion is practical rather than merely theoretical. Treat speciation, quench losses and salt effects as one system. Measure titre, state water content when relevant, and vary salt deliberately. Interpret rates through populations, aggregation and transition states together. That discipline turns Grignard chemistry from folklore into accountable inventory. The reagent remains powerful because its network is responsive. Understanding the network is how that power becomes reproducible.\n\nSeveral limitations bound the conclusions and should remain visible. The mass balance model omits aggregates, activity coefficients, precipitation and mixed lithium clusters, so its percentages are conditional illustrations rather than measured populations. The moisture table assumes one quench per water molecule and counts solvent water only. Salt effects are synthesised qualitatively because constants vary with reagent and medium. These limits do not weaken the central message; they define where measurement must replace arithmetic. A model that states its assumptions invites correction, whereas a hidden assumption masquerades as fact.\n\nFuture work should measure apparent speciation under synthetically realistic conditions. Variable concentration nuclear magnetic resonance, diffusion measurements and calorimetry could be combined for one aryl and one alkyl reagent. Lithium chloride titrations would map cluster formation against exchange rate and carbonyl addition rate. Water dosing experiments with Karl Fischer verification would test quench stoichiometry directly. Simulation could then predict spectra and exchange barriers for the same compositions. Closing that loop would convert the present sensitivity framework into predictive design.\n\nThe practical checklist is short enough for routine use. State solvent and its water content when relevant, reagent halide and preparation route, concentration after titration, lithium chloride equivalents, temperature, age and physical appearance. Record addition order and exchange time for turbo conditions. Treat excess equivalents as a selectivity decision rather than insurance. When yields drift, audit titre and moisture before redesigning the substrate. Those habits preserve the power of Grignard chemistry while making its hidden network accountable, reproducible and teachable.\n\nThe inventory viewpoint also clarifies what excess reagent really does. Extra equivalents compensate for titre loss, acidic protons, coordination to product and incomplete exchange, but they simultaneously increase overaddition, enolisation and quench load. A measured titre plus a modest, justified excess is chemically cleaner than a large blind excess. When excess is required, the reason should be stated so that scale up does not inherit an unexplained hazard. Stoichiometry is part of mechanism and safety, not a footnote.\n\nFinally, the framework invites comparison across organometallic families. Organolithium aggregation, organozinc Schlenk type redistribution and Grignard speciation share the theme that formula units are not necessarily reacting units. Salt effects recur in each family with different structural expressions. Learning to audit inventories in magnesium chemistry therefore builds transferable judgement. The label on the bottle remains useful, provided it is read as the opening balance of a dynamic ledger rather than as a portrait of a single molecule."
+    }
+  ],
+  "slug": "grignard-schlenk-equilibrium-speciation-moisture-quench-turbo-licl-ledger",
+  "tables": [
+    {
+      "caption": "Schlenk speciation from exact mass balance for 2 RMgX in equilibrium with R2Mg and MgX2.",
+      "rows": [
+        [
+          "Equilibrium constant K",
+          "Magnesium as RMgX (%)",
+          "Magnesium as R2Mg (%)",
+          "Organic groups in R2Mg (%)"
+        ],
+        [
+          "0.001",
+          "94.1",
+          "3.0",
+          "5.9"
+        ],
+        [
+          "0.01",
+          "83.3",
+          "8.3",
+          "16.7"
+        ],
+        [
+          "0.05",
+          "69.1",
+          "15.5",
+          "30.9"
+        ],
+        [
+          "0.1",
+          "61.3",
+          "19.4",
+          "38.7"
+        ],
+        [
+          "0.25",
+          "50.0",
+          "25.0",
+          "50.0"
+        ],
+        [
+          "1",
+          "33.3",
+          "33.3",
+          "66.7"
+        ],
+        [
+          "4",
+          "20.0",
+          "40.0",
+          "80.0"
+        ],
+        [
+          "10",
+          "13.7",
+          "43.2",
+          "86.3"
+        ],
+        [
+          "100",
+          "4.8",
+          "47.6",
+          "95.2"
+        ]
+      ],
+      "source": "Calculated in this study; ideal monomeric partners and no precipitation assumed."
+    },
+    {
+      "caption": "Active reagent destroyed by water dissolved in tetrahydrofuran, assuming one carbon magnesium bond quenched per water molecule.",
+      "rows": [
+        [
+          "Water (ppm by mass)",
+          "Water (mmol/L)",
+          "Loss from 1 M reagent (%)",
+          "Loss from 0.1 M reagent (%)"
+        ],
+        [
+          "10",
+          "0.49",
+          "0.05",
+          "0.5"
+        ],
+        [
+          "50",
+          "2.47",
+          "0.25",
+          "2.5"
+        ],
+        [
+          "100",
+          "4.93",
+          "0.49",
+          "4.9"
+        ],
+        [
+          "250",
+          "12.34",
+          "1.23",
+          "12.3"
+        ],
+        [
+          "500",
+          "24.67",
+          "2.47",
+          "24.7"
+        ],
+        [
+          "1000",
+          "49.35",
+          "4.93",
+          "49.3"
+        ]
+      ],
+      "source": "Calculated in this study from tetrahydrofuran density 0.889 kg/L and water molar mass 18.015 g/mol."
+    }
+  ],
+  "title": "Grignard reagents: Schlenk speciation, moisture quench and the lithium chloride ledger"
+}
