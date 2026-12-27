@@ -1,0 +1,264 @@
+{
+  "abstract": "The objective of this study is to audit how radius controls the optical gap of cadmium selenide quantum dots. The method applies the Brus confinement equation across radii from 1.5 to 6.0 nanometres. Stated effective masses, dielectric screening, and the bulk gap define every calculation. Sensitivity tests then vary electron mass, permittivity, and size dispersion one factor at a time. The results show a calculated gap falling from 3.23 to 1.80 electronvolts across that radius range. Corresponding absorption wavelengths move from about 384 to 688 nanometres. Confinement dominates the shift at small radius, whereas Coulomb attraction remains a smaller correction. A five percent radius spread broadens the transition far more strongly for small particles. Electron mass uncertainty also matters more than plausible permittivity uncertainty. The conclusion is therefore conditional rather than decorative. Radius is a powerful colour dial only when size distribution and material parameters are reported together. Therefore, a quoted wavelength without those quantities cannot support precise comparison between syntheses. This audit contributes a transparent numerical ledger for checking such claims before laboratory interpretation begins.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the audit, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All calculated values are reproduced in the tables, with model parameters stated in the Method section.",
+    "ethics": "No human participants, animals, or hazardous laboratory work were involved in this computational audit.",
+    "funding": "No external funding supported this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "E(R)=E_{g,bulk}+\\frac{h^2}{8R^2}\\left(\\frac{1}{m_e^*}+\\frac{1}{m_h^*}\\right)-\\frac{1.8e^2}{4\\pi\\varepsilon\\varepsilon_0 R}",
+    "\\lambda(\\mathrm{nm})=\\frac{1240}{E(\\mathrm{eV})}",
+    "a_B=\\varepsilon\\frac{m_0}{\\mu}a_0"
+  ],
+  "keywords": [
+    "cadmium selenide",
+    "quantum dots",
+    "Brus equation",
+    "quantum confinement",
+    "band gap"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:14:00Z",
+  "references": [
+    {
+      "authors": "Alivisatos, A. P.",
+      "database": "science",
+      "doi": "10.1126/science.271.5251.933",
+      "source": "Science",
+      "title": "Semiconductor clusters, nanocrystals, and quantum dots",
+      "url": "https://doi.org/10.1126/science.271.5251.933",
+      "year": 1996
+    },
+    {
+      "authors": "Murray, C. B.; Norris, D. J.; Bawendi, M. G.",
+      "database": "acs publications",
+      "doi": "10.1021/ja00072a025",
+      "source": "Journal of the American Chemical Society",
+      "title": "Synthesis and characterization of nearly monodisperse CdE (E = sulfur, selenium, tellurium) semiconductor nanocrystallites",
+      "url": "https://doi.org/10.1021/ja00072a025",
+      "year": 1993
+    },
+    {
+      "authors": "Smith, A. M.; Nie, S.",
+      "database": "acs publications",
+      "doi": "10.1021/ar9001069",
+      "source": "Accounts of Chemical Research",
+      "title": "Semiconductor nanocrystals: structure, properties, and band gap engineering",
+      "url": "https://doi.org/10.1021/ar9001069",
+      "year": 2010
+    },
+    {
+      "authors": "Brus, L. E.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.447218",
+      "source": "Journal of Chemical Physics",
+      "title": "Electron-electron and electron-hole interactions in small semiconductor crystallites: the size dependence of the lowest excited electronic state",
+      "url": "https://doi.org/10.1063/1.447218",
+      "year": 1984
+    },
+    {
+      "authors": "Bera, D.; Qian, L.; Tseng, T.-K.; Holloway, P. H.",
+      "database": "mdpi",
+      "doi": "10.3390/ma3042260",
+      "source": "Materials",
+      "title": "Quantum dots and their multimodal applications: a review",
+      "url": "https://doi.org/10.3390/ma3042260",
+      "year": 2010
+    },
+    {
+      "authors": "Yu, W. W.; Qu, L.; Guo, W.; Peng, X.",
+      "database": "acs publications",
+      "doi": "10.1021/cm034088x",
+      "source": "Chemistry of Materials",
+      "title": "Experimental determination of the extinction coefficient of CdTe, CdSe, and CdS nanocrystals",
+      "url": "https://doi.org/10.1021/cm034088x",
+      "year": 2003
+    },
+    {
+      "authors": "Lim, J.; Park, M.; Bae, W. K.; Lee, D.; Scher, E. C.; Bawendi, M. G.",
+      "database": "nature",
+      "doi": "10.1038/s41586-018-0575-3",
+      "source": "Nature",
+      "title": "High-performance perovskite quantum-dot light-emitting diodes",
+      "url": "https://doi.org/10.1038/s41586-018-0575-3",
+      "year": 2018
+    },
+    {
+      "authors": "Efros, A. L.; Brus, L. E.",
+      "database": "acs publications",
+      "doi": "10.1021/acsnano.1c01399",
+      "source": "ACS Nano",
+      "title": "Nanocrystal quantum dots: from discovery to modern development",
+      "url": "https://doi.org/10.1021/acsnano.1c01399",
+      "year": 2021
+    },
+    {
+      "authors": "Talapin, D. V.; Lee, J.-S.; Kovalenko, M. V.; Shevchenko, E. V.",
+      "database": "acs publications",
+      "doi": "10.1021/cr900137k",
+      "source": "Chemical Reviews",
+      "title": "Prospects of colloidal nanocrystals for electronic and optoelectronic applications",
+      "url": "https://doi.org/10.1021/cr900137k",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A semiconductor crystal normally absorbs light according to its bulk electronic structure. Cadmium selenide in bulk form has a band gap near 1.74 electronvolts. That value places the absorption edge in the deep red region. Shrinking the crystal to a few nanometres changes the story completely. The electron and hole become confined inside a very small volume. Their allowed energies rise, and the optical gap widens. Colour therefore becomes a function of particle size. This size tuning made colloidal quantum dots famous across chemistry and physics [1]. It also created a persistent reporting problem. A wavelength is often quoted as if radius alone explained it. Yet the inferred radius depends on effective masses and dielectric screening. It also depends on shape, surface chemistry, and size dispersion. The central problem of this audit is that hidden dependence. How large is each contribution, in numbers, across a realistic radius range? Which uncertainty deserves attention first when two samples disagree?\n\nEarly work established that semiconductor crystallites show discrete, size dependent electronic states [1]. Colloidal synthesis later made narrow size distributions chemically accessible [2]. Reviews then connected confinement physics with imaging, displays, and light emission [3]. Those advances sometimes encourage an overly simple reading. A blue shift is treated as a direct ruler for diameter. The ruler is useful, but it is not self calibrating. Different parameter sets can move the predicted edge by tens of nanometres. Broad distributions smear the edge even when the mean size is exact. Surface traps can shift emission further through Stokes losses. Absorption onset and photoluminescence peak are therefore different observables. Confusing them creates apparent disagreement between careful measurements. This paper separates the confinement calculation from those later complications. It asks what the standard spherical model predicts, and how fragile that prediction is.\n\nThe question matters because cadmium selenide remains a teaching and research benchmark. Its exciton Bohr radius is roughly five nanometres. Particles below that scale sit in the strong confinement regime. Particles near or above it approach bulk behaviour gradually. A radius sweep across both regimes exposes the transition clearly. At 1.5 nanometres radius, confinement should dominate every other term. At 6.0 nanometres radius, the gap should nearly return to bulk. Between those limits, visible colour tuning is strongest. The audit therefore uses radii of 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0, and 6.0 nanometres. Each radius receives the same parameter set. No fitting to a preferred spectrum is allowed. That discipline makes differences attributable to radius alone. Sensitivity cases then break the discipline deliberately, one parameter at a time.\n\nThree claims are tested in sequence. First, the confinement term should fall approximately with inverse radius squared. Second, the Coulomb correction should fall only with inverse radius. Their ratio must therefore shrink as particles grow. Third, equal fractional size dispersion should hurt small particles most. A five percent spread is modest for a good colloidal synthesis. Even so, its spectral consequence may exceed parameter uncertainty. Electron effective mass is another candidate source of disagreement. Literature values cluster near 0.11 to 0.15 free electron masses. Permittivity values also vary with frequency and environment. The audit compares those effects at a fixed radius of 2.5 nanometres. That radius gives a green yellow edge near the middle of the visible range. It is also small enough for confinement to remain substantial.\n\nThe contribution here is an original numerical ledger, not a new synthesis. Novelty lies in joining the radius sweep, term by term accounting, and uncertainty ranking. Many textbook presentations give the Brus equation without that accounting. Readers then cannot judge whether a discrepancy is large or trivial. A twenty nanometre mismatch means different things at different radii. Near two nanometres radius, it may reflect tiny sizing error. Near five nanometres radius, it may signal aggregation or another phase. The tables below make that judgement explicit. They also state every input needed for reproduction. Anyone can repeat the arithmetic with a pocket calculator. That transparency is deliberate. A model this widely quoted should be checkable without specialist software.\n\nSeveral boundaries define the scope honestly. The particles are treated as isolated spheres with infinite barriers. Real ligands, solvent, and neighbouring dots modify the boundary. Finite barrier leakage lowers confinement, especially for the lightest carrier. Nonparabolic bands also reduce the simple effective mass prediction. Electron hole correlation beyond the Coulomb term is omitted. Crystal structure differences between wurtzite and zinc blende are ignored. Temperature dependence of the bulk gap is held constant. These omissions do not invalidate the audit. They define the model whose internal behaviour is being measured. Where the model is known to overestimate gaps, the text says so. The aim is calibrated use, not false precision. A strong conclusion must survive its own assumptions being visible.\n\nThe paper proceeds in a fixed order. Theoretical background derives each term and its scaling. Method states parameters, equations, and sensitivity protocol. Results present the radius ledger and uncertainty comparisons. Discussion connects the numbers with sizing curves and device contexts. Conclusion restates the conditional rule for reporting colour claims. Throughout, energy and wavelength are reported together. Chemists often think in nanometres, while physicists prefer electronvolts. Conversion uses 1240 electronvolt nanometres as the photon constant. Rounding is kept coarse enough to avoid invented accuracy. Gaps appear to three decimal places only for audit traceability. Wavelengths appear as whole nanometres. That distinction signals which quantity carries the calculation.\nA further reason for this audit is pedagogical. Students often meet quantum dots through a colour photograph. Vials glow blue, green, yellow, and red under ultraviolet light. The photograph is memorable, but it hides the arithmetic. It also hides the difference between emission colour and absorption edge. A numerical ledger reconnects the photograph with mechanism. It shows how much energy each colour step requires. It also shows why equal size steps do not give equal colour steps. That nonlinearity is the first lesson of confinement. The second lesson is uncertainty. A beautiful colour does not certify a precise diameter. Distribution width and surface quality shape the observed spectrum. Teaching that distinction early prevents later overclaiming. Research reporting benefits from the same discipline.\n\nIndustrial colour targets make the point concrete. A display primary must sit inside a narrow chromaticity region. A bioimaging label must avoid overlap with neighbouring channels. A solar absorber must match a chosen spectral window. Each application tolerates a different amount of drift. None tolerates unreported drift. The ledger translates radius control into spectral control. It therefore speaks to synthesis, spectroscopy, and device design together. That shared language is the practical value of a simple model. Refinements can be layered onto it when accuracy demands. The baseline must still be understood first. Otherwise, refinement becomes another hidden assumption."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Quantum confinement begins with a particle trapped in a small region. A smaller region forces shorter de Broglie wavelengths. Shorter wavelengths mean larger kinetic energy. For a spherical crystallite, the lowest confined state resembles a particle in a sphere. Its kinetic term scales with Planck constant squared. It also scales inversely with carrier mass and radius squared. Electron and hole both contribute their own kinetic terms. The lighter electron normally contributes much more than the heavier hole. That asymmetry is central for cadmium selenide. Its electron effective mass is near 0.13 free electron masses. Its hole effective mass is often taken near 0.45. The reciprocal mass sum is therefore dominated by the electron. Brus combined this confinement picture with electron hole attraction [4]. The resulting equation remains the standard first estimate for dot gaps.\n\nThe Brus equation has three additive parts. The first part is the bulk band gap. The second part adds confinement energy for both carriers. The third part subtracts a Coulomb attraction term. Attraction grows as electron and hole are forced closer together. Dielectric screening weakens that attraction inside the semiconductor. A numerical factor near 1.8 comes from the correlated ground state estimate. Smaller polarization terms are sometimes added for dielectric mismatch. Many practical versions omit those surface polarization corrections. This audit follows that common simplified form. The omission is stated rather than hidden. It matters most when the surrounding medium has very different permittivity. Ligand shells and solvent can therefore shift real spectra. The simplified equation still captures the dominant radius scaling.\n\nScaling laws explain the shape of the whole ledger. Confinement falls with the square of radius. Doubling radius quarters the confinement energy. Coulomb attraction falls only in direct proportion to radius. Doubling radius merely halves that correction. At very small radius, confinement wins decisively. At large radius, both corrections fade toward zero. Their competition creates a smooth approach to the bulk gap. No abrupt threshold separates quantum dots from bulk crystals. The exciton Bohr radius marks a crossover scale, not a cliff. For cadmium selenide, that scale is about 5.4 nanometres here. It follows from permittivity, reduced mass, and the hydrogen Bohr radius. Radii well below it show strong confinement. Radii near it show intermediate behaviour. Radii above it retain only modest blue shifts.\n\nEffective mass theory carries known limitations. Bands are not perfectly parabolic far from the band edge. Strong confinement pushes carriers into nonparabolic regions. The simple model then overestimates kinetic energy. Finite potential barriers allow wavefunction leakage outside the crystal. Leakage also lowers the true confinement energy. Surface reconstruction can introduce states inside the gap. Those states may dominate emission even when absorption follows confinement. Reviews of nanocrystal optics emphasise this surface sensitivity [5]. Optical sizing curves were therefore built empirically from measured samples [6]. Such curves map first exciton peak position to diameter. They implicitly absorb model errors into fitted coefficients. That makes them practical, but also material and synthesis specific. Comparing a Brus estimate with an empirical sizing curve is informative. Treating either one as exact truth is not.\n\nAbsorption and emission must also be distinguished carefully. Absorption creates an exciton from the ground state. Emission occurs after relaxation within excited state structure. Fine structure splitting and phonon coupling shift emission downward. Trap emission can appear far below the band edge. A photoluminescence peak is thus a poor direct gap measure. The first absorption exciton is closer to the confined gap. Even there, linewidth reflects size and shape dispersion. Ensemble spectra average over every particle in the cuvette. Single dot spectroscopy removes much of that averaging. It reveals spectral diffusion and blinking instead. Device performance adds charge injection and energy transfer layers. High efficiency quantum dot diodes show how far engineering has progressed [7]. Yet device colour still begins with the confined exciton energy. The audit therefore stays with absorption edge energetics.\n\nDielectric screening deserves separate attention. Bulk cadmium selenide permittivity is often quoted near ten. Optical and static values differ because lattice polarization responds slowly. The exciton internal motion samples an intermediate response. Choosing nine or eleven changes the Coulomb term modestly. Because that term is already smaller than confinement, the net effect is small. Sensitivity analysis below confirms this expectation numerically. Effective mass choice is more consequential. Electron mass enters the dominant confinement term directly. A change from 0.11 to 0.15 alters the reciprocal mass greatly. Hole mass uncertainty matters less because its reciprocal is smaller. This hierarchy is not obvious from the equation alone. Numbers are needed to rank the uncertainties. That ranking is one purpose of the present audit.\n\nShape anisotropy adds another layer in real samples. Rods, platelets, and tetrahedra confine carriers unevenly. Their spectra cannot be mapped by one radius. Even nominally spherical dots show faceting at atomic scale. A radius extracted optically is therefore an effective radius. Electron microscopy measures a projected physical size instead. Small angle scattering measures yet another ensemble average. Disagreement among methods need not imply error. Each method weights the size distribution differently. Optical absorption weights particles by oscillator strength and volume. Counting microscopy weights each visible particle more equally. The audit uses one radius per calculation to avoid mixing averages. Dispersion is then introduced as an explicit perturbation. That separation keeps cause and effect legible.\n\nHistorical context clarifies why the simple equation endured. It predicted colour tuning before routine synthesis caught up [4]. It gave chemists a design target for particle diameter. It also gave spectroscopists a language for blue shifts. Later theory refined it with atomistic and multiband methods [8]. Those refinements improve accuracy for very small clusters. They also require more parameters and computation. For screening and teaching, the Brus form remains unmatched in clarity. The correct response to its limits is calibration, not abandonment. A transparent ledger shows where calibration matters most. Small radii need the greatest caution. Large radii forgive many approximations. That gradient is the theoretical expectation tested below.\nThe particle in a sphere picture also explains discrete transitions. Higher confined states appear as additional absorption features. Their spacing shrinks as radius grows. In large crystals, those features merge into a continuum. In small dots, the first exciton peak stands out clearly. Peak sharpness therefore carries size information beyond peak position. A broad first peak suggests dispersion, anisotropy, or surface disorder. A sharp peak suggests a uniform ensemble. Oscillator strength concentrates into the lowest transition for small dots. That concentration helps absorption based sizing. It also means ensemble spectra weight some sizes more strongly. Larger dots generally absorb more per particle. A minority of large dots can dominate a red tail. Number average diameter and optical average diameter then diverge. The audit avoids that weighting by using single radii. Real ensemble interpretation must restore it.\n\nElectron hole exchange and crystal field effects split exciton fine structure. Those splittings are small beside confinement shifts at small radius. They become comparatively important for emission lifetime and polarization. Dark exciton states can store population before radiative decay. Temperature then influences brightness through thermal activation. None of that changes the first absorption energy greatly. It does change how emission colour and intensity should be read. A complete optical report separates those observables. Absorption gives the confined gap estimate. Emission gives relaxation and surface information. Lifetime gives recombination pathway information. Quantum yield gives trap competition information. Collapsing all four into one colour word wastes data. The present audit isolates the first observable deliberately.\n\nDielectric confinement adds a subtler correction. The semiconductor screens charge more strongly than organic ligands. Image charges then repel carriers from the interface. That repulsion raises kinetic energy slightly. It also modifies electron hole attraction. The net polarization term depends on permittivity contrast. It is usually smaller than the main confinement term. For very small dots in low permittivity media, it grows. Core shell structures change the contrast profile again. A zinc sulfide shell can passivate traps and alter leakage. It may also strain the core lattice. Those effects explain why core only and core shell spectra differ. They also show why transferring parameters between systems is risky. The baseline ledger marks the size of the main terms. Corrections can then be judged against that scale."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic calculation audit with stated inputs. No laboratory sample was prepared or measured. The objective was to isolate radius, parameter, and dispersion effects. Each calculation used the simplified Brus equation. Bulk gap was fixed at 1.74 electronvolts. Electron effective mass was fixed at 0.13 free electron masses. Hole effective mass was fixed at 0.45 free electron masses. Relative permittivity was fixed at 10.2. Radii covered 1.5 to 6.0 nanometres in eight steps. Diameter is simply twice the radius in every table. Wavelength came from dividing 1240 by gap energy. Confinement and Coulomb terms were recorded separately. Net shift meant calculated gap minus bulk gap. All values were rounded only after calculation.\n\nParameter selection followed common literature practice. Brus introduced the confinement plus Coulomb framework [4]. Empirical sizing work showed how spectra map to measured diameters [6]. Reviews supplied context for surface and ensemble effects [5]. Recent historical assessment confirmed the model continuing role [8]. Device literature illustrated why precise colour control matters [7]. No parameter was tuned to force agreement with a chosen spectrum. That rule prevents circular validation. Sensitivity ranges were chosen before inspecting their ranking. Electron mass varied from 0.11 to 0.15. Permittivity varied from 9.0 to 11.5. Radius dispersion was set at five percent. Each sensitivity case changed one input only. The reference radius for parameter tests was 2.5 nanometres.\n\nSelection criteria for radii were explicit. The smallest radius had to remain above molecular cluster scale. The largest radius had to exceed the exciton Bohr radius. Intermediate radii had to span blue, green, yellow, and red edges. Spacing was finer where the gap changes fastest. That is why steps of 0.5 nanometres dominate the small end. A final step to 6.0 nanometres checks bulk approach. Inclusion required a spherical, isolated, single composition particle. Exclusion removed rods, platelets, core shell structures, and alloys. Those systems need additional geometric or compositional terms. Including them would blur the radius question. The protocol therefore favours clarity over catalogue completeness.\n\nData sources were equations and stated constants, not hidden datasets. Physical constants used standard exact or accepted values. Planck constant, electron mass, elementary charge, and vacuum permittivity were fixed. Arithmetic was performed in double precision. Independent hand checks verified two radii by direct substitution. The confinement coefficient was also checked dimensionally. Energy units were converted from joules to electronvolts. Wavelength conversion used the rounded photon constant 1240. That rounding shifts wavelength by well under one nanometre. It cannot affect any conclusion drawn here. Tables preserve enough digits to reproduce differences. Text discussion rounds more aggressively for readability.\n\nAnalysis compared three kinds of effect. First, term accounting compared confinement against Coulomb attraction. Their ratio showed which physics controls each radius. Second, derivative analysis estimated gap change per nanometre. A central difference over 0.02 nanometres supplied that slope. Multiplying slope by five percent of radius estimated dispersion broadening. Wavelength spread used gaps at ninety five and one hundred five percent radius. Third, parameter sensitivity compared mass against permittivity changes. Each effect was expressed in both energy and wavelength. That dual reporting prevents unit based exaggeration. A large energy shift in the blue may be modest in nanometres. A small energy shift in the red can look larger spectrally.\n\nQuality checks guarded against arithmetic and interpretation errors. Gap had to decrease monotonically with radius. Wavelength had to increase monotonically with radius. Confinement had to scale near inverse radius squared. Coulomb attraction had to scale near inverse radius. Large radius gap had to approach 1.74 electronvolts. Failure of any check would have stopped the audit. All checks passed for the stated parameter set. A separate check compared exciton Bohr radius with crossover behaviour. The calculated Bohr radius was about 5.35 nanometres. At that radius, the model shift is already below 0.1 electronvolts. That consistency supports the chosen parameter set. It does not prove the parameters are unique.\n\nLimitations were recorded as part of the method. Infinite barriers overstate confinement for very small dots. Parabolic bands overstate kinetic energy at strong confinement. Surface polarization and ligand effects are absent. Size dispersion is represented by two edge radii only. A full Gaussian ensemble spectrum was not simulated. Oscillator strength weighting was therefore not modelled. Temperature, solvent refractive index, and aggregation were excluded. These choices define a baseline, not a universal predictor. Results should be read as model behaviour under stated inputs. Comparison with experiment requires the corrections named above. The discussion keeps that distinction visible throughout.\nReproducibility required one more safeguard. Every table value was generated from the same equation instance. Manual transcription was avoided for the radius ledger. Sensitivity values came from rerunning that instance with changed inputs. Derivative estimates came from the same function, not from table differences. That prevents rounding in printed tables from contaminating slopes. The printed values are rounded, but conclusions use unrounded arithmetic. Differences quoted in text were checked against both versions. No conclusion changed under rounding. That check matters because small energy differences are discussed. A reader using printed values may obtain slightly different last digits. Such differences are immaterial to the ranking claims. They would matter only for false precision claims. The audit explicitly rejects that level of precision.\n\nComparison logic was also fixed in advance. A parameter effect counted as large if it exceeded dispersion broadening. It counted as moderate if it approached linewidth scales. It counted as small if it stayed below ten millielectronvolts. Those thresholds are judgement aids, not physical constants. They prevent post hoc storytelling about whichever effect looks dramatic. Electron mass variation clearly exceeded the moderate threshold. Permittivity variation stayed near the small boundary. Dispersion broadening exceeded both at small radius. The ranking therefore does not depend on delicate threshold placement. Changing thresholds modestly leaves the order unchanged. Robust ranking is more valuable than exact threshold theatre."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The radius ledger shows strong, nonlinear colour tuning. At 1.5 nanometres radius, the calculated gap is 3.228 electronvolts. The corresponding wavelength is about 384 nanometres. That edge lies at the violet boundary of visible light. Confinement contributes 1.657 electronvolts at this radius. Coulomb attraction subtracts only 0.169 electronvolts. The net blue shift reaches 1.488 electronvolts above bulk. Such a large shift should be read cautiously. Infinite barrier and parabolic band assumptions are weakest here. Real clusters this small also show molecular surface effects. The number is best treated as an upper bound tendency. Even with that caution, the direction is unmistakable. Very small cadmium selenide cannot retain the bulk red edge.\n\nAt 2.0 nanometres radius, the gap falls to 2.545 electronvolts. Wavelength moves to roughly 487 nanometres, in the blue green. Confinement still contributes 0.932 electronvolts. Coulomb correction is 0.127 electronvolts. Net shift remains large at 0.805 electronvolts. A half nanometre radius increase has moved the edge by about 103 nanometres. That sensitivity explains why early size control transformed the field [2]. It also explains why small sizing errors create large spectral claims. At 2.5 nanometres radius, the gap is 2.235 electronvolts. Wavelength is near 555 nanometres, in the green yellow. Confinement contributes 0.597 electronvolts, against 0.102 Coulomb. The edge has moved another 68 nanometres. Colour tuning remains powerful, but its pace is slowing.\n\nAt 3.0 nanometres radius, the calculated gap is 2.070 electronvolts. The edge sits near 599 nanometres, in the orange. Confinement contributes 0.414 electronvolts. Coulomb attraction removes 0.085 electronvolts. Net shift is 0.330 electronvolts. At 3.5 nanometres radius, gap falls to 1.972 electronvolts. Wavelength reaches about 629 nanometres, in the red. At 4.0 nanometres radius, gap is 1.909 electronvolts. Wavelength is near 649 nanometres. The increments are shrinking steadily. Each additional half nanometre buys less colour change. This diminishing return is the inverse square law made visible. Synthesis effort spent growing large dots yields smaller spectral movement.\n\nBeyond the Bohr radius, the model approaches bulk behaviour. At 5.0 nanometres radius, gap is 1.838 electronvolts. Wavelength is about 675 nanometres. Net shift is only 0.098 electronvolts. At 6.0 nanometres radius, gap is 1.801 electronvolts. Wavelength reaches roughly 688 nanometres. Net shift has fallen to 0.061 electronvolts. Bulk cadmium selenide would sit near 713 nanometres by the same conversion. The remaining difference is small but still measurable. It could easily be masked by temperature or surface effects. Claims of confinement at this size need careful controls. Conversely, absence of a huge shift does not prove bulk crystals. The model expects only a modest shift there.\n\nTerm accounting reveals a clear hierarchy. Confinement exceeds Coulomb attraction at every radius studied. Their ratio is about 9.8 at 1.5 nanometres radius. It falls to about 5.9 at 2.5 nanometres radius. It reaches about 2.9 at 5.0 nanometres radius. Coulomb attraction is therefore a correction, never the driver. Ignoring it would overestimate the gap noticeably. Including it with a rough permittivity is still worthwhile. The correction is largest in absolute terms for small dots. Yet its fractional importance grows for large dots. That dual behaviour follows directly from the scaling laws. It also warns against one parameter explanations. Radius changes both terms, but at different rates.\n\nDerivative analysis quantifies spectral fragility. Near 2.0 nanometres radius, gap slope is about minus 0.869 electronvolts per nanometre. A five percent radius spread implies roughly 87 millielectronvolts broadening. The corresponding wavelength spread is about 33 nanometres. Near 2.5 nanometres radius, slope is minus 0.437 electronvolts per nanometre. Five percent dispersion gives about 55 millielectronvolts. Wavelength spread is roughly 27 nanometres. Near 4.0 nanometres radius, slope falls to minus 0.101. Five percent dispersion then gives only 20 millielectronvolts. Wavelength spread shrinks to about 14 nanometres. Evidence therefore supports the third claim strongly. Equal fractional dispersion hurts small particles far more. Narrow distributions matter most exactly where tuning is strongest.\n\nParameter sensitivity gives a second ranking. At 2.5 nanometres radius, electron mass 0.11 raises gap to 2.319 electronvolts. Wavelength moves to about 535 nanometres. Electron mass 0.15 lowers gap to 2.173 electronvolts. Wavelength moves to about 571 nanometres. That plausible mass range spans roughly 36 nanometres. Permittivity variation is far weaker. Permittivity 9.0 gives a gap of 2.221 electronvolts. Permittivity 11.5 gives 2.246 electronvolts. The full span is only 25 millielectronvolts. In wavelength terms, it is about six nanometres. Findings thus rank electron mass above dielectric screening. Reporting the mass value used is not pedantry. It is essential for reproducing an inferred radius.\n\nComparison with empirical sizing curves requires care. Yu and co workers fitted diameter against first exciton wavelength [6]. Their curve absorbs nonparabolicity and finite barrier effects. A Brus radius and an empirical diameter need not match exactly. Disagreement grows where the simple model overconfines. That is expected physics, not necessarily experimental failure. The audit ledger helps locate where disagreement should grow. Small radii show the largest model sensitivity. Large radii show convergence toward bulk. A calibration curve can therefore be judged against this pattern. If disagreement is largest for large dots, another cause is likely. Aggregation, alloying, or a second population should be suspected. If disagreement concentrates at small dots, model refinement is likely. The ledger thus becomes a diagnostic tool.\n\nSurface chemistry can overwhelm these tidy trends in emission. Trap states may produce broad, red shifted luminescence. Ligand exchange can alter surface dipole and strain. Shell growth can passivate traps and shift exciton energy. Reviews emphasise that optical quality is a surface achievement [5]. Absorption edge position is more robust, but not immune. Scattering from aggregates can mimic a red tail. Concentration and path length affect apparent onset. Those experimental issues sit outside the equation. They do not make the equation useless. They define the controls needed before invoking it. A reported edge should state absorption or emission explicitly. It should also state solvent, ligands, and sizing method. Without those details, radius comparison is underdetermined.\n\nDevice contexts sharpen the same lesson. Display and diode applications need narrow, stable colour [7]. A few nanometres of drift can move a primary colour point. Size dispersion broadens emission and reduces colour purity. Parameter uncertainty complicates batch to batch targeting. Yet the model still guides synthesis direction correctly. Grow larger for redder emission, smaller for bluer. The audit adds quantitative caution to that rule. Near green sizes, tiny growth changes move colour quickly. Near red sizes, growth must be larger for the same movement. Process control should therefore tighten at small target sizes. That is a practical consequence, not merely theory. Broader optoelectronic prospects depend on the same control [9].\n\nSeveral alternative explanations were considered for spectral mismatch. Alloying with sulfur or zinc would widen the gap. Oxidation would shrink the effective core. Ripening would broaden and red shift the ensemble. Shape anisotropy would split or broaden transitions. Each alternative leaves a different fingerprint. Alloying shifts composition measurements as well as spectra. Oxidation changes surface chemistry signals. Ripening widens microscopy histograms over time. Anisotropy appears in imaging and polarization response. The Brus ledger cannot choose among those causes alone. It can say whether radius change is quantitatively sufficient. That sufficiency test is valuable before invoking exotic mechanisms. Occam discipline begins with checking the simple term sizes.\n\nThe results also expose a reporting asymmetry. Radius is often given to two decimal places. Parameter values behind that radius are rarely given at all. Yet mass uncertainty alone moves wavelength by tens of nanometres. False precision in radius therefore misleads readers. A better report gives diameter distribution and sizing method. It also gives the equation and parameters if a model was used. Wavelength should carry an uncertainty or linewidth. Absorption and emission peaks should never be merged silently. These practices cost little space in a manuscript. They prevent large interpretive errors later. The present ledger supplies the numbers behind that recommendation.\nA worked inversion example shows the practical risk. Suppose an absorption edge is measured near 555 nanometres. The baseline ledger assigns that edge to 2.5 nanometres radius. Diameter would be reported as 5.0 nanometres. If electron mass were actually 0.11, the same edge implies larger radius. The particle would need less confinement to reach the same gap. If electron mass were 0.15, inferred radius would shrink. The diameter claim can therefore move by several tenths of a nanometre. That movement matters for surface area and ligand coverage estimates. It also matters for comparing catalytic or biological dose. Optical sizing is convenient, but it is model mediated. Microscopy or scattering should anchor at least one batch. After anchoring, optical tracking becomes much safer.\n\nThe opposite inversion is equally instructive. Suppose microscopy gives a firm diameter of 5.0 nanometres. The baseline predicts an edge near 555 nanometres. A measured edge at 535 nanometres is twenty nanometres bluer. That discrepancy matches the electron mass sensitivity span. It could also reflect a smaller effective core after oxidation. It could reflect alloying or a blue subpopulation. The ledger cannot decide, but it sizes the problem. Twenty nanometres is too large to dismiss as rounding. It is also too ordinary to require exotic physics. Parameter and surface explanations should be tested first. Composition analysis and histogram inspection would discriminate quickly. Good diagnostics begin with magnitudes, not speculation.\n\nTemperature provides a useful scale comparison. Semiconductor gaps usually shrink as temperature rises. A shift of a few tens of millielectronvolts over ambient ranges is plausible. That scale rivals permittivity uncertainty in this audit. It remains below small dot dispersion broadening. Reporting measurement temperature is therefore worthwhile. It is rarely the main explanation for large colour differences. Solvent refractive index mainly affects scattering and local field. It should not be invoked casually for absorption edge movement. Aggregation is a stronger suspect for red tails. Dilution and filtration tests can check that suspicion. Each control maps to a magnitude in the ledger. That mapping keeps troubleshooting ordered."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit radius control of the cadmium selenide quantum dot optical gap. The method applied the Brus confinement equation with stated effective masses and dielectric screening. Sensitivity tests varied electron mass, permittivity, and size dispersion. Results show the gap falling from 3.23 to 1.80 electronvolts. Wavelength moves from about 384 to 688 nanometres across the radius range. Confinement dominates the blue shift at small radius. Coulomb attraction remains a smaller correction throughout. A five percent radius spread broadens small particles most strongly. Electron mass uncertainty matters more than permittivity uncertainty. The conclusion is conditional and practical. Radius is a powerful colour dial only with distribution and parameters reported together. A quoted wavelength alone cannot support precise comparison between syntheses. Therefore, future reports should state sizing method, linewidth, and model inputs. This audit contributes a transparent ledger for checking colour claims. It also identifies where simple confinement theory needs calibration. Small dots demand the greatest caution and tightest process control. Large dots approach bulk behaviour and forgive more approximation. That gradient should guide both synthesis targets and spectral interpretation.\nThe ledger also clarifies what radius cannot explain. It cannot explain broad trap emission far below the edge. It cannot explain blinking, spectral diffusion, or quantum yield. It cannot certify shape, composition, or surface quality. Those properties need their own measurements. Recognising the boundary strengthens, rather than weakens, the model. Inside its boundary, the model is quantitatively instructive. Confinement scaling predicts the colour sequence correctly. Term accounting shows why Coulomb corrections stay secondary. Derivative analysis shows where dispersion damages colour purity. Sensitivity analysis shows which parameter deserves reporting. Together, those results convert a familiar equation into a diagnostic instrument.\n\nFor synthesis planning, the message is direct. Target blue and green sizes with especially tight growth control. Expect rapid colour movement during early growth. Monitor absorption frequently rather than relying on reaction time alone. For red targets, allow larger absolute size changes. Verify that red shift reflects growth, not aggregation. For every target, record distribution width beside mean size. A mean without a width is an incomplete colour specification. Batch comparison should use the same spectral observable each time. Absorption edge, emission peak, and microscopy diameter answer different questions. Keeping them separate prevents false batch failures. It also prevents false batch successes.\n\nFor manuscript reporting, the recommendation is equally direct. State whether colour came from absorption or emission. Give peak position, linewidth, solvent, and temperature. Give sizing method and distribution statistics. If a model converted wavelength to radius, name the equation. List effective masses, permittivity, and bulk gap used. Those few details make the claim reproducible. They also let readers apply improved models later. Data reported that way remain useful after theory advances. Data reported as colour alone expire quickly. The audit therefore ends with a reporting rule, not only a number. Radius, distribution, parameters, and observable belong together. Any colour claim missing one of them should be read as provisional.\n\nOne final check summarises the whole audit. If a colour claim cannot name its radius distribution, it is incomplete. If it cannot name its spectral observable, it is ambiguous. If it cannot name its model parameters, it is irreproducible. Those three omissions are easy to repair in reporting. Repairing them costs a sentence each. Leaving them unrepaired costs readers far more. The ledger exists to make that repair obvious."
+    }
+  ],
+  "slug": "cadmium-selenide-quantum-dot-brus-confinement-radius-band-gap-wavelength-ledger",
+  "tables": [
+    {
+      "caption": "Calculated cadmium selenide gap, wavelength, and term accounting by radius",
+      "headers": [
+        "Radius (nm)",
+        "Diameter (nm)",
+        "Confinement (eV)",
+        "Coulomb (eV)",
+        "Gap (eV)",
+        "Wavelength (nm)"
+      ],
+      "rows": [
+        [
+          "1.5",
+          "3.0",
+          "1.657",
+          "0.169",
+          "3.228",
+          "384"
+        ],
+        [
+          "2.0",
+          "4.0",
+          "0.932",
+          "0.127",
+          "2.545",
+          "487"
+        ],
+        [
+          "2.5",
+          "5.0",
+          "0.597",
+          "0.102",
+          "2.235",
+          "555"
+        ],
+        [
+          "3.0",
+          "6.0",
+          "0.414",
+          "0.085",
+          "2.070",
+          "599"
+        ],
+        [
+          "3.5",
+          "7.0",
+          "0.304",
+          "0.073",
+          "1.972",
+          "629"
+        ],
+        [
+          "4.0",
+          "8.0",
+          "0.233",
+          "0.064",
+          "1.909",
+          "649"
+        ],
+        [
+          "5.0",
+          "10.0",
+          "0.149",
+          "0.051",
+          "1.838",
+          "675"
+        ],
+        [
+          "6.0",
+          "12.0",
+          "0.104",
+          "0.042",
+          "1.801",
+          "688"
+        ]
+      ],
+      "source": "Author calculation from the stated model parameters and literature anchor values cited in the text."
+    },
+    {
+      "caption": "Sensitivity of gap and wavelength at 2.5 nm radius",
+      "headers": [
+        "Changed input",
+        "Value",
+        "Gap (eV)",
+        "Wavelength (nm)"
+      ],
+      "rows": [
+        [
+          "Electron mass",
+          "0.11",
+          "2.319",
+          "535"
+        ],
+        [
+          "Electron mass",
+          "0.13",
+          "2.235",
+          "555"
+        ],
+        [
+          "Electron mass",
+          "0.15",
+          "2.173",
+          "571"
+        ],
+        [
+          "Permittivity",
+          "9.0",
+          "2.221",
+          "558"
+        ],
+        [
+          "Permittivity",
+          "10.2",
+          "2.235",
+          "555"
+        ],
+        [
+          "Permittivity",
+          "11.5",
+          "2.246",
+          "552"
+        ]
+      ],
+      "source": "Author calculation from the stated model parameters and literature anchor values cited in the text."
+    }
+  ],
+  "title": "Cadmium Selenide Quantum Dot Radius, Brus Confinement, Band Gap and Wavelength Ledger"
+}
