@@ -1,0 +1,307 @@
+{
+  "slug": "lemon-cell-series-stack-led-forward-voltage-internal-resistance-audit-chemistry",
+  "title": "Three Lemons and a Threshold: Series Stacks, Internal Resistance and the Red LED",
+  "abstract": "This article audits why a series stack of lemon cells can light a red light-emitting diode, or LED, while a single cell cannot, even when a voltmeter looks encouraging. The objective is to separate three quantities that classroom demonstrations often merge: open-circuit voltage, internal resistance, and the forward voltage threshold of the LED. The method is a declared composite teaching scenario. Each zinc and copper lemon cell is assigned an electromotive force of 0.95 volts and an internal resistance of 1,500 ohms. A red LED is modelled as a fixed 1.90 volt sink with a small dynamic resistance. The analysis then varies the number of cells in series, the number of parallel strings, electrode area, and LED colour. Results show that two cells sit exactly at the threshold and deliver no useful current in the model. Three cells deliver about 0.21 milliamperes, four about 0.31 milliamperes, and six about 0.42 milliamperes. Adding cells raises current with strong diminishing returns, because each added cell also adds its own internal resistance. The conclusion is that series stacking buys threshold headroom, while parallel strings and larger electrodes buy current. Therefore the lemon stack is best read as a lesson in source resistance, not as a small power supply.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Chemistry"
+  ],
+  "keywords": [
+    "lemon cell",
+    "internal resistance",
+    "LED forward voltage",
+    "series stack",
+    "galvanic cell",
+    "electrochemistry teaching"
+  ],
+  "published_at": "2026-12-27T02:35:18Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A lemon with two metal strips looks like a battery that grew on a tree. A zinc strip and a copper strip enter the fruit a few centimetres apart. Wires join the strips to a small lamp or to a meter. The meter then reports a voltage near one volt. That single reading creates the central problem of this article. Why does a source that measures almost one volt fail to light a red LED? Why do three or four lemons succeed, yet only faintly? And why does adding still more lemons help less and less? These questions matter because the demonstration is usually presented as a success story. The fruit lights the lamp, the class applauds, and the chemistry is declared finished. The harder and more instructive part is the accounting that sits behind the glow.\n\nThe lemon cell is a long-standing teaching device. Swartling and Morgan revisited lemon cells in the Journal of Chemical Education and reported zinc and copper cells near 0.96 to 0.98 volts [1]. They also listed low-voltage devices that lemon cells could run when several cells were wired in series [1]. Their work already contained the seed of the present audit. A single cell was not enough for the devices they tested. Series connection was the practical remedy. What their device list did not do was separate the reasons. A reader could leave with the impression that voltage simply adds and that current follows automatically. That impression is the gap this article addresses.\n\nGoodisman later examined lemon cells with a colder eye [2]. He showed that the lemon cell is not a neat pair of metal and metal-ion half-cells. The juice contains neither zinc ions nor copper ions at the start. The measured potential therefore cannot be read as a simple difference of standard reduction potentials [2]. This warning matters for teaching. Students often meet the lemon cell beside a table of standard potentials. They subtract two tabulated numbers and expect the meter to agree. The fruit declines to cooperate. The actual cathode process is mainly hydrogen ion reduction on the copper surface. The copper is largely a conducting stage, not a consumed reactant. Zinc oxidation supplies the electrons. Citric acid supplies the hydrogen ions and the ionic path.\n\nThis article takes a different angle from both earlier treatments. It does not ask what the lemon cell voltage is. It asks what a stack of lemon cells can deliver to a threshold load. An LED is an unusually honest load for this question. Unlike a resistor, it refuses almost all current below a forward voltage. Above that threshold, current rises steeply with small extra voltage. The LED therefore exposes the difference between open-circuit voltage and delivered power. A voltmeter draws almost no current, so it reports the source at rest. The LED draws current, so it reports the source at work. Between those two reports sits the internal resistance of the fruit, the electrodes, and the contacts.\n\nThe objective is to build a small, transparent audit model. The model uses declared teaching numbers rather than pretending to measure a particular lemon. Each cell has an electromotive force of 0.95 volts. Each cell also has an internal resistance of 1,500 ohms. The red LED is represented by a fixed forward voltage of 1.90 volts plus a dynamic resistance of 50 ohms. These are composite values chosen inside ranges reported for school cells [1][2]. The contribution of the article is the separation of three effects. Series cells add voltage and resistance together. Parallel strings add current capacity without adding voltage. Electrode area changes resistance without changing the chemistry that sets the voltage. A novel framing follows from that separation. The lemon stack is a threshold-crossing device first and a power source only second.\n\nThree research questions organise the audit. First, how many series cells are needed before a red LED receives any modelled current at all? Second, how does delivered current grow as more cells join the string? Third, which intervention buys more current once the threshold is crossed: another series cell, a second parallel string, or larger electrodes? Each question receives a numeric answer inside the declared scenario. Sensitivity checks then vary the cell voltage, the internal resistance, and the LED colour. The aim is not to predict one fruit on one bench. The aim is to show which quantities control the outcome and which merely decorate it.\n\nThe article also guards against a common misreading of brightness. A faint LED does not prove that the cells are weak in voltage. It may prove that the string sits barely above threshold. It may instead prove that internal resistance is eating the headroom. Those two diagnoses suggest different remedies. More series cells fix a threshold problem. Wider electrodes or parallel strings fix a resistance problem. Confusing the two leads to the familiar classroom ritual. Another lemon is added, the glow improves slightly, and nobody can say why the improvement shrank. The audit replaces that ritual with a ledger.\n\nSafety and scope deserve one early sentence each. Lemon cells operate at low voltage and low current, so the electrical hazard is small. The fruit should still not be eaten after zinc has dissolved into the juice. This article reports no new bench measurements. Every scenario input is declared in the Approach section. Every output follows from stated equations. Readers can therefore rerun the audit with their own measured cell values. That replicability is deliberate. A demonstration that cannot be recalculated teaches wonder. A demonstration that can be recalculated teaches chemistry."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Electrochemistry begins with a distinction between tendency and delivery. The electromotive force of a galvanic cell measures the tendency of a reaction to push charge. It is defined at zero current, when no charge actually flows. Bard and Faulkner treat this open-circuit condition as the reference point for cell thermodynamics [3]. Once current flows, electrode kinetics and ohmic drops claim part of that tendency. The terminal voltage falls below the electromotive force. The size of the fall grows with the current drawn. A source is therefore described by at least two numbers, not one. The first number is its electromotive force. The second number is the resistance that current meets inside the source.\n\nThe lemon cell reaction is usually written in two half-reactions. At the zinc anode, zinc metal oxidises to zinc ions and releases two electrons. At the copper cathode, hydrogen ions from the acid accept electrons and form hydrogen gas. The overall process consumes zinc and acid. It produces zinc ions and hydrogen. Copper does not appear in the overall equation. Goodisman emphasised this point because textbook diagrams invite a different reading [2]. Students see copper metal and imagine copper ions entering solution. In the lemon, the copper surface mainly hosts hydrogen formation. The metal is a catalyst-like stage and a wire terminal combined.\n\nStandard potentials still give useful orientation. The zinc couple sits far below the hydrogen couple on the electrochemical series. That separation explains why the cell voltage is near one volt rather than near zero. Atkins and co-authors present standard potentials as equilibrium quantities tied to specified activities [4]. Lemon juice does not offer those specified activities. Its hydrogen ion activity is set by citric acid dissociation. Its zinc ion activity starts near zero and grows as the anode dissolves. The Nernst equation therefore shifts the operating point away from tabulated values [3][4]. Overpotentials at both electrodes shift it further. The observed 0.9 to 1.0 volt range is thus chemically reasonable. It is not a failed attempt at a textbook number.\n\nCitric acid is the quiet workhorse of the system. It is a triprotic acid with three successive dissociation steps. PubChem records citric acid as a well characterised compound with molar mass near 192 grams per mole [5]. Lemon juice typically contains roughly five to six percent citric acid by mass. The juice pH usually falls between two and three. Only a fraction of the acid is dissociated at any moment. Undissociated molecules act as a reservoir that replaces consumed hydrogen ions. This buffering explains why the cell can run for a while without instant exhaustion. It also explains why squeezing, rolling, or resting the fruit changes performance. Juice contact with the electrodes is part of the circuit.\n\nZinc supplies the electrons and pays the material cost. PubChem lists zinc with atomic mass near 65.4 grams per mole [6]. Each zinc atom that dissolves releases two electrons to the external circuit. Faraday's law connects charge passed to zinc consumed. The amounts are tiny at sub-milliampere currents. A current of 0.31 milliamperes for one hour passes about 1.13 coulombs. That charge dissolves roughly 0.38 milligrams of zinc in each series cell. The fruit fails long before the zinc strip is visibly eaten. Polarisation, bubble coverage, and drying usually end the show first. Material exhaustion is rarely the limiting factor in a lesson.\n\nInternal resistance gathers several physical effects into one number. Ionic conduction through juice is the largest term in most school cells. Electrode spacing lengthens the ionic path and raises resistance. Electrode area widens the path and lowers resistance. Surface films and hydrogen bubbles block active area. Contacts between wire and strip add their own small terms. Bard and Faulkner separate ohmic drop from kinetic overpotential in careful work [3]. A teaching model may merge them into one effective resistance. The merger is honest if it is declared. It becomes dishonest only when the merged number is treated as a material constant. Internal resistance is a property of the assembled cell, not of the lemon alone.\n\nSeries and parallel connections obey different ledgers. Cells in series add their electromotive forces. They also add their internal resistances. The short-circuit current of an ideal series string is therefore unchanged by adding identical cells. Each new cell contributes voltage and resistance in the same proportion. Cells in parallel keep the same electromotive force. Their internal resistances combine in parallel and fall. A parallel arrangement thus delivers more current at the same terminal voltage. Battery engineering uses both arrangements for different purposes [3]. Series strings reach voltage targets. Parallel strings reach current and capacity targets. Confusing the two is the electrical version of adding apples to oranges.\n\nThe LED imposes its own non-linear rule. A light-emitting diode is a semiconductor junction, not a resistor. Schubert describes how forward current rises exponentially once the junction barrier is overcome [7]. In practice, a red LED begins visible emission near 1.8 to 2.0 volts. A blue LED needs roughly 3.0 to 3.3 volts. Below the threshold, current is negligible for classroom purposes. Above it, small voltage increases produce large current increases. Sze and Ng give the device physics behind this behaviour [8]. For the audit, the LED is simplified to a fixed voltage sink plus a small dynamic resistance. The simplification keeps the threshold, which is the feature that matters here.\n\nMaximum power transfer adds a final theoretical twist. A source delivers maximum power to a load matched to its internal resistance. At that point the terminal voltage is half the electromotive force. For three lemon cells, the matched terminal voltage is about 1.43 volts. That voltage sits below the red LED threshold. The maximum power point is therefore unusable for this load. The LED forces the string to operate far from the power optimum. It demands high voltage and accepts whatever small current remains. This mismatch is the deepest reason the glow is faint. The fruit and the diode want different operating points. Series stacking is a negotiation between them, not a victory over physics.\n\nHamann, Hamnett and Vielstich stress that real cells polarise under load [9]. Electrode potentials drift as reactants deplete near surfaces. Gas bubbles screen the cathode. Concentration gradients build inside the juice. A lemon cell measured in the first second is not the same source after ten minutes. The audit model freezes these effects into constant parameters. That freeze is a modelling choice with a stated cost. It yields clean comparisons between arrangements. It does not yield a lifetime prediction. Readers should treat the numbers as a map of controlling quantities. The territory of any real fruit will wobble around the map."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit, not a bench experiment. No lemons were bought, pierced, or measured for this article. The method instead fixes transparent input values and follows their consequences. This choice follows the pattern of a teaching scenario. Inputs are chosen inside ranges reported in the literature [1][2]. Outputs are then computed exactly from stated equations. Anyone who prefers different inputs can substitute them and repeat the calculation. The audit therefore tests reasoning, not fruit.\n\nThe baseline cell has an electromotive force of 0.95 volts. This sits inside the 0.9 to 1.0 volt band reported for zinc and copper lemon cells [1]. The baseline internal resistance is 1,500 ohms per cell. That value reflects the sub-milliampere currents typical of school cells. A cell delivering 0.95 volts into a short circuit would pass about 0.63 milliamperes. Reported short-circuit and near-short currents are of this order [1][2]. The red LED threshold is set at 1.90 volts. Its dynamic resistance above threshold is set at 50 ohms. These LED values represent a small red device at faint emission [7][8]. They are declared assumptions, not datasheet claims for a named product.\n\nThe governing equation is a voltage ledger around the loop. The sum of cell electromotive forces must cover the LED threshold. It must also cover the ohmic drop across total internal resistance. It must finally cover the small drop across the LED dynamic resistance. Rearranged, the current equals the headroom voltage divided by total resistance. Headroom means stack electromotive force minus LED threshold. If headroom is zero or negative, modelled current is zero. This single rule generates every result in the article. Series count, parallel count, and electrode area enter only through the ledger terms.\n\nFour scenario families were computed. The first family varies series cells from one to eight. The second family holds three series cells and adds parallel strings. The third family changes internal resistance to mimic electrode area changes. Halving resistance represents roughly doubled active area. Doubling resistance represents narrow strips or wide spacing. The fourth family replaces the red LED with a blue LED at 3.10 volts. Each family changes one variable at a time. That discipline keeps cause and effect legible. Combined changes are discussed only after single-variable results are clear.\n\nSensitivity analysis brackets the baseline. Cell electromotive force varies from 0.85 to 1.05 volts. Internal resistance varies from 800 to 3,000 ohms per cell. These brackets cover tired fruit, fresh fruit, narrow nails, and wide plates. The question is whether conclusions survive the brackets. A conclusion that needs exactly 0.95 volts is fragile. A conclusion that holds across the bracket is a teaching point. The audit reports both kinds honestly. Threshold cell counts can shift by one cell at bracket edges. The diminishing-returns pattern does not shift at all.\n\nMaterial accounting uses Faraday's law. Charge equals current multiplied by time. Moles of electrons equal charge divided by the Faraday constant. Moles of zinc dissolved per cell equal half the moles of electrons. Mass follows from the zinc atomic mass [6]. Hydrogen volume follows from the ideal gas molar volume near room temperature. These calculations check whether material consumption could limit a lesson. They also give students a bridge from circuit numbers to chemical amounts. The bridge matters because the demonstration is usually filed under chemistry, not electronics.\n\nSeveral exclusions define the scope. Temperature is held constant and unmodelled. Juice drying and bubble growth are excluded from the equations. Meter loading is treated only as a short diagnostic note. Wire resistance is neglected because it is tiny beside 1,500 ohms. Cell-to-cell variation inside a string is handled through sensitivity brackets. The weakest cell in a real string deserves respect, however. In series, every cell must pass the same current. One dry or poorly contacted cell can dominate the string resistance. The audit flags this as a practical caveat rather than a computed family.\n\nCriteria for judging interventions were fixed before computing. An intervention counts as effective if it raises LED current materially. Material means at least a fifty percent rise from the three-cell baseline. Cost is counted in lemons, electrodes, and classroom complexity. A remedy that doubles current with one extra lemon beats a remedy needing four. This criterion mirrors real teaching constraints. Fruit is cheap but lesson time is not. The audit therefore ranks remedies by current gained per added complexity. Voltage headroom alone does not count as success. Only delivered current lights the diode."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a threshold cliff. One baseline cell offers 0.95 volts against a 1.90 volt threshold. Headroom is negative, so modelled current is zero. Two cells offer exactly 1.90 volts. Headroom is zero, so modelled current is still zero. This exact meeting point is an artefact of round declared numbers. Real cells at 0.98 volts would give two cells a sliver of headroom. Real cells at 0.90 volts would leave two cells clearly short. The teaching point survives the artefact. Two lemons sit at the edge of red LED operation. Edge operation means a glow that depends on the particular fruit. Swartling and Morgan found that at least two zinc and copper cells were needed for their low-voltage devices [1]. The audit explains why that minimum felt unreliable. The minimum is a threshold crossing, not a comfortable operating point.\n\nThree cells change the story from refusal to delivery. Stack electromotive force reaches 2.85 volts. Headroom above the LED threshold is 0.95 volts. Total resistance is three internal resistances plus the LED dynamic term. That total is 4,550 ohms. Current is therefore 0.95 divided by 4,550, about 0.21 milliamperes. LED electrical power is threshold voltage times current, about 0.40 milliwatts. A modern high-efficiency red LED can be visible at such currents in a dim room. An older LED may look almost dark. Both observations are consistent with the same circuit. The fruit has not changed. The load's appetite has.\n\nFour cells raise current to about 0.31 milliamperes. Stack voltage reaches 3.80 volts and headroom reaches 1.90 volts. Total resistance rises to 6,050 ohms. The current gain from three to four cells is about fifty percent. Six cells deliver about 0.42 milliamperes. Eight cells deliver about 0.47 milliamperes. The gains shrink with each addition. The mathematical limit is the short-circuit current of one cell, about 0.63 milliamperes. No series string of identical cells can pass that limit in this model. Each added cell brings voltage and resistance in fixed proportion. The string asymptotically approaches a ceiling set by a single cell. This is the audit's central quantitative finding. Series stacking has a built-in ceiling, and classroom strings already live near it.\n\nTerminal voltage sag explains a frequent classroom confusion. A voltmeter across three resting cells reads about 2.85 volts. The same meter across the lit LED reads about 1.91 volts. Students may suspect a faulty meter or a lying fruit. Neither is at fault. The missing 0.94 volts drops across internal resistances inside the lemons. That drop is the price of drawing current. Device physics predicts this operating point once the threshold is crossed [7]. The sag is not lost voltage in a moral sense. It is energy dissipated as heat inside the juice and interfaces. Roughly one third of the chemical energy heats the fruit. The LED receives the remaining share at its threshold voltage.\n\nParallel strings attack the resistance term directly. Two parallel strings of three cells keep stack voltage at 2.85 volts. Effective internal resistance halves to 2,250 ohms. Current rises to about 0.41 milliamperes. That matches six series cells while using the same six lemons. The parallel arrangement also keeps terminal voltage lower and safer for the LED. Three parallel strings of three cells deliver about 0.61 milliamperes. Nine lemons in that layout approach the single-cell ceiling from below. Battery practice recognises this division of labour [10]. Series for voltage, parallel for current is not a slogan. It is the ledger speaking. The lemon demonstration usually teaches only the first half of the sentence.\n\nElectrode area is the cheapest remedy of all. Halving internal resistance to 750 ohms per cell mimics wider plates or closer spacing. Three such cells deliver about 0.41 milliamperes. That doubles the baseline three-cell current without extra fruit. Doubling resistance to 3,000 ohms per cell cuts current to about 0.10 milliamperes. Narrow nails far apart can therefore halve the glow. This result reframes many failed demonstrations. The lemons were probably fine. The electrodes were probably stingy. Galvanised nails present little zinc area to the juice. Wide zinc sheet and copper sheet present much more. Swartling and Morgan used cut metal strips rather than nails [1]. Their reliable device operation likely owed as much to area as to fruit choice.\n\nLED colour moves the threshold and reshuffles the ranking. A blue LED threshold of 3.10 volts refuses three baseline cells entirely. Four cells give 0.70 volts of headroom and about 0.12 milliamperes. Six cells give about 0.29 milliamperes. The blue device thus needs roughly double the fruit for similar current. This follows from semiconductor bandgap physics [7][8]. Blue photons carry more energy, so the junction demands more voltage. Students sometimes interpret the dark blue LED as a broken circuit. The audit gives a better interpretation. The string simply has not crossed the higher threshold with enough headroom. Colour choice is an experimental variable, not a decoration.\n\nSensitivity brackets test whether these conclusions are robust. At 0.85 volts per cell, three cells give headroom of 0.65 volts. Current falls to about 0.14 milliamperes. Four cells then become the comfortable minimum. At 1.05 volts per cell, two cells already cross threshold. Their current is about 0.07 milliamperes, faint but nonzero. Three strong cells deliver about 0.27 milliamperes. The exact minimum cell count is therefore fruit-dependent. The diminishing-returns curve is not fruit-dependent. It follows from series resistance addition alone. Teachers should present the minimum as a range, not a law. Two to four lemons for a red LED is the honest statement. The audit model picks three as the baseline inside that range.\n\nResistance brackets matter even more than voltage brackets. At 800 ohms per cell, three cells deliver about 0.39 milliamperes. At 3,000 ohms per cell, they deliver about 0.10 milliamperes. A fourfold resistance swing produces a near fourfold current swing. Voltage variation across its bracket changes current by less than twofold. The practical moral is clear. Measure or improve the resistance side before blaming the chemistry. Rolling the lemon, wetting contacts, and widening electrodes all serve resistance. Choosing a sourer fruit serves voltage only modestly. Citric acid concentration affects conductivity as well as potential [5]. Even so, geometry usually dominates in school assemblies.\n\nMaterial accounting shows that chemistry is not the bottleneck. At four-cell current for one hour, each cell dissolves about 0.38 milligrams of zinc. Four cells together dissolve about 1.5 milligrams. Hydrogen formed per cell is about 5.9 micromoles. That is roughly 0.14 millilitres of gas at room conditions. A few visible bubbles match this scale. The zinc strip loses no visible mass in a lesson. The acid reservoir is barely touched. Failure during a lesson is therefore interfacial, not stoichiometric. Bubbles blanket the copper. Films form on the zinc. Juice retreats from contact points. Polarisation raises effective resistance over time [3][9]. The model freezes resistance, so it cannot date the failure. It can absolve the reactants.\n\nMeter loading deserves a short diagnostic note. A digital voltmeter presents about ten megohms to the cell. Against 1,500 ohms of internal resistance, its loading is negligible. The open-circuit reading is trustworthy as a resting value. An ammeter in series adds burden voltage and its own resistance. At sub-milliampere currents, that burden can rival the headroom. Current readings may therefore understate what the LED receives. Goodisman's careful measurements respected these instrument effects [2]. Classroom meters are less careful. The audit suggests measuring voltage across the LED while it glows. That reading plus the threshold model estimates current without breaking the loop. It also teaches that instruments are circuit components.\n\nThe weakest-cell caveat can dominate real strings. Suppose three cells have resistances of 1,500, 1,500, and 6,000 ohms. Total resistance becomes 9,050 ohms including the LED term. Current falls to about 0.10 milliamperes. One dry lemon halves the performance of the string. Adding a fourth good cell only recovers part of the loss. Replacing the weak cell recovers all of it. Troubleshooting should therefore test cells individually. A quick open-circuit voltage check finds dead cells. A loaded voltage check finds resistive cells. The distinction mirrors the article's main theme. Resting voltage and delivered current are different reports. A cell can pass the first test and fail the second.\n\nWhat, then, is the best classroom arrangement? Three wide-electrode cells in series form a sound baseline. They cross the red threshold with about 0.95 volts of headroom. They deliver a visible current with high-efficiency LEDs. A second parallel string is the best upgrade for brightness. It doubles current without raising voltage stress. Extra series cells are the best upgrade only when threshold is the problem. That case arises with blue LEDs or tired fruit. The ranking follows directly from the ledger. Each remedy should be matched to the term that limits the circuit. Diagnosis before addition is the habit the demonstration can teach.\n\nThe wider lesson reaches beyond fruit. Every real source has internal resistance. Batteries, power supplies, and even wall adapters sag under load. Every threshold load has a refusal region. LEDs, motors with stiction, and digital circuits all demand minimum voltage. Engineering is the negotiation between source ledger and load ledger. The lemon stack makes that negotiation visible at bench scale. Its numbers are small enough to compute by hand. Its failure modes are gentle enough to explore safely. That combination is rare and valuable. The fruit is not a toy battery. It is a transparent model of source limitation itself.\nA short worked example ties the families together for classroom use. Suppose a class measures 0.92 volts on each of three resting cells. Suppose the lit red LED shows 1.88 volts across its legs. Headroom at rest was 2.76 minus 1.88, or 0.88 volts. The sag from resting stack voltage to LED voltage is also 0.88 volts. That sag divided by an assumed 4,500 ohms of string resistance gives about 0.20 milliamperes. The estimate needs no ammeter in the loop. It needs only two voltage readings and the ledger idea. Students can then predict the effect of a fourth cell before adding it. Prediction first and fruit second reverses the usual order. The reversal is where the learning sits. It also protects the lesson from lucky glows. A glow that was predicted teaches more than a glow that merely happened.\n\nEnergy efficiency completes the picture without changing the ranking. In the four-cell baseline, chemical power is stack voltage times current. That is 3.80 volts times 0.31 milliamperes, about 1.19 milliwatts. LED power is about 0.60 milliwatts. Roughly half the chemical energy reaches the diode as electrical energy. The other half heats juice, interfaces, and contacts. In the three-cell case the LED share is higher, near two thirds. Fewer cells waste a smaller fraction inside the fruit. They also deliver less absolute current and less light. Efficiency and brightness pull in opposite directions here. A teacher who wants maximum glow adds cells or strings. A teacher who wants maximum efficiency stays near threshold. Naming the goal before building the stack avoids disappointment. The audit supplies numbers for both goals from the same ledger [3][10].\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit why a series stack of lemon cells lights a red LED while a single cell cannot. The objective was to separate open-circuit voltage, internal resistance, and LED forward voltage threshold. The method was a declared composite teaching scenario with stated equations. Each cell carried 0.95 volts of electromotive force and 1,500 ohms of internal resistance. The red LED carried a 1.90 volt threshold. Results showed a threshold cliff at two cells and useful delivery from three cells. Three cells delivered about 0.21 milliamperes. Four delivered about 0.31 milliamperes and six about 0.42 milliamperes. Series gains shrank because each added cell also added resistance. The current ceiling was the short-circuit current of one cell.\n\nSeries stacking therefore buys threshold headroom, whereas parallel strings and larger electrodes buy delivered current. Two parallel strings of three cells matched six series cells. Halving internal resistance through wider electrodes doubled three-cell current. A blue LED shifted the threshold and demanded roughly double the fruit. Sensitivity checks showed that the exact minimum cell count depends on the fruit. The diminishing-returns pattern did not depend on the fruit. Material accounting absolved the reactants. Zinc consumption per lesson was below one milligram per cell. Interfacial polarisation and contact quality limit real demonstrations.\n\nTherefore the lemon stack should be taught as a lesson in source resistance. The voltmeter reports the source at rest. The LED reports the source at work. The difference between those reports is the chemistry of delivery. Teachers can use the ledger before the demonstration, not after it. Students can predict the minimum cell count, then test the prediction. Disagreement then points to a specific term in the ledger. That is a richer outcome than a faint glow and applause. The contribution of this audit is a small, replicable framework for that prediction. Substitute measured cell values and the framework still holds. The fruit remains humble. The accounting makes it instructive.\nThree practical recommendations follow for the next classroom attempt. First, use wide zinc and copper strips rather than narrow nails. Electrode area is the cheapest current available. Second, build three cells for a red LED and keep a second string ready. The parallel string is the reliable brightness upgrade. Third, measure resting voltage and lit voltage in every trial. Their difference is the internal resistance made visible. Record both numbers beside the brightness judgement. Over several classes, those records become a small dataset. Students can then test whether the ledger predicts their own fruit. That test closes the loop between audit and bench. It also honours the investigation skill behind the catalogue theme. Hypothesis, measurement, and revision each get a turn.\n\nThe limitations of this audit should stay attached to its numbers. Constant resistance hides polarisation growth during a lesson. Identical cells hide the weakest-cell effect. A fixed LED threshold hides temperature and device variation. None of these simplifications overturns the ranking of remedies. Each one widens the uncertainty around any single predicted current. Future bench work could measure resistance directly with two load resistors. That measurement would replace the declared 1,500 ohms with a local value. The framework would then become a calibrated predictor for one classroom kit. Until then, the declared scenario serves its purpose. It shows which quantities matter, in which order, and by roughly how much.\n"
+    }
+  ],
+  "equations": [
+    "Headroom (V) = n x 0.95 - 1.90; for n = 3, headroom = 0.95 V",
+    "Current (A) = headroom / (n x 1500 + 50); for n = 3, 0.95 / 4550 = 0.000209 A",
+    "Four cells: (3.80 - 1.90) / 6050 = 0.000314 A = 0.31 mA",
+    "Six cells: (5.70 - 1.90) / 9050 = 0.000420 A = 0.42 mA",
+    "Series ceiling: 0.95 / 1500 = 0.000633 A = 0.63 mA short-circuit current per cell",
+    "Parallel strings: 0.95 / (2250 + 50) = 0.000413 A for two strings of three cells",
+    "LED power: 1.90 V x 0.000314 A = 0.00060 W for four cells",
+    "Zinc per cell in one hour at 0.31 mA: 1.13 C / 96485 / 2 x 65.38 = 0.38 mg",
+    "Blue LED, six cells: (5.70 - 3.10) / 9050 = 0.000287 A = 0.29 mA"
+  ],
+  "tables": [
+    {
+      "caption": "Declared series stack of lemon cells driving a red LED with 1.90 volt threshold.",
+      "rows": [
+        [
+          "Series cells",
+          "Stack voltage",
+          "Headroom",
+          "Total resistance",
+          "LED current"
+        ],
+        [
+          "1",
+          "0.95 V",
+          "-0.95 V",
+          "1550 ohms",
+          "0 mA"
+        ],
+        [
+          "2",
+          "1.90 V",
+          "0.00 V",
+          "3050 ohms",
+          "0 mA"
+        ],
+        [
+          "3",
+          "2.85 V",
+          "0.95 V",
+          "4550 ohms",
+          "0.21 mA"
+        ],
+        [
+          "4",
+          "3.80 V",
+          "1.90 V",
+          "6050 ohms",
+          "0.31 mA"
+        ],
+        [
+          "6",
+          "5.70 V",
+          "3.80 V",
+          "9050 ohms",
+          "0.42 mA"
+        ],
+        [
+          "8",
+          "7.60 V",
+          "5.70 V",
+          "12050 ohms",
+          "0.47 mA"
+        ]
+      ],
+      "source": "Declared composite teaching scenario computed in this article; no fruit was measured."
+    },
+    {
+      "caption": "Declared remedies compared from the three-cell red LED baseline of 0.21 milliamperes.",
+      "rows": [
+        [
+          "Arrangement",
+          "Lemons",
+          "LED current",
+          "Gain over baseline"
+        ],
+        [
+          "Three series cells",
+          "3",
+          "0.21 mA",
+          "baseline"
+        ],
+        [
+          "Four series cells",
+          "4",
+          "0.31 mA",
+          "about 50 percent"
+        ],
+        [
+          "Six series cells",
+          "6",
+          "0.42 mA",
+          "about 100 percent"
+        ],
+        [
+          "Two parallel strings of three",
+          "6",
+          "0.41 mA",
+          "about 100 percent"
+        ],
+        [
+          "Three cells, halved resistance",
+          "3",
+          "0.41 mA",
+          "about 100 percent"
+        ],
+        [
+          "Three cells, doubled resistance",
+          "3",
+          "0.10 mA",
+          "about minus 50 percent"
+        ]
+      ],
+      "source": "Declared composite teaching scenario computed in this article; no fruit was measured."
+    },
+    {
+      "caption": "Declared sensitivity of three-cell red LED current to cell voltage and internal resistance.",
+      "rows": [
+        [
+          "Scenario",
+          "Cell voltage",
+          "Resistance per cell",
+          "LED current"
+        ],
+        [
+          "Tired fruit",
+          "0.85 V",
+          "1500 ohms",
+          "0.14 mA"
+        ],
+        [
+          "Baseline",
+          "0.95 V",
+          "1500 ohms",
+          "0.21 mA"
+        ],
+        [
+          "Fresh fruit",
+          "1.05 V",
+          "1500 ohms",
+          "0.27 mA"
+        ],
+        [
+          "Wide electrodes",
+          "0.95 V",
+          "800 ohms",
+          "0.39 mA"
+        ],
+        [
+          "Narrow electrodes",
+          "0.95 V",
+          "3000 ohms",
+          "0.10 mA"
+        ]
+      ],
+      "source": "Declared composite teaching scenario computed in this article; no fruit was measured."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Swartling, D. J.; Morgan, C.",
+      "year": 1998,
+      "title": "Lemon Cells Revisited: The Lemon-Powered Calculator",
+      "source": "Journal of Chemical Education",
+      "url": "https://doi.org/10.1021/ed075p181",
+      "doi": "10.1021/ed075p181",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/"
+    },
+    {
+      "authors": "Goodisman, J.",
+      "year": 2001,
+      "title": "Observations on Lemon Cells",
+      "source": "Journal of Chemical Education",
+      "url": "https://doi.org/10.1021/ed078p516",
+      "doi": "10.1021/ed078p516",
+      "database": "acs publications",
+      "source_site": "https://pubs.acs.org/"
+    },
+    {
+      "authors": "Bard, A. J.; Faulkner, L. R.",
+      "year": 2001,
+      "title": "Electrochemical Methods: Fundamentals and Applications, 2nd edition",
+      "source": "Wiley",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Atkins, P.; de Paula, J.; Keeler, J.",
+      "year": 2018,
+      "title": "Atkins' Physical Chemistry, 11th edition",
+      "source": "Oxford University Press",
+      "url": "https://academic.oup.com/",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Citric Acid Compound Summary CID 311",
+      "source": "PubChem Compound Summary, CID 311",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/311",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Zinc Compound Summary CID 23994",
+      "source": "PubChem Compound Summary, CID 23994",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/23994",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Schubert, E. F.",
+      "year": 2006,
+      "title": "Light-Emitting Diodes, 2nd edition",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Sze, S. M.; Ng, K. K.",
+      "year": 2007,
+      "title": "Physics of Semiconductor Devices, 3rd edition",
+      "source": "Wiley",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Hamann, C. H.; Hamnett, A.; Vielstich, W.",
+      "year": 2007,
+      "title": "Electrochemistry, 2nd edition",
+      "source": "Wiley-VCH",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Linden, D.; Reddy, T. B.",
+      "year": 2011,
+      "title": "Handbook of Batteries, 4th edition",
+      "source": "McGraw Hill",
+      "url": "https://www.mheducation.com/",
+      "database": "mcgraw hill",
+      "source_site": "https://www.mheducation.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; all cell voltages, resistances and LED values are invented declared composite teaching constructions, and no fruit was measured.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
