@@ -1,0 +1,254 @@
+{
+  "slug": "benzene-petrol-pump-nozzle-vapour-recovery-breathing-zone-dose-audit-chemistry",
+  "title": "Benzene at the Pump Nozzle: Auditing Breathing-Zone Dose and Vapour Recovery During Petrol Refuelling",
+  "abstract": "Benzene in petrol vapour is easy to smell and hard to quantify at the pump nozzle. The objective of this article is to audit breathing-zone dose during petrol refuelling and to test how vapour recovery changes that dose. The method is a declared composite model, invented for this analysis and not a field measurement. It combines displaced tank vapour, three breathing-zone concentrations, a fixed breathing rate and simple inhaled-mass arithmetic. Results show that a three-minute fill at an invented central concentration of 0.5 parts per million gives about 58 micrograms inhaled. The same fill contributes only 0.003 parts per million to an eight-hour average. Repeating the fill sixty times in a shift raises the average to about 0.19 parts per million. Vapour recovery capturing 90 percent of the vapour cuts the central inhaled mass to about 6 micrograms. In conclusion, one fill is a small dose, while repetition makes refuelling an occupational question. Therefore controls should target the nozzle, the seal and the number of fills. This original audit contributes a transparent dose ledger that separates concentration, time, repetition and capture efficiency.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT104",
+  "classification": [
+    "Environmental Chemistry",
+    "Occupational Exposure"
+  ],
+  "keywords": [
+    "benzene",
+    "petrol vapour",
+    "vapour recovery",
+    "breathing zone",
+    "inhaled dose",
+    "occupational exposure"
+  ],
+  "published_at": "2026-12-27T00:14:45Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A driver lifts the nozzle, inserts it into the filler neck and squeezes the handle. Petrol flows into the tank and vapour flows out around the nozzle. The smell arrives within seconds, long before any instrument could report a number. That smell is a mixture, not a single substance. It contains light alkanes, toluene, xylenes and a smaller share of benzene.\n\nBenzene deserves separate attention inside that mixture. The International Agency for Research on Cancer classifies benzene as carcinogenic to humans, in Group 1 [1]. The classification rests on sufficient evidence for acute myeloid leukaemia in adults [1]. A pleasant or familiar smell therefore says nothing about safety. Smell also gives no reliable concentration, because odour thresholds vary between people.\n\nThe chemistry begins with volatility. Benzene is a six-carbon aromatic ring with formula C6H6 and molar mass 78.11 grams per mole [2]. It boils near 80 degrees Celsius and has a vapour pressure of about 12.7 kilopascals at 25 degrees Celsius [2]. Petrol is more volatile still, because it contains much lighter hydrocarbons. Those light components carry benzene vapour out of the tank during filling.\n\nPublic discussion often collapses three different quantities into one fear or one reassurance. The first quantity is concentration near the nose, usually in parts per million. The second quantity is inhaled mass, which also depends on breathing rate and time. The third quantity is a time-weighted average, which spreads a short peak across a working shift. Confusing these quantities produces both alarm and complacency.\n\nThe problem addressed here is that confusion. How large is the inhaled benzene mass in one ordinary fill? How does that mass change when the same person performs many fills every day? How much difference does vapour recovery at the nozzle actually make? These questions have different answers, and the difference is the point.\n\nThis article answers with an audit rather than with a new experiment. Every scenario number is invented, declared and traceable through shown arithmetic. Published sources supply the hazard classification, the physical constants and the exposure context. The model supplies transparent cases that any reader can rescale. That separation between evidence and scenario is maintained throughout the text.\n\nThe contribution is a dose ledger with four separate columns. One column records concentration at the breathing zone. Another records minutes of exposure and litres of air breathed. A third records repetition across a shift or a year. The fourth records the fraction captured by vapour recovery equipment. Keeping the columns separate is a novel discipline for a familiar scene.\n\nThe scope is deliberately narrow. Diesel vapour, exhaust emissions and fuel spills are outside the ledger. Skin contact with liquid petrol is also outside the calculation. Smoking, indoor air and traffic background enter only as comparison points. Narrow scope makes the arithmetic honest, because each term can be inspected.\n\nTwo readers should find the ledger useful. A driver can see why one weekly fill differs from occupational exposure. A station manager can see why nozzle maintenance matters more than reassurance. Both readers use the same numbers and reach compatible conclusions. That compatibility is a sign that the quantities were defined correctly.\n\nThe article proceeds from mechanism to measurement logic and then to cases. Theoretical background explains benzene metabolism, vapour displacement and exposure limits. The approach section states every invented assumption before any result appears. Development and discussion then work through single fills, repeated fills and capture efficiency. The conclusion returns to the nozzle, where the controllable terms actually sit.\n\nA short history explains why benzene remains in petrol at all. Aromatic compounds raise octane rating and resist engine knock. Benzene was once added deliberately for that purpose in some markets. Modern refining still produces benzene as part of the aromatic fraction. Removing every trace would demand extra processing and cost. Regulators therefore cap the content instead of demanding absolute zero.\n\nThat compromise places chemistry between engineering and public health. Fuel must perform in engines across seasons and altitudes. Air near the pump must remain acceptable for workers and customers. Composition caps, vapour recovery and ventilation share the task. No single measure carries the whole burden of protection. The ledger approach shows how the measures multiply together.\n\nEveryday intuition struggles with invisible quantities at small scales. Micrograms feel abstract beside a 40 litre tank of fuel. Parts per million feel abstract beside a strong smell. Shift averages feel abstract beside a three-minute task. Arithmetic translates each abstraction into a comparable term. Translation, rather than alarm, is the service this article offers.\n\nThe distinction between hazard and risk runs through the whole argument. Hazard describes what benzene can do to bone marrow [1]. Risk describes how much exposure a particular person actually receives. A Group 1 classification states hazard with high confidence. It does not state that one fill causes leukaemia. Keeping hazard and risk apart prevents two opposite errors."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Benzene harms the blood-forming system after metabolic activation in the body. Enzymes, mainly in the liver, oxidise benzene to benzene oxide and then to phenol. Further metabolism produces hydroquinone, catechol and ring-opened products such as muconic acid. Several metabolites reach the bone marrow, where they generate oxidative stress and DNA damage. Reviews of the mechanism describe a multimodal process rather than a single toxic step [3].\n\nThat mechanism explains why dose and duration both matter. A brief peak delivers a small total mass to the marrow. Repeated daily exposure delivers a larger cumulative mass over months and years. Genetic differences in metabolic enzymes also change individual susceptibility [3]. Two people breathing the same air therefore do not receive identical internal doses.\n\nEpidemiology supports the mechanistic concern beyond leukaemia alone. A systematic review and meta-analysis examined benzene exposure and non-Hodgkin lymphoma in human studies [4]. Highly exposed groups showed a meta-relative risk of about 1.33 in that analysis [4]. The authors interpreted the pattern as suggesting a causal link, especially for one subtype [4]. Such findings concern sustained exposure, not one visit to a petrol station.\n\nExposure science distinguishes the source, the pathway and the receptor. The source here is petrol containing benzene as a minor component. Many jurisdictions cap benzene in petrol near one percent by volume. The pathway is vapour escaping from the filler neck into nearby air. The receptor is the person standing beside the vehicle, breathing that air.\n\nVapour displacement is the central physical mechanism during refuelling. Liquid petrol entering the tank occupies volume previously held by vapour. Roughly the same volume of vapour must leave the tank. A 40 litre fill therefore displaces roughly 40 litres of tank vapour. Without capture equipment, that vapour exits around the nozzle and filler neck.\n\nTank vapour is not pure benzene, and this distinction matters greatly. The headspace contains mostly light hydrocarbons with high vapour pressures. Benzene contributes a smaller fraction, because its vapour pressure is comparatively modest. Temperature raises every vapour pressure and enriches the escaping mixture. Hot weather and warm fuel therefore increase emissions from the same fill.\n\nField studies confirm that volume sold and temperature raise attendant exposure. Personal breathing-zone sampling in Spanish service stations followed benzene levels across three survey years [5]. Mean eight-hour averages fell from 736 micrograms per cubic metre in 1995 to 163 in 2003 [5]. The decline followed legal limits on benzene content in petrol [5]. Regulation of composition thus changed measured exposure at the pump.\n\nAmbient background provides a second reference frame. Benzene in ordinary urban air is usually measured in micrograms per cubic metre, not milligrams. Environmental assessments treat traffic and fuel handling as important population sources [6]. Indoor air can exceed outdoor air where garages or solvents contribute [6]. A refuelling peak stands out against that background mainly through its brevity.\n\nConcentration units need careful conversion before any dose claim. One part per million of benzene equals about 3.19 milligrams per cubic metre at 25 degrees Celsius. The conversion follows from the molar mass and the molar volume of a gas. Parts per million describe a mole fraction, independent of the substance. Milligrams per cubic metre describe mass, which is what inhaled dose requires.\n\nBreathing converts concentration into mass through a simple product. Inhaled mass equals concentration multiplied by breathing rate and by time. A resting adult breathes roughly 6 to 8 litres per minute. Light activity raises the rate toward 12 to 20 litres per minute. Standing at a pump, holding a nozzle, sits near the lower part of that range.\n\nTime-weighted averages answer a different question from inhaled mass. An eight-hour average divides total exposure by 480 minutes. A three-minute peak is therefore diluted by a factor of 160 in that average. Occupational limits use this averaging because chronic effects track cumulative exposure. Short peaks still matter for irritation and for understanding the source.\n\nVapour recovery attacks the pathway rather than the person. Stage I systems capture vapour when tankers deliver fuel to station storage. Stage II systems capture vapour at the vehicle filler neck during refuelling. A bellows or sealed nozzle returns displaced vapour to the storage tank. Capture efficiency depends on seals, maintenance and correct nozzle placement.\n\nThe theory therefore predicts a clear hierarchy of controls. Lower benzene content in petrol reduces the source term for everyone. Vapour recovery reduces the pathway term at each fill. Standing upwind and stepping back reduce the receptor term. Repetition decides whether the remaining dose is trivial or occupational. The model below assigns numbers to each term in that hierarchy.\n\nRaoult's law helps explain the composition of tank vapour. Each component contributes vapour in proportion to its liquid mole fraction. That contribution is scaled by the pure component vapour pressure. Light alkanes dominate because their vapour pressures are very high. Benzene contributes less than its liquid share might suggest. Non-ideal mixing modifies the picture without reversing it.\n\nThe same law explains why vapour composition changes during storage. Light components escape first whenever a tank vents or leaks. Remaining liquid gradually becomes richer in heavier aromatics. Old fuel in a vented container can therefore differ from fresh fuel. Temperature cycles pump vapour out during warm afternoons. Cool nights draw fresh air back into the headspace.\n\nAbsorption through the lungs is rapid for a small lipophilic molecule. Benzene crosses alveolar membranes and enters the bloodstream within minutes. Blood carries it to fatty tissues, liver and bone marrow. Exhaled breath contains unchanged benzene after exposure ends. Breath measurement can therefore indicate recent exposure in studies. Urinary metabolites extend the detection window further.\n\nMetabolic pathways branch toward products of differing toxicity. Phenol alone does not reproduce the full marrow effect. Hydroquinone and benzoquinone participate in oxidative damage cycles. Ring-opened muconaldehyde reacts strongly with proteins. Combined metabolites appear more potent than single products [3]. This mixture behaviour complicates simple threshold arguments.\n\nDose rate may matter alongside cumulative dose. High peaks can saturate detoxification pathways temporarily. Saturated metabolism shifts the balance among metabolite branches. Epidemiology rarely resolves such fine temporal structure. Occupational hygiene therefore controls both averages and peaks. Short-term limits exist beside eight-hour limits for that reason [7].\n\nChildren and pregnant people raise additional caution in public settings. Developing blood systems may respond differently to marrow toxicants. Evidence for childhood leukaemia associations continues to accumulate [3]. Prudent practice keeps children inside the vehicle during refuelling. That habit also reduces contact with liquid fuel and traffic. Simple positioning achieves most of the benefit without equipment.\n\nVentilation theory completes the physical picture at the forecourt. Outdoor air movement dilutes vapour far faster than indoor air. Canopies can trap vapour if airflow beneath them stagnates. Walls and parked vehicles create sheltered pockets of higher concentration. Sampler placement in field studies must capture these microenvironments [5]. A single fixed monitor rarely represents the attendant's breathing zone."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite model with invented scenario values. No person was sampled and no station was visited for this article. Published sources supply constants, limits and context only. Every concentration, duration and capture efficiency in the cases is an assumption. Readers can replace any assumption and repeat the arithmetic in seconds.\n\nThe first step defines the reference fill. The vehicle receives 40 litres of petrol in three minutes. The person stands beside the filler neck for the whole fill. Breathing rate is fixed at 12 litres per minute in the central case. Total inhaled air is therefore 36 litres, or 0.036 cubic metres.\n\nThe second step selects breathing-zone concentrations as scenarios. Three invented values span a plausible range for an uncaptured fill. The low case uses 0.1 parts per million averaged over three minutes. The central case uses 0.5 parts per million over the same period. The high case uses 2.0 parts per million, representing poor position or still air.\n\nThese scenario values are not measurements and must not be quoted as data. Their role is to show how dose scales with concentration. Field literature reports wide variation with wind, temperature and equipment [5]. A scenario range respects that variation better than one false precision. Sensitivity analysis later tests breathing rate and duration as well.\n\nThe third step converts concentration into inhaled mass. Concentration in parts per million is multiplied by 3.19 to obtain milligrams per cubic metre. That mass concentration is multiplied by inhaled air volume in cubic metres. The product gives inhaled benzene mass in milligrams. Results are reported in micrograms, because single-fill values are small.\n\nInhaled mass is not absorbed dose, and the text keeps that distinction. Part of inhaled benzene is exhaled unchanged after absorption in the lungs. Published toxicology describes substantial but incomplete retention. The ledger reports inhaled mass as an upper-bound exposure metric. Absorbed fraction would scale every case by a similar factor.\n\nThe fourth step computes time-weighted averages for comparison with limits. Each fill contributes concentration multiplied by minutes, divided by 480. Occupational benchmarks include the NIOSH recommended limit of 0.1 parts per million [7]. The same source lists a short-term limit of 1 part per million [7]. These benchmarks apply to workers, not to occasional customers. The toxicological profile supplies the retention context behind them [8].\n\nThe fifth step repeats the fill for an attendant scenario. Sixty fills in a shift represent a busy attendant serving many vehicles. Each fill keeps the central concentration and three-minute duration. Background exposure between fills is set to zero in the base case. That simplification understates the shift average and is flagged as such.\n\nThe sixth step applies vapour recovery as a capture fraction. Capture efficiencies of 80, 90, 95 and 99 percent are tested. The model assumes breathing-zone concentration falls in the same proportion. Real systems also depend on seal quality and user behaviour. Proportional scaling is a transparent first approximation, not a performance guarantee.\n\nInclusion criteria for sources favoured hazard classification, exposure measurement and official limits. Exclusion criteria removed opinion pieces and unsourced exposure claims. The curricular anchor is the Brazilian national curriculum skill on chemical benefits and risks [9]. That skill asks students to evaluate health and environmental effects of chemical products [9]. Refuelling vapour is a concrete case for that evaluation.\n\nQuality checks were applied to every calculated value. Units were tracked through each multiplication and division. Rounded results were recomputed from unrounded inputs. Scenario labels accompany every invented number in tables and text. No result depends on a hidden constant or an unstated conversion.\n\nA worked example fixes the arithmetic before the cases begin. Take the central concentration of 0.5 parts per million. Multiply by 3.19 to obtain 1.60 milligrams per cubic metre. Multiply by 0.036 cubic metres of inhaled air. The product is 0.058 milligrams, reported as 58 micrograms. Every table entry follows this same three-step pattern.\n\nRounding follows a consistent rule throughout the article. Intermediate values keep at least three significant figures. Final masses are rounded to two significant figures. Shift averages keep two or three decimal places in parts per million. Rounding never changes any comparison with a benchmark. Readers repeating the calculation may differ in the last digit.\n\nThe attendant case assumes fills spread evenly across the shift. Peak spacing does not affect the eight-hour average calculation. Spacing would matter for short-term limit comparisons. Three-minute fills separated by other tasks keep fifteen-minute averages low. Back-to-back fills during a rush raise those short averages. The model flags this distinction without modelling rush patterns.\n\nBackground concentration enters as an optional additive term. Urban background near traffic might add a few micrograms per cubic metre. Across 480 minutes that background contributes its own inhaled mass. Attendants also breathe forecourt air between vehicles. Excluding background therefore biases the shift estimate downward. The bias strengthens, rather than weakens, the protective conclusion.\n\nUncertainty is handled through ranges instead of error bars. Concentration scenarios span a factor of twenty from low to high. Breathing and duration sensitivity spans roughly a factor of six. Capture efficiency spans from none to near complete. Combined extremes would widen the range further still. Central values should be read as order-of-magnitude estimates.\n\nSource selection followed the same transparency rule as the arithmetic. Hazard claims rest on the international monograph evaluation [1]. Physical constants rest on a public compound database [2]. Exposure patterns rest on peer-reviewed breathing-zone sampling [5]. Limits rest on the occupational hygiene pocket guide [7]. Toxicological detail rests on the federal toxicological profile for benzene [8]. Each claim type uses its most appropriate source class."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The displaced vapour calculation shows why the source term is large. A 40 litre fill pushes roughly 40 litres of vapour from the tank. Suppose benzene forms 0.05 percent of that vapour by volume. The escaping benzene vapour volume is then 0.02 litres. Converted through molar volume and molar mass, that volume carries about 64 milligrams of benzene.\n\nSixty-four milligrams sounds alarming until dilution enters the ledger. Mixed into one cubic metre of air, it would give about 20 parts per million. Mixed into five cubic metres, it gives about 4 parts per million. Mixed into twenty cubic metres, it gives about 1 part per million. Wind and distance perform this mixing within seconds outdoors.\n\nOnly a tiny fraction of displaced benzene enters anyone's lungs. The central case inhales about 58 micrograms during three minutes. That mass is roughly one thousandth of the 64 milligrams displaced. The rest disperses into the wider atmosphere. Source mass and inhaled mass differ by orders of magnitude, legitimately.\n\nTable 1 summarises the single-fill results across the three scenarios. The low case gives about 12 micrograms inhaled. The central case gives about 58 micrograms. The high case gives about 230 micrograms. Each value scales linearly with the assumed concentration.\n\nThe eight-hour average tells a calmer story for the occasional driver. The central fill contributes about 0.003 parts per million to that average. Even the high case contributes only about 0.013 parts per million. Both values sit far below the NIOSH recommended limit of 0.1 [7]. One fill, by itself, is not an occupational exposure event.\n\nAnnual repetition by a weekly driver remains modest in this model. Fifty-two central fills inhale about 3.0 milligrams across a year. That total ignores background air, traffic and indoor sources. Environmental assessments show those background sources act every day [6]. A weekly fill is therefore a minor addition for most drivers.\n\nThe attendant scenario changes the conclusion through repetition alone. Sixty central fills inhale about 3.45 milligrams in one shift. The eight-hour average reaches about 0.19 parts per million. That average exceeds the NIOSH recommended limit of 0.1 parts per million [7]. It remains below the older legal limit of 1 part per million in some jurisdictions.\n\nThis contrast is the central finding of the audit. The same nozzle, the same vapour and the same three minutes produce different verdicts. Repetition converts a trivial customer dose into a worker protection issue. Policy that treats both people identically misreads the arithmetic. Controls should follow the person who repeats the task.\n\nField measurements support the direction of this result. Spanish attendants averaged 163 micrograms per cubic metre across shifts in 2003 [5]. That value equals roughly 0.05 parts per million as a shift average. Earlier years, before composition limits, averaged more than four times higher [5]. Measured averages thus sit in the same region as the model scenarios.\n\nVapour recovery changes every row of the ledger proportionally. At 90 percent capture, the central single fill falls to about 6 micrograms. The attendant shift average falls from 0.19 to about 0.019 parts per million. That value sits comfortably below the NIOSH recommendation [7]. Capture equipment therefore protects the repeated worker most of all.\n\nTable 2 shows capture efficiency against inhaled mass and shift average. Moving from 80 to 90 percent capture halves the remaining dose. Moving from 90 to 95 percent halves it again. Each additional point of efficiency matters more as the remainder shrinks. Maintenance that preserves the last points of capture has real value.\n\nSensitivity analysis tests the softer assumptions in the model. Breathing at 8 litres per minute for two minutes gives about 26 micrograms. Breathing at 20 litres per minute for five minutes gives about 160 micrograms. The central estimate of 58 micrograms sits between those bounds. Uncertainty spans roughly a factor of three in either direction.\n\nPosition relative to the plume can matter as much as equipment. Standing upwind moves the breathing zone out of the concentrated vapour path. Stepping back after starting the fill reduces minutes near the neck. Holding the nozzle seal firmly reduces leakage around the filler. These behaviours cost nothing and multiply with engineered capture.\n\nTemperature and fuel composition act on the source term. Warm petrol emits vapour faster than cold petrol at the same flow. Lower benzene content reduces the benzene share of displaced vapour. The Spanish decline after composition limits demonstrates that lever empirically [5]. Source control and pathway control reinforce each other.\n\nSeveral limitations bound the interpretation of these results. Breathing-zone concentration was assumed, not measured, in every case. Real concentration fluctuates second by second with gusts and nozzle movement. Background exposure between fills was set to zero for attendants. Absorbed dose, metabolism and individual susceptibility were not modelled [3].\n\nThe model also omits other vapour components entirely. Toluene, xylenes and n-hexane carry their own hazards at the pump. A benzene-only ledger understates total vapour burden by design. Its purpose is clarity about one carcinogen, not a full risk assessment. Full assessment would require personal sampling and medical context [8].\n\nComparison with smoking clarifies scale without minimising the hazard. Tobacco smoke is a major benzene source for smokers, repeatedly inhaled. Reviews identify smoking among the dominant exposures for the general population [3]. An attendant who smokes adds two repeated sources together. Workplace control remains worthwhile regardless of personal habits.\n\nRegulatory design follows naturally from the ledger structure. Composition limits reduce the source for every station at once. Vapour recovery requirements reduce the pathway at each nozzle. Inspection regimes protect capture efficiency against worn seals and hoses. Exposure monitoring verifies that attendants stay below recommended averages [7].\n\nEducation can use the same ledger in the classroom. Students can compute displaced volume from a stated fill size. They can convert parts per million into milligrams per cubic metre. They can then compare one fill with sixty fills honestly. That exercise matches the curricular skill on chemical benefits and risks [9].\n\nThe evidence assembled here supports three practical statements. First, a single fill delivers a small inhaled benzene mass. Second, repeated fills can push shift averages above protective recommendations. Third, vapour recovery cuts both quantities in direct proportion to capture. Each statement carries its assumptions openly for inspection.\n\nWhat would strengthen this audit is targeted measurement, not more scenarios. Personal sampling of attendants at stations with and without recovery would test the scaling. Breathing-zone logging during single fills would replace assumed concentrations. Until such data arrive, the ledger remains a transparent estimate. Its honesty about invention is a feature, not an apology.\n\nThe dilution calculation deserves a second look from the attendant's position. Displaced vapour leaves the filler neck as a concentrated stream. Concentration near the nozzle mouth can reach hundreds of parts per million. The breathing zone, half a metre away, receives a diluted mixture. Distance and wind decide the dilution factor minute by minute. Scenario concentrations represent that diluted breathing-zone average.\n\nNozzle design influences how much vapour escapes the seal. A worn bellows leaks vapour around its edge during filling. A damaged splash guard deflects liquid and vapour outward. Automatic shutoff failure causes overfilling and liquid spills. Spilled petrol evaporates from hot concrete for many minutes. Maintenance therefore protects against both vapour and liquid pathways.\n\nSelf-service and attended-service stations distribute dose differently. Self-service spreads single fills across many customers. Attended service concentrates repeated fills on few workers. Total population dose may be similar in both arrangements. Individual maximum dose differs sharply between them. Occupational regulation exists precisely for such concentration of exposure.\n\nBrazilian attendants make this distribution question concrete. Full-service refuelling remains common at stations across the country. Attendants there perform fills throughout entire shifts, often outdoors. Heat raises vapour pressure during much of the year. The scenario values in this audit speak directly to that setting. Local personal sampling would test the estimates where they matter most.\n\nCost arguments against vapour recovery deserve quantitative answers. Equipment costs are fixed per pump and spread over years of fills. Health benefit concentrates on attendants with the highest repeated dose. The ledger converts that benefit into avoided micrograms per shift. Decision makers can compare cost per unit dose avoided. Such comparison is impossible while exposure stays unquantified.\n\nInspection regimes determine whether installed equipment keeps working. Capture efficiency decays as seals harden and hoses crack. A system rated at 95 percent may perform far below rating. Periodic testing with tracer or pressure methods detects decay. Records of testing matter as much as installation certificates. The table of efficiencies shows why decay deserves attention.\n\nBehavioural measures complement engineering at almost no cost. Attendants can stand upwind of the filler neck when possible. Customers can step back while fuel flows automatically. Nobody should top off the tank after automatic shutoff. Topping off releases extra vapour and risks liquid spills. Engines should stay off, reducing both vapour and ignition sources.\n\nFire safety and toxic exposure point toward the same habits. Petrol vapour is flammable across a wide concentration range. The same plume that carries benzene can ignite near sparks. Static discharge, phones and cigarettes all deserve forecourt discipline. Vapour recovery reduces flammable vapour near the nozzle as well. One control thus serves two distinct safety goals.\n\nComparing stations by smell alone would mislead an inspector. Odour depends on wind direction relative to the observer. Benzene itself contributes only part of the total smell. A station can smell strong while benzene capture works well. Conversely, weak smell can hide a leaking seal upwind. Instruments and maintenance records beat noses for verification.\n\nThe classroom exercise can extend beyond the central case. Students can vary fill size for motorcycles and trucks. They can compare winter and summer vapour pressures qualitatively. They can debate who should pay for capture equipment. They can also examine why limits differ between agencies [7]. Each extension keeps numbers and values in the same conversation.\n\nFuture measurement priorities follow from the largest uncertainties. Breathing-zone concentration during real fills heads the list. Capture efficiency under local maintenance conditions follows closely. Attendant fill counts per shift are easy to record. Background forecourt concentration completes the shift picture. Four measurements would convert this audit into a local assessment."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to separate concentration, time, repetition and capture at the pump nozzle. The method was a declared composite model with invented scenario values. Published sources supplied the hazard classification, constants and exposure benchmarks. Results show a central single fill inhaling about 58 micrograms of benzene. Spread across a shift, that fill adds roughly three thousandths of a part per million.\n\nRepetition reverses the verdict without changing the chemistry. Sixty central fills raise the shift average to about 0.19 parts per million. That average exceeds the recommended occupational limit used for comparison. Vapour recovery at 90 percent capture cuts the average to about 0.019. The nozzle, the seal and the fill count decide the outcome.\n\nIn conclusion, benzene at the pump is a small dose for the occasional driver. It is an occupational question for the attendant who repeats the fill all shift. Therefore protection should target composition, capture equipment and maintenance. Behaviour helps too, through upwind position and distance from the filler neck. This original ledger contributes a reusable way to audit similar vapour exposures.\n\nThe broader lesson extends beyond petrol stations. Many chemical exposures arrive as brief, repeated, invisible doses. Judging them requires separating concentration, time and repetition. A single event can be negligible while a career of events matters. Controls work best at the source and along the pathway. Personal behaviour then multiplies the protection that engineering provides.\n\nFor the driver, the practical advice is simple. Stand upwind, step back, avoid topping off and keep children inside. For the attendant, protection is an employer's engineering duty. Sealed nozzles, maintained recovery systems and exposure monitoring carry that duty. For regulators, composition caps and inspection regimes complete the structure. Each actor controls a different column of the same ledger.\n\nUncertainty remains, and the article has declared it openly. Scenario concentrations were invented to display scaling, not to replace sampling. Real stations differ in climate, equipment, fuel and work organisation. The direction of the findings is robust across the tested ranges. Repetition and capture dominate the outcome in every case. That robustness is the audit's main contribution to the discussion.\n\nBenzene will remain in petrol vapour while aromatic fuels are sold. The question is how much of it reaches anyone's lungs. Arithmetic shows that the answer is controllable at the nozzle. A sealed connection and a maintained system cut dose by an order of magnitude. Few workplace protections offer so clear a ratio. The pump nozzle is small, but the ledger behind it is not.\n\nA final word concerns honesty in communicating these numbers. Saying that one fill is small must never become permission to ignore vapour. Saying that benzene causes leukaemia must never become a claim about one fill. Both statements are true at their proper scale. The ledger keeps each statement at that scale. Public trust depends on refusing both exaggeration and dismissal.\n\nStation owners, attendants, drivers and students can share this vocabulary. Concentration, minutes, repetition and capture mean the same to each of them. Shared terms turn a technical topic into a practical conversation. That conversation can then decide where money and effort belong. Chemistry supplies the quantities, and society supplies the priorities. The audit ends where that shared decision begins. Its numbers are ready for any reader to test, replace and improve with local measurements from real forecourts, real nozzles and real working shifts everywhere."
+    }
+  ],
+  "equations": [
+    "Displaced vapour volume: 40 L of petrol displaces approximately 40 L of tank vapour",
+    "Benzene in displaced vapour: 40 L x 0.0005 = 0.02 L, equal to about 64 mg of benzene",
+    "Concentration conversion: 1 ppm benzene x 3.19 = 3.19 mg per cubic metre at 25 degrees Celsius",
+    "Central inhaled mass: 0.5 ppm x 3.19 x 0.036 cubic metres = 0.058 mg, about 58 micrograms",
+    "Eight-hour average contribution: 0.5 ppm x 3 minutes / 480 minutes = 0.003 ppm",
+    "Attendant shift average: 0.5 ppm x 180 minutes / 480 minutes = 0.19 ppm",
+    "With 90 percent vapour recovery: 58 micrograms x 0.10 = about 6 micrograms inhaled"
+  ],
+  "tables": [
+    {
+      "caption": "Invented single-fill scenarios for a three-minute fill at 12 litres per minute.",
+      "rows": [
+        [
+          "Scenario",
+          "Breathing-zone concentration",
+          "Inhaled benzene mass",
+          "Eight-hour average contribution"
+        ],
+        [
+          "Low",
+          "0.1 ppm",
+          "12 micrograms",
+          "0.0006 ppm"
+        ],
+        [
+          "Central",
+          "0.5 ppm",
+          "58 micrograms",
+          "0.003 ppm"
+        ],
+        [
+          "High",
+          "2.0 ppm",
+          "230 micrograms",
+          "0.013 ppm"
+        ]
+      ],
+      "source": "Invented composite scenario declared in this article; conversion 1 ppm = 3.19 mg per cubic metre."
+    },
+    {
+      "caption": "Effect of invented vapour recovery capture efficiency on the central case.",
+      "rows": [
+        [
+          "Capture efficiency",
+          "Single-fill inhaled mass",
+          "Attendant shift average, 60 fills"
+        ],
+        [
+          "0 percent",
+          "58 micrograms",
+          "0.19 ppm"
+        ],
+        [
+          "80 percent",
+          "12 micrograms",
+          "0.038 ppm"
+        ],
+        [
+          "90 percent",
+          "6 micrograms",
+          "0.019 ppm"
+        ],
+        [
+          "95 percent",
+          "3 micrograms",
+          "0.009 ppm"
+        ],
+        [
+          "99 percent",
+          "0.6 micrograms",
+          "0.002 ppm"
+        ]
+      ],
+      "source": "Proportional scaling of the declared central scenario; efficiencies are invented cases, not equipment ratings."
+    },
+    {
+      "caption": "Sensitivity of central single-fill inhaled mass to breathing rate and duration.",
+      "rows": [
+        [
+          "Case",
+          "Breathing rate",
+          "Duration",
+          "Inhaled air",
+          "Inhaled benzene mass"
+        ],
+        [
+          "Low activity",
+          "8 litres per minute",
+          "2 minutes",
+          "16 litres",
+          "26 micrograms"
+        ],
+        [
+          "Central",
+          "12 litres per minute",
+          "3 minutes",
+          "36 litres",
+          "58 micrograms"
+        ],
+        [
+          "High activity",
+          "20 litres per minute",
+          "5 minutes",
+          "100 litres",
+          "160 micrograms"
+        ]
+      ],
+      "source": "Invented sensitivity cases at the central concentration of 0.5 ppm declared in this article."
+    }
+  ],
+  "references": [
+    {
+      "authors": "International Agency for Research on Cancer",
+      "year": 2018,
+      "title": "Benzene: IARC Monographs Volume 120",
+      "source": "IARC Monographs on the Evaluation of Carcinogenic Risks to Humans, Volume 120",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK550156/",
+      "database": "pubmed central",
+      "source_site": "https://www.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Benzene Compound Summary CID 241",
+      "source": "PubChem Compound Summary, CID 241",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/241",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Smith, M. T.",
+      "year": 2010,
+      "title": "Advances in Understanding Benzene Health Effects and Susceptibility",
+      "source": "Annual Review of Public Health",
+      "url": "https://doi.org/10.1146/annurev.publhealth.012809.103646",
+      "doi": "10.1146/annurev.publhealth.012809.103646",
+      "database": "pubmed central",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Rana, I.; Dahlberg, S.; Steinmaus, C.; Zhang, L.",
+      "year": 2021,
+      "title": "Benzene Exposure and Non-Hodgkin Lymphoma: A Systematic Review and Meta-Analysis of Human Studies",
+      "source": "The Lancet Planetary Health",
+      "url": "https://doi.org/10.1016/S2542-5196(21)00149-2",
+      "doi": "10.1016/S2542-5196(21)00149-2",
+      "database": "the lancet",
+      "source_site": "https://www.thelancet.com/"
+    },
+    {
+      "authors": "Periago, J. F.; Prado, C.",
+      "year": 2005,
+      "title": "Evolution of Occupational Exposure to Environmental Levels of Aromatic Hydrocarbons in Service Stations",
+      "source": "Annals of Occupational Hygiene",
+      "url": "https://doi.org/10.1093/annhyg/meh083",
+      "doi": "10.1093/annhyg/meh083",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Duarte-Davidson, R.; Courage, C.; Rushton, L.; Levy, L.",
+      "year": 2001,
+      "title": "Benzene in the Environment: An Assessment of the Potential Risks to the Health of the Population",
+      "source": "Occupational and Environmental Medicine",
+      "url": "https://doi.org/10.1136/oem.58.1.2",
+      "doi": "10.1136/oem.58.1.2",
+      "database": "bmj",
+      "source_site": "https://oem.bmj.com/"
+    },
+    {
+      "authors": "National Institute for Occupational Safety and Health",
+      "year": 2019,
+      "title": "Benzene Pocket Guide Entry",
+      "source": "NIOSH Pocket Guide to Chemical Hazards",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0524.html",
+      "database": "niosh",
+      "source_site": "https://www.cdc.gov/niosh/"
+    },
+    {
+      "authors": "Agency for Toxic Substances and Disease Registry",
+      "year": 2007,
+      "title": "Toxicological Profile for Benzene",
+      "source": "Agency for Toxic Substances and Disease Registry",
+      "url": "https://www.atsdr.cdc.gov/toxprofiles/tp3.pdf",
+      "database": "atsdr",
+      "source_site": "https://www.atsdr.cdc.gov/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministério da Educação",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "database": "mec",
+      "source_site": "http://basenacionalcomum.mec.gov.br/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the fill, concentrations, breathing rates and capture efficiencies are invented composite scenario cases declared as such in the text, and no field measurement was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
