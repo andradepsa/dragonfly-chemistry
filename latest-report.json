@@ -1,12 +1,97 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "calcium-carbonate-precipitate-mass-balance-recovery-loss-audit-chemistry",
+      "title": "The Missing Thirty-Eight Milligrams: Mass Balance and Recovery Loss in a White Precipitate",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:54:34Z",
+      "published_long": "27 December 2026, 02:54 UTC (GMT)",
+      "abstract": "This article audits the missing thirty-eight milligrams in a white precipitate formed from two clear solutions. The objective is to separate a true chemical limit from ordinary recovery loss in a declared teaching scenario. The approach builds a mass balance for calcium carbonate, using a limiting reagent, a solubility product and explicit washing and drying ledgers. The result shows that equilibrium solubility explains less than one milligram of the shortfall, while transfer, filtration fines and retained mother liquor can explain tens of milligrams. A wet cake can also hide the loss, because retained water adds mass while solid escapes elsewhere. The conclusion is that a precipitate yield is a recovery statement, not a direct reading of reaction completeness. Therefore, students should report theoretical mass, recovered dry mass, filtrate evidence and each loss channel separately. This contribution offers a new approach for teaching conservation of matter with honest uncertainty. It extends the familiar white cloud in a tube into a quantitative audit. The scenario is invented and declared, and no bench work was performed.",
+      "keywords": [
+        "calcium carbonate precipitate",
+        "mass balance audit",
+        "gravimetric recovery",
+        "solubility product",
+        "limiting reagent",
+        "conservation of matter"
+      ],
+      "code": "UXlDheuY1EvP"
+    },
+    {
+      "slug": "edta-conditional-formation-constant-ph-window-calcium-titration",
+      "title": "EDTA conditional formation constants and the pH window for calcium titration",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:16:53Z",
+      "published_long": "27 December 2026, 00:16 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how pH controls EDTA complexometric titration through the conditional formation constant rather than through the absolute stability constant alone. The method calculates the fraction of EDTA present as the fully deprotonated ligand, combines it with formation constants for calcium, magnesium, zinc, copper and iron(III), and models a calcium titration curve at several buffered pH values. The results show that the ligand fraction rises from about 3.6 times ten to the minus nine at pH 4 to 0.355 at pH 10 and 0.982 at pH 12. Calcium therefore has a conditional logarithm of only 2.21 at pH 4 but 10.20 at pH 10, while iron(III) remains strongly complexed even in acid. The modelled calcium curve at pH 10 jumps from pCa 5.30 just before equivalence to 7.21 just after it, whereas at pH 6 the corresponding change is almost invisible. The conclusion is that buffer choice, indicator transition and competing hydrolysis must be designed together. Therefore a successful EDTA titration is a pH window problem: acidic enough to avoid precipitation and interference, yet alkaline enough for a sharp, quantitative endpoint.",
+      "keywords": [
+        "EDTA",
+        "conditional formation constant",
+        "complexometric titration",
+        "calcium",
+        "pH window",
+        "metallochromic indicator"
+      ],
+      "code": "XcKKYCEs1tc4"
+    },
+    {
+      "slug": "potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry",
+      "title": "The Crystals That Stayed Dissolved: A Mother-Liquor Yield Audit for Cooling Potassium Nitrate",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT301",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:59:47Z",
+      "published_long": "27 December 2026, 02:59 UTC (GMT)",
+      "abstract": "This article audits the missing grams in a cooling crystallisation of potassium nitrate. The objective is to separate a solubility ceiling from ordinary recovery loss in a declared teaching scenario. The approach builds a mass ledger from hot and cold solubility capacities, final temperature, retained mother liquor, washing and transfer channels. The result shows that about 31.6 grams stay dissolved by design, so ideal crystals are 58.4 grams rather than the ninety grams dissolved when hot. A five degree warmer endpoint can explain the whole 6.4 gram dry shortfall, while retained liquor hides about 1.6 grams of true loss. The conclusion is that crystal yield is a recovery statement, not a direct reading of starting salt. Therefore, students should report water mass, temperatures, solubility values, wet mass, dry mass and each loss channel separately. This contribution offers a new approach for teaching salt solubility with honest uncertainty. It extends the familiar hot and cold water theme into a quantitative audit. The scenario is invented and declared, and no bench work was performed.",
+      "keywords": [
+        "potassium nitrate crystallisation",
+        "solubility curve audit",
+        "mother liquor retention",
+        "cooling crystallisation yield",
+        "saturation equilibrium",
+        "conservation of matter"
+      ],
+      "code": "StUgu36ccN2i"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "coulometric-karl-fischer-charge-drift-interference-water-window.json",
+      "reasons": [
+        "theme already published or too similar to published 'karl-fischer-water-determination' title 'Karl Fischer Titration: Specific Water Determination Chemistry' (title word overlap 57%/31%, must be under 40%; shared words: ['determination', 'fischer', 'karl', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: coulometric-karl-fischer-charge-drift-interference-water-window | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'karl-fischer-water-determination' title 'Karl Fischer Titration: Specific Water Determination Chemistry' (title word overlap 57%/31%, must be under 40%; shared words: ['determination', 'fischer', 'karl', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "hydroxyapatite-fluorapatite-solubility-critical-ph-fluoride-exchange-enamel-ledger.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph' title 'Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH' (title word overlap 56%/36%, must be under 40%; shared words: ['critical', 'enamel', 'fluorapatite', 'fluoride', 'ph']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing' title 'Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing' (title word overlap 40%/24%, must be under 40%; shared words: ['enamel', 'fluorapatite', 'fluoride', 'mineral']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hydroxyapatite-fluorapatite-solubility-critical-ph-fluoride-exchange-enamel-ledger | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'fluoride-toothpaste-protecting-tooth-enamel-remineralisation-fluorapatite-critical-ph' title 'Why fluoride toothpaste protects enamel: remineralisation, fluorapatite and the critical pH' (title word overlap 56%/36%, must be under 40%; shared words: ['critical', 'enamel', 'fluorapatite', 'fluoride', 'ph']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'fluoride-ions-converting-tooth-enamel-mineral-into-harder-fluorapatite-during-brushing' title 'Fluoride ions converting tooth enamel mineral into harder fluorapatite during brushing' (title word overlap 40%/24%, must be under 40%; shared words: ['enamel', 'fluorapatite', 'fluoride', 'mineral']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 221563,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-UXlDheuY1EvP",
+    "Dragonfly-XcKKYCEs1tc4",
+    "Dragonfly-StUgu36ccN2i"
+  ]
 }

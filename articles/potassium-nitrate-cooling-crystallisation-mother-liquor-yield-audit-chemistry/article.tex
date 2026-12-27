@@ -1,0 +1,302 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-StUgu36ccN2i
+% Published: 27 December 2026, 02:59 UTC (GMT) (2026-12-27T02:59:47Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Crystals That Stayed Dissolved: A Mother-Liquor Yield Audit for Cooling Potassium Nitrate},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={potassium nitrate crystallisation, solubility curve audit, mother liquor retention, cooling crystallisation yield, saturation equilibrium, conservation of matter}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Crystals That Stayed Dissolved: A Mother-Liquor Yield Audit for Cooling Potassium Nitrate\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 02:59 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT301 · Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+This article audits the missing grams in a cooling crystallisation of potassium nitrate. The objective is to separate a solubility ceiling from ordinary recovery loss in a declared teaching scenario. The approach builds a mass ledger from hot and cold solubility capacities, final temperature, retained mother liquor, washing and transfer channels. The result shows that about 31.6 grams stay dissolved by design, so ideal crystals are 58.4 grams rather than the ninety grams dissolved when hot. A five degree warmer endpoint can explain the whole 6.4 gram dry shortfall, while retained liquor hides about 1.6 grams of true loss. The conclusion is that crystal yield is a recovery statement, not a direct reading of starting salt. Therefore, students should report water mass, temperatures, solubility values, wet mass, dry mass and each loss channel separately. This contribution offers a new approach for teaching salt solubility with honest uncertainty. It extends the familiar hot and cold water theme into a quantitative audit. The scenario is invented and declared, and no bench work was performed.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} potassium nitrate crystallisation, solubility curve audit, mother liquor retention, cooling crystallisation yield, saturation equilibrium, conservation of matter}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-StUgu36ccN2i} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/potassium-nitrate-cooling-crystallisation-mother-liquor-yield-audit-chemistry/})\\[3pt]
+\textbf{Published:} 27 December 2026, 02:59 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Crystals That Stayed Dissolved: A Mother-Liquor Yield Audit for Cooling Potassium Nitrate. Dragonfly Journal of Chemistry. Published 27 December 2026, 02:59 UTC (GMT). \texttt{Dragonfly-StUgu36ccN2i}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A clear hot solution can hide a solid future. Cool the beaker and crystals appear as if by appointment. The scene invites a simple story about solubility. Hot water holds more salt, cold water holds less. The excess must come out as crystals. That story is broadly right for potassium nitrate. It is also incomplete as a yield account \cite{ref1}\cite{ref2}.
+
+The catalogue theme behind this audit is salt solubility in hot and cold water. The new angle is a cooling crystallisation ledger. Instead of asking only whether more dissolves when hot, the audit asks where every gram sits after cooling. Dissolved salt, recovered crystals, retained mother liquor and wash losses receive separate lines. That separation is the contribution of this article.
+
+The declared scenario is invented for teaching. No potassium nitrate was dissolved for this article. No crystals were filtered, washed or weighed. Every mass, temperature and recovered amount is a stated composite construction. The numbers were chosen to be ordinary, round and checkable. A reader can repeat each calculation with a pocket calculator. Openness about invention is part of the method.
+
+Suppose one hundred grams of water hold ninety grams of potassium nitrate when hot. Suppose the solution then cools to room temperature. Solubility data predict that only about thirty-two grams can stay dissolved. About fifty-eight grams should therefore appear as crystals. Suppose the dried recovered crystals weigh only fifty-two grams. Where did the other six grams go? That question drives the whole audit.
+
+A second question hides inside the first. Suppose the wet crystal cake first weighs fifty-seven grams. That value sits close to the ideal crystal mass. Does closeness prove an excellent recovery? It cannot, because retained mother liquor is not dry crystal. Wet cake mixes crystals with saturated solution. Only a dried mass can enter a recovery calculation \cite{ref3}\cite{ref4}.
+
+The gap in many school treatments is accounting. Students often read two solubility values from a curve. They subtract one value from the other. The difference receives the name expected crystals. A single recovered mass is then compared with that difference. The comparison hides at least five different effects. Final temperature is one effect. Evaporation during heating is another. Retained mother liquor is a third. Washing can dissolve crystals as a fourth. Transfer loss forms a fifth channel.
+
+Those effects do not share a sign or a size. Cooling less than planned leaves more salt dissolved. Evaporation removes water and pushes more salt out. Retained liquor inflates wet mass and later deposits extra salt. Wash water removes impurity but also dissolves product. Crystals left on glass lower recovered mass directly. A near ideal wet mass can therefore be accidental. Losses and retained liquor may cancel each other.
+
+This article separates those channels with explicit bounds. The objective is not to excuse careless technique. The objective is to locate a shortfall before judging it. A gap near six grams deserves a ledger. Each proposed channel must state how many grams it can carry. A channel capped below one gram cannot explain the gap. A channel able to carry six grams remains a candidate.
+
+Potassium nitrate is a good teaching salt for this purpose. Its solubility rises steeply with temperature. Sodium chloride, by contrast, changes only slightly when heated. Cooling therefore creates many crystals from potassium nitrate solution. Cooling a sodium chloride solution creates very few. The contrast shows that hot and cold solubility is not one universal pattern. Each salt carries its own solubility curve \cite{ref1}\cite{ref5}.
+
+That contrast also prevents a common overgeneralisation. Students may learn that heating always helps dissolving a lot. For some salts the gain is large. For others the gain is modest. For a few substances solubility even falls with heating. The honest statement is specific to the substance and range. A solubility curve, not a slogan, should guide prediction \cite{ref2}\cite{ref5}.
+
+Visual drama can mislead quantitative judgement here too. A dense shower of crystals looks like complete recovery. Yet the mother liquor still holds dissolved salt. That dissolved portion is invisible in the beaker. It may amount to nearly one third of the starting salt. The eye sees crystals and forgets the liquid inventory. The ledger refuses that forgetfulness.
+
+The reverse error also occurs in classrooms. A modest dry pile looks disappointing after a dramatic crystallisation. Students may conclude that most salt vanished. In fact, much salt remains dissolved by design. Cooling crystallisation never promises every gram as solid. It promises only the difference between two solubility capacities. Naming that ceiling prevents a false conservation crisis.
+
+Safety frames the whole discussion. Potassium nitrate is an oxidising salt in real settings. This audit gives no preparation procedure for any mixture or device. It discusses quantities only as declared arithmetic. Real laboratory work belongs under local rules and supervision. Storage, heating and waste routes remain institutional matters. Nothing here replaces a teacher risk assessment.
+
+The sections that follow build the ledger in order. Theoretical background states solubility, saturation and crystallisation tools. The approach fixes the scenario and its criteria. Development and discussion tests each channel numerically. The conclusion restates what a crystal yield can honestly claim. Tables collect the scenario, the channels and sensitivity checks.
+
+A useful audit also states its denominator plainly. Recovery compares recovered dry crystals with ideal crystals from cooling. It does not compare crystals with total starting salt. It does not compare wet cake with dry theory. Mixing denominators manufactures either crisis or triumph. Keeping one denominator keeps the argument clean. Every percentage here uses the ideal crystal mass. Every gap is stated in grams before percentages appear. Absolute mass comes first, relative mass second. That order prevents small numbers from sounding dramatic.
+
+The audit also protects a correct chemical idea. Conservation of mass does not require perfect crystal recovery. Salt moves between solid, solution, filter and glassware. A missing pile is not missing matter. It may be dissolved ions, retained liquor or crystals on a rod. The ledger follows those destinations one by one \cite{ref1}.
+
+Readers should keep one distinction in mind throughout. Ideal crystals are a thermodynamic difference between two states. Recovered crystals are a mechanical arrival at a balance pan. The first quantity comes from a solubility curve. The second quantity depends on filtration, washing and drying. Confusing those quantities is the central error. Separating them is the new approach offered here.
+
+\section{Theoretical Background}
+Solubility states how much solute a given amount of solvent can hold. The statement needs a temperature to mean anything. It also needs a basis, such as grams per one hundred grams of water. Without temperature and basis, a solubility number is incomplete. General chemistry texts define saturation through equilibrium between solid and dissolved solute \cite{ref1}\cite{ref2}.
+
+A saturated solution is not a stopped solution. Solid dissolves and crystallises at equal rates at equilibrium. The dissolved concentration then stays constant at that temperature. Cooling shifts the equilibrium for potassium nitrate. Dissolved ions join the solid lattice until a new balance is reached. The mother liquor remains saturated at the final temperature \cite{ref2}.
+
+Potassium nitrate separates into potassium ions and nitrate ions in water. The solid lattice holds those ions in a regular arrangement. Dissolving breaks lattice attractions and hydrates the ions. Crystallising reverses that exchange. Temperature changes the balance between lattice and hydration terms. For this salt, heating strongly favours the dissolved state \cite{ref1}\cite{ref5}.
+
+Published solubility values show the steep rise clearly. Near zero degrees, about thirteen grams dissolve in one hundred grams of water. Near twenty degrees, the value is about thirty-two grams. Near forty degrees, it reaches about sixty-four grams. Near sixty degrees, it reaches about one hundred and ten grams. Reference tables collect such values for many salts \cite{ref5}\cite{ref6}.
+
+Those rounded values are enough for a teaching audit. Exact values vary slightly between tables and methods. Small differences do not change the ranking of channels. A one gram shift in a solubility value moves the ceiling by one gram. That sensitivity is tested later in the discussion. Precision claims must match the table being used \cite{ref6}\cite{ref7}.
+
+Supersaturation explains why crystals may delay appearing. A cooled solution can temporarily hold more than the equilibrium amount. Nucleation then starts crystal growth, sometimes suddenly. Dust, scratches or seed crystals can trigger that start. Industrial crystallisation texts treat nucleation as a central control problem \cite{ref8}\cite{ref9}.
+
+Nucleation and growth are different events. Nucleation creates new tiny crystal surfaces. Growth adds ions to existing surfaces. Rapid cooling favours many nuclei and small crystals. Slow cooling favours fewer and larger crystals. Crystal size then affects filtration and retained liquor. Technique variables therefore belong in the ledger \cite{ref8}.
+
+Small crystals carry more surface per gram than large crystals. More surface holds more mother liquor film. A cake of fine crystals can stay wet and heavy. It can also clog filter paper and drain slowly. Large crystals usually wash and drain more cleanly. Size distribution is thus a mass balance variable, not decoration \cite{ref8}\cite{ref9}.
+
+The mother liquor is not pure water. After cooling, it is a saturated potassium nitrate solution. Every gram of retained liquor carries dissolved salt. Drying deposits that salt onto the recovered crystals. Retained liquor therefore raises dry mass after drying. It can mask true crystal loss during filtration \cite{ref3}.
+
+Washing creates a trade-off. A little cold wash water removes mother liquor film. Too much wash water dissolves recovered crystals. Warm wash water dissolves even more product. Saturated wash solution would avoid dissolution, in principle. Each choice changes both purity and recovered mass. Analytical texts treat washing as controlled loss management \cite{ref3}\cite{ref4}.
+
+Drying creates the opposite trade-off. Gentle drying removes retained water from the cake. Incomplete drying leaves water counted as crystals. Excessive heating is unnecessary for this audit. The scenario declares drying to constant mass. That criterion separates water loss from salt recovery \cite{ref4}.
+
+Terminology deserves precision in this topic. The International Union of Pure and Applied Chemistry defines solubility with stated conditions \cite{ref10}. A saturated solution holds the equilibrium dissolved amount. A supersaturated solution holds more than that amount temporarily. Mother liquor is the liquid remaining with separated crystals. Each term names a different inventory in the ledger \cite{ref10}.
+
+Evaporation is a quiet inventory change during heating. Open heating can lose several grams of water. Less water means less capacity for dissolved salt. More crystals then form on cooling than planned. Evaporation can therefore hide recovery loss. A covered vessel and a recorded mass would control that channel \cite{ref3}.
+
+Final temperature is equally decisive. Solubility near twenty degrees differs greatly from solubility near thirty degrees. A beaker left in a warm room may not reach the assumed endpoint. A thermometer reading at filtration matters. Without that reading, the ideal crystal mass is uncertain. Temperature records belong beside mass records \cite{ref5}\cite{ref6}.
+
+Impurities add another layer of realism. Other dissolved salts can shift solubility and crystal habit. They can also stay in retained mother liquor. Drying then deposits impurity with the product. Purity and recovery are therefore different claims. A heavy cake is not automatically a pure cake \cite{ref9}\cite{ref4}.
+
+Compound identity anchors the discussion. PubChem records potassium nitrate identity and basic properties \cite{ref7}. The formula is KNO3, with molar mass near 101.10 grams per mole. Molar mass is not needed for the gram ledger here. It would matter for mole based comparisons. Keeping the audit in grams matches solubility table units.
+
+Recrystallisation uses the same curve for purification. A solid dissolves hot, impurities stay dissolved or filter away, then crystals form cold. The method always leaves product in the mother liquor. That dissolved remainder is the price of purification. Yield and purity must therefore be judged together. A perfect purification with total recovery is not on offer \cite{ref3}\cite{ref4}.
+
+The theoretical picture is now sharp. Cooling sets an ideal crystal difference. Mother liquor retains a large dissolved inventory. Retained liquor and washing move grams in opposite directions. Final temperature and evaporation can shift the ceiling itself. Mechanical transfer can remove crystals directly. The approach section turns that picture into declared numbers.
+
+One more distinction prevents confusion later. Solubility capacity is stated per mass of water. It is not stated per volume of final solution. Hot solution volume expands and mixes volumes imperfectly. Mass of water is the stable basis for the ledger. Tables, scenario and equations therefore keep that basis \cite{ref5}\cite{ref6}.
+
+\section{Approach}
+The method is a declared scenario analysis. It uses no new sample and no hidden data. Every input appears in this section or in the tables. The procedure has five steps. First, fix the hot solution inventory. Second, compute ideal crystals from cooling. Third, bound each loss and gain channel. Fourth, compare bounds with the observed gap. Fifth, test sensitivity to changed assumptions. Each step uses stated criteria before any verdict \cite{ref3}.
+
+The sample is a composite teaching construction. Water mass is declared as one hundred grams. Potassium nitrate mass is declared as ninety grams. The hot temperature is declared as sixty degrees Celsius. Solubility capacity there is about one hundred and ten grams. Ninety grams therefore dissolves with capacity to spare. No undissolved solid remains in the hot state by declaration.
+
+The cooled temperature is declared as twenty degrees Celsius. Solubility capacity there is about 31.6 grams per one hundred grams of water. Dissolved salt after cooling is therefore about 31.6 grams. Ideal crystals equal ninety minus 31.6 grams. That difference is 58.4 grams of crystals. The ceiling is a difference, not the starting ninety grams \cite{ref5}\cite{ref6}.
+
+The declared recovered dry crystal mass is 52.0 grams. The declared wet cake mass is 57.0 grams. The dry shortfall is therefore 6.4 grams. Dry recovery is 89.0 percent of ideal crystals. Wet mass sits only 1.4 grams below ideal. The wet to dry difference is 5.0 grams. That difference is treated as retained liquor volatile loss on drying.
+
+Selection criteria for channels were fixed in advance. A channel must name a physical destination for the mass. It must state a numeric bound in grams. It must say whether it raises or lowers measured mass. It must identify an observable check. Channels failing those criteria were excluded from the verdict. Vague appeals to experimental error were not accepted.
+
+The data sources are standard references, not bench records. Solubility and saturation follow general chemistry treatment \cite{ref1}\cite{ref2}. Numerical capacities follow reference solubility tables \cite{ref5}\cite{ref6}. Crystallisation behaviour follows specialist crystallisation texts \cite{ref8}\cite{ref9}. Washing and drying practice follows analytical chemistry texts \cite{ref3}\cite{ref4}. No source supplies the scenario masses. Those masses are invented and labelled as such.
+
+Rounding rules were also fixed in advance. Inputs carry three significant figures where needed. Derived masses are reported to one decimal place in grams. Percentages carry one decimal place. Bounds are rounded in favour of the channel being tested. If a favoured bound still fails, rejection is strong. Conservative rounding is part of the audit ethics \cite{ref4}.
+
+The analysis compares bounds, not point guesses. Final temperature receives a sensitivity range. Evaporation receives a declared water loss range. Retained liquor is estimated from wet cake composition. Wash dissolution is bounded by cold solubility capacity. Transfer loss is the residual after bounded channels. A residual is reported as a residual, never as a measurement.
+
+Inclusion and exclusion rules keep the audit honest. Dissolved remainder, retained liquor and wash dissolution are included. Transfer loss and filter retention are included as candidates. Decomposition during gentle drying is excluded on thermal grounds. Balance error is included only as a small sensitivity term. A balance readable to one gram would blur the story. The scenario therefore declares a balance readable to 0.1 grams.
+
+Three comparison cases test the logic. Case one cools only to thirty degrees instead of twenty. Case two cools further, toward zero degrees in an ice bath. Case three loses five grams of water by evaporation while hot. Each case recomputes ideal crystals from the curve. The verdict must survive plausible case changes. If a verdict flips easily, it is reported as fragile.
+
+A protocol for a real class would add simple checks. A thermometer would record temperature at filtration. A covered vessel would limit evaporation while heating. Filtrate mass would close the liquid inventory. Drying to constant mass would test retained water. Those checks are described as evidence standards only. This article does not instruct anyone to perform them outside supervision \cite{ref3}.
+
+Evidence standards deserve one more clarification. An observation must discriminate between rival channels. Final temperature discriminates a shifted ceiling from transfer loss. Wet and dry masses discriminate retained liquor from crystals. Wash volume discriminates dissolution loss from glassware retention. Observations that fit every story decide nothing. The audit therefore ranks checks by discriminating power \cite{ref3}\cite{ref4}.
+
+The method also records what it cannot do. It cannot identify which mechanical path dominated. It cannot recover a true yield from invented masses. It cannot certify any real student result. It can rank explanations by physical capacity. That ranking is the deliverable. The next section applies it channel by channel.
+
+Uncertainty language follows the same discipline. Bounds are stated as about, under or at least. Those words carry the direction of each estimate. A bound rounded in favour of a channel is labelled generous. A residual is never dressed as a direct measurement. Readers can see which numbers are inputs. They can also see which numbers are derived. Declared inputs, derived bounds and residuals stay separate. That separation makes the scenario auditable. Without it, invented numbers could masquerade as findings.
+
+\section{Development and Discussion}
+The result is a ranking, not a single culprit. The dissolved remainder explains why recovery cannot reach ninety grams. Final temperature can explain several grams of the dry gap. Retained liquor explains the deceptively high wet mass. Wash dissolution and transfer loss can each carry gram scale mass. Evaporation pushes in the opposite direction and can hide loss. The evidence for that ranking follows in numbers \cite{ref5}\cite{ref8}.
+
+Start with the ceiling. Starting salt is ninety grams in one hundred grams of water. At twenty degrees, about 31.6 grams stay dissolved. Ideal crystals are therefore 58.4 grams. Recovered dry crystals are 52.0 grams. The gap is 6.4 grams, or 11.0 percent of ideal. Any single explanation must carry 6.4 grams. Smaller channels may contribute, but cannot close the ledger alone \cite{ref1}\cite{ref5}.
+
+The dissolved remainder is the largest inventory after crystals. It holds 31.6 grams, about thirty-five percent of starting salt. That remainder is not a loss channel in the gap. It was already excluded when ideal crystals were computed. Students who compare fifty-two grams with ninety grams double count it. Their apparent recovery would be only 57.8 percent. The correct denominator gives 89.0 percent instead. Denominator discipline changes the whole judgement.
+
+Case one shows the power of final temperature. At thirty degrees, solubility capacity is about 45.8 grams. Ideal crystals then fall to 44.2 grams. Recovered dry mass of 52.0 grams would exceed that ceiling. Such a result would prove the assumed endpoint wrong. It would also suggest evaporation or retained salt inflation. Temperature is therefore a discriminating observation, not a detail \cite{ref5}\cite{ref6}.
+
+A smaller temperature miss still matters greatly. At twenty-five degrees, capacity is roughly thirty-eight grams. Ideal crystals would be about fifty-two grams. That value matches the declared recovered mass almost exactly. A five degree endpoint error can thus explain the entire gap. No transfer loss would then be required. This sensitivity is the steep curve speaking. Small temperature errors become large mass errors \cite{ref5}.
+
+Case two cools toward zero degrees instead. Capacity there is about 13.3 grams per one hundred grams of water. Ideal crystals rise to 76.7 grams. Recovery of 52.0 grams would then be only 67.8 percent. An ice bath therefore changes the verdict completely. Reporting recovery without final temperature is meaningless here. The curve makes temperature a primary measurement.
+
+Retained mother liquor explains the wet cake. Wet mass is 57.0 grams and dry mass is 52.0 grams. The difference is 5.0 grams lost on drying. Mother liquor at twenty degrees is saturated solution. It contains 31.6 grams of salt per 131.6 grams of solution. Salt is therefore about 24.0 percent of liquor mass. Water is about 76.0 percent of liquor mass \cite{ref5}.
+
+That composition lets the retained liquor be estimated. If drying removes 5.0 grams of water, retained liquor was about 6.6 grams. Its dissolved salt portion was about 1.6 grams. After drying, that salt remains with the crystals. True filtered crystals may therefore be near 50.4 grams. The mechanical and thermal gap may approach 8.0 grams. Retained liquor masks loss while appearing as product \cite{ref3}.
+
+Washing reduces that masking, at a price. The declared wash is ten grams of cold water. At twenty degrees, ten grams of water can dissolve about 3.2 grams of salt. A wash that reaches saturation could remove that much crystal. A quick rinse would dissolve far less. The bound is therefore between near zero and about 3.2 grams. Wash practice decides where inside that range reality sits \cite{ref3}\cite{ref4}.
+
+Cold wash water shrinks the dissolution bound. At zero degrees, ten grams of water dissolve about 1.3 grams. Chilled washing thus protects crystals better. It also removes mother liquor film less warmly, but still dilutes it. Saturated wash solution would protect crystals almost completely. Each option trades purity, recovery and complexity differently. The ledger makes that trade visible in grams.
+
+Transfer loss can also carry gram scale mass. Crystals coat beaker walls, rods, funnels and filter paper. A few grams spread across those surfaces is plausible in this scale. Scraping and rinsing with mother liquor would reduce the loss. Rinsing with pure water would dissolve some recovered solid. Analytical practice balances those competing effects carefully \cite{ref3}. The scenario declares no surface record, so the channel stays open.
+
+Filter retention is part of that mechanical family. Fine crystals lodge inside paper fibres. Some pass through as suspended fines into filtrate. A cloudy filtrate would signal escaping crystals. A clear filtrate would weaken that candidate. Crystal size from cooling rate controls both behaviours. Rapid cooling makes fines and retention more likely \cite{ref8}\cite{ref9}.
+
+Case three tests evaporation while hot. Suppose five grams of water escape before cooling. Water mass falls to ninety-five grams. Capacity at twenty degrees falls proportionally to about 30.0 grams. Ideal crystals rise from 58.4 to about 60.0 grams. The gap then grows to about 8.0 grams. Evaporation cannot explain a shortfall. It makes the shortfall harder to explain \cite{ref3}.
+
+Evaporation can still distort judgement in the other direction. A student who ignores evaporation uses the lower ceiling. Recovery then looks better than it truly is. Retained liquor can add the same flattering effect. Two flattering errors can cancel a real mechanical loss. A recovery near one hundred percent may be accidental. Sign discipline is therefore essential in the tables.
+
+Balance readability sets a floor under every claim. A balance readable to 0.1 grams gives a gap near 6.4 plus or minus 0.2 grams. The ranking survives that uncertainty easily. A balance readable only to one gram would blur the ledger. Temperature uncertainty would still dominate the error budget. Precision in mass cannot rescue missing temperature. Each measurement must match the claim being made \cite{ref4}.
+
+Solubility table uncertainty behaves more gently. Suppose the twenty degree capacity is really 32.6 grams. Ideal crystals fall by one gram to 57.4 grams. The gap shrinks to 5.4 grams. Suppose capacity is really 30.6 grams instead. Ideal crystals rise to 59.4 grams. The gap grows to 7.4 grams. Either way, temperature and recovery channels remain gram scale. Table choice does not rescue a single channel story \cite{ref6}.
+
+Starting mass uncertainty adds a smaller term. A one gram error in starting salt shifts ideal crystals by one gram. A one gram error in water mass shifts capacity by about 0.3 grams. Weighing discipline therefore matters, but temperature matters more. The steep curve amplifies thermal error above weighing error. That ranking guides where care should be spent first.
+
+Cooling rate links several channels together. Slow cooling grows larger crystals with less retained liquor. It also gives equilibrium time to be approached. Fast cooling creates fines, clogging and supersaturation surprises. The same final temperature can thus give different recoveries. Rate records belong in a crystallisation report beside endpoint temperature \cite{ref8}\cite{ref9}.
+
+Seeding is another discriminating variable. A seed crystal can start growth before deep supersaturation builds. Growth then proceeds more orderly during cooling. Without seeding, sudden nucleation can shower fines. Those fines retain liquor and pass filters more readily. The scenario declares no seeding record. That silence limits how far the residual can be split.
+
+Impurity behaviour completes the purity picture. Impurities that stay dissolved concentrate in mother liquor. Retained liquor then deposits them during drying. Washing removes that film but dissolves product. Recrystallisation yield and purity therefore pull against each other. A second recrystallisation would raise purity and lower recovery further. Each pass leaves another dissolved remainder behind \cite{ref3}\cite{ref4}.
+
+Sensitivity checks confirm the ranking. A five degree warmer endpoint explains the whole gap. Ten grams of wash water can explain up to half the gap. Retained liquor hides about 1.6 grams of true loss. Evaporation widens rather than narrows the gap. No plausible adjustment makes the dissolved remainder a gap channel. It was excluded by the ceiling definition itself.
+
+A reporting template follows naturally from the ledger. State water mass and starting salt mass. State hot and final temperatures at filtration. State the solubility values and table used. State wet mass only as a retained liquor diagnostic. State dry mass after constant mass is reached. Record wash amount and wash temperature. Then report recovery with its residual channel named. Such a report can be audited by any reader \cite{ref3}\cite{ref4}.
+
+Teaching value follows from that robustness. Students can compute ideal crystals in one subtraction. They can estimate retained liquor salt in two more lines. The residual then demands a physical destination. That demand turns error discussion into evidence discussion. Thermometer, filtrate clarity and constant dry mass each testify differently. The class learns to ask where matter went. That question is conservation of matter in working form.
+
+Limits must stay visible. The scenario is invented, so no real recovery was measured. Crystal size distribution was not modelled in detail. Activity corrections were neglected at these concentrations. Impurity effects were bounded qualitatively, not solved. Those simplifications are acceptable for ranking channels. They would not support a research grade crystallisation claim. The article claims a teaching audit, nothing more \cite{ref8}\cite{ref9}.
+
+A final check concerns sign discipline. Warmer endpoint lowers ideal crystals and shrinks the gap. Evaporation raises ideal crystals and widens the gap. Retained liquor raises measured dry mass after drying. Washing lowers recovered crystals while raising purity. Adding channels without signs produces nonsense. The ledger keeps signs explicit in the tables. That habit transfers to every crystallisation exercise. It also transfers to synthesis yields beyond salt recovery.
+
+Comparison with sodium chloride sharpens the lesson once more. Its solubility changes little between cold and hot water. Cooling crystallisation therefore recovers very little sodium chloride. Evaporation, not cooling, is its usual crystal route. Potassium nitrate rewards cooling because its curve is steep. Method choice must follow the specific solubility curve. That is the chemical moral beneath the arithmetic \cite{ref1}\cite{ref5}.
+
+\section{Conclusion}
+The missing grams were never missing matter. The objective was to separate a solubility ceiling from recovery loss. The approach used a declared cooling crystallisation ledger with bounded channels. The result is clear. About 31.6 grams stay dissolved by design at twenty degrees. Ideal crystals are 58.4 grams, not ninety grams. Recovered dry crystals of 52.0 grams give 89.0 percent recovery.
+
+Therefore, a crystal yield is a recovery statement. It is not a direct reading of how much salt existed. Final temperature can shift the ceiling by grams per degree range. Retained mother liquor can hide true loss inside dry mass. Washing can dissolve grams while improving purity. Conservation holds across crystals, liquor, filter and glassware.
+
+This contribution extends a familiar hot and cold solubility theme. The new approach asks every explanation to state its gram capacity. Channels too small are retired with numbers, not opinions. Channels large enough earn observable checks. Thermometer reading, wash record and constant dry mass become evidence. That habit is the transferable skill.
+
+Reporting habits are the practical legacy. A yield without a ledger invites false conclusions. A yield with bounds, signs and temperatures invites improvement. Students can then target the dominant channel next time. Slower cooling, colder washing and patient drying each address a named loss. Improvement becomes a plan rather than a hope.
+
+The scenario remains invented and declared. No bench work was performed for this article. Real classes should follow local supervision and safety rules. Within those limits, the ledger offers honest language for crystallisation. Report the ceiling, the dry recovery and each loss channel. Then six missing grams become a lesson, not an embarrassment.
+
+The ledger also changes how success is described. A recovery of 89.0 percent is not a failed dissolution. It is a measured arrival rate for solid crystals. The remaining salt has named destinations and bounds. Dissolved remainder is quantified and retired from the gap. Mechanical destinations remain open for better technique. That description is more useful than a bare percentage. It tells the next attempt exactly where to improve.
+
+Students often ask whether salt was destroyed. The audit gives a calmer and stronger answer. Salt moved into mother liquor, films and washings. Water and dissolved salt moved into the wet cake temporarily. Each movement has a sign and a size. Conservation survives because destinations are named. Cooling crystallisation thus teaches two lessons at once. It teaches solubility chemistry and honest accounting. Both lessons belong in a chemistry classroom.
+
+Future versions could add measured filtrate mass. They could weigh rinsings from each glass surface. They could track drying mass over time. Those additions would split the residual further. They would not change the ceiling verdict. Dissolved remainder would remain excluded from the gap. The ranking is stable enough to guide that work. Good audits invite refinement without collapsing.
+
+One sentence can carry the whole method. Name the ceiling, bound each channel, keep the signs. Then let the residual point to physical destinations. That sentence fits crystallisation, precipitation and separations. It also fits any school mass balance exercise. The habit is small, portable and strict. It turns disappointment at the balance into diagnosis. Diagnosis is where better chemistry begins. The ledger closes with destinations named, bounds stated and recovery distinguished from solubility in every reported percentage. That is the honest final accounting.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented scenario inventory and ideal crystal ceiling for cooling potassium nitrate solution. Source: Declared composite teaching scenario computed in this article; no crystallisation was performed.}\begin{tabularx}{\linewidth}{>{\hsize=1.028\hsize\raggedright\arraybackslash}X>{\hsize=0.809\hsize\raggedright\arraybackslash}X>{\hsize=1.163\hsize\raggedright\arraybackslash}X}\toprule Quantity & Declared value & Derived amount \\ Water mass & 100 g & basis for solubility capacity \\ Potassium nitrate dissolved hot & 90.0 g at 60 C & capacity about 110 g, fully dissolved \\ Solubility capacity at 20 C & 31.6 g per 100 g water & 31.6 g stays dissolved \\ Ideal crystals on cooling & 90.0 minus 31.6 g & 58.4 g crystals \\ Recovered dry crystals & declared weighing & 52.0 g, recovery 89.0 percent \\ Wet cake before drying & declared weighing & 57.0 g, drying difference 5.0 g \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Signed mass ledger for the 6.4 gram dry crystal shortfall. Source: Declared composite teaching scenario computed in this article; no crystallisation was performed.}\begin{tabularx}{\linewidth}{>{\hsize=1.107\hsize\raggedright\arraybackslash}X>{\hsize=0.947\hsize\raggedright\arraybackslash}X>{\hsize=0.947\hsize\raggedright\arraybackslash}X}\toprule Channel & Sign on measured mass & Bound in grams \\ Dissolved remainder at 20 C & excluded from ceiling & 31.6 stays in mother liquor \\ Endpoint at 25 C instead of 20 C & lowers ideal crystals & ideal falls to about 52 g \\ Retained mother liquor, about 6.6 g & raises dry mass after drying & about 1.6 g deposited salt \\ Wash water, 10 g at 20 C & lowers recovered crystals & up to about 3.2 if saturated \\ Evaporation of 5 g water while hot & raises ideal crystals & ideal rises to about 60.0 g \\ Transfer and filter retention & lowers recovery & residual, gram scale \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Dissolved hot: 90.0 g KNO3 in 100 g water at 60 C; capacity about 110 g per 100 g water\end{equation}
+\begin{equation}Capacity at 20 C: 31.6 g KNO3 per 100 g water stays dissolved\end{equation}
+\begin{equation}Ideal crystals: 90.0 g - 31.6 g = 58.4 g\end{equation}
+\begin{equation}Dry recovery: 52.0 g / 58.4 g x 100 = 89.0 percent; gap = 6.4 g\end{equation}
+\begin{equation}Wrong denominator check: 52.0 g / 90.0 g x 100 = 57.8 percent\end{equation}
+\begin{equation}Mother liquor salt fraction: 31.6 / (100 + 31.6) x 100 = 24.0 percent\end{equation}
+\begin{equation}Retained liquor from 5.0 g drying loss: 5.0 / 0.760 = 6.6 g liquor; salt = 6.6 x 0.240 = 1.6 g\end{equation}
+\begin{equation}Wash bound: 10 g water x 31.6 g per 100 g water = 3.2 g maximum dissolution at 20 C\end{equation}
+\begin{equation}Ice bath case: 90.0 g - 13.3 g = 76.7 g ideal crystals at 0 C\end{equation}
+\begin{equation}Evaporation case: 95 g water x 0.316 = 30.0 g dissolved; ideal = 90.0 - 30.0 = 60.0 g\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; all masses, temperatures and recovered amounts are invented declared composite teaching constructions, and no crystallisation was performed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Flowers, P.; Theopold, K.; Langley, R.; Robinson, W. R. (2019). Chemistry 2e. \textit{OpenStax, Rice University}. \url{https://openstax.org/details/books/chemistry-2e}
+\bibitem{ref2} Atkins, P.; de Paula, J.; Keeler, J. (2018). Atkins' Physical Chemistry, 11th edition. \textit{Oxford University Press}. \url{https://global.oup.com/}
+\bibitem{ref3} Skoog, D. A.; West, D. M.; Holler, F. J.; Crouch, S. R. (2014). Fundamentals of Analytical Chemistry, 9th edition. \textit{Cengage Learning}. \url{https://www.cengage.com/}
+\bibitem{ref4} Harris, D. C.; Lucy, C. A. (2020). Quantitative Chemical Analysis, 10th edition. \textit{Macmillan Learning}. \url{https://www.macmillanlearning.com/}
+\bibitem{ref5} Seidell, A.; Linke, W. F. (1958). Solubilities of Inorganic and Metal-Organic Compounds. \textit{American Chemical Society}. \url{https://pubs.acs.org/}
+\bibitem{ref6} Rumble, J. R. (ed.) (2018). CRC Handbook of Chemistry and Physics, 99th edition. \textit{CRC Press, Taylor and Francis}. \url{https://www.taylorfrancis.com/}
+\bibitem{ref7} National Center for Biotechnology Information (2024). PubChem Compound Summary for CID 24434, Potassium nitrate. \textit{PubChem}. \url{https://pubchem.ncbi.nlm.nih.gov/compound/24434}
+\bibitem{ref8} Mullin, J. W. (2001). Crystallization, 4th edition. \textit{Butterworth-Heinemann}. \url{https://www.elsevier.com/}
+\bibitem{ref9} Myerson, A. S. (ed.) (2002). Handbook of Industrial Crystallization, 2nd edition. \textit{Butterworth-Heinemann}. \url{https://www.elsevier.com/}
+\bibitem{ref10} International Union of Pure and Applied Chemistry (2019). Compendium of Chemical Terminology, Gold Book: solubility. \textit{IUPAC}. \url{https://goldbook.iupac.org/}
+\end{thebibliography}
+\end{document}
