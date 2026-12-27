@@ -1,0 +1,233 @@
+{
+  "slug": "leaf-pigment-paper-chromatography-chlorophyll-ratio-rf-overlap-audit-chemistry",
+  "title": "The Rainbow That Cannot Weigh: Auditing Leaf Pigment Bands on Filter Paper",
+  "abstract": "A green leaf extract separated on filter paper seems to offer a simple chemical portrait. Coloured bands appear at different heights, and each band receives a pigment name. The objective of this article is to audit what such a strip can and cannot prove. The approach is a declared numerical model, with no laboratory extraction performed for this study. Retention factors, band widths, solvent front marking, extraction losses and colour based naming are examined in one ledger. The analysis shows that a front marking error of five millimetres changes every retention factor. It also shows that two nearby bands can merge when their widths exceed their separation. Band darkness alone cannot give a chlorophyll ratio, because extinction coefficients differ by pigment and solvent. Spectrophotometric equations exist precisely because visual intensity is not a calibrated concentration scale [1][2]. The conclusion is that paper chromatography is strong for separation and comparison under fixed conditions. It is weak as a stand alone measure of pigment amount or leaf health. A defensible school report therefore states solvent, distances, widths, replicates and uncertainty. It names bands cautiously and reserves quantity claims for calibrated absorbance measurements.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Chemistry"
+  ],
+  "keywords": [
+    "paper chromatography",
+    "leaf pigments",
+    "chlorophyll ratio",
+    "retention factor",
+    "band resolution",
+    "extraction artefact"
+  ],
+  "published_at": "2026-12-27T01:21:05Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A strip of filter paper can turn a crushed leaf into a small rainbow. The extract starts as a dark green spot near the lower edge. Solvent climbs through the fibres and carries pigments at different speeds. Yellow, orange and green bands separate along the wet path. The display is beautiful, cheap and chemically instructive. It also invites a quiet overclaim. Students may read the darkest green band as the most abundant pigment. They may name every band with certainty from colour alone. They may compare two leaves by eye and declare one healthier. This article audits those three readings with declared numbers.\n\nThe underlying chemistry is real and well documented. Chlorophylls and carotenoids absorb light in distinct spectral regions. Their amounts in extracts are normally measured by absorbance, not by eye [1]. Solvent choice changes peak positions and extinction coefficients in those measurements [2]. Paper chromatography adds a second physical principle, namely differential migration. A pigment moves according to its affinity for paper and solvent. More soluble and less adsorbed compounds travel farther with the front. Less soluble or more adsorbed compounds remain closer to the origin. Separation therefore reports interaction with a chosen system. It does not directly report concentration in the original leaf.\n\nThat distinction matters in a school investigation. The Brazilian curricular skill EM13CNT301 concerns scientific investigation in chemistry. It asks learners to formulate hypotheses and test them with evidence. A leaf pigment strip fits that skill very naturally. The hypothesis might concern shade leaves, old leaves or different species. The evidence, however, must match the strength of the claim. A visible band supports presence under stated conditions. A measured distance supports a retention factor under stated conditions. A darker band supports only a darker appearance on that strip. Turning appearance into amount requires calibration that the strip lacks.\n\nThree familiar errors hide inside an otherwise good experiment. The first error is geometric. The solvent front is marked late, or the origin is measured loosely. Every retention factor then shifts, even when the bands are clear. The second error is optical. Band width and overlap decide whether two pigments are resolved. A single broad green zone may contain two unresolved compounds. The third error is quantitative. Pigments differ in colour strength per mole and per gram. Equal darkness therefore does not mean equal amount. Each error is small enough to ignore in a demonstration. Together they can reverse a comparison between two leaves.\n\nThis article separates those errors instead of treating the strip as one verdict. It uses a declared numerical model rather than new laboratory work. The model assumes a solvent front at one hundred millimetres. Four pigment bands are placed at textbook style distances for illustration. Band widths, marking errors and extraction losses are then varied one at a time. The purpose is not to publish new pigment data. The purpose is to show which conclusions survive plausible imperfections. A conclusion that survives is fit for a school report. A conclusion that collapses needs a better method or a weaker sentence.\n\nThe audit follows a simple rule throughout. Every number in the model is declared before it is used. No invented distance is presented as a measurement from a real leaf. Literature values are used only for principles and measurement context. Where typical pigment behaviour is mentioned, it is labelled as typical. Where a scenario is calculated, the inputs appear beside the result. This discipline mirrors good analytical practice in any laboratory. A result without its conditions cannot be checked by another reader. A strip without solvent, timing and distances has the same defect.\n\nReaders should therefore expect a defence of the experiment, not an attack. Paper chromatography remains an excellent first separation technique. It needs little equipment and reveals mixtures within minutes. It teaches polarity, adsorption and solvent choice in visible form. It also teaches the limits of qualitative evidence, if taught honestly. The strongest lesson may be the difference between seeing and measuring. Colour shows that something is there and roughly where it travelled. Quantity demands a calibrated response, a known path and a stated uncertainty. Keeping those verbs apart protects both the chemistry and the conclusion.\n\nThe same caution applies to digital photographs of strips. A phone camera adjusts exposure and white balance automatically. Two strips photographed separately may receive different processing. Saturation enhancement can deepen green bands without changing chemistry. Cropping can remove the scale that makes distances checkable. A photograph is therefore evidence only with fixed settings and a ruler. Otherwise it is an illustration of the result, not the result itself. Students often trust images more than numbers. This experiment can teach the opposite habit. The image must carry its measurement conditions with it.\n\nThere is also a historical reason to respect the technique. Chromatography grew from pigment separation on adsorbent columns. The name itself recalls colour writing with separated bands. Modern analytical chemistry still uses the same distribution principle. Gas and liquid chromatography add pumps, columns and calibrated detectors. Paper chromatography keeps the principle and removes the instrumentation. That removal is pedagogically valuable and analytically costly. Students see the principle without electronic mediation. They also lose the detector calibration that makes quantity possible. Naming both sides of that trade is honest teaching."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Leaf colour comes mainly from chlorophylls and carotenoids in chloroplasts. Chlorophyll a is the principal pigment of photosynthetic reaction centres. Chlorophyll b is an accessory pigment in light harvesting complexes. Carotenes and xanthophylls absorb in blue and blue green regions. They also protect the apparatus against excess excitation energy. Pigment composition therefore reflects both capture and protection functions. A shade leaf and a sun leaf may invest differently. An ageing leaf may lose chlorophyll faster than carotenoids. Such changes explain autumn colour in many temperate species. They also explain why a yellow band can persist after green fades.\n\nQuantitative pigment analysis has a long spectrophotometric tradition. Wellburn derived equations for chlorophylls and total carotenoids in several solvents [1]. The equations use absorbance at selected wavelengths and known coefficients. Lichtenthaler and Buschmann reviewed measurement and characterisation by visible spectroscopy [2]. Porra and coauthors refined extinction coefficients for chlorophylls in buffered aqueous acetone [3]. These works share one central warning for students. Coefficients belong to a solvent, a wavelength and an instrument bandwidth. Borrowing a coefficient from another solvent introduces systematic error. Visual band darkness has no coefficient at all. It is an uncalibrated signal shaped by many uncontrolled factors.\n\nLight harvesting research adds a second caution about ratios. Croce and van Amerongen reviewed natural strategies for photosynthetic light harvesting [4]. Antenna complexes bind specific pigment combinations in protein environments. The chlorophyll a to b ratio reflects complex composition, not simply greenness. A leaf may change that ratio while total chlorophyll stays similar. Another leaf may keep the ratio while total pigment falls. A paper strip cannot distinguish those two biological stories. Its green bands merge chemistry, extraction yield and loading volume. Biological interpretation therefore needs independent measurement. Otherwise a pleasing colour gradient becomes a false physiological diagnosis.\n\nCarotenoids illustrate the naming problem on a strip. Beta carotene is a hydrocarbon carotenoid with no oxygen atoms [5]. Xanthophylls are oxygenated relatives and interact differently with polar surfaces. On paper with a largely nonpolar solvent, carotene usually travels far. Xanthophylls commonly remain below carotene but above chlorophylls. Chlorophyll a usually travels ahead of chlorophyll b in classic systems. That ordering is useful, but it is system dependent. Change the solvent polarity and the spacing changes. Change the paper, humidity or temperature and migration changes again. A band name borrowed from a textbook diagram is therefore provisional.\n\nChromatographic theory explains why position and amount are different variables. Migration depends on distribution between stationary and mobile phases. Blankenship summarises pigment properties within photosynthesis research and teaching [6]. Analytical chemistry texts formalise retention, resolution and band broadening [7]. A compound may be abundant yet remain near the origin. Another may be scarce yet form a sharp, visible band far ahead. Band area also grows by diffusion during a long run. Loading more extract widens and darkens every band. None of those effects changes the amount originally present in the leaf. They change only how that amount is displayed.\n\nResolution gives the overlap problem a precise language. Two bands are resolved when their centres are separated relative to widths. Narrow bands can be distinguished even when centres are close. Broad bands merge into one zone despite a real centre difference. Overloading the origin is a common cause of broadening. A large wet spot also starts each band with a finite width. Uneven solvent flow adds streaks that imitate extra pigments. The eye then counts zones rather than chemical species. Counting zones is legitimate only after resolution is demonstrated. Without widths, a band count is an impression, not a measurement.\n\nExtraction introduces losses before chromatography even begins. Grinding breaks cells but exposes pigments to air and light. Chlorophyll can lose its central magnesium ion under acidic conditions. The product, pheophytin, has a duller olive colour and different migration. Plant tissue acids, heat and delay can promote that conversion. An extra olive band may therefore be an artefact of preparation. It need not have existed in the living leaf. Plant physiology texts treat pigment stability as part of method design [8]. Cold, dim and rapid extraction is not ritual. It protects the chemical identity that the strip claims to separate.\n\nFluorescence research shows how far pigment assessment can go beyond colour. Maxwell and Johnson explained chlorophyll fluorescence as a practical probe of photosynthesis [9]. A leaf can look green while photosystem function is impaired. Conversely, pigment amount and photochemical efficiency are not interchangeable. School chromatography cannot measure photosynthetic performance. It can only separate extractable pigments under chosen conditions. That limit should appear in the conclusion, not only in a footnote. A healthy looking strip does not prove a healthy leaf. A faint strip may reflect poor extraction rather than poor physiology. Method and claim must remain in proportion.\n\nReference data for individual pigments reinforce the calibration point. PubChem records chlorophyll a as a defined compound with a specific structure [10]. A defined structure permits molar mass and concentration calculations. It does not make a coloured band self quantifying. Quantity still needs a response factor for the detector being used. The human eye is a detector with nonlinear and adaptive response. Lighting, background paper and neighbouring colours shift judgement. Two observers may rank the same bands differently. Instrumental absorbance replaces that judgement with a reproducible number. The strip remains valuable, but its proper output is separation.\n\nPaper itself is an active chemical participant in the separation. Cellulose fibres carry hydroxyl groups and adsorbed water. Polar compounds interact with that surface more strongly. Solvent composition decides how effectively compounds are desorbed. A paper grade with different thickness changes flow rate. Ash content and sizing agents may alter background behaviour. Filter paper sold for filtration is not optimised for chromatography. Its convenience explains classroom use, not analytical superiority. Reporting paper type therefore matters for replication. Another class using different paper may obtain different spacing.\n\nTemperature and light continue acting after separation ends. Bands fade as pigments oxidise on the dry strip. Chlorophyll bands are especially vulnerable in bright light. A strip measured the next day may not match the fresh strip. Colours shift, edges diffuse and faint bands disappear. Immediate marking and measurement prevent that silent revision. Storage in darkness slows but does not stop change. The time between run and reading belongs in the method. Without it, replicate strips may disagree for trivial reasons. Disagreement then looks like biological variation when it is ageing.\n\nThe distinction between identity and consistency deserves emphasis. Identity normally requires comparison with an authentic standard. It may also require spectra or mass measurement for confirmation. Colour and migration together give a consistency argument. That argument strengthens when several solvent systems agree. It weakens when only one strip in one solvent is available. School reports rarely have authentic pigment standards. Their correct verb is therefore consistent with, not is. Professional analytical language uses that distinction routinely [7]. Adopting it early is scientific literacy, not excessive caution."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared scenario audit, not a laboratory report. No leaf was extracted for this article. No strip was run, photographed or measured by the author. Every distance below is an assumed input chosen for arithmetic clarity. The solvent front travels one hundred millimetres from the origin. Four band centres are assumed at forty two, fifty nine, seventy one and ninety five millimetres. Those positions imitate a common ordering from chlorophyll b to carotene. They are not claimed as universal retention values. Changing the solvent would change all four positions. The audit studies sensitivity, not the positions themselves.\n\nThe first step defines the retention factor for each band. It is the band centre distance divided by the solvent front distance. The assumed centres give values of zero point four two and zero point five nine. The remaining values are zero point seven one and zero point nine five. The second step perturbs the front marking by five millimetres. That error imitates marking the front after evaporation has begun. It also imitates reading the wet edge through a translucent strip. Each retention factor is then recalculated with the same band centres. The comparison isolates geometry from chemistry. Nothing about the leaf changes in that recalculation.\n\nThe third step examines resolution between the two green bands. Their centres are seventeen millimetres apart in the model. Band widths are varied from eight to twenty millimetres each. Resolution is calculated from centre separation and average width. A value near one point five is a common baseline separation guide in chromatography [7]. Lower values indicate partial overlap, even when two maxima remain visible. The criterion is used here as a teaching guide, not a law. Paper bands have diffuse edges, so width itself needs a rule. The model therefore states width as the visible coloured extent. Another rule would give another resolution from the same strip.\n\nThe fourth step tests the darkness fallacy with a simple loading model. Two extracts are assumed to contain the same pigment ratio. One extract is loaded at twice the volume of the other. Its bands are darker and usually wider, despite identical composition. A second comparison reverses the trap. Two pigments are present in equal molar amounts. Their visible darkness differs because absorption strengths differ by pigment [1][2]. The model does not assign fake extinction values to paper bands. It uses the literature principle that response factors differ. That principle alone defeats direct ratio reading from darkness.\n\nThe fifth step follows extraction and degradation losses. A fraction of chlorophyll is assumed to convert to pheophytin before loading. Scenarios of zero, ten and twenty five percent conversion are compared. The converted fraction is treated as leaving the original green band. It may appear elsewhere as an olive zone or diffuse stain. The audit asks how a student would misread that pattern. A weaker chlorophyll band could be blamed on the leaf. An extra band could be counted as a native pigment. Both readings would confuse preparation history with leaf composition. Rapid cold extraction is the preventive control [8].\n\nSelection criteria for literature were relevance and measurement authority. Spectrophotometric equations and pigment reviews were preferred over anecdotal protocols. A compound database entry was used only for identity context [5][10]. Textbook sources were used for chromatographic and physiological principles [6][7][8]. No source was used to invent a universal retention factor table. That exclusion is deliberate and important. Retention depends on paper, solvent, temperature and chamber saturation. Publishing one table without those conditions would repeat the audited error. The analysis instead compares scenarios within one fixed system. Internal comparison is where the strip is strongest.\n\nThe protocol for a defensible classroom version follows from the audit. Students record solvent composition, paper type and chamber conditions. They mark the origin and front immediately at removal. They measure band centres and visible widths with a ruler. They run at least two strips from the same extract. They load equal volumes with the same applicator. They keep extraction cold, dim and brief. They photograph strips beside a scale under fixed lighting. They report retention factors with an uncertainty range. They name bands as consistent with known pigments, not proven identities. Those steps convert a demonstration into an investigation.\n\nExclusion rules also belong in that protocol. A strip with a tilted front is excluded from retention comparison. A strip touched by solvent above the origin is excluded entirely. A streaked lane is not counted for band number. A strip left unmarked until dry is not used for retention factors. Excluding flawed strips is not hiding inconvenient data. It is applying criteria declared before interpretation. The excluded count should still be reported. Readers then know how many attempts produced the analysed strips. That transparency separates investigation from selecting the prettiest rainbow.\n\nUncertainty was treated as a range rather than a single error bar. Front marking was varied in both directions by the same amount. Band width was varied across narrow, moderate and overloaded cases. Conversion to pheophytin was varied from none to one quarter. Loading was doubled while composition was held constant. Each perturbation changed one variable at a time. That design shows which conclusions are fragile and which survive. Combined errors would be larger, so the audit is conservative. Real classroom strips often combine several imperfections at once. A conclusion failing under one perturbation needs no combined test.\n\nData recording in the model follows the proposed classroom protocol. Distances are recorded in millimetres from a common origin. Widths are recorded as visible coloured extent along the lane. Retention factors are reported to two decimal places at most. Extra decimal places would imply ruler precision that does not exist. Replicate values are summarised by range, not false exactness. Excluded strips are counted with their exclusion reason. Photographs include a scale and fixed lighting where possible. Those conventions make the audit reproducible by another class. They also make disagreement diagnosable instead of mysterious."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The front marking scenario shows a surprisingly large geometric effect. With the front at one hundred millimetres, the green bands sit at zero point four two and zero point five nine. If the front is marked at ninety five millimetres, both values rise. They become about zero point four four and zero point six two. If the front is marked at one hundred and five millimetres, both values fall. They become about zero point four zero and zero point five six. The band centres never moved during those recalculations. Only the denominator changed, yet identification tables would shift. A student comparing against fixed literature values could misname a band. Within one strip, ordering survives the error. Across strips, absolute retention comparison does not.\n\nRelative spacing is more robust than absolute position. The ratio of the two green band distances stays constant under front error. Their order also stays constant when the front is misread. A report can therefore claim separation and ordering with confidence. It should claim absolute identity more cautiously. Co running a known standard would strengthen identification. Without a standard, colour plus order gives a plausible assignment. Plausible is the correct scientific word for that evidence. Textbooks often present the assignment as settled because teaching needs clarity. An investigation report should restore the missing qualifier. The qualifier costs nothing and prevents a false certainty.\n\nResolution calculations expose the second weakness. Centres seventeen millimetres apart sound comfortably separated. With eight millimetre widths, resolution is about two point one. The two green bands are then clearly distinct zones. With fourteen millimetre widths, resolution falls to about one point two. The bands overlap at their edges and the valley becomes shallow. With twenty millimetre widths, resolution is about zero point eight five. The strip may show one broad green region with a darker core. A student could report one chlorophyll instead of two. The chemistry did not change between those scenarios. Only loading, diffusion and run time changed the display.\n\nOverloading is the most controllable cause of that merging. A concentrated extract tempts students to load a large spot. The spot dries into a wide origin before solvent is added. Each band inherits that starting width. Diffusion then widens bands throughout the run. A longer run increases centre separation but also increases broadening. There is therefore an optimum run length for a given system. Stopping too early leaves centres close together. Running too long lets the front approach the paper edge. It also gives volatile solvent more time to evaporate unevenly. Method optimisation is a balance, not a race to the top.\n\nThe loading scenario defeats darkness comparisons between leaves. Suppose two extracts have identical pigment composition. One strip receives twice the loading volume of the other. Its bands will generally look darker and wider. A naive report calls that leaf richer in chlorophyll. The correct report calls the loading unequal. Equalising volume is necessary but still not sufficient. Extraction efficiency may differ between tough and soft leaves. Leaf mass, solvent volume and grinding time must also match. Even then, darkness remains an uncalibrated response. Replicates can show consistency of appearance under fixed loading. They cannot convert appearance into concentration without standards.\n\nDifferent pigments add a further response problem. Chlorophylls absorb strongly in blue and red regions. Carotenoids absorb mainly in blue and blue green regions. Human vision is most sensitive near green yellow wavelengths. Perceived darkness therefore mixes absorption with eye sensitivity. A yellow band may look pale despite substantial amount. A green band may look strong because the eye and background cooperate. Spectrophotometric equations avoid that mixture by choosing wavelengths [1]. They also use coefficients measured for each pigment and solvent [3]. The strip offers no equivalent correction. Ranking pigment amounts by band darkness is thus doubly unjustified.\n\nDegradation scenarios show how preparation can invent a pigment story. With no conversion, the green bands reflect the loaded chlorophylls. With ten percent conversion, those bands weaken modestly. An olive tint may appear and be dismissed as background. With twenty five percent conversion, the change becomes conspicuous. Students may report a new pigment in stressed leaves. They may instead report chlorophyll loss in the living tissue. Both claims could arise from delay on a warm bench. Acidic cell sap released during grinding accelerates the risk. The control is procedural, namely cold, dim, rapid and neutral extraction. Reporting extraction time is therefore part of the result.\n\nSolvent choice ties all these effects together. A more polar solvent moves chlorophylls farther and may compress spacing. A less polar solvent may leave green bands near the origin. Carotene, being nonpolar, responds differently from oxygenated xanthophylls [5]. Chamber saturation controls evaporation from the paper surface. An unsaturated chamber can distort the front and band shape. Temperature changes viscosity, evaporation and distribution equilibria. Humidity changes paper water content and adsorption. None of these variables appears in a simple band photograph. A caption naming only the leaf species is incomplete. The system is part of the measurement and must travel with it.\n\nComparison between species needs even stricter discipline. Leaves differ in thickness, water content and ease of grinding. Equal fresh mass does not guarantee equal extracted pigment. Equal extract volume does not guarantee equal recovery. A waxy leaf may release pigment slowly into the solvent. A soft leaf may release pigment and acids quickly. The resulting strips compare extraction behaviour as well as composition. That comparison can still be interesting if named honestly. It becomes misleading when renamed as leaf pigment content. Dry mass basis and exhaustive extraction would improve the claim. Absorbance measurement would then quantify what extraction recovered [2].\n\nThe audit also clarifies what a good hypothesis looks like. A weak hypothesis says shade leaves are greener and healthier. A testable hypothesis predicts band order and relative spacing under fixed conditions. A stronger quantitative hypothesis predicts chlorophyll ratio from absorbance. Each hypothesis demands a different instrument and uncertainty statement. Paper chromatography can test the separation prediction directly. It can support the ratio prediction only as a preliminary screen. Fluorescence would be needed for photosynthetic function claims [9]. Matching hypothesis to method is the core investigative skill. That matching is exactly what EM13CNT301 should reward in assessment.\n\nAssessment rubrics can reinforce the honest reading. Marks should reward solvent, distances, widths and replicate reporting. Marks should reward uncertainty ranges for retention factors. Marks should reward cautious band naming without standards. Marks should not reward the darkest strip as the best result. A merged green zone, properly discussed, may show deeper understanding. It reveals resolution limits instead of hiding them. A tilted front, excluded by declared criteria, also shows judgement. The prettiest rainbow is not automatically the best science. Evidence quality, not colour intensity, should carry the grade. That rubric change costs no equipment and improves every conclusion.\n\nA final comparison summarises the hierarchy of claims. Presence of separable coloured compounds is strongly supported. Ordering of bands in one system is well supported. Retention factors are supported with stated marking uncertainty. Probable pigment identity is supported by colour, order and standards. Pigment amount is not supported by darkness alone. Chlorophyll ratio is not supported without calibration. Leaf health is not supported by the strip at all. Each step down that hierarchy needs additional method. Recognising the hierarchy is not pedantry. It is the difference between an investigation and a coloured assertion.\n\nReplicates change the meaning of a single striking strip. One strip may show four bands by fortunate loading. Its replicate may merge the green bands through slight overloading. Reporting only the first strip hides method variability. Reporting both strips teaches resolution as a variable outcome. The pair also estimates retention factor spread under real handling. That spread is more informative than a borrowed table value. It belongs to the actual paper, solvent and room conditions. Local uncertainty, honestly measured, beats imported precision. This principle generalises far beyond pigment chromatography.\n\nA standard lane would transform identification quality. A known chlorophyll extract beside the leaf extract anchors position. Matching colour and distance in the same chamber strengthens assignment. Running two solvent systems strengthens it further. Few schools hold purified pigment standards, however. A spinach extract is a comparison material, not a pure standard. Calling it a standard would repeat the overclaim in new form. Comparison lane is the accurate term for such material. Precision in naming controls is part of experimental design.\n\nSafety and waste also belong in a complete school method. Organic solvents used for pigment extraction are flammable. Acetone and alcohol based systems need ventilation and no flames. Small volumes reduce risk and disposal burden. Microscale strips use less solvent and less leaf material. They also shorten run time and reduce evaporation drift. Green chemistry principles favour that reduction where learning survives. Waste solvent must not enter sinks by default. Local school rules govern collection and disposal. A method ignoring safety is incomplete, however elegant its bands.\n\nThe model finally suggests a better classroom question sequence. First, can the extract be separated into distinct zones. Second, how reproducible are positions and widths across replicates. Third, which assignments remain plausible without standards. Fourth, what extra measurement would quantify pigment amount. Fifth, what evidence would address leaf function rather than composition. That sequence moves from observation to inference in controlled steps. Each step names the evidence it requires. Students then experience claim discipline as progress, not restriction. The strip becomes the beginning of investigation, not its verdict."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Paper chromatography of leaf pigments deserves its place in chemistry teaching. It makes mixture separation visible with modest materials. It connects polarity, adsorption and solvent choice in one strip. The audit shows, however, that visibility is not quantification. Front marking errors shift every retention factor on the strip. Band broadening can merge two chlorophylls into one zone. Loading and extraction differences can imitate composition differences. Degradation can create bands that the living leaf never contained. Those limits do not diminish the experiment. They define the sentences that the experiment can honestly support.\n\nA defensible report therefore states the full system and its uncertainty. It gives solvent, paper, distances, widths and replicate count. It names bands cautiously unless standards were co run. It treats darkness as appearance, never as concentration. It reserves pigment quantity for calibrated absorbance equations [1][2][3]. It reserves photosynthetic function for appropriate physiological probes [9]. Under those rules, the strip becomes strong evidence for separation. Without those rules, the same strip becomes a persuasive overclaim. The conclusion is simple enough for any classroom wall. Let the rainbow show separation, and let measurement prove amount.\n\nTeachers can implement every recommendation without new equipment. Mark the front immediately and measure widths as well as centres. Equalise loading, replicate strips and record extraction conditions. Report ranges, exclusions and cautious band assignments. Assess reasoning about resolution and uncertainty, not rainbow beauty. Those changes preserve the delight of the separation. They remove only the unjustified quantitative reading. That is the proper outcome of an audit. The experiment emerges smaller in claim and larger in credibility.\n\nThe contribution of this audit is a claim hierarchy for a familiar experiment. It separates presence, ordering, retention, probable identity and quantity into distinct evidentiary levels. That separation is the new framework offered to teachers and students. It requires no purchase, no software and no change of materials. It changes only recording, wording and assessment criteria. A class can apply it to the next strip it runs. The framework also transfers to other school separations. Ink, food colouring and soil extracts raise the same questions. Where did the band travel, how wide is it, and what may be claimed. Those three questions discipline almost any qualitative chromatography report.\n\nFuture classroom work could test the framework directly. Two classes could run identical extracts under the proposed protocol. Their retention ranges and exclusion counts could then be compared. Agreement within stated ranges would validate the recording discipline. Disagreement would locate the uncontrolled variable for discussion. Absorbance measurement could be added where a spectrophotometer exists. Students would then see calibration replace visual ranking in practice. That sequence completes the investigative arc begun by the strip. Observation raises the question, separation refines it, and measurement answers it. No single stage should be asked to do the work of all three.\n\nThat final discipline also protects students from unfair assessment. A merged band becomes analysable evidence rather than failed artistry. A cautious assignment becomes precision rather than lack of confidence. A reported exclusion becomes method rather than missing work. The rainbow remains, but its meaning is now earned. Chemistry teaching needs both wonder and warrant. This experiment, read honestly, supplies each in proper measure."
+    }
+  ],
+  "equations": [
+    "Retention factor: Rf = d_band / d_front, with both distances in millimetres from the origin",
+    "Assumed green bands: 42 / 100 = 0.42 and 59 / 100 = 0.59 at the declared front",
+    "Front marked 5 mm short: 42 / 95 = 0.44 and 59 / 95 = 0.62, with no band movement",
+    "Resolution: Rs = 2 x (d2 - d1) / (w1 + w2), for centre distances d and visible widths w",
+    "Green band resolution at 14 mm widths: 2 x 17 / (14 + 14) = 1.21, indicating partial overlap",
+    "Beer-Lambert relation for calibrated extracts: A = epsilon x c x l, at a stated wavelength and solvent"
+  ],
+  "tables": [
+    {
+      "caption": "Declared band positions and retention factors under front marking errors.",
+      "rows": [
+        [
+          "Band in model",
+          "Centre",
+          "Rf at 100 mm",
+          "Rf at 95 mm",
+          "Rf at 105 mm"
+        ],
+        [
+          "Chlorophyll b zone",
+          "42 mm",
+          "0.42",
+          "0.44",
+          "0.40"
+        ],
+        [
+          "Chlorophyll a zone",
+          "59 mm",
+          "0.59",
+          "0.62",
+          "0.56"
+        ],
+        [
+          "Xanthophyll zone",
+          "71 mm",
+          "0.71",
+          "0.75",
+          "0.68"
+        ],
+        [
+          "Carotene zone",
+          "95 mm",
+          "0.95",
+          "1.00",
+          "0.90"
+        ]
+      ],
+      "source": "Declared scenario calculation in this article; no leaf extraction or chromatography was performed."
+    },
+    {
+      "caption": "Resolution of the two green bands as visible width increases.",
+      "rows": [
+        [
+          "Width of each band",
+          "Centre separation",
+          "Resolution",
+          "Reading"
+        ],
+        [
+          "8 mm",
+          "17 mm",
+          "2.13",
+          "Clearly distinct zones"
+        ],
+        [
+          "14 mm",
+          "17 mm",
+          "1.21",
+          "Partial overlap at edges"
+        ],
+        [
+          "20 mm",
+          "17 mm",
+          "0.85",
+          "One broad merged zone"
+        ]
+      ],
+      "source": "Author calculation from the declared model using the resolution relation in the equations."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Wellburn, A. R.",
+      "year": 1994,
+      "title": "The Spectral Determination of Chlorophylls a and b, as well as Total Carotenoids, Using Various Solvents with Spectrophotometers of Different Resolution",
+      "source": "Journal of Plant Physiology",
+      "url": "https://doi.org/10.1016/S0176-1617(11)81192-2",
+      "doi": "10.1016/S0176-1617(11)81192-2",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Lichtenthaler, H. K.; Buschmann, C.",
+      "year": 2001,
+      "title": "Chlorophylls and Carotenoids: Measurement and Characterization by UV-VIS Spectroscopy",
+      "source": "Current Protocols in Food Analytical Chemistry",
+      "url": "https://doi.org/10.1002/0471142913.faf0403s01",
+      "doi": "10.1002/0471142913.faf0403s01",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Porra, R. J.; Thompson, W. A.; Kriedemann, P. E.",
+      "year": 1989,
+      "title": "Determination of Accurate Extinction Coefficients and Simultaneous Equations for Assaying Chlorophylls a and b Extracted with Four Different Solvents: Verification of the Concentration of Chlorophyll Standards by Atomic Absorption Spectroscopy",
+      "source": "Biochimica et Biophysica Acta",
+      "url": "https://doi.org/10.1016/S0005-2728(89)80347-0",
+      "doi": "10.1016/S0005-2728(89)80347-0",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Croce, R.; van Amerongen, H.",
+      "year": 2014,
+      "title": "Natural Strategies for Photosynthetic Light Harvesting",
+      "source": "Nature Chemical Biology",
+      "url": "https://doi.org/10.1038/nchembio.1555",
+      "doi": "10.1038/nchembio.1555",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Beta-Carotene Compound Summary CID 5280489",
+      "source": "PubChem Compound Summary, CID 5280489",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280489",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Blankenship, R. E.",
+      "year": 2014,
+      "title": "Molecular Mechanisms of Photosynthesis, Second Edition",
+      "source": "Wiley Blackwell",
+      "url": "https://www.wiley.com/en-us/Molecular+Mechanisms+of+Photosynthesis%2C+2nd+Edition-p-9781405189767",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Harris, D. C.; Lucy, C. A.",
+      "year": 2020,
+      "title": "Quantitative Chemical Analysis, Tenth Edition",
+      "source": "Macmillan Learning",
+      "url": "https://www.macmillanlearning.com/college/us/product/Quantitative-Chemical-Analysis/p/1319324503",
+      "database": "macmillan learning",
+      "source_site": "https://www.macmillanlearning.com/"
+    },
+    {
+      "authors": "Taiz, L.; Zeiger, E.; Moller, I. M.; Murphy, A.",
+      "year": 2015,
+      "title": "Plant Physiology and Development, Sixth Edition",
+      "source": "Sinauer Associates",
+      "url": "https://global.oup.com/academic/product/plant-physiology-and-development-9781605353265",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "Maxwell, K.; Johnson, G. N.",
+      "year": 2000,
+      "title": "Chlorophyll Fluorescence: A Practical Guide",
+      "source": "Journal of Experimental Botany",
+      "url": "https://doi.org/10.1093/jexbot/51.345.659",
+      "doi": "10.1093/jexbot/51.345.659",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Chlorophyll a Compound Summary CID 647398",
+      "source": "PubChem Compound Summary, CID 647398",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/647398",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; all distances, widths, loadings and conversion levels are invented declared scenarios, and no leaf extraction or chromatography was performed for this article.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenarios, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
