@@ -1,0 +1,357 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-4XfGRmWBPNfI
+% Published: 27 December 2026, 03:14 UTC (GMT) (2026-12-27T03:14:20Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Sealed Jar Sets the Speed Limit: An Oxygen Budget Audit for a Saltwater Iron Nail},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={saltwater iron corrosion, oxygen budget rust, mass loss ranking, chloride pitting nail, Faraday corrosion current, conservation of matter}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Sealed Jar Sets the Speed Limit: An Oxygen Budget Audit for a Saltwater Iron Nail\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 03:14 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT301 · Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+This article audits a familiar classroom hypothesis about metals corroding in salt water. The objective is to test whether a rusty iron nail, by itself, can rank corrosion speed fairly. The approach builds a declared invented ledger for one nail, salt solution, sealed headspace, dissolved oxygen and corrosion current. The result shows that about twenty nine milligrams of trapped oxygen can oxidise at most about sixty eight milligrams of iron. The same oxygen can leave roughly one hundred and eight to one hundred and thirty milligrams of retained rust product. Therefore, a heavier nail after drying does not prove that less metal was lost. The conclusion is that oxygen supply, exposed area, rust retention and cleaning losses must be named before any ranking claim. This contribution offers a new approach for teaching corrosion as a bounded electrochemical budget. The scenario is invented and declared, and no nail was corroded. The audit also separates chloride assistance from oxygen consumption, because confusing those roles makes salt appear to be the oxidant.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} saltwater iron corrosion, oxygen budget rust, mass loss ranking, chloride pitting nail, Faraday corrosion current, conservation of matter}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-4XfGRmWBPNfI} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/saltwater-iron-nail-oxygen-budget-mass-loss-ranking-audit-chemistry/})\\[3pt]
+\textbf{Published:} 27 December 2026, 03:14 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Sealed Jar Sets the Speed Limit: An Oxygen Budget Audit for a Saltwater Iron Nail. Dragonfly Journal of Chemistry. Published 27 December 2026, 03:14 UTC (GMT). \texttt{Dragonfly-4XfGRmWBPNfI}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A nail left in salt water becomes a small courtroom exhibit. Its orange coat seems to accuse the salt. Its rough surface seems to measure the damage. Its final mass seems to settle the argument. Each appearance is partly true. Each appearance also hides a separate chemical ledger. Corrosion science treats that exhibit with more caution \cite{ref1}.
+
+The usual school hypothesis sounds simple and testable. One metal is placed in salt water. Another metal is placed beside it. The class waits, watches and compares the surfaces. The metal that looks worst is declared fastest. That procedure can start a good investigation. It cannot finish one without tighter definitions \cite{ref2}.
+
+Speed needs a numerator and a denominator. The numerator may be metal lost. It may instead be rust formed. It may be current passed through local cells. It may be pit depth after one week. These quantities are related, but they are not interchangeable. A ranking can reverse when the numerator changes.
+
+The denominator matters just as much. Loss per day is not loss per square centimetre. Loss per gram of starting metal favours thin objects. Loss per exposed area favours fair surface comparison. A long nail and a short screw rarely share geometry. Equal mass therefore does not create equal exposure.
+
+Salt water adds another layer of ambiguity. Sodium chloride raises electrical conductivity. Chloride also attacks protective films at local sites. Yet chloride is not the oxidant in ordinary rusting. Dissolved oxygen usually accepts the electrons. A sealed jar can therefore starve the very reaction it displays.
+
+This article follows that oxygen budget to its limit. The focus is one invented iron nail in invented salt water. No laboratory result is claimed. No classroom measurement is reported. Every input is declared before it is used. The arithmetic then shows what such a jar could prove.
+
+The central question is deliberately narrow. How much iron can the trapped oxygen oxidise? How much rust could that iron become? How large would the equivalent corrosion current be? When would an open jar change the answer completely? Those bounds expose weak ranking language before any experiment begins.
+
+A bound is not a prediction of the actual rate. Real rusting depends on films, defects and transport. It also depends on temperature, acidity and microbial activity. The bound still has force. No mechanism inside a sealed jar can spend oxygen twice. Conservation sets a ceiling that enthusiasm cannot repeal.
+
+Three common readings fail against that ceiling. First, orange colour is treated as metal loss. Second, mass gain is treated as protection. Third, a quiet sealed jar is treated as a slow metal. Each reading confuses product, reactant and supply. The audit separates those roles one by one.
+
+The educational value lies in the separation. Students can keep the dramatic orange nail. They can also learn to ask sharper questions. Where did the oxygen come from? Which surface area was exposed? Was rust retained or brushed away? Did cleaning remove sound metal as well?
+
+Those questions connect chemistry with fair testing. They also protect a good hypothesis from a weak verdict. A hypothesis about relative speed deserves relative evidence. It needs replicates, controls and a stated endpoint. It needs the same oxygen access for every metal. Otherwise the jar, not the metal, may win the race.
+
+The article therefore makes no claim about a real nail. It claims something more modest and more durable. In the declared sealed scenario, oxygen caps iron oxidation near sixty eight milligrams. Retained rust can nevertheless add more mass than the iron lost. Any ranking ignoring those facts is underdetermined.
+
+The confusion begins with a verb that sounds precise. To corrode can mean to lose metal. It can also mean to gain a corrosion product. It can mean to weaken, to stain or to perforate. A hypothesis using that verb inherits every ambiguity. Defining the verb is therefore the first experimental act \cite{ref2}.
+
+Everyday language pushes the class toward colour. Orange is visible from across the room. Milligrams are not visible at all. Pit depth hides below a crust. Current requires instruments and patience. The easiest observation quietly becomes the official endpoint. That substitution is understandable, but it is not harmless.
+
+A photograph intensifies the same temptation. Lighting can deepen or wash out orange tones. Wet rust looks darker than dry rust. A shadow can imitate a pit. A bright reflection can hide a crack. Photographs remain useful records of appearance. They cannot weigh iron or count electrons \cite{ref1}.
+
+The sealed jar adds a second invisible actor. Air above the liquid looks like empty space. In chemical terms, it is a reactant reservoir. Its volume can exceed the dissolved oxygen inventory. Closing the lid therefore changes the experiment. The lid is part of the apparatus, not packaging.
+
+Students often treat salt as the attacking substance. That idea contains a partial truth about chloride. It misses the electron acceptor that completes rusting. Removing oxygen can slow attack despite abundant salt. Adding oxygen can revive attack without extra salt. The contrast separates catalyst-like assistance from stoichiometric consumption.
+
+A ranking claim also carries a hidden time scale. One metal may rust quickly at first. Another may accelerate after its film breaks. A third may slow as product blocks transport. The winner after one day may lose after thirty. Speed without a time window is incomplete \cite{ref1}.
+
+Surface history can matter as much as composition. A scratched coating exposes a narrow anode. A polished coupon may resist initiation longer. A previously rusted nail carries reactive deposits. Fingerprints add salts and oils to the surface. Identical labels do not guarantee identical starting states.
+
+This audit therefore treats fairness as chemistry. Fairness is not only using the same liquid. It includes oxygen access, area, contacts and cleaning. It includes the endpoint and the time window. A result can be reproducible yet still unfair. Repeating a biased jar design only stabilises the bias.
+
+A useful audit also protects the original curiosity. Students asked which metal corrodes fastest in salt water. That question deserves a better instrument, not ridicule. The oxygen budget shows how to improve the test. It keeps the nail, the jar and the drama. It removes only the unjustified certainty \cite{ref2}.
+
+The catalogue theme behind this article is scientific investigation. Its core skill is building a testable hypothesis. A testable hypothesis needs variables that can be isolated. Oxygen supply is one such variable. Exposed area is another. Naming them converts a demonstration into an investigation.
+
+\section{Theoretical Background}
+Corrosion is an electrochemical process on one surface. Iron atoms lose electrons at anodic sites. Oxygen gains electrons at cathodic sites. The metal itself carries electrons between those sites. The solution carries ions and completes the circuit \cite{ref1}. Spatial separation can be microscopic and shifting.
+
+The anodic half reaction is often written simply. Iron forms ferrous ions and releases two electrons. That equation describes metal leaving the lattice. It does not yet describe orange rust. Ferrous ions must migrate, react and precipitate elsewhere. The visible product may sit far from the pit \cite{ref3}.
+
+In near neutral aerated water, oxygen reduction dominates. Oxygen, water and electrons form hydroxide ions. Four electrons are consumed per oxygen molecule. This stoichiometry links charge, oxygen and iron. It is the hinge of the present audit. Without oxygen, another electron acceptor must be found \cite{ref4}.
+
+Ferrous hydroxide can form near the surface. Further oxidation produces ferric oxyhydroxide or hydroxide. Real rust is a mixture, not a single crystal. It may contain goethite, lepidocrocite and magnetite. It also traps water, salt and air. Its mass per iron atom therefore varies \cite{ref5}.
+
+That variability breaks a naïve mass interpretation. Iron has a molar mass near fifty six grams. Ferric hydroxide carries about one hundred seven grams per iron. Oxygen and hydrogen from the surroundings supply the difference. Retained rust can outweigh the metal consumed. The balance can rise while the nail weakens \cite{ref6}.
+
+Chloride changes the local chemistry without replacing oxygen. It increases solution conductivity strongly. It can penetrate or destabilise passive films. It can concentrate inside pits and crevices. Hydrolysis there can lower the local pH. Attack then becomes local, deep and self sustaining \cite{ref2}.
+
+Passivity complicates comparisons between different metals. Aluminium and stainless steel form thin protective oxides. Zinc can corrode preferentially and protect steel galvanically. Copper forms its own patina and releases different ions. A single colour scale cannot rank these behaviours. Each metal writes damage in a different script \cite{ref1}.
+
+Thermodynamics indicates whether corrosion is possible. Pourbaix diagrams map stability against pH and potential. They do not give the rate of attack. A metal may be thermodynamically unstable yet kinetically protected. Films and transport can slow reaction for years. Revised iron diagrams make that distinction explicit \cite{ref7}.
+
+Kinetics enters through current density. Faraday's law converts charge into moles of reaction. Current density normalises that charge by exposed area. The same total current means different local damage. Spread over a nail, it may thin the surface. Focused in a pit, it may perforate it \cite{ref4}.
+
+Oxygen transport often limits the cathodic reaction. Oxygen must dissolve, diffuse and reach the surface. Rust layers can lengthen that diffusion path. Stirring can shorten it again. A sealed headspace adds a finite reservoir above the liquid. Once spent, the cathodic reaction must slow or change \cite{ref8}.
+
+Standard data anchor the arithmetic used later. Molar masses and gas volumes are not adjustable opinions. They come from tabulated physical and chemical constants \cite{ref9}. Compound identity also matters for the salt solution. Sodium chloride is a defined substance, not generic sea flavour \cite{ref10}. Careful naming prevents silent substitutions.
+
+The theoretical picture therefore has four coupled budgets. Electrons must balance between anodic and cathodic sites. Oxygen atoms must come from somewhere finite or renewed. Iron atoms must end in metal, solution or rust. Mass on the balance must include retained product. A credible ranking respects all four budgets simultaneously.
+
+Local cells explain why rust appears in patches. Oxygen rich regions tend to support cathodic reaction. Oxygen poor crevices can become anodic. Iron then dissolves where oxygen is scarcest. Rust precipitates where ferrous ions meet oxygen and hydroxide. Cause and visible product separate in space \cite{ref1}.
+
+That separation is called differential aeration. It can attack metal under deposits and washers. It can also attack the waterline region. The submerged tip and the meniscus experience different conditions. A single average environment hides those gradients. Geometry creates chemistry before any ranking begins \cite{ref6}.
+
+Chloride migration follows the electrical field. Negative chloride ions move toward anodic pits. Metal cations accumulate inside the pit solution. Hydrolysis of those cations generates acidity. Lower pH then discourages repassivation. The pit becomes a small, aggressive chemical reactor \cite{ref2}.
+
+Rust layers are neither simple paint nor simple waste. Porous rust can hold chloride against the surface. Dense rust can slow oxygen diffusion. Cracked rust can create crevices and new anodes. The same product can protect in one regime. It can accelerate attack in another regime.
+
+Magnetite illustrates why product identity matters. Its formula contains both ferrous and ferric iron. Its mass per iron atom differs from ferric hydroxide. Its electrical conductivity also differs markedly. A conductive layer can support cathodic reaction elsewhere. Naming every brown solid as rust erases those differences \cite{ref5}.
+
+Water itself participates in the reaction. It supplies hydrogen and oxygen to hydroxide products. It also provides the ionic conduction path. Drying can therefore stop corrosion despite salt remaining. Rewetting can restart attack on the same surface. Moisture history belongs in any serious report \cite{ref8}.
+
+Carbon dioxide can modify the solution chemistry. Dissolved carbon dioxide forms weak carbonic acid. In a sealed jar, its inventory is also finite. In an open jar, exchange with air continues. The effect may be modest beside chloride attack. Modest effects still matter when differences are small.
+
+Microorganisms can add another reaction pathway. Some bacteria consume oxygen near the surface. Others produce acids or sulphide compounds. Biofilms create chemical gradients under deposits. A classroom jar is rarely sterile. Biological effects are another reason for controls and replicates \cite{ref6}.
+
+Electrochemical potential adds a further caution. Two metals can share the same solution potential. Their corrosion currents can still differ greatly. Exchange kinetics and film resistance control that difference. Potential alone therefore cannot rank speed. Current density remains the kinetic quantity of interest \cite{ref4}.
+
+Solution resistance also shapes local attack. Highly conductive salt water supports distant anodes and cathodes. Poorly conductive water confines cells to nearby sites. The same nail can therefore show different patterns. Conductivity changes geometry of attack, not only rate. That distinction matters when comparing liquids \cite{ref8}.
+
+\section{Approach}
+The scenario is invented, declared and deliberately small. One iron nail has a starting mass of five grams. Its exposed area is declared as twelve square centimetres. It sits in two hundred millilitres of salt solution. The solution contains three point five percent sodium chloride. No real object was weighed for this article.
+
+The jar is sealed with one hundred millilitres of headspace. Air in that headspace is taken as twenty one percent oxygen. Dissolved oxygen starts at eight milligrams per litre. Temperature is taken near twenty five degrees Celsius. Molar gas volume is taken as twenty four point four five litres. These are teaching inputs, not measurements \cite{ref9}.
+
+Three endpoints are calculated from the same inputs. The first is maximum iron oxidised by trapped oxygen. The second is retained rust mass from that iron. The third is iron loss implied by a corrosion current. Comparing endpoints shows where ranking language breaks. Each endpoint answers a different question.
+
+Two rust products bracket the retained mass. Ferric hydroxide gives the heavier simple product. Ferric oxyhydroxide gives a lighter dehydrated product. Real rust may fall between or outside those values. Trapped salt and water can raise it further. Flaking and rinsing can lower it sharply \cite{ref5}.
+
+Two current densities illustrate the kinetic scale. Ten microamperes per square centimetre is the gentler case. Fifty microamperes per square centimetre is the stronger case. Both act for seven declared days. Neither is presented as a measured nail current. They are arithmetic probes, not observations \cite{ref4}.
+
+An open jar is treated as a contrasting regime. Oxygen can enter from the room without a fixed cap. Evaporation can then concentrate the salt solution. Dust and microbes can also enter freely. The open case is not automatically more realistic. It is simply a different boundary condition.
+
+Controls are specified even though none were run. Distilled water would isolate the chloride contribution. Deoxygenated salt water would isolate the oxygen contribution. A sealed jar without a nail would check background change. Replicate nails would reveal scatter between nominally identical surfaces. Random placement would reduce position effects \cite{ref2}.
+
+Cleaning is treated as part of the measurement, not housekeeping. Loose rust, adherent rust and sound metal are distinct fractions. Brushing can remove all three in unknown proportions. Acid cleaning can dissolve rust and attack iron. A protocol must state the method before weighing. Otherwise two honest students obtain opposite rankings.
+
+The audit uses bounds rather than fitted rates. A bound survives many unknown microscopic details. It fails only when its boundary assumptions fail. Leakage, opening and oxygen permeation are such failures. Naming them is therefore part of the result. The conclusion travels with its conditions attached.
+
+The declared nail area deserves a short defence. Twelve square centimetres represents a modest exposed surface. Threads, head and tip would change that area. A real protocol would measure dimensions directly. It would also state whether the head was submerged. Partial immersion creates a waterline cell.
+
+The solution percentage also needs an explicit basis. Three point five percent could mean mass per mass. It could instead mean mass per volume. The difference is small for this teaching scenario. It is not small for exact replication. Units and bases belong beside every recipe \cite{ref10}.
+
+Headspace volume should be measured, not guessed. Filling the empty jar with water gives total volume. Subtracting solution volume gives the gas space. The nail displacement can also be included. Those simple steps remove a major hidden variable. They cost nothing beyond care and time.
+
+Oxygen solubility depends on temperature and salinity. Salt water holds less oxygen than fresh water. Warm water also holds less oxygen. The declared eight milligrams per litre is therefore approximate. Sensitivity checks should vary it up and down. The main conclusion survives because headspace dominates \cite{ref9}.
+
+A sensitivity table would strengthen a student report. Halving headspace would nearly halve the iron cap. Doubling solution volume would add little dissolved oxygen. Changing rust product would move retained mass substantially. Such checks show which inputs control the verdict. They also prevent false confidence in decimals.
+
+The audit deliberately avoids fitting a kinetic model. Film growth and pit initiation are stochastic processes. A fitted curve would imply knowledge the scenario lacks. Bounds require fewer and clearer assumptions. They answer whether a claim is possible. Possibility must be settled before probability is debated \cite{ref3}.
+
+The procedure follows five explicit steps in sequence. Step one defines the endpoint and selection criteria. Step two declares the sample geometry and solution recipe. Step three inventories oxygen from every source. Step four applies stoichiometric and Faraday analysis. Step five compares each endpoint against the ceiling.
+
+Inclusion and exclusion rules are stated before calculation. Retained rust is included in the balance ledger. Flaked rust is excluded from that same ledger. Dissolved iron is counted as metal loss. Cleaning loss is reported separately from corrosion loss. These rules prevent double counting between categories.
+
+The data source for constants is standard tabulation \cite{ref9}. The search for mechanisms used corrosion references \cite{ref1}. No unpublished measurement enters the analysis. No excluded observation hides behind the bound. The method is therefore reproducible from the text alone. Any reader can rerun the arithmetic with new inputs.
+
+\section{Development and Discussion}
+The salt inventory is easy to state exactly. Three point five percent of two hundred grams is seven grams. Dividing by the molar mass of sodium chloride gives about zero point one two moles. The concentration is near zero point six moles per litre. That is close to a simple seawater analogue. It is not chemically identical to seawater \cite{ref10}.
+
+Chloride is abundant compared with trapped oxygen. The jar holds roughly one hundred twenty millimoles of chloride. Trapped oxygen, calculated below, is under one millimole. Chloride can therefore assist many local events. It still cannot accept the electrons itself. Abundance in one role does not create another role \cite{ref1}.
+
+The headspace oxygen calculation sets the ceiling. One hundred millilitres of air contains twenty one millilitres of oxygen. Dividing by twenty four point four five litres per mole gives zero point eight six millimoles. That amount weighs about twenty seven point five milligrams. It is the main oxygen reservoir in the jar.
+
+Dissolved oxygen adds only a small supplement. Eight milligrams per litre in zero point two litres gives one point six milligrams. The total trapped oxygen is therefore about twenty nine point one milligrams. The headspace supplies roughly ninety four percent. A fuller jar would rust less, other things equal. That counterintuitive result deserves classroom attention.
+
+The overall ferric reaction uses three oxygen molecules. It oxidises four iron atoms in the same step. Ninety six grams of oxygen correspond to about two hundred twenty three grams of iron. Each gram of oxygen can thus oxidise about two point three three grams of iron. The ratio is fixed by stoichiometry \cite{ref3}.
+
+Multiplying twenty nine point one milligrams by that ratio gives the cap. The result is about sixty seven point seven milligrams of iron. That is roughly one point four percent of the nail. The nail would remain recognisably a nail. Its surface could nevertheless look dramatically transformed. Appearance amplifies a small mass budget.
+
+Retained rust reverses the sign of the balance. Sixty seven point seven milligrams of iron is about one point two one millimoles. As ferric hydroxide, that iron sits inside about one hundred thirty milligrams of product. As ferric oxyhydroxide, it sits inside about one hundred eight milligrams. Both products outweigh the iron consumed \cite{ref6}.
+
+Suppose every rust particle stayed attached and dry. The nail plus rust would gain about forty to sixty two milligrams. That gain would coexist with real metal loss. A student reporting mass gain as no corrosion would invert the truth. A student brushing rust away could report a loss instead. The protocol decides the headline.
+
+Partial retention creates an even wider ambiguity. If half the ferric hydroxide flaked into the solution, the gain would shrink. If salt crystallised inside the rust, the gain would grow. If drying left bound water behind, the gain would grow again. None of those changes alters the iron cap. They alter only where the products rest.
+
+The current calculation gives a second scale. Ten microamperes per square centimetre over twelve square centimetres is one hundred twenty microamperes. Over seven days, that current passes about seventy two point six coulombs. Faraday's law converts that charge to about zero point seven five millimoles of electrons \cite{ref4}.
+
+Each iron atom releases two electrons initially. The gentler current therefore dissolves about zero point three eight millimoles of iron. That amount weighs about twenty one milligrams. It sits comfortably below the oxygen cap. The sealed jar could sustain that average for a week. Oxygen would still remain at the end.
+
+The stronger current tells a different story. Fifty microamperes per square centimetre implies about one hundred five milligrams of iron in seven days. That demand exceeds the sixty eight milligram oxygen cap. The sealed jar cannot sustain that average rate. Either the current falls, oxygen enters, or another oxidant participates. The bound forces that choice \cite{ref8}.
+
+This is where a ranking can silently become unfair. One metal may sit in a jar with more headspace. Another may sit under a tighter, fuller seal. The first receives a larger oxygen allowance. It may then appear intrinsically faster. The experiment has ranked containers, not materials.
+
+Equal area matters for the same reason. A rough, threaded or pitted surface exposes more area. Its total current and total loss can rise. Its loss per square centimetre may stay ordinary. Reporting only total milligrams rewards larger objects. Reporting only percentage loss rewards smaller starting masses \cite{ref2}.
+
+Pit depth adds a third possible ranking. Chloride attack can concentrate into narrow sites. A nail may lose little total iron yet develop a deep pit. Another may lose more iron uniformly and stay stronger. Structural danger follows the deepest flaw, not the average. Colour photographs rarely reveal that distinction \cite{ref5}.
+
+Galvanic contact can overturn the intended comparison. A nail touching a copper wire forms a couple. Iron becomes the anode and corrodes faster. Zinc touching iron can sacrifice itself instead. The hypothesis then tests an electrical circuit. Naming every contact is therefore essential \cite{ref1}.
+
+Temperature and light also move the boundary. Warmer water speeds kinetics but holds less oxygen. Sunlight can warm one jar and not its neighbour. Evaporation in an open jar concentrates chloride. A windowsill race may rank microclimates. Randomisation and rotation are cheap defences.
+
+The open jar removes the oxygen ceiling. Room air continually replaces consumed oxygen. The stronger current could then persist for the week. Rust could also dry, crack and expose fresh metal. Wet and dry cycling often accelerates attack. Sealed and open results should never be pooled \cite{ref6}.
+
+A fair classroom design follows from the audit. Use replicate coupons with measured exposed areas. Fix solution volume, headspace and sealing method. Include distilled and deoxygenated controls. Photograph surfaces under the same lighting. State the endpoint before the first jar is closed.
+
+The endpoint should match the hypothesis wording. Fastest metal loss requires cleaned mass loss per area. Fastest rust appearance requires a defined visual score. Fastest perforation requires pit depth measurement. Fastest current requires electrochemical instrumentation. One observation cannot serve all four claims.
+
+Uncertainty should be reported beside every ranking. Balance resolution may be one milligram or ten. Rust retention may vary by tens of milligrams. Cleaning may remove an unknown extra amount. Those uncertainties can exceed the difference between metals. A tie within uncertainty is an honest result.
+
+The invented numbers also warn against overprecision. Sixty seven point seven milligrams depends on declared inputs. Change the headspace and the cap changes proportionally. Change the rust product and retained mass changes. The durable lesson is the structure, not the decimal. Bounds should be quoted with their assumptions.
+
+None of this makes the classroom nail useless. It makes the nail a better teacher. The orange coat opens the electrochemical story. The oxygen budget disciplines the conclusion. Students learn that a vivid phenomenon still needs accounting. That habit transfers far beyond corrosion.
+
+Consider a jar filled almost to the brim. Its headspace might be only ten millilitres. Trapped oxygen would fall to roughly four milligrams. The iron cap would fall below ten milligrams. The nail might show only faint staining. A neighbouring half empty jar could look far worse.
+
+That contrast could be misread as a metal effect. Both jars could contain identical nails and solution. Only the gas reservoir would differ. The fuller jar would appear to protect iron. The emptier jar would appear to accelerate corrosion. Container geometry would masquerade as material science.
+
+Opening the jar for daily inspection changes the budget. Each opening replaces depleted headspace air. Each inspection therefore feeds the reaction. A frequently admired nail may rust faster. The observation schedule becomes an experimental variable. Sealed means sealed, including during curiosity.
+
+Shaking the jar also changes oxygen transport. It mixes dissolved oxygen toward the surface. It can detach loose rust and expose fresh sites. It can redistribute chloride and corrosion products. A shaken jar and a still jar diverge. Handling must be standardised or avoided.
+
+The mass ledger explains a common classroom surprise. A nail can feel rougher yet weigh more. Students may suspect the balance is broken. The balance is probably reporting retained product faithfully. Iron left the metal lattice but stayed on the object. Oxygen and water joined it there.
+
+Rinsing creates another fork in the result. A gentle rinse removes salt and loose rust. A vigorous rinse removes adherent product too. Drying can crystallise remaining salt inside pores. Each choice changes mass by milligrams. The chosen choice must precede the comparison \cite{ref2}.
+
+Solution colour offers a related trap. Yellow or brown liquid suggests dissolved or suspended iron. Clear liquid does not prove that iron stayed put. Iron may sit entirely in adherent rust. Turbidity depends on particle size and settling. Colour is evidence of location, not total loss.
+
+A magnet can add a qualitative check. Magnetite rich rust responds more strongly than goethite. The test says something about product composition. It says little about total iron consumed. Qualitative checks should support, not replace, mass accounting. Each method answers its own narrow question \cite{ref5}.
+
+Comparing iron with zinc requires extra care. Zinc corrosion products are often pale and voluminous. Iron products are orange and conspicuous. Visual scoring would favour declaring iron faster. Mass loss per area might tell another story. Colour intensity is not a universal corrosion unit \cite{ref1}.
+
+Comparing iron with aluminium is harder still. Aluminium may pit beneath a dull surface. Its total mass loss can remain small. A deep pit can nevertheless perforate thin foil. Ranking by appearance would miss the failure mode. The endpoint must match the practical concern.
+
+Copper introduces a different visual language again. Green patina can form slowly in chloride environments. Copper ions can also deposit on iron surfaces. That deposition can create new galvanic sites. Mixed metal jars are therefore especially treacherous. Separate containers are a minimum safeguard \cite{ref6}.
+
+The strongest classroom conclusion may be conditional. Under sealed conditions, oxygen capped the possible loss. Under open conditions, transport and films controlled the rate. Those are two different scientific statements. Merging them into one ranking destroys information. Conditions are part of the result, not footnotes.
+
+A final sensitivity check concerns nail area. Doubling area doubles total current at fixed density. It does not change the oxygen ceiling. The stronger current case would exhaust oxygen sooner. Area and supply must therefore be reported together. Either number alone can mislead the ranking \cite{ref4}.
+
+\section{Conclusion}
+The sealed jar contains a finite oxygen allowance. In the declared scenario, that allowance is about twenty nine milligrams. It can oxidise at most about sixty eight milligrams of iron. Retained rust from that iron can weigh far more. The balance can therefore rise during genuine corrosion.
+
+That single result unsettles three easy verdicts. Orange colour does not measure metal loss directly. Mass gain does not prove protection. A quiet sealed jar does not prove a slow metal. Each verdict needs oxygen, area and cleaning information. Without them, the ranking is underdetermined.
+
+A fair hypothesis test must state its endpoint first. Metal loss, rust mass, current and pit depth are different endpoints. Exposed area and headspace must be held constant. Replicates and controls must expose ordinary scatter. Uncertainty must travel with the final ranking.
+
+The contribution is a bounded way to teach corrosion. Stoichiometry caps what trapped oxygen can do. Faraday's law connects current with iron dissolved. Product molar mass explains the misleading balance. Together they turn a rusty nail into an accounting exercise.
+
+No real nail, solution or measurement stands behind the numbers. The scenario is invented and declared throughout. Its value lies in the questions it forces. Ask where the oxygen came from. Ask what the balance actually weighed. Then let the metal ranking earn its claim.
+
+The oxygen budget also gives teachers a planning tool. Headspace can be varied deliberately between jars. Students can predict the iron cap before closing lids. They can then compare appearance with the bound. Prediction before observation sharpens the lesson. Surprise becomes data rather than confusion.
+
+A simple extension uses three headspace volumes. Solution, nails and sealing remain constant. The class records appearance and cleaned mass loss. Replicates reveal whether the trend exceeds scatter. The experiment tests supply limitation directly. It also teaches why controls matter.
+
+Another extension compares sealed and open jars. Both receive the same nail and solution. Only oxygen renewal differs by design. Evaporation must be monitored in the open jar. The contrast names the boundary condition clearly. It prevents pooling unlike regimes into one average.
+
+The final reporting sentence should carry its conditions. It should name endpoint, area, time and oxygen access. It should state cleaning method and uncertainty. It should avoid declaring a universal fastest metal. Such a sentence may look longer. It is also the first sentence the evidence can support.
+
+Rust remains a vivid invitation into electrochemistry. The audit does not remove that invitation. It adds electron, oxygen, iron and mass ledgers. Those ledgers turn looking into measuring. They also turn a ranking into a defensible claim. That is the proper speed limit for the sealed jar.
+
+Teachers can assess the investigation with four questions. Did students define the corrosion endpoint clearly? Did they control oxygen access and exposed area? Did they separate rust mass from metal loss? Did uncertainty accompany the final ranking? Those questions reward method over dramatic colour.
+
+Students can also state what would change their minds. A larger headspace should raise the iron ceiling. Deoxygenation should suppress ordinary rusting. Cleaning should reveal loss hidden by retained product. Each prediction follows from the ledgers developed here. Falsifiable predictions complete the scientific investigation.
+
+The sealed jar thus teaches two lessons at once. Chemistry sets a hard limit through conservation. Method decides whether observations respect that limit. A rusty nail can support both lessons beautifully. It cannot support a ranking that ignores them.
+
+That discipline is the real product of the audit. The nail may rust, gain mass or hide a pit. The claim about it must still balance every ledger. When the ledgers balance, the ranking can finally be believed.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented jar, nail and solution inventory for the saltwater corrosion audit. Source: Declared composite teaching scenario computed in this article; no nail was corroded.}\begin{tabularx}{\linewidth}{>{\hsize=0.697\hsize\raggedright\arraybackslash}X>{\hsize=1.073\hsize\raggedright\arraybackslash}X>{\hsize=1.230\hsize\raggedright\arraybackslash}X}\toprule Quantity & Declared value & Derived amount \\ Iron nail & 5.00 g, 12 square centimetres exposed & starting metal inventory \\ Salt solution & 200 mL, 3.5 percent sodium chloride & 7.0 g, about 0.12 mol, near 0.6 mol per litre \\ Headspace & 100 mL air, 21 percent oxygen & 21 mL oxygen, about 0.86 mmol, 27.5 mg \\ Dissolved oxygen & 8 mg per litre in 0.200 L & 1.6 mg \\ Total trapped oxygen & headspace plus dissolved & about 29.1 mg \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Signed mass ledger for the oxygen capped iron oxidation in the sealed jar. Source: Stoichiometric calculation from the declared invented scenario.}\begin{tabularx}{\linewidth}{>{\hsize=0.891\hsize\raggedright\arraybackslash}X>{\hsize=1.101\hsize\raggedright\arraybackslash}X>{\hsize=1.008\hsize\raggedright\arraybackslash}X}\toprule Ledger item & Calculation & Result \\ Iron oxidised at most & 29.1 mg oxygen x 2.327 g iron per g oxygen & about 67.7 mg iron lost \\ Retained ferric hydroxide & 1.21 mmol x 106.87 g per mol & about 130 mg product \\ Retained ferric oxyhydroxide & 1.21 mmol x 88.85 g per mol & about 108 mg product \\ Balance change if all retained & product mass minus iron consumed & gain of about 40 to 62 mg \\ Balance change if fully cleaned & iron removed with rust & loss near 67.7 mg plus cleaning error \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Corrosion current probes compared with the sealed oxygen ceiling over seven days. Source: Faraday calculation from declared invented current densities; no current was measured.}\begin{tabularx}{\linewidth}{>{\hsize=1.030\hsize\raggedright\arraybackslash}X>{\hsize=1.144\hsize\raggedright\arraybackslash}X>{\hsize=0.826\hsize\raggedright\arraybackslash}X}\toprule Current density probe & Charge in seven days & Iron dissolved \\ 10 microamperes per square centimetre & 120 microamperes total, about 72.6 coulombs & about 21 mg, below the cap \\ 50 microamperes per square centimetre & 600 microamperes total, about 363 coulombs & about 105 mg, above the cap \\ Sealed oxygen ceiling & 29.1 mg oxygen trapped & about 67.7 mg iron at most \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Anodic reaction: Fe -> Fe2+ + 2 e-\end{equation}
+\begin{equation}Cathodic reaction: O2 + 2 H2O + 4 e- -> 4 OH-\end{equation}
+\begin{equation}Overall ferric rusting: 4 Fe + 3 O2 + 6 H2O -> 4 Fe(OH)3\end{equation}
+\begin{equation}Salt inventory: 200 g solution x 0.035 = 7.0 g NaCl; 7.0 / 58.44 = about 0.12 mol\end{equation}
+\begin{equation}Headspace oxygen: 0.021 L / 24.45 L per mol = 0.00086 mol; x 32.00 = about 27.5 mg\end{equation}
+\begin{equation}Dissolved oxygen: 8 mg per litre x 0.200 L = 1.6 mg; total trapped oxygen about 29.1 mg\end{equation}
+\begin{equation}Iron cap: 29.1 mg O2 x (4 x 55.845) / (3 x 32.00) = about 67.7 mg Fe\end{equation}
+\begin{equation}Retained rust: 67.7 mg Fe = 1.21 mmol; x 106.87 = about 130 mg Fe(OH)3; x 88.85 = about 108 mg FeOOH\end{equation}
+\begin{equation}Gentle current: 10 microA per cm2 x 12 cm2 x 604800 s = about 72.6 C; iron about 21 mg\end{equation}
+\begin{equation}Stronger current: 50 microA per cm2 x 12 cm2 x 604800 s = about 363 C; iron about 105 mg\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; all nail, jar, solution, oxygen and current values are invented declared composite teaching constructions, and no nail was corroded.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Revie, R. W.; Uhlig, H. H. (2008). Corrosion and Corrosion Control: An Introduction to Corrosion Science and Engineering, 4th edition. \textit{John Wiley and Sons}. \url{https://www.wiley.com/}
+\bibitem{ref2} McCafferty, E. (2010). Introduction to Corrosion Science. \textit{Springer}. \url{https://link.springer.com/}
+\bibitem{ref3} Atkins, P.; de Paula, J.; Keeler, J. (2018). Atkins' Physical Chemistry, 11th edition. \textit{Oxford University Press}. \url{https://academic.oup.com/}
+\bibitem{ref4} Bard, A. J.; Faulkner, L. R. (2001). Electrochemical Methods: Fundamentals and Applications, 2nd edition. \textit{John Wiley and Sons}. \url{https://www.wiley.com/}
+\bibitem{ref5} Ahmad, Z. (2006). Principles of Corrosion Engineering and Corrosion Control. \textit{Elsevier}. \url{https://www.elsevier.com/}
+\bibitem{ref6} Marcus, P. (ed.) (2011). Corrosion Mechanisms in Theory and Practice, 3rd edition. \textit{CRC Press, Taylor and Francis}. \url{https://www.tandfonline.com/}
+\bibitem{ref7} Beverskog, B.; Puigdomenech, I. (1996). Revised Pourbaix diagrams for iron at 25-300 degrees C. \textit{Corrosion Science, Elsevier}. \url{https://www.elsevier.com/}
+\bibitem{ref8} Perez, N. (2016). Electrochemistry and Corrosion Science, 2nd edition. \textit{Springer}. \url{https://link.springer.com/}
+\bibitem{ref9} Rumble, J. R. (ed.) (2018). CRC Handbook of Chemistry and Physics, 99th edition. \textit{CRC Press, Taylor and Francis}. \url{https://www.tandfonline.com/}
+\bibitem{ref10} National Center for Biotechnology Information (2024). PubChem Compound Summary for CID 5234, Sodium Chloride. \textit{PubChem}. \url{https://pubchem.ncbi.nlm.nih.gov/compound/5234}
+\end{thebibliography}
+\end{document}
