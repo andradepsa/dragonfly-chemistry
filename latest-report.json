@@ -1,119 +1,35 @@
 {
   "approved": [
     {
-      "slug": "olefin-metathesis-grubbs-catalyst-loading-ruthenium-residue-ethylene-equilibrium-ledger",
-      "title": "Olefin metathesis with Grubbs catalysts: loading, ruthenium residue and ethylene equilibrium",
+      "slug": "van-deemter-plate-height-optimum-velocity-particle-size-pressure-ledger",
+      "title": "Van Deemter plate height and optimum velocity: particle size, pressure and the real cost of faster chromatography",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:32:52Z",
-      "published_long": "27 December 2026, 00:32 UTC (GMT)",
-      "abstract": "The objective of this study is to quantify how catalyst loading, ethylene removal, ring strain and alkene geometry determine practical outcomes in ruthenium-catalysed olefin metathesis. The method combines structured analysis of the Chauvin metallacyclobutane mechanism with explicit calculations of turnover number, residual ruthenium inventory, equilibrium displacement by ethylene stripping, and E/Z product ratios from free-energy differences. The results show that catalyst loading dominates metal contamination: one mole percent of a second-generation Grubbs catalyst leaves about 5054 parts per million ruthenium in a product of molar mass 200 before purification, while 0.01 mole percent leaves about 51 parts per million. Evidence also shows that removing ethylene converts a near-thermoneutral exchange into a strongly driven ring closure, and that a 6 kilojoule per mole stability advantage already gives about 92 percent of the favoured alkene geometry. Catalyst decomposition, not intrinsic activity, often sets the achievable loading floor. The conclusion is that metathesis design should budget turnover, metal residue, gas removal and geometry together. This novel framework contributes a compact ledger linking mechanism, equilibrium, contamination and scale-up decisions.",
+      "published_at": "2026-12-27T00:35:00Z",
+      "published_long": "27 December 2026, 00:35 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how the van Deemter equation should guide choices of particle size, column length, and mobile phase velocity in liquid chromatography. The method combines the plate height model H equals A plus B divided by u plus C u with reduced parameters, pressure scaling, resolution arithmetic, and published evidence on packed and core-shell columns. The analysis calculates optimum velocity and minimum plate height for representative 5 micrometre, 1.7 micrometre, and core-shell particles. Results show that smaller particles shift the optimum to higher velocity and reduce minimum plate height, but pressure rises with the inverse square of particle diameter. Evidence indicates that operating far above the optimum can still be rational when time matters more than maximum efficiency. The conclusion is that the optimum velocity is a reference point, not a command. Therefore, method design should compare plates, resolution, analysis time, pressure, extra-column dispersion, and robustness together. This framework contributes a transparent ledger for deciding when smaller particles, shorter columns, higher temperature, or core-shell materials genuinely improve a separation.",
       "keywords": [
-        "olefin metathesis",
-        "Grubbs catalyst",
-        "ruthenium residue",
-        "ring-closing metathesis",
-        "ethylene removal",
-        "E/Z selectivity"
+        "van Deemter equation",
+        "plate height",
+        "chromatography",
+        "optimum velocity",
+        "core-shell particles"
       ],
-      "code": "mBNraFbnvpcT"
-    },
-    {
-      "slug": "saltwater-iron-nail-oxygen-budget-mass-loss-ranking-audit-chemistry",
-      "title": "The Sealed Jar Sets the Speed Limit: An Oxygen Budget Audit for a Saltwater Iron Nail",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT301",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T03:14:20Z",
-      "published_long": "27 December 2026, 03:14 UTC (GMT)",
-      "abstract": "This article audits a familiar classroom hypothesis about metals corroding in salt water. The objective is to test whether a rusty iron nail, by itself, can rank corrosion speed fairly. The approach builds a declared invented ledger for one nail, salt solution, sealed headspace, dissolved oxygen and corrosion current. The result shows that about twenty nine milligrams of trapped oxygen can oxidise at most about sixty eight milligrams of iron. The same oxygen can leave roughly one hundred and eight to one hundred and thirty milligrams of retained rust product. Therefore, a heavier nail after drying does not prove that less metal was lost. The conclusion is that oxygen supply, exposed area, rust retention and cleaning losses must be named before any ranking claim. This contribution offers a new approach for teaching corrosion as a bounded electrochemical budget. The scenario is invented and declared, and no nail was corroded. The audit also separates chloride assistance from oxygen consumption, because confusing those roles makes salt appear to be the oxidant.",
-      "keywords": [
-        "saltwater iron corrosion",
-        "oxygen budget rust",
-        "mass loss ranking",
-        "chloride pitting nail",
-        "Faraday corrosion current",
-        "conservation of matter"
-      ],
-      "code": "4XfGRmWBPNfI"
-    },
-    {
-      "slug": "suzuki-miyaura-coupling-boronate-speciation-protodeboronation-palladium-residue-ledger",
-      "title": "Suzuki-Miyaura coupling: boronate speciation, protodeboronation risk and palladium residue",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:32:52Z",
-      "published_long": "27 December 2026, 00:32 UTC (GMT)",
-      "abstract": "The objective of this study is to quantify how boron speciation, base strength, water content and palladium loading determine practical outcomes in Suzuki-Miyaura cross-coupling. The method combines structured analysis of oxidative addition, transmetalation and reductive elimination with explicit calculations of boronate fraction versus pH relative to boronic acid pKa, protodeboronation risk near that pKa, reagent excess inventories and residual palladium contamination. The results show that boronate fraction rises from 9 percent one pH unit below the pKa to 50 percent at the pKa and 91 percent one unit above it, while protodeboronation risk peaks precisely where acid and boronate coexist. Evidence also shows that one mole percent palladium leaves about 4257 parts per million metal in a product of molar mass 250 before purification, falling to about 43 parts per million at 0.01 mole percent. Boron reagent choice trades stability against release rate and waste. The conclusion is that Suzuki-Miyaura design should budget speciation, base, excess and metal residue together. This novel framework contributes a compact ledger linking mechanism, pH, inventory and scale-up decisions.",
-      "keywords": [
-        "Suzuki-Miyaura coupling",
-        "boronate speciation",
-        "protodeboronation",
-        "transmetalation",
-        "palladium residue",
-        "boronic acid"
-      ],
-      "code": "tnk7dyKdj6Sl"
+      "code": "0RIvex2c4AGz"
     }
   ],
-  "rejected": [
-    {
-      "file": "chemistry-geometry-synthesis-distance-learning-methods-and-evidence-333.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-geometry-synthesis-distance-learning-methods-and-evidence-333 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-molecular-synthesis-examination-preparation-methods-and-evidence-332.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-molecular-synthesis-examination-preparation-methods-and-evidence-332 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-structure-synthesis-vocational-training-methods-and-evidence-331.json",
-      "reasons": [
-        "theme already published or too similar to published 'chemistry-bases-bonding-vocational-training-evidence-and-practice-1' title 'Bases and Bonding in Vocational Training: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'training', 'vocational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-structure-synthesis-vocational-training-methods-and-evidence-331 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'chemistry-bases-bonding-vocational-training-evidence-and-practice-1' title 'Bases and Bonding in Vocational Training: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'training', 'vocational']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "diels-alder-endo-exo-selectivity-activation-free-energy-temperature-window.json",
-      "reasons": [
-        "theme already published or too similar to published 'arrhenius-activation-energy-temperature' title 'Arrhenius Behaviour: Activation Energy and Temperature Dependence of Rates' (title word overlap 43%/20%, must be under 40%; shared words: ['activation', 'energy', 'temperature']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "theme already published or too similar to published 'diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change' title 'Diels Alder endo selectivity under Lewis acid catalysis and temperature change' (title word overlap 50%/31%, must be under 40%; shared words: ['alder', 'diels', 'endo', 'selectivity', 'temperature']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "repeated series theme: title starts with 'diels alder' like 2 already published in this discipline ['diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change', 'diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: diels-alder-endo-exo-selectivity-activation-free-energy-temperature-window | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'arrhenius-activation-energy-temperature' title 'Arrhenius Behaviour: Activation Energy and Temperature Dependence of Rates' (title word overlap 43%/20%, must be under 40%; shared words: ['activation', 'energy', 'temperature']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change' title 'Diels Alder endo selectivity under Lewis acid catalysis and temperature change' (title word overlap 50%/31%, must be under 40%; shared words: ['alder', 'diels', 'endo', 'selectivity', 'temperature']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. repeated series theme: title starts with 'diels alder' like 2 already published in this discipline ['diels-alder-endo-selectivity-under-lewis-acid-catalysis-and-temperature-change', 'diels-alder-cycloaddition-between-butadiene-and-maleic-anhydride-in-warm-xylene']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "yeast-glucose-ethanol-theoretical-yield-carbon-dioxide-mass-loss-audit-chemistry.json",
-      "reasons": [
-        "theme already published or too similar to published 'glucose-yeast-ethanol-industrial-tank-fermentation-review' title 'Glucose Fermented by Yeast into Ethanol in an Industrial Tank: A Review' (title word overlap 50%/21%, must be under 40%; shared words: ['ethanol', 'glucose', 'tank', 'yeast']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: yeast-glucose-ethanol-theoretical-yield-carbon-dioxide-mass-loss-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'glucose-yeast-ethanol-industrial-tank-fermentation-review' title 'Glucose Fermented by Yeast into Ethanol in an Industrial Tank: A Review' (title word overlap 50%/21%, must be under 40%; shared words: ['ethanol', 'glucose', 'tank', 'yeast']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 380685,
+  "batch_inbox_bytes": 45042,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mBNraFbnvpcT",
-    "Dragonfly-4XfGRmWBPNfI",
-    "Dragonfly-tnk7dyKdj6Sl"
+    "Dragonfly-0RIvex2c4AGz"
   ]
 }
