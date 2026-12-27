@@ -1,0 +1,240 @@
+{
+  "abstract": "The objective of this study is to separate mechanisms controlling borosilicate glass corrosion and residual rate. The method is a quantitative literature synthesis and regime model linking temperature, pH, silica saturation, interfacial hydrolysis and gel diffusion. Results show that cooling from ninety to twenty-five degrees Celsius slows forward hydrolysis about seventy-six-fold, neutral pH minimises the illustrative rate factor, and silica saturation at ninety-nine percent reduces the affinity factor to 0.01. Gel maturation can reduce diffusive flux by orders of magnitude, while boron linkage hydrolysis and gel retention can limit residual release. Aluminium, calcium, secondary phases and solution renewal can help or harm depending on regime and time. The conclusion is that glass durability is a system property of composition, solution, flow, temperature and gel history, not a material constant. Therefore durability claims should report pH history, saturation state, surface-area-to-volume ratio and gel character, and solution replacement tests should distinguish affinity control from gel transport control.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, interpreted the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical results are reproducible from the equations, parameters and tables given in the article. No unpublished dataset was used.",
+    "ethics": "No human or animal subjects were involved. This study is a quantitative synthesis and modelling analysis of borosilicate glass corrosion, using published literature and stated calculation assumptions.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "r = r_0 exp[-E_a/R (1/T - 1/T_ref)] f(pH) (1 - Q/K)",
+    "J_gel = -D_eff delta_C / L_gel",
+    "f(pH) = 10^{0.35(|pH-7|-2)} in the illustrative central case"
+  ],
+  "keywords": [
+    "borosilicate glass corrosion",
+    "gel passivation",
+    "silica saturation",
+    "residual rate",
+    "pH feedback",
+    "glass durability"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:49:30Z",
+  "references": [
+    {
+      "authors": "Gin, Stephane; Abdelouas, Abdesselam; Criscenti, Louise J.; Ebert, William L.; Ferrand, Karine; Geisler, Thorsten; Harrison, Michael T.; Inagaki, Yaohiro; Mitsui, Seiji; Mueller, Knut T.; Marra, James C.; Pantano, Carlo G.; Pierce, Eric M.; Ryan, Joseph V.; Schofield, John M.; Steefel, Carl I.; Vienna, John D.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "title": "Origin and consequences of silicate glass passivation by surface layers",
+      "url": "https://www.nature.com",
+      "year": 2015
+    },
+    {
+      "authors": "Gin, Stephane; Neeway, James J.; Cabié, Martiane; Aimoz, Laurent; Ribet, Isabelle; Valls, Bruno; Kerisit, Sebastien; Delaye, Jean-Marc; Berthon, Clarisse; Nicoleau, Laura; Ngo, Thuy; Dazas, Baptiste; Ferrage, Eric; Renault, Pierre-Olivier; Simoes, Sandrine; Glazyrina, Valeria; Ewing, Rodney C.; Criscenti, Louise J.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "title": "Dynamics of self-reorganization explains passivation of silicate glasses",
+      "url": "https://www.nature.com",
+      "year": 2018
+    },
+    {
+      "authors": "Hench, Larry L.; Clark, David E.",
+      "database": "elsevier",
+      "source": "Journal of Non-Crystalline Solids",
+      "title": "Physical chemistry of glass surfaces",
+      "url": "https://www.sciencedirect.com",
+      "year": 1978
+    },
+    {
+      "authors": "Iler, Ralph K.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "The Chemistry of Silica",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 1979
+    },
+    {
+      "authors": "Grambow, Bernd",
+      "database": "cambridge university press",
+      "source": "Materials Research Society Symposia Proceedings",
+      "title": "A general rate equation for nuclear waste glass corrosion",
+      "url": "https://www.cambridge.org",
+      "year": 1985
+    },
+    {
+      "authors": "Gin, Stephane; Mir, Adrien H.; Lebeau, Benoit; Lebreton, Fabien; Le Guillou, Corentin; Godon, Nicole; Guittonneau, Cecile; Miserque, Frederic; Chesneau, Aurelien; Gervais, Christel; Goettlicher, Joerg; Steininger, Ralph; Charpentier, Thibault",
+      "database": "nature",
+      "source": "npj Materials Degradation",
+      "title": "Insights into the mechanisms controlling the residual corrosion rate of borosilicate glasses",
+      "url": "https://doi.org/10.1038/s41529-020-00145-2",
+      "year": 2020
+    },
+    {
+      "authors": "Gin, Stephane; Mir, Adrien H.; Jan, Aurelie; Delaye, Jean-Marc; Chauvet, Emmanuelle; De Puydt, Youri; Gourgiotis, Anastasios; Kerisit, Sebastien",
+      "database": "acs publications",
+      "source": "Journal of Physical Chemistry C",
+      "title": "A general mechanism for gel layer formation on borosilicate glass under aqueous corrosion",
+      "url": "https://pubs.acs.org",
+      "year": 2020
+    },
+    {
+      "authors": "Bunker, Bruce C.",
+      "database": "elsevier",
+      "source": "Journal of Non-Crystalline Solids",
+      "title": "Molecular mechanisms for corrosion of silica and silicate glasses",
+      "url": "https://www.sciencedirect.com",
+      "year": 1994
+    },
+    {
+      "authors": "Vienna, John D.; Ryan, Joseph V.; Gin, Stephane; Inagaki, Yaohiro",
+      "database": "wiley",
+      "source": "International Journal of Applied Glass Science",
+      "title": "Glass corrosion mechanisms: A multiscale analysis",
+      "url": "https://onlinelibrary.wiley.com",
+      "year": 2013
+    },
+    {
+      "authors": "Frugier, Pierre; Gin, Stephane; Minet, Yves; Chave, Thomas; Bonin, Bruno; Godon, Nicole; Lartigue, Jean-Eric; Jollivet, Patrick; Ayral, Andre; De Windt, Laurent; Santarini, Georges",
+      "database": "elsevier",
+      "source": "Journal of Nuclear Materials",
+      "title": "SON68 nuclear glass dissolution kinetics: Current state of knowledge and basis of the new GRAAL model",
+      "url": "https://www.sciencedirect.com",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Borosilicate glass looks inert, yet water slowly dismantles its network. Alkali ions exchange with protons, siloxane bonds hydrolyse, and a hydrated gel forms. That gel can passivate the surface and slow further attack by orders of magnitude. Understanding passivation is essential for waste confinement, laboratory ware, pharmaceutical packaging and environmental durability. Surface layers determine whether dissolution remains rapid or falls to a residual rate [1]. Isotope and simulation studies show that gel reorganisation controls water transport [2]. The problem is that several mechanisms produce similar macroscopic slowing. Silica saturation reduces thermodynamic driving force. Gel diffusion limits reactant and product movement. Interfacial hydrolysis may itself become rate-limiting. Secondary phases can consume silica and restart faster corrosion. A single measured rate cannot distinguish those causes. The question addressed here is how rate laws separate them. This study builds a transparent model linking pH, temperature, silica saturation and gel transport. It identifies regimes where each mechanism dominates. It also shows which measurements discriminate between regimes. That diagnostic clarity is the central contribution. Without it, long-term extrapolation rests on curve fitting alone.\n\nThe stakes extend beyond nuclear waste glass. Borosilicate compositions appear in cookware, optics, fibres and pharmaceutical vials. Their durability is usually excellent, but not absolute. Alkaline detergents, hot water and long storage attack surfaces. Ion leaching can alter pharmaceutical formulations and analytical blanks. Weathering of glass in soils and sediments releases silica and boron. Archaeological glass develops iridescent alteration layers over centuries. Those layers record pH, humidity and burial chemistry. A unified corrosion framework should span laboratory and field timescales. Rates differ enormously, yet mechanisms recur. Ion exchange, hydrolysis, gel formation and precipitation appear in each setting. Composition shifts their relative importance. Alkali content opens the network and raises initial exchange. Boron creates pathways whose hydrolysis can control residual release. Aluminium can strengthen the network but complicate gel maturation. Calcium can densify gel or form secondary phases. Predicting durability from composition alone remains difficult. Environmental conditions often dominate the outcome. The model therefore treats glass and solution as one coupled system. Neither side can be specified in isolation.\n\nHistorical glass science established the basic reaction sequence. Early surface chemistry described ion exchange and silica-rich layer formation [3]. Silica chemistry explained polymerisation, solubility and gel behaviour [4]. Waste-glass research then quantified rate laws under controlled conditions [5]. Those foundations remain indispensable. Modern work adds nanoscale imaging, isotope tracing and molecular simulation. It reveals that gel is not a static crust. It reorganises, densifies, cracks and exchanges oxygen with water [2]. Boron, long treated as a passive tracer, can control residual kinetics [6]. Aluminium changes both dissolution and gel maturation pathways [7]. Such findings challenge simple shrinking-core models. A gel layer with evolving porosity cannot have one fixed diffusivity. An interface with changing composition cannot have one fixed rate constant. Yet engineering prediction needs tractable equations. The challenge is simplification without mechanism loss. This study seeks that middle ground. Equations remain simple, but each term names a physical process. Sensitivity analysis shows where simplification becomes dangerous. That balance is more useful than either extreme. Pure empiricism cannot extrapolate; full simulation cannot yet cover centuries.\n\nThree hypotheses organise the analysis. First, initial dissolution follows an affinity law moderated by pH and temperature. Far from silica saturation, network hydrolysis proceeds at its forward rate. Near saturation, net rate falls sharply. Second, residual corrosion is controlled jointly by interfacial hydrolysis and gel transport. As gel matures and pores close, diffusion gains importance. Boron release can then lag or lead silica release depending on pH [6]. Third, environmental feedback can destabilise passivation. Alkali release raises pH, accelerating hydrolysis. Secondary phase precipitation consumes silica, restoring affinity. Flow removes dissolved species and prevents saturation. Static conditions favour passivation; renewed water favours continued attack. Those feedbacks explain why laboratory rates vary so widely. They also warn against quoting one durability number for a glass. Rate belongs to a system: composition, solution, temperature, flow and time. The model quantifies that system dependence with stated parameters. It does not claim new leaching measurements. Literature mechanisms anchor the calculation, and bounds show uncertainty. Readers can replace parameters for a specific glass and environment.\n\nA diagnostic framing also clarifies disagreement between laboratories. One group reports rapid corrosion in flowing dilute solution. Another reports near-passivation in static silica-rich solution. Both may be correct for their systems. The error lies in stripping conditions from the result. Glass composition receives credit or blame for solution effects. Product rankings then reverse when conditions change. A regime map prevents that reversal from looking like contradiction. It asks where each test sits in temperature, pH and saturation space. It asks whether gel had time to mature. It asks whether secondary phases consumed silica. Those questions convert dispute into comparable evidence. They also guide test design for a specific application. Repository, vial, soil and detergent exposures occupy different regimes. No single accelerated test covers all of them. Recognising that limit is scientific progress, not weakness. The present model supplies the map and the vocabulary. Local calibration supplies the numbers.\n\nThe study also offers a teaching example of coupled kinetics and thermodynamics. Affinity limits net reaction, hydrolysis sets interfacial speed, and gel transport throttles exchange. Feedback through pH and precipitation moves the system between regimes. Similar coupling appears in mineral weathering, corrosion and cement degradation. Glass makes it visible because gel passivation is so strong. Learning to separate those terms improves reasoning across materials chemistry. A slowing rate is never self-explaining. It demands a mechanism test. That habit is the broader lesson of the analysis.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Glass structure sets the starting reactivity. Silica tetrahedra form the main network through bridging oxygens. Boron enters as trigonal or tetrahedral units depending on composition. Alkali oxides create non-bridging oxygens and mobile cations. Alkaline earths modify charge balance and network connectivity. Aluminium can enter tetrahedral sites when charge compensated. Each structural role changes bond strength and water access. Molecular mechanisms of silica and silicate glass corrosion were systematised by Bunker [8]. Ion exchange is usually fastest at first contact. Sodium or lithium leaves, protons or hydronium enter. That exchange raises solution pH near the surface. Hydrolysis of silicon-oxygen bonds follows and accompanies exchange. Water attacks siloxane bridges, producing silanol groups. Continued hydrolysis releases silicic acid to solution. Boron-oxygen-silicon linkages hydrolyse at their own rate. Their activation energy is slightly below that for siloxane hydrolysis [6]. Network dissolution is therefore incongruent at molecular scale. Element release ratios change with time and pH. Boron release is a useful tracer, but not a perfect one. Treating it as instantaneous can misstate residual kinetics.\n\nSolution chemistry controls net dissolution through affinity. Amorphous silica has finite solubility, strongly dependent on pH and temperature. When dissolved silica approaches saturation, forward and reverse reactions balance. Net rate falls even if interfacial hydrolysis remains intrinsically fast. This affinity effect underlies classic rate equations for waste glass [5]. It explains why static tests slow dramatically as silica accumulates. It also explains why flow-through tests sustain higher rates. Fresh solution keeps the system far from equilibrium. Surface-area-to-volume ratio therefore matters enormously. Powder tests saturate solution faster than monolith tests. Comparing rates without that ratio is meaningless. pH acts through several routes at once. Acid accelerates ion exchange and some bond hydrolysis. Alkali attacks siloxane bonds and raises silica solubility. Minimum corrosion often occurs near neutral pH, with composition-dependent shifts. Buffers can mask alkali release and distort feedback. Unbuffered tests reveal pH drift but complicate interpretation. Both designs are legitimate if reported completely. The model uses a U-shaped pH factor for illustration. Real glasses need measured pH exponents for each regime.\n\nGel formation transforms the interface. As alkali and boron leave, a silica-rich hydrated layer remains or reprecipitates. Its pores contain water and dissolved species. Silanol condensation can densify the network over time. Ostwald ripening coarsens pores while closing small ones. The layer may become passivating when transport through it is slow. Gin and co-workers linked passivation to gel self-reorganisation [2]. Oxygen exchange remains comparatively rapid, while silicon exchange is slow. Apparent water diffusivity can fall to extremely low values. That finding explains residual rates far below initial rates. It also implies gel maturity matters more than gel thickness alone. A thick porous gel may protect poorly. A thin dense gel may protect strongly. Cracks can short-circuit either structure. Drying for microscopy can create cracks that were absent in water. Characterisation must therefore preserve hydrated state where possible. Cryogenic and in situ methods carry special value. The model represents gel transport by an effective diffusivity. Sensitivity bounds span orders of magnitude to reflect maturation. That uncertainty dominates long-term prediction and must not be hidden.\n\nCompeting gel-formation mechanisms remain debated. Interfacial dissolution-reprecipitation proposes congruent dissolution in a thin water film. Sparingly soluble species then precipitate as gel. Partial hydrolysis proposes in situ reorganisation of the leached network. Isotope experiments show both processes can operate in one system [7]. Aluminium favours partial hydrolysis and slows gel maturation. Aluminium-free borosilicate can show mixed behaviour over time. The debate matters because mechanisms predict different gel properties. Reprecipitated gel inherits solution composition and saturation state. Reorganised gel inherits glass network topology. Porosity, density and transport differ accordingly. A predictive model must know which pathway a composition follows. Multiscale reviews emphasise this coupling of structure and environment [9]. Single-technique studies rarely settle the mechanism. Solution chemistry, solid imaging and isotope tracing must agree. The present synthesis treats gel diffusivity and interfacial rate as coupled. It avoids declaring one universal formation pathway. That restraint matches current evidence. It also identifies experiments that can discriminate: isotope depth profiles, gel density, and element ratios together.\n\nSecondary phases can break passivation. Zeolites and calcium silicate hydrates may precipitate from altered glass solutions. Their formation consumes silica and aluminium. Solution then moves away from saturation, restoring dissolution affinity. Rate can rise again after a long residual period. This resumption is a major concern for waste-glass prediction. Temperature, pH and composition control nucleation. High alkali and aluminium favour some zeolite formation. Calcium can instead densify gel and improve passivation. The same element can thus help or harm depending on conditions. Long tests sometimes capture resumption; short tests miss it. Extrapolating residual rate indefinitely is therefore unsafe. A complete model needs a precipitation sink term. The present calculation includes saturation scenarios rather than nucleation kinetics. That simplification is stated openly. It shows how affinity recovery would raise rate. It does not predict when nucleation occurs. That boundary is important for honest application. Durability assessment must monitor secondary phases explicitly. Solution data alone may reveal resumption only after it begins. Solid characterisation provides earlier warning.\n\nTemperature accelerates hydrolysis and transport, but not equally. Activation energies near sixty kilojoules per mole are reported for key bond hydrolysis [6]. Diffusion through gel has its own temperature dependence. Silica solubility also rises with temperature. Net rate therefore reflects competing thermal effects. Heating a saturated system may restore undersaturation. Heating a gel-covered system may mature the gel faster. Accelerated tests can thus change mechanism while raising rate. Extrapolation by one Arrhenius factor is risky. It remains useful for bounded sensitivity analysis. The model calculates thermal factors explicitly and labels them illustrative. Radiation, mechanical stress and microbial activity add further variables. They are outside the central calculation. Their omission is a scope choice, not a claim of irrelevance. For waste glass, radiation damage can raise alteration severalfold. For pharmaceutical glass, delamination flakes matter more than average rate. For archaeological glass, humidity cycling drives layer growth. Each application weights mechanisms differently. The regime map below supports those weightings. It replaces a single durability ranking with conditional prediction.\n\nSurface roughness and heterogeneity complicate every idealised layer model. Polished, fractured, drawn and flame-treated surfaces differ chemically. Alkali depletion during forming can create a durable skin. Scratches expose fresher, more reactive glass. Bubbles, stones and phase separation create local weak points. Corrosion begins at those heterogeneities, not uniformly. Gel then grows unevenly across the surface. Average thickness hides thin spots where transport remains fast. Pitting can develop where local pH or composition differs. Pharmaceutical delamination often starts at such vulnerable regions. Waste glass alteration can localise along cracks and interfaces. A one-dimensional model captures average regime, not local failure. That distinction must accompany any engineering use. Worst-case local behaviour may govern product safety. Mean rate may govern mass loss. Both endpoints need reporting. Microscopy after testing is therefore not decorative. It reveals whether uniform corrosion assumptions held. If pitting or spalling dominates, average rate laws mislead. The regime framework still helps, but geometry terms must change.\n\nMicrobial and organic influences add another environmental layer. Biofilms alter pH, oxygen and ligand concentration at surfaces. Organic acids can complex silicon, aluminium and calcium. Chelation may accelerate dissolution or alter gel composition. In soils, root exudates and humic substances interact with glass. In repositories, microbial activity depends on nutrients and radiation. In pharmaceutical systems, formulation excipients play an analogous role. Citrate, phosphate and amino acids can attack or protect surfaces. Protein adsorption may shield glass while complicating analysis. These effects are system-specific and hard to generalise. They reinforce the central message: solution identity matters beyond pH. Ionic strength, ligands and buffers belong in test reports. A rate measured in deionised water may not transfer to groundwater. A rate in buffer may not transfer to unbuffered product. The model treats those influences through effective parameters. Forward rate, pH factor and gel diffusivity absorb them provisionally. Explicit ligand terms would be needed for predictive formulation work. Naming the omission prevents false transfer between environments.\n"
+    },
+    {
+      "title": "Method",
+      "text": "The method is quantitative synthesis with a regime model. Literature selection prioritised mechanism reviews, isotope studies and rate-law work. Inclusion criteria required borosilicate or silicate glass aqueous corrosion evidence. Soda-lime glass informed context but did not set central parameters. Sources were compared for composition, pH, temperature and saturation state. Surface-area-to-volume ratio and flow conditions were recorded where available. Values from incompatible conditions were treated as ranges. The calculation then combined four terms. Temperature scales the forward hydrolysis rate through an Arrhenius factor. pH scales rate through a U-shaped factor. Silica saturation reduces net rate through an affinity term. Gel diffusion imposes a transport ceiling on residual release. The slowest controlling step dominates in each regime. That structure follows the hypotheses in the introduction. It separates thermodynamics, interfacial kinetics and transport. No new leaching experiment is claimed. The contribution is integration, regime identification and sensitivity analysis.\n\nThe reference state is ninety degrees Celsius and pH nine. Forward rate there is normalised to one gram per square metre per day. Normalisation avoids pretending one glass represents all compositions. Readers can scale results by a measured forward rate. Activation energy is set at sixty kilojoules per mole. That value matches reported boron-oxygen-silicon hydrolysis [6]. Thermal factors are calculated at twenty-five, fifty and ninety degrees. The pH factor uses an exponent of 0.35 per pH unit away from neutrality. It is normalised so pH nine and pH five both give unity. Neutral pH gives 0.2, while pH three and eleven give about five. That symmetry is illustrative, not universal. Real acid and alkaline branches differ by composition. Sensitivity discussion therefore treats pH shape as replaceable. Affinity factor equals one minus saturation ratio. Saturation ratios from zero to 0.999 span dilute to near-equilibrium solution. At ninety-nine percent saturation, affinity factor is 0.01. At 99.9 percent, it is 0.001. Those factors explain orders-of-magnitude slowing without invoking gel alone. Combined effects multiply in the central model. Interaction terms are discussed qualitatively where multiplication may fail.\n\nGel transport uses Fickian diffusion across a one micrometre layer. Concentration difference is set at one hundred moles per cubic metre. Effective diffusivity spans ten to the minus twenty-one to ten to the minus eighteen square metres per second. That range brackets mature passivating gel and porous young gel [2]. Flux is calculated for each diffusivity. Results are compared with interfacial hydrolysis demand. When diffusive supply falls below hydrolysis capacity, transport controls. When supply exceeds demand, interface kinetics control. Gel thickness sensitivity is linear in the simple model. Doubling thickness halves flux at fixed diffusivity. Maturation can change diffusivity far more than thickness. That contrast is a central diagnostic point. Measuring thickness without porosity or density is insufficient. Isotope exchange and water content help estimate transport quality. The model therefore reports diffusivity scenarios, not one gel constant. Uncertainty bounds are deterministic and explicit. No probability distribution is invented from sparse literature. Fragile conclusions are labelled as such.\n\nValidation follows mechanism, magnitude and sensitivity checks. Initial rate must fall with silica saturation. Residual rate must sit orders below forward rate. Temperature must accelerate forward hydrolysis strongly. Neutral pH must minimise rate in the illustrative factor. Gel maturation must be capable of transport control. Those patterns match established glass corrosion behaviour [1,9,10]. A conclusion is robust if it survives parameter bounds. Exact residual rate is expected to be fragile. Regime ordering is expected to be robust. Affinity dominance near saturation is also robust. The analysis distinguishes those confidence levels. Citation practice separates literature facts from assumptions. Equations and tables make every number reproducible. Future experiments should report saturation state, not only elemental release. They should pair solution chemistry with gel density and isotope profiles. They should state flow, surface-area-to-volume ratio and pH history. Without those metadata, rates cannot be compared or modelled. The results begin with thermal and pH scaling. Saturation, gel transport and feedback follow.\n\nRegime assignment follows a simple decision sequence. First, estimate saturation ratio from dissolved silica and solubility. Second, estimate forward rate from temperature and pH. Third, compare gel diffusive flux with interfacial demand. Fourth, check for secondary phases or solution renewal. The dominant regime is the step that limits net release. Affinity control is assigned near saturation with rapid rebound on dilution. Gel control is assigned when mature gel suppresses rebound. Interface control is assigned in dilute solution with young or absent gel. Feedback control is assigned when pH drift or precipitation changes conditions during testing. Those assignments are hypotheses for experimental testing. Each predicts a different response to perturbation. Dilution, flow change, temperature jump and gel removal are discriminating perturbations. A study that performs none of them cannot assign mechanism confidently. The method therefore doubles as an experimental design checklist. It is inexpensive relative to years of passive leaching. Short perturbation tests can reveal what long static tests hide. That efficiency matters for both research and quality control.\n\nA minimal reporting checklist follows. State glass composition and surface preparation. State solution composition, volume, renewal and surface-area-to-volume ratio. Record temperature and pH history, not only endpoints. Measure dissolved silica and calculate saturation state. Report multi-element normalised release with uncertainties. Characterise gel thickness, density, porosity and integrity. Identify secondary phases in solids. Those items allow regime assignment by later readers. Without them, even careful experiments cannot be reused. The checklist is inexpensive compared with long leaching campaigns. Adopting it would raise the value of every future dataset. It would also expose which mechanism claims remain unsupported. Transparency, not duration alone, creates predictive power.\n"
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Temperature scaling is strong but not sufficient for prediction. Relative to ninety degrees, forward rate at fifty degrees is about 0.085. At twenty-five degrees it falls to about 0.013. Cooling therefore slows hydrolysis by roughly seventy-six-fold across that range. That factor explains why hot laboratory tests accelerate alteration. It does not guarantee mechanism preservation. Gel maturation, silica solubility and secondary phases also shift with temperature. A hot test may produce a different gel from a cool repository or shelf. Arrhenius extrapolation must be checked against solid characterisation. If gel structure differs, rate scaling alone is invalid. The same caution applies to pharmaceutical accelerated stability. Heat can trigger delamination pathways absent at room temperature. Archaeological alteration at ambient temperature cannot be inferred from boiling tests. Thermal acceleration is a tool, not a time machine. Used with mechanism checks, it is powerful. Used blindly, it manufactures false confidence. The model therefore reports thermal factors as bounds. Local activation energy should replace the central value when measured. Composition-specific values may differ for boron, silicon and alkali release. Element-specific rates need not share one activation energy. That divergence itself diagnoses mechanism change.\n\npH scaling shows a broad minimum near neutrality. In the illustrative factor, pH seven gives 0.2 relative to pH nine. pH five and pH nine both give unity. pH three and pH eleven give about five. Acid and alkaline attack are thus twenty-five times the neutral minimum. Real glasses show asymmetric branches, but the U shape is familiar. Alkali release can push an unbuffered system up the alkaline branch. Initial ion exchange therefore creates positive feedback. As pH rises, network hydrolysis accelerates and silica solubility increases. Gel may dissolve or become more porous. Static tests with high surface-area-to-volume ratio show this drift clearly. Flow or buffering suppresses it, changing measured rate. Neither condition is inherently more realistic. Repositories, vials and soils each impose their own solution renewal. The correct test mimics the application environment. A buffered rate cannot predict an unbuffered vial. A flow-through rate cannot predict a stagnant pore. Reporting pH history is therefore as important as reporting rate. A final pH alone hides the path. The feedback path determines gel structure and secondary phases. Mechanism depends on history, not only endpoint.\n\nSilica saturation produces the largest clean slowing factor. At half saturation, affinity factor is 0.5. At ninety percent saturation, it falls to 0.1. At ninety-nine percent, it reaches 0.01. At 99.9 percent, it reaches 0.001. Combined with cooling, net rate can fall by five orders of magnitude. That arithmetic explains residual rates without exotic assumptions. It also shows why solution renewal matters. Flow removes silica and restores affinity. Precipitation of secondary phases does the same by consuming silica. Either process can raise rate after apparent passivation. Conversely, stagnant silica-rich water protects glass thermodynamically. Gel transport then adds kinetic protection. Distinguishing affinity from gel control requires solution manipulation. Replacing saturated solution with dilute solution tests affinity directly. If rate rebounds immediately, saturation dominated. If rate stays low, gel transport or interface change dominates. That simple experiment is highly diagnostic. It should accompany long-term leaching studies. Without it, residual rate attribution remains speculative. The model makes the test logic explicit. Mechanism claims should earn their evidence.\n\nGel diffusion calculations show how maturation creates transport control. Across one micrometre with the stated concentration difference, flux spans four orders. At diffusivity ten to the minus twenty-one, flux is ten to the minus thirteen moles per square metre per second. At ten to the minus eighteen, flux is ten to the minus ten. Young porous gel therefore permits far faster exchange than mature gel. Thickness changes matter less than diffusivity changes. Doubling thickness only halves flux. Maturation can reduce diffusivity by a thousandfold. Measuring gel thickness alone thus misranks protection. Density, pore closure and water mobility are decisive. Isotope studies support that conclusion directly [2]. Oxygen exchange and silicon exchange proceed at different rates. Gel reorganises while it protects. It is a dynamic material, not inert scale. Cracks or delamination can bypass its resistance. Mechanical integrity therefore belongs in durability assessment. A chemically passivating gel that spalls does not protect. Pharmaceutical delamination is the extreme case: flakes enter solution. Waste glass cracking increases surface area instead. Both failures are chemo-mechanical, not purely chemical. The regime model must be paired with integrity observation.\n\nBoron behaviour refines the residual-rate picture. Boron was long treated as a soluble tracer released instantly. Recent work shows boron-oxygen-silicon hydrolysis can limit release [6]. Once gel pores close, boron and calcium accumulate in an inner active zone. That accumulation feeds back on hydrolysis. pH determines which step controls at a given time. Element release ratios therefore carry mechanism information. Congruent release suggests interface control without selective retention. Boron lag suggests gel retention or slow linkage hydrolysis. Alkali lead suggests ion exchange ahead of network dissolution. Silicon lag suggests gel formation or precipitation. Interpreting one element alone wastes that information. Multi-element normalised release should be standard. It also prevents false rate estimates from a single tracer. If boron is retained, boron-based rate understates network alteration. If boron leads, it overstates silica network loss. The correct rate depends on the question asked. Mass loss, network destruction and radionuclide release differ. Each needs its own tracer logic. The present model keeps those endpoints distinct. That distinction is essential for waste and pharmaceutical applications alike.\n\nAluminium illustrates composition-mechanism coupling. It can slow matrix dissolution in dilute conditions. It also slows gel formation and maturation [7]. Net effect depends on saturation state and time. Early rate may fall while residual protection develops later. A short test could praise aluminium; a long test could qualify that praise. Calcium shows similar duality. It can densify gel and reduce transport. It can also enter secondary phases that consume silica. Alkali content raises ion exchange and pH feedback. Boron content changes linkage hydrolysis and gel chemistry. No single oxide guarantees durability. Composition design must target the operating regime. For stagnant silica-rich water, gel maturation matters most. For flowing dilute water, forward hydrolysis resistance matters most. For alkaline cleaning, network connectivity and alkali content dominate. For pharmaceutical storage, surface composition and delamination dominate. Ranking glasses without regime is therefore misleading. Suppliers and researchers should state test regime with every durability claim. The model provides vocabulary for that statement. It also shows which composition change should help in each regime. That guidance is more actionable than a league table.\n\nLimitations are substantial and explicit. The pH factor is symmetric and illustrative. Forward rate is normalised, not composition-specific. Gel diffusion is one-dimensional and steady-state. Nucleation of secondary phases is not predicted. Radiation, microbes, stress and humidity cycling are omitted. Surface roughness and cracking are discussed but not modelled. Those limits prevent direct lifetime prediction for a specific product. They do not undermine regime identification. Affinity, pH feedback, thermal activation and gel maturation robustly control behaviour. Exact residual rate remains fragile and system-specific. Future work should couple solution renewal experiments with isotope gel profiling. It should report saturation ratio and pH history continuously. It should measure gel density and mechanical integrity, not thickness alone. It should track secondary phases before rate resumption. With those data, parameters here can be replaced locally. Without them, long-term claims should be distrusted. Glass durability is a system property. Treating it as a material constant is the error this study corrects.\n\nApplication examples show why regime assignment matters. A pharmaceutical vial sits static, near neutral, with small volume. Silica saturation and surface delamination dominate risk. Forward rate in flowing alkaline solution is almost irrelevant. A laboratory beaker faces hot alkaline detergent and abrasion. Network hydrolysis and surface roughening dominate there. A waste glass monolith faces groundwater, radiation and centuries. Gel maturation, secondary phases and cracking dominate. Archaeological glass faces humidity cycling and soil chemistry. Layer growth, iridescence and pitting dominate interpretation. One durability ranking cannot serve those four cases. Each needs its own test regime and failure endpoint. Suppliers should therefore qualify durability claims by conditions. Researchers should resist converting one regime result into universal ranking. The model supports conditional claims with explicit variables. That discipline would improve both science and procurement. It would also reduce surprise failures when environments change. Glass rarely fails because chemistry was unknown in principle. It fails because the wrong regime was tested.\n\nUncertainty propagation is dominated by gel diffusivity and saturation state. Temperature and pH factors change rate by tens. Saturation and gel maturation change rate by thousands. Measurement effort should follow that hierarchy. Precise temperature control cannot compensate for unknown saturation. Elegant composition analysis cannot compensate for unknown gel porosity. Long tests without solution speciation waste their duration. The highest-value measurements are dissolved silica, pH history and gel transport quality. Secondary phase identification follows closely. Elemental release alone is insufficient. That priority ordering is a practical result of sensitivity analysis. It can redirect laboratory budgets toward decisive data. It also explains why some long datasets remain uninterpretable. Duration without regime metadata does not create predictive power. Short, well-instrumented perturbation tests may teach more. The field should value mechanism discrimination alongside longevity. Both are needed for century-scale confidence. Neither alone is enough.\n\nA final comparison clarifies the value of perturbation tests. Two glasses may show identical residual rates in static solution. One is affinity-limited, the other gel-limited. Dilution separates them immediately. The affinity-limited glass rebounds; the gel-limited glass does not. Their future behaviour under flow will differ completely. Static ranking would call them equal and mislead design. Perturbation reveals the hidden difference. That example shows why mechanism matters beyond curve fitting. Prediction under changed conditions requires knowing why rate is low. The regime model supplies that why in testable form. Engineering confidence follows from mechanism, not from a flat line on a graph.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to separate mechanisms controlling borosilicate glass corrosion. The method combined literature synthesis with a regime model. Temperature, pH, silica saturation and gel diffusion were calculated explicitly. Results show cooling from ninety to twenty-five degrees slows forward hydrolysis about seventy-six-fold. Neutral pH minimises the illustrative rate factor, while acid and alkaline branches rise. Silica saturation near ninety-nine percent cuts affinity factor to 0.01. Gel maturation can reduce diffusive flux by orders of magnitude. Boron release can limit residual corrosion rather than merely trace it. Aluminium and calcium help or harm depending on regime and time. Secondary phases and solution renewal can restore affinity and rate. The conclusion is that glass durability is a system property, not a material constant. Composition, solution, flow, temperature and gel history jointly determine rate. The contribution is an original diagnostic framework linking affinity, interface hydrolysis and gel transport. Therefore, durability claims should report pH history, saturation state, surface-area-to-volume ratio and gel character. Solution replacement tests should distinguish affinity control from gel control. That evidence can support conditional prediction without false lifetime precision.\n\nPractical rules follow. Never quote glass corrosion rate without solution conditions. Report temperature, pH history, saturation state and renewal. Measure gel quality, not thickness alone. Track boron, silicon, alkali and alkaline earth release together. Watch for secondary phases before rate resumption. Distinguish mass loss, network destruction and product contamination endpoints. Match test regime to application regime. Those rules are simple, but they are often ignored. Ignoring them creates irreproducible rankings and false lifetime claims. The regime model replaces those claims with conditional, testable prediction. It can be calibrated for waste glass, vials, laboratory ware or heritage glass. Calibration changes parameters, not mechanism structure. Affinity, hydrolysis, gel transport and feedback remain the governing processes. That structure is the durable contribution. Exact rates belong to a glass in a specified environment. Durability design should therefore engineer the system, not only the composition. Solution control, surface treatment and gel stability are design variables. Recognising them expands the options for safer, longer-lived glass.\n\nA final caution concerns extrapolation across time. Gel maturation, secondary phases and cracking evolve slowly. Short tests may miss the process that eventually governs rate. Long tests without regime metadata may still miss its cause. Confidence requires both duration and mechanism discrimination. Accelerated tests must prove mechanism preservation, not assume it. Those standards are demanding, but glass applications demand them. Waste confinement and pharmaceutical safety cannot rest on unexamined extrapolation. The framework here makes the required evidence explicit. Meeting that standard is achievable with disciplined reporting and perturbation testing. The reward is conditional prediction that survives changed environments. That is the proper goal of glass durability science.\n\nOne further implication concerns surface treatment. Coatings, ion exchange and controlled pre-leaching can engineer the first gel layer. Their success depends on the operating regime they will face. A treatment that densifies gel helps under stagnant saturation. It may fail under alkaline flow that dissolves the layer. Testing treatment and environment together is therefore essential. Surface engineering is not a universal durability upgrade. It is a regime-specific intervention with its own failure modes. The framework predicts where each intervention should work. It also predicts how failure will announce itself in solution chemistry. That predictive pairing of treatment, regime and diagnostic signal is practically valuable.\n"
+    }
+  ],
+  "slug": "borosilicate-glass-corrosion-gel-passivation-silica-saturation-residual-rate",
+  "tables": [
+    {
+      "caption": "Thermal, pH and silica-saturation scaling factors for borosilicate glass corrosion",
+      "rows": [
+        [
+          "Variable",
+          "Value",
+          "Relative factor"
+        ],
+        [
+          "Temperature",
+          "25 C",
+          "0.013"
+        ],
+        [
+          "Temperature",
+          "50 C",
+          "0.085"
+        ],
+        [
+          "Temperature",
+          "90 C",
+          "1.000"
+        ],
+        [
+          "pH",
+          "3",
+          "5.01"
+        ],
+        [
+          "pH",
+          "5",
+          "1.00"
+        ],
+        [
+          "pH",
+          "7",
+          "0.20"
+        ],
+        [
+          "pH",
+          "9",
+          "1.00"
+        ],
+        [
+          "pH",
+          "11",
+          "5.01"
+        ],
+        [
+          "Silica saturation ratio",
+          "0.50",
+          "0.50"
+        ],
+        [
+          "Silica saturation ratio",
+          "0.90",
+          "0.10"
+        ],
+        [
+          "Silica saturation ratio",
+          "0.99",
+          "0.01"
+        ],
+        [
+          "Silica saturation ratio",
+          "0.999",
+          "0.001"
+        ]
+      ],
+      "source": "Author calculations from equations and parameters stated in Method"
+    },
+    {
+      "caption": "Gel diffusion flux across a one micrometre layer",
+      "rows": [
+        [
+          "Effective diffusivity (m2 s-1)",
+          "Flux (mol m-2 s-1)",
+          "Regime"
+        ],
+        [
+          "1e-21",
+          "1e-13",
+          "Mature passivating gel"
+        ],
+        [
+          "1e-20",
+          "1e-12",
+          "Dense gel"
+        ],
+        [
+          "1e-19",
+          "1e-11",
+          "Intermediate gel"
+        ],
+        [
+          "1e-18",
+          "1e-10",
+          "Porous young gel"
+        ]
+      ],
+      "source": "Author Fickian calculation, concentration difference 100 mol m-3"
+    }
+  ],
+  "title": "Borosilicate glass corrosion and gel passivation: silica saturation, pH feedback and residual rate regimes"
+}
