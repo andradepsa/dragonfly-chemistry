@@ -1,0 +1,309 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-6MGfZ4mWzmmT
+% Published: 27 December 2026, 00:41 UTC (GMT) (2026-12-27T00:41:26Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={steel wool, iron oxides, magnetite, hematite, mass gain, spark loss}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 00:41 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT101 · Chemical Reactions, Oxidation, Mass Conservation\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Burning steel wool seems to break a familiar rule, because the grey residue weighs more than the bright fibres did. The objective of this article is to audit that mass gain quantitatively. It asks whether a school balance can distinguish magnetite from hematite after burning. The method is a declared composite model, invented for this analysis and not a laboratory measurement. It combines stoichiometric factors for three iron oxides with invented spark, oil and impurity losses. Results show that complete conversion of 2.00 grams of iron gives 2.764 grams of magnetite or 2.859 grams of hematite. The difference is only 95 milligrams, although each gain looks dramatic beside the starting mass. An invented spark loss of 100 milligrams therefore erases the separation between the two oxide verdicts. Partial conversion lowers the gain further and can imitate a different oxide altogether. The conclusion is that the demonstration proves oxygen uptake and mass conservation together. It does not, by itself, identify which iron oxide formed in the dish. Identification needs the loss ledger, a magnet test and honest uncertainty beside the balance reading.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} steel wool, iron oxides, magnetite, hematite, mass gain, spark loss}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-6MGfZ4mWzmmT} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry/})\\[3pt]
+\textbf{Published:} 27 December 2026, 00:41 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss. Dragonfly Journal of Chemistry. Published 27 December 2026, 00:41 UTC (GMT). \texttt{Dragonfly-6MGfZ4mWzmmT}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A pad of steel wool looks like a tangle of bright metal threads. Touch a flame or a battery terminal to one edge and it glows. Orange sparks crawl through the fibres, then fade into grey ash. The ash looks lighter, softer and less substantial than the original pad. Yet the balance usually reports the opposite of that visual impression. The residue weighs more than the steel wool weighed before burning.
+
+That surprise makes the demonstration a classroom favourite about conservation of mass. Nothing material has been created from nothing during the burn. Iron atoms from the fibres have joined oxygen atoms from the air. The combined solid therefore carries mass that arrived invisibly as gas. Iron oxides, their structures and their formation routes are surveyed comprehensively by Cornell and Schwertmann \cite{ref1}. Their account already warns that iron has several oxides, not one.
+
+The familiar school explanation often stops at a single word, oxidation. That word is correct, but it hides an identification problem. Iron can form iron(II) oxide, magnetite and hematite under different conditions. Each oxide contains a different proportion of oxygen per iron atom. Each complete conversion therefore predicts a different final mass on the balance. A single weighing might seem able to name the product.
+
+The problem addressed here is whether that naming is actually justified. Burning steel wool is violent at microscopic scale, however gentle it looks. Incandescent fragments detach and fall outside the dish as sparks. Commercial fibres may carry oil, carbon and other alloying elements. Some iron may remain unburned inside thicker or shielded strands. Every one of those effects moves the final reading.
+
+The central question is consequently a measurement question, not only a reaction question. How large is the mass separation between plausible oxide products? How large are the losses and impurities competing with that separation? At what point does a balance reading stop identifying a compound? Those questions turn a vivid demonstration into an audit of evidence.
+
+The objective of this article is to answer them with transparent arithmetic. A declared invented sample of 2.00 grams anchors every calculation. Stoichiometry supplies the ideal gains for three candidate oxides. Invented loss cases then test how fragile each ideal verdict becomes. No laboratory burn was performed for this theoretical analysis.
+
+This contribution is novel in a modest and practical sense. It treats the balance as an instrument with rivals, not as an oracle. It also separates three claims that classrooms often merge together. Oxygen uptake is one claim, and mass conservation is another. Oxide identification is a third claim requiring much stronger evidence.
+
+Early oxidation theory already recognised that metal surfaces react through films \cite{ref2}. Cabrera and Mott explained how thin oxide layers grow on metals \cite{ref2}. A burning fibre is far hotter and faster than their quiet films. Still, their work frames the key idea of a surface becoming compound. The solid product is built atom by atom from metal and gas.
+
+The audit matters beyond one school demonstration with steel wool. Many everyday verdicts rest on a single before-and-after weighing. A rusty nail, a calcined shell and a dried precipitate raise similar issues. Each gain or loss can have several chemically different explanations. Naming the explanation demands a ledger of competing mass flows.
+
+Readers should therefore expect ranges rather than a theatrical single number. The ideal stoichiometric endpoints will be exact within stated assumptions. The invented losses will be labelled as scenarios, never as measurements. Sensitivity cases will show which assumptions control the final verdict. That discipline keeps the chemistry honest and the conclusion proportionate.
+
+Historical demonstrations of burning metals carried deep conceptual weight. Early chemists debated whether combustion added or removed something. Careful weighing of calcined metals helped overturn phlogiston ideas. The steel wool pad replays that intellectual drama in miniature. Its grey residue challenges intuition exactly as calcined lead once did. Students meet a genuine turning point in chemical thought \cite{ref1}.
+
+That history also warns against overreading a single balance. Phlogiston debates turned on gases nobody had yet captured. Modern learners face a smaller version of the same trap. Sparks, vapours and unreacted cores hide inside the residue number. Naming those hidden flows is part of doing chemistry. The audit therefore continues an old and honourable analytical tradition.
+
+Everyday language adds another layer of confusion for learners. People say the wool burned away, as if it vanished. They call the residue ash, suggesting something left behind after loss. Both phrases prime the expectation of a smaller final mass. Precise language would call it oxidised residue instead. That wording keeps the incoming oxygen visible in the story.
+
+The stakes extend to environmental and industrial oxidation problems. Rusting bridges, corroding pipes and oxidising catalysts all involve mass ledgers. Engineers must distinguish protective scales from destructive ones. A scale's mass alone rarely tells them which phase formed. The classroom pad is a safe doorway into that professional reasoning. Its simplicity makes the underdetermination easy to see and discuss.
+
+A final introductory caution concerns the word burning itself. Metals do not burn like wood, releasing volatile fuel gases. Iron oxidises directly at its glowing surface instead. That distinction explains why residue remains where fibres stood. It also explains why oxygen, not flame, is the reactant. Clear vocabulary prevents a misleading mental model from forming.
+
+\section{Theoretical Background}
+Iron is a transition metal with accessible oxidation states plus two and plus three. Its oxides reflect that flexibility in composition, structure and magnetism. Hematite contains iron(III) only and has the formula Fe2O3. Magnetite mixes iron(II) and iron(III) in the formula Fe3O4. Iron(II) oxide, FeO, is less stable under ordinary cooling conditions. Cornell and Schwertmann describe these phases and their transformations in detail \cite{ref1}.
+
+Conservation of mass governs every one of those transformations. Atoms rearrange, but iron and oxygen atoms are not destroyed. A solid gaining oxygen must gain the mass of that oxygen. A closed system would show no total mass change at all. An open dish exchanges gases and fragments with its surroundings. Its solid reading can therefore rise, fall, or misleadingly stay level.
+
+Stoichiometry converts formulas into precise mass factors for complete conversion. Using iron at 55.845 and oxygen at 16.00 gives clear ratios. Hematite weighs 159.69 units for every 111.69 units of iron. Its mass factor is 1.430, a gain of 43.0 percent. Magnetite weighs 231.54 units for every 167.54 units of iron. Its factor is 1.382, a gain of 38.2 percent.
+
+Iron(II) oxide gives a smaller ideal gain of 28.7 percent. That endpoint is chemically instructive even when practically unlikely here. It shows how sensitively mass responds to oxygen proportion. The hematite and magnetite factors differ by only 4.8 percentage points. Relative drama and discriminating power are therefore very different things. A large gain can still be a blunt identification tool.
+
+Oxide growth on metals has a long theoretical history in surface science. Cabrera and Mott modelled thin films driven by electric fields \cite{ref2}. Their theory concerned low temperatures and nanometre-scale layers on metal. Burning fibres exceed those conditions by a wide margin. Nevertheless, film growth explains why conversion can remain incomplete. A product shell can shield an unreacted metallic core inside.
+
+Atkinson reviewed transport processes during oxide growth at elevated temperature \cite{ref3}. Ions and electrons must move through the growing scale layer. Cracks, pores and melting can suddenly change those transport paths. Steel wool fibres are thin, so geometry favours rapid conversion. Their tangled arrangement, however, creates shielded contact points and cold pockets. Uniform complete conversion is an assumption, not a guarantee.
+
+Low-temperature oxidation was also analysed by Fehlner and Mott \cite{ref4}. They examined how fields and defects control early film thickening. Together, these theories separate surface reaction from bulk completion. A fibre can look fully grey while retaining metallic interiors. Colour alone cannot certify that every iron atom reacted. Mass, magnetism and sectioning would each add different evidence.
+
+Reference data for iron(III) oxide are catalogued in PubChem \cite{ref5}. Such records anchor identity, formula and molar mass for hematite. PubChem likewise catalogues elemental iron as a distinct substance \cite{ref6}. Comparing those records reinforces the central bookkeeping point here. The product is not iron plus an abstract property called burning. It is a new compound containing additional oxygen atoms.
+
+Thermodynamics adds an energy ledger beside the mass ledger. Forming hematite from iron and oxygen releases substantial heat. Standard formation enthalpies place the release near 824 kilojoules per mole. Magnetite formation releases roughly 1118 kilojoules per mole of Fe3O4. Per gram of iron, hematite formation releases slightly more heat. That energy explains the glow, sparks and rapid self-heating observed.
+
+Magnetism offers an independent clue that mass cannot supply alone. Magnetite is strongly magnetic, as its familiar name suggests. Hematite responds only weakly to an ordinary hand magnet. Unburned iron is also strongly magnetic, complicating that simple test. A magnetic residue could mean magnetite, leftover metal, or both. Evidence must therefore be combined rather than read singly.
+
+Commercial steel wool is not a certified sample of pure iron. It is low-carbon steel drawn or shaved into fine fibres. Small carbon fractions can burn away as carbon dioxide gas. Surface oil may be present from manufacture or handling. Those minor components leave as gases while oxygen enters the solid. Net mass change is the sum of opposing flows.
+
+Sparks are another opposing flow with a visible signature. Each bright particle is hot material leaving the weighed residue. If it lands outside the dish, its mass escapes the ledger. If it lands inside, it remains part of the final weighing. Geometry of the dish therefore influences the chemical conclusion. Few school demonstrations make that dependence explicit to learners.
+
+Uncertainty completes the theoretical background for this audit. A balance reading combines resolution, repeatability and handling losses. Fibres can stick to tweezers, paper or the balance pan. Hot residue can disturb readings through convection currents in air. Cooling before weighing is essential for a trustworthy comparison. Even then, the number describes the recovered residue only.
+
+Oxidation states organise the three candidate products conceptually. Iron(II) has lost two electrons relative to the metal. Iron(III) has lost three, demanding more oxygen for neutrality. Magnetite averages eight thirds per iron atom across its lattice. That fractional average signals a mixed-valence compound, not a mixture. Its inverse spinel structure houses both ion types together \cite{ref1}.
+
+Hematite adopts the corundum structure with iron(III) in octahedral sites. Its red pigment has coloured paints and soils for millennia. Magnetite's spinel lattice supports electron hopping between iron sites. That hopping underlies its electrical conductivity and strong magnetism. Structure thus explains properties that formula alone cannot predict. Identification tests exploit those structural differences indirectly through behaviour.
+
+Phase stability depends on temperature and oxygen partial pressure. Hematite is the stable oxide in air at moderate temperatures. Magnetite forms readily at high temperature or limited oxygen supply. Cooling in air can oxidise magnetite surfaces toward hematite or maghemite. A burned fibre experiences steep gradients in both variables. Its final phase assemblage records that thermal history imperfectly.
+
+Kinetics decides how far equilibrium tendencies actually proceed. Thin fibres heat rapidly and present enormous surface area. A two-gram pad may expose square metres of metal surface. That geometry explains ignition spreading without an external flame. It also means surface films form almost instantly on heating. Subsequent reaction must proceed through or around those films \cite{ref2}.
+
+Scale cracking renews reaction by exposing fresh metal beneath. Thermal expansion mismatch stresses the brittle oxide layer. Sparks may be fragments where that stress ejected material. Each ejection resets local geometry and removes weighed mass. Mechanical failure and chemical conversion are therefore inseparable here. Transport theory treats such cracking as a rate-changing event \cite{ref3}.
+
+Water vapour in air adds a minor competing reactant. Hot iron can react with steam to form magnetite and hydrogen. Classroom air humidity varies with weather and season. That pathway would favour magnetite over hematite locally. Its magnitude beside direct oxygen reaction is probably small. Still, a complete ledger acknowledges its possible presence.
+
+Surface area estimation illustrates why fibres react so completely. A cylindrical fibre fifty micrometres across has huge specific surface. Two grams of such fibres stretch for kilometres in total length. Oxygen reaches nearly every iron atom within a short diffusion path. Bulk iron nails, by contrast, merely tarnish in a flame. Geometry, as much as chemistry, enables this demonstration \cite{ref7}.
+
+\section{Approach}
+The method is a declared composite model built for transparent comparison. Its sample is an invented 2.00 gram pad of steel wool. The base case treats that pad as pure iron initially. Complete conversion endpoints are calculated for FeO, Fe3O4 and Fe2O3. Those endpoints use the molar masses stated in the theoretical background. Every later scenario modifies one assumption at a time.
+
+The first step computes ideal final masses without any losses. Multiplying 2.00 grams by each mass factor gives the endpoints. Hematite reaches 2.859 grams and magnetite reaches 2.764 grams. Iron(II) oxide reaches 2.573 grams under the same convention. Differences between endpoints define the identification challenge precisely. The hematite-magnetite separation is 0.095 grams, or 95 milligrams.
+
+The second step introduces partial conversion as a fraction variable. If only a fraction f of iron reacts, gain scales accordingly. The model writes final mass as starting mass times one plus f times ideal gain. Values of f from 0.70 to 1.00 span plausible classroom outcomes. This step tests whether incomplete burning can imitate another oxide. It deliberately ignores losses until that question is answered.
+
+The third step subtracts invented losses from the ideal endpoints. Spark escape is varied from zero to 0.20 grams. Oil and carbon burn-off is varied from zero to 0.04 grams. These are scenario criteria, not measurements from any real pad. Their purpose is sensitivity analysis around the 95 milligram separation. A loss near that size deserves special attention in discussion.
+
+The fourth step varies sample purity instead of assuming pure iron. Steel is modelled at 98, 99 and 100 percent iron by mass. Non-iron material is assumed to leave or remain inert in variants. This selection of cases brackets the effect of alloying elements. Data sources for elemental properties follow standard reference compilations \cite{ref7}. Physical chemistry references support the thermodynamic conventions used here \cite{ref8}.
+
+Comparison criteria are stated before any verdict is drawn. An oxide identification counts as supported only under strict conditions. The observed mass must sit closer to one endpoint than rivals. The gap must exceed combined plausible loss and uncertainty. Independent evidence, such as magnetism, must not contradict the assignment. Otherwise the honest verdict is oxygen uptake without identification.
+
+Search and inclusion choices for references followed a simple protocol. Classic oxidation theory was included for mechanism and film growth. Modern database records were included for substance identity and mass. Reference compilations were included for constants and formation enthalpies. Sources were excluded when they merely repeated demonstration instructions. That exclusion kept the analysis focused on evidence, not recipes.
+
+The analysis also computes oxygen volume and heat release for scale. Oxygen mass converts to moles using 32.00 grams per mole. A molar volume near 24.5 litres applies at room conditions. Heat estimates use standard formation enthalpies per mole of oxide. These side calculations check whether the story is physically plausible. They are not used to identify the product by themselves.
+
+Rounding follows the precision of the invented starting mass. Final masses are reported to the nearest milligram in tables. Percentages are reported to one decimal place for readability. Extra digits in intermediate factors prevent rounding drift between cases. No result should be read as accurate to a milligram in reality. The digits expose arithmetic, while scenarios express uncertainty.
+
+Safety boundaries belong in the method description as well. This article performs no burn and recommends no unsupervised replication. Steel wool burns fiercely and can ignite nearby flammable materials. Any classroom version needs teacher supervision, eye protection and a fireproof surface. Batteries used for ignition can short-circuit and heat dangerously. Those cautions are part of responsible science communication here.
+
+Finally, the model declares what it cannot do. It cannot recover the true product from one historical weighing. It cannot assign probabilities without measured loss distributions. It cannot replace diffraction, spectroscopy or chemical analysis for identification. Its strength is narrower and, for teaching, more useful. It shows exactly which extra observations would change the verdict.
+
+Sensitivity analysis proceeds by varying one factor while holding others fixed. That discipline reveals which assumptions deserve experimental attention first. Spark loss and conversion fraction emerge as dominant variables. Carbon content and balance resolution emerge as minor ones. Ranking variables is itself a useful product of modelling. It tells a teacher where classroom care pays off most.
+
+Threshold calculations sharpen that ranking into decision rules. The spark loss that flips a hematite verdict is 95 milligrams. Half that loss already halves the identification margin. Conversion must exceed about 97 percent for confident hematite assignment. Those thresholds assume no other losses operate simultaneously. Real combined losses tighten every threshold further in practice.
+
+Uncertainty propagation is treated by interval reasoning rather than statistics. Each invented flow receives a plausible low and high bound. Bounds combine into a worst-case interval for recovered mass. If intervals for two oxides overlap, identification fails. That conservative criterion suits a demonstration without measured distributions. It avoids inventing probabilities the evidence cannot support.
+
+Cross-checks guard the arithmetic against silent mistakes. Mass factors were recomputed from atomic masses independently. Oxygen volumes were checked against mole counts and molar volume. Heat releases were scaled per gram and per mole both ways. Table entries were regenerated from the same factors as equations. Consistency across representations catches transcription errors before interpretation begins.
+
+Scenario naming follows a consistent convention throughout the analysis. Ideal cases carry the oxide name without qualification. Rival cases name the varied factor and its size. Combined cases list every active loss explicitly in sequence. That convention prevents silent assumption changes between comparisons. Readers can reconstruct each number from its label alone.
+
+\section{Development and Discussion}
+The ideal endpoints already reveal the shape of the problem. Complete hematite formation adds 0.859 grams to the invented sample. Complete magnetite formation adds 0.764 grams instead. Both gains are enormous compared with ordinary balance resolution. A school balance reading to 0.01 grams sees either gain easily. Seeing a gain, however, is not the same as naming its cause.
+
+The separation between those endpoints is only 0.095 grams. That is roughly one tenth of either total gain. Identification therefore depends on the last tenth of the signal. Losses, impurities and incomplete conversion all operate at that scale. This result reframes the demonstration for teachers and learners. The dramatic part proves uptake, while the delicate part tests identity \cite{ref1}.
+
+Oxygen volume makes the invisible reactant tangible in the ledger. Hematite formation consumes 0.859 grams of oxygen gas. That equals about 0.0268 moles of molecular oxygen. At room conditions it occupies roughly 0.66 litres. Magnetite formation consumes about 0.59 litres instead. A two-gram pad thus drinks more than half a litre of oxygen.
+
+Heat release explains why that consumption happens so quickly. Hematite formation from 2.00 grams of iron releases about 14.8 kilojoules. Magnetite formation releases about 13.3 kilojoules under standard values. Released within seconds, that energy sustains incandescence along fibres. It also ejects fragments and drives convection above the dish. Energy and mass ledgers are coupled through the same reaction \cite{ref8}.
+
+Partial conversion is the first rival explanation to examine. At 90 percent conversion to hematite, final mass is 2.773 grams. That sits only 9 milligrams above the magnetite endpoint. A learner comparing endpoints alone would call it magnetite. Yet nine tenths of the iron became hematite in this scenario. Endpoint matching without a conversion check is therefore unreliable.
+
+At 80 percent conversion, hematite formation yields 2.687 grams. That falls below both complete-conversion endpoints considered plausible. It still shows a clear gain of 0.687 grams. The qualitative lesson about oxygen uptake survives intact. Only the compound identification collapses under incomplete reaction. Film shielding and cold pockets make such incompleteness physically credible \cite{ref3}.
+
+Magnetite scenarios show the same ambiguity from the other side. Ninety percent conversion to magnetite yields 2.688 grams. That nearly matches the 80 percent hematite case just described. Two different products at different conversions give one reading. Mass alone cannot separate product identity from reaction extent. This degeneracy is the mathematical heart of the audit.
+
+Spark loss is the second rival, and it is visually obvious. Suppose complete hematite formation loses 0.10 grams as escaped sparks. Recovered residue then weighs 2.759 grams on the balance. That is 5 milligrams below the ideal magnetite endpoint. A modest shower of sparks thus flips the apparent verdict. Dish size and fibre arrangement suddenly become analytical variables.
+
+Smaller spark losses still matter at the identification scale. Losing 0.05 grams leaves hematite residue at 2.809 grams. That remains closer to hematite than to magnetite. The margin, however, has shrunk from 95 to 45 milligrams. Any additional oil loss or impurity pushes it further. Combined small effects, not one catastrophe, usually decide real readings.
+
+Oil and carbon burn-off form the third rival flow. An invented 1 percent oil coating equals 0.020 grams. Its combustion removes that mass while iron gains oxygen. Carbon at 0.1 percent contributes only about 2 milligrams. Oil therefore matters more than steel carbon in this ledger. Handling contamination could plausibly rival the oil term itself.
+
+Purity variation produces a fourth, quieter shift in endpoints. At 98 percent iron, hematite endpoint falls to about 2.842 grams. That calculation assumes the remaining material stays in the residue. If impurities leave as gas, the endpoint falls further. Either way, purity uncertainty consumes part of the separation. Certified composition would be needed for a strict identification claim \cite{ref6}.
+
+Balance resolution, by contrast, is rarely the limiting factor. A 0.01 gram resolution is one tenth of the endpoint separation. Repeatability and transfer losses may exceed that resolution easily. Fibres clinging to tweezers can remove several milligrams at once. Weighing hot residue adds convection error on top. Cooling and careful transfer matter more than extra display digits.
+
+Magnetism can break part of the degeneracy between scenarios. Strong attraction suggests magnetite or unburned iron remains present. Weak attraction supports hematite with little residual metal. Neither observation quantifies the mixture proportions by itself. Combined with mass, though, it narrows the plausible scenarios. Independent evidence is exactly what the audit criteria demand.
+
+Colour adds a weaker, supporting clue for the observer. Hematite tends toward reddish brown in fine powder form. Magnetite is black, and burned steel wool often looks grey. Mixed phases and particle size blur those colour expectations. Lighting and background further distort casual colour judgement. Colour should corroborate, never carry, an identification verdict \cite{ref5}.
+
+A better classroom protocol follows directly from these findings. Weigh the pad inside a wide, fireproof dish before burning. Burn it in that same dish to capture falling sparks. Cool the residue fully before the second weighing. Test magnetism and record whether fibres remain visibly metallic. Report a range and a verdict matched to the evidence.
+
+That protocol still does not guarantee a single pure oxide. Real burned fibres may contain hematite, magnetite and metal together. Temperature varies along each fibre during the burn. Oxygen access varies between surface and tangled interior. A phase mixture is chemically more plausible than purity. The honest product description may be mixed iron oxides.
+
+Mixtures explain intermediate masses without invoking any error. A half-hematite, half-magnetite product lands between the endpoints. Its mass near 2.81 grams needs no spark loss at all. Adding modest losses moves that mixture toward magnetite's endpoint. Many combinations trace the same final number. Underdetermination, not carelessness, is the core difficulty here.
+
+The theoretical literature supports that mixed, history-dependent picture. Oxide films grow through transport, cracking and renewed exposure \cite{ref3}. Early films respond to fields and defects at the surface \cite{ref4}. Thick scales at high temperature follow different rate laws. A burning fibre traverses several regimes within seconds. Expecting one textbook product oversimplifies that journey considerably.
+
+For teaching, the refined message is stronger than the simple one. Mass gain shows that a gas became part of the solid. Conservation holds when escaped sparks and gases are included. Identification requires controlling losses and adding independent tests. Uncertainty is not a failure of the demonstration. It is the demonstration's second, equally valuable lesson.
+
+Assessment questions can reflect that richer understanding directly. Ask learners to predict both oxide endpoints before burning. Ask which losses could move the reading between endpoints. Ask what a magnet test would add to the evidence. Ask whether a gain below both endpoints refutes conservation. Each question tests reasoning rather than recall of a slogan.
+
+Limitations of this audit should be stated plainly. All losses and purities are invented scenarios, not measured distributions. Real pads vary by grade, manufacturer and storage history. Formation enthalpies describe standard states, not burning fibres. Molar masses and factors are the only near-exact inputs. Conclusions are therefore conditional, as the method declared.
+
+Future empirical work could replace scenarios with measured ledgers. Replicate burns in a wide dish would quantify spark capture. Elemental analysis would establish starting purity and carbon content. Diffraction would identify phases in the cooled residue directly. Those measurements would convert this audit into a calibration. Until then, ranges remain the scientifically defensible output.
+
+Consider a plausible combined classroom scenario in full detail. The pad burns brightly, shedding perhaps 60 milligrams of sparks. Oil contributes another 15 milligrams of departing mass. Conversion reaches 95 percent, mostly to hematite. Recovered residue then weighs roughly 2.74 grams. That reading sits below even the magnetite endpoint. Nothing exotic was required to reach that outcome.
+
+Now consider the same pad burned inside a wide dish. Captured sparks remain in the weighed residue throughout. Conversion reaches 98 percent under sustained glowing. Recovered mass approaches 2.83 grams after minor oil loss. Hematite becomes the defensible assignment, with stated uncertainty. Protocol design, not luck, created that stronger evidence.
+
+Replication would reveal scatter that single demonstrations conceal. Ten pads burned identically would give ten different residues. Their spread would estimate combined loss variability empirically. A tight cluster near an endpoint would support identification. A broad smear between endpoints would refute simple naming. Either outcome teaches something real about measurement.
+
+Comparing steel wool grades could add another investigative dimension. Finer grades present thinner fibres and faster conversion. Coarser grades may retain metallic cores after glowing stops. Mass gain per gram should rise as fibre diameter falls. That prediction is testable with ordinary school equipment. It converts the audit into a genuine student investigation.
+
+Economics and waste deserve a brief mention for completeness. Steel wool is cheap, but burned residue is not reusable. Repeated demonstrations consume pads, dishes and teacher preparation time. A single well-designed burn with prediction and discussion suffices. Quality of reasoning matters more than quantity of spectacle. That principle aligns cost, safety and learning together.
+
+Digital balances with data logging could enrich the protocol further. Recording mass during burning would show gain and spark steps. Sudden drops would mark fragment ejections in real time. Smooth rises would track oxygen uptake as fibres glow. Such traces would visualise competing flows beautifully for learners. Heat and convection would still challenge sensor placement seriously.
+
+Curriculum alignment strengthens the case for this richer treatment. Investigating transformations and conservation sits at the heart of chemistry education. Learners predict, observe, weigh and argue from quantitative evidence. They also confront uncertainty without abandoning a clear conclusion. Few inexpensive demonstrations integrate so many practices at once. The audit framework helps teachers exploit that integration deliberately.
+
+\section{Conclusion}
+The objective was to audit the mass gain from burning steel wool. The method combined stoichiometric oxide endpoints with invented loss scenarios. Results show complete conversion gives 2.764 grams of magnetite. Complete hematite conversion gives 2.859 grams instead. That 95 milligram separation is small beside either dramatic gain.
+
+Spark loss, oil burn-off and partial conversion each rival that separation. A 100 milligram spark loss erases the magnetite-hematite distinction entirely. Ninety percent hematite conversion imitates the magnetite endpoint almost exactly. Mixtures of oxides also land between the ideal endpoints. One balance reading therefore cannot identify the product alone.
+
+The conclusion is that the demonstration proves oxygen uptake convincingly. It also illustrates mass conservation when every flow is counted. Escaped sparks, departing gases and entering oxygen belong in one ledger. Identification needs captured sparks, cooled residue and a magnet test. Honest uncertainty must accompany the final balance reading.
+
+This contribution offers teachers a sharper version of a familiar demonstration. Learners can predict endpoints, hunt rival explanations and design controls. The grey residue then teaches evidence, not only oxidation. Steel wool gains mass because oxygen joins the solid. Naming the oxide demands more than watching that gain.
+
+Teachers can present the endpoints before any flame appears. Learners predict 2.764 grams for magnetite and 2.859 for hematite. They then watch sparks escape and revise their expectations. The recovered residue becomes evidence to argue from, not magic. Discussion can weigh spark loss against conversion and mixtures. That argument is where the deepest learning happens.
+
+The audit also clarifies what conservation of mass really claims. Conservation governs the whole system, including gases and sparks. It never promised that one recovered solid keeps its mass. Oxygen entering the solid raises that solid's reading legitimately. Fragments leaving the dish lower it just as legitimately. Both directions confirm, rather than threaten, the conservation principle.
+
+Future classroom work could measure the loss ledger directly. Wide dishes, replicate burns and magnet tests are accessible steps. Fibre grade comparisons would test conversion predictions quantitatively. Diffraction remains beyond school budgets, but reasoning does not. Students can still state exactly what remains unidentified and why. That intellectual honesty is a scientific achievement in itself.
+
+Steel wool will keep glowing in classrooms for good reasons. It is vivid, inexpensive and conceptually rich beyond its size. This audit asks only that its verdict match its evidence. Oxygen uptake is proven, conservation is illustrated, identity is conditional. Holding those three claims apart is the contribution offered here. The heavier ash deserves that more careful reading.
+
+The numbers deserve one final restatement for the reader. Magnetite predicts 2.764 grams and hematite predicts 2.859 grams. Spark loss of 100 milligrams bridges that entire separation. Partial conversion and oxide mixtures bridge it just as easily. Oxygen uptake remains certain through every one of those scenarios. Identification, by contrast, must earn its confidence from controls.
+
+That asymmetry is the article's central and transferable lesson. Strong qualitative evidence can coexist with weak identification evidence. Recognising the difference protects learners from overclaiming in science. It also protects the demonstration from disappointing a careful observer. The balance tells the truth about recovered residue mass. Interpretation must supply the rest, honestly and explicitly.
+
+Careful weighing, captured sparks and independent tests turn surprise into dependable chemical knowledge for every learner watching the fibres glow.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Ideal complete-conversion endpoints for an invented 2.00 gram iron sample. Source: Stoichiometric calculation declared in this article; iron 55.845, oxygen 16.00.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Product & Mass factor & Final mass & Gain \\ Iron(II) oxide, FeO & 1.287 & 2.573 g & 0.573 g \\ Magnetite, Fe3O4 & 1.382 & 2.764 g & 0.764 g \\ Hematite, Fe2O3 & 1.430 & 2.859 g & 0.859 g \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Invented rival scenarios and their recovered residue masses. Source: Invented composite scenarios declared in this article; not laboratory measurements.}\begin{tabularx}{\linewidth}{>{\hsize=1.303\hsize\raggedright\arraybackslash}X>{\hsize=0.848\hsize\raggedright\arraybackslash}X>{\hsize=0.848\hsize\raggedright\arraybackslash}X}\toprule Scenario & Final mass & Nearest endpoint \\ Complete hematite, no loss & 2.859 g & Hematite \\ Complete hematite, 0.10 g spark loss & 2.759 g & Magnetite \\ 90 percent conversion to hematite & 2.773 g & Magnetite \\ Complete magnetite, no loss & 2.764 g & Magnetite \\ 80 percent conversion to hematite & 2.687 g & Neither \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Scale of competing mass flows beside the 95 milligram endpoint separation. Source: Declared scenario values in this article, compared with the 0.095 g separation.}\begin{tabularx}{\linewidth}{>{\hsize=1.099\hsize\raggedright\arraybackslash}X>{\hsize=0.950\hsize\raggedright\arraybackslash}X>{\hsize=0.950\hsize\raggedright\arraybackslash}X}\toprule Flow & Invented size & Share of separation \\ Spark escape & 0.05 to 0.10 g & 53 to 105 percent \\ Oil coating at 1 percent & 0.020 g & 21 percent \\ Carbon at 0.1 percent & 0.002 g & 2 percent \\ Balance resolution & 0.01 g & 11 percent \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Hematite formation: 4 Fe + 3 O2 -> 2 Fe2O3; mass factor 159.69 / 111.69 = 1.430\end{equation}
+\begin{equation}Magnetite formation: 3 Fe + 2 O2 -> Fe3O4; mass factor 231.54 / 167.54 = 1.382\end{equation}
+\begin{equation}Iron(II) oxide formation: 2 Fe + O2 -> 2 FeO; mass factor 71.85 / 55.85 = 1.287\end{equation}
+\begin{equation}Base case: 2.00 g iron gives 2.859 g hematite or 2.764 g magnetite; separation 0.095 g\end{equation}
+\begin{equation}Partial conversion: final mass = starting mass x (1 + f x ideal gain fraction) - losses\end{equation}
+\begin{equation}Oxygen uptake: 0.859 g O2 = 0.0268 mol, about 0.66 litres at room conditions\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the sample mass, spark losses, oil content, purity and conversion fractions are invented composite scenarios declared as such, and no laboratory burn was performed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the declared scenarios, assumptions and calculations are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Cornell, R. M.; Schwertmann, U. (2003). The Iron Oxides: Structure, Properties, Reactions, Occurrences and Uses. \textit{Wiley-VCH}. \href{https://doi.org/10.1002/3527602097}{https://doi.org/10.1002/3527602097}
+\bibitem{ref2} Cabrera, N.; Mott, N. F. (1949). Theory of the Oxidation of Metals. \textit{Reports on Progress in Physics}. \href{https://doi.org/10.1088/0034-4885/12/1/308}{https://doi.org/10.1088/0034-4885/12/1/308}
+\bibitem{ref3} Atkinson, A. (1985). Transport Processes During the Growth of Oxide Films at Elevated Temperature. \textit{Reviews of Modern Physics}. \href{https://doi.org/10.1103/RevModPhys.57.437}{https://doi.org/10.1103/RevModPhys.57.437}
+\bibitem{ref4} Fehlner, F. P.; Mott, N. F. (1970). Low-Temperature Oxidation. \textit{Oxidation of Metals}. \href{https://doi.org/10.1007/BF00603564}{https://doi.org/10.1007/BF00603564}
+\bibitem{ref5} National Center for Biotechnology Information (2025). Iron(III) Oxide Compound Summary CID 518696. \textit{PubChem Compound Summary, CID 518696}. \url{https://pubchem.ncbi.nlm.nih.gov/compound/518696}
+\bibitem{ref6} National Center for Biotechnology Information (2025). Iron Compound Summary CID 23925. \textit{PubChem Compound Summary, CID 23925}. \url{https://pubchem.ncbi.nlm.nih.gov/compound/23925}
+\bibitem{ref7} Greenwood, N. N.; Earnshaw, A. (1997). Chemistry of the Elements, Second Edition. \textit{Elsevier Butterworth-Heinemann}. \url{https://www.elsevier.com/books/chemistry-of-the-elements/greenwood/978-0-08-037941-8}
+\bibitem{ref8} Atkins, P.; de Paula, J. (2014). Atkins Physical Chemistry, Tenth Edition. \textit{Oxford University Press}. \url{https://global.oup.com/academic/product/atkins-physical-chemistry-9780199697403}
+\end{thebibliography}
+\end{document}

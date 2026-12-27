@@ -1,12 +1,111 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "alkali-activated-fly-ash-geopolymer-silicon-aluminium-sodium-activator-ledger",
+      "title": "Alkali-activated fly ash geopolymer: silicon, aluminium, sodium and activator modulus ledger",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T22:19:04Z",
+      "published_long": "26 December 2026, 22:19 UTC (GMT)",
+      "abstract": "The objective of this study is to build a transparent oxide and alkali ledger for low-calcium fly ash geopolymer binder. The method fixes a representative ash containing fifty-two percent silica and twenty-six percent alumina by mass. It then varies sodium oxide dose and activator modulus while holding the precursor composition constant. Molar inventories show that the ash alone has a silicon to aluminium ratio near 1.70. Raising activator modulus from 1.0 to 2.0 at six percent sodium oxide lifts that ratio toward 2.08. The same change adds soluble silica without adding aluminium, so network chemistry and alkali demand move together. Sodium to aluminium remains below 0.51 even at eight percent sodium oxide in these scenarios. That result warns against reading alkali dose as complete charge balancing of tetrahedral aluminium. Carbon comparisons depend strongly on activator production, curing energy, transport distance and the Portland cement baseline selected. The study therefore separates stoichiometric facts from plant and market choices. It gives designers a reproducible screening ledger before strength, durability and life-cycle testing begin.",
+      "keywords": [
+        "geopolymer",
+        "fly ash",
+        "alkali activation",
+        "activator modulus",
+        "sodium aluminosilicate hydrate",
+        "carbon ledger"
+      ],
+      "code": "WtKrmIZCSbtT"
+    },
+    {
+      "slug": "cobalt-fischer-tropsch-chain-growth-alpha-asf-wax-diesel-hydrogen-water-ledger",
+      "title": "Cobalt Fischer-Tropsch chain growth: the alpha ledger for wax, diesel, hydrogen and water",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T22:07:07Z",
+      "published_long": "26 December 2026, 22:07 UTC (GMT)",
+      "abstract": "The objective of this study is to translate the chain-growth probability alpha in cobalt Fischer-Tropsch synthesis into exact product, hydrogen and water inventories. The method evaluates the Anderson-Schulz-Flory weight distribution for alpha from 0.80 to 0.95, groups carbon into methane, light gas, gasoline, diesel and wax ranges, and couples the slate to paraffin stoichiometry per tonne of hydrocarbon. Results show methane falling from 4.00 to 0.25 weight percent while wax rises from 5.76 to 71.70 percent across the grid. Diesel-range material peaks near alpha 0.88 at about 30.5 percent, so no alpha yields majority middle distillate directly. Hydrogen demand stays near 0.287 tonnes and water coproduction near 1.28 tonnes per tonne of product. The conclusion is that choosing alpha means choosing a refinery configuration, especially hydrocracking capacity for wax. This novel ledger advances catalyst and plant design by making the chain-growth trade-off auditable from one formula, and it contributes a screening tool for sustainable aviation fuel strategies.",
+      "keywords": [
+        "Fischer-Tropsch synthesis",
+        "cobalt catalyst",
+        "chain-growth probability",
+        "Anderson-Schulz-Flory",
+        "wax hydrocracking",
+        "sustainable aviation fuel"
+      ],
+      "code": "lIlkjGrpJTKM"
+    },
+    {
+      "slug": "steel-wool-burn-mass-gain-magnetite-hematite-spark-loss-audit-chemistry",
+      "title": "Heavier Ash, Uncertain Oxide: Auditing Steel Wool Mass Gain Against Magnetite, Hematite and Spark Loss",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:41:26Z",
+      "published_long": "27 December 2026, 00:41 UTC (GMT)",
+      "abstract": "Burning steel wool seems to break a familiar rule, because the grey residue weighs more than the bright fibres did. The objective of this article is to audit that mass gain quantitatively. It asks whether a school balance can distinguish magnetite from hematite after burning. The method is a declared composite model, invented for this analysis and not a laboratory measurement. It combines stoichiometric factors for three iron oxides with invented spark, oil and impurity losses. Results show that complete conversion of 2.00 grams of iron gives 2.764 grams of magnetite or 2.859 grams of hematite. The difference is only 95 milligrams, although each gain looks dramatic beside the starting mass. An invented spark loss of 100 milligrams therefore erases the separation between the two oxide verdicts. Partial conversion lowers the gain further and can imitate a different oxide altogether. The conclusion is that the demonstration proves oxygen uptake and mass conservation together. It does not, by itself, identify which iron oxide formed in the dish. Identification needs the loss ledger, a magnet test and honest uncertainty beside the balance reading.",
+      "keywords": [
+        "steel wool",
+        "iron oxides",
+        "magnetite",
+        "hematite",
+        "mass gain",
+        "spark loss"
+      ],
+      "code": "6MGfZ4mWzmmT"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "chemistry-enthalpy-chromatography-independent-study-equity-and-access-308.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-enthalpy-chromatography-independent-study-equity-and-access-308 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-entropy-chromatography-rural-communities-equity-and-access-309.json",
+      "reasons": [
+        "theme already published or too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' title 'Orbitals and Stoichiometry in Rural Communities: Equity And Access' (title word overlap 67%/50%, must be under 40%; shared words: ['access', 'communities', 'equity', 'rural']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'entropy and' like 2 already published in this discipline ['chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92', 'chemistry-entropy-catalysis-evening-classes-future-directions-247']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-entropy-chromatography-rural-communities-equity-and-access-309 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' title 'Orbitals and Stoichiometry in Rural Communities: Equity And Access' (title word overlap 67%/50%, must be under 40%; shared words: ['access', 'communities', 'equity', 'rural']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.62, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'entropy and' like 2 already published in this discipline ['chemistry-entropy-stoichiometry-examination-preparation-theory-and-application-92', 'chemistry-entropy-catalysis-evening-classes-future-directions-247']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-gases-chromatography-evening-classes-equity-and-access-307.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-gases-chromatography-evening-classes-equity-and-access-307 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "spodumene-decrepitation-acid-roasting-lithium-carbonate-reagent-residue-ledger.json",
+      "reasons": [
+        "theme already published or too similar to published 'beta-spodumene-conversion-during-roasting-of-lithium-ore-concentrates' title 'Beta spodumene conversion during roasting of lithium ore concentrates' (title word overlap 50%/29%, must be under 40%; shared words: ['conversion', 'lithium', 'roasting', 'spodumene']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: spodumene-decrepitation-acid-roasting-lithium-carbonate-reagent-residue-ledger | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'beta-spodumene-conversion-during-roasting-of-lithium-ore-concentrates' title 'Beta spodumene conversion during roasting of lithium ore concentrates' (title word overlap 50%/29%, must be under 40%; shared words: ['conversion', 'lithium', 'roasting', 'spodumene']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 329315,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-WtKrmIZCSbtT",
+    "Dragonfly-lIlkjGrpJTKM",
+    "Dragonfly-6MGfZ4mWzmmT"
+  ]
 }
