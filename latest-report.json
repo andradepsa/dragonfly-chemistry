@@ -1,80 +1,42 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "buffer-capacity-henderson-hasselbalch-van-slyke-temperature-ionic-strength-ledger",
-      "title": "Buffer capacity: Henderson-Hasselbalch, Van Slyke and the temperature ledger",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:00:00Z",
-      "published_long": "27 December 2026, 01:00 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how buffer ratio, total concentration, temperature and chemical identity jointly determine pH control. The method combines the Henderson-Hasselbalch relation with the Van Slyke capacity equation, finite acid addition calculations, and published evidence on buffer interactions. Results show that capacity peaks at pH equal to pKa, where it reaches 0.576 times total concentration, and falls to one third of peak one pH unit away and to 4 percent two units away. A 0.1 molar buffer at its optimum absorbs about 57.6 millimoles per litre per pH unit, yet adding 40 millimoles per litre of strong acid still shifts pH by almost one unit. Temperature moves Tris by about 0.59 pH units between bench and cold room, far more than phosphate. The conclusion is that a buffer recipe is incomplete without concentration, ratio, temperature, ionic strength and identity specific interactions. Capacity arithmetic plus interaction awareness prevents silent pH drift and irreproducible assays.",
-      "keywords": [
-        "buffer capacity",
-        "Henderson-Hasselbalch equation",
-        "Van Slyke equation",
-        "pKa",
-        "temperature coefficient",
-        "ionic strength"
+      "file": "catalysis-dental-enamel-surface-interference-effects.json",
+      "reasons": [
+        "abstract too similar to published 'catalysis-lake-sediment-reproducibility' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'catalysis in' like 2 already published in this discipline ['catalysis-lake-sediment-reproducibility', 'catalysis-glacier-meltwater-scale-up-constraints']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "code": "fFSwqwfn281c"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: catalysis-dental-enamel-surface-interference-effects | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'catalysis-lake-sediment-reproducibility' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. repeated series theme: title starts with 'catalysis in' like 2 already published in this discipline ['catalysis-lake-sediment-reproducibility', 'catalysis-glacier-meltwater-scale-up-constraints']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "grignard-schlenk-equilibrium-speciation-moisture-quench-turbo-licl-ledger",
-      "title": "Grignard reagents: Schlenk speciation, moisture quench and the lithium chloride ledger",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:00:00Z",
-      "published_long": "27 December 2026, 01:00 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why a Grignard reagent label states an inventory rather than a single dissolved species. The method combines the Schlenk equilibrium with exact mass balance, a moisture quench ledger for tetrahydrofuran, and published evidence on lithium chloride activation. Results show that even a modest equilibrium constant moves a large share of organic groups into dialkylmagnesium, while magnesium halide accumulates as a Lewis acidic partner. At an equilibrium constant of 0.25, only half of the magnesium remains as the nominal heteroleptic reagent. Water at 100 parts per million destroys about 0.5 percent of a 1 molar reagent, but nearly 5 percent of a 0.1 molar solution. Lithium chloride therefore changes aggregation, solubility and exchange kinetics, not merely the nominal formula. The conclusion is that reproducible Grignard chemistry requires reporting solvent, concentration, halide, salt content, temperature and active titre together. Speciation, quench losses and salt effects form one coupled ledger, and treating any entry in isolation invites irreproducible yields.",
-      "keywords": [
-        "Grignard reagent",
-        "Schlenk equilibrium",
-        "organomagnesium speciation",
-        "lithium chloride",
-        "moisture quench",
-        "tetrahydrofuran"
+      "file": "chemistry-orbitals-structure-urban-neighbourhoods-ethics-and-responsibility-442.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "ifFq2K1hLlA4"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-orbitals-structure-urban-neighbourhoods-ethics-and-responsibility-442 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "marcus-electron-transfer-reorganization-energy-inverted-region-coupling-ledger",
-      "title": "Marcus electron transfer: reorganization energy, inverted region and coupling ledger",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T01:00:00Z",
-      "published_long": "27 December 2026, 01:00 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how driving force, reorganization energy and electronic coupling jointly govern electron transfer rates. The method applies the classical Marcus barrier expression to three reorganization energies, converts barriers into relative rates at room temperature, and adds a distance ledger for electronic coupling. Results show a rate maximum when driving force equals reorganization energy, followed by the inverted region where extra exergonicity slows transfer. For a reorganization energy of 0.8 electronvolts, moving from zero driving force to the optimum accelerates transfer by about 2400 fold, while pushing to 1.6 electronvolts returns the barrier to its starting value. Distance is equally unforgiving: with a decay constant of 1 per angstrom, extending separation from 3 to 10 angstroms cuts coupling controlled rate by roughly a thousand fold. The conclusion is that fast electron transfer is an optimisation problem with three coupled entries, not a maximisation of driving force alone. Design must match energetics, minimise reorganization and preserve coupling while avoiding competing pathways.",
-      "keywords": [
-        "Marcus theory",
-        "electron transfer",
-        "reorganization energy",
-        "inverted region",
-        "electronic coupling",
-        "driving force"
+      "file": "chemistry-solutions-structure-maker-spaces-ethics-and-responsibility-444.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "ulI0KHjyfC47"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-solutions-structure-maker-spaces-ethics-and-responsibility-444 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-stoichiometry-structure-open-courses-ethics-and-responsibility-443.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-stoichiometry-structure-open-courses-ethics-and-responsibility-443 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 142685,
+  "batch_inbox_bytes": 192331,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-fFSwqwfn281c",
-    "Dragonfly-ifFq2K1hLlA4",
-    "Dragonfly-ulI0KHjyfC47"
-  ]
+  "code_check": []
 }
