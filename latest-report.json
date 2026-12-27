@@ -1,50 +1,8 @@
 {
   "approved": [
     {
-      "slug": "allura-red-e129-candy-label-milligrams-per-kilogram-child-budget-audit-chemistry",
-      "title": "E129 Without Milligrams: Auditing a Child Daily Budget for Red Candy",
-      "discipline": "Chemistry",
-      "bncc": "EM13CNT104",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:36:41Z",
-      "published_long": "26 December 2026, 23:36 UTC (GMT)",
-      "abstract": "A red candy label usually names a colour without stating how many milligrams it contains. The objective of this article is to audit that missing number for Allura Red AC, coded E129. The method is a declared budget analysis, not a laboratory measurement or a dietary survey. It combines the acceptable daily intake of 7 milligrams per kilogram of body weight with invented candy portions. It also compares European maximum levels, exposure assessments, and behaviour evidence that cannot be assigned to one dye. The results show that a 20 kilogram child has a daily budget of 140 milligrams. A 30 gram portion at the European confectionery ceiling of 300 milligrams per kilogram would supply only 9 milligrams. That portion uses about 6 percent of the budget, while repeated drinks and sweets can stack quietly. The conclusion is that the label identifies the hazard debate but hides the dose arithmetic. Parents therefore need portion discipline and product variety, not panic over one red sweet.",
-      "keywords": [
-        "Allura Red AC",
-        "E129",
-        "acceptable daily intake",
-        "food colour",
-        "candy",
-        "child exposure"
-      ],
-      "code": "zdQFwTK9TDyx"
-    },
-    {
-      "slug": "dibenzyltoluene-liquid-organic-hydrogen-carrier-dehydrogenation-heat-duty-catalyst-ledger",
-      "title": "Dibenzyltoluene as a liquid organic hydrogen carrier: dehydrogenation heat duty, usable capacity and catalyst ledger",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:54:00Z",
-      "published_long": "26 December 2026, 20:54 UTC (GMT)",
-      "abstract": "The objective of this study is to determine when dibenzyltoluene, a liquid organic hydrogen carrier, delivers its advertised hydrogen capacity in practice. The method combines the liquid organic hydrogen carrier literature with a transparent screening calculation of usable capacity, dehydrogenation heat duty and catalyst ageing at degrees of dehydrogenation of 70, 85 and 95 percent. The results show that fully loaded carrier holds 6.25 percent hydrogen by mass, so one tonne releases 62.5 kilograms at complete dehydrogenation but only 53.1 kilograms at 85 percent, while the endothermic heat duty near 65 kilojoules per mole of hydrogen equals about 9.0 kilowatt-hours thermal per kilogram released. Catalyst coking, high-boiler formation and hydrogen back-pressure therefore convert nameplate capacity into a smaller usable capacity, and the return carrier still carries residual hydrogen that must be shipped back. The conclusion is that dibenzyltoluene should be judged by a catalyst and heat-duty ledger, not by gravimetric capacity alone. This contribution offers a novel screening framework linking degree of dehydrogenation, waste-heat availability, hydrogen purity and carrier purge to delivered hydrogen cost before pilot trials are funded.",
-      "keywords": [
-        "liquid organic hydrogen carrier",
-        "dibenzyltoluene",
-        "dehydrogenation",
-        "hydrogen storage",
-        "heat duty",
-        "catalyst deactivation"
-      ],
-      "code": "T2DhiAPREmP9"
-    },
-    {
-      "slug": "mechanochemical-cocrystallisation-eta-liquid-assisted-grinding-phase-purity-solvent-ledger",
-      "title": "Mechanochemical cocrystallisation: eta, phase purity and the real solvent saving of liquid-assisted grinding",
+      "slug": "enzymatic-pet-depolymerisation-terephthalic-acid-yield-enzyme-salt-ledger",
+      "title": "Enzymatic PET depolymerisation: terephthalic acid yield, enzyme dose and the salt ledger",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
@@ -52,73 +10,57 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T21:06:00Z",
       "published_long": "26 December 2026, 21:06 UTC (GMT)",
-      "abstract": "The objective of this study is to determine when mechanochemical cocrystallisation delivers a genuine solvent and manufacturing advantage over solution crystallisation. The method combines the liquid-assisted grinding and twin-screw extrusion literature with a transparent screening calculation based on eta, the liquid volume added per mass of solid. Results show that a ten-kilogram campaign at eta values of 0.1, 0.25 and 0.5 microlitres per milligram uses only one, two and a half, and five litres of liquid additive respectively. Against a conventional comparator of ten litres per kilogram, the nominal solvent reduction approaches ninety-seven percent before cleaning and rejected lots are counted. That advantage collapses if residual starting material, amorphous content or polymorph contamination forces rework. Humidity is an unmeasured liquid additive, volatile coformers drift from nominal stoichiometry, and residence-time tails in extrusion create under-processed material. The study concludes that eta, feed stoichiometry, specific mechanical energy and phase purity must be specified together. Productivity should be reported as phase-pure output per hour after cleaning and rejects, not as milling conversion alone.",
+      "abstract": "The objective of this study is to determine when enzymatic depolymerisation of polyethylene terephthalate delivers polymer-grade monomer at a defensible operating cost. The method combines the PET hydrolase literature with a stoichiometric screening calculation per tonne of polymer, including conversion sensitivity, water consumption and neutralisation salt burden. Results show that complete hydrolysis of one tonne of PET yields about 864 kilograms of terephthalic acid and 323 kilograms of ethylene glycol while chemically consuming roughly 188 kilograms of water. At eighty percent conversion, terephthalic acid output falls to about 691 kilograms and two hundred kilograms of residual solids require separation or recycle. Crystallinity restricts enzyme access, soluble oligomers inhibit hydrolysis, and base added for pH control becomes a stoichiometric salt stream upon acidification. Ethylene glycol recovery from dilute broth and enzyme replacement after adsorption or denaturation are decisive hidden costs. The study concludes that monomer purity per reactor-day after purification, not initial film hydrolysis rate, is the metric that decides viability. Feedstock crystallinity, particle size, enzyme dose and salt generation must be specified together.",
       "keywords": [
-        "mechanochemistry",
-        "cocrystal",
-        "liquid-assisted grinding",
-        "eta parameter",
-        "twin-screw extrusion",
-        "phase purity"
+        "PET depolymerisation",
+        "PETase",
+        "terephthalic acid",
+        "enzymatic recycling",
+        "crystallinity",
+        "salt burden"
       ],
-      "code": "B5IqJhcVsV8G"
+      "code": "t042dA3wUzJD"
     },
     {
-      "slug": "prussian-white-sodium-iron-hexacyanoferrate-vacancy-water-inventory-capacity-ledger",
-      "title": "Prussian white sodium iron hexacyanoferrate: vacancy, water and sodium inventories behind usable capacity",
+      "slug": "ultraviolet-hydrogen-peroxide-hydroxyl-radical-scavenging-ledger-organic-carbon-alkalinity",
+      "title": "Ultraviolet hydrogen peroxide treatment: the hydroxyl radical scavenging ledger of organic carbon and alkalinity",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:06:00Z",
-      "published_long": "26 December 2026, 21:06 UTC (GMT)",
-      "abstract": "The objective of this study is to determine when Prussian white, sodium iron hexacyanoferrate, delivers its advertised cathode capacity in a practical sodium-ion cell. The method combines the Prussian blue analogue literature with a transparent formula-based screening calculation of theoretical capacity, sodium deficiency and interstitial water release. Results show that fully sodiated Na2Fe[Fe(CN)6] has a two-electron ceiling near 171 mAh per gram, whereas extraction of only 1.6 sodium per formula unit lowers that ceiling to about 137 mAh per gram. One interstitial water per formula unit represents roughly 5.4 percent of hydrated mass and could contaminate lean electrolyte far beyond battery-grade dryness if released during formation. Hexacyanoferrate vacancies simultaneously remove low-spin iron redox centres, introduce coordinated water and interrupt cyanide-bridged electronic pathways. The study concludes that sodium content, vacancy fraction and the two water populations must be specified together on every material lot. Drying and precipitation control should be judged by full-cell sodium inventory, electrolyte water release and first-cycle efficiency, not by flooded half-cell capacity alone. This ledger gives manufacturers a conservative screening basis for pilot trials.",
+      "published_at": "2026-12-26T21:17:00Z",
+      "published_long": "26 December 2026, 21:17 UTC (GMT)",
+      "abstract": "The objective of this study is to determine where hydroxyl radicals actually go during ultraviolet hydrogen peroxide treatment of drinking water. The method is a screening analysis that converts published second-order rate constants into competing pseudo-first-order scavenging rates for dissolved organic carbon, bicarbonate, carbonate, nitrite and hydrogen peroxide itself. Three water matrices are compared, from a low-carbon polished water to a carbon-rich surface water, and the fraction of radicals captured by each sink is calculated. The results show that natural organic matter dominates radical consumption in carbon-rich water, capturing about eighty-one percent of hydroxyl radicals in the most demanding case examined. Hydrogen peroxide becomes the largest single sink only when dissolved organic carbon is low and the peroxide dose is high, which marks a self-scavenging ceiling rather than a route to faster treatment. Bicarbonate is a persistent secondary sink, while a trace micropollutant captures a negligible share even when its own rate constant is very large. The conclusion is therefore that peroxide dose should be set from the scavenging ledger of the actual water, not from contaminant concentration alone. This ledger also explains why ultraviolet fluence, rather than extra peroxide, is usually the productive lever once self-scavenging begins.",
       "keywords": [
-        "Prussian white",
-        "sodium-ion battery",
-        "hexacyanoferrate",
-        "vacancy",
-        "interstitial water",
-        "cathode capacity"
+        "advanced oxidation",
+        "hydroxyl radical",
+        "hydrogen peroxide",
+        "dissolved organic carbon",
+        "scavenging capacity",
+        "drinking water"
       ],
-      "code": "PkfG4WsToegq"
+      "code": "DoZl9d2IcAqE"
     }
   ],
   "rejected": [
     {
-      "file": "chemistry-atomic-chromatography-peer-mentoring-equity-and-access-299.json",
+      "file": "calcium-alginate-egg-box-guluronate-calcium-sodium-inventory-bath-utilisation.json",
       "reasons": [
-        "abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-atomic-chromatography-peer-mentoring-equity-and-access-299 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-periodicity-chromatography-science-fairs-assessment-and-feedback-298.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-periodicity-chromatography-science-fairs-assessment-and-feedback-298 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-enthalpy-bonding-peer-mentoring-assessment-and-feedback-29' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-structure-chromatography-community-workshops-equity-and-access-300.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-structure-chromatography-community-workshops-equity-and-access-300 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-orbitals-stoichiometry-rural-communities-equity-and-access-39' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: calcium-alginate-egg-box-guluronate-calcium-sodium-inventory-bath-utilisation | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 97/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 336681,
+  "batch_inbox_bytes": 133414,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zdQFwTK9TDyx",
-    "Dragonfly-T2DhiAPREmP9",
-    "Dragonfly-B5IqJhcVsV8G",
-    "Dragonfly-PkfG4WsToegq"
+    "Dragonfly-t042dA3wUzJD",
+    "Dragonfly-DoZl9d2IcAqE"
   ]
 }
