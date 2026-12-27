@@ -1,0 +1,243 @@
+{
+  "slug": "soil-nitrification-ammonium-oxygen-demand-acid-ledger-audit-chemistry",
+  "title": "The Hidden Bill of Nitrification: Auditing Oxygen Demand, Acid Production and Lime Equivalent in One Invented Hectare",
+  "abstract": "Soil bacteria quietly convert ammonium into nitrate, and that conversion has a hidden price. The objective of this article is to audit the oxygen demand and acid production of nitrification in an invented hectare of farmland. The method is a declared composite model, invented for this analysis and not a field measurement. It combines the balanced nitrification equation, a 100 kilogram nitrogen dose and simple stoichiometric arithmetic. Results show that nitrifying 100 kilograms of ammonium nitrogen consumes about 457 kilograms of oxygen. The same conversion releases acid requiring about 714 kilograms of pure calcium carbonate for neutralisation. Dissolved oxygen stored in topsoil water covers only a small fraction of that demand. In conclusion, nitrification is an oxygen-hungry and acid-making transformation, not a free service. Therefore fertiliser form, soil aeration and liming belong in one ledger. This original audit contributes a transparent account linking microbial chemistry to everyday farm decisions about fertiliser form, soil aeration, liming, drainage timing and crop uptake in one transparent account.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Environmental Chemistry",
+    "Soil Chemistry",
+    "Biogeochemical Cycles"
+  ],
+  "keywords": [
+    "nitrification",
+    "ammonium",
+    "nitrate",
+    "oxygen demand",
+    "soil acidification",
+    "lime equivalent"
+  ],
+  "published_at": "2026-12-27T00:28:08Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A handful of moist soil looks still, dark and almost empty. Inside that handful, bacteria and archaea are running a chemical factory. They take ammonium, a positively charged nitrogen ion, and oxidise it stepwise. The final product is nitrate, the negatively charged form that moves easily with water. Plants can absorb both forms, but soil treats them very differently.\n\nThis transformation is called nitrification, and it sits inside the nitrogen cycle. Human activity has greatly increased reactive nitrogen flows through fertilisers and fossil fuels [1]. Reviews describe how that extra nitrogen cascades through air, water and ecosystems [1]. A single field therefore connects to a planetary chemical story. The connection begins with microbes smaller than the soil grains around them.\n\nFarmers usually meet nitrification through its consequences, not its equation. Ammonium fertiliser stays near clay particles because its positive charge is retained. Nitrate, once formed, travels downward with drainage water after rain. That mobility feeds roots spread through the profile. The same mobility also carries nitrate toward wells and streams.\n\nA second consequence arrives more slowly and less visibly. Nitrification releases hydrogen ions, so ammonium-based fertilisation tends to acidify soil. Farmers then apply lime, often years later, without seeing the original transaction. The acid was produced mole by mole by microbial oxidation. Lime neutralises it mole by mole in return.\n\nA third consequence is almost never discussed outside wastewater engineering. Oxidising ammonium to nitrate consumes a large amount of oxygen. In a treatment plant, blowers supply that oxygen at visible energy cost. In soil, air-filled pores must supply it silently and continuously. Waterlogged soil restricts that supply and slows the whole conversion.\n\nThe problem addressed here is that these three consequences are usually separated. Textbooks present nitrification as two tidy microbial steps. Fertiliser advice presents nitrogen dose in kilograms per hectare. Liming advice presents acidity as a soil-test result. Drainage advice presents nitrate as a water-quality concentration. Nobody shows the farmer one ledger with all four columns.\n\nThis article builds that ledger for one invented hectare. Every scenario number is declared, invented and traceable through shown arithmetic. Published sources supply the microbiology, the cycle context and the health benchmark. The model supplies transparent cases that any reader can rescale. That separation between evidence and scenario is maintained throughout the text.\n\nThe central questions are deliberately concrete. How much oxygen does nitrifying 100 kilograms of ammonium nitrogen require? How much acid does the same conversion release? How much calcium carbonate would neutralise that acid? How does the answer change for urea, plant uptake and leaching?\n\nThe contribution is a stoichiometric audit with four linked columns. One column records nitrogen mass and fertiliser form. Another records oxygen consumed by the microbes. A third records acid produced and lime required. The fourth records nitrate that could leave with drainage water. Keeping the columns together is the novel discipline of this audit.\n\nThe scope is deliberately narrow and declared. Denitrification, ammonia volatilisation and biological nitrogen fixation enter only as comparisons. Crop yield response is outside the calculation entirely. Soil biology is represented by the overall equation, not by population modelling. Narrow scope makes the arithmetic honest, because each term can be inspected.\n\nTwo readers should find the ledger useful. A farmer can see why fertiliser form changes the lime bill. A student can see why a balanced equation predicts field-scale quantities. Both readers use the same numbers and reach compatible conclusions. That compatibility is a sign that the quantities were defined correctly.\n\nThe article proceeds from mechanism to measurement logic and then to cases. Theoretical background explains the two microbial steps and their modern revision. The approach section states every invented assumption before any result appears. Development and discussion then work through oxygen, acid, lime and leaching. The conclusion returns to the hectare, where the controllable terms actually sit.\n\nA short history explains why ammonium fertilisers dominate this story. Industrial ammonia synthesis made reactive nitrogen abundant during the twentieth century [2]. Historians of the cycle describe that change as transformative for food production [2]. Abundance shifted the problem from scarcity toward losses and side effects. Nitrification is where several of those side effects are generated.\n\nEveryday intuition struggles with invisible quantities at field scale. Kilograms of oxygen sound abstract beside a bag of fertiliser. Moles of hydrogen ions sound abstract beside a lime spreader. Milligrams per litre sound abstract beside a rainy week. Arithmetic translates each abstraction into a comparable term. Translation, rather than alarm, is the service this article offers.\n\nThe distinction between transformation and disappearance runs through the argument. Nitrogen atoms are conserved through every step described here. Their chemical form, charge, mobility and acidity change completely. Conservation of atoms therefore does not mean conservation of behaviour. The ledger tracks behaviour by following form, not only mass.\n\nThe scene is familiar in many farming regions of the world. A spreader crosses the field before planting or during early growth. White or coloured granules disappear into moist soil within days. Rain arrives, roots grow, and the crop greens visibly. Almost nobody asks what the soil microbes charged for that service. This article asks, and answers with arithmetic.\n\nAmmonium-based fertilisers are popular for sound practical reasons. They are concentrated, transportable and predictable in nitrogen content. Their positive charge gives a short grace period against leaching. That grace period ends when nitrifiers finish their oxidation work. Understanding the deadline helps explain both efficiency and loss.\n\nThe audit also speaks to gardens, pastures and restored land. Any soil receiving ammonium, manure or mineralised organic nitrogen nitrifies. Scale changes, while the underlying equation does not. A garden bed and a thousand hectares obey the same stoichiometry. Only the multipliers in the ledger change between them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Nitrification proceeds in two oxidation steps performed by different microbes. Ammonia-oxidising bacteria and archaea convert ammonia to nitrite in the first step. Nitrite-oxidising bacteria then convert nitrite to nitrate in the second step. Reviews of ammonia oxidation stress that ecology, physiology and biochemistry must be read together [3]. The two steps normally run in sequence, so nitrite rarely accumulates.\n\nThe starting substrate deserves careful naming, because ammonia and ammonium differ. Ammonia, NH3, is an uncharged gas that can escape to air. Ammonium, NH4+, is a charged ion that stays dissolved and adsorbed. The two forms interconvert through a proton, with pKa near 9.25. Compound data for ammonia are catalogued in public chemical databases [4]. Ordinary soil pH keeps most of the pair as ammonium.\n\nEnzymes perform the first oxidation inside ammonia-oxidising cells. Ammonia monooxygenase activates ammonia using molecular oxygen and reducing power. Hydroxylamine oxidoreductase then produces nitrite and releases electrons. Those electrons ultimately reduce oxygen to water, generating energy for growth. The overall first step still follows simple stoichiometry, whatever the internal machinery.\n\nNitrite oxidation looks simpler but supports its own specialised bacteria. Nitrite oxidoreductase transfers electrons from nitrite toward oxygen. The product is nitrate, with nitrogen at oxidation state plus five. Starting ammonium nitrogen sits at oxidation state minus three. The full journey therefore removes eight electrons from each nitrogen atom.\n\nThat electron count explains the oxygen demand before any arithmetic begins. Each oxygen molecule accepts four electrons when reduced to water. Eight electrons per nitrogen therefore require two oxygen molecules. The balanced overall equation is NH4+ plus 2 O2 giving NO3- plus 2 H+ plus H2O. Oxygen demand and acid production are written into that single line.\n\nModern research revised the tidy two-organism picture in an important way. In 2015, complete nitrification by a single microorganism was reported in Nitrospira [5]. A companion study described complete nitrification by Nitrospira bacteria from activated sludge [6]. Such organisms, called comammox, perform both oxidation steps in one cell. The overall stoichiometry, however, remains exactly the same.\n\nComammox discovery matters for ecology more than for this ledger. Complete oxidisers may win where ammonium supply is low and steady. Two-step consortia may win where ammonium arrives in fertiliser pulses. Either way, two oxygen molecules are consumed per nitrogen. Either way, two hydrogen ions are released per nitrogen.\n\nThe nitrogen cycle network places nitrification between several competing fates. Ammonium can be taken up by roots, adsorbed on clay or volatilised as ammonia. Nitrate can be taken up, leached downward or denitrified to gases. Reviews map these connected microbial transformations as one network [7]. The ledger follows the nitrification branch and notes the exits.\n\nOxygen supply in soil depends on pore structure and water content. Air diffuses through soil roughly ten thousand times faster than dissolved oxygen moves. Dry, well-structured soil therefore nitrifies faster than compacted wet soil. Flooding restricts oxygen and favours ammonium persistence, as in paddy rice. The same chemistry explains both fertiliser behaviour and wetland behaviour.\n\nTemperature and pH also govern microbial rates in the field. Nitrifiers work fastest in warm, moist, near-neutral soil. Strong acidity slows ammonia oxidisers, creating a self-limiting feedback. Cold winter soil slows conversion and stores ammonium longer. Rate controls timing, while stoichiometry controls totals.\n\nAcid production interacts with soil buffering in predictable ways. Carbonates, clay surfaces and organic matter consume hydrogen ions first. Only after buffering weakens does measured pH fall noticeably. Lime adds carbonate that neutralises acid and restores calcium. The ledger therefore reports acid in calcium carbonate equivalents.\n\nPlant uptake partly reverses the acid transaction, depending on nitrogen form. Roots absorbing nitrate release hydroxide or bicarbonate to balance charge. That release neutralises roughly one hydrogen ion per nitrate absorbed. Roots absorbing ammonium instead release hydrogen ions directly. Fertiliser form and uptake form together decide net acidification.\n\nUrea adds one preliminary step before nitrification even begins. Soil urease hydrolyses urea to ammonium and carbonate species. Hydrolysis consumes acidity at first, briefly raising pH near the granule. Subsequent nitrification then releases the usual two hydrogen ions. Net acidification from urea is therefore about half that from ammonium salts.\n\nNitrate mobility creates the water-quality side of the ledger. Nitrate is weakly adsorbed, so drainage water carries it below roots. Drinking-water guidance sets a health-based value of 50 milligrams per litre as nitrate [8]. That benchmark protects against methaemoglobinaemia, especially in bottle-fed infants [8]. Field drainage concentrations can be compared with that value arithmetically.\n\nGlobal assessments connect field losses to wider environmental change. The nitrogen cycle in the twenty-first century involves large human-driven flows [9]. Excess reactive nitrogen contributes to eutrophication, acidification and climate forcing [9]. A hectare ledger cannot solve that planetary problem alone. It can make one hectare's contribution legible and manageable.\n\nThe theory therefore predicts a clear hierarchy of controls. Fertiliser form sets the starting acid and mobility terms. Soil aeration sets how fast oxygen demand can be met. Plant uptake timing decides how much nitrate escapes downward. Liming repairs the acid column after the fact. The model below assigns numbers to each term in that hierarchy.\n\nAmmonia oxidisers are chemolithotrophs, meaning they gain energy from inorganic oxidation. Their growth yield per mole of ammonia is small compared with heterotrophs. Large nitrogen fluxes therefore support relatively modest microbial biomass. Slow growth also means populations recover slowly after disturbance. Fumigation, extreme dryness or toxic compounds can delay nitrification for weeks.\n\nNitrite oxidisers face an even thinner energy margin. Nitrite to nitrate releases less energy than ammonia to nitrite. Their persistence depends on steady nitrite supply from partners or comammox cells. When ammonia oxidation surges suddenly, nitrite can briefly accumulate. Nitrite accumulation signals imbalance between the two steps.\n\nSoil aggregates create microscopic oxygen gradients inside apparently aerated soil. Aggregate interiors can become oxygen-poor while surfaces nitrify actively. Nitrate produced at the surface can diffuse inward and denitrify. Coupled nitrification and denitrification thus occur millimetres apart. Field averages hide that spatial choreography completely.\n\nInhibitors can slow ammonia oxidation deliberately in some fertiliser products. Nitrification inhibitors keep nitrogen as ammonium for longer periods. Longer ammonium residence can reduce leaching and nitrous oxide losses. The ledger totals remain, but their timing shifts toward crop demand. Timing management is valuable precisely because totals are fixed.\n\nMineralisation supplies ammonium even where no fertiliser is applied. Decomposing residues and soil organic matter release ammonium continuously. That internal supply also nitrifies, consumes oxygen and produces acid. Legume residues, rich in nitrogen, mineralise especially fast. The ledger therefore applies to organic systems as well."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite model with invented scenario values. No soil was sampled and no field was visited for this article. Published sources supply mechanisms, context and benchmarks only. Every dose, depth, water content and buffer value is an assumption. Readers can replace any assumption and repeat the arithmetic in seconds.\n\nThe first step defines the reference hectare. The field receives 100 kilograms of nitrogen per hectare as ammonium. All of that nitrogen is assumed to nitrify completely. No plant uptake, leaching or volatilisation occurs in the base case. Those exits enter later as separate sensitivity cases.\n\nThe second step applies the balanced overall equation. One mole of ammonium nitrogen has a mass of 14 grams. It consumes two moles of oxygen, with mass 64 grams. It releases two moles of hydrogen ions into the soil. It produces one mole of nitrate, with mass 62 grams.\n\nDividing by nitrogen mass gives the ledger conversion factors. Oxygen demand equals 64 divided by 14, about 4.57 kilograms per kilogram of nitrogen. Acid production equals two moles of hydrogen ions per 14 grams. Neutralising that acid requires one mole of calcium carbonate. Calcium carbonate has molar mass near 100 grams per mole.\n\nThe lime factor follows from the same division. One hundred grams of calcium carbonate neutralise acid from 14 grams of nitrogen. The ratio is about 7.14 kilograms of pure calcium carbonate per kilogram of nitrogen. Commercial lime is less pure, so a purity case follows later. All lime values are reported as pure calcium carbonate equivalents first.\n\nThe third step compares oxygen demand with dissolved oxygen storage. Topsoil depth is invented at 20 centimetres over one hectare. Volumetric water content is invented at 25 percent of soil volume. Dissolved oxygen concentration is assumed at 8 milligrams per litre. These three assumptions define the stored oxygen inventory.\n\nThe fourth step spreads nitrification over invented time windows. Complete conversion in 10, 30 and 60 days is tested. Daily oxygen demand is total demand divided by the window. Daily acid release follows the same division. Timing cases show why aeration and drainage interact.\n\nThe fifth step varies fertiliser form at equal nitrogen dose. Ammonium sulfate is taken as 21 percent nitrogen by mass. Urea is taken as 46 percent nitrogen by mass. Product mass equals nitrogen dose divided by the nitrogen fraction. Acid from urea is taken as half the ammonium-salt value, per hydrolysis alkalinity.\n\nThe sixth step adds plant uptake as an acid credit. Nitrate uptake is assumed to neutralise one hydrogen ion per nitrogen. If all nitrate is absorbed, net acid halves compared with the base case. If nitrate leaches instead, no uptake credit applies. The contrast shows why timing against crop demand matters.\n\nThe seventh step converts leached nitrate into drainage concentration. Ten kilograms of nitrogen leaching is the invented central loss. Drainage volume is invented at 100 millimetres over the hectare. One hundred millimetres over one hectare equals one million litres. Concentration equals leached mass divided by that volume.\n\nThe eighth step estimates pH change under an invented buffer capacity. Topsoil mass uses bulk density of 1.3 tonnes per cubic metre. Buffer capacity is invented at 20 millimoles per kilogram per pH unit. Total acid divided by total buffer gives an indicative pH shift. This estimate ignores carbonate already present in the soil.\n\nInclusion criteria for sources favoured mechanism, cycle context and official benchmarks. Exclusion criteria removed opinion pieces and unsourced fertiliser claims. The curricular anchor is the Brazilian national curriculum skill on biogeochemical cycles [10]. That skill asks students to analyse cycles and human interference in ecosystems [10]. Soil nitrification is a concrete case for that analysis.\n\nQuality checks were applied to every calculated value. Units were tracked through each multiplication and division. Rounded results were recomputed from unrounded inputs. Scenario labels accompany every invented number in tables and text. No result depends on a hidden constant or an unstated conversion.\n\nA worked example fixes the arithmetic before the cases begin. Take one kilogram of ammonium nitrogen. Oxygen demand is 4.57 kilograms, from 64 divided by 14. Lime equivalent is 7.14 kilograms, from 100 divided by 14. Every table entry scales these two factors by dose. The simplicity is the point of a stoichiometric audit.\n\nUncertainty is handled through ranges instead of error bars. Nitrogen dose spans a factor of four across table cases. Conversion timing spans a factor of six across windows. Drainage volume and leached mass each vary by factors of two. Combined extremes would widen concentration ranges further still. Central values should be read as order-of-magnitude estimates.\n\nSource selection followed the same transparency rule as the arithmetic. Cycle context rests on synthesis papers in leading journals [1][9]. Mechanism rests on specialist reviews and primary discovery reports [3][5][6]. Compound identity rests on a public chemical database [4]. The drinking-water benchmark rests on international health guidance [8]. Each claim type uses its most appropriate source class.\n\nRounding follows a consistent rule throughout the article. Intermediate values keep at least three significant figures. Final masses are rounded to three significant figures at most. Concentrations keep two significant figures in milligrams per litre. Rounding never changes any comparison with a benchmark. Readers repeating the calculation may differ in the last digit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case begins with 100 kilograms of ammonium nitrogen per hectare. Complete nitrification consumes about 457 kilograms of oxygen. That figure surprises readers who picture microbes as weightless workers. The oxygen mass exceeds the nitrogen mass by a factor of 4.57. Microbial chemistry moves field-scale masses through invisible pathways.\n\nThe same conversion releases about 14,286 moles of hydrogen ions. Neutralising that acid requires about 714 kilograms of pure calcium carbonate. The lime equivalent is more than seven times the nitrogen mass. A fertiliser decision therefore creates a deferred liming obligation. The obligation is stoichiometric, not a matter of opinion.\n\nTable 1 summarises the base ledger at three nitrogen doses. Fifty kilograms of nitrogen demand about 229 kilograms of oxygen. One hundred kilograms demand about 457 kilograms, as calculated. Two hundred kilograms demand about 914 kilograms of oxygen. Lime equivalents scale in exactly the same proportion.\n\nDissolved oxygen storage puts the demand into physical perspective. The invented topsoil holds about 500 cubic metres of water per hectare. At 8 milligrams per litre, that water stores about 4 kilograms of oxygen. Complete nitrification needs about 457 kilograms, over one hundred times more. Stored dissolved oxygen is therefore a buffer of hours, not weeks.\n\nAir-filled pores must resupply oxygen continuously during conversion. Diffusion from the atmosphere does that work in well-structured soil. Compaction, surface sealing and flooding all throttle the resupply. Nitrification then slows, and ammonium persists longer in the profile. Oxygen supply, not microbe absence, is usually the brake.\n\nTiming cases show how the daily oxygen burden changes. Conversion over 60 days needs about 7.6 kilograms of oxygen daily. Conversion over 30 days needs about 15.2 kilograms daily. Conversion over 10 days needs about 45.7 kilograms daily. Warm moist soil after fertilisation can approach the faster cases.\n\nTable 2 presents those timing cases beside daily acid release. Faster conversion concentrates both oxygen demand and acid production. Slower conversion spreads the same totals across more days. Totals are fixed by stoichiometry, while rates are set by conditions. Management controls rates far more easily than totals.\n\nFertiliser form changes product mass at equal nitrogen dose. Supplying 100 kilograms of nitrogen needs about 476 kilograms of ammonium sulfate. The same nitrogen needs only about 217 kilograms of urea. Transport and spreading costs follow product mass, not nitrogen mass. Acid consequences, however, follow nitrogen chemistry and hydrolysis.\n\nUrea halves the net acid column in this model. Hydrolysis alkalinity offsets one of the two hydrogen ions per nitrogen. Net lime equivalent falls from about 714 to about 357 kilograms. Ammonium sulfate keeps the full acid burden and adds sulfate. Form choice is therefore also a liming choice, made in advance.\n\nTable 3 compares the two fertiliser forms directly. Both deliver the same 100 kilograms of nitrogen. Both eventually produce the same nitrate mass if fully nitrified. They differ in product mass, initial pH effect and net acid. A price comparison ignoring lime understates the ammonium-salt cost.\n\nPlant uptake provides the largest legitimate acid credit. If roots absorb all nitrate produced, roughly half the acid is neutralised. Net lime equivalent then falls to about 357 kilograms for ammonium fertiliser. Urea with full uptake falls further, toward a small residual. Synchronising nitrate production with root demand is thus doubly valuable.\n\nLeaching removes that credit and creates the water column. Suppose 10 kilograms of nitrogen leach as nitrate in one drainage season. That nitrogen corresponds to about 44 kilograms of nitrate ion. Spread through 100 millimetres of drainage, concentration reaches 10 milligrams per litre as nitrogen. Expressed as nitrate, the same water carries about 44 milligrams per litre.\n\nThat concentration sits close to the drinking-water benchmark. The health-based value is 50 milligrams per litre as nitrate [8]. Drainage water is not drinking water, and dilution usually intervenes. Still, one modest leaching loss approaches a health benchmark arithmetically. The comparison shows why small percentage losses deserve attention.\n\nSensitivity analysis tests the softer assumptions in the model. Halving drainage to 50 millimetres doubles concentration to about 88 milligrams per litre as nitrate. Doubling drainage halves it to about 22 milligrams per litre. Leaching 20 kilograms instead of 10 also doubles concentration. Concentration claims without drainage volume are therefore incomplete.\n\nThe invented buffer capacity translates acid into an indicative pH shift. Topsoil mass is about 2.6 million kilograms per hectare in this model. Buffer capacity of 20 millimoles per kilogram gives about 52,000 moles per pH unit. Base-case acid of 14,286 moles would shift pH by roughly 0.27 units. Repeated annual doses without lime accumulate that shift.\n\nReal soils complicate that estimate in both directions. Carbonate-rich soil neutralises acid with almost no pH change. Sandy soil with little clay buffers far less than the invented value. Organic matter adds buffering and also supplies ammonium through mineralisation. The model value is an illustration, not a soil-test substitute.\n\nCommercial lime purity changes the spreader load, not the chemistry. At 80 percent calcium carbonate equivalent, 714 kilograms pure becomes about 893 kilograms product. Fine grinding and incorporation decide how fast that product reacts. Surface-applied lime on pasture reacts slowly with subsurface acid. The ledger obligation remains until neutralisation actually occurs.\n\nSeveral limitations bound the interpretation of these results. Complete nitrification was assumed, while real fields retain some ammonium. Microbial immobilisation into organic matter was excluded from the base case. Denitrification in wet microsites removes nitrate without leaching it. Each excluded pathway would shrink or redirect a ledger column.\n\nThe model also treats the hectare as chemically uniform. Real fertiliser bands create hotspots of ammonium, acidity and oxygen demand. Roots, earthworms and old channels create preferential flow paths. Nitrate can bypass much of the soil matrix during intense rain. Uniform arithmetic gives totals, while structure decides distribution.\n\nComparison with wastewater treatment clarifies the oxygen scale. Treatment plants budget roughly 4.57 kilograms of oxygen per kilogram of ammonium nitrogen. Engineers size blowers from exactly that stoichiometric factor. Soil receives the same demand without blowers, meters or alarms. Recognising the shared chemistry imports engineering respect into agronomy.\n\nClimate interactions extend beyond the field boundary. Nitrification can leak nitrous oxide, a potent greenhouse gas, as a by-product. Global nitrogen assessments count such emissions among reactive nitrogen costs [9]. The ledger here does not quantify that leak. Its existence strengthens the case for matching dose to crop demand.\n\nEducation can use the same ledger in the classroom. Students can balance the nitrification equation and count electrons. They can scale one mole to 100 kilograms per hectare. They can then debate fertiliser form, lime and drainage honestly. That exercise matches the curricular skill on biogeochemical cycles [10].\n\nThe evidence assembled here supports three practical statements. First, nitrification consumes several times more oxygen mass than nitrogen mass. Second, ammonium fertilisation creates a calculable lime obligation. Third, modest nitrate leaching can approach drinking-water concentrations in drainage. Each statement carries its assumptions openly for inspection.\n\nWhat would strengthen this audit is targeted measurement, not more scenarios. Soil ammonium and nitrate tracking after fertilisation would test conversion timing. Drainage lysimeters would replace invented leaching and volume values. Lime requirement tests would replace the invented buffer capacity. Until such data arrive, the ledger remains a transparent estimate.\n\nManure and compost enter the same ledger through mineralisation. Suppose organic amendments mineralise 40 kilograms of nitrogen in a season. Nitrifying that nitrogen consumes about 183 kilograms of oxygen. Its lime equivalent approaches 286 kilograms before uptake credits. Organic origin does not exempt nitrogen from microbial chemistry. The equation audits sources impartially.\n\nSplit application changes timing without changing stoichiometric totals. Two doses of 50 kilograms nitrify in two smaller pulses. Oxygen demand and acid release arrive in two moderate waves. Roots meet each wave with greater uptake capacity as they grow. Leaching risk falls because less nitrate waits unused. Management wins by scheduling, not by repealing chemistry.\n\nIrrigation interacts with the oxygen column in both directions. Moderate moisture helps microbes, roots and nutrient diffusion together. Excess water fills pores and restricts oxygen resupply sharply. Nitrification slows, while denitrification of existing nitrate accelerates. The same irrigation event can therefore preserve ammonium and destroy nitrate. Water management is nitrogen management, whether labelled so or not.\n\nSoil texture shifts several ledger columns simultaneously. Sandy soil drains fast, aerates well and buffers acid weakly. Clay soil retains ammonium, drains slowly and buffers more strongly. The same fertiliser dose thus produces different timing and pH outcomes. Texture explains why regional advice cannot copy doses blindly. Local soil knowledge remains an essential multiplier.\n\nCost accounting can attach prices to the physical ledger. Lime product, spreading, fertiliser form premiums and yield protection all carry prices. The stoichiometric quantities convert those prices into cost per kilogram of nitrogen. A cheaper ammonium product may lose after lime is included. Transparent quantities make that comparison possible before purchase.\n\nMonitoring closes the loop between ledger prediction and field reality. Soil nitrate tests before sidedress reveal how much conversion already occurred. pH trends across years reveal whether lime kept pace with acid. Drainage or well testing reveals whether nitrate escaped the root zone. Three measurements audit the three main columns directly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to join oxygen, acid, lime and nitrate in one hectare ledger. The method was a declared composite model with invented scenario values. Published sources supplied the microbiology, cycle context and health benchmark. Results show 100 kilograms of ammonium nitrogen consuming about 457 kilograms of oxygen. The same conversion requires about 714 kilograms of pure calcium carbonate for neutralisation.\n\nFertiliser form and plant uptake change the verdict without changing the equation. Urea halves net acid through hydrolysis alkalinity. Nitrate uptake neutralises roughly half the acid again. Leaching removes that credit and moves nitrate toward water. Form, timing and roots decide how the stoichiometric bill is paid.\n\nIn conclusion, nitrification is an oxygen-hungry and acid-making transformation. It is not a free microbial service hidden inside the soil. Therefore fertiliser choice, soil aeration and liming belong in one decision. The balanced equation already contains the essential quantities. Scaling that equation honestly is the audit's main contribution.\n\nThe broader lesson extends beyond one invented hectare. Many environmental transformations hide their costs in other columns. Judging them requires following atoms, electrons and charges together. A single reaction can feed a crop and acidify a field. Both outcomes are true at the same time.\n\nFor the farmer, the practical advice is simple. Match nitrogen dose and timing to crop demand closely. Count lime as part of ammonium fertiliser cost. Protect soil structure so oxygen resupply keeps pace. For regulators, drainage concentration needs volume beside mass. Each actor controls a different column of the same ledger.\n\nUncertainty remains, and the article has declared it openly. Dose, water content, buffer capacity and leaching were invented to display scaling. Real fields differ in soil, climate, crop and management history. The direction of the findings is robust across the tested ranges. Oxygen demand and acid production dominate every complete-nitrification case.\n\nSoil bacteria will keep converting ammonium to nitrate while oxygen lasts. The question is whether people budget for that conversion. Arithmetic shows that the budget is calculable before spreading begins. Few field decisions offer so clear a stoichiometric ratio. The hectare is large, but the ledger behind it is not.\n\nA final word concerns honesty in communicating these numbers. Saying nitrification acidifies soil must not become an argument against fertilisation. Saying nitrate feeds crops must not hide the lime and drainage columns. Both statements are true at their proper scale. The ledger keeps each statement at that scale, ready for local measurement.\n\nStudents meeting this ledger gain a transferable habit of mind. Balance the equation first, then scale it to the real system. Ask where electrons, charges and atoms must go. Compare the result with storage, supply and benchmark quantities. That habit serves chemistry far beyond nitrogen or farming.\n\nFuture work should replace invented values with local measurements. Conversion timing, drainage volume and buffer capacity matter most. Fertiliser form and uptake timing deserve paired field trials. The stoichiometric factors, by contrast, need no further measurement. They are fixed by the balanced equation itself.\n\nThe invented hectare can now be replaced by any real hectare. Its dose, soil, drainage and lime history will differ from the model. Its microbes, however, will run the same oxidation and release the same acid. That constancy is what makes a simple ledger worth keeping."
+    }
+  ],
+  "equations": [
+    "Overall nitrification: NH4+ + 2 O2 -> NO3- + 2 H+ + H2O",
+    "Oxygen demand: 64 g O2 per 14 g nitrogen = 4.57 kg O2 per kg ammonium nitrogen",
+    "Base case oxygen: 100 kg nitrogen x 4.57 = about 457 kg O2 per hectare",
+    "Acid production: 2 mol H+ per 14 g nitrogen; 100 kg nitrogen gives about 14,286 mol H+",
+    "Lime equivalent: 100 g CaCO3 per 14 g nitrogen = 7.14 kg CaCO3 per kg nitrogen; base case about 714 kg",
+    "Dissolved oxygen stored: 500,000 litres x 8 mg per litre = about 4 kg O2 in invented topsoil water",
+    "Leaching concentration: 10 kg nitrogen in 1,000,000 litres = 10 mg per litre as nitrogen, about 44 mg per litre as nitrate"
+  ],
+  "tables": [
+    {
+      "caption": "Invented base ledger for complete nitrification at three ammonium nitrogen doses.",
+      "rows": [
+        [
+          "Nitrogen dose",
+          "Oxygen consumed",
+          "Acid released",
+          "Pure calcium carbonate equivalent"
+        ],
+        [
+          "50 kg N per hectare",
+          "229 kg O2",
+          "7,143 mol H+",
+          "357 kg"
+        ],
+        [
+          "100 kg N per hectare",
+          "457 kg O2",
+          "14,286 mol H+",
+          "714 kg"
+        ],
+        [
+          "200 kg N per hectare",
+          "914 kg O2",
+          "28,571 mol H+",
+          "1,429 kg"
+        ]
+      ],
+      "source": "Invented composite scenario declared in this article; factors 4.57 kg O2 and 7.14 kg CaCO3 per kg nitrogen."
+    },
+    {
+      "caption": "Effect of invented nitrification timing on daily oxygen demand and acid release at 100 kg nitrogen per hectare.",
+      "rows": [
+        [
+          "Conversion window",
+          "Daily oxygen demand",
+          "Daily acid release"
+        ],
+        [
+          "10 days",
+          "45.7 kg O2 per day",
+          "1,429 mol H+ per day"
+        ],
+        [
+          "30 days",
+          "15.2 kg O2 per day",
+          "476 mol H+ per day"
+        ],
+        [
+          "60 days",
+          "7.6 kg O2 per day",
+          "238 mol H+ per day"
+        ]
+      ],
+      "source": "Totals from the declared base case divided by invented conversion windows; not measured rates."
+    },
+    {
+      "caption": "Fertiliser form comparison at an invented dose of 100 kg nitrogen per hectare.",
+      "rows": [
+        [
+          "Fertiliser form",
+          "Product mass",
+          "Net lime equivalent before uptake credit"
+        ],
+        [
+          "Ammonium sulfate, 21 percent nitrogen",
+          "476 kg per hectare",
+          "714 kg CaCO3"
+        ],
+        [
+          "Urea, 46 percent nitrogen",
+          "217 kg per hectare",
+          "357 kg CaCO3"
+        ]
+      ],
+      "source": "Invented dose declared in this article; urea acid taken as half after hydrolysis alkalinity."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Galloway, J. N.; Townsend, A. R.; Erisman, J. W.; Bekunda, M.; Cai, Z.; Freney, J. R.; Martinelli, L. A.; Seitzinger, S. P.; Sutton, M. A.",
+      "year": 2008,
+      "title": "Transformation of the Nitrogen Cycle: Recent Trends, Questions, and Potential Solutions",
+      "source": "Science",
+      "url": "https://doi.org/10.1126/science.1136674",
+      "doi": "10.1126/science.1136674",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Erisman, J. W.; Sutton, M. A.; Galloway, J.; Klimont, Z.; Winiwarter, W.",
+      "year": 2008,
+      "title": "How a Century of Ammonia Synthesis Changed the World",
+      "source": "Nature Geoscience",
+      "url": "https://doi.org/10.1038/ngeo325",
+      "doi": "10.1038/ngeo325",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Lehtovirta-Morley, L. E.",
+      "year": 2018,
+      "title": "Ammonia Oxidation: Ecology, Physiology, Biochemistry and Why They Must All Come Together",
+      "source": "FEMS Microbiology Letters",
+      "url": "https://doi.org/10.1093/femsle/fny058",
+      "doi": "10.1093/femsle/fny058",
+      "database": "oxford academic",
+      "source_site": "https://academic.oup.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Ammonia Compound Summary CID 222",
+      "source": "PubChem Compound Summary, CID 222",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/222",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "van Kessel, M. A. H. J.; Speth, D. R.; Albertsen, M.; Nielsen, P. H.; den Camp, H. J. M. O.; Kartal, B.; Jetten, M. S. M.; Lücker, S.",
+      "year": 2015,
+      "title": "Complete Nitrification by a Single Microorganism",
+      "source": "Nature",
+      "url": "https://doi.org/10.1038/nature16459",
+      "doi": "10.1038/nature16459",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Daims, H.; Lebedeva, E. V.; Pjevac, P.; Han, P.; Herbold, C.; Albertsen, M.; Jehmlich, N.; Palatinszky, M.; Vierheilig, J.; Bulaev, A.; Kirkegaard, R. H.; von Bergen, M.; Rattei, T.; Bendinger, B.; Nielsen, P. H.; Wagner, M.",
+      "year": 2015,
+      "title": "Complete Nitrification by Nitrospira Bacteria",
+      "source": "Nature",
+      "url": "https://doi.org/10.1038/nature16461",
+      "doi": "10.1038/nature16461",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Kuypers, M. M. M.; Marchant, H. K.; Kartal, B.",
+      "year": 2018,
+      "title": "The Microbial Nitrogen-Cycling Network",
+      "source": "Nature Reviews Microbiology",
+      "url": "https://www.nature.com/articles/s41579-018-0006-8",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "World Health Organization",
+      "year": 2022,
+      "title": "Guidelines for Drinking-Water Quality, Fourth Edition Incorporating the First and Second Addenda",
+      "source": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240045064",
+      "database": "who",
+      "source_site": "https://www.who.int/"
+    },
+    {
+      "authors": "Fowler, D.; Coyle, M.; Skiba, U.; Sutton, M. A.; Cape, J. N.; Reis, S.; Sheppard, L. J.; Jenkins, A.; Grizzetti, B.; Galloway, J. N.; Vitousek, P.; Leach, A.; Bouwman, A. F.; Butterbach-Bahl, K.; Dentener, F.; Stevenson, D.; Amann, M.; Voss, M.",
+      "year": 2013,
+      "title": "The Global Nitrogen Cycle in the Twenty-First Century",
+      "source": "Philosophical Transactions of the Royal Society B",
+      "url": "https://doi.org/10.1098/rstb.2013.0164",
+      "doi": "10.1098/rstb.2013.0164",
+      "database": "royal society publishing",
+      "source_site": "https://royalsocietypublishing.org/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministério da Educação",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "database": "mec",
+      "source_site": "http://basenacionalcomum.mec.gov.br/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the hectare, nitrogen dose, soil water, buffer capacity, timing and leaching values are invented composite scenario cases declared as such in the text, and no field measurement was performed.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the declared scenario, assumptions and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
