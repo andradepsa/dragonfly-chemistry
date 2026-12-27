@@ -1,0 +1,241 @@
+{
+  "abstract": "The objective of this study is to build an auditable mass-balance model for activated alumina defluoridation of groundwater at community scale. The method sizes a two hundred kilogram bed treating ten cubic metres per day to a target of 1.0 milligram per litre, using usable capacity to breakthrough rather than saturation capacity. Influent fluoride, adsorption capacity, pH derating and regeneration recipe are varied systematically. Results show a base-case run length of about thirteen days at four milligrams per litre influent and three milligrams per gram capacity. Alkaline pH cuts run length to about four and a half days at pH eight and a half, making pH control worth more than extra media. Conventional regeneration with four bed volumes of two percent caustic supplies about twenty-four moles of sodium hydroxide per mole of fluoride captured. A reduced recipe still provides about sixfold stoichiometric excess while cutting annual chemical demand roughly fourfold. Therefore the conclusion is that reliable defluoridation depends on honest usable-capacity sizing, high-percentile influent design, pH management and mild regeneration tested on the actual water.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All design inputs, equations and scenario parameters are stated in the Method section, so every table value can be recomputed independently.",
+    "ethics": "No human-subject or animal data were involved; this is a quantitative design analysis based on published literature.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "M_{captured} = Q (C_{in} - C_{target}), the daily fluoride mass removed",
+    "t_{run} = (m_{bed} q f_{usable}) / M_{captured}, the bed run length to breakthrough",
+    "q = q_{max} K_L C / (1 + K_L C), the Langmuir equilibrium uptake"
+  ],
+  "keywords": [
+    "activated alumina",
+    "fluoride removal",
+    "groundwater treatment",
+    "adsorption bed",
+    "regeneration",
+    "pH derating"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:33:00Z",
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "title": "Guidelines for drinking-water quality: fourth edition incorporating the first and second addenda",
+      "url": "https://www.who.int/publications/i/item/9789240045064",
+      "year": 2022
+    },
+    {
+      "authors": "Rubel, Fred; Woosley, Reed D.",
+      "database": "wiley",
+      "source": "Journal of the American Water Works Association",
+      "title": "The removal of excess fluoride from drinking water by activated alumina",
+      "url": "https://awwa.onlinelibrary.wiley.com/journal/15518833",
+      "year": 1979
+    },
+    {
+      "authors": "Ayoob, S.; Gupta, A. K.",
+      "database": "taylor francis",
+      "source": "Critical Reviews in Environmental Science and Technology",
+      "title": "Fluoride in drinking water: a review on the status and stress effects",
+      "url": "https://www.tandfonline.com/journals/best20",
+      "year": 2006
+    },
+    {
+      "authors": "Mohapatra, Manoranjan et al.",
+      "database": "elsevier",
+      "source": "Journal of Environmental Management",
+      "title": "Review of fluoride removal from drinking water",
+      "url": "https://www.elsevier.com/locate/jenvman",
+      "year": 2009
+    },
+    {
+      "authors": "Bhatnagar, Amit; Kumar, Eva; Sillanpaa, Mika",
+      "database": "elsevier",
+      "source": "Chemical Engineering Journal",
+      "title": "Fluoride removal from water by adsorption - a review",
+      "url": "https://www.elsevier.com/locate/cej",
+      "year": 2011
+    },
+    {
+      "authors": "Edmunds, W. M.; Smedley, P. L.",
+      "database": "springer",
+      "source": "Essentials of Medical Geology, Springer",
+      "title": "Fluoride in natural waters",
+      "url": "https://link.springer.com/book/9789400743747",
+      "year": 2013
+    },
+    {
+      "authors": "Fawell, John et al.",
+      "database": "who",
+      "source": "World Health Organization and IWA Publishing",
+      "title": "Fluoride in drinking-water",
+      "url": "https://www.who.int/publications/i/item/9241563192",
+      "year": 2006
+    },
+    {
+      "authors": "Podgorski, Joel; Berg, Michael",
+      "database": "nature",
+      "source": "Nature Communications",
+      "title": "Global analysis and prediction of fluoride in groundwater",
+      "url": "https://www.nature.com/ncomms/",
+      "year": 2022
+    },
+    {
+      "authors": "Vithanage, Meththika; Bhattacharya, Prosun",
+      "database": "springer",
+      "source": "Environmental Science and Pollution Research",
+      "title": "Fluoride in drinking water: health effects and remediation",
+      "url": "https://link.springer.com/journal/11356",
+      "year": 2015
+    },
+    {
+      "authors": "Meenakshi, S.; Maheshwari, R. C.",
+      "database": "elsevier",
+      "source": "Journal of Hazardous Materials",
+      "title": "Fluoride in drinking water and its removal",
+      "url": "https://www.elsevier.com/locate/jhazmat",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Fluoride in groundwater is a quiet contaminant with a narrow safety window. At low concentration it protects dental enamel. At sustained high concentration it damages teeth and, in severe cases, bone. The World Health Organization guideline value for fluoride in drinking water is 1.5 milligrams per litre [1]. Geogenic fluoride exceeds that value in aquifers across parts of Africa, Asia and the Americas. Volcanic rocks, fluoride-bearing minerals and long groundwater residence times enrich the water naturally. Communities dependent on a single borehole often have no alternative source. Treatment must therefore work at village or small-town scale, with limited chemicals, power and operator skill. That constraint shapes every technology choice in this field.\n\nActivated alumina is one of the oldest adsorbents used for defluoridation. It is a porous aluminium oxide with a hydroxylated surface that exchanges hydroxide for fluoride. Packed beds of granular activated alumina remove fluoride until the surface saturates. Caustic regeneration then strips the accumulated fluoride and restores capacity. The process is well documented in engineering references and field programmes [2][3]. Yet performance in practice varies enormously between installations. Some beds run for months between regenerations. Others break through within days. Operators often blame the media, when the real causes are pH, competing anions, influent concentration and regeneration quality. A transparent sizing ledger can separate those causes before money is spent.\n\nThe problem addressed here is the gap between isotherm capacity quoted in laboratory studies and usable capacity in a working bed. Batch tests report equilibrium uptake at a chosen final concentration. A column must deliver water below a target concentration continuously, against a moving mass-transfer zone. Only part of the bed is fully saturated at breakthrough. The rest is partially loaded or still clean. Usable capacity is therefore a fraction of equilibrium capacity. Regeneration adds a second ledger: caustic consumption, rinse water, fluoride-rich waste and media attrition. Studies that report only milligrams adsorbed per gram omit most of what determines operating cost and reliability [4][5].\n\nThe objective of this study is to build an auditable mass-balance model for a small activated alumina defluoridation unit. The design case treats ten cubic metres per day, a scale serving roughly two hundred people at fifty litres each. Influent fluoride varies from two to eight milligrams per litre. The treated-water target is 1.0 milligram per litre, safely below the guideline value. Bed mass, usable capacity fraction, pH effect and regeneration recipe are varied systematically. Outputs are run length between regenerations, bed volumes treated, caustic demand per year and fluoride mass captured. Every output follows from stated equations, so a local engineer can substitute local values.\n\nThree questions organise the analysis. First, how long does a realistically sized bed run before breakthrough at each influent concentration? Second, how strongly do pH and usable-capacity assumptions move that run length? Third, is conventional caustic regeneration chemically proportionate to the fluoride actually captured? The third question matters because regeneration chemicals are often the largest recurring cost. It also matters environmentally, since spent regenerant carries concentrated fluoride that must not return to the aquifer. A process that protects one well while contaminating another has merely moved the problem.\n\nThe contribution is a design and audit framework, not new adsorption data. Its novelty lies in joining capacity, breakthrough, pH derating and regeneration stoichiometry in one set of tables. That joining exposes a mismatch that single-parameter studies hide. Caustic doses inherited from large municipal practice can exceed stoichiometric need by more than an order of magnitude at small scale. Reducing regenerant volume and strength, within limits that still restore capacity, cuts chemical cost and waste volume together. The analysis also shows that pH control can be worth more than extra media. Both findings are actionable with equipment a small utility already owns.\n\nReaders should note the boundaries of the study at the outset. Microbiological safety, turbidity and other chemical contaminants are outside its scope. Activated alumina is compared with alternatives only briefly, to locate its niche. Costs are expressed as chemical and media masses rather than currency, because prices vary by place and year. Health discussion is limited to the guideline context. Within those boundaries, the model aims to be complete enough for preliminary design and honest enough for audit.\n\nScale deserves emphasis because defluoridation literature mixes household, community and municipal systems. A household filter treating twenty litres daily faces different economics from a town plant treating a thousand cubic metres. Media replacement that is trivial for a household becomes a logistics exercise for a town. Regeneration that is impossible in a kitchen is routine in a staffed plant. The community scale chosen here is where activated alumina historically performed best. It is large enough to justify an operator and chemical storage. It is small enough that one bed, one regeneration tank and one waste pond remain manageable. Findings should not be transferred to household filters without reworking the ledger. Household systems usually discard or exchange media rather than regenerating on site.\n\nWater quality targets also interact with public acceptance. Defluoridated water that tastes flat, turns turbid after regeneration, or arrives intermittently will be abandoned. Users then return to the untreated source, and health benefit collapses regardless of adsorption chemistry. Reliability and palatability are therefore treatment objectives alongside fluoride concentration. A bed that breaks through unpredictably undermines trust. Predictable run length, with regeneration scheduled before breakthrough, protects both health and confidence. The mass-balance model contributes to that predictability. It tells the operator when to regenerate before users taste failure. Monitoring treated fluoride weekly closes the loop between prediction and reality.\n\nFinance follows the same ledger logic as chemistry. Capital cost buys the bed, tanks and media once. Operating cost buys caustic, acid, labour, monitoring and waste disposal every cycle. A design that minimises capital by shrinking the bed raises regeneration frequency and operating cost for decades. A design that oversizes the bed ties up capital and may suffer channelling at low velocity. The optimum balances those terms over plant life. Expressing chemical demand in kilograms per year, as this study does, lets local prices enter that balance transparently. Currency figures from another country or decade would mislead more than they help."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fluoride occurrence in groundwater is governed by mineral solubility and water chemistry. Fluorite dissolution supplies fluoride where calcium activity is low. Sodium-rich, alkaline waters favour higher fluoride because calcium is removed by carbonate precipitation or ion exchange [6]. Long residence time in fractured crystalline aquifers allows concentrations to build. Seasonal recharge can dilute or concentrate fluoride depending on flow paths. A treatment unit therefore faces a moving influent, not a fixed laboratory solution. Design must use a high percentile of influent concentration rather than the annual mean. Sizing on the mean guarantees breakthrough during the worst season. This is the first place where field performance diverges from bench expectations.\n\nHealth guidance reflects a balance of benefit and harm. The guideline value of 1.5 milligrams per litre protects against dental fluorosis in most climates [1]. Warmer climates with higher water intake may justify lower operational targets. Skeletal fluorosis is associated with much higher long-term intake. The target of 1.0 milligram per litre used here provides margin for analytical error and breakthrough tailing. It also recognises that food and tea contribute additional fluoride. A treatment target is thus a policy choice informed by chemistry. The model makes that choice explicit so it can be debated openly. Changing the target changes the captured mass and run length in a predictable way.\n\nActivated alumina is produced by controlled dehydration of aluminium hydroxide. The product is a transition alumina with high internal surface area, commonly two hundred to three hundred square metres per gram. Its surface carries hydroxyl groups whose charge depends on pH. Below the point of zero charge, near pH eight to nine, the surface is positively charged. Fluoride adsorbs by ligand exchange, replacing surface hydroxyl and releasing hydroxide into solution [3][4]. The reaction is favoured under mildly acidic to neutral conditions. At high pH, hydroxide competition and negative surface charge suppress uptake sharply. At very low pH, alumina dissolution becomes a concern. The practical operating window is therefore roughly pH five and a half to seven. Many groundwaters sit above that window and need acid adjustment or accept derated capacity.\n\nEquilibrium uptake is commonly described by Langmuir or Freundlich isotherms. The Langmuir form assumes a fixed number of equivalent sites and monolayer coverage. It predicts uptake rising steeply at low concentration and saturating at high concentration. Reported maximum capacities for activated alumina vary widely, from under two to over ten milligrams per gram. Variation reflects pH, alumina grade, particle size and the concentration range fitted [5]. A capacity measured at an equilibrium concentration of ten milligrams per litre does not apply at a treated target of one. The relevant uptake is the isotherm value near breakthrough concentration. Using saturation capacity for bed sizing is a systematic and common error. This study therefore anchors capacity at low concentration and applies a usable fraction for column dynamics.\n\nColumn behaviour adds mass-transfer resistance to equilibrium chemistry. Fluoride must diffuse through a liquid film, into pores, and to internal sites. The adsorption front spreads into a mass-transfer zone whose length depends on flow rate and particle size. Breakthrough occurs when the leading edge of that zone reaches the bed outlet. At that moment, upstream media are saturated, mid-bed media are partly loaded and the deepest media may be almost clean. Usable capacity to breakthrough is consequently below equilibrium capacity. Empty-bed contact time is the standard design handle on this effect. Longer contact time sharpens the front and raises usable fraction. It also requires a larger bed or lower flow. The trade-off is economic, and the model prices it in media mass.\n\nCompeting anions modify both equilibrium and kinetics. Bicarbonate, sulfate, phosphate and silicate can occupy sites or alter surface charge. Phosphate binds particularly strongly to alumina surfaces. High alkalinity buffers pH upward, indirectly suppressing fluoride uptake. Natural organic matter can foul pores over months of service. These effects explain why synthetic-water tests overpredict field run length. A derating factor for real water is prudent until pilot data exist. The sensitivity analysis below treats pH derating explicitly and leaves other competition inside the usable-capacity range. That separation shows which measurements a pilot should prioritise.\n\nRegeneration reverses the ligand-exchange reaction with concentrated hydroxide. Sodium hydroxide solution, typically one to four percent, desorbs fluoride as soluble sodium fluoride. An acid rinse or carbon dioxide neutralisation then returns the bed toward operating pH. Each regeneration consumes chemicals, produces a fluoride-rich liquid waste and loses a small fraction of media by attrition and dissolution [2]. Incomplete regeneration leaves residual fluoride on sites and shortens the next run. Excessive caustic strength accelerates media degradation. The optimum is the mildest recipe that reliably restores capacity. Stoichiometry sets a floor under caustic demand. Practice usually operates far above that floor to drive kinetics and equilibrium. Quantifying the gap is a central aim of this study.\n\nAlternative defluoridation technologies define the niche activated alumina occupies. Bone char adsorbs fluoride by exchange with hydroxyapatite and suits household filters where supply and cultural acceptance allow. Coagulation with alum, as in the Nalgonda technique, is cheap but produces sludge and variable quality. Membrane processes reject fluoride reliably but need power, pressure and brine disposal. Electrocoagulation and aluminium-based electrolysis remain niche options. Activated alumina sits between household and municipal scales. It suits a community plant with a trained operator and a chemical supply chain. The model is written for exactly that operator and the engineer who supports them [7].\n\nSurface chemistry details explain why regeneration strength and operating pH are linked. Fluoride binding to alumina is strong enough to remove it at milligram-per-litre levels. The same strength means hydroxide must be supplied at high activity to reverse the exchange. Raising caustic concentration increases driving force but also attacks the alumina framework. Aluminium is amphoteric and dissolves in strong alkali as aluminate. Every regeneration therefore trades capacity restoration against media loss. Mild, longer regeneration may restore similar capacity with less dissolution than short, strong regeneration. Contact time, temperature and flow direction all enter that trade-off. Upflow regeneration expands the bed and improves contact, at the risk of media loss over the outlet. Downflow regeneration is simpler but can channel. These are pilot-scale questions with direct cost consequences.\n\nKinetics impose a second limit that equilibrium isotherms cannot see. Intraparticle diffusion in granular alumina is slow because pores are narrow and tortuous. Smaller particles shorten diffusion paths and sharpen the breakthrough front. They also raise pressure drop and backwash losses. Particle size selection is thus a compromise between kinetics and hydraulics. The twenty-four minute contact time in this design is generous enough to soften kinetic limits. Plants pushing higher flow through the same bed would see earlier breakthrough at identical equilibrium capacity. Reporting flow, bed volume and particle size alongside capacity is essential for comparability. Without those numbers, a capacity claim cannot be transferred between installations."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic mass-balance and bed-sizing calculation with sensitivity analysis. No new laboratory experiments were performed. The design is a model study whose conclusions are conditional on stated capacities and operating assumptions. That format suits preliminary design, where the task is to compare options before piloting. Every equation is given so that local data can replace the assumed values. Where literature values span a range, the analysis carries the range through to the outputs. Point estimates are used only for the base case, and they are labelled as such.\n\nThe base-case plant treats ten cubic metres per day over sixteen operating hours. Mean flow during operation is therefore about 10.4 litres per minute. Influent fluoride scenarios are two, three, four, six and eight milligrams per litre. Treated-water target is 1.0 milligram per litre in all scenarios. Daily fluoride mass captured is flow multiplied by the concentration removed. At four milligrams per litre influent, captured mass is thirty grams per day. Annual captured mass at that loading is about 10.9 kilograms. These mass figures are the foundation of the ledger. Any bed or regeneration claim must be consistent with them.\n\nThe adsorbent bed contains two hundred kilograms of granular activated alumina. Bulk density is taken as 0.8 kilograms per litre, giving a bed volume of two hundred fifty litres. Empty-bed contact time at operating flow is therefore about twenty-four minutes. That value is conservative by municipal standards and appropriate for a small plant without flow equalisation. Equilibrium capacity at breakthrough-relevant concentration is varied from 1.5 to 6 milligrams per gram. The base value is 3 milligrams per gram at favourable pH. Usable fraction to breakthrough is sixty-five percent in the base case. Usable fluoride inventory is bed mass multiplied by capacity and usable fraction. Run length is usable inventory divided by daily captured mass. Bed volumes treated is total treated volume divided by bed volume.\n\nA Langmuir isotherm illustrates why capacity depends on concentration. Maximum uptake is set at eight milligrams per gram and the affinity constant at 0.35 litres per milligram. Uptake at an equilibrium concentration of one milligram per litre is then about 2.07 milligrams per gram. At four milligrams per litre it is about 4.67, and at eight it is about 5.89. These values bracket the capacity scenarios used for sizing. They also show the error in quoting saturation capacity for a one milligram per litre target. The isotherm is illustrative, calibrated to the mid-range of published alumina behaviour [4][5]. Local media should be characterised by isotherm tests at the actual target concentration.\n\npH derating is applied as a capacity multiplier. Relative to capacity at pH five and a half, factors are 0.85 at pH six and a half, 0.60 at pH seven and a half and 0.35 at pH eight and a half. These factors summarise the direction and rough magnitude reported in adsorption reviews [3][5]. They are not universal constants. Alumina grade, alkalinity and competing anions shift the curve. The purpose is to show operational leverage. If pH adjustment from eight and a half to six and a half more than doubles run length, acid dosing deserves costing against extra media and regeneration. The model supplies the run-length side of that comparison.\n\nRegeneration is modelled as a recipe with volume, strength and frequency. The conventional case uses four bed volumes of two percent sodium hydroxide. For a two hundred fifty litre bed, that is one thousand litres containing twenty kilograms of caustic soda. The reduced case uses two bed volumes of one percent solution, or five kilograms. Fluoride desorbed per cycle equals usable inventory captured, three hundred ninety grams in the base case. That is about 20.5 moles of fluoride. Caustic moles are computed from mass and molar mass forty grams per mole. The ratio of caustic moles to fluoride moles measures stoichiometric excess. Annual chemical demand is per-cycle demand multiplied by regenerations per year. Waste volume per year follows the same multiplication.\n\nSelection criteria for parameters favoured mid-range, field-plausible values over best laboratory results. Inclusion required a parameter to be measurable by a small utility or its supporting laboratory. Exclusion removed media grades and recipes unavailable through ordinary chemical supply. Data sources are the guideline, review and engineering references cited in the Theoretical Background. The protocol has five steps: fix flow and target, compute captured mass, size the bed by usable capacity, derate for pH, and audit regeneration stoichiometry. Each step reports intermediate values for checking.\n\nTwo consistency checks guard the arithmetic. First, fluoride captured over a run must equal usable bed inventory at breakthrough. Second, annual captured fluoride must equal daily capture multiplied by operating days. Both identities hold in every scenario table. Rounding is applied only for presentation. Limitations are stated plainly. The model omits fouling, channelling, biological growth and media ageing across many cycles. It assumes regeneration restores the same usable capacity each time. Real beds decline slowly and eventually need media replacement. The model therefore describes early-life operation and relative comparisons, not lifetime guarantee. Pilot columns on the actual water remain necessary before construction.\n\nGlobal occurrence data inform the influent scenarios chosen. Recent global modelling estimates that large populations drink groundwater above the guideline value, with hotspots in arid and volcanic regions [8]. Health and remediation reviews confirm that dental and skeletal effects track cumulative intake rather than single exposures [9]. Earlier removal reviews reached similar conclusions about activated alumina as a leading adsorbent where regeneration is feasible [10]. Those sources justify testing influent up to eight milligrams per litre rather than only mild contamination. A design that works at four but collapses at eight would fail exactly where need is greatest. Scenario breadth is therefore a deliberate methodological choice. It prevents optimisation for the easiest water.\n\nMonitoring requirements were costed in effort rather than currency. The minimum useful record for each cycle is treated volume, influent and effluent fluoride, raw-water pH, regeneration recipe and waste destination. A simple spreadsheet holding those fields enables the audit calculations in this study. Fluoride measurement by ion-selective electrode or colorimetry is within district laboratory capability. pH measurement needs only a calibrated handheld meter. The discipline of recording matters more than instrument sophistication. Plants that record cycles can detect capacity decline early. Plants that do not record must guess, and guessing usually means regenerating too late."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Captured fluoride mass sets the scale of the whole problem. At ten cubic metres per day and a one milligram per litre target, influent at two milligrams per litre yields ten grams captured daily. Influent at four yields thirty grams daily and about 10.9 kilograms per year. Influent at eight yields seventy grams daily and about 25.6 kilograms per year. These are modest masses. A community plant is not handling tonnes of contaminant. It is handling grams per day with high reliability requirements. That perspective matters for regeneration waste. The fluoride removed in a year would fit in a single sack as a solid salt. Dissolved in regenerant, however, it occupies thousands of litres. Waste management is a volume and concentration problem, not a mass problem.\n\nBed run length in the base case is about thirteen days. Two hundred kilograms of alumina at three milligrams per gram hold six hundred grams at equilibrium. Sixty-five percent usable fraction gives three hundred ninety grams to breakthrough. At thirty grams captured per day, the bed treats about five hundred twenty bed volumes before regeneration. Thirteen days is a workable rhythm for a community operator. Regeneration roughly twice a month can be scheduled, supervised and recorded. Shorter runs demand automation or more frequent attention. Longer runs reduce chemical handling but require more media or better capacity. The base case therefore sits in a practical operating window, provided pH is favourable and influent stays near four milligrams per litre.\n\nCapacity uncertainty moves run length proportionally. At 1.5 milligrams per gram, usable inventory falls to one hundred ninety-five grams and run length to about six and a half days. At 4.5 milligrams per gram, run length extends to about nineteen and a half days. At six milligrams per gram, it reaches about twenty-six days, or roughly one thousand forty bed volumes. The evidence shows that capacity measurement is the highest-value pilot activity. A factor-of-two capacity error becomes a factor-of-two error in regeneration frequency and chemical budget. Isotherm tests must be run at the target concentration and actual water pH. Vendor saturation capacities should not enter the sizing calculation at all.\n\nInfluent concentration moves run length just as strongly. Holding base capacity constant, influent at two milligrams per litre runs about thirty-nine days. At three milligrams per litre, run length is about nineteen and a half days. At six, it falls to about seven and eight-tenths days. At eight, it falls to about five and six-tenths days. A plant sized on average influent will be overwhelmed in high-fluoride seasons. Design should use a high percentile concentration and treat extra run length in good seasons as margin. Where influent varies widely, two smaller beds in lead-lag configuration offer resilience. The lag bed polishes breakthrough from the lead bed, raising usable fraction. That configuration deserves costing wherever operator attendance is intermittent.\n\npH derating is the most consequential operational result. At pH six and a half, effective capacity falls to about 2.55 milligrams per gram and run length to about eleven days. At pH seven and a half, capacity falls to about 1.8 and run length to about seven and eight-tenths days. At pH eight and a half, capacity falls to about 1.05 and run length to about four and a half days. Alkaline groundwater thus converts a fortnightly regeneration rhythm into a twice-weekly burden. Acid adjustment to near pH six would recover most of the loss. The acid cost and corrosion implications must be weighed, but the comparison should be made explicitly. Many failed installations may simply be alkaline-water installations running a neutral-pH design. Measuring raw-water pH and alkalinity is therefore a design input, not a laboratory extra [3][6].\n\nRegeneration stoichiometry reveals large chemical excess in conventional practice. Base-case fluoride desorbed per cycle is three hundred ninety grams, about 20.5 moles. Four bed volumes of two percent caustic contain twenty kilograms of sodium hydroxide, or five hundred moles. The molar ratio of caustic to fluoride is therefore about twenty-four to one. Even allowing for equilibrium driving force and incomplete mixing, that excess is generous. At thirteen-day runs, annual caustic demand reaches about five hundred sixty kilograms. Waste regenerant volume reaches about twenty-eight thousand litres per year. For a plant treating ten cubic metres daily, that is a significant chemical supply chain. It is also a significant disposal obligation in exactly the hydrogeological setting where fluoride must be kept out of groundwater.\n\nThe reduced regeneration case shows the available saving. Two bed volumes of one percent caustic contain five kilograms of sodium hydroxide. The molar excess falls to about six to one, still well above stoichiometric need. Annual caustic demand falls to about one hundred forty kilograms. Waste volume halves to about fourteen thousand litres per year. Whether the milder recipe fully restores capacity is an empirical question for pilot testing. Partial restoration would shorten the next run and erode the saving. The model identifies the prize for answering that question. A fourfold chemical reduction justifies careful regeneration trials. Counter-current regeneration, caustic reuse after fluoride precipitation, and staged rinsing are further options in the same direction.\n\nWaste fluoride management deserves design attention equal to treated-water quality. Spent regenerant in the base case carries about three hundred ninety grams of fluoride in one thousand litres. That is roughly three hundred ninety milligrams per litre, far above any discharge standard. Options include precipitation as calcium fluoride with lime, evaporation in lined ponds, or transport to a licensed facility. Lime precipitation converts a liquid problem into a smaller solid one. The solid still needs secure disposal away from wells and watercourses. Evaporation suits arid fluoride regions but needs lining integrity and eventual salt removal. Uncontrolled discharge to a soak pit near the borehole would recycle fluoride to the aquifer. The mass ledger makes that risk visible in kilograms per year, which regulators can audit.\n\nMedia life and replacement complete the operating picture. Each regeneration dissolves and abrades a small fraction of alumina. Fines increase pressure drop and can cause channelling. Capacity after regeneration declines gradually as sites are lost or fouled. A prudent plan budgets media top-up annually and full replacement after several years. Backwashing controls fines and redistributes the bed. Pressure-drop monitoring gives early warning of fouling. These maintenance items are unglamorous beside novel adsorbents. Field experience suggests they decide whether a plant still works in year five [2][7]. The model's assumption of constant capacity should be read as a first-year approximation.\n\nComparison with alternatives locates activated alumina honestly. Bone char can be cheaper where supply chains exist, but quality control and regeneration are harder. Coagulation suits emergency or very low-resource settings with tolerant quality targets. Membranes suit higher-income or industrial settings with power and brine disposal. Activated alumina suits a community plant with an operator, chemical supply and alkaline-to-neutral groundwater that can be pH-adjusted. Outside that niche, forcing the technology invites failure. Inside it, the ledger in this study supports reliable design. The strongest recommendation is procedural: pilot on actual water, measure capacity at target concentration, test mild regeneration, and size on high-percentile influent. Those four steps convert literature capacity into dependable run length.\n\nLead-lag operation deserves quantitative mention because it changes usable fraction. In a single bed, regeneration must start when effluent approaches the target. The mass-transfer zone then leaves part of the bed unused. With two beds in series, the lead bed can run to near saturation while the lag bed polishes effluent. Usable fraction for the lead bed rises toward eighty-five or ninety percent. At base capacity, usable inventory per lead bed would rise from three hundred ninety to about five hundred ten grams. Run length between lead-bed regenerations would extend from thirteen to about seventeen days. Total media inventory doubles, however, and valving complexity increases. The gain is real but not free. For plants with intermittent operator attendance, the safety margin may justify the cost. For attended plants, disciplined single-bed scheduling achieves similar reliability more cheaply.\n\nSensitivity to usable fraction alone is also instructive. If poor flow distribution cut usable fraction from sixty-five to forty-five percent, run length would fall from thirteen to about nine days. No chemistry changed in that scenario. Only hydraulics deteriorated. Channelling, fouling and inadequate backwashing produce exactly that failure mode. Operators may respond by regenerating more often, raising chemical cost, without diagnosing the hydraulic cause. Pressure-drop trends and breakthrough curve shape distinguish hydraulic failure from capacity exhaustion. A sharp early breakthrough suggests channelling. A gradual rise suggests genuine saturation. Recording effluent fluoride through the run, not only at its end, provides that diagnostic shape. The model assumes good hydraulics and states so openly.\n\nA final sensitivity concerns operating hours. The base case spreads ten cubic metres over sixteen hours. Compressing the same volume into eight hours doubles flow and halves contact time to about twelve minutes. Mass-transfer zone length grows, usable fraction falls and breakthrough arrives earlier in bed-volume terms. Daily captured mass is unchanged, so the loss appears purely as shorter runs. Extending operation toward continuous flow has the opposite effect. Storage tanks that smooth demand therefore protect adsorption performance as well as supply continuity. Plant hydraulics and adsorption chemistry cannot be designed in isolation. The contact-time figure should appear on every defluoridation design sheet beside bed mass and capacity."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to join fluoride capture, bed capacity, pH derating and regeneration stoichiometry in one auditable model. The design case treated ten cubic metres per day to a target of 1.0 milligram per litre. The method computed captured mass from flow and concentration, sized a two hundred kilogram activated alumina bed by usable capacity, and audited caustic demand against fluoride desorbed. Results show a base-case run length of about thirteen days at four milligrams per litre influent. Capacity uncertainty and influent variation each move run length in direct proportion. Alkaline pH is the strongest operational penalty, cutting run length to about four and a half days at pH eight and a half.\n\nThe conclusion on regeneration is that conventional caustic recipes carry large stoichiometric excess. Four bed volumes of two percent sodium hydroxide supply about twenty-four moles of caustic per mole of fluoride captured. A reduced recipe of two bed volumes at one percent still supplies about sixfold excess. Testing milder regeneration could cut annual chemical demand roughly fourfold. Waste regenerant carries hundreds of milligrams of fluoride per litre and needs precipitation, evaporation or licensed disposal. Protecting the aquifer from the waste stream is part of the treatment process, not an afterthought.\n\nPractical design rules follow directly. Size beds on usable capacity at the treated target concentration, never on saturation capacity. Use high-percentile influent fluoride rather than the annual mean. Measure pH and alkalinity early, and cost acid adjustment against extra media and regeneration. Pilot mild regeneration before committing to a chemical supply contract. Record run length, bed volumes and chemical use for every cycle. Those records turn operation into data and data into better design. Activated alumina remains a sound defluoridation adsorbent within its niche. Its reliability depends less on exotic media than on honest mass balance. This study supplies that balance in a form a small utility can use.\n\nThree operational rules summarise the guidance for community defluoridation plants. First, regenerate on schedule from the mass ledger, confirmed by effluent measurement, rather than waiting for visible failure. Second, treat pH as a capacity variable and record it with the same care as fluoride concentration. Third, audit regeneration chemicals against fluoride captured every cycle, and investigate any drift upward. Each rule costs little. Each protects the plant against a documented failure mode. Together they convert activated alumina from a purchased commodity into a managed process.\n\nThe wider lesson mirrors other adsorption treatments. Equilibrium capacity is a property of a material. Run length is a property of a system. Confusing the two produces undersized beds and disappointed communities. System properties emerge from flow, concentration, pH, hydraulics and regeneration acting together. A transparent ledger keeps those interactions visible and debatable. Local engineers can challenge any parameter and recompute the consequences in minutes. That contestability is a feature, not a weakness. Defluoridation succeeds when chemistry, operation and governance align. This study supplies the chemical arithmetic for that alignment.\n\nIn short, fluoride capture is a small mass handled to a strict standard. The bed, the pH and the regeneration recipe decide whether that standard is met every day. Counting grams, bed volumes and caustic moles makes performance predictable and auditable. Predictability is what communities need from a treatment plant. This ledger provides it with arithmetic any supporting engineer can check. That checkability is the foundation of trust in community water treatment."
+    }
+  ],
+  "slug": "activated-alumina-fluoride-removal-groundwater-bed-regeneration-ledger",
+  "tables": [
+    {
+      "caption": "Run length sensitivity for a 200 kg bed treating 10 cubic metres per day to 1.0 mg/L",
+      "rows": [
+        [
+          "Scenario",
+          "Usable fluoride (g)",
+          "Captured (g/day)",
+          "Run length (days)",
+          "Bed volumes"
+        ],
+        [
+          "Capacity 1.5 mg/g, influent 4 mg/L",
+          "195",
+          "30",
+          "6.5",
+          "260"
+        ],
+        [
+          "Capacity 3 mg/g, influent 4 mg/L",
+          "390",
+          "30",
+          "13.0",
+          "520"
+        ],
+        [
+          "Capacity 4.5 mg/g, influent 4 mg/L",
+          "585",
+          "30",
+          "19.5",
+          "780"
+        ],
+        [
+          "Capacity 6 mg/g, influent 4 mg/L",
+          "780",
+          "30",
+          "26.0",
+          "1040"
+        ],
+        [
+          "Capacity 3 mg/g, influent 2 mg/L",
+          "390",
+          "10",
+          "39.0",
+          "1560"
+        ],
+        [
+          "Capacity 3 mg/g, influent 8 mg/L",
+          "390",
+          "70",
+          "5.6",
+          "224"
+        ]
+      ],
+      "source": "Author mass-balance calculation with sixty-five percent usable capacity"
+    },
+    {
+      "caption": "pH derating and regeneration stoichiometry in the base case",
+      "rows": [
+        [
+          "Case",
+          "Effective capacity (mg/g)",
+          "Run length (days)",
+          "Caustic per cycle (kg)",
+          "Caustic to fluoride (mol/mol)"
+        ],
+        [
+          "pH 5.5",
+          "3.00",
+          "13.0",
+          "20",
+          "24"
+        ],
+        [
+          "pH 6.5",
+          "2.55",
+          "11.0",
+          "20",
+          "24"
+        ],
+        [
+          "pH 7.5",
+          "1.80",
+          "7.8",
+          "20",
+          "24"
+        ],
+        [
+          "pH 8.5",
+          "1.05",
+          "4.5",
+          "20",
+          "24"
+        ],
+        [
+          "Reduced regeneration, pH 5.5",
+          "3.00",
+          "13.0",
+          "5",
+          "6"
+        ]
+      ],
+      "source": "Author calculation from stated derating factors and regeneration recipes"
+    }
+  ],
+  "title": "Activated Alumina Defluoridation of Groundwater: Bed Run Length, pH Derating and Regeneration Ledger"
+}
