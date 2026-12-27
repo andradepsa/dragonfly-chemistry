@@ -1,12 +1,116 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "calcite-aragonite-vaterite-polymorph-solubility-supersaturation-scaling-window",
+      "title": "Calcite, aragonite and vaterite solubility: polymorph supersaturation windows and carbonate scaling thresholds",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:08:56Z",
+      "published_long": "27 December 2026, 00:08 UTC (GMT)",
+      "abstract": "Calcium carbonate precipitates as three common polymorphs whose equilibrium solubilities differ by less than half an order of magnitude, yet that small difference decides which solid can form, which one redissolves, and how aggressively a water scales a pipe or a heat exchanger. This study builds a transparent saturation ledger for calcite, aragonite and vaterite at 25 degrees Celsius from published solubility products, carbonate speciation and ion activity products. Using solubility products of 3.3, 6.0 and 12 times ten to the minus nine, the idealised molar solubilities in pure water are 57, 78 and 110 micromolar respectively. For a representative hard water containing 2 millimolar calcium and 2 millimolar dissolved inorganic carbon, the saturation index crosses zero near pH 7.3 for calcite, 7.6 for aragonite and 7.9 for vaterite, and reaches 1.73, 1.47 and 1.17 at pH 9. The calculation shows why degassing carbon dioxide, rather than adding calcium, is usually the trigger for scale, why metastable vaterite appears first at high supersaturation despite being the most soluble phase, and why a water can be simultaneously corrosive to calcite cement and supersaturated with respect to nothing at all. Practical thresholds for scale control, seeded precipitation and polymorph selection are derived, together with the activity, magnesium and temperature corrections that move those thresholds in real waters. The objective of this work is to make those thresholds explicit, and the results show a practical operating window; therefore the ledger can be used directly for design.",
+      "keywords": [
+        "calcium carbonate",
+        "calcite",
+        "aragonite",
+        "vaterite",
+        "supersaturation",
+        "scaling"
+      ],
+      "code": "ATfxmd7p1nsk"
+    },
+    {
+      "slug": "ferrioxalate-actinometry-quantum-yield-photon-flux-iron-phenanthroline-ledger",
+      "title": "Potassium ferrioxalate actinometry: quantum yield, photon flux and iron-phenanthroline readout ledger",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T00:08:56Z",
+      "published_long": "27 December 2026, 00:08 UTC (GMT)",
+      "abstract": "Chemical actinometry turns a photochemical reaction of known quantum yield into a photon counter, and potassium ferrioxalate remains the reference system for the ultraviolet and blue visible range because its quantum yield exceeds unity, depends only weakly on wavelength, and produces ferrous iron that is measured colorimetrically with 1,10-phenanthroline. This study assembles a quantitative ledger linking incident irradiance, photon energy, absorbed fraction, ferrous iron production and measured absorbance, so that an actinometric experiment can be designed before a lamp is switched on. A mole of photons carries 471 kilojoules at 254 nanometres, 328 kilojoules at 365 nanometres and 274 kilojoules at 436 nanometres, while the ferrioxalate quantum yield falls only from about 1.25 to 1.11 across the same interval. For a 365 nanometre source delivering 5 milliwatts per square centimetre over 10 square centimetres into 50 millilitres with 95 percent absorption, ferrous iron accumulates at about 210 micromolar per minute, reaching an absorbance near 0.47 at 510 nanometres after two minutes and tenfold dilution. Exposure windows, dilution factors, conversion limits and error sources including dark reduction, incomplete absorption, spectral bandwidth and temperature are derived. The ledger shows why actinometry measures absorbed photons in the actual reactor geometry where radiometers cannot go, and how a factor-of-two error in exposure time or absorbed fraction propagates directly into reported quantum yields of unknown reactions. The objective of this work is to make those thresholds explicit, and the results show a practical operating window; therefore the ledger can be used directly for design.",
+      "keywords": [
+        "ferrioxalate actinometry",
+        "quantum yield",
+        "photon flux",
+        "photochemistry",
+        "phenanthroline",
+        "irradiance"
+      ],
+      "code": "KYhnxhIJO8sW"
+    },
+    {
+      "slug": "salt-water-electrolysis-charge-gas-volume-faraday-efficiency-audit-chemistry",
+      "title": "Bubbles at Both Electrodes: Charge, Gas Volume and Faraday Efficiency in Salt-Water Electrolysis",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT101",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T02:47:47Z",
+      "published_long": "27 December 2026, 02:47 UTC (GMT)",
+      "abstract": "This article audits salt-water electrolysis through charge, gas volume and Faraday efficiency at both electrodes. The objective is to show why bubbles alone cannot identify a product, a yield or a safe classroom result. The method uses one declared invented scenario. A current of 1.00 ampere flows for 30 minutes through 100 millilitres of sodium chloride solution. The charge is therefore 1,800 coulombs. Faraday's law predicts 228 millilitres of dry hydrogen at 25 degrees Celsius and one atmosphere. The anode prediction depends on the competing reaction. Complete chloride oxidation gives 228 millilitres of chlorine. Complete water oxidation gives only 114 millilitres of oxygen. A declared wet hydrogen collection of 200 millilitres falls to 84.9 percent efficiency after water vapour correction. Ignoring that correction inflates the result to 87.6 percent. The audit also prices energy, chloride inventory, alkalinity and chlorine release. Complete chlorine release into a 30 cubic metre room would average about 7.6 parts per million. The conclusion is strict. Count coulombs before counting bubbles. Separate the gases, correct wet volumes, name the anode reaction and treat chlorine as a hazard, not as a smell test.",
+      "keywords": [
+        "salt-water electrolysis",
+        "Faraday efficiency",
+        "chlorine evolution",
+        "gas volume correction",
+        "electron budget",
+        "chemistry teaching"
+      ],
+      "code": "KeeSUV89reAb"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "chemistry-atomic-synthesis-community-workshops-methods-and-evidence-330.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-atomic-synthesis-community-workshops-methods-and-evidence-330 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-periodicity-synthesis-peer-mentoring-methods-and-evidence-329.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-periodicity-synthesis-peer-mentoring-methods-and-evidence-329 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-reactivity-synthesis-science-fairs-methods-and-evidence-328.json",
+      "reasons": [
+        "abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-reactivity-synthesis-science-fairs-methods-and-evidence-328 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-equilibrium-stoichiometry-study-groups-methods-and-evidence-66' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "nernst-equation-electrode-potential-concentration-ratio-temperature-slope.json",
+      "reasons": [
+        "theme already published or too similar to published 'nernst-equation-electrode-potentials' title 'The Nernst Equation: Concentration Dependence of Electrode Potentials' (title word overlap 67%/33%, must be under 40%; shared words: ['concentration', 'electrode', 'equation', 'nernst']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: nernst-equation-electrode-potential-concentration-ratio-temperature-slope | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'nernst-equation-electrode-potentials' title 'The Nernst Equation: Concentration Dependence of Electrode Potentials' (title word overlap 67%/33%, must be under 40%; shared words: ['concentration', 'electrode', 'equation', 'nernst']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "titration-drop-overshoot-titre-volume-relative-error-audit-chemistry.json",
+      "reasons": [
+        "theme already published or too similar to published 'titration-extra-drops-indicator-colour-endpoint-chemistry-review' title 'Extra drops in a titration: indicator colour, endpoint error and uncertainty' (title word overlap 50%/29%, must be under 40%; shared words: ['drops', 'error', 'extra', 'titration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: titration-drop-overshoot-titre-volume-relative-error-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'titration-extra-drops-indicator-colour-endpoint-chemistry-review' title 'Extra drops in a titration: indicator colour, endpoint error and uncertainty' (title word overlap 50%/29%, must be under 40%; shared words: ['drops', 'error', 'extra', 'titration']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 366877,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ATfxmd7p1nsk",
+    "Dragonfly-KYhnxhIJO8sW",
+    "Dragonfly-KeeSUV89reAb"
+  ]
 }
