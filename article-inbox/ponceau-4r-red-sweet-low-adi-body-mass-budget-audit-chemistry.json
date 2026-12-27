@@ -1,0 +1,283 @@
+{
+  "slug": "ponceau-4r-red-sweet-low-adi-body-mass-budget-audit-chemistry",
+  "title": "Red Sweet, Small Budget: Ponceau 4R Portions and the Body Mass Daily Limit",
+  "abstract": "This article audits a deceptively simple label question about Ponceau 4R, the red food colour E124, in coloured sweets and the daily intake limit that applies to it. The objective is to convert an acceptable daily intake expressed per kilogram of body mass into portion masses that a reader can picture. The method is a declared composite teaching scenario, not a survey of any real product, combining the European Food Safety Authority intake value with invented sweet concentrations, portion sizes and body masses. Results show that the same forty gram portion can represent about twenty nine percent of a twenty kilogram child's daily budget yet under ten percent for a sixty kilogram adult, at one declared concentration. The analysis also shows why concentration units, stacking across foods, and weekly averaging change the verdict more than colour intensity does. The conclusion is that a daily limit is a body mass budget spread over a lifetime, not a cliff edge for one sweet, and that honest communication must state concentration, portion, body mass and averaging period together.",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of Chemistry",
+  "discipline": "Chemistry",
+  "language": "en",
+  "article_type": "theoretical",
+  "bncc": "EM13CNT104",
+  "classification": [
+    "Chemistry"
+  ],
+  "keywords": [
+    "Ponceau 4R",
+    "food colour E124",
+    "acceptable daily intake",
+    "body mass budget",
+    "coloured sweets",
+    "exposure assessment"
+  ],
+  "published_at": "2026-12-27T02:28:09Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A red sweet announces itself before it is tasted. Colour sets expectations of strawberry, cherry or raspberry, and manufacturers use that signal deliberately. Yet the shopper who asks whether the colouring is safe meets a number with awkward units. Regulators express the acceptable daily intake, or ADI, in milligrams per kilogram of body mass per day. A packet, by contrast, speaks in grams of sweets, servings, or sometimes milligrams per hundred grams. Between those two languages sits a conversion that most labels never perform. This article performs it slowly and in public.\n\nThe problem is therefore not only toxicological. It is arithmetical and communicative. A limit that looks tiny, such as nought point seven milligrams per kilogram, can sound alarming. The same limit multiplied by a child's body mass becomes a concrete daily budget in milligrams. Divided by a concentration in the food, it becomes a mass of sweets. Each step is elementary, but skipping any step invites a wrong verdict. The research question is: how much red sweet, under declared assumptions, actually fills the daily budget for Ponceau 4R? A second question follows. Which assumptions move the answer most?\n\nPonceau 4R, also called E124, Cochineal Red A or New Coccine, is a synthetic sulfonated azo dye. The European Food Safety Authority re-evaluated it in 2009 and derived an ADI of 0.7 milligrams per kilogram of body mass per day [1]. That value is low compared with several other food colours. Tartrazine, for example, retained an ADI roughly ten times higher in the same review programme. A low ADI does not by itself mean that ordinary portions exceed it. It means the margin for stacking several coloured foods is narrower, especially for small children.\n\nThere is a genuine gap between regulatory exposure assessment and kitchen-table reasoning. Agencies model consumption surveys, maximum permitted levels and high percentiles across whole diets [1]. Families meet one packet, one birthday party and one child. Popular writing often fills that gap with either reassurance or alarm, rarely with arithmetic. This article contributes a transparent budget audit that connects the two scales. Its original contribution is a worked, checkable conversion chain. Every invented input is labelled as a composite teaching construction. No real sweet was bought, analysed or tasted for this study.\n\nThree cautions frame the whole exercise. First, an ADI is a lifetime average judged without appreciable risk, not a toxicity threshold for one afternoon. Second, exceeding an ADI on a single day is not proof of harm, just as staying below it is not a guarantee for every sensitive individual. Third, colour intensity seen by eye is a poor measure of dose. A pale drink in a large glass may carry more dye than a vivid sweet eaten once. Keeping those cautions visible is part of the method, not decoration.\n\nThe scenario deliberately isolates one dye. Real diets mix colours, preservatives, sugars and acids, and children differ in sensitivity and behaviour. Isolation is nevertheless useful for teaching. It shows which variable does the work when only one substance is tracked. Later sections reintroduce stacking across several foods, because that is where budgets are genuinely spent. The aim is neither to promote nor to condemn coloured sweets. The aim is to replace vague impressions with quantities whose assumptions can be challenged.\n\nSynthetic colours entered sweets because natural pigments fade, vary between batches and dislike heat and acid. A manufactured dye offers the same red in January and July, in a boiled sweet and in a jelly. That reliability is commercially valuable and technologically elegant. It also concentrates public suspicion, because the colour is visibly artificial while its dose is invisible. An E number on a label confirms presence without revealing quantity. Presence alone, however, is the weakest possible risk information. Quantity, frequency and body size carry the real meaning, and none of them fits inside a three digit code.\n\nDifferent readers bring different questions to the same packet. A parent asks whether a child may eat the sweets at a party. A teacher asks how to explain additives without frightening a class. A regulator asks whether combined exposure stays within guidance for high consumers [1]. A manufacturer asks how little dye still gives the expected red. Those questions share arithmetic but not thresholds for action. This audit serves the shared arithmetic first. Decisions about parties, lessons, limits and recipes can then be argued from common numbers instead of competing impressions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ponceau 4R is the trisodium salt of a hydroxyazo naphthalene disulfonate, with formula C20H11N2Na3O10S3 and molar mass near 604.5 grams per mole [2]. Three sulfonate groups make the molecule strongly water soluble and negatively charged at food pH. Those charges also limit passive absorption across the gut wall. The azo bond joining the two naphthalene ring systems is the chromophore's heart. Conjugation through that bond absorbs green-blue light, so the reflected and transmitted light appears red. Reductive cleavage of the azo bond by gut microbiota can release sulfonated aromatic amine fragments, which are then further transformed and excreted.\n\nSulfonation explains much of the dye's behaviour in both food and body. In a sweet matrix it disperses through the aqueous phase rather than dissolving in fat. In the intestine its polarity favours staying in the lumen. Regulatory toxicology nevertheless treats the parent dye and its cleavage products together when setting intake values [1]. That precaution matters because exposure is to the ingested substance, whatever its later fate. Chemistry therefore sets the stage, but dose decides the regulatory question. A molecule can be intensely coloured at parts per million while remaining a tiny mass.\n\nThe ADI concept comes from toxicology's uncertainty factor tradition. Investigators identify a no-observed-adverse-effect level, or NOAEL, in the most sensitive relevant study. They then divide by factors that allow for differences between animals and humans and for variation among humans. A combined factor of one hundred is the classic default. For Ponceau 4R, the European panel used a long-term mouse study reporting kidney changes, specifically glomerulonephrosis, at higher dietary levels [1]. The NOAEL was 70 milligrams per kilogram of body mass per day. Dividing by one hundred gives the ADI of 0.7.\n\nThat derivation deserves emphasis because it is often misread. The ADI is one hundred times below a dose that produced no observed adverse effect in mice. It is not the dose at which kidney damage begins in children. Nor is it a recommended intake to aim for. It is a health-based guidance value with a built-in margin. Reviews of synthetic colour safety repeatedly stress this distinction between hazard, exposure and risk [3]. Hazard asks what harm a substance can cause under some conditions. Risk asks how likely that harm is at actual exposure. Confusing the two turns every E number into a poison label.\n\nBehavioural effects form a separate and contested strand of evidence. The Southampton study reported small increases in hyperactivity scores when children consumed mixtures of six colours with sodium benzoate [4]. Ponceau 4R was one component of those mixtures, never tested alone in that design. The European panel judged that the study could not support changing individual ADIs [1]. Later reviews describe a possible effect in a sensitive subgroup rather than a uniform effect in all children [5]. European labelling nevertheless requires a warning that these colours may affect activity and attention in children. That warning is a policy response to uncertainty, not a dose calculation.\n\nIntolerance reactions add another layer that averages conceal. Some individuals report urticaria or asthma-like symptoms after azo dyes, although controlled challenge evidence is inconsistent [6]. An ADI derived from kidney endpoints in mice cannot promise comfort to every person. Conversely, one person's reaction does not invalidate a population guidance value. Both statements can be true because they answer different questions. Good communication keeps the population budget and the individual sensitivity in separate columns. Collapsing them produces either false reassurance or unjustified fear.\n\nExposure assessment is where the ADI meets real eating. The European panel's refined estimates found that high-consuming children could exceed the Ponceau 4R ADI at maximum permitted use levels [7]. That finding does not mean typical children do exceed it. It means the regulatory ceiling, if every food sat at its maximum, would not protect the upper tail. Manufacturers usually use less than the maximum, and not every food contains the dye. The distance between maximum-level modelling and measured intake is exactly why scenario assumptions must be declared. A budget audit makes that distance visible instead of hiding it inside a single percentage.\n\nConcentration units are the most common source of error in public discussion. Milligrams per kilogram of food and milligrams per kilogram of body mass share words but not meaning. The first describes the sweet; the second describes the eater. Ten milligrams per hundred grams equals one hundred milligrams per kilogram of food. It does not equal one hundred milligrams eaten unless a full kilogram is consumed. Portion mass is the bridge between the two. Any claim that omits portion mass or body mass is incomplete, however confident it sounds. This unit discipline is the theoretical backbone of the audit that follows.\n\nReductive cleavage deserves a closer chemical look. Intestinal bacteria express azoreductases that split the nitrogen nitrogen double bond under low oxygen conditions. The fragments keep their sulfonate groups, which keeps them water soluble and limits their residence in fatty tissue. Some fragments are absorbed, conjugated in the liver and excreted in urine. Others leave with the faeces. This metabolic picture explains why sulfonated azo dyes were long regarded as poorly absorbed and comparatively benign [3]. It also explains why modern assessment still examines cleavage products rather than assuming the parent dye passes through untouched.\n\nMaximum permitted levels and ADIs are often confused, although they govern different things. A maximum level limits concentration in a named food category, in milligrams per kilogram of that food. An ADI limits total intake from all sources, in milligrams per kilogram of the eater. A product can obey its category maximum while a diet built from many such products exceeds the ADI. Conversely, a diet can stay within the ADI even when one category sits at its maximum. Reviews of colour regulation emphasise that both instruments are needed [3]. Neither one, quoted alone, answers the consumer's question.\n\nDifferent expert bodies have also reached different values for this dye. The joint FAO and WHO committee retained a higher ADI than the European panel adopted in 2009 [1]. Such disagreement reflects judgement about which study and which endpoint should anchor the value. It does not mean one side measured the molecule wrongly. Guidance values embed policy choices about precaution inside scientific language. Naming that fact protects readers from two errors. The first error treats an ADI as a physical constant. The second treats any disagreement as proof that nobody knows anything."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite scenario built for teaching, with no laboratory measurement and no market survey. Step one fixes the health-based value from the regulatory literature at seven tenths of a milligram per kilogram daily [1]. Step two chooses body masses spanning a small child to an adult: fifteen, twenty, thirty, forty, sixty and seventy kilograms. Step three declares four sweet concentrations: twenty five, fifty, one hundred and two hundred milligrams of dye per kilogram of sweet. Those concentrations are invented round numbers for arithmetic clarity. They are not measurements, not brand values and not claims about permitted levels in any jurisdiction.\n\nSelection criteria were transparency and reversibility. Every input had to be a round number that a reader could replace with a local label value. Inclusion required that each result be reproducible with pencil arithmetic. Exclusion removed any product-specific claim, because no product was sampled. The protocol therefore compares scenarios, not sweets. A reader with a real label can substitute the real concentration and portion into the same equations. That substitution is the intended use. The numbers here demonstrate the machinery; they do not certify any packet on any shelf.\n\nThree equations carry the whole analysis. The daily budget equals the ADI multiplied by body mass. The dose from a portion equals concentration multiplied by portion mass, with units converted to milligrams. The percentage of budget equals dose divided by daily budget, multiplied by one hundred. A fourth rearrangement gives the sweet mass that would exactly fill the budget: budget divided by concentration. Each equation is linear, which makes sensitivity easy to inspect. Doubling concentration halves the filling mass. Doubling body mass doubles it. Nothing in the model saturates, accumulates or interacts, and that simplicity is stated rather than hidden.\n\nPortions were set at twenty, forty and one hundred grams to represent a small handful, a modest packet share and a large bag eaten alone. A stacking scenario then adds a drink and a jelly dessert on the same day. A weekly scenario tests averaging, because the ADI is a long-term daily average. Uncertainty was probed by varying concentration by thirty percent in each direction. That range imitates label rounding and uneven dye distribution without pretending to be a measured distribution. Data sources for the toxicological anchor are the regulatory opinion and its refined exposure follow-up [1][7]. Chemical identity data come from the public compound record [2].\n\nThe analysis compares four readings of the same event. The first reading reports milligrams eaten. The second reports milligrams per kilogram of body mass. The third reports percentage of the ADI budget. The fourth reports grams of sweet that would fill the budget. Each reading is correct, yet each creates a different impression. Comparing them exposes how framing, not chemistry, drives much public argument. Review literature on colour safety was used to check that no claim exceeded what the evidence supports [3][8]. Where evidence is contested, the text says so instead of selecting the convenient side.\n\nLimitations are built into the design and named in advance. The scenario ignores other dyes eaten the same day except in the stacking example. It ignores variation in absorption, gut microbiota and individual sensitivity. It treats the declared concentration as uniform through the sweet. It uses body mass as the only difference between a child and an adult. Those simplifications are acceptable for a budget audit and unacceptable for a medical judgement. The procedure's value lies in showing magnitudes and sensitivities. Anyone needing personal advice should consult a qualified professional, not a teaching scenario.\n\nRounding rules were fixed before any result was quoted. Budgets are reported to the nearest half milligram where the arithmetic produces one. Percentages are reported to the nearest whole percent in prose and one decimal in tables. Sweet masses are reported to the nearest gram, or half gram where halving produces one. These choices prevent false precision from masquerading as measurement. A scenario built from round invented inputs cannot support three decimal places. Reporting discipline is part of the protocol, because readers copy numbers without copying caveats.\n\nA reverse worked example checks the machinery from the label side. Suppose a hypothetical label declared ten milligrams of dye per hundred grams of sweet. That equals one hundred milligrams per kilogram, the middle declared concentration here. A forty gram portion then contains four milligrams, matching the earlier calculation. Suppose instead the label declared only the E number, with no quantity. Then no budget percentage can be computed at all, however careful the reader. That contrast is itself a result. Quantitative labelling enables arithmetic; qualitative labelling forces guessing.\n\nSensitivity analysis used one variable at a time, holding the others at their declared values. Concentration varied by thirty percent, portion by a factor of two, and body mass across the full chosen range. Frequency varied from daily to weekly in the averaging scenario. This design ranks influences without pretending to model a population. A full probabilistic exposure model would need consumption distributions that this teaching scenario deliberately lacks [7]. Ranking influences is enough for the question asked. It shows a parent which lever, portion or frequency, actually moves the weekly average."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the budget table itself. At an ADI of 0.7 milligrams per kilogram, a fifteen kilogram child has a daily budget of 10.5 milligrams. A twenty kilogram child has fourteen milligrams, and a thirty kilogram child has twenty one. A sixty kilogram adult has forty two milligrams, exactly three times the twenty kilogram child's budget. A seventy kilogram adult has forty nine milligrams. These are small masses, roughly a few grains of salt in scale. Yet smallness alone says nothing about risk. The comparison that matters is against the milligrams actually delivered by food.\n\nConcentration converts that budget into food mass. At the declared concentration of one hundred milligrams per kilogram of sweet, each gram carries 0.1 milligrams of dye. Filling a twenty kilogram child's fourteen milligram budget would require one hundred and forty grams of such sweets. The sixty kilogram adult would need four hundred and twenty grams. At fifty milligrams per kilogram, those masses double to two hundred and eighty and eight hundred and forty grams. At two hundred milligrams per kilogram, they halve to seventy and two hundred and ten grams. The evidence shows that concentration and body mass, not colour brightness, set the scale.\n\nA forty gram portion makes the contrast concrete. At one hundred milligrams per kilogram it delivers four milligrams of Ponceau 4R. That is about twenty nine percent of the twenty kilogram child's daily budget. For the sixty kilogram adult it is about ten percent. At fifty milligrams per kilogram the same portion delivers two milligrams, or fourteen and five percent respectively. At two hundred it delivers eight milligrams, or fifty seven and nineteen percent. One packet therefore cannot carry one honest percentage for everyone. Any label or headline that prints a single percentage has silently chosen a body mass.\n\nMolar arithmetic adds chemical perspective without changing the verdict. Four milligrams of a substance with molar mass near 604.5 grams per mole is about 6.6 micromoles [2]. The child's full fourteen milligram budget is about twenty three micromoles. Those amounts contain enormous numbers of molecules, as any micromole does. Molecule counting therefore impresses without informing. Toxicology works in mass per body mass precisely because biological effect tracks dose, not molecule headlines. The finding demonstrates why unit choice is a rhetorical act as well as a scientific one.\n\nStacking is where a comfortable portion becomes a full budget. Consider a declared day for a twenty kilogram child. A forty gram sweet portion at one hundred milligrams per kilogram gives four milligrams. A two hundred and fifty millilitre drink at twenty milligrams per litre gives five milligrams. A one hundred gram jelly at fifty milligrams per kilogram gives five more. The total is fourteen milligrams, exactly one hundred percent of the budget. No single item looked excessive. The budget was spent by accumulation across categories, which is how real exposure assessments reach high percentiles [7].\n\nThat stacking result aligns with regulatory experience. Refined European exposure estimates found exceedance mainly among high consumers and young children [7]. The mechanism is mundane: small body mass in the denominator, several coloured categories in the numerator. It does not require any manufacturer to break a limit. Each food can comply individually while the combined day exceeds the guidance value. This is a known property of additive regulation, where maximum levels are set per category. Reviews of food colour safety identify children as the group needing this combined view [8]. A single-product audit would miss the point entirely.\n\nWeekly averaging changes the meaning of a party day. Suppose the twenty kilogram child reaches twenty eight milligrams on Saturday, twice the daily budget. Suppose the other six days each contribute seven milligrams, half the budget. The weekly total is seventy milligrams. The weekly budget, seven times fourteen, is ninety eight milligrams. The week therefore sits at about seventy one percent of the guidance value. Because the ADI is a lifetime daily average, that pattern is not equivalent to chronic exceedance. Treating one day as a cliff edge misstates the toxicology [1].\n\nThe reverse pattern deserves equal attention. A child who reaches ninety percent of the budget every single day never triggers a dramatic headline. Yet that child's long-term average is higher than the party child's weekly average. Chronic near-budget exposure is the pattern guidance values are designed to govern. Occasional peaks inside a modest average are a different situation. Public discussion usually inverts this priority, fearing the visible party and ignoring the invisible routine. The budget framework corrects that inversion with simple addition. Frequency belongs in every verdict alongside portion size.\n\nUncertainty in concentration propagates linearly and honestly. If the declared one hundred milligrams per kilogram is really seventy, the forty gram portion gives 2.8 milligrams instead of four. The child's percentage falls from twenty nine to twenty. If the true value is one hundred and thirty, the portion gives 5.2 milligrams and thirty seven percent. A thirty percent concentration error moves the percentage by the same proportion. It does not flip the order of magnitude. That stability is reassuring for teaching, but it also shows why precise claims need measured concentrations. Round scenario numbers must never be quoted as product data.\n\nBody mass uncertainty is smaller but not negligible. A child recorded as twenty kilograms who actually weighs eighteen has a budget of 12.6 milligrams, not fourteen. The four milligram portion then represents about thirty two percent rather than twenty nine. Weighing errors and growth therefore shift percentages modestly. Age-based assumptions shift them more, because children of one age vary widely in mass. Using measured body mass, when available, is better than using age as a proxy. The denominator deserves the same care as the numerator.\n\nComparing dyes prevents a common category error. Ponceau 4R has an ADI of 0.7, while tartrazine's is 7.5 milligrams per kilogram [1]. A milligram of one is not interchangeable with a milligram of the other. Adding milligrams across different colours into a single total is arithmetically easy and toxicologically meaningless. Each dye has its own budget, its own endpoint and its own evidence base. A day can be within budget for one colour and over budget for another. Headlines that sum all E numbers into one mass discard the science they claim to report.\n\nThe behavioural literature complicates communication further. The Southampton mixtures combined six colours with sodium benzoate, so no single dye can be assigned the observed effect [4]. Subsequent reviews find the evidence suggestive for some children but far from settled [5][9]. Paediatric guidance has nevertheless advised caution about certain additives in children's diets [10]. A budget audit cannot resolve that debate. What it can do is prevent dose confusion from contaminating it. Knowing whether exposure is ten or ninety percent of an ADI is useful whatever one's view of the behavioural evidence.\n\nSensitivity and intolerance sit outside the budget entirely. A person who reacts to azo dyes may do so below the ADI, as the European panel acknowledged for intolerance generally [1]. For that person the relevant action is avoidance and medical advice, not percentage arithmetic. For the general population the budget remains the right tool. Keeping both truths in one article is not contradiction. It is the difference between population guidance and individual care. Toxicology reviews make the same separation when discussing colour safety [6].\n\nWhat would better labelling look like? A label could state milligrams of each colour per portion. It could also state the percentage of the ADI for a twenty kilogram child and a sixty kilogram adult. Two percentages would teach the body mass lesson at a glance. Manufacturers may resist the clutter, and regulators may fear misreading. Yet the current alternative, an E number with no quantity, teaches nothing. Consumers are left to guess whether E124 is present in traces or in budget-filling amounts. Transparency about quantity would serve both reassurance and caution, depending on the product.\n\nFor teaching, the audit offers a complete chain from molecule to decision. Students can identify the chromophore, balance the unit conversions and debate the uncertainty factor. They can replace declared concentrations with values from real labels where available. They can test how the verdict changes for a younger sibling or a larger portion. Each substitution is a small act of scientific literacy. The chemistry is genuine, the arithmetic is honest, and the assumptions are visible. That combination is rarer in public food debate than it should be.\n\nSeveral findings therefore stand together. Portions of tens of grams at declared mid-range concentrations spend a noticeable but not overwhelming share of a child's budget. Stacking across sweet, drink and dessert can spend the whole budget without any single excess. Weekly averaging separates party peaks from chronic patterns. Concentration and body mass move the answer proportionally, while colour intensity does not enter the equations at all. These results indicate that the daily limit is best understood as a budget to be tracked, not a line between safe and poisoned.\n\nDrinks hide dose behind volume in a way sweets do not. A concentration of twenty milligrams per litre sounds negligible beside one hundred milligrams per kilogram. Yet a quarter litre glass delivers five milligrams, more than the forty gram sweet portion. Thirst, refills and large bottles multiply quietly. The same unit trap appears with ice lollies, where water mass dominates and colour looks dilute. Pale appearance therefore cannot be read as low dose. Volume consumed belongs in the calculation beside concentration, exactly as portion mass does for sweets.\n\nReformulation shows the budget from the manufacturer's side. Halving concentration from one hundred to fifty milligrams per kilogram halves every percentage in this audit. The child's forty gram portion falls from twenty nine to fourteen percent of budget. Colour, however, does not halve in perceived intensity, because human colour perception is roughly logarithmic. A modest visual change can therefore buy a large exposure reduction. That asymmetry is good news for risk management. It means guidance can often be met by recipe adjustment rather than product withdrawal, a point colour safety reviews repeatedly note [8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to convert a daily intake limit for Ponceau 4R in coloured sweets into portion masses and budget percentages that a reader can picture. The objective was communication through arithmetic, using a declared composite teaching scenario rather than any real product. The method multiplied the regulatory guidance value, seven tenths of a milligram per kilogram, by body mass, then divided by declared sweet concentrations. Results showed that a forty gram portion at one hundred milligrams per kilogram spends about twenty nine percent of a twenty kilogram child's budget and about ten percent of a sixty kilogram adult's. Stacking a sweet, a drink and a jelly spent the child's whole budget. Weekly averaging showed that one party day inside a modest week is not chronic exceedance.\n\nThe conclusion is that concentration, portion, body mass and averaging period must be stated together, or the verdict is incomplete. A daily limit is a body mass budget spread over a lifetime, with a hundredfold margin below the animal no-effect level. It is neither a target to reach nor a cliff edge for one sweet. Individual sensitivity remains a separate question that percentages cannot answer. The contribution of this audit is a reversible calculation chain that any reader can rerun with real label values. Used that way, the red colour on a sweet becomes the start of a quantitative conversation rather than a substitute for one.\n\nPractical guidance follows directly from the budget picture. Treat coloured sweets, drinks and desserts as withdrawals from one account per dye. Watch the routine weekly pattern more than the occasional celebration. Give smaller children smaller portions, because their budget denominator is smaller. Read any quantitative label in milligrams per portion before judging a product. Where no quantity is declared, recognise that judgement is guesswork and say so. None of this requires fear of red food. It requires the same ordinary arithmetic used for money, time and ingredients.\n\nFuture work could replace every declared number with measured local data. Analysts could quantify dye concentrations in sweets actually sold near schools. Dietary surveys could record how often children combine sweets, drinks and desserts in one day. Body mass could be measured rather than assumed from age. With those inputs, the same equations would yield a genuine exposure estimate instead of a teaching scenario. The framework would not change; only the provenance of its numbers would. That continuity is the point of building the audit transparently.\n\nThe red sweet will keep its colour, and children will keep asking for it. What can change is the quality of the conversation around it. A budget stated in milligrams, a portion stated in grams and a body mass stated in kilograms turn suspicion into calculation. Calculation can be checked, challenged and improved. Suspicion can only grow. Chemistry teaching that connects molecular structure, toxicological margins and unit conversion in one familiar object serves students beyond this single dye. The daily limit, properly understood, is an invitation to numeracy rather than a warning to panic.\n\nOne final distinction protects the whole argument from misuse. A budget percentage is a planning tool, not a medical diagnosis and not a moral grade for parents. Children who occasionally exceed a guidance value have not been poisoned, and families who stay below it have not purchased immunity from every sensitivity. The numbers in this audit are declared teaching constructions, ready to be replaced by measured concentrations and real portions. Their purpose is to make the next conversation more precise than the last one. Precision, repeated calmly, is how a red sweet stops being a symbol and becomes a quantity that reasonable people can discuss."
+    }
+  ],
+  "equations": [
+    "Daily budget (mg/day) = ADI (mg/kg/day) x body mass (kg); 0.7 x 20 = 14 mg/day",
+    "Daily budget for 60 kg: 0.7 x 60 = 42 mg/day",
+    "Dose (mg) = concentration (mg/kg) x portion (kg); 100 x 0.040 = 4.0 mg",
+    "Budget share: 4.0 / 14 x 100 = 28.6 percent for 20 kg; 4.0 / 42 x 100 = 9.5 percent for 60 kg",
+    "Sweet mass filling budget: 14 mg / 100 mg/kg = 0.140 kg = 140 g for 20 kg",
+    "ADI derivation: NOAEL 70 mg/kg/day / uncertainty factor 100 = 0.7 mg/kg/day",
+    "Moles in 4.0 mg: 0.0040 g / 604.5 g/mol = 6.6 micromoles",
+    "Stacking day: 4 + 5 + 5 = 14 mg = 100 percent of the 20 kg budget",
+    "Weekly average: (28 + 6 x 7) / 7 = 10 mg/day = 71 percent of 14 mg/day"
+  ],
+  "tables": [
+    {
+      "caption": "Declared daily Ponceau 4R budgets by body mass at an ADI of 0.7 mg/kg/day.",
+      "rows": [
+        [
+          "Body mass",
+          "Daily budget",
+          "Sweet mass at 50 mg/kg",
+          "Sweet mass at 100 mg/kg",
+          "Sweet mass at 200 mg/kg"
+        ],
+        [
+          "15 kg",
+          "10.5 mg",
+          "210 g",
+          "105 g",
+          "52.5 g"
+        ],
+        [
+          "20 kg",
+          "14 mg",
+          "280 g",
+          "140 g",
+          "70 g"
+        ],
+        [
+          "30 kg",
+          "21 mg",
+          "420 g",
+          "210 g",
+          "105 g"
+        ],
+        [
+          "60 kg",
+          "42 mg",
+          "840 g",
+          "420 g",
+          "210 g"
+        ],
+        [
+          "70 kg",
+          "49 mg",
+          "980 g",
+          "490 g",
+          "245 g"
+        ]
+      ],
+      "source": "Declared composite teaching scenario in this article using the ADI from EFSA (2009); concentrations are invented round numbers, no product was measured."
+    },
+    {
+      "caption": "Declared forty gram portion at four invented concentrations.",
+      "rows": [
+        [
+          "Concentration",
+          "Dose in 40 g",
+          "Share of 20 kg budget",
+          "Share of 60 kg budget"
+        ],
+        [
+          "25 mg/kg",
+          "1 mg",
+          "7.1 percent",
+          "2.4 percent"
+        ],
+        [
+          "50 mg/kg",
+          "2 mg",
+          "14.3 percent",
+          "4.8 percent"
+        ],
+        [
+          "100 mg/kg",
+          "4 mg",
+          "28.6 percent",
+          "9.5 percent"
+        ],
+        [
+          "200 mg/kg",
+          "8 mg",
+          "57.1 percent",
+          "19.0 percent"
+        ]
+      ],
+      "source": "Declared composite teaching scenario calculation in this article; no sweet was bought or analysed."
+    },
+    {
+      "caption": "Declared stacking day for a twenty kilogram child.",
+      "rows": [
+        [
+          "Item",
+          "Declared assumption",
+          "Dose",
+          "Cumulative share"
+        ],
+        [
+          "Red sweets",
+          "40 g at 100 mg/kg",
+          "4 mg",
+          "28.6 percent"
+        ],
+        [
+          "Red drink",
+          "250 mL at 20 mg/L",
+          "5 mg",
+          "64.3 percent"
+        ],
+        [
+          "Red jelly",
+          "100 g at 50 mg/kg",
+          "5 mg",
+          "100 percent"
+        ]
+      ],
+      "source": "Declared composite teaching scenario in this article; all concentrations and portions are invented for instruction."
+    }
+  ],
+  "references": [
+    {
+      "authors": "EFSA Panel on Food Additives and Nutrient Sources added to Food",
+      "year": 2009,
+      "title": "Scientific Opinion on the re-evaluation of Ponceau 4R (E 124) as a food additive",
+      "source": "EFSA Journal",
+      "url": "https://doi.org/10.2903/j.efsa.2009.1328",
+      "doi": "10.2903/j.efsa.2009.1328",
+      "database": "wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "year": 2025,
+      "title": "Ponceau 4R Compound Summary CID 9570119",
+      "source": "PubChem Compound Summary, CID 9570119",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/9570119",
+      "database": "pubchem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Amchova, P.; Kotolova, H.; Ruda-Kucerova, J.",
+      "year": 2015,
+      "title": "Health safety issues of synthetic food colorants",
+      "source": "Regulatory Toxicology and Pharmacology",
+      "url": "https://doi.org/10.1016/j.yrtph.2015.09.026",
+      "doi": "10.1016/j.yrtph.2015.09.026",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "McCann, D.; Barrett, A.; Cooper, A.; et al.",
+      "year": 2007,
+      "title": "Food additives and hyperactive behaviour in 3-year-old and 8/9-year-old children in the community: a randomised, double-blinded, placebo-controlled trial",
+      "source": "The Lancet",
+      "url": "https://doi.org/10.1016/S0140-6736(07)61306-3",
+      "doi": "10.1016/S0140-6736(07)61306-3",
+      "database": "lancet",
+      "source_site": "https://www.thelancet.com/"
+    },
+    {
+      "authors": "Arnold, L. E.; Lofthouse, N.; Hurt, E.",
+      "year": 2012,
+      "title": "Artificial Food Colors and Attention-Deficit/Hyperactivity Symptoms: Conclusions to Dye For",
+      "source": "Neurotherapeutics",
+      "url": "https://doi.org/10.1007/s13311-012-0133-x",
+      "doi": "10.1007/s13311-012-0133-x",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Kobylewski, S.; Jacobson, M. F.",
+      "year": 2012,
+      "title": "Toxicology of food dyes",
+      "source": "International Journal of Occupational and Environmental Health",
+      "url": "https://doi.org/10.1179/1077352512Z.00000000034",
+      "doi": "10.1179/1077352512Z.00000000034",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "European Food Safety Authority",
+      "year": 2015,
+      "title": "Refined exposure assessment of Ponceau 4R (E 124)",
+      "source": "EFSA Journal",
+      "url": "https://doi.org/10.2903/j.efsa.2015.4073",
+      "doi": "10.2903/j.efsa.2015.4073",
+      "database": "wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Oplatowska-Stachowiak, M.; Elliott, C. T.",
+      "year": 2017,
+      "title": "Food colors: existing and emerging food safety concerns",
+      "source": "Critical Reviews in Food Science and Nutrition",
+      "url": "https://doi.org/10.1080/10408398.2014.889652",
+      "doi": "10.1080/10408398.2014.889652",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Stevens, L. J.; Kuczek, T.; Burgess, J. R.; et al.",
+      "year": 2011,
+      "title": "Dietary sensitivities and ADHD symptoms: thirty-five years of research",
+      "source": "Clinical Pediatrics",
+      "url": "https://doi.org/10.1177/0009922810384728",
+      "doi": "10.1177/0009922810384728",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Trasande, L.; Shaffer, R. M.; Sathyanarayana, S.",
+      "year": 2018,
+      "title": "Food Additives and Child Health",
+      "source": "Pediatrics",
+      "url": "https://doi.org/10.1542/peds.2018-1408",
+      "doi": "10.1542/peds.2018-1408",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; all concentrations, portions and body masses are invented declared composite teaching constructions, and no product was measured.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  }
+}
