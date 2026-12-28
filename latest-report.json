@@ -1,29 +1,508 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "transforming-cinnamyl-alcohol-into-cinnamaldehyde-with-activated-manganese-dioxide.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published '1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "acetone-cyanohydrin-conversion-toward-methyl-methacrylate-monomer-intermediate",
+      "title": "Acetone cyanohydrin conversion toward methyl methacrylate monomer intermediate",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT305",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "One objective guides the analysis of acetone cyanohydrin conversion toward methyl methacrylate monomer intermediate: identifying which operating lever most protects methyl methacrylate. The method weighs evidence from water content Karl Fischer determination tracking ammonium bisulphate waste beside acid number titration measurement applied to methyl methacrylate monomer, then tests each claim against residence time records from acetone cyanohydrin scale up work around ammonium bisulphate waste. A repeated result emerges: ammonium bisulphate waste forms when local conditions drift beyond the proven band, provided water content stays inside its proven band during acetone cyanohydrin. Evidence across acetone cyanohydrin campaigns handling acetone cyanohydrin with sulphuric acid favours steady operation of amidation and esterification train over aggressive pushes toward maximum conversion. The conclusion reached is that methyl methacrylate improves sustainably only when reaction temperature and isolated yield receive joint control. A novel contribution is a priority order linking acetone cyanohydrin, methyl methacrylate, methacrylamide sulphate and monomer synthesis to measurable checkpoints for routine practice. Failure analysis covers cases where isolated yield wanders outside 54 to 84 parts per hundred without correction, together with safeguards drawn from methyl methacrylate trials centred on methyl methacrylate monomer and acid number titration measurement applied to methyl methacrylate monomer.",
+      "keywords": [
+        "acetone cyanohydrin",
+        "methyl methacrylate",
+        "methacrylamide sulphate",
+        "monomer synthesis"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: transforming-cinnamyl-alcohol-into-cinnamaldehyde-with-activated-manganese-dioxide | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 2 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published '1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate' (abstract similarity 0.76, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "VDpszi6lqfG7",
+      "republished": true
     },
     {
-      "file": "understanding-jahn-teller-copper-distortion-from-bonds-to-bulk-behaviour.json",
-      "reasons": [
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'jahn-teller-copper-eg-splitting-elastic-cost-elongated-octahedron-ledger' title 'Jahn Teller distortion in copper(II) complexes: eg splitting, elastic cost and the elongated octahedron ledger' (title word overlap 50%/24%, must be under 40%; shared words: ['copper', 'distortion', 'jahn', 'teller']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "alkaline-hydrolysis-of-tallow-triglycerides-toward-sodium-soap-curd",
+      "title": "Alkaline hydrolysis of tallow triglycerides toward sodium soap curd",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT306",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "The objective is to examine alkaline hydrolysis of tallow triglycerides toward sodium soap curd, treating tallow triglycerides hydrolysing with sodium hydroxide toward sodium soap curd and glycerol liquor as one connected chemical system rather than isolated steps. The method compares glycerol content of spent lye, free alkali titration of soap samples and operating records against salt concentration across 5 to 15 parts per hundred, with tallow saponification and soap curd production tracked throughout. Result patterns show soap mass thickens into curd grains, while the behaviour of glycerol aqueous coproduct governs how far sodium hydroxide can advance before temperature swings beyond 80 to 105 degrees Celsius without correction. Evidence from tallow saponification scale up work around soap curd grain phase indicates that disciplined control of temperature protects glycerol recovery better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because salt addition grains out soap phase and the behaviour of tallow triglyceride molecules sets the practical limit. A novel contribution is a priority order linking tallow saponification, soap curd production, sodium hydroxide and glycerol recovery to measurable checkpoints for routine practice.",
+      "keywords": [
+        "tallow saponification",
+        "soap curd production",
+        "sodium hydroxide",
+        "glycerol recovery"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: understanding-jahn-teller-copper-distortion-from-bonds-to-bulk-behaviour | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. theme already published or too similar to published 'jahn-teller-copper-eg-splitting-elastic-cost-elongated-octahedron-ledger' title 'Jahn Teller distortion in copper(II) complexes: eg splitting, elastic cost and the elongated octahedron ledger' (title word overlap 50%/24%, must be under 40%; shared words: ['copper', 'distortion', 'jahn', 'teller']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "g9RfrVrrL1rZ",
+      "republished": true
+    },
+    {
+      "slug": "amine-collector-potash-separation-from-saturated-brine",
+      "title": "Amine collector potash separation from saturated brine",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T18:24:00Z",
+      "published_long": "22 December 2026, 18:24 UTC (GMT)",
+      "abstract": "The adverse objective of this recoverable review is to examine amine collector potash separation from saturated brine in the froth separation of sylvite from halite in saturated brine using alkyl amine collectors, where sylvite halite surface charge contrast and amine collector chain length interact through a feasible recognition. The linear method compares mechanism, acidic measurement and management, drawing on potassium assay by flame photometry of froth and tailings and records of potassium chloride recovery across 80 to 96 percent beside slime coating by clay minerals. Evidence satisfactorily shows that brine temperature and solubility shifts controls the uncertain programme, whereas froth stability and drainage emphasises a continuous intervention when product grade moves toward 93.33 percent. A central equivalent finding is that clay slimes that consume amine collector before sylvite surfaces are coated begins as an aromatic emulsion in magnesium salt contamination before collector dosage economics restores the wider perspective. The dissolved analysis treats collector dosage and recycle brine organic buildup as consistent coupled controls. This novel stoichiometric contribution orders particle size liberation, product washing losses and tailings brine disposal into a stepwise consumption. The cyclic conclusion is that amine collector potash separation from saturated brine improves when potassium chloride recovery is audited with potassium assay by flame photometry of froth and tailings, amine collector chain length is tracked proportionally, and clay slimes that consume amine collector before sylvite surfaces are coated is anticipated.",
+      "keywords": [
+        "sylvite halite surface charge contrast",
+        "slime coating by clay minerals",
+        "potassium chloride recovery",
+        "magnesium salt contamination"
+      ],
+      "code": "6AvhDebMyfly",
+      "republished": true
+    },
+    {
+      "slug": "camphor-synthesis-through-isoborneol-oxidation-toward-bicyclic-ketone-crystals",
+      "title": "Camphor synthesis through isoborneol oxidation toward bicyclic ketone crystals",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT305",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective here is a practical account of camphor synthesis through isoborneol oxidation toward bicyclic ketone crystals, linking feed handling, reaction chemistry and product quality. The method weighs evidence from residual solvent headspace analysis applied to camphor ketone crystals beside acid number titration measurement applied to camphor ketone crystals, then tests each claim against residence time records from camphor synthesis campaigns handling isoborneol with oxidising agent. A repeated result emerges: borneol residual alcohol forms when local conditions drift beyond the proven band, provided isolated yield stays inside its proven band during camphor synthesis. Evidence gathered in isoborneol oxidation trials centred on camphor ketone crystals shows early correction around oxidation and crystallisation train outperforming late intervention after borneol residual alcohol rises. The conclusion for practice is a priority order: guard nitric acid oxidant, watch borneol residual alcohol, then optimise camphor synthesis throughput. The novel contribution is a margin ledger for camphor synthesis, recording how bicyclic ketone and terpene oxidation drift together. Failure analysis covers cases where water content falls below 10 to 25 parts per hundred without correction, together with safeguards drawn from isoborneol oxidation trials centred on camphor ketone crystals and acid number titration measurement applied to camphor ketone crystals.",
+      "keywords": [
+        "camphor synthesis",
+        "isoborneol oxidation",
+        "bicyclic ketone",
+        "terpene oxidation"
+      ],
+      "code": "U0QlKt0B8q6E",
+      "republished": true
+    },
+    {
+      "slug": "chlorophyll-magnesium-loss-during-blanching-converting-green-pigments-toward-pheophytin-tones",
+      "title": "Chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT203",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T18:57:00Z",
+      "published_long": "23 December 2026, 18:57 UTC (GMT)",
+      "abstract": "The objective is to examine chlorophyll magnesium loss during blanching converting green pigments toward pheophytin tones, treating acid displacement of central magnesium ions and heat accelerating pheophytin conversion as one connected chemical system rather than isolated steps. The method compares colorimetric colour measurement, texture profile analysis and operating records against heating temperature across 40 to 220 degrees Celsius, with chlorophyll degradation and pheophytin formation tracked throughout. Result patterns show chlorophyllase enzyme activity before blanching governs how far blanching treatment can advance before alkaline blanch water preserving greenness limits progress in routine practice. Evidence from bakery production lines indicates that disciplined control of heating duration protects green pigments better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because chlorophyll degradation responds to heating temperature while pheophytin formation sets the practical limit. A novel contribution is a priority order linking chlorophyll degradation, pheophytin formation, blanching treatment and green pigments to measurable checkpoints for routine practice. Attention also falls on acid displacement of central magnesium ions, chlorophyllase enzyme activity before blanching and heating duration, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "chlorophyll degradation",
+        "pheophytin formation",
+        "blanching treatment",
+        "green pigments"
+      ],
+      "code": "vxo09v3ZSTjk",
+      "republished": true
+    },
+    {
+      "slug": "glaser-oxidative-coupling-of-terminal-alkyne-toward-conjugated-diyne-product",
+      "title": "Glaser oxidative coupling of terminal alkyne toward conjugated diyne product",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT305",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T11:00:00Z",
+      "published_long": "24 December 2026, 11:00 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how glaser oxidative coupling of terminal alkyne toward conjugated diyne product can deliver reliable diphenylbutadiyne without avoidable waste. The method compares published evidence, operating ranges and analytical practice, using ultraviolet visible conjugation bands as the main measurement anchor. Attention centres on phenylacetylene, copper acetate in pyridine methanol under oxygen, copper catalysed oxidative homocoupling and the mechanism described as copper acetylide oxidation and carbon carbon coupling. A central result is that water and acetic acid and polymeric alkyne residue respond earlier to drift than headline conversion of phenylacetylene. Evidence across comparable campaigns shows steady control of temperature, addition rate and phase contact protecting diphenylbutadiyne quality. The discussion connects overoxidation toward diketone products with feed quality, equipment behaviour in gas sparged reactor with oxygen feed and purification through filtration crystallisation from ethanol. Practical checkpoints are proposed for sampling, impurity trending, byproduct handling and release decisions before conjugated diyne materials and macrocycles. The conclusion is that sustainable improvement requires joint control of mechanism, measurement and purification rather than aggressive forcing. A novel contribution is a priority order that operators can audit batch by batch using recorded process data. Failure analysis, scale translation and waste reduction receive equal weight beside yield of diphenylbutadiyne throughout the review.",
+      "keywords": [
+        "diphenylbutadiyne",
+        "phenylacetylene",
+        "copper acetylide oxidation",
+        "conjugated diyne materials"
+      ],
+      "code": "eTssKfjElCyF",
+      "republished": true
+    },
+    {
+      "slug": "iodometric-titration-of-copper-sulfate-using-potassium-iodide-and-thiosulfate-endpoint-detection",
+      "title": "Iodometric titration of copper sulfate using potassium iodide and thiosulfate endpoint detection",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT306",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T18:11:00Z",
+      "published_long": "23 December 2026, 18:11 UTC (GMT)",
+      "abstract": "The objective is to examine iodometric titration of copper sulfate using potassium iodide and thiosulfate endpoint detection, treating iodide oxidation by divalent copper and triiodide equilibrium in excess iodide as one connected chemical system rather than isolated steps. The method compares calibration curve construction, blank corrected replicate measurement and operating records against sample concentration across 0 to 500 milligrams per litre, with iodometric titration and copper sulfate tracked throughout. Result patterns show starch iodine complex colour discharge governs how far thiosulfate endpoint can advance before thiosulfate standardisation against iodate limits progress in routine practice. Evidence from quality control laboratories indicates that disciplined control of measurement temperature protects starch indicator better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because iodometric titration responds to sample concentration while copper sulfate sets the practical limit. A novel contribution is a priority order linking iodometric titration, copper sulfate, thiosulfate endpoint and starch indicator to measurable checkpoints for routine practice. Attention also falls on iodide oxidation by divalent copper, starch iodine complex colour discharge and measurement temperature, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "iodometric titration",
+        "copper sulfate",
+        "thiosulfate endpoint",
+        "starch indicator"
+      ],
+      "code": "ZxUzInjJcdJg",
+      "republished": true
+    },
+    {
+      "slug": "lime-calcination-in-rotary-kilns-toward-reactive-quicklime-quality",
+      "title": "Lime calcination in rotary kilns toward reactive quicklime quality",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T01:34:00Z",
+      "published_long": "24 December 2026, 01:34 UTC (GMT)",
+      "abstract": "The objective is to examine lime calcination in rotary kilns toward reactive quicklime quality, treating limestone calcining in rotary kilns to reactive quicklime whose quality depends on burning severity control as one connected chemical system rather than isolated steps. The method compares available lime titration assay, kiln shell temperature scanning and operating records against fuel sulfur content across 0 point 5 to 4 parts per hundred, with lime calcination and rotary kiln tracked throughout. Result patterns show carbonate decomposes releasing carbon dioxide, while the behaviour of reactive porous lime structure governs how far quicklime reactivity can advance before dead burning destroys slaking reactivity. Evidence from sugar refining purification lime indicates that disciplined control of stone size protects limestone burning better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because overburning sinters reactive pores and the behaviour of quicklime calcium oxide product sets the practical limit. A novel contribution is a priority order linking lime calcination, rotary kiln, quicklime reactivity and limestone burning to measurable checkpoints for routine practice. Attention also falls on kiln flame heat zone, kiln dust carryover and residence time, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "lime calcination",
+        "rotary kiln",
+        "quicklime reactivity",
+        "limestone burning"
+      ],
+      "code": "exCGlEYjzh7F",
+      "republished": true
+    },
+    {
+      "slug": "lithium-iron-phosphate-hydrothermal-synthesis-iron-oxidation-state-control",
+      "title": "Lithium iron phosphate hydrothermal synthesis iron oxidation state control",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T16:27:00Z",
+      "published_long": "22 December 2026, 16:27 UTC (GMT)",
+      "abstract": "The objective of this review is to examine lithium iron phosphate hydrothermal synthesis iron oxidation state control in a hydrothermal synthesis plant making olivine cathode powder, where lithium iron and phosphate precursors in aqueous slurry must become lithium iron phosphate powder for battery cathodes reliably. Methodologically, tempered published studies and plant records were compared around, with ferrous iron oxidation by dissolved oxygen set against olivine phase nucleation under hydrothermal pressure. Two variables dominate the account: synthesis temperature around 196 degrees Celsius and autoclave pressure near 12,46 bar under clarified load. Findings link capacity loss from ferric impurities and antisite defects slowing lithium diffusion mainly to carbon coating from sugar pyrolysis, not to single pneumatic excursions. Evidence from gas crossover measurement and coulombic efficiency tracking indicates that inert gas blanketing of precursor tanks protects lithium iron phosphate powder for battery cathodes quality at modest cost. Meanwhile reducing agent dosing control buys operating headroom, although agglomeration harming electrode coating still defines where prudence stops. Originality lies in treating particle size control through precursor milling and antisite defect formation blocking lithium channels as one coupled problem for panel operators. Hence, to conclude, dependable operation depends chiefly on governing synthesis temperature well, with carbon source selection trials as mixed support. For upstream suppliers, the findings rank monitoring, maintenance and revamp choices around lithium iron phosphate hydrothermal synthesis iron oxidation state control by expected value.",
+      "keywords": [
+        "olivine cathode",
+        "hydrothermal synthesis",
+        "iron oxidation",
+        "carbon coating"
+      ],
+      "code": "KqaSRD0W9QkU",
+      "republished": true
+    },
+    {
+      "slug": "melamine-resin-tableware-moulding-compound-cure-under-heated-press-cycles",
+      "title": "Melamine resin tableware moulding compound cure under heated press cycles",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T01:28:00Z",
+      "published_long": "24 December 2026, 01:28 UTC (GMT)",
+      "abstract": "The objective is to examine melamine resin tableware moulding compound cure under heated press cycles, treating melamine formaldehyde moulding compound curing into hard tableware under heated compression press cycles as one connected chemical system rather than isolated steps. The method compares thermal shock dishwasher cycling, hot water stain resistance trials and operating records against mould temperature across 140 to 170 degrees Celsius, with melamine resin and tableware moulding tracked throughout. Result patterns show demoulding reveals glossy surface, while the behaviour of mould cavity steel surfaces governs how far thermoset cure can advance before undercure leaves soft blistered surfaces. Evidence from decorative laminate surfaces indicates that disciplined control of filler content protects compression moulding better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because network crosslinks into rigid solid and the behaviour of melamine triazine rings sets the practical limit. A novel contribution is a priority order linking melamine resin, tableware moulding, thermoset cure and compression moulding to measurable checkpoints for routine practice. Attention also falls on steam venting channels, crosslinked thermoset network and moisture content, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "melamine resin",
+        "tableware moulding",
+        "thermoset cure",
+        "compression moulding"
+      ],
+      "code": "lstskIrfiv86",
+      "republished": true
+    },
+    {
+      "slug": "nylon-salt-polymerisation-equilibrium-and-water-removal-during-melt-condensation-stages",
+      "title": "Nylon salt polymerisation equilibrium and water removal during melt condensation stages",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T18:41:00Z",
+      "published_long": "23 December 2026, 18:41 UTC (GMT)",
+      "abstract": "The objective is to examine nylon salt polymerisation equilibrium and water removal during melt condensation stages, treating amide bond formation releasing water and stoichiometric balance of diamine diacid as one connected chemical system rather than isolated steps. The method compares gel permeation chromatography sizing, rheological viscosity profiling and operating records against polymerisation temperature across 20 to 280 degrees Celsius, with nylon polymerisation and condensation equilibrium tracked throughout. Result patterns show viscosity rise limiting water escape governs how far melt processing can advance before solid state post condensation finishing limits progress in routine practice. Evidence from resin manufacturing plants indicates that disciplined control of initiator or catalyst loading protects water removal better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because nylon polymerisation responds to polymerisation temperature while condensation equilibrium sets the practical limit. A novel contribution is a priority order linking nylon polymerisation, condensation equilibrium, melt processing and water removal to measurable checkpoints for routine practice. Attention also falls on amide bond formation releasing water, viscosity rise limiting water escape and initiator or catalyst loading, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "nylon polymerisation",
+        "condensation equilibrium",
+        "melt processing",
+        "water removal"
+      ],
+      "code": "3lXG4uhrBM5W",
+      "republished": true
+    },
+    {
+      "slug": "phenol-formaldehyde-resole-resin-curing-in-plywood-adhesive-lines",
+      "title": "Phenol formaldehyde resole resin curing in plywood adhesive lines",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT304",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T01:22:00Z",
+      "published_long": "24 December 2026, 01:22 UTC (GMT)",
+      "abstract": "The objective is to examine phenol formaldehyde resole resin curing in plywood adhesive lines, treating alkaline resole resin crosslinking between wood veneers under hot press conditions in plywood manufacture as one connected chemical system rather than isolated steps. The method compares boil delamination resistance trials, bond shear strength testing and operating records against formaldehyde ratio across 1 point 5 to 2 point 5 molar ratio, with phenol formaldehyde resin and resole curing tracked throughout. Result patterns show methylene bridges build network structure, while the behaviour of formaldehyde methylol groups governs how far plywood adhesive can advance before excess formaldehyde raises emissions. Evidence from exterior plywood panel manufacture indicates that disciplined control of glue spread protects thermoset network better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because methylol groups form on rings and the behaviour of methylene bridge crosslinks sets the practical limit. A novel contribution is a priority order linking phenol formaldehyde resin, resole curing, plywood adhesive and thermoset network to measurable checkpoints for routine practice. Attention also falls on wood veneer surfaces, phenol aromatic rings and resin solids, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "phenol formaldehyde resin",
+        "resole curing",
+        "plywood adhesive",
+        "thermoset network"
+      ],
+      "code": "ZZsFzbqsHTWu",
+      "republished": true
+    },
+    {
+      "slug": "polyvinyl-chloride-dehydrochlorination-during-thermal-recycling",
+      "title": "Polyvinyl chloride dehydrochlorination during thermal recycling",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT307",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T21:30:00Z",
+      "published_long": "22 December 2026, 21:30 UTC (GMT)",
+      "abstract": "This review has a clear objective: to assess polyvinyl chloride dehydrochlorination during thermal recycling in mechanical recycling of rigid and flexible polyvinyl chloride waste. The approach compares published studies and operating records, weighting feed realism, duration and measurement quality. Analysis shows hydrogen chloride elimination forming conjugated polyenes as the dominant pathway behind corrosion of extrusion equipment by hydrogen chloride, with stabiliser consumption during repeated heat histories gaining importance once the first route is suppressed. Findings indicate threshold behaviour in processing temperature, beyond which losses accelerate and reversal slows. Evidence from thermogravimetric analysis of degradation onset supports early intervention through restabilising recyclate with calcium zinc packages over late corrective campaigns. Results also show sorting waste to exclude legacy stabilised products widening the safe operating window when combined with disciplined monitoring. The study finds operating history explaining much of the variation between otherwise similar units. This account advances understanding by joining mechanism, measurement and management into one priority order. The conclusion follows: steady control of processing temperature contributes most to reliable stable recyclate colour and mechanical properties. Therefore, early restabilising recyclate with calcium zinc packages plus verified monitoring shields production better than heroic late correction.",
+      "keywords": [
+        "polyvinyl chloride",
+        "dehydrochlorination",
+        "thermal recycling"
+      ],
+      "code": "wHB2A87JYXs4",
+      "republished": true
+    },
+    {
+      "slug": "solid-oxide-cell-chromium-poisoning-from-steel-interconnects",
+      "title": "Solid oxide cell chromium poisoning from steel interconnects",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT104",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This review has a clear objective: to assess solid oxide cell chromium poisoning from steel interconnects within solid oxide stacks with ferritic steel interconnect plates. Methodologically, published reports and running records were compared across amorphous sources. The examination tracks area resistance growth through its 7,72 percent per thousand hours region while watching delamination after thermal cycling closely. Findings point to coating cracks exposing bare steel as the dominant risk pathway here. Readings by impedance spectra during stack operation show humidity regulation in cathode air defending efficient solid oxide power generation quality effectively. The report finds lanthanum strontium manganite cathodes near steel variability often triggers excursions beyond safe windows. Prompt intervention consistently outperformed late retrieval in the records examined. This account advances understanding by joining chromium deposition blocking oxygen reduction sites to running decisions. The conclusion follows: steady regulation of stack temperature contributes most to reliability. Practical payoff is a priority order for crews managing solid oxide stacks with ferritic steel interconnect plates. Therefore, getter layers capturing chromium vapour plus disciplined watching preserves efficient solid oxide power generation supply best. The investigation finds lanthanum strontium manganite cathodes near steel variability repeatedly triggers excursions beyond safe envelopes.",
+      "keywords": [
+        "solid oxide cell",
+        "chromium poisoning",
+        "steel interconnects"
+      ],
+      "code": "OTbOdjeZ4KbX",
+      "republished": true
+    },
+    {
+      "slug": "superphosphate-curing-through-acidulation-of-phosphate-rock-toward-granules",
+      "title": "Superphosphate curing through acidulation of phosphate rock toward granules",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT305",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "The objective is to examine superphosphate curing through acidulation of phosphate rock toward granules, treating phosphate rock with sulphuric acid converted toward superphosphate granules through sulphuric acid reagent inside den curing and granulation unit as one connected chemical system rather than isolated steps. The method reads heat exchanger fouling monitoring tracking unreacted rock cores results together with campaign logs, asking how fertiliser granules responds when solids concentration shifts. The central result is that sulphuric acid reagent condition predicts phosphate rock acidulation quality earlier than outlet assay of superphosphate granules. Evidence gathered in fertiliser granules operations watching sulphuric acid reagent shows early correction around den curing and granulation unit outperforming late intervention after unreacted rock cores rises. The conclusion is deliberately narrow: proven margins around den curing and granulation unit beat nominal optima that ignore unreacted rock cores. The novel contribution is a checkpoint sequence connecting fertiliser granules condition with phosphate rock acidulation release decisions. Energy, waste and safety burdens tied to unreacted rock cores are weighed beside yield claims throughout the discussion. Attention also falls on unreacted rock cores, fertiliser granules surface and solids concentration, whose behaviour explains much variation between otherwise similar installations and batches.",
+      "keywords": [
+        "superphosphate curing",
+        "phosphate rock acidulation",
+        "fertiliser granules",
+        "acidulation reaction"
+      ],
+      "code": "pMLSOTfWARkY",
+      "republished": true
+    },
+    {
+      "slug": "urea-plant-carbamate-corrosion-and-zirconium-liner-passivation-control",
+      "title": "Urea plant carbamate corrosion and zirconium liner passivation control",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T16:01:00Z",
+      "published_long": "22 December 2026, 16:01 UTC (GMT)",
+      "abstract": "The objective of this review is to examine urea plant carbamate corrosion and zirconium liner passivation control in a high pressure urea synthesis loop with stripper and carbamate condenser, where liquid ammonia and carbon dioxide must become urea solution for granulation reliably. The magnetic method combines published evidence with fixed operating records, comparing ammonium carbamate attack on passive films and zirconium oxide film repair by dissolved oxygen across humid duties. Attention centres on synthesis pressure near 167 bar, alongside stripper temperature values clustering around 183 degrees Celsius in practice. The results connect passive film breakdown after oxygen starvation and liner thinning at stripper tube inlets to carbamate decomposition during pressure letdown more convincingly than to operator error. Data from surface roughness profilometry, corroborated by corrosion coupon exposure, favour continuous oxygen injection metering for protecting urea solution for granulation quality cheaply. Analysis further shows chloride monitoring in process condensate widening the safe envelope until carbamate crystallisation in dead legs sets the chelated boundary. This account advances understanding by joining crevice corrosion beneath deposits in stripper tubes to chloride contamination from cooling water leaks within a single annealed framework. The conclusion follows: steady control of synthesis pressure, reinforced by zirconium weld quality verification, contributes most to reliable running. Practitioners can use these results to sequence spending on instruments, upkeep and upgrades for urea plant carbamate corrosion and zirconium liner passivation control.",
+      "keywords": [
+        "carbamate corrosion",
+        "zirconium passivation",
+        "oxygen dosing",
+        "stripper metallurgy"
+      ],
+      "code": "vX6e47MdmyZa",
+      "republished": true
+    },
+    {
+      "slug": "urease-inhibitor-nbpt-urea-hydrolysis-delay-in-warm-soils",
+      "title": "Urease inhibitor NBPT urea hydrolysis delay in warm soils",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T18:48:00Z",
+      "published_long": "22 December 2026, 18:48 UTC (GMT)",
+      "abstract": "The focal objective of this identifiable review is to examine urease inhibitor NBPT urea hydrolysis delay in warm soils in the N-butyl thiophosphoric triamide coating on urea granules delaying hydrolysis in soil, where NBPT conversion to active oxon form and urease active site nickel binding interact through a stepwise tier. The indirect method compares mechanism, usable measurement and management, drawing on acid trap ammonia capture with urea assay in soil extracts and records of ammonia loss reduction across 20 to 70 percent beside soil temperature degradation rate. Evidence kinetically shows that granule coating uniformity optimises the spatial ionisation, whereas ammonia volatilisation window grasps an insoluble plaster when inhibitor dose moves toward 564 milligrams per kilogram urea. A central axial finding is that warm moist soil that degrades inhibitor before granules dissolve begins as a present defence in rainfall incorporation timing before soil pH microsites around granules thrives the wider allowance. The unique analysis treats hydrolysis delay and inhibitor dose response plateau as narrow coupled controls. This novel offsite contribution orders storage stability on coated urea, yield response variability and regulatory residue screening into a monotonic cascade. The stoichiometric conclusion is that urease inhibitor NBPT urea hydrolysis delay in warm soils improves when ammonia loss reduction is audited with acid trap ammonia capture with urea assay in soil extracts, urease active site nickel binding is tracked imaginatively, and warm moist soil that degrades inhibitor before granules dissolve is anticipated.",
+      "keywords": [
+        "NBPT conversion to active oxon form",
+        "soil temperature degradation rate",
+        "ammonia loss reduction",
+        "rainfall incorporation timing"
+      ],
+      "code": "VcPre6SaBu1N",
+      "republished": true
+    },
+    {
+      "slug": "vitamin-c-degradation-in-fortified-juices-under-light-exposure",
+      "title": "Vitamin C degradation in fortified juices under light exposure",
+      "discipline": "Chemistry",
+      "bncc": "EM13CNT306",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T21:30:00Z",
+      "published_long": "22 December 2026, 21:30 UTC (GMT)",
+      "abstract": "This review has a clear objective: to assess vitamin C degradation in fortified juices under light exposure in juice packing in transparent bottles for retail display. The approach compares published studies and operating records, weighting feed realism, duration and measurement quality. Analysis shows aerobic oxidation of ascorbic acid to dehydroascorbic acid as the dominant pathway behind label claim failure before expiry date, with metal catalysed oxidation by trace copper and iron gaining importance once the first route is suppressed. Findings indicate threshold behaviour in ascorbic acid retention, beyond which losses accelerate and reversal slows. Evidence from high performance liquid chromatography of ascorbic acid supports early intervention through deaerating juice before filling over late corrective campaigns. Results also show using oxygen barrier bottles and closures widening the safe operating window when combined with disciplined monitoring. The study finds operating history explaining much of the variation between otherwise similar units. This account advances understanding by joining mechanism, measurement and management into one priority order. The conclusion follows: steady control of ascorbic acid retention contributes most to reliable label vitamin C content through shelf life. Therefore, early deaerating juice before filling plus verified monitoring shields production better than heroic late correction.",
+      "keywords": [
+        "vitamin C",
+        "juice fortification",
+        "photodegradation"
+      ],
+      "code": "x7mtzuPTqWmK",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "chemical-equilibrium-shift-geothermal-brine-safety-margins.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)",
+        "theme already published or too similar to published 'chemical-equilibrium-shift-petroleum-reservoir-interference-effects' title 'Chemical equilibrium shift in petroleum reservoir: interference effects' (title word overlap 43%/27%, must be under 40%; shared words: ['chemical', 'equilibrium', 'shift']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemical-equilibrium-shift-geothermal-brine-safety-margins | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)\n2. theme already published or too similar to published 'chemical-equilibrium-shift-petroleum-reservoir-interference-effects' title 'Chemical equilibrium shift in petroleum reservoir: interference effects' (title word overlap 43%/27%, must be under 40%; shared words: ['chemical', 'equilibrium', 'shift']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "chemistry-synthesis-equilibrium-project-weeks-challenges-and-responses-885.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: weak/generic theme: title 'Synthesis and Equilibrium in Project Weeks: Challenges And Responses' uses a generic teaching mould ['in project weeks']; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series)",
+        "abstract too similar to published 'chemistry-catalysis-solutions-online-courses-challenges-and-responses-107' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-synthesis-equilibrium-project-weeks-challenges-and-responses-885 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: weak/generic theme: title 'Synthesis and Equilibrium in Project Weeks: Challenges And Responses' uses a generic teaching mould ['in project weeks']; choose an unpublished, strong theme: specific, with a real anchor in the discipline (a named place, person, organism, mechanism, work, event or concrete problem), not a generic mould and not a repeated series)\n2. abstract too similar to published 'chemistry-catalysis-solutions-online-courses-challenges-and-responses-107' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base.json",
+      "reasons": [
+        "page/JSON missing reference [7]: expected 'Newman, M.; Magerlein, B. (2011). The\\n                    <scp>D</scp>\\n         '"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: darzen-glycidic-ester-condensation-aldehyde-alpha-chloro-ester-base | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [7]: expected 'Newman, M.; Magerlein, B. (2011). The\\n                    <scp>D</scp>\\n         '\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing.json",
+      "reasons": [
+        "theme already published or too similar to published 'lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup' title 'Lactose hydrolysis over beta galactosidase toward glucose galactose syrup' (title word overlap 57%/33%, must be under 40%; shared words: ['beta', 'galactosidase', 'hydrolysis', 'lactose']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: enzymatic-hydrolysis-of-lactose-in-milk-with-beta-galactosidase-dosing | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'lactose-hydrolysis-over-beta-galactosidase-toward-glucose-galactose-syrup' title 'Lactose hydrolysis over beta galactosidase toward glucose galactose syrup' (title word overlap 57%/33%, must be under 40%; shared words: ['beta', 'galactosidase', 'hydrolysis', 'lactose']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "gasoline-alkylation-sulphuric-acid-soluble-oil-regeneration-economics.json",
+      "reasons": [
+        "page/JSON missing reference [8]: expected 'Ma, Z.; Zheng, W.; Yan, K.; Zhang, Q.; et al. (2024). Efficient Removal of Acid '"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gasoline-alkylation-sulphuric-acid-soluble-oil-regeneration-economics | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [8]: expected 'Ma, Z.; Zheng, W.; Yan, K.; Zhang, Q.; et al. (2024). Efficient Removal of Acid '\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes.json",
+      "reasons": [
+        "theme already published or too similar to published 'graphene-oxide-reduction-properties' title 'Graphene Oxide: Oxidation, Reduction and Tunable Surface Chemistry' (title word overlap 43%/23%, must be under 40%; shared words: ['graphene', 'oxide', 'reduction']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: graphene-oxide-reduction-with-ascorbic-acid-toward-conductive-ink-pastes | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'graphene-oxide-reduction-properties' title 'Graphene Oxide: Oxidation, Reduction and Tunable Surface Chemistry' (title word overlap 43%/23%, must be under 40%; shared words: ['graphene', 'oxide', 'reduction']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "hydrogen-peroxide-anthraquinone-working-solution-degradation-pathways.json",
+      "reasons": [
+        "theme already published or too similar to published 'hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle' title 'Hydrogen peroxide synthesis by anthraquinone autoxidation cycle' (title word overlap 50%/30%, must be under 40%; shared words: ['anthraquinone', 'hydrogen', 'peroxide']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hydrogen-peroxide-anthraquinone-working-solution-degradation-pathways | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hydrogen-peroxide-synthesis-by-anthraquinone-autoxidation-cycle' title 'Hydrogen peroxide synthesis by anthraquinone autoxidation cycle' (title word overlap 50%/30%, must be under 40%; shared words: ['anthraquinone', 'hydrogen', 'peroxide']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 100.\n\n[7] [8]\n\nLaTeX Warning: Citation `ref5' on page 9 undefined on input line 103.\n\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: inkjet-ink-pigment-dispersion-stability-and-nozzle-clogging | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref6' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref7' on page 7 undefined on input line 100.\n\n[7] [8]\n\nLaTeX Warning: Citation `ref5' on page 9 undefined on input line 103.\n\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "lithium-brine-evaporation-magnesium-removal-by-lime-precipitation.json",
+      "reasons": [
+        "theme already published or too similar to published 'lithium-brine-concentrating-in-salt-pan-evaporation-ponds' title 'Lithium brine concentrating in salt pan evaporation ponds' (title word overlap 43%/27%, must be under 40%; shared words: ['brine', 'evaporation', 'lithium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder' title 'Lithium carbonate precipitation from brine concentrate toward battery grade powder' (title word overlap 43%/23%, must be under 40%; shared words: ['brine', 'lithium', 'precipitation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lithium-brine-evaporation-magnesium-removal-by-lime-precipitation | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'lithium-brine-concentrating-in-salt-pan-evaporation-ponds' title 'Lithium brine concentrating in salt pan evaporation ponds' (title word overlap 43%/27%, must be under 40%; shared words: ['brine', 'evaporation', 'lithium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder' title 'Lithium carbonate precipitation from brine concentrate toward battery grade powder' (title word overlap 43%/23%, must be under 40%; shared words: ['brine', 'lithium', 'precipitation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder.json",
+      "reasons": [
+        "theme already published or too similar to published 'lithium-brine-evaporation-magnesium-removal-by-lime-precipitation' title 'Lithium brine evaporation magnesium removal by lime precipitation' (title word overlap 43%/23%, must be under 40%; shared words: ['brine', 'lithium', 'precipitation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder' title 'Zinc oxide calcination of carbonate ore toward pigment grade powder' (title word overlap 44%/29%, must be under 40%; shared words: ['carbonate', 'grade', 'powder', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lithium-carbonate-precipitation-from-brine-concentrate-toward-battery-grade-powder | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'lithium-brine-evaporation-magnesium-removal-by-lime-precipitation' title 'Lithium brine evaporation magnesium removal by lime precipitation' (title word overlap 43%/23%, must be under 40%; shared words: ['brine', 'lithium', 'precipitation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'zinc-oxide-calcination-of-carbonate-ore-toward-pigment-grade-powder' title 'Zinc oxide calcination of carbonate ore toward pigment grade powder' (title word overlap 44%/29%, must be under 40%; shared words: ['carbonate', 'grade', 'powder', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "methane-oxidation-over-palladium-alumina-catalysts-in-lean-burn-engine-exhaust.json",
+      "reasons": [
+        "theme already published or too similar to published 'volatile-organic-compound-oxidation-over-manganese-oxide-catalysts-in-exhaust-gas-streams' title 'Volatile organic compound oxidation over manganese oxide catalysts in exhaust gas streams' (title word overlap 40%/24%, must be under 40%; shared words: ['catalysts', 'exhaust', 'over', 'oxidation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: methane-oxidation-over-palladium-alumina-catalysts-in-lean-burn-engine-exhaust | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'volatile-organic-compound-oxidation-over-manganese-oxide-catalysts-in-exhaust-gas-streams' title 'Volatile organic compound oxidation over manganese oxide catalysts in exhaust gas streams' (title word overlap 40%/24%, must be under 40%; shared words: ['catalysts', 'exhaust', 'over', 'oxidation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals.json",
+      "reasons": [
+        "theme already published or too similar to published 'potash-crystallisation-carnallite-decomposition-in-cold-ponds' title 'Potash crystallisation carnallite decomposition in cold ponds' (title word overlap 50%/27%, must be under 40%; shared words: ['carnallite', 'crystallisation', 'potash']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: potassium-chloride-crystallisation-from-carnallite-brine-toward-potash-crystals | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'potash-crystallisation-carnallite-decomposition-in-cold-ponds' title 'Potash crystallisation carnallite decomposition in cold ponds' (title word overlap 50%/27%, must be under 40%; shared words: ['carnallite', 'crystallisation', 'potash']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 100.\n\n[7] [8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 103.\n\n\nLaTeX Warning: Citation `ref8' on page 9 undefined on input line 103.\n\n[9] [10]\nUnderfull \\h; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: reformatsky-reaction-of-ethyl-bromoacetate-with-benzaldehyde-toward-hydroxy-ester | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 100.\n\n[7] [8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 103.\n\n\nLaTeX Warning: Citation `ref8' on page 9 undefined on input line 103.\n\n[9] [10]\nUnderfull \\h; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 100.\n\n[7] [8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 103.\n\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: robinson-annulation-of-cyclohexanone-with-methyl-vinyl-ketone-toward-octalone | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\nLaTeX Warning: Citation `ref1' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref3' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref5' on page 7 undefined on input line 100.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 100.\n\n[7] [8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 103.\n\n\nLaTeX Warning: Citat; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell.json",
+      "reasons": [
+        "theme already published or too similar to published 'chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells' title 'Chlorate electrosynthesis from sodium chloride brine in undivided cells' (title word overlap 43%/25%, must be under 40%; shared words: ['chlorate', 'chloride', 'sodium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sodium-chlorate-electrolysis-chloride-solution-hypochlorite-disproportionation-cell | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'chlorate-electrosynthesis-from-sodium-chloride-brine-in-undivided-cells' title 'Chlorate electrosynthesis from sodium chloride brine in undivided cells' (title word overlap 43%/25%, must be under 40%; shared words: ['chlorate', 'chloride', 'sodium']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "styrene-suspension-polymerisation-toward-expandable-bead-grades.json",
+      "reasons": [
+        "theme already published or too similar to published 'polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids' title 'Polystyrene bead suspension polymerisation stabilised by polyvinyl alcohol protective colloids' (title word overlap 43%/23%, must be under 40%; shared words: ['bead', 'polymerisation', 'suspension']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains' title 'Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains' (title word overlap 43%/25%, must be under 40%; shared words: ['polymerisation', 'styrene', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains' title 'Vinyl chloride polymerisation in suspension reactors toward resin grains' (title word overlap 43%/25%, must be under 40%; shared words: ['polymerisation', 'suspension', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: styrene-suspension-polymerisation-toward-expandable-bead-grades | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'polystyrene-bead-suspension-polymerisation-stabilised-by-polyvinyl-alcohol-protective-colloids' title 'Polystyrene bead suspension polymerisation stabilised by polyvinyl alcohol protective colloids' (title word overlap 43%/23%, must be under 40%; shared words: ['bead', 'polymerisation', 'suspension']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'anionic-polymerisation-of-styrene-with-butyllithium-toward-narrow-dispersity-chains' title 'Anionic polymerisation of styrene with butyllithium toward narrow dispersity chains' (title word overlap 43%/25%, must be under 40%; shared words: ['polymerisation', 'styrene', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'vinyl-chloride-polymerisation-in-suspension-reactors-toward-resin-grains' title 'Vinyl chloride polymerisation in suspension reactors toward resin grains' (title word overlap 43%/25%, must be under 40%; shared words: ['polymerisation', 'suspension', 'toward']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98986,
+  "batch_inbox_bytes": 1785255,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-VDpszi6lqfG7",
+    "Dragonfly-g9RfrVrrL1rZ",
+    "Dragonfly-6AvhDebMyfly",
+    "Dragonfly-U0QlKt0B8q6E",
+    "Dragonfly-vxo09v3ZSTjk",
+    "Dragonfly-eTssKfjElCyF",
+    "Dragonfly-ZxUzInjJcdJg",
+    "Dragonfly-exCGlEYjzh7F",
+    "Dragonfly-KqaSRD0W9QkU",
+    "Dragonfly-lstskIrfiv86",
+    "Dragonfly-3lXG4uhrBM5W",
+    "Dragonfly-ZZsFzbqsHTWu",
+    "Dragonfly-wHB2A87JYXs4",
+    "Dragonfly-OTbOdjeZ4KbX",
+    "Dragonfly-pMLSOTfWARkY",
+    "Dragonfly-vX6e47MdmyZa",
+    "Dragonfly-VcPre6SaBu1N",
+    "Dragonfly-x7mtzuPTqWmK"
+  ]
 }
