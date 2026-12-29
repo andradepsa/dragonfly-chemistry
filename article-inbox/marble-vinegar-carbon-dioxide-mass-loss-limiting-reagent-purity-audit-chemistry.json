@@ -1,0 +1,272 @@
+{
+  "abstract": "A marble chip fizzing in vinegar looks like a simple weighing exercise. The objective of this article is to audit why three plausible measures of the same reaction disagree. The method uses a declared invented composite scenario, not a laboratory observation. A 2.500 gram chip, assumed to contain 96 percent calcium carbonate, meets 100.0 millilitres of 5.0 percent acetic acid. Stoichiometry, residual acid titration, vessel mass loss, dried solid loss, dissolved carbon dioxide and etch depth are reconciled with checkable arithmetic. The results show that the acid is in 1.74-fold excess over the carbonate. Complete reaction would release 1.055 grams of carbon dioxide. The invented titration instead implies 39.7 percent conversion and 0.419 grams produced. Only 0.310 grams leave the vessel in the scenario. Retained dissolved gas explains most of that shortfall. The conclusion is that fizz, balance loss and acid consumption answer different questions. A defensible report must name the limiting reagent, the purity assumption, the gas retained in solution and the area denominator. Without those four declarations, a marble and vinegar number is not yet a measurement.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and revised it.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations, tables and calculations are stated in the article and can be checked from the declared values; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the marble chip, vinegar, titration and mass readings are an invented declared composite teaching scenario, and no stone was dissolved or observed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Reaction: CaCO3 + 2 CH3COOH -> Ca(CH3COO)2 + H2O + CO2",
+    "Carbonate inventory: 2.500 g x 0.96 / 100.09 g per mol = 0.02398 mol CaCO3",
+    "Acid inventory: 100.0 mL x 50.0 g per litre / 60.052 g per mol = 0.08326 mol acetic acid",
+    "Limiting test: 0.08326 / (2 x 0.02398) = 1.74, so carbonate limits; threshold volume = 0.04796 / 0.833 = 0.0576 litre",
+    "Gas ceiling: 0.02398 mol x 44.009 g per mol = 1.055 g CO2, about 0.587 litre at 25 degrees Celsius",
+    "Titration extent: residual acid 0.642 mol per litre; consumed (0.833 - 0.642) x 0.100 = 0.01906 mol; xi = 0.00953 mol",
+    "Reconciliation: CO2 produced 0.00953 x 44.009 = 0.419 g; escaped 0.310 g; retained 0.109 g, below the 0.150 g saturation capacity",
+    "Etch depth: 0.954 g / (2.71 g per cubic centimetre x 12.0 square centimetres) = 293 micrometres average recession"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "marble",
+    "vinegar",
+    "calcium carbonate",
+    "carbon dioxide mass loss",
+    "limiting reagent",
+    "purity audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:38:38Z",
+  "references": [
+    {
+      "authors": "Blinkova, E. V.; Eliseev, E. I.",
+      "database": "springer",
+      "source": "Russian Journal of Applied Chemistry, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Dissolution of Calcium Carbonate in Aqueous Solutions of Acetic Acid",
+      "url": "https://doi.org/10.1007/s11167-005-0450-5",
+      "year": 2005
+    },
+    {
+      "authors": "Zhu, G.; Wei, Z.; Li, W.; Yang, X.; Cao, S.; Wu, X.; Li, Y.",
+      "database": "elsevier",
+      "source": "Journal of Colloid and Interface Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Interface dissolution kinetics and porosity formation of calcite and dolomite (1 1 0) and (1 0 4) planes: An implication to the stability of geologic carbon sequestration",
+      "url": "https://doi.org/10.1016/j.jcis.2023.07.035",
+      "year": 2023
+    },
+    {
+      "authors": "Guren, M. G.; Renard, F.; Noiriel, C.",
+      "database": "frontiers",
+      "source": "Frontiers in Water, Frontiers",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Dissolution rate variability at carbonate surfaces: 4D X-ray micro-tomography and stochastic modeling investigations",
+      "url": "https://doi.org/10.3389/frwa.2023.1185608",
+      "year": 2023
+    },
+    {
+      "authors": "Faimon, J.; Baldík, V.; Štelcl, J.; Všianský, D.; Rez, J.; Pracný, P.; Novotný, R.; Lang, M.; Roubal, Z.; Szabó, Z.; Hadacz, R.",
+      "database": "springer",
+      "source": "Environmental Earth Sciences, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Corrosion of calcite speleothems in epigenic caves of Moravian Karst (Czech Republic)",
+      "url": "https://doi.org/10.1007/s12665-024-11449-w",
+      "year": 2024
+    },
+    {
+      "authors": "Baedecker, P. A.; Reddy, M.",
+      "database": "acs publications",
+      "source": "Journal of Chemical Education, ACS Publications",
+      "source_site": "https://pubs.acs.org/",
+      "title": "The erosion of carbonate stone by acid rain: Laboratory and field investigations",
+      "url": "https://doi.org/10.1021/ed070p104",
+      "year": 1993
+    },
+    {
+      "authors": "Baedecker, P. A.; Reddy, M.; Reimann, K.; Sciammarella, C.",
+      "database": "elsevier",
+      "source": "Atmospheric Environment Part B Urban Atmosphere, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Effects of acidic deposition on the erosion of carbonate stone: experimental results from the U.S. National Acid Precipitation Assessment Program (NAPAP)",
+      "url": "https://doi.org/10.1016/0957-1272(92)90018-N",
+      "year": 1992
+    },
+    {
+      "authors": "Yerrapragada, S. S.; Chirra, S. R.; Jaynes, J. H.; Bandyopadhyay, J. K.; Gauri, K. L.; Li, S.",
+      "database": "crossref",
+      "source": "Journal of Environmental Engineering, Crossref",
+      "source_site": "https://www.crossref.org/",
+      "title": "Weathering rates of marble in laboratory and outdoor conditions",
+      "url": "https://doi.org/10.1061/(ASCE)0733-9372(1996)122:9(856)",
+      "year": 1996
+    },
+    {
+      "authors": "Graziani, G.; Sassoni, E.; Scherer, G. W.; Franzoni, E.",
+      "database": "elsevier",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Resistance to simulated rain of hydroxyapatite- and calcium oxalate-based coatings for protection of marble against corrosion",
+      "url": "https://doi.org/10.1016/j.corsci.2017.08.020",
+      "year": 2017
+    },
+    {
+      "authors": "Sassoni, E.",
+      "database": "pmc",
+      "source": "Materials, PubMed Central",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Hydroxyapatite and Other Calcium Phosphates for the Conservation of Cultural Heritage: A Review",
+      "url": "https://doi.org/10.3390/ma11040557",
+      "year": 2018
+    },
+    {
+      "authors": "Salvini, S.; Bertoncello, R.; Coletti, C.; Germinario, L.; Maritan, L.; Massironi, M.; Pozzobon, R.",
+      "database": "elsevier",
+      "source": "Journal of Cultural Heritage, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Recession rate of carbonate rocks used in cultural heritage: Textural control assessed by accelerated ageing tests",
+      "url": "https://doi.org/10.1016/j.culher.2022.08.010",
+      "year": 2022
+    },
+    {
+      "authors": "Sassoni, E.; Siegesmund, S.; Scherer, G. W.; Franzoni, E.",
+      "database": "iop publishing",
+      "source": "IOP Conference Series Materials Science and Engineering, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Restoration and preventive conservation of marble artworks: the HAP4MARBLE project",
+      "url": "https://doi.org/10.1088/1757-899X/949/1/011005",
+      "year": 2020
+    },
+    {
+      "authors": "Vaimakis, T. C.; Economou, E. D.; Trapalis, C. C.",
+      "database": "springer",
+      "source": "Journal of Thermal Analysis and Calorimetry, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Calorimetric study of dissolution kinetics of phosphorite in diluted acetic acid",
+      "url": "https://www.academia.edu/61909427/Calorimetric_study_of_dissolution_kinetics_of_phosphorite_in_diluted_acetic_acid",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is calcium carbonate in marble attacked by vinegar on a bench. Few school reactions announce themselves so theatrically. Bubbles stream from a pale chip. The liquid clouds slightly. A balance under the vessel drifts downward. Each signal invites a number, and each number invites a claim about how much stone has dissolved. The problem is that those signals do not measure the same quantity. Gas leaving a vessel, acid disappearing from solution and solid disappearing from a chip are related by stoichiometry. They are not interchangeable readings of one event. This article audits the gaps between them with a declared composite scenario.\n\nMarble is mostly calcite, and calcite reacts with acetic acid to form calcium acetate, water and carbon dioxide [1]. That sentence is correct and dangerously incomplete. It hides the purity of the chip. It hides whether acid or carbonate runs out first. It also hides the carbon dioxide that never leaves the liquid during the observation window. A student who divides a balance loss by the molar mass of carbon dioxide obtains an extent of reaction. A student who titrates the remaining acid obtains another extent. A student who dries and reweighs the chip obtains a third. All three can perform flawless arithmetic and still disagree.\n\nThe contribution of this article is a novel reconciliation ledger, a new framework for that disagreement. The ledger separates production from escape, consumption from conversion, and dissolution from visible etching. It treats purity as an assumption to be priced, not as a decorative percentage. It also treats surface area as a denominator that can change an etch depth fourfold without changing any chemistry. The scenario is invented and declared as such throughout. No marble was weighed, no vinegar was titrated and no bench was observed. The value lies in showing which corrections are large, which are small and which claims survive them.\n\nRecent interface studies confirm that calcite and dolomite dissolve faster in acetic acid than in carbonic acid under their tested conditions [2]. Spatial mapping likewise shows that dissolution rates vary strongly across a single carbonate surface [3]. Those findings warn against reading one bubble stream as a uniform surface process. A chip has edges, veins, pits and grains with different exposure. Effervescence concentrates where acid reaches reactive sites and where bubbles detach easily. The quiet parts of the surface still matter for mass. The loud parts dominate the eye.\n\nThe audit therefore asks four narrow questions. First, which reagent limits the declared mixture, and by what margin? Second, how much carbon dioxide could the carbonate produce at most? Third, why would a vessel lose less mass than the gas produced? Fourth, what does a dissolved mass imply about etch depth once area is stated honestly? Each question has a computable answer inside the composite. Each answer also has a sensitivity that a casual report would conceal. Purity moves the ceiling. Vinegar strength moves the threshold volume. Dissolved gas moves the balance reading. Area moves the depth.\n\nA further question concerns time. Stoichiometry describes an endpoint, while a bench observation stops at a chosen minute. Conversion at that minute depends on transport, temperature, stirring and the changing acidity of the liquid. The reaction consumes acetic acid and produces acetate. The solution therefore becomes a buffer as it proceeds. Its pH rises even while plenty of acid remains. A slowing fizz does not prove that acid is exhausted. It may only prove that the liquid chemistry and the surface have changed since the first bubbles.\n\nHeritage science gives the same warning at a larger scale. Calcite corrosion in caves proceeds through coupled water, carbon dioxide and surface processes rather than through a single acid dose [4]. Outdoor marble recession likewise combines dissolution, grain loss and deposition history [5]. A vinegar chip is far more aggressive than rain. Still, the accounting lesson transfers directly. Mass leaving a surface, material measured in runoff and depth lost from a face need not coincide. The bench version simply makes the discrepancies visible within one vessel.\n\nThe article proceeds in a deliberate order. The theoretical background sets out the reaction, the weak acid equilibrium, dissolution kinetics and the several meanings of mass loss. The approach declares every invented input before using it. The development then computes the limiting reagent, the gas ceiling, the titration extent and the reconciliation between estimators. Sensitivity tables price purity, vinegar strength and volume. The conclusion states a reporting rule that a teacher, conservator or student could apply without new equipment. That rule is the practical result of the audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The headline reaction joins one formula unit of calcium carbonate with two molecules of acetic acid. The products are dissolved calcium acetate, water and carbon dioxide [1]. The coefficient two is the first audit point. Each mole of carbonate consumes two moles of acid, not one. A limiting reagent calculation that forgets that coefficient doubles the apparent acid requirement error in one direction. It can also declare the wrong reagent limiting near the threshold volume. Vinegar is dilute, so the threshold is reached at a surprisingly modest liquid volume. The composite later places that threshold near 57.6 millilitres for a 2.500 gram chip.\n\nAcetic acid is weak, with a dissociation constant near 1.75 times ten to the minus five at room temperature. A 0.833 molar solution therefore has a pH near 2.42, not below zero. Most acid molecules remain undissociated at any instant. They still count fully in the stoichiometric inventory. As carbonate consumes protons, more acetic acid dissociates to replace them. Weakness governs the instantaneous proton activity and the rate. It does not reduce the total neutralising capacity stored in the bottle. Confusing pH with capacity is a classic audit failure in acid and carbonate work.\n\nThe product acetate changes the liquid as reaction proceeds. Acetate is the conjugate base of acetic acid. A mixture of remaining acetic acid and accumulated acetate forms a buffer. The Henderson and Hasselbalch relation then estimates pH from their ratio, ignoring activity corrections. In the composite, that estimate rises from 2.42 to about 4.23 at the invented titration point. The liquid still contains 0.642 molar acetic acid at that stage. Nobody should call it spent. Yet its proton activity has fallen by roughly sixty-five fold. Rate and inventory have decoupled, exactly as weak acid chemistry predicts.\n\nDissolution kinetics adds a second layer beyond inventory. Blinkova and Eliseev studied white marble discs in acetic acid far more dilute than household vinegar [1]. Their concentrations ran from 0.3 to 3.1 grams per litre. Household vinegar at 5 percent contains about 50 grams per litre. Their reported half order in acetic acid and diffusion control therefore cannot be pasted onto a kitchen strength mixture. The mechanism may rhyme, but the regime differs. Bubble coverage, convection and surface roughening all change across that concentration gap. An honest audit cites the study for mechanism and refuses the extrapolation.\n\nInterface measurements on calcite and dolomite planes reinforce that caution [2]. Dissolution there was diffusion controlled and faster in acetic acid than in carbonic acid. Crystal plane mattered as well. A marble chip exposes many planes, grain boundaries and impurity veins at once. Its effective rate is an average over a changing mosaic. As reactive grains retreat, fresh area appears. As pits deepen, transport into them slows. A single rate constant fitted to early fizzing would describe the apparatus and the minute, not the mineral alone.\n\nSurface heterogeneity is not a minor correction. Four dimensional tomography of carbonate samples found large spatial variability in local dissolution rates at pH 4.0 [3]. Some patches retreat quickly while neighbours barely move. Translating dissolved mass into a uniform etch depth is therefore a modelling choice. It yields a useful average only when the area denominator is declared. Dividing by the whole chip area and dividing by one polished face answer different questions. The first estimates mean recession over the wetted surface. The second estimates how deep a display face would appear etched if attack concentrated there.\n\nCarbon dioxide has its own ledger inside the liquid. Produced gas can escape as bubbles, remain dissolved, or convert among dissolved carbon dioxide, carbonic acid and bicarbonate. At the acidic pH of vinegar, dissolved molecular carbon dioxide dominates that family. Its solubility near room temperature is roughly 0.034 moles per litre under one atmosphere of carbon dioxide. In 100 millilitres, saturation corresponds to about 0.150 grams of retained gas. That quantity rivals the entire balance loss in many bench demonstrations. A vessel on a balance records escape, not production. The distinction is quantitative, not pedantic.\n\nEvaporation and spray pull the balance the other way. Bubbles bursting at the surface can eject microscopic droplets. Warm liquid loses water vapour through the same opening that releases gas. Those losses add to the apparent carbon dioxide escape. A blank vessel with vinegar and an inert chip would price them. Without a blank, the balance loss is a sum with unknown signs. Retained gas makes it too small as a production measure. Droplet and vapour loss make it too large as an escape measure. Cancellation can produce a deceptively accurate looking number.\n\nField studies of carbonate stone show analogous estimator gaps outdoors. Laboratory and field investigations of acid rain erosion found physical recession roughly double the recession inferred from calcium in runoff [5]. Grain detachment explained much of that difference. Longer exposure programmes reached similar conclusions for marble and limestone slabs [6]. Weathering models for marble likewise separate crust growth from surface recession [7]. The bench chip has its own version of grain loss. Weakened grains can fall from the surface without dissolving. Dried solid loss then overstates chemical conversion, while solution chemistry misses the fallen grains entirely.\n\nProtective coatings research shows why surface state belongs in the ledger [8]. Hydroxyapatite layers slow marble dissolution because they cover calcite with a far less soluble phase [9]. A real chip may carry polish residues, sealant traces, dust or a weathered rind. Vinegar must cross or undermine that layer before reaching fresh calcite. Early fizzing may map defects in the coating rather than the bulk mineral. Later acceleration may mark coating failure, not a change in acid strength. Purity in bulk and accessibility at the surface are separate variables. Both belong in a serious report.\n\nTexture matters for the same reason. Accelerated ageing of eleven carbonate stones found recession behaviour tied to mineralogy and fabric, not to carbonate content alone [10]. Carrara marble, limestones and dolomitic stones each carried their own response. A chip labelled marble could be nearly pure calcite or appreciably dolomitic. Dolomite brings magnesium carbonate into the inventory. Its dissolution behaviour differs from calcite, especially in weak acid and at short times. The composite simplifies this by declaring 96 percent calcium carbonate and treating the remainder as inert. That simplification is stated so its price can be computed.\n\nConservation practice adds a final theoretical point. Treatments for marble aim to prevent dissolution without sealing the stone against moisture transport [11]. Cleaning advice follows from the same chemistry in reverse. An acid that removes limescale efficiently will also attack a marble surface, because both are calcium carbonate. Selectivity cannot come from the reaction equation. It can only come from contact time, dilution, barriers and rinsing. The audit therefore has a practical edge. Knowing the limiting reagent tells a cleaner how much stone a given spill could dissolve at most. Knowing the kinetics tells how misleading a brief fizz can be.\n\nCalorimetric work on calcite bearing ores in dilute acetic acid adds a temperature warning [12]. Dissolution there followed a conversion model whose parameters shifted with temperature. A bench near a window, a warm hand on the vessel or a cold chip from storage can move the rate. None of those influences changes the stoichiometric ceiling. All of them change how close a timed observation comes to that ceiling. The audit keeps ceiling and approach separate. That separation is the theoretical backbone of every calculation that follows."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. Every input number in this section is invented for teaching and reconciliation. No value comes from a measurement performed for this article. The scenario uses a marble chip of 2.500 grams. Its calcium carbonate content is assumed to be 96 percent by mass. The remaining 4 percent is treated as inert for the main calculation. Sensitivity cases later vary purity from 90 to 100 percent. Those cases price the assumption instead of hiding it inside a single answer.\n\nThe liquid is 100.0 millilitres of vinegar containing 5.0 percent acetic acid by mass per volume. That declaration means 5.00 grams of acetic acid in the vessel. With a molar mass of 60.052 grams per mole, the concentration is 0.833 moles per litre. The acid inventory is therefore 0.08326 moles. Molar masses used throughout are 100.09 for calcium carbonate and 44.009 for carbon dioxide. Room temperature is taken as 25 degrees Celsius. Gas volumes, where mentioned, use 24.465 litres per mole at that temperature and one atmosphere.\n\nThree invented observations are placed at one stopping time. First, the vessel and contents lose 0.310 grams on a balance. Second, a 10.00 millilitre aliquot of the liquid requires 12.84 millilitres of 0.500 molar sodium hydroxide for neutralisation. Third, the chip, rinsed and dried under a declared protocol, loses 0.890 grams. These three readings are deliberately inconsistent under naive conversion. Their inconsistency is the object of study. The audit asks which physical corrections reconcile them and which residual gaps remain.\n\nThe titration reading needs one clarification before use. Sodium hydroxide neutralises remaining acetic acid in the aliquot. It can also react with dissolved carbon dioxide and any bicarbonate present. At the acidic pH of the mixture, that extra demand is treated as a declared uncertainty rather than modelled exactly. Calcium acetate itself is the salt of a weak acid and a strong base. Its presence affects endpoint behaviour. The composite therefore treats titration as the best estimator, not as an infallible one. Its assumptions are examined after the arithmetic.\n\nExtent of reaction is the common currency. The symbol xi denotes moles of calcium carbonate dissolved. Stoichiometry links xi to twice as many moles of acid consumed. It also links xi to one mole of carbon dioxide produced and 100.09 grams of carbonate lost per mole. Each estimator is converted into xi before comparison. Comparing grams of gas with grams of solid directly would confuse molar masses. Comparing percentages without denominators would confuse inventories. The extent conversion prevents both errors.\n\nThe limiting reagent test compares acid inventory with twice the carbonate inventory. The threshold vinegar volume is the volume whose acid exactly matches that requirement. Volumes below the threshold leave carbonate undissolved at the endpoint. Volumes above it leave acid unused at the endpoint. The test says nothing about how fast the endpoint is approached. It also says nothing about whether the surface remains accessible. Those kinetic questions are handled separately, guided by dissolution studies on calcite surfaces [2] and by spatial rate mapping [3].\n\nDissolved carbon dioxide is estimated with a solubility of 0.034 moles per litre under one atmosphere. The liquid volume is held at 100 millilitres for that estimate. Reaction adds water and dissolved calcium acetate, so volume shifts slightly in reality. The composite ignores that second order change and says so. Saturation capacity is an upper bound for retention, not a prediction. Actual retention depends on bubble nucleation, stirring, headspace and how long the liquid sat after fizzing slowed. The audit compares implied retention with capacity. A value below capacity is physically plausible. A value above it would indict the other estimators.\n\nEtch depth uses a declared wetted area of 12.0 square centimetres and a marble density of 2.71 grams per cubic centimetre. Uniform recession equals dissolved carbonate mass divided by density and area. A second denominator of 3.0 square centimetres represents one display face. That contrast is intentional. It shows how a depth claim can quadruple through denominator choice alone. Real surfaces retreat unevenly, as tomography studies demonstrate [3]. The uniform depth is therefore reported as an average with a named area, never as a measured profile.\n\nSensitivity analysis varies one assumption at a time. Purity takes values of 90, 96 and 100 percent. Vinegar strength takes values of 4, 5 and 6 percent. Volume takes values below, at and above the threshold. Each case recomputes the gas ceiling or the limiting reagent. One at a time variation keeps the arithmetic transparent. It understates combined uncertainty, and the text says so where it matters. A full uncertainty budget would need distributions for purity, strength and area. Inventing those distributions would add false precision to a teaching composite.\n\nReference use follows a strict rule. Literature supplies mechanisms, regimes and plausibility bounds. It does not supply numbers for the invented chip. Blinkova and Eliseev bound the kinetic regime for dilute acetic acid on marble [1]. Cave corrosion work bounds the coupling between gas, water and calcite [4]. Outdoor recession studies bound the gap between physical loss and solution chemistry [5]. Coating and texture studies bound the role of surface state [8]. The composite arithmetic remains fully checkable from declared inputs alone.\n\nRounding follows the input precision. Masses are given to three or four significant figures. Extents are reported to about three significant figures. Percentages carry one decimal place. Small differences in the last digit do not affect any conclusion. Where a computed value depends on an approximate constant, such as gas solubility, the text marks it as approximate. Exact looking arithmetic built on approximate constants is another audit failure. The presentation tries to keep those categories visibly separate.\n\nThe approach also declares what it refuses to do. It does not fit a rate law to invented time points. It does not claim a real marble purity or a real vinegar brand strength. It does not recommend cleaning marble with vinegar. It does not treat the balance as a gas meter or the fizz as a clock. Those refusals protect the contribution. A reconciliation ledger is useful precisely because it shows where each naive instrument stops telling the truth.\n\nThe procedure follows five explicit steps with stated criteria at each step. Step one fixes the sample inventory and its purity assumption. Step two fixes the liquid data, including volume, strength and temperature. Step three applies the limiting reagent selection rule and computes the threshold. Step four converts each estimator through the same extent definition for a fair comparison. Step five reviews every residual gap against a named physical source. Inclusion of a correction requires a plausible mechanism and a size estimate. Exclusion of a correction requires showing that its size cannot move the conclusion. That discipline keeps the audit from becoming a list of excuses. Each gap must earn its explanation numerically."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the inventory. The chip contains 2.400 grams of calcium carbonate under the 96 percent assumption. Dividing by 100.09 grams per mole gives 0.02398 moles of carbonate. Complete dissolution needs twice that amount of acetic acid, namely 0.04796 moles. The vessel holds 0.08326 moles of acid. Acid therefore exceeds the requirement by a factor of 1.74. Carbonate is the limiting reagent in the declared mixture. That verdict is robust to the purity sensitivity cases. Even a perfectly pure chip would need only 0.04996 moles of acid.\n\nThe threshold volume sharpens the verdict. At 0.833 moles per litre, exactly 57.6 millilitres of the vinegar would match the carbonate inventory. The scenario uses 100.0 millilitres, comfortably above that line. A cook who splashes 25 millilitres onto the same chip creates the opposite regime. That smaller volume holds 0.02082 moles of acid. It could dissolve at most 0.01041 moles of carbonate, releasing 0.458 grams of carbon dioxide. The chip would survive with carbonate to spare. Limiting reagent language without a volume is therefore incomplete for this reaction.\n\nThe gas ceiling follows from the carbonate inventory. Complete conversion of 0.02398 moles releases 1.055 grams of carbon dioxide. At 25 degrees Celsius and one atmosphere, that amount occupies about 0.587 litres. The figure sounds large beside a 2.500 gram chip, and it should. Carbon dioxide carries away 44.009 of every 100.09 grams of carbonate dissolved. Roughly 44 percent of the dissolved mineral mass leaves as gas. The calcium and the remaining oxygen stay in solution with acetate. Mass conservation is satisfied, but only across all phases together.\n\nNow convert the invented titration into extent. The aliquot contains 0.500 times 12.84 millimoles of neutralisable acid, or 6.42 millimoles in 10.00 millilitres. Residual acetic acid concentration is therefore 0.642 moles per litre. Initial concentration was 0.833 moles per litre. Consumption is 0.191 moles per litre across 0.100 litres, giving 0.01906 moles of acid consumed. Half of that amount is the extent, xi equals 0.00953 moles. That extent represents 39.7 percent of the carbonate inventory. The reaction in the scenario is well advanced and nowhere near its ceiling.\n\nTitration extent predicts the other ledgers. Carbon dioxide produced equals 0.00953 moles, or 0.419 grams. Carbonate dissolved equals 0.954 grams. Calcium acetate formed equals 0.00953 moles, about 1.507 grams on an anhydrous basis. Acetate concentration reaches 0.191 moles per litre. The buffer estimate then places pH near 4.23. Those predictions are internally consistent by construction. Their interest lies in comparison with the two mass readings. The balance lost only 0.310 grams. The dried chip lost 0.890 grams. Neither matches its titration prediction exactly.\n\nThe balance shortfall is 0.109 grams of carbon dioxide. Naive conversion of the balance loss gives an extent of 0.00704 moles. That value is only 73.9 percent of the titration extent. Retained dissolved gas can explain the gap. Saturation capacity in 100 millilitres is about 0.150 grams. Implied retention of 0.109 grams sits below that capacity. It corresponds to 0.00249 moles, or a dissolved concentration near 0.0249 moles per litre. That concentration is plausible for a liquid that has been generating bubbles under roughly atmospheric carbon dioxide. The balance was not broken. It was answering a narrower question.\n\nThis reconciliation carries a timing lesson. If the vessel stands open after the stopping time, dissolved gas will gradually escape. The balance will keep drifting downward without further dissolution. Stirring or warming would accelerate that release. A late reading could approach the production figure for the wrong reason. Meanwhile slow continued reaction adds genuinely new gas. Separating degassing from dissolution requires either titration or a sealed gas measurement. Cave systems face the same coupling between dissolved gas and calcite corrosion over much longer times [4]. The bench merely compresses it into minutes.\n\nThe dried chip shortfall runs the other way in size but not in sign. Observed solid loss is 0.890 grams against a titration prediction of 0.954 grams. The gap is 0.064 grams, or 6.7 percent of the predicted loss. Naive conversion gives an extent of 0.00889 moles. That value reaches 93.3 percent of the titration extent. Retained solution in pits, acetate residue after rinsing and incomplete drying could all add mass back. A weathered rind dissolving differently from bulk calcite could also contribute. The gap is small enough to be procedural. It is large enough to matter in a purity assay.\n\nGrain loss would push the solid reading upward instead. Outdoor studies found physical recession exceeding solution based recession, with detached grains as a major cause [6]. In the composite, solid loss falls below the chemical prediction. Detachment therefore cannot dominate this invented case. Either retained residue outweighs any grain loss, or the titration overstates consumption slightly. Dissolved carbon dioxide in the aliquot would consume some sodium hydroxide. That effect makes residual acid look larger and consumption smaller, which deepens the solid gap. Endpoint overshoot would do the opposite. The audit leaves a small residual unexplained, honestly.\n\nEtch depth translates the titration extent into surface language. Dissolved carbonate mass is 0.954 grams. Spread uniformly over 12.0 square centimetres at density 2.71, recession equals 293 micrometres. Spread over one 3.0 square centimetre face, it equals 1173 micrometres. Both numbers derive from identical chemistry. Only the denominator changed. A report claiming a millimetre of etching and a report claiming three tenths of a millimetre could describe the same event. Neither is meaningful until the wetted area and its measurement method are declared. Tomography evidence of patchy retreat further warns that local depth will exceed either average somewhere [3].\n\nCompare those depths with outdoor marble recession. Field programmes measured roughly 15 to 30 micrometres per year for marble slabs [6]. The composite average of 293 micrometres equals about ten to twenty years of that outdoor recession. Vinegar accomplishes in one sitting what rain and pollution need a decade to do. The comparison is illustrative, not a rate law. Acid concentration, contact geometry and runoff differ completely. Still, it explains why conservators treat acidic cleaners as a serious threat to carbonate stone. Coating research exists precisely because bare calcite retreats so readily [8].\n\nPurity sensitivity prices the largest hidden assumption. At 90 percent purity, carbonate inventory falls to 0.02248 moles. The gas ceiling falls to 0.989 grams and the threshold volume to 54.0 millilitres. At 100 percent purity, inventory rises to 0.02498 moles. The ceiling rises to 1.099 grams and the threshold to 60.0 millilitres. The full purity range moves the ceiling by 0.110 grams. That movement rivals the dissolved gas correction. A student who assumes pure marble without saying so has already spent the entire error budget on one silent choice.\n\nVinegar strength sensitivity is equally instructive. At 4 percent, concentration is 0.666 moles per litre and the threshold volume rises to 72.0 millilitres. At 6 percent, concentration is 0.999 moles per litre and the threshold falls to 48.0 millilitres. A fixed 50 millilitre splash therefore changes regime with bottle strength. With 4 or 5 percent vinegar, acid limits and carbonate survives. With 6 percent vinegar, acid slightly exceeds the carbonate requirement. The same splash, the same chip and the same fizz can sit on opposite sides of the limiting line. Label strength belongs in every report.\n\nKinetics explains why the scenario stops at 39.7 percent conversion despite acid excess. Initial pH near 2.42 gives rapid attack at accessible sites. Buffer formation lifts pH toward 4.23 as acetate accumulates. Proton activity falls about sixty-five fold. Bubble coverage intermittently shields parts of the surface. Pits deepen and transport into them lengthens. Reactive grains retreat while resistant veins stand proud. Each effect slows the approach to the ceiling. None changes the ceiling itself. Interface studies showing diffusion control support this transport centred reading [2].\n\nThe dilute acid literature must be handled with care here. Blinkova and Eliseev found half order dependence and diffusion control at gram per litre concentrations [1]. Vinegar is roughly sixteen to one hundred sixty times more concentrated than their range. Bubble induced convection at vinegar strength may actually improve transport. Surface roughening may increase area faster than pits restrict it. The composite therefore avoids predicting a conversion time. It audits a stated conversion instead. That restraint is a feature. Invented kinetics would add drama without adding knowledge.\n\nTemperature would move the stopping point without moving any ceiling. Calorimetric dissolution work on calcite bearing ore showed strong temperature sensitivity in dilute acetic acid [12]. A chip and vinegar at 35 degrees would convert further in the same minutes than a pair at 15 degrees. Gas solubility would also fall as temperature rose. The balance would then capture a larger share of produced gas. Two laboratories could report different mass losses from identical inventories. Both could be right about their own benches. Reporting temperature converts that apparent contradiction into comparable data.\n\nDolomite content is the main mineralogical caveat. The composite treats the non carbonate fraction as inert. A dolomitic marble instead carries magnesium carbonate that also consumes acid. Its reaction releases carbon dioxide as well, with a different molar mass per carbonate unit. Conversion estimates from gas or titration would then mix two minerals. Solid loss would mix them differently again. Texture and mineralogy studies of carbonate stones show such differences are normal, not exceptional [10]. A serious assay would identify the stone before assigning purity. The composite declares its simplification so the reader can see the cost.\n\nSurface coatings create a parallel caveat. Hydroxyapatite and oxalate layers measurably resist simulated rain on marble [8]. Reviews of calcium phosphate conservation explain the low solubility behind that resistance [9]. A sealed countertop chip may therefore fizz only at scratches and edges. Its bulk purity could be high while its accessible carbonate is low. Titration would record small consumption. The balance would record little escape. An auditor who blamed weak vinegar would be wrong. The barrier, not the inventory, controlled the observation window.\n\nWhat, then, is the best estimator inside the composite? Titration wins on completeness because it counts acid consumption regardless of gas escape. Its weaknesses are endpoint chemistry and dissolved gas demand in the aliquot. Solid loss ranks second when drying is rigorous and grain loss is checked. Balance loss ranks last as a production measure, though it is the easiest to record. That ranking reverses for some questions. If the question is how much gas entered the room, the balance is exactly right. Estimator quality depends on the claim being made. The audit's central lesson is that matching estimator to claim matters more than decimal places.\n\nA minimal reporting rule follows. State chip mass, assumed purity and how purity was known. State vinegar volume, label strength and temperature. State which reagent limits and the threshold volume. State the estimator used for conversion and its known corrections. State wetted area before quoting any etch depth. Those five declarations cost nothing and prevent most misreadings. They also make the next experiment comparable. Heritage monitoring programmes learned the same lesson through decades of slab exposure [7]. Bench chemistry can learn it from one vessel.\n\nThe results also delimit what fizz can prove. Vigorous bubbling proves accessible carbonate and acidic liquid. It does not prove high purity, because a small reactive patch can bubble impressively. Weak bubbling does not prove low purity, because coatings, cold liquid or buffered solution can suppress it. Bubble rate is a transport and surface signal. Inventory questions need titration or total conversion. Depth questions need area and profile measurement. Each claim deserves its own instrument. That sentence summarises the development more compactly than any single number."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with a fizzing marble chip and three disagreeing numbers. Stoichiometry resolved the inventory first. A 2.500 gram chip at 96 percent purity holds 0.02398 moles of calcium carbonate. One hundred millilitres of 5 percent vinegar holds 0.08326 moles of acetic acid. Acid exceeds the requirement by a factor of 1.74, so carbonate limits the reaction. The threshold volume is 57.6 millilitres. Complete conversion would release 1.055 grams of carbon dioxide. Those ceiling figures are exact consequences of the declared inputs.\n\nThe invented stopping point told a different story. Titration implied 39.7 percent conversion and 0.419 grams of carbon dioxide produced. The vessel lost only 0.310 grams, because about 0.109 grams of gas remained dissolved. That retention sits below the saturation capacity near 0.150 grams. The dried chip lost 0.890 grams against a predicted carbonate loss of 0.954 grams. A small residue or drying gap explains most of that difference. No estimator was lying. Each was measuring a different slice of the same event.\n\nSensitivity analysis showed which declarations carry the most weight. Purity from 90 to 100 percent moves the gas ceiling between 0.989 and 1.099 grams. Vinegar strength from 4 to 6 percent moves the threshold volume between 72.0 and 48.0 millilitres. Area choice moves average etch depth between 293 and 1173 micrometres for identical chemistry. Literature on dissolution regimes, surface heterogeneity and stone recession supports each caution [2]. Coating and texture studies add the warning that accessible surface can matter as much as bulk composition [10].\n\nThe practical conclusion is a reporting rule. Name the limiting reagent and its margin. Name the purity assumption and its source. Name the estimator and whether it counts production, escape or solid loss. Name the area denominator before quoting depth. Name temperature and contact time before comparing rates. With those declarations, a marble and vinegar demonstration becomes quantitative chemistry. Without them, it remains theatre with bubbles. The fizz is real, but fizz is not a balance.\n\nSeveral limits bound the claim. The composite uses one chip size, one vinegar strength in the main case and one stopping point. It treats the non carbonate fraction as inert, although dolomitic marble would violate that simplification. It ignores activity corrections in the buffer estimate and volume change during reaction. It uses an approximate gas solubility and a declared wetted area. None of those limits threatens the central ranking of estimators. Each limit does warn against exporting the exact percentages to a real bench. A real assay would measure purity, identify the stone, record temperature and follow conversion over time. The composite shows which of those measurements would matter most.\n\nThe educational value is equally concrete. Students often meet limiting reagents as a paper exercise with clean numbers. This scenario shows the same concept governing a familiar kitchen liquid. A splash below 57.6 millilitres leaves stone behind. A larger volume leaves acid behind. The fizz looks similar in both regimes at first. Only inventory arithmetic reveals which reagent will run out. Purity and label strength then move that boundary by amounts students can compute. The lesson joins stoichiometry, weak acid equilibrium, gas solubility and surface area in one vessel. Few demonstrations connect so many ideas with so little equipment.\n\nFor conservation, the message is sharper. Vinegar removes carbonate scale because it dissolves calcium carbonate efficiently. Marble is calcium carbonate in architectural form. No label wording can create selectivity between scale and stone. Protection must come from barriers, brief contact, dilution and prompt rinsing, or from choosing a neutral cleaner instead. The ceiling calculation quantifies the worst case for a spill. The kinetic discussion explains why brief contact may still etch a polished face. Both numbers belong in a care decision. Either number alone misleads in opposite directions.\n\nFuture work could turn this ledger into a measured protocol. A sealed vessel with pressure sensing would count produced gas directly. Titration with a carbon dioxide blank would sharpen the acid estimator. Profilometry would replace the uniform depth average with a real recession map. Stone identification would separate calcite from dolomite before purity is assigned. Those additions would test the reconciliation rather than assume it. Until then, the declared composite stands as a checkable warning. Count the inventory, name the estimator and declare the denominator. Then the bubbles can be enjoyed without being believed too much."
+    }
+  ],
+  "slug": "marble-vinegar-carbon-dioxide-mass-loss-limiting-reagent-purity-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite: three estimators of one marble and vinegar reaction, converted to a common extent.",
+      "rows": [
+        [
+          "Estimator",
+          "Invented reading",
+          "Implied extent (mol)",
+          "Audit reading"
+        ],
+        [
+          "Residual acid titration",
+          "12.84 mL of 0.500 M NaOH per 10.00 mL aliquot",
+          "0.00953",
+          "39.7 percent of carbonate converted"
+        ],
+        [
+          "Vessel mass loss",
+          "0.310 g lost",
+          "0.00704 if read as escaped CO2 only",
+          "73.9 percent of titration extent; gas retained"
+        ],
+        [
+          "Dried solid loss",
+          "0.890 g lost",
+          "0.00889",
+          "93.3 percent of titration extent"
+        ],
+        [
+          "Carbonate ceiling",
+          "2.400 g CaCO3 assumed",
+          "0.02398",
+          "Maximum CO2 1.055 g; carbonate limiting"
+        ],
+        [
+          "Acid inventory",
+          "100.0 mL of 5.0 percent vinegar",
+          "0.08326 mol acid",
+          "1.74 times the stoichiometric requirement"
+        ]
+      ],
+      "source": "Author calculations from the declared invented composite inputs; no marble, vinegar or titration was observed."
+    },
+    {
+      "caption": "Sensitivity of the gas ceiling and threshold volume to purity, vinegar strength and volume in the declared composite.",
+      "rows": [
+        [
+          "Case varied",
+          "Value",
+          "Threshold volume or ceiling",
+          "Limiting reagent"
+        ],
+        [
+          "Chip purity 90 percent",
+          "90 percent",
+          "Ceiling 0.989 g CO2; threshold 54.0 mL",
+          "Carbonate at 100.0 mL"
+        ],
+        [
+          "Chip purity 96 percent",
+          "96 percent",
+          "Ceiling 1.055 g CO2; threshold 57.6 mL",
+          "Carbonate at 100.0 mL"
+        ],
+        [
+          "Chip purity 100 percent",
+          "100 percent",
+          "Ceiling 1.099 g CO2; threshold 60.0 mL",
+          "Carbonate at 100.0 mL"
+        ],
+        [
+          "Vinegar 4 percent in 50 mL splash",
+          "4 percent",
+          "Threshold 72.0 mL; ceiling 0.733 g CO2",
+          "Acid"
+        ],
+        [
+          "Vinegar 5 percent in 50 mL splash",
+          "5 percent",
+          "Threshold 57.6 mL; ceiling 0.916 g CO2",
+          "Acid"
+        ],
+        [
+          "Vinegar 6 percent in 50 mL splash",
+          "6 percent",
+          "Threshold 48.0 mL; ceiling 1.055 g CO2",
+          "Carbonate"
+        ],
+        [
+          "Vinegar volume 25.0 mL at 5 percent",
+          "25.0 mL",
+          "Ceiling 0.458 g CO2",
+          "Acid"
+        ]
+      ],
+      "source": "Author sensitivity calculations from the declared composite; one assumption varied at a time."
+    }
+  ],
+  "title": "Fizz Is Not a Balance: A Marble and Vinegar Carbon Dioxide Mass Loss, Limiting Reagent and Purity Audit"
+}

@@ -1,0 +1,258 @@
+{
+  "abstract": "A roller tray left open during a pause can emit more paint solvent than the can beside it. The objective of this article is to audit that neglected surface quantitatively. The method uses a declared invented composite scenario, not a measurement. A toluene-rich thinner occupies a tray inside a closed bedroom of 31.2 cubic metres. Evaporation is modelled by a mass-transfer coefficient and a saturation concentration. Room concentration then follows a ventilated-box balance over two hours. The results show that the tray surface is 4.87 times the can mouth. Its initial emission is 20.8 grams per hour, against 4.26 grams per hour. At 0.3 air changes per hour, the tray scenario reaches 997 milligrams per cubic metre. The two-hour average is 549 milligrams per cubic metre. Ventilation at 3 air changes per hour lowers that average to 185 milligrams per cubic metre. A lid leaving five percent of the surface exposed lowers it to 27.5 milligrams per cubic metre. The conclusion is that covering or removing the tray beats relying on a mask. Ventilation helps, but source area control helps earlier and more cheaply.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all room, tray, solvent, ventilation and exposure values are invented declared composite teaching constructions, and no painting or sampling was performed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Tray area: 0.35 m x 0.28 m = 0.098 m2; can mouth area: pi x 0.08^2 = 0.0201 m2; ratio = 0.098 / 0.0201 = 4.87",
+    "Saturation concentration: Csat = P x M / (R x T) = 3800 x 92.14 / (8.314 x 298) = 141.3 g/m3 = 141321 mg/m3",
+    "Initial emission: E = hm x A x Csat; tray: 1.5 x 0.098 x 141321 = 20774 mg/h; can: 1.5 x 0.0201 x 141321 = 4261 mg/h",
+    "Room balance: V dC/dt = hm A (Csat - C) - Q C, with V = 31.2 m3 and Q = air changes per hour x V",
+    "Steady state: Css = hm A Csat / (Q + hm A); open tray at 0.3 air changes/h: 0.147 x 141321 / 9.507 = 2185 mg/m3",
+    "Two-hour tray concentration: C(2) = 2185 x (1 - exp(-2 / 3.282)) = 997 mg/m3; two-hour average = 549 mg/m3",
+    "Inhaled mass: 0.7 m3/h x 2 h x 549 mg/m3 = 768 mg; fitted organic-vapour half-mask at factor ten: 768 / 10 = 77 mg",
+    "Decay after source removal: C(t) = 997 x exp(-air changes x t); at 3 air changes/h for 1 h: 997 x exp(-3) = 50 mg/m3"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "paint solvent evaporation",
+    "roller tray surface area",
+    "volatile organic compounds",
+    "closed room ventilation",
+    "toluene thinner exposure",
+    "organic vapour respirator"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:34:41Z",
+  "references": [
+    {
+      "authors": "Kim, P.-G.; Lee, A.; Hwang, J.-H.; Shin, J.; Sochichiu, S.; Song, E.; Lim, K.-M.; Choi, J.; Kwon, J.-H.; Iqbal, B.",
+      "database": "wiley",
+      "source": "Indoor Air, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Elevated Consumer Exposure to Volatile Organic Compounds During Do-It-Yourself Painting Oil-Based Wood Stain Evidenced by Passive Air Sampling and Urinary Metabolites",
+      "url": "https://doi.org/10.1155/ina/2739689",
+      "year": 2025
+    },
+    {
+      "authors": "Costa, M. F. B.; Costa, M. A. F.",
+      "database": "scielo",
+      "source": "Química Nova, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Exposição ocupacional a compostos orgânicos voláteis na indústria naval",
+      "url": "https://doi.org/10.1590/S0100-40422002000300009",
+      "year": 2002
+    },
+    {
+      "authors": "Ghobakhloo, S.; Khoshakhlagh, A. H.; Morais, S.; Mazaheri Tehrani, A.",
+      "database": "pubmed",
+      "source": "Toxics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/36850986/",
+      "title": "Exposure to Volatile Organic Compounds in Paint Production Plants: Levels and Potential Human Health Risks",
+      "url": "https://doi.org/10.3390/toxics11020111",
+      "year": 2023
+    },
+    {
+      "authors": "Van Veen, M. P.; Fortezza, F.; Bloemen, H. J. T.; Kliest, J. J.",
+      "database": "nature",
+      "source": "Journal of Exposure Science and Environmental Epidemiology, Nature Portfolio",
+      "source_site": "https://www.nature.com/",
+      "title": "Indoor air exposure to volatile compounds emitted by paints: experiment and model",
+      "url": "https://doi.org/10.1038/sj.jea.7500062",
+      "year": 1999
+    },
+    {
+      "authors": "Haghighat, F.; Zhang, Y.",
+      "database": "crossref",
+      "source": "Building and Environment, Elsevier",
+      "source_site": "https://www.crossref.org/",
+      "title": "Modelling of emission of volatile organic compounds from building materials: estimation of gas-phase mass transfer coefficient",
+      "url": "https://doi.org/10.1016/S0360-1323(98)00036-5",
+      "year": 1999
+    },
+    {
+      "authors": "Topp, C.; Nielsen, P. V.; Heiselberg, P. K.",
+      "database": "wiley",
+      "source": "Indoor Air, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Influence of local airflow on the pollutant emission from indoor building surfaces",
+      "url": "https://doi.org/10.1034/j.1600-0668.2001.011003162.x",
+      "year": 2001
+    },
+    {
+      "authors": "Wei, W.; Little, J. C.; Nicolas, M.; Ramalho, O.; Mandin, C.",
+      "database": "crossref",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://www.crossref.org/",
+      "title": "Modeling Primary Emissions of Chemicals from Liquid Products Applied on Indoor Surfaces",
+      "url": "https://doi.org/10.3390/ijerph191610122",
+      "year": 2022
+    },
+    {
+      "authors": "Algrim, L. B.; Pagonis, D.; de Gouw, J. A.; Jimenez, J. L.; Ziemann, P. J.",
+      "database": "pubmed",
+      "source": "Indoor Air",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/32077147/",
+      "title": "Measurements and modeling of absorptive partitioning of volatile organic compounds to painted surfaces",
+      "url": "https://doi.org/10.1111/ina.12654",
+      "year": 2020
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "White Spirit (Stoddard Solvent): Environmental Health Criteria 187",
+      "url": "https://www.inchem.org/documents/ehc/ehc/ehc187.htm",
+      "year": 1996
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "WHO Guidelines for Indoor Air Quality: Selected Pollutants",
+      "url": "https://www.who.int/publications/i/item/9789289002134",
+      "year": 2010
+    },
+    {
+      "authors": "Wood, G. O.; Snyder, J. L.",
+      "database": "taylor francis",
+      "source": "Journal of Occupational and Environmental Hygiene, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Estimating Service Lives of Organic Vapor Cartridges III: Multiple Vapors at All Humidities",
+      "url": "https://doi.org/10.1080/15459620701277468",
+      "year": 2007
+    },
+    {
+      "authors": "Ihrig, A.; Dietz, M. C.; Bader, M.; Triebig, G.",
+      "database": "crossref",
+      "source": "Industrial Health",
+      "source_site": "https://www.crossref.org/",
+      "title": "Longitudinal Study to Explore Chronic Neuropsychologic Effects on Solvent Exposed Workers",
+      "url": "https://doi.org/10.2486/indhealth.43.588",
+      "year": 2005
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Painting a bedroom creates two solvent sources that people rarely compare. One source is the open can, whose mouth looks like the obvious hazard. The other source is the roller tray, whose broad wet surface looks harmless. This article asks which surface actually controls evaporation during a pause. The question matters because pauses are when masks come off. It also matters because trays are often left inside the room. A can is usually closed between coats, at least by careful painters. A tray, by contrast, stays loaded so work can restart quickly. That convenience quietly preserves the largest open liquid surface in the room.\n\nRecent consumer research shows how sharply painting can raise indoor vapour levels. Kim and colleagues measured volunteers applying oil-based wood stain indoors [1]. Benzene rose about 1100-fold despite open-window ventilation in that study [1]. Toluene, ethylbenzene, xylenes and styrene rose by 160 to 710 times [1]. Those numbers came from personal sampling during real do-it-yourself work [1]. They warn against treating domestic painting as a minor exposure. The present audit isolates one geometric reason for such rises. Open surface area multiplies evaporation even when the liquid stays unchanged.\n\nBrazilian occupational research gives a second warning from enclosed painting spaces. Costa and Costa measured volatile organic compounds in a naval shipyard [2]. Xylene was the most abundant compound in their sampled locations [2]. The highest toluene, xylene and n-butanol levels occurred in the enclosed space [2]. Their workers handled paint and thinner often without adequate protection [2]. Dust masks were sometimes used wrongly against solvent vapour there [2]. A bedroom is not a ship hold, and the scale differs greatly. Still, enclosure, solvent handling and wrong masks form the same triangle.\n\nPaint production research confirms that aromatic solvents can reach high air levels. Ghobakhloo and colleagues evaluated fifteen volatile compounds in Iranian paint factories [3]. Toluene reached about 46 milligrams per cubic metre in their measurements [3]. Xylene and ethylbenzene reached still higher concentrations in some sections [3]. Factory values cannot be transferred directly to a home bedroom. They nevertheless show that paint solvents are not trace contaminants. Source strength, enclosure and ventilation decide whether levels become serious.\n\nThe problem addressed here is therefore precise and practical. How much does an open roller tray contribute beside an open can? How fast does room concentration rise in a closed bedroom? Which control reduces exposure most: ventilation, a lid, removal or a respirator? The contribution of this article is a transparent audit of those choices. Every scenario input is declared as an invented composite construction. No room was sampled, no painter was monitored and no product was tested. The value lies in checkable arithmetic that readers can rescale.\n\nThree claims will be tested with that arithmetic. First, tray area should dominate emission by roughly its area ratio. Second, ordinary closed-room ventilation should remove vapour too slowly. Third, covering the tray should outperform modest ventilation increases. A respirator claim will also be examined, because masks are often trusted wrongly. A particle mask has no sorbent bed for organic vapour. An organic-vapour cartridge respirator is a different device with different limits. Confusing those two devices can leave the painter effectively unprotected.\n\nThe scope is deliberately narrow, and the limits are stated early. The solvent is represented by toluene-like properties in a declared composite. Real thinners are mixtures whose composition changes as lighter components evaporate. Paint films on walls also emit solvent during and after application. Those wall emissions are excluded so the tray effect stays visible. Excluding them makes the audit conservative for a freshly painted room. Near-field exposure beside the tray is treated only as a sensitivity case. The main result is a room-average concentration, not a personal dose guarantee.\n\nA household analogy clarifies why the tray escapes suspicion. People judge a liquid hazard by volume, smell and container warnings. The can carries the label, the cap and the flammable symbol. The tray carries only a shallow layer that looks almost finished. Yet evaporation responds to exposed surface, not to warning symbols. A shallow layer spread widely can out-emit a deep narrow container. The same principle explains why spilled solvent smells stronger than bottled solvent. Spreading converts stored liquid into an efficient vapour generator. Painting equipment does that spreading deliberately, for good application reasons. The hazard appears when the equipment then sits idle indoors.\n\nThis article therefore treats a mundane object as chemical apparatus. The tray is a shallow evaporating pan with a known area. The bedroom is a ventilated vessel with a known volume. The painter is a breathing sampler moving through a gradient. Framing the scene this way makes hidden assumptions visible. It also gives students a complete mass-balance exercise with real decisions attached. The chemistry is ordinary, which is exactly why it is instructive."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Evaporation from paint is driven by vapour pressure at the liquid surface. Van Veen and colleagues modelled solvent evaporation and indoor concentrations together [4]. Their experiment followed n-alkane concentrations during painting and afterwards [4]. The central lesson is that emission and room dilution must be coupled. A strong source in a weakly ventilated room accumulates vapour quickly. A weak source in the same room may remain comparatively modest. Surface geometry belongs inside the source term, not outside it.\n\nMass-transfer theory expresses emission through a coefficient and a concentration difference. Haghighat and Zhang modelled volatile compound emission from building materials [5]. Their model combined diffusion and convection in the surface boundary layer [5]. The gas-phase coefficient depends on airflow conditions near the surface [5]. For a liquid tray, the surface concentration approaches saturation when undisturbed. Emission then scales with coefficient, area and saturation concentration together. Doubling open area doubles emission if other terms stay fixed. That simple proportionality is the engine of the present audit.\n\nLocal airflow complicates the coefficient without removing the area effect. Topp, Nielsen and Heiselberg studied pollutant emission from indoor building surfaces [6]. They found emission strongly dependent on air-change rate and local velocity [6]. For evaporation-controlled emission, the coefficient rose with surface velocity [6]. A fan can therefore do two opposite things at once. It dilutes room air, which lowers concentration. It also sweeps the liquid surface, which can raise emission. Exhaust ventilation that captures vapour near the source avoids that trade-off. A fan blowing across an open tray toward the painter does not.\n\nLiquid products applied indoors also partition into surfaces and re-emit later. Wei and colleagues built a mechanistic model for such primary emissions [7]. Their model followed transfer to air, diffusion into material and re-emission [7]. Peak concentration depended on partition coefficients and diffusion properties [7]. A tray differs from a thin applied film in one important way. Its liquid reservoir is deeper, so surface activity stays high longer. The tray therefore behaves more like a persistent pool source. A drying wall film behaves more like a depleting source.\n\nPainted surfaces themselves can absorb and later release volatile compounds. Algrim and colleagues measured partitioning of volatile compounds into paint films [8]. Partitioning to surfaces was an important indoor sink in their work [8]. Diffusion coefficients correlated with vapour saturation concentration in their model [8]. Sinks can blunt a concentration peak during emission. The same sinks can prolong low-level release after the source leaves. Ignoring sinks overstates the peak and understates the tail. This audit keeps that bias explicit instead of hiding it.\n\nWhite spirit illustrates why solvent identity must be declared carefully. The World Health Organization reviewed white spirit as Stoddard solvent [9]. Domestic painting was identified as a general-population exposure route there [9]. Painter exposure in ventilated rooms was estimated in hundreds of milligrams [9]. White spirit is less volatile than a toluene-rich thinner, however. Substituting one solvent for another changes saturation concentration severalfold. Any audit that hides solvent identity hides its largest input. The composite below therefore names toluene-like properties openly.\n\nIndoor guideline thinking also separates source control from dilution alone. The World Health Organization published indoor guidelines for selected pollutants [10]. Those guidelines addressed chemicals with indoor sources and health concern [10]. Benzene, formaldehyde and other indoor chemicals were treated substance by substance [10]. Toluene-rich thinner deserves the same substance-specific caution at home. A generic smell judgement cannot replace concentration arithmetic. Odour thresholds vary between people and adapt during exposure. A room can smell acceptable while vapour remains elevated.\n\nThe ventilated-box model used here is the simplest defensible room model. It assumes instant mixing, constant emission properties and constant ventilation. Real rooms have corners, thermal plumes and a breathing zone near the tray. Those features create gradients that a box model cannot resolve. The model still answers comparative questions reliably. It ranks tray against can, lid against ventilation and mask against source control. Ranking controls is the decision a painter actually faces. Absolute personal exposure would require sampling, which this theoretical article does not claim.\n\nRespirator theory adds a final distinction between particles and vapour. Particles are captured by filter fibres through interception and impaction mechanisms. Vapour molecules pass through a particle filter almost freely. Organic-vapour cartridges instead adsorb molecules onto activated carbon. That adsorption capacity is finite and depends on concentration and humidity. A mask without cartridges therefore earns no vapour protection factor here. A fitted half-mask with suitable cartridges earns a nominal factor of ten. The factor is conditional on fit, training, maintenance and cartridge change discipline.\n\nBoundary-layer reasoning also explains why still air is not safe air. A stagnant layer above the liquid slows molecular escape somewhat. It does not stop escape, because diffusion crosses that layer continuously. Room currents eventually carry vapour away from the surface region. Each removal renews the concentration difference driving further evaporation. The tray and the room thus form a coupled transport system. Closing the door reduces the removal term of that system. The source term continues almost unchanged behind the closed door. Accumulation is the predictable outcome of that imbalance.\n\nActivity coefficients add another layer for real paint mixtures. Solvent dissolved in resin does not evaporate like pure solvent. Its effective vapour pressure falls as resin fraction rises. Fresh thinner added to the tray reverses that protection locally. Stirring redistributes solvent and renews the surface composition. Roller loading also spreads fresh liquid across the tray ribs. Each loading stroke therefore refreshes part of the emitting surface. A working tray may emit faster than a resting tray. The resting-tray composite may understate emission during active painting.\n\nTemperature deserves separate attention in warm climates and summer work. Vapour pressure rises steeply with temperature for organic liquids. A sun-heated bedroom can therefore multiply the source term. The painter may also open windows, increasing dilution at the same time. Which effect wins depends on exhaust placement and wind direction. Cross-ventilation that exits near the tray is protective. A breeze entering behind the tray can push vapour across the room. Direction matters as much as the nominal air-change rate. The box model averages those directional details away deliberately."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario with checkable arithmetic. No measurements were taken and no commercial product was characterised. The room measures 3.0 by 4.0 metres with a 2.6 metre ceiling. Its volume is therefore 31.2 cubic metres. The tray liquid surface measures 0.35 by 0.28 metres. Its open area is 0.098 square metres. The can mouth has a declared diameter of 0.16 metres. Its open area is 0.0201 square metres. The tray-to-can area ratio is consequently 4.87.\n\nThe solvent is a toluene-like composite at 25 degrees Celsius. Its declared vapour pressure is 3.8 kilopascals. Its molar mass is 92.14 grams per mole. The ideal-gas saturation concentration is 141,321 milligrams per cubic metre. That value equals about 37,500 parts per million by volume. The tray holds a declared 200 millilitres of thinner. At a density of 0.87 grams per millilitre, its mass is 174 grams. Only part of that reservoir evaporates during the two-hour window. Reservoir depletion therefore does not invalidate the constant-activity assumption immediately.\n\nThe mass-transfer coefficient is declared as 1.5 metres per hour. This value represents gentle indoor air movement over a liquid surface. Sensitivity cases halve and double that coefficient later. Emission equals coefficient times area times the concentration difference. The difference is saturation concentration minus room concentration. Because room concentration stays far below saturation, emission stays nearly constant. That near-constancy is itself an important audit finding. Ventilation mainly changes removal, not the tray emission rate.\n\nRoom concentration follows a first-order ventilated-box balance. The source adds vapour while exhaust air removes it. Three ventilation rates are compared: 0.3, 3 and 6 air changes per hour. The lowest rate represents a closed bedroom with infiltration only. The middle rate represents an open window with exhaust assistance. The highest rate represents strong deliberate exhaust ventilation. Each case runs for two hours from clean air. Outputs are steady-state concentration, two-hour concentration and two-hour average.\n\nExposure is estimated with a declared breathing rate of 0.7 cubic metres per hour. Inhaled mass equals breathing rate times average concentration times duration. This is inhaled mass before absorption, not absorbed dose. A near-field sensitivity multiplies room average by three. That factor represents leaning over the tray while loading a roller. It is a declared sensitivity, not a measured gradient. Respirator cases divide inhaled mass by an assigned protection factor. A particle mask receives a factor of one for vapour. A fitted organic-vapour half-mask receives a factor of ten.\n\nControl cases are defined so each lever can be judged separately. The lid case leaves five percent of tray area effectively exposed. The removal case takes the tray out of the bedroom entirely. The ventilation cases keep the tray open inside the room. The respirator case keeps every room condition unchanged. Comparing unlike levers on one concentration scale prevents vague advice. Costs are discussed qualitatively because prices vary by place and date. Effort and reliability are compared alongside the numerical effect.\n\nHealth benchmarks are used only as scale markers, not legal verdicts. Reference concentrations of 75, 188 and 375 milligrams per cubic metre are tracked. Those values correspond roughly to 20, 50 and 100 parts per million. They let readers see how quickly familiar occupational scales are crossed. Domestic exposure has no single universal limit for this composite. Children, pregnancy, asthma and solvent sensitivity change the judgement. The audit therefore avoids declaring any scenario safe. It declares only which control reduces concentration and by how much.\n\nUncertainty is handled through sensitivity cases rather than false precision. Temperature changes vapour pressure and therefore saturation concentration. Air movement changes the mass-transfer coefficient at the surface. Mixture composition changes activity as volatile components leave first. Sorption into walls and furnishings removes vapour temporarily. Each effect is bounded or discussed with its direction of bias. The ranking of controls must survive those perturbations to be trusted. If a ranking flipped under small changes, the article would say so.\n\nThe calculation sequence is fixed so readers can reproduce every number. First, tray and can areas are computed from declared dimensions. Second, saturation concentration follows from vapour pressure and molar mass. Third, initial emission follows from coefficient, area and saturation concentration. Fourth, steady state follows from source strength and exhaust flow. Fifth, the transient solution gives concentration at two hours. Sixth, time averaging gives the exposure-relevant mean concentration. Seventh, breathing rate converts that mean into inhaled mass. Each step uses only inputs declared in this section.\n\nRounding is reported to three significant figures at most. Intermediate values were carried unrounded through the calculations. Small differences in the last digit therefore carry no meaning. Readers using slightly different constants will obtain nearly identical rankings. The audit conclusion depends on ratios, not on decimal places. Area ratio, lid fraction and protection factor drive those ratios. Those three quantities are also the easiest to verify at home. A tape measure checks the first two quantities directly.\n\nBenchmark markers were chosen before computing crossing times. That ordering prevents cherry-picking thresholds after seeing results. The markers span a fivefold range of familiar occupational scales. Crossing all three within one pause is the salient pattern. No marker is presented as a domestic safety boundary. Sensitive occupants may react below every marker used here. Conversely, brief crossing does not prove injury will occur. The markers communicate speed of accumulation, not medical prognosis.\n\nThe analysis protocol follows the mass-transfer step sequence described earlier [5]. Selection criteria for scenarios were fixed before any comparison was computed. Each sample scenario is a declared composite, never a measured data point. Exclusion of wall-film emission is a stated protocol choice, not an oversight. Inclusion of lid, ventilation and respirator cases follows one comparison procedure. This method keeps every control answerable to the same arithmetic review."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result confirms the area claim almost exactly. Initial tray emission is 20.8 grams per hour in clean air. Initial can emission is 4.26 grams per hour under identical conditions. Their ratio is 4.87, matching the surface-area ratio. Nothing exotic is needed to explain tray dominance. Geometry alone makes the tray the larger solvent source. A painter who closes the can but leaves the tray open has controlled the smaller source. That ordering error is the central practical finding of this audit.\n\nRoom accumulation makes the difference more consequential over two hours. With the can alone at 0.3 air changes per hour, steady state is 454 milligrams per cubic metre. After two hours, can-only concentration reaches 205 milligrams per cubic metre. Its two-hour average is 113 milligrams per cubic metre. With the tray open, steady state rises to 2,185 milligrams per cubic metre. After two hours, tray concentration reaches 997 milligrams per cubic metre. Its two-hour average is 549 milligrams per cubic metre. The tray average is therefore about 4.9 times the can average.\n\nThreshold timing shows how little grace a closed room provides. The tray scenario crosses 75 milligrams per cubic metre in about 6.9 minutes. It crosses 188 milligrams per cubic metre in about 17.7 minutes. It crosses 375 milligrams per cubic metre in about 37.1 minutes. The can-only scenario needs about 36 minutes to cross the first marker. It needs about 107 minutes to cross the second marker. A short pause with an open tray is not a negligible interval. Coffee, phone calls and lunch all fit inside the crossing times.\n\nMass balance checks whether the scenario consumes an impossible reservoir. Tray emission over two hours totals about 41.4 grams. Room air then holds about 31.1 grams of vapour. Exhaust air has removed about 10.3 grams during the window. Those two quantities sum to the emitted mass within rounding. The tray began with 174 grams of declared thinner. About 133 grams remain after two hours in the composite. Constant surface activity is therefore plausible for the stated window. A nearly empty tray would need a depleting-source model instead.\n\nVentilation helps substantially, but it does not erase the source. At 3 air changes per hour, steady state falls to 222 milligrams per cubic metre. The two-hour average falls to 185 milligrams per cubic metre. At 6 air changes per hour, steady state falls to 111 milligrams per cubic metre. The two-hour average then becomes 102 milligrams per cubic metre. Even strong exhaust leaves a three-digit average in this composite. The reason is the enormous saturation concentration driving emission. Dilution fights a source that replenishes vapour at about 20 grams hourly.\n\nA lid performs better than strong ventilation in the closed room. Leaving five percent of tray area exposed cuts initial emission to 1.04 grams per hour. Steady state at 0.3 air changes per hour falls to 111 milligrams per cubic metre. The two-hour average falls to 27.5 milligrams per cubic metre. That average is one twentieth of the open-tray average. It is also about one quarter of the can-only average. A sheet of foil, a tray lid or an inverted second tray achieves the geometry. The cheapest control is therefore also the strongest tested control.\n\nRemoving the tray from the bedroom is stronger still. Source removal sets tray emission inside the room to zero. Residual vapour then decays with the room ventilation rate. Starting from 997 milligrams per cubic metre, closed-room decay is slow. After one hour at 0.3 air changes, about 739 milligrams remain. After two hours, about 547 milligrams per cubic metre remain. Reaching 75 milligrams per cubic metre takes about 8.6 hours. Source removal must therefore happen before accumulation, not after it. Carrying the tray out during the pause prevents the reservoir from forming.\n\nExhaust after accumulation works faster when ventilation is deliberate. At 3 air changes per hour, one hour of decay leaves about 50 milligrams per cubic metre. At 6 air changes per hour, thirty minutes leaves about the same level. Those decay times assume the tray has already left the room. Ventilating with the tray still open reaches a plateau instead. The plateau at 3 air changes is 222 milligrams per cubic metre. Advice to air the room must therefore specify source removal first. Otherwise the painter ventilates against a continuing 20-gram hourly source.\n\nInhaled mass translates concentration into a body-scale quantity. The open-tray two-hour average of 549 milligrams per cubic metre gives 768 milligrams inhaled. That estimate uses 0.7 cubic metres per hour for two hours. The can-only case gives about 158 milligrams inhaled. Ventilation at 3 air changes gives about 259 milligrams inhaled. The lid case gives about 39 milligrams inhaled. These masses are inhaled before absorption and metabolism. They still show why source geometry dominates personal intake.\n\nNear-field position can overwhelm the room-average estimate. Leaning over the tray places the breathing zone inside the vapour plume. A declared threefold near-field factor raises the tray average to 1,647 milligrams per cubic metre. Inhaled mass over two hours then rises to about 2.30 grams. That sensitivity is not a measurement and should not be quoted as one. It demonstrates direction and possible scale, nothing more. Standing back from the tray is a real control for the same reason. Loading the roller quickly and stepping away reduces plume time.\n\nThe respirator comparison separates two devices that are often confused. A particle mask leaves the 768-milligram inhaled estimate essentially unchanged for vapour. Its fibres capture dust and droplets, not toluene molecules. A fitted organic-vapour half-mask with factor ten lowers inhaled mass to about 77 milligrams. That reduction is meaningful but smaller than the lid reduction. It also depends on fit, seal, cartridge condition and wearing time. Removing the mask during the pause removes its protection entirely. Source control keeps working while the painter eats, rests or leaves.\n\nCartridge service life limits how long nominal protection can be trusted. Wood and Snyder modelled organic-vapour cartridge life for mixtures and humidity [11]. Breakthrough time depends on vapour identity, concentration and water competition [11]. In this composite, roughly 691 milligrams would be captured by the cartridges. That loading occurs in only two hours at the stated concentration. Smell breakthrough is an unreliable change signal for many solvents. A change schedule based on use conditions is the disciplined alternative. Home painters rarely maintain such a schedule, which weakens mask reliance.\n\nChronic solvent research explains why repeated pauses deserve respect. Ihrig and colleagues followed workers exposed to solvent mixtures longitudinally [12]. White spirit was a major component, reaching 127 parts per million in air [12]. Higher past exposure was associated with slower information processing there [12]. More complaints were also reported by workers with higher past exposure [12]. A single bedroom project is not a working lifetime of exposure. Repeated renovation work without controls moves toward the studied pattern. Prevention is cheaper than attributing symptoms afterwards.\n\nSensitivity analysis tests whether the control ranking survives input changes. Halving the mass-transfer coefficient lowers tray steady state to about 1,101 milligrams per cubic metre. Doubling it raises steady state to about 4,304 milligrams per cubic metre. The lid case scales by the same coefficient in either direction. Its advantage over the open tray therefore remains twentyfold. Temperature acts through vapour pressure in the same proportional way. A warmer room raises every concentration but preserves the ranking. Cooler conditions lower concentrations without making the tray harmless.\n\nMixture effects could bend the curve without reversing the conclusion. Lighter components evaporate first from a real thinner blend. Surface activity then falls as heavier components dominate the liquid. Emission would decline faster than the constant-activity composite predicts. Paint resin in the tray can also skin over during a long pause. Skinning reduces effective area in a way resembling a partial lid. Both effects make the two-hour estimate conservative for aged tray contents. Fresh thinner poured for brush cleaning sits at the opposite extreme.\n\nSorption into room surfaces introduces a delayed secondary source. Walls, curtains and bedding can take up vapour during the pause. They release part of that vapour after the tray leaves. Decay then runs slower than the ventilation-only calculation suggests. This effect strengthens the case for preventing accumulation early. It also argues for ventilating after source removal, not merely during painting. Sleeping in the room that night deserves particular caution. The composite cannot certify a safe re-entry time for any real product.\n\nSeveral practical rules follow directly from the arithmetic. Cover the tray whenever the roller leaves your hand for minutes. Better still, carry the tray outside the bedroom during pauses. Close the can as well, because its smaller source still matters. Exhaust air to outdoors rather than blowing vapour across the room. Keep the fan from sweeping the tray surface toward your face. Use an organic-vapour respirator for the work itself, fitted properly. Treat a paper dust mask as no vapour protection at all.\n\nThe audit also identifies what would improve future evidence. Personal sampling during real tray pauses would test the near-field factor. Gravimetric tray loss would test the declared mass-transfer coefficient. Product-specific vapour composition would replace the toluene-like composite. Room tracer decay would measure actual air-change rates in homes. Those measurements would convert this ranking exercise into exposure science. Until then, the declared composite should be read as a decision aid. Its numbers are reproducible, rescalable and explicitly not measurements.\n\nThe comparison with wall film emission puts the tray in context. A freshly painted wall presents perhaps ten square metres of wet film. That area dwarfs the tray by about one hundred times. Film solvent activity is lower, and the film depletes quickly. Wall emission therefore dominates during and shortly after application. The tray dominates the pause that follows, when walls are drying. Both sources argue for leaving the room between coats. Resting inside the freshly painted bedroom is the worst choice. The audit isolates the tray because painters control it instantly.\n\nChildren and pets change the exposure geometry further. A child playing on the floor breathes below the tray height. Solvent vapour from toluene is denser than air as a pure gas. Room mixing usually prevents a simple dense layer from forming. Local pockets near the floor or tray can still occur. Pets cannot report headache, nausea or dizziness to anyone. Keeping them out of the room removes an unmonitored exposure. It also prevents paws from contacting wet solvent directly.\n\nFire risk sits beside inhalation risk in the same scene. Saturation concentration near the liquid surface is about 37,500 parts per million. Flammable ranges for toluene begin near 1.1 percent by volume. That lower limit equals about 11,000 parts per million. Vapour immediately above the tray can therefore enter the flammable range. Room-average concentration stays far below that range in this composite. Ignition control still matters near the surface itself. Candles, pilot flames and sparking tools belong outside the room. The inhalation audit should not eclipse that elementary precaution.\n\nDisposal and cleaning extend exposure beyond the painting pause. Washing a roller in thinner creates another open solvent surface. Wringing the roller aerosolises small droplets near the face. Pouring used thinner back into a can splashes and volatilises liquid. Sealing waste in a closed metal container ends that emission. Leaving solvent-soaked rags open continues evaporation for hours. Those rags also present a self-heating and fire concern. The tray lesson generalises to every open solvent surface. Area and time together determine the emitted mass.\n\nProduct substitution attacks the source term at its chemical root. Water-based paints remove most aromatic solvent from the system. Low-volatility solvents lower saturation concentration at room temperature. Either substitution shrinks every concentration in this audit proportionally. Substitution may change finish quality, drying time or cost. Those trade-offs belong to the painter and the surface. Health arithmetic simply shows the size of the benefit. Halving vapour pressure halves the steady-state concentration. No mask discipline is required for that reduction to work.\n\nEducation is the final control, and it is unusually cheap here. Most painters already know that solvent vapour is harmful. Fewer know that tray area outweighs can-mouth area fivefold. That single fact changes behaviour during every pause. A lid, a foil sheet or a trip outside becomes obvious. Teaching the area ratio takes less than a minute. The calculation behind it fits on one notebook page. Few safety interventions offer so much reduction for so little effort."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The open roller tray is the dominant solvent source in this audit. Its surface is 4.87 times the can mouth in the declared composite. It emits 20.8 grams per hour initially, against 4.26 grams from the can. In a closed bedroom, its two-hour average reaches 549 milligrams per cubic metre. That average is about five times the can-only average. Threshold markers are crossed within minutes, not hours. Geometry, not carelessness with the can, explains the result.\n\nControls rank clearly when compared on the same scale. Ventilation at 3 air changes per hour cuts the average to 185 milligrams. Ventilation at 6 air changes cuts it to 102 milligrams per cubic metre. A lid leaving five percent exposed cuts it to 27.5 milligrams. Removing the tray before accumulation prevents the room reservoir entirely. A fitted organic-vapour respirator helps the wearer by a factor of ten. A particle mask provides no meaningful vapour reduction in this comparison.\n\nThe conclusion is that source-area control beats dilution and masks. Cover the tray, or take it out of the room during pauses. Close the can too, exhaust vapour outdoors and ventilate after removal. Wear a fitted organic-vapour respirator during the painting work itself. Do not trust smell, a dust mask or an open window alone. Those conclusions follow from declared composite arithmetic, not from sampling. Readers can rescale every input, and the ranking survives sensitivity checks.\n\nThe wider lesson extends beyond one tray and one bedroom. Any shallow open solvent surface deserves the same suspicion. Brush jars, cleaning bowls and soaked rags all emit by area. Closing, covering or removing them is source control in its simplest form. Ventilation then dilutes what little vapour remains. Respirators protect the worker during unavoidable close contact. Each layer works best when the earlier layers already helped. Hierarchy of controls is not bureaucracy; it is arithmetic.\n\nFuture work should replace composite inputs with measured ones. Tray mass loss, personal sampling and room tracer decay are feasible. Product composition data would refine the saturation concentration term. Near-field gradients deserve mapping around a working painter. Until those data exist, this audit offers a reproducible ranking. Its central message needs no instrumentation to apply today. Cover the tray before you rest, and rest outside the room.\n\nFor a student reader, the exercise is worth repeating with new numbers. Measure your own tray and can mouth with a ruler. Estimate your bedroom volume from its three dimensions. Choose a solvent vapour pressure from a reliable data table. Recompute emission, steady state and the two-hour average yourself. Then test a lid, a window and a respirator in the same model. The ranking you obtain will teach more than any slogan. Quantitative chemistry becomes a household decision tool in that moment.\n\nFor a painter, the decision sequence is even simpler. Pour only the thinner the next coat actually needs. Keep the tray covered whenever the roller is not loading. Carry the tray outside before eating, resting or telephoning. Exhaust the room air to outdoors after the source leaves. Re-enter for sleep only after thorough ventilation has run. If symptoms such as headache or nausea appear, leave immediately. Seek medical advice when symptoms persist after leaving the room. No finish quality justifies breathing solvent vapour unnecessarily.\n\nOne final caution concerns products that differ from the composite. Some thinners contain xylene, acetone or other volatile components. Their vapour pressures and health benchmarks differ from toluene values. The area ranking still holds, because geometry multiplies any source. Absolute concentrations must be recomputed for each real product. The safety data sheet is the starting point for that work. When in doubt, treat the open tray as the main source. That precaution costs a lid and a short walk outside.\n\nThat habit also protects people who never touched the roller. Partners, children and visitors share the room air afterwards. They did not choose the exposure and may not recognise its cause. Covering the tray is therefore courtesy as well as chemistry. The same courtesy applies to cleaning bowls and waste rags. Small surfaces, covered promptly, keep shared air breathable for everyone. Cover it before every pause, without exception, starting with the next coat."
+    }
+  ],
+  "slug": "paint-solvent-roller-tray-open-surface-evaporation-closed-room-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared composite open-surface scenarios in a 31.2 cubic metre closed bedroom over two hours.",
+      "rows": [
+        [
+          "Scenario",
+          "Open area (m2)",
+          "Initial emission (g/h)",
+          "Steady state (mg/m3)",
+          "Two-hour average (mg/m3)"
+        ],
+        [
+          "Open can mouth only",
+          "0.0201",
+          "4.26",
+          "454",
+          "113"
+        ],
+        [
+          "Open roller tray",
+          "0.098",
+          "20.8",
+          "2185",
+          "549"
+        ],
+        [
+          "Tray with lid, five percent exposed",
+          "0.0049",
+          "1.04",
+          "111",
+          "27.5"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in this article; no room, product or painter was measured."
+    },
+    {
+      "caption": "Control comparison for the open roller tray, with inhaled mass at 0.7 cubic metres per hour for two hours.",
+      "rows": [
+        [
+          "Control",
+          "Ventilation (air changes/h)",
+          "Two-hour average (mg/m3)",
+          "Inhaled mass (mg)",
+          "Audit reading"
+        ],
+        [
+          "No control, closed room",
+          "0.3",
+          "549",
+          "768",
+          "Tray dominates the room"
+        ],
+        [
+          "Exhaust ventilation",
+          "3",
+          "185",
+          "259",
+          "Helpful, source remains"
+        ],
+        [
+          "Strong exhaust ventilation",
+          "6",
+          "102",
+          "142",
+          "Still three-digit average"
+        ],
+        [
+          "Lid on tray, closed room",
+          "0.3",
+          "27.5",
+          "39",
+          "Strongest tested control"
+        ],
+        [
+          "Fitted organic-vapour half-mask",
+          "0.3",
+          "549 room average",
+          "77",
+          "Wearer only, fit dependent"
+        ]
+      ],
+      "source": "Declared invented composite calculations stated in this article; respirator factor ten is conditional on fit and cartridge discipline."
+    }
+  ],
+  "title": "The Open Roller Tray as a Solvent Source: Evaporation Area, Ventilation and Respirator Audit for Paint Thinner in a Closed Room"
+}
