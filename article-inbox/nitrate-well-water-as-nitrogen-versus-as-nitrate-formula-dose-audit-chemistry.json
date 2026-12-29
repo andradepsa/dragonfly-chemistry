@@ -1,0 +1,255 @@
+{
+  "abstract": "A laboratory report that says only nitrate 18 mg per litre can describe two very different waters. The objective of this article is to audit that denominator problem for well water near a cattle corral used to prepare infant formula. The method is a declared invented composite scenario with checkable arithmetic, molar masses, guideline ratios and dose calculations. The result is stark: 18 mg per litre as nitrogen equals 79.7 mg per litre as nitrate ion, above the 50 mg per litre guideline, whereas 18 mg per litre as nitrate ion equals only 4.07 mg per litre as nitrogen. For a declared 5.0 kg infant drinking 0.80 litres of formula water daily, the two readings give 12.8 and 2.88 mg nitrate per kilogram per day. Boiling, blending and treatment change the number only after the denominator is fixed. The conclusion is therefore procedural before it is numerical: every nitrate report for infant feeding must state as nitrogen or as nitrate ion, show both forms, and name the guideline used for comparison.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all well, corral, infant, concentration and dose values are invented declared composite teaching constructions, and no water was collected or tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Conversion factor: 62.004 / 14.007 = 4.427, so mg per litre as NO3- = 4.427 x mg per litre as N",
+    "Interpretation A: 18.0 mg per litre as N x 4.427 = 79.7 mg per litre as NO3-; 79.7 / 50 = 1.59",
+    "Interpretation B: 18.0 mg per litre as NO3- x 0.226 = 4.07 mg per litre as N; 4.07 / 10 = 0.41",
+    "Infant dose A: 79.7 mg per litre x 0.80 litres per day / 5.0 kg = 12.8 mg per kg per day",
+    "Infant dose B: 18.0 mg per litre x 0.80 litres per day / 5.0 kg = 2.88 mg per kg per day",
+    "Combined ratio A: 79.7 / 50 + 0.40 / 3 = 1.594 + 0.133 = 1.727, above the limit of 1",
+    "Nitrification: NH4+ + 2 O2 -> NO3- + 2 H+ + H2O, using 64 / 14.007 = 4.57 g O2 per g N",
+    "Boiling concentration: 79.7 mg per litre / 0.75 = 106 mg per litre as NO3- after volume loss"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "nitrate well water",
+    "nitrate-nitrogen denominator",
+    "infant formula dose",
+    "methemoglobinemia",
+    "cattle corral groundwater",
+    "unit conversion audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T05:00:38Z",
+  "references": [
+    {
+      "authors": "Comly, H. H.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://jamanetwork.com/",
+      "title": "Cyanosis in Infants Caused by Nitrates in Well Water",
+      "url": "https://doi.org/10.1001/jama.1945.02860360014004",
+      "year": 1945
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Nitrate and Nitrite in Drinking-water: Background Document for Development of WHO Guidelines for Drinking-water Quality",
+      "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/nitrate-nitrite-background-jan17.pdf",
+      "year": 2016
+    },
+    {
+      "authors": "Ward, M. H.; Jones, R. R.; Brender, J. D.; de Kok, T. M.; Weyer, P. J.; Nolan, B. T.; Villanueva, C. M.; van Breda, S. G.",
+      "database": "pubmed central",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Drinking Water Nitrate and Human Health: An Updated Review",
+      "url": "https://doi.org/10.3390/ijerph15071557",
+      "year": 2018
+    },
+    {
+      "authors": "Exner, M. E.; Hirsh, A. J.; Spalding, R. F.",
+      "database": "wiley",
+      "source": "Water Resources Research",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Nebraska's Groundwater Legacy: Nitrate Contamination Beneath Irrigated Cropland",
+      "url": "https://doi.org/10.1002/2013WR015073",
+      "year": 2014
+    },
+    {
+      "authors": "Torres, L. M. G.; Peixoto, F. S.; Castro, S. S. L.; Silva, R. M.; Santos, C. A. G.",
+      "database": "scielo",
+      "source": "Mercator",
+      "source_site": "https://www.scielo.br/",
+      "title": "Impact of Land Use and Cover on Groundwater Quality, Challenges of Scarcity and Contamination for Water Management in Brazilian Semi-Arid Cities",
+      "url": "https://doi.org/10.4215/rm2025.e24008",
+      "year": 2025
+    },
+    {
+      "authors": "Fan, A. M.; Steinberg, V. E.",
+      "database": "pubmed",
+      "source": "Regulatory Toxicology and Pharmacology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Health Implications of Nitrate and Nitrite in Drinking Water: An Update on Methemoglobinemia Occurrence and Reproductive and Developmental Toxicity",
+      "url": "https://doi.org/10.1006/rtph.1996.0006",
+      "year": 1996
+    },
+    {
+      "authors": "Knobeloch, L.; Salna, B.; Hogan, A.; Postle, J.; Anderson, H.",
+      "database": "pubmed central",
+      "source": "Environmental Health Perspectives",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Blue Babies and Nitrate-Contaminated Well Water",
+      "url": "https://doi.org/10.1289/ehp.00108675",
+      "year": 2000
+    },
+    {
+      "authors": "Greer, F. R.; Shannon, M.",
+      "database": "pubmed",
+      "source": "Pediatrics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Infant Methemoglobinemia: The Role of Dietary Nitrate in Food and Water",
+      "url": "https://doi.org/10.1542/peds.2005-1497",
+      "year": 2005
+    },
+    {
+      "authors": "Bowles, E. F.; Burleigh, M.; Mira, A.; van Breda, S. G. J.; Weitzberg, E.; Rosier, B. T.",
+      "database": "taylor francis",
+      "source": "Critical Reviews in Food Science and Nutrition",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Nitrate: The Source Makes the Poison",
+      "url": "https://doi.org/10.1080/10408398.2024.2395488",
+      "year": 2025
+    },
+    {
+      "authors": "Jackson, P. E.; Chassaniol, K.",
+      "database": "royal society of chemistry",
+      "source": "Journal of Environmental Monitoring",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Advances in the Determination of Inorganic Ions in Potable Waters by Ion Chromatography",
+      "url": "https://doi.org/10.1039/B106908J",
+      "year": 2002
+    },
+    {
+      "authors": "Lin, L.; St Clair, S.; Gamble, G. D.; Crowther, C. A.; Dixon, L.; Bloomfield, F. H.; Harding, J. E.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Nitrate Contamination in Drinking Water and Adverse Reproductive and Birth Outcomes: A Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.1038/s41598-022-27345-x",
+      "year": 2023
+    },
+    {
+      "authors": "Rajabi, A.; Bairami, S.; Shahryari, A.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Human Health Risk Assessment of Nitrate in Repeatedly Boiled Water Using Univariate Regression and Monte Carlo Simulation",
+      "url": "https://doi.org/10.1038/s41598-025-09576-w",
+      "year": 2025
+    },
+    {
+      "authors": "Matei, A.; Racoviteanu, G.",
+      "database": "iop publishing",
+      "source": "IOP Conference Series: Earth and Environmental Science",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Review of the Technologies for Nitrates Removal from Water Intended for Human Consumption",
+      "url": "https://doi.org/10.1088/1755-1315/664/1/012024",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A family receives a water report with one short line. The line says nitrate, 18 mg per litre. The well stands near a cattle corral, and the water is used to mix powdered infant formula. One reader compares 18 with a guideline of 50 and feels reassured. Another reader compares 18 with a limit of 10 and feels alarmed. Both readers may be using real reference values. The problem is that the two reference values count different masses. One counts the whole nitrate ion, NO3-. The other counts only the nitrogen atom inside that ion. The research question of this article is simple to state. How large is the decision error when the denominator of a nitrate result is missing, guessed or silently swapped?\n\nThe question matters because the historical link between nitrate in well water and infant cyanosis was made in exactly this feeding setting [1]. Comly described infants whose formula was prepared with well water containing large amounts of nitrate [1]. Modern guidance still treats bottle-fed infants as the most sensitive group for nitrate and nitrite in drinking water [2]. Reviews likewise explain that the regulatory limit was set mainly to protect against infant methemoglobinemia [3]. The chemistry has not changed since the first case reports. What can still change, from one report to the next, is the unit convention printed beside the number.\n\nThis article therefore audits a denominator, not a real well. No water was collected for this work. No infant, farm, laboratory or corral was studied. Every scenario value is invented, declared and chosen so that a reader can repeat the arithmetic with a pocket calculator. That declaration is not a weakness of the audit. It is the condition that makes the audit honest. A theoretical paper can isolate one reporting failure and measure its size without pretending to describe a particular household.\n\nThe catalogue theme behind the article is the benefit and risk of chemical substances in everyday life. Its concrete scene is nitrate in well water near a corral, with risk to a baby. The scene joins three chemical ideas that students often meet separately. First, nitrogen compounds move through soil and groundwater. Second, nitrate can be reduced to nitrite, and nitrite can oxidise haemoglobin. Third, a concentration is incomplete until its chemical basis is named. The third idea looks administrative, yet it can outweigh the first two in a practical decision.\n\nThe size of the trap is fixed by molar masses. Nitrogen has a molar mass near 14.007 g per mole. The nitrate ion adds three oxygen atoms and reaches about 62.004 g per mole. Their ratio is 4.427, usually rounded to 4.43. Thus one milligram of nitrate-nitrogen corresponds to 4.43 mg of nitrate ion. Conversely, one milligram of nitrate ion contains only 0.226 mg of nitrogen. A missing label therefore multiplies or divides the interpreted concentration by more than four. Few analytical errors in a school or municipal laboratory are that large.\n\nGuidelines make the trap visible because respected authorities publish both conventions. The World Health Organization guideline is 50 mg per litre as nitrate ion [2]. The same guidance gives the conversion that 1 mg per litre as nitrate equals 0.226 mg per litre as nitrate-nitrogen [2]. In the United States, the maximum contaminant level is 10 mg per litre as nitrate-nitrogen [3]. Those two values are close in chemical terms, since 50 as ion equals 11.3 as nitrogen. They look far apart only as bare digits. A reader who compares digits without bases can invert the meaning of a result.\n\nThe contribution of this article is a complete denominator audit in one place. It converts the same declared result in both directions. It then follows the number into an infant dose, a combined nitrate and nitrite ratio, boiling, blending and treatment. Each step keeps the two readings side by side. The aim is not to replace medical or regulatory advice. The aim is to show why a report that omits as nitrogen or as nitrate ion is not yet a usable result. A new approach is proposed at the end: dual reporting, with both forms and the comparison guideline printed together.\n\nA useful way to see the issue is to imagine two certificates for the same bottle of water. The first certificate prints nitrate-nitrogen, 18 mg per litre. The second prints nitrate ion, 79.7 mg per litre. A careful reader recognises one water described twice. A hurried reader may think the second well is more than four times worse. Now imagine a third certificate that prints only nitrate, 18 mg per litre. That certificate has deleted the very word that tells the reader which of the first two documents it resembles. The deletion looks small on paper. Chemically, it removes the identity of the counted mass.\n\nThe corral in the scene is not decoration. It supplies a plausible nitrogen source close to a shallow capture zone. Manure, urine, spilled feed and wet bedding all hold nitrogen in reduced or organic forms. Rain and soil microbes can convert part of that nitrogen to nitrate. The well then samples the end of a chain that began in animal waste. That chain is why guidance for bottle-fed infants treats water source and testing as practical safeguards, not academic details [2][3]. A number without a basis breaks the chain at the final link, where a caregiver must act.\n\nThe stakes are asymmetric, and that asymmetry should guide reporting design. If a safe water is mistaken for a dangerous one, a family may buy bottled water, repeat testing or abandon a well unnecessarily. Those costs are real, especially for a rural household. If a dangerous water is mistaken for a safe one, formula preparation continues with the exposure unchanged. The second error carries the health risk that guidelines exist to prevent [2][3]. A reporting format should therefore make the alarming reading impossible to hide by accident. Dual reporting does exactly that, because both equivalents travel together."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Nitrate is the oxidised end of a familiar nitrogen chain. Urea and proteins from manure, urine, septic waste and fertiliser first yield ammonium or ammonia. Microbial oxidation then converts ammonium through nitrite to nitrate. The overall nitrification step can be written as NH4+ + 2 O2 -> NO3- + 2 H+ + H2O. This equation carries two lessons for a corral-side well. Oxygen is consumed, at 64 g of O2 for each 14.007 g of nitrogen, or 4.57 g per gram of nitrogen. Acid is also produced, at two moles of hydrogen ion per mole of nitrogen oxidised. Soil minerals may neutralise much of that acidity. Nitrate itself, however, is an anion and is weakly retained by most soils. It therefore travels with percolating water toward shallow groundwater.\n\nThat mobility explains why nitrate is described as a widespread groundwater contaminant in agricultural settings [3]. Animal manure and inorganic fertiliser are named as major reasons for rising nitrate in water resources [3]. Long records under irrigated cropland show contamination expanding over decades, with slow responses even after management changes [4]. A corral concentrates the same logic in a small area. Dung and urine deposit nitrogen at the surface, rain moves soluble products downward, and a shallow well can intercept the plume. Distance alone does not settle safety, because soil texture, depth to water, well casing and seasonal recharge all matter.\n\nBrazilian groundwater studies show that the issue is not confined to one country or one farm type. In a semi-arid city studied through land use and kriging, nitrate contamination reached 34.6 percent of analysed wells [5]. The reported nitrate values there ranged from 2.4 to 371.3 mg per litre, with a median of 37.3 mg per litre [5]. Those figures are cited here only as evidence that high well values occur in real surveys. They are not inputs to the invented scenario. Their presence in the literature also warns against treating a corral well as automatically dilute or harmless.\n\nThe health mechanism begins after ingestion. Nitrate itself is comparatively less reactive, but bacteria can reduce part of it to nitrite. Reviews of nitrate and nitrite in drinking water place methemoglobinemia at the centre of the infant risk assessment [6]. Nitrite oxidises the iron of haemoglobin from the ferrous state toward the ferric state. The product, methemoglobin, cannot carry oxygen in the normal way. Affected infants may show a blue-grey skin colour and may become irritable or lethargic [7]. In investigated cases, formula had been reconstituted with private well water, and nitrate-nitrogen concentrations were 22.9 and 27.4 mg per litre [7]. Those case values are far above the present scenario when read on the same basis.\n\nInfants are not simply small adults in this exposure. Formula can make water the dominant daily intake for a very small body mass. Clinical guidance therefore identifies infants fed formula prepared with well water as a high-risk group and reinforces testing of that water [8]. The same guidance notes little risk from commercially prepared infant foods in its setting, while home-prepared foods and well water remain concerns [8]. Young infants also have physiological features that favour nitrite formation and methemoglobin persistence. The audit does not need to model those features numerically. It only needs the dose per kilogram, because that ratio already shows why a bottle concentrates the decision.\n\nTwo different health benchmarks must not be confused. A drinking-water guideline is a concentration in water, tied to a stated chemical basis. An acceptable daily intake is a dose per kilogram of body weight per day, usually for total dietary exposure. Later reviews discuss an acceptable daily intake of 3.7 mg nitrate per kilogram per day and the paradoxes around dietary nitrate sources [9]. That intake value is used later only as a scale for the invented dose. It is not a formula-water standard, and exceeding it in one scenario is not a diagnosis. Keeping benchmark types separate is part of the same denominator discipline.\n\nAnalytical chemistry adds a final layer. Ion chromatography is an established method for inorganic ions in potable waters, including nitrate and nitrite [10]. A good chromatogram can separate the ions and quantify them against standards. Yet the instrument does not choose the reporting convention for the final certificate. Software can export as ion, as nitrogen, or as a compound equivalent, depending on calibration and template settings. Precision in the peak area cannot rescue ambiguity in the printed basis. The audit therefore treats the report line, not the chromatogram, as the object under examination.\n\nNitrite deserves separate treatment because its conversion factor differs from nitrate. Nitrite ion, NO2-, has a molar mass near 46.005 g per mole. Dividing by 14.007 gives a factor of 3.284 from as nitrogen to as ion. A nitrite result of 0.40 mg per litre as ion therefore equals 0.122 mg per litre as nitrogen. If a report swapped that basis, the error factor would be 3.28, not 4.43. Mixed reports are especially dangerous when nitrate is given as nitrogen and nitrite as ion, or the reverse. The combined ratio in guidance only works when each term uses the basis of its own guideline value [2].\n\nThe redox chemistry also explains why nitrate and nitrite should not be merged into one vague nitrogen number. Nitrate is mainly a precursor and a transport form in groundwater. Nitrite is the more direct oxidant in the methemoglobin pathway [6][7]. A well can contain much nitrate and little nitrite at the tap. Conversion after ingestion then becomes the step that matters for the infant. Conversely, measurable nitrite in water signals recent contamination or incomplete oxidation and adds its own term to the combined ratio. Reporting both ions separately preserves that diagnostic distinction.\n\nGroundwater travel time adds one more reason for repeat, well-labelled testing. Nitrate already below the root zone may take months or years to reach a well screen. A corral cleaned this year may not change next month's result. A wet season may flush stored nitrogen downward in a pulse. Long aquifer records show slow and uneven responses to management, with some areas improving only after decades [4]. A single certificate is thus a snapshot of a moving system. Its basis must be clear enough that future snapshots can be compared without unit archaeology."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario, built for teaching and checking. The sample is a shallow well near a cattle corral. The laboratory line reads nitrate 18 mg per litre, with the basis omitted. A companion nitrite value is declared as 0.40 mg per litre as nitrite ion. The infant is declared to weigh 5.0 kg. Formula preparation uses 0.80 litres of well water per day, imagined as eight feeds of 100 mL. These inputs are round by design. Round inputs expose the conversion factor instead of hiding it behind realistic clutter.\n\nTwo interpretations are carried through every calculation. Interpretation A reads 18 mg per litre as nitrogen, written here as 18 mg per litre NO3-N. Interpretation B reads the same digits as nitrate ion, written as 18 mg per litre NO3-. No probability is assigned to either reading. The point is that a family should not have to guess. If a real report omitted the basis, the correct action would be to ask the laboratory, not to choose the calmer interpretation.\n\nThe conversion criteria are fixed before any decision is discussed. Molar mass of nitrogen is taken as 14.007 g per mole. Molar mass of nitrate ion is taken as 62.004 g per mole. The factor from as nitrogen to as ion is 62.004 divided by 14.007, equal to 4.427. The reverse factor is 0.226. These values match the conversion printed in international guidance [2]. Rounding is kept to three significant figures in the text. Small differences in atomic weights cannot change any conclusion, because the factor itself is larger than four.\n\nComparison values are also stated with their bases. The international guideline used here is 50 mg per litre as nitrate ion, equal to 11.3 mg per litre as nitrogen [2]. The nitrite guideline used in the combined ratio is 3 mg per litre as nitrite ion [2]. The United States limit of 10 mg per litre as nitrate-nitrogen is used as a second concentration benchmark [3]. Brazilian potability practice is commonly expressed as 10 mg per litre for nitrate-nitrogen, as reflected in the groundwater literature cited earlier [5]. No benchmark is applied to a number on the wrong basis.\n\nDose analysis follows a simple protocol. Daily nitrate mass equals concentration as ion multiplied by 0.80 litres per day. Dose per kilogram equals that mass divided by 5.0 kg. The result is compared only as a scale with the acceptable daily intake of 3.7 mg per kilogram per day discussed in recent reviews [9]. That comparison is deliberately labelled a scale, not a safety verdict. Formula powder, other foods, endogenous nitrate production and medical condition are outside the composite. Excluding them is acceptable because the audit asks how the denominator changes the water contribution alone.\n\nSensitivity checks then test whether ordinary uncertainty could erase the gap. Analytical uncertainty is probed at plus or minus 10 percent. Boiling is modelled as pure volume loss, with nitrate mass conserved in the remaining water. Blending is modelled by linear mixing with a declared low-nitrate source at 5 mg per litre as ion. Treatment is modelled by percentage removal, without claiming that a named device will reach that removal in a home. Each check is a calculation, not a recommendation to blend or treat water for an infant without competent local advice.\n\nThe selection of references followed the same discipline. Historical, guideline, review, clinical, groundwater, analytical and treatment sources were included. Each reference is cited where its claim is used. Recent systematic evidence is reserved for the discussion of wider outcomes, so that the infant denominator result is not inflated by uncertain associations. This separation matters for quality. A strong arithmetic result should not borrow authority from a different health question.\n\nThree audit rules governed every comparison. First, no benchmark was compared with a concentration on a different basis. Second, every converted value was shown beside the original digits, so the reader could see the factor at work. Third, invented inputs were never mixed with literature values without a label. Literature supplied guidelines, mechanisms, case context and treatment categories. The composite supplied the well result, infant mass, water volume and sensitivity probes. That separation keeps the theoretical claim modest and testable. Anyone who dislikes the chosen inputs can replace them and repeat the same equations.\n\nA worked check illustrates the protocol. Start with 18 mg per litre as nitrogen. Multiply by 62.004 and divide by 14.007. The result is 79.7 mg per litre as ion. Divide that result by 62.004 mg per millimole to obtain 1.285 millimoles per litre. Multiply the molar amount by 14.007 mg per millimole to return to 18.0 mg per litre as nitrogen. The round trip closes, as it must. If a laboratory template cannot pass that round trip in its printed units, the template is the first object to correct.\n\nRounding was treated as a reporting choice rather than a hiding place. Inputs carry two or three significant figures, because the scenario is invented and the factor is known more precisely than any field sample. Results are given to three significant figures at most. A value such as 79.7 mg per litre should not be read as a measurement with that accuracy. It is the exact consequence of the declared 18 and the stated molar masses. Keeping that distinction visible prevents false confidence. It also lets a student reproduce every line without specialist software."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the conversion itself. Under interpretation A, 18 mg per litre as nitrogen multiplied by 4.427 gives 79.7 mg per litre as nitrate ion. Under interpretation B, 18 mg per litre as ion multiplied by 0.226 gives 4.07 mg per litre as nitrogen. The molar amount clarifies why both statements can describe the same water only after the basis is known. A concentration of 79.7 mg per litre as ion divided by 62.004 mg per millimole gives 1.285 millimoles per litre. A concentration of 18 mg per litre as nitrogen divided by 14.007 gives the same 1.285 millimoles per litre. Interpretation B gives only 0.290 millimoles per litre. The digits are identical, but the amount of substance differs by the conversion factor.\n\nAgainst the guideline of 50 mg per litre as ion, interpretation A exceeds the value by 29.7 mg per litre. The ratio is 79.7 divided by 50, equal to 1.59. Interpretation B sits at 18 divided by 50, equal to 0.36 of the guideline. Against the limit of 10 mg per litre as nitrogen, interpretation A gives a ratio of 1.80. Interpretation B gives 4.07 divided by 10, equal to 0.41. Thus the same printed digits are either about sixty to eighty percent above a benchmark, or about sixty percent below it. That is not a borderline disagreement. It is a reversal of the practical message.\n\nThe combined nitrate and nitrite check sharpens the contrast. International guidance states that the sum of each concentration divided by its guideline value should not exceed one [2]. With nitrite declared at 0.40 mg per litre as ion, its ratio is 0.40 divided by 3, equal to 0.133. Interpretation A therefore gives 1.594 plus 0.133, equal to 1.727. Interpretation B gives 0.360 plus 0.133, equal to 0.493. Nitrite is not the main driver in this composite, since it adds the same term to both readings. The denominator of nitrate decides whether the combined index is comfortably below one or well above it.\n\nDose arithmetic shows why the reversal matters at the bottle. Interpretation A delivers 79.7 mg per litre multiplied by 0.80 litres, equal to 63.8 mg of nitrate ion per day. Divided by 5.0 kg, the dose is 12.8 mg per kilogram per day. Each declared 100 mL feed carries 7.97 mg as ion. Interpretation B delivers 18 multiplied by 0.80, equal to 14.4 mg per day. The dose is then 2.88 mg per kilogram per day, and each feed carries 1.80 mg. Compared with the acceptable daily intake scale of 3.7 mg per kilogram per day [9], the ratios are 3.45 and 0.78. Again, one reading is several times the scale value, while the other is below it.\n\nThat dose comparison needs careful wording. The acceptable daily intake was not designed as a pass mark for one day of formula water. Reviews of dietary nitrate emphasise source, food matrix and conversion to nitrite as modifiers of risk [9]. A vegetable-rich adult diet and a bottle-fed infant are different exposure systems. The audit uses the intake value only to prevent a common minimisation. It shows that the water contribution under interpretation A is not a trace beside body mass. It is a large dose for a small infant, delivered repeatedly through the day. Clinical assessment would require symptoms, blood measurement and professional care, none of which a composite can supply.\n\nWider health literature should be read with the same restraint. A systematic review and meta-analysis found associations between drinking-water nitrate and some adverse reproductive and birth outcomes, while other outcomes were inconsistent [11]. That evidence concerns maternal exposure and population studies, not the acute formula scenario audited here. It supports taking nitrate exposure seriously beyond one endpoint. It does not convert the invented 18 mg per litre line into a predicted outcome. Separating established infant methemoglobinemia prevention from evolving population evidence protects both claims from exaggeration.\n\nAnalytical uncertainty cannot rescue a missing denominator. If the laboratory value carries plus or minus 10 percent uncertainty, interpretation A spans 16.2 to 19.8 mg per litre as nitrogen. Every value in that interval remains above 10 as nitrogen. Converted to ion, the interval is 71.7 to 87.6 mg per litre, still above 50. Interpretation B spans 16.2 to 19.8 mg per litre as ion, still below 50. Its nitrogen equivalent spans 3.66 to 4.47 mg per litre, still below 10. A ten percent analytical band is therefore much smaller than the 343 percent increase created by applying the conversion factor. Reporting the basis is more important than adding another decimal place.\n\nSeasonal variation is larger than analytical noise, yet still different in kind. Suppose a wet-season sample rises to 22 mg per litre as nitrogen while a dry-season sample falls to 14. The ion equivalents are 97.4 and 62.0 mg per litre. Both remain above the 50 guideline. If those digits were instead as ion, the nitrogen equivalents would be 4.97 and 3.16 mg per litre. Both would remain below 10 as nitrogen. Real wells can vary with recharge, manure timing and pumping. That variability argues for repeat testing, especially for infant feeding [8]. It does not argue for tolerating an unlabelled unit, because season changes the amount while the label changes the meaning.\n\nBoiling is a common household response and a chemical mistake for nitrate. Nitrate does not leave with steam under ordinary boiling. If 1.00 litre at 79.7 mg per litre as ion is boiled down to 0.90 litre, the same mass occupies less volume. The concentration becomes 79.7 divided by 0.90, equal to 88.5 mg per litre. Boiling down to 0.75 litre gives 106 mg per litre. Recent experimental work on repeatedly boiled water likewise found concentration rising as volume fell [12]. Boiling may be appropriate for microbial reasons in some settings. For nitrate, it moves the concentration in the wrong direction and must never be presented as removal.\n\nBlending arithmetic is possible, but it is not a casual kitchen instruction. Mixing well water at 79.7 mg per litre as ion with low-nitrate water at 5 mg per litre gives a linear average. To reach exactly 50, the well fraction is 45 divided by 74.7, equal to 0.602. To reach a cautious target of 40, the fraction is 35 divided by 74.7, equal to 0.469. Those fractions assume both sources are tested, stable and correctly labelled. They also ignore nitrite, microbes, plumbing and the risk of using the wrong tap. The calculation is useful for a water professional designing a supply. It is not a substitute for a safe source for formula.\n\nTreatment claims need the same denominator discipline. Reviews of nitrate removal list reverse osmosis, ion exchange, electrodialysis and biological denitrification among the main technologies [13]. If a device removed 85 percent of nitrate from interpretation A water, the residual would be 79.7 multiplied by 0.15, equal to 12.0 mg per litre as ion. At 95 percent removal, the residual would be 3.98 mg per litre as ion. Those residuals look reassuring only because the starting basis was fixed first. A percentage removal claim without inlet basis, outlet basis, maintenance state and verification testing is another unlabelled number. For infant feeding, verification after treatment matters more than a brochure percentage.\n\nThe corral setting also deserves a source-control reading. Nitrification stoichiometry showed that each gram of nitrogen oxidised consumes 4.57 g of oxygen and produces acidity equivalent to about 7.15 g of calcium carbonate. That acidity figure comes from two moles of hydrogen ion per mole of nitrogen and 100.09 g of calcium carbonate per two moles of hydrogen ion. In soil, buffering may hide the acid signal while nitrate still moves. A neutral pH in well water therefore does not prove low nitrate. Manure storage, wellhead protection, casing integrity and setback from animal concentration remain practical controls. Chemistry explains the pathway, but farm layout decides how much nitrogen reaches the capture zone.\n\nA dual-reporting format would prevent most of the audited failure. The certificate should print nitrate as ion and nitrate as nitrogen on adjacent lines. It should print nitrite on its own basis as well, because nitrite has a different conversion factor. It should name the guideline used and show the ratio to that guideline. It should state method, date, sample point and whether the sample was taken before or after any treatment. Ion chromatography can support that format because it determines the ions directly [10]. The extra line costs almost nothing. The missing line can cost a correct decision.\n\nThe evidence therefore shows a hierarchy of errors. Denominator ambiguity changes the result by a factor of 4.43. Boiling down by one quarter changes it by a factor of 1.33. Analytical uncertainty of ten percent changes it by a factor of 1.10. Seasonal change in the probe from 14 to 22 changes it by a factor of 1.57. Only the first error is created purely by paperwork. That is why it deserves priority in teaching, laboratory templates and public communication. Students should learn to ask eighteen of what before they ask whether eighteen is safe.\n\nThe dual-reporting proposal can be tested against common failure modes. A caregiver who receives both bases can compare 79.7 with the 50 guideline without doing conversion arithmetic. A clinician who receives both bases can estimate dose from the ion form directly. A farmer who receives both bases can track source control on the nitrogen form used by many agricultural advisers. A laboratory that prints both bases makes its software convention visible to every reader. None of these benefits requires a new analytical instrument. They require one extra line and the discipline to label it [10].\n\nEducation is the final place where the audit pays interest. Students often meet concentration as a single number with a unit such as mg per litre. This scenario shows that the unit can still hide a chemical choice. The counted entity may be an atom, an ion or a compound equivalent. Asking which entity is counted is therefore part of reading the unit, not an optional refinement. A class can repeat the whole audit with one molar-mass ratio and one feeding volume. The lesson joins stoichiometry, groundwater, toxicology and scientific communication in a single page of arithmetic."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion of this denominator audit is that nitrate 18 mg per litre is not yet a result. The objective was to measure the decision error hidden in that short report line. The method used a declared invented composite, fixed molar masses, guideline ratios and an infant dose calculation. The result is a reversal: as nitrogen, the value equals 79.7 mg per litre as nitrate ion and exceeds the 50 guideline; as ion, it equals 4.07 mg per litre as nitrogen and sits below the common benchmarks. For the declared 5.0 kg infant using 0.80 litres daily, the dose changes from 12.8 to 2.88 mg per kilogram per day.\n\nTherefore, every nitrate report connected with infant formula should state as nitrogen or as nitrate ion in words, not only in a code. It should show both forms, name the guideline, and include nitrite on its own basis. Boiling must not be described as nitrate removal, because volume loss concentrates the ion. Blending and treatment percentages should be verified by testing after the intervention. A well near a cattle corral deserves that care because manure nitrogen can nitrify and travel as a mobile anion. The safest sentence in the whole audit is also the shortest: ask eighteen of what, before deciding what eighteen means.\n\nThe practical checklist that follows from the audit is short enough to print on a laboratory certificate. State the ion. State the basis in words. Show the equivalent value on the other basis. Name the guideline and its basis. Report nitrite separately, with its own basis and guideline ratio. Record the sample point, the date and any treatment before sampling. Repeat testing when season, pumping or manure management changes, because a single result describes a single day. Those steps turn a fragile digit into evidence that a caregiver, clinician or water professional can use.\n\nThe invented well also leaves a wider lesson for chemical communication. Precision is not only a matter of decimal places, calibration curves or detection limits. Precision includes naming the entity whose mass fills the litre. When that name is missing, a result can be analytically sound and decisionally false at the same time. Nitrate near a cattle corral makes the point with unusual clarity, because the factor is large, the infant dose is direct and the benchmarks are public. Eighteen can be reassuring or alarming. Chemistry begins by refusing to guess which eighteen it is.\n\nOne final comparison fixes the scale of the whole problem. The conversion factor between the two nitrate bases is 4.427. The ratio between the two public benchmarks, 50 as ion and 10 as nitrogen, is only 5.00 as bare digits and 1.13 in chemical terms. Paperwork can therefore create a larger apparent difference than the difference between two real guideline systems. That sentence should be printed wherever nitrate results are taught, reported or explained to families. It converts an abstract unit rule into a memorable warning.\n\nThe audit closes where it began, at a short line on a certificate. Nitrate, 18 mg per litre, is either a reassuring result or a result above guideline, and no amount of staring at the digits can decide which. The missing words decide. Add those words, show both equivalents, and the same line becomes usable evidence for protecting an infant. That is the contribution of this theoretical audit: a denominator, named clearly, is a safety device.\n\nThat recommendation aligns the household decision with the way guidance and clinical advice already frame the risk. International guidance protects bottle-fed infants through a stated guideline basis and a combined nitrate and nitrite ratio [2]. Clinical guidance reinforces testing well water used for formula [8]. Dual reporting simply carries those two protections onto the certificate itself. Without it, the most careful guideline can be defeated by the shortest line in the report. With it, the caregiver sees the same chemistry that the laboratory measured, in both of its public forms."
+    }
+  ],
+  "slug": "nitrate-well-water-as-nitrogen-versus-as-nitrate-formula-dose-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented nitrate result of 18 mg per litre under the two possible reporting bases.",
+      "rows": [
+        [
+          "Reading of 18 mg per litre",
+          "As nitrogen (mg per litre)",
+          "As nitrate ion (mg per litre)",
+          "Ratio to 50 as ion",
+          "Ratio to 10 as nitrogen"
+        ],
+        [
+          "Interpretation A: as nitrogen",
+          "18.0",
+          "79.7",
+          "1.59",
+          "1.80"
+        ],
+        [
+          "Interpretation B: as nitrate ion",
+          "4.07",
+          "18.0",
+          "0.36",
+          "0.41"
+        ],
+        [
+          "Guideline pair for comparison",
+          "11.3",
+          "50.0",
+          "1.00",
+          "1.13"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article with factor 62.004/14.007 = 4.427; no well water was sampled."
+    },
+    {
+      "caption": "Infant dose and household sensitivity checks for the declared composite scenario.",
+      "rows": [
+        [
+          "Check",
+          "Interpretation A as nitrogen",
+          "Interpretation B as ion",
+          "Audit meaning"
+        ],
+        [
+          "Daily dose at 0.80 litres and 5.0 kg",
+          "12.8 mg per kg per day",
+          "2.88 mg per kg per day",
+          "Ratios to 3.7 scale are 3.45 and 0.78"
+        ],
+        [
+          "Combined nitrate plus nitrite ratio",
+          "1.727",
+          "0.493",
+          "Nitrite declared 0.40 mg per litre as ion"
+        ],
+        [
+          "Boiling 1.00 litre down to 0.75 litre",
+          "106 mg per litre as ion",
+          "24.0 mg per litre as ion",
+          "Boiling concentrates nitrate"
+        ],
+        [
+          "After 85 percent removal",
+          "12.0 mg per litre as ion",
+          "2.70 mg per litre as ion",
+          "Percentage needs a fixed inlet basis"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario; dose scale and combined ratio follow references [2] and [9]."
+    }
+  ],
+  "title": "Eighteen, but Eighteen of What? A Nitrate-Nitrogen Denominator and Infant Formula Dose Audit for Well Water near a Cattle Corral"
+}
