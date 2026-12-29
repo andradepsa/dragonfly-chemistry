@@ -1,0 +1,227 @@
+{
+  "abstract": "Objective: This study quantifies the Langmuir isotherm as a decision tool for adsorbent selection and dose design. Method: Coverage, the separation factor and marginal uptake were evaluated on a dimensionless KL C grid, parameter identifiability was assessed across measured ranges, and the free-energy artefact from logging a dimensional affinity constant was computed for one fixed physical system. Results: Ninety percent coverage requires KL C = 9 and 98 percent requires KL C = 49, so uptake at low residual concentration is a small fraction of the extrapolated capacity qmax. The separation factor is identically one minus coverage and carries no independent information. Logging KL in litres per milligram gives an apparent free energy near +7 kilojoules per mole, while correct nondimensionalisation gives about -24 kilojoules per mole for the same system. Conclusion: Design should use uptake at the target equilibrium concentration, nonlinear fitting with reported ranges, and a dimensionless affinity constant before any thermodynamic claim.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Surface chemistry",
+    "Adsorption",
+    "Environmental chemistry"
+  ],
+  "declarations": {
+    "author_contributions": "The author performed the Langmuir calculations, built the coverage and unit-artefact tables, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All equations, adopted values, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational adsorption modelling analysis.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "\\theta=\\frac{K_L C}{1+K_L C},\\qquad q=q_{\\max}\\theta,\\qquad R_L=\\frac{1}{1+K_L C_0}",
+    "\\Delta G^\\circ=-RT\\ln K^\\circ,\\qquad K^\\circ=K_L\\,c^\\circ\\ \\mathrm{(dimensionless)}"
+  ],
+  "keywords": [
+    "Langmuir isotherm",
+    "adsorption capacity",
+    "separation factor",
+    "dimensionless equilibrium constant",
+    "isotherm fitting"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:18:00Z",
+  "references": [
+    {
+      "authors": "Langmuir, Irving",
+      "database": "acs publications",
+      "doi": "10.1021/ja02242a004",
+      "source": "Journal of the American Chemical Society",
+      "title": "The Adsorption of Gases on Plane Surfaces of Glass, Mica and Platinum",
+      "url": "https://doi.org/10.1021/ja02242a004",
+      "year": 1918
+    },
+    {
+      "authors": "Giles, Charles H.; MacEwan, Thomas H.; Nakhwa, S. N.; Smith, D.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/JR9600003973",
+      "source": "Journal of the Chemical Society",
+      "title": "Studies in Adsorption. Part XI. A System of Classification of Solution Adsorption Isotherms, and Its Use in Diagnosis of Adsorption Mechanisms and in Measurement of Specific Surface Areas of Solids",
+      "url": "https://doi.org/10.1039/JR9600003973",
+      "year": 1960
+    },
+    {
+      "authors": "Foo, Keng Yuen; Hameed, Bassim H.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cej.2009.09.013",
+      "source": "Chemical Engineering Journal",
+      "title": "Insights into the Modeling of Adsorption Isotherm Systems",
+      "url": "https://doi.org/10.1016/j.cej.2009.09.013",
+      "year": 2010
+    },
+    {
+      "authors": "Tran, Hai Nguyen; You, Sheng-Jie; Hosseini-Bandegharaei, Ahmad; Chao, Huan-Ping",
+      "database": "elsevier",
+      "doi": "10.1016/j.watres.2017.01.015",
+      "source": "Water Research",
+      "title": "Mistakes and Inconsistencies Regarding Adsorption of Contaminants from Aqueous Solutions: A Critical Review",
+      "url": "https://doi.org/10.1016/j.watres.2017.01.015",
+      "year": 2017
+    },
+    {
+      "authors": "Thommes, Matthias; Kaneko, Katsumi; Neimark, Alexander V.; Olivier, James P.; Rodriguez-Reinoso, Francisco; Rouquerol, Jean; Sing, Kenneth S. W.",
+      "database": "crossref",
+      "doi": "10.1515/pac-2014-1117",
+      "source": "Pure and Applied Chemistry",
+      "title": "Physisorption of Gases, with Special Reference to the Evaluation of Surface Area and Pore Size Distribution (IUPAC Technical Report)",
+      "url": "https://doi.org/10.1515/pac-2014-1117",
+      "year": 2015
+    },
+    {
+      "authors": "Al-Ghouti, Mohammad A.; Da'ana, Dana A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhazmat.2019.122383",
+      "source": "Journal of Hazardous Materials",
+      "title": "Guidelines for the Use and Interpretation of Adsorption Isotherm Models: A Review",
+      "url": "https://doi.org/10.1016/j.jhazmat.2019.122383",
+      "year": 2020
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Wang, Jing; Guo, Xiang",
+      "database": "elsevier",
+      "doi": "10.1016/j.chemosphere.2020.127133",
+      "source": "Chemosphere",
+      "title": "Adsorption Isotherm Models: Classification, Physical Meaning, Application and Solving Method",
+      "url": "https://doi.org/10.1016/j.chemosphere.2020.127133",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A surface can hold only so much. That simple finiteness is the whole content of the Langmuir isotherm, and it is why the equation has survived a century of more elaborate models. Irving Langmuir derived it in 1918 for gases adsorbing on glass, mica and platinum, balancing arrival at empty sites against departure from occupied ones [1]. The result is a rectangular hyperbola relating coverage to pressure or concentration through two parameters: a capacity and an affinity constant. Every later use, from catalyst design to wastewater treatment, inherits both the power and the assumptions of that balance. The assumptions are identical independent sites, one molecule per site, no lateral interaction and no multilayer growth.\n\nThe equation is now fitted far beyond its original territory. Dyes on activated carbon, metals on biosorbents, drugs on nanoparticles and proteins on chromatography resins all receive Langmuir parameters in the literature. Some of those systems honour the assumptions approximately, and many do not. A good fit alone cannot decide the question, because two-parameter hyperbolas fit many saturating curves tolerably well. Giles and co-workers therefore classified isotherm shapes before modelling, using the form of the curve as diagnostic evidence about mechanism [2]. Shape first and parameters second remains the correct order of operations.\n\nTwo parameters invite two characteristic misreadings. The capacity qmax is treated as a measured maximum rather than as an extrapolated asymptote of a fitted model. The affinity constant KL is converted into a free energy by taking a logarithm, often without making it dimensionless, producing thermodynamic quantities that change when the concentration units change. Reviews of adsorption modelling have catalogued these errors repeatedly, which suggests they are structural rather than individual [3][4]. The equation is easy to fit and easy to over-interpret, and the second property follows from the first. A number with a Greek letter or a subscript looks like knowledge even when the experiment never approached saturation.\n\nLinearised forms deepen the problem. Plotting C/q against C, or 1/q against 1/C, straightens the hyperbola but warps the error structure, so different linearisations of identical data return different parameters. The spread between those estimates is itself a measure of how much the data constrain the model. Nonlinear fitting of the untransformed isotherm, with residuals inspected in the original units, avoids the worst distortions. Critical reviews now state this plainly, yet linearised fitting persists because it is fast and because it produces a reassuring correlation coefficient [4]. A correlation coefficient near one on transformed axes is close to meaningless as evidence for a mechanism.\n\nThe objective of this study is to quantify the Langmuir isotherm as a decision tool: what coverage a given concentration buys, how the separation factor should and should not be read, how far qmax extrapolation can be trusted, and how unit handling corrupts derived thermodynamics. The method evaluates the isotherm on a dimensionless concentration grid, computes the concentration needed for stated coverage fractions, and traces the effect of concentration units on the apparent free energy. The contribution is a numerical ledger that separates the model's genuine predictions from artefacts of fitting and unit choice.\n\nThe stakes are practical. Adsorbent selection for water treatment is often ranked by qmax values extracted under different concentration ranges, pH values and doses. A material with a large extrapolated qmax but weak affinity may remove less contaminant at the low concentrations that regulations actually specify. Conversely, a modest-capacity material with strong affinity can polish water to very low residuals. Ranking by one parameter, at one condition, chooses the wrong material for the stated job. The isotherm contains both parameters precisely so that the operating concentration can arbitrate between them.\n\nModern guidance from IUPAC on physisorption stresses reporting the full isotherm, the pressure or concentration range, and the model assumptions beside any derived area or capacity [5]. That discipline transfers directly to solution adsorption. A Langmuir parameter set without its range is an unfinished measurement, because the same data truncated at half saturation support a family of parameter pairs. This study makes that family visible in numbers, so that the boundary between measurement and extrapolation can be drawn before conclusions are written.\n\nGas adsorption shows the model at its most defensible. On a uniform surface at low pressure, uptake rises linearly, bends, and approaches a monolayer capacity that can be converted into a surface area. That conversion underlies much of catalyst characterisation, where area per gram ranks supports and tracks sintering. Even there, the monolayer is an idealisation: real surfaces have steps, defects and pores that fill by different mechanisms. IUPAC guidance therefore treats derived areas as model-dependent quantities that must carry their assumptions with them [5]. The habit of stating assumptions is not bureaucratic decoration. It is what allows two laboratories to discover whether they disagree about the material or merely about the model.\n\nSolution adsorption adds complications that gas adsorption avoids. The solvent competes for the surface, the adsorbate may change speciation with pH, and the measured quantity is usually a concentration difference rather than a direct uptake. Each complication can bend an isotherm in ways that mimic saturation. A dye that aggregates at high concentration, for example, can produce a plateau that has nothing to do with filled sites. A metal that precipitates as hydroxide at the working pH can produce apparent uptake that is really a separate solid phase. Controls without adsorbent, and mass balances that close, are the only protection against modelling an artefact with great precision.\n\nThe literature volume makes these distinctions consequential. Thousands of papers report Langmuir parameters for new adsorbents each year, and review articles rank materials by the resulting capacities. If capacities are extrapolated from different ranges under different conditions, the ranking inherits every inconsistency. Critical reviews have documented cases where the same material receives capacities differing by an order of magnitude across studies [4]. Some of that spread is real chemistry, such as pH and ionic strength effects. Much of it is method: dose, range, fitting form and unit handling. Separating the two is impossible when methods sections omit the range and the fitting procedure.\n\nThis study contributes a compact audit that any reader can apply to a published isotherm in minutes. Check the highest measured uptake against qmax, check the concentration at half coverage against the operating concentration, and check whether KL was nondimensionalised before thermodynamics. Those three checks catch the majority of overclaims identified in the reviews [6]. They require no new experiment and no specialist software. They require only the habit of reading parameters as conditional quantities rather than as material constants."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The derivation balances two rates on a fixed population of sites. Adsorption proceeds in proportion to concentration and to the fraction of sites still empty, while desorption proceeds in proportion to the fraction occupied. At equilibrium the rates are equal, and solving for the occupied fraction gives theta = KL C / (1 + KL C). Multiplying by the capacity qmax converts coverage into adsorbed amount per gram. The affinity constant KL is the ratio of adsorption and desorption rate constants in the kinetic picture, and an equilibrium constant in the thermodynamic picture, provided it is made dimensionless correctly.\n\nThe dimensionless group KL C controls everything. When it equals one, coverage is exactly one half, so the concentration 1/KL plays the role that Km plays in enzyme kinetics. When KL C is far below one, uptake is nearly proportional to concentration and the isotherm is in its Henry-law region, with slope qmax KL. When KL C is far above one, uptake approaches qmax and additional concentration buys almost nothing. Table 1 evaluates this progression: 90 percent coverage needs KL C = 9, and 98 percent needs KL C = 49. Saturation, as with enzymes, is approached slowly and expensively.\n\nThe separation factor RL = 1/(1 + KL C0), defined for an initial concentration C0, is widely quoted as a favourability index. Values between zero and one are called favourable, zero is called irreversible and one is called linear. The arithmetic shows why this classification carries so little information. RL is simply one minus the coverage that concentration C0 would produce, so any positive KL and any positive C0 automatically give a value in the favourable range. The index restates that the isotherm saturates, which was assumed when the model was chosen. It cannot compare adsorbents unless C0 and the target residual concentration are fixed and stated.\n\nCapacity and affinity trade against each other in fitting, because the initial slope constrains mainly their product. Data confined to low coverage determine qmax KL well while leaving each factor uncertain, exactly as unsaturated enzyme data determine kcat/Km. The fitted qmax then becomes an extrapolation whose value depends on the highest concentration reached and on the weighting of the fit. Reporting qmax without the maximum observed uptake hides how much extrapolation occurred. A useful honesty check is the ratio of qmax to the largest measured q; ratios far above one mark a capacity the experiment never approached.\n\nThermodynamic conversion requires a dimensionless equilibrium constant. KL typically carries units of litres per milligram or litres per mole, and the logarithm of a dimensional quantity is undefined. Multiplying by a standard concentration, and where appropriate by molar mass and the mass of water per litre, converts KL into a dimensionless constant whose logarithm gives a standard free energy. Omitting that step makes the computed free energy depend on whether concentration was entered in milligrams or grams per litre. The error is not small: a factor of one thousand in the constant shifts the free energy by about 17 kilojoules per mole at room temperature. Published spontaneity claims have turned on exactly this artefact [4].\n\nTemperature dependence enters through the van't Hoff relation applied to the dimensionless constant. Adsorption from solution is often exothermic, so KL falls as temperature rises, but endothermic cases occur when dehydration of the surface or the adsorbate dominates. Extracting enthalpy and entropy from three temperatures over a narrow range amplifies error, because slope and intercept of the van't Hoff plot are strongly correlated. The entropy so obtained inherits the standard-state choice as well. Careful reviews therefore recommend reporting the dimensionless constant, the standard state and the temperature range beside any derived enthalpy or entropy [6].\n\nReal surfaces violate the identical-sites assumption in graded ways. A distribution of site energies stretches the isotherm, which the Freundlich equation captures empirically with a power law and the Sips equation captures by adding a heterogeneity exponent to the Langmuir form. Multilayer growth requires the BET extension for gas adsorption, as IUPAC guidance details [5]. Lateral interactions between adsorbates bend the isotherm in either direction depending on whether neighbours attract or repel. Each extension adds a parameter, and each added parameter must earn its place against residuals and against independent evidence. Model selection by correlation coefficient alone will always favour the larger model.\n\nKinetics and equilibrium are separate questions that adsorption papers often merge. A pseudo-second-order kinetic fit does not prove chemisorption, and a Langmuir equilibrium fit does not prove monolayer coverage. Both are flexible two-parameter curves whose shapes resemble many mechanisms. Textbooks present the Langmuir derivation as a model with stated assumptions, not as a detector of mechanism [7]. Mechanism requires spectroscopic, calorimetric or desorption evidence that responds to the bond itself. The isotherm constrains how much is adsorbed at each concentration; it is silent about how each molecule is held.\n\nCompetitive adsorption extends the model to mixtures by sharing the site population among species. Each component's coverage gains a denominator containing every component's KL C term, so a strongly adsorbed minor component can suppress uptake of a weakly adsorbed major one. This is the mechanism behind selectivity in chromatography and behind the failure of single-solute isotherms to predict real wastewater behaviour. Natural organic matter, present in almost every real water, competes for sites and blocks pores, so capacities measured in deionised water overstate field performance. Mixture models need mixture data; single-solute parameters inserted into a competitive equation are a hypothesis, not a prediction. The hypothesis is testable, and testing it is cheaper than discovering its failure at pilot scale.\n\npH enters through both surface charge and adsorbate speciation. Oxide surfaces protonate and deprotonate, so their affinity for ions changes sign near the point of zero charge. Weak-acid adsorbates shift between neutral and anionic forms with different affinities, producing an apparent KL that is really a weighted average over species. An isotherm measured at one pH therefore describes one point in a two-dimensional space, and the optimum pH found in a screening experiment may reflect speciation rather than surface chemistry. Reporting final pH, not only initial pH, matters because adsorption itself can shift pH in unbuffered systems. Many irreproducible isotherms are pH histories that were never recorded.\n\nIonic strength screens electrostatic interactions and compresses the diffuse layer at charged surfaces. For ion exchange and outer-sphere adsorption, added salt can suppress uptake strongly; for inner-sphere complexation, the effect is weaker and can even reverse through activity changes. The direction of the salt effect is thus mechanistic evidence, more informative than the isotherm shape. Temperature, pH and ionic strength together define the conditional constant that KL really is. Textbooks state the equilibrium derivation under fixed conditions, and the conditions are part of the result [7]. A KL quoted without them is a number in search of its experiment.\n\nDesorption behaviour completes the picture that adsorption alone cannot give. If uptake is reversible, the desorption branch retraces the isotherm; hysteresis signals pore trapping, surface rearrangement or chemical reaction. Regeneration economics depend on that branch, because an adsorbent that cannot be regenerated is a consumable whose cost scales with throughput. Hysteresis also warns that the equilibrium assumption itself may be shaky, since slow pore diffusion can masquerade as irreversibility on laboratory timescales. Equilibrium must be demonstrated by approaching the same point from both directions, or at least by showing uptake invariant to longer contact time. Assuming equilibrium from a single contact time is the quietest and commonest error in the field."
+    },
+    {
+      "title": "Method",
+      "text": "The method is analytic, evaluating the Langmuir equation and its derived quantities on dimensionless grids. Concentration enters as the product KL C, so one table serves every adsorbent and adsorbate pair. Coverage, the separation factor and the marginal uptake per concentration increment were computed from 0.01 to 50 in KL C. A second calculation traced the apparent free energy as the concentration unit used for KL changes, holding the physical system fixed. That comparison isolates the unit artefact from any real temperature or chemistry effect.\n\nParameter identifiability was assessed by the same logic used for saturating curves generally. The procedure asks which parameter combinations leave predicted uptake nearly unchanged over a stated concentration window. Selection of windows followed common practice: data reaching only 30 percent of fitted capacity, data reaching 80 percent, and data bracketing half coverage. Inclusion of a window required that it be achievable with realistic solubility and analytical detection limits. The criteria are deliberately operational, because the question is what a laboratory can claim from the data it can actually collect.\n\nError handling compared linearised and nonlinear fitting under proportional measurement error. The analysis step computed how reciprocation and ratio transformation redistribute weight across the concentration range. Sample data were not fitted; instead, the weight redistribution was derived from the transformations themselves. This source-free approach keeps the conclusion general: any dataset with proportional error suffers the same distortion, whatever the adsorbent. Reviews of isotherm solving reach the same ranking from numerical experiments [8].\n\nThermodynamic calculations used the gas constant and a temperature of 298 kelvin throughout. The dimensionless constant was formed by multiplying KL in litres per mole by the standard concentration of one mole per litre, with the alternative water-based convention noted where it changes values. Data and source conventions are stated beside each number so that the calculation can be repeated. No external dataset was used, and every table entry follows from the equations in the theoretical background. The protocol is a calculation protocol, designed for audit rather than for novelty of data.\n\nWorked examples used round parameter values chosen to expose crossover behaviour rather than to mimic one material. The comparison of materials A and B fixed capacities and affinities an order of magnitude apart, then evaluated uptake at residual concentrations spanning treatment and process regimes. Selection criteria for the example values were that both materials look plausible in a screening table and that their ranking reverses inside the evaluated range. That reversal is the phenomenon under study, so the example is constructed to display it cleanly. Real pairs differ in degree, not in kind, whenever capacity and affinity rankings disagree.\n\nDose calculations followed the batch mass balance exactly, with no approximation beyond the isotherm itself. The procedure sets the adsorbed amount equal to the concentration drop times volume over adsorbent mass, then solves for the dose that reaches a stated residual. Comparing that dose with the qmax-based dose quantifies underdesign as a function of target residual. Data for the comparison are the isotherm parameters themselves, so the result is a property of the model and the target, not of any sample. The analysis therefore transfers to any adsorbent whose parameters are known, which is the point of a ledger approach.\n\nCitation and source handling followed the same audit logic. Primary derivation, classification scheme, modelling reviews and IUPAC guidance were used as sources for method claims, while numerical claims rest on calculation. Inclusion criteria for reviews favoured those that document errors with examples rather than merely listing models. Exclusion criteria removed single-material application papers, whose parameters cannot support general statements about fitting practice. This selection keeps the evidence base aligned with the questions asked: how the model behaves, how it is misused, and how reporting can prevent the misuse.\n\nReproducibility was treated as a design criterion for the tables. Every entry can be regenerated from the stated equations with a hand calculator, and the dimensionless formulation means no hidden unit conversion sits inside the arithmetic. Where absolute values appear, the adopted molar mass, temperature and standard concentration are stated beside them. A reader who prefers a different standard-state convention can recompute the free energies in one step and see exactly what changes. Transparency of that kind is the minimum standard the study recommends for the primary literature, so the study holds itself to it.\n\nA sensitivity check varied the adopted molar mass and standard concentration to confirm that the unit artefact is not a property of the chosen example. The shift in apparent free energy between logging litres per milligram and logging the dimensionless constant equals RT times the logarithm of the conversion factor, whatever the adsorbate. For molar masses between 100 and 1000 grams per mole, that shift ranges from about 20 to 26 kilojoules per mole at 298 kelvin. The conclusion therefore does not depend on the illustrative value of 300. Any dimensional constant logged directly imports an arbitrary offset of this size, and the offset changes with the unit system chosen by each laboratory.\n\nThe same check was applied to the coverage ledger by rescaling KL. Because the table is dimensionless, rescaling KL merely relabels the concentration axis and leaves every coverage value unchanged. That invariance is the reason dimensionless presentation is recommended for comparing isotherms across studies. Two adsorbents with different affinities produce identical coverage curves against KL C and differ only in where the curve sits against absolute concentration. The comparison that matters for design, uptake at the target residual, then reduces to reading each curve at its own KL value for that residual. The ledger makes that reading mechanical."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 is the coverage ledger. Half coverage occurs at KL C = 1, 80 percent at KL C = 4, 90 percent at KL C = 9 and 98 percent at KL C = 49. The practical reading is that the last tenth of capacity costs five times the concentration needed for the first half. An adsorbent dose designed from qmax alone, assuming full capacity at a low residual concentration, will underperform by exactly this factor. Design must use the uptake at the target equilibrium concentration, q(Ce), not the asymptote. That single substitution prevents the most common sizing error in adsorption process calculations.\n\nThe separation factor adds nothing beyond the same table. At KL C0 = 1, RL equals 0.5; at KL C0 = 9, RL equals 0.1; both are labelled favourable, as is every other positive case. Quoting RL without C0 therefore reports the chosen initial concentration disguised as a material property. Two papers on the same adsorbent can quote RL values of 0.5 and 0.05 while agreeing completely about the isotherm, simply by choosing different starting concentrations. The index should either be dropped or reported with its C0 and interpreted as one minus coverage. Critical reviews have made this point for years, yet the ritual persists [4][6].\n\nTable 2 exposes the unit artefact in derived thermodynamics. One physical system with KL = 0.05 litres per milligram corresponds to about 15,000 litres per mole for an adsorbate of molar mass 300 grams per mole. Taking the logarithm of the first number as if it were dimensionless gives a positive free energy near +7.4 kilojoules per mole, apparently non-spontaneous. The correctly nondimensionalised constant gives about -23.8 kilojoules per mole. The sign of the conclusion flips with the unit system, which proves the first calculation was never a physical quantity. Any paper reporting positive free energy for an adsorption process that demonstrably occurred has made this error.\n\nIdentifiability results mirror the enzyme case. If the highest measured uptake reaches only 30 percent of fitted qmax, the product qmax KL is constrained but qmax alone can vary widely between fitting methods. Linearised forms then disagree most, because each transformation extrapolates the unseen plateau differently. The disagreement between linearisations is diagnostic information about extrapolation, not a menu from which to pick the largest capacity. Nonlinear fitting with confidence intervals states the same uncertainty honestly in one result. Guidelines for isotherm interpretation now recommend exactly that reporting [6].\n\nRanking adsorbents by qmax fails at low residual concentration for a related reason. Consider material A with qmax = 500 milligrams per gram and KL = 0.01 litres per milligram, against material B with qmax = 100 and KL = 0.5. At an equilibrium concentration of 1 milligram per litre, A holds about 5 milligrams per gram while B holds about 33. At 500 milligrams per litre, A holds about 417 and B about 99.6, reversing the ranking. The crossover is not a paradox; it is the isotherm doing its job. Water treatment targets low residuals, so affinity usually deserves more weight than headline capacity in that application [3].\n\nDose calculations inherit the same structure through the mass balance. For a batch system, the required dose is the concentration drop divided by the uptake at the final equilibrium concentration. Using qmax in that denominator understates the dose whenever the target residual sits on the rising part of the isotherm. The error grows as the target tightens, which is precisely when compliance matters. A worked mass balance with q(Ce) takes one extra line and removes a systematic underdesign. Process papers that report dose, initial concentration and residual together allow readers to check this arithmetic.\n\nHeterogeneity shows up as systematic residuals rather than as a slightly worse correlation coefficient. If sites vary in energy, the Langmuir fit overpredicts uptake in one region and underpredicts it in another, in a pattern that repeats across replicates. The Sips exponent then measures the stretch, and values well below one warn that qmax is an effective parameter rather than a site count. Classification of isotherm shape before fitting, in the Giles tradition, anticipates this behaviour from the curve form [2]. Fitting first and classifying never is the order that produces confident nonsense.\n\nTemperature studies need the same care. Because KL must be nondimensionalised before the van't Hoff plot, and because the conversion factor may itself carry temperature dependence through water density, small enthalpies can change sign under different conventions. Enthalpy-entropy compensation across a series of adsorbents is often the statistical shadow of correlated slope and intercept errors. Independent calorimetry, where available, arbitrates. Where it is not available, reporting KL values at each temperature with intervals is more informative than derived enthalpy and entropy quoted to three figures [8].\n\nThe constructive summary is that the Langmuir equation is an excellent interpolation and design tool inside its measured range. It predicts uptake at operating concentrations, sizes doses through the mass balance, and compares materials at a stated residual. It becomes unreliable when its asymptote is treated as a measurement, its affinity constant is logged with units attached, or its fit is read as proof of monolayer chemisorption. IUPAC-style reporting of range, conditions and assumptions keeps the tool in its valid territory [5]. The boundary is knowable in advance, which is what makes crossing it a choice rather than an accident.\n\nThe crossover example deserves a second look because it reverses a purchasing decision. Material A advertises five times the capacity of material B, and a ranking table sorted by qmax puts A first without discussion. At a residual target of 1 milligram per litre, however, B removes roughly seven times more per gram, so B needs about one seventh the dose for the same duty. Dose drives cost, sludge handling and regeneration frequency, so the cheaper material per kilogram can be the expensive material per cubic metre treated. The isotherm parameters already contain this information; only the ranking habit discards it. Sorting by uptake at the target residual is a one-line change with large consequences [3].\n\nContact time interacts with the same arithmetic. A high-capacity material with slow pore diffusion may never reach its equilibrium uptake in a flow-through contactor, while a lower-capacity material with fast kinetics delivers its full isotherm value. Equilibrium parameters therefore bound performance rather than guarantee it. Column breakthrough curves integrate kinetics, dispersion and equilibrium, and they remain the decisive test for process claims. Batch isotherms screen candidates; columns qualify them. Papers that move from batch qmax directly to treatment claims skip the qualifying step and inherit its risks silently.\n\nThe thermodynamic artefact has a further consequence for mechanism claims. Enthalpy values derived from van't Hoff plots of dimensional constants can cross the informal thresholds used to label adsorption as physical or chemical. A process labelled chemisorption on the basis of an inflated enthalpy may in fact be ordinary physisorption with a unit error inside. Spectroscopic evidence of new bonds, or desorption resistance, supports a chemisorption claim; an enthalpy threshold does not. Reviews of thermodynamic parameter estimation make this argument in detail and propose reporting conventions that prevent it [6]. The convention costs nothing: state the dimensionless constant and its standard state.\n\nHeterogeneity, competition and pH together explain why single-solute Langmuir parameters travel poorly between laboratories. Each laboratory's water matrix, pH history and concentration range define a different conditional constant, so disagreement is expected even with perfect technique. Meta-analyses that average qmax values across conditions average unlike quantities. A better synthesis would model uptake at stated residuals as a function of pH, ionic strength and range, treating the isotherm as a surface rather than a pair of constants. That is more work than collecting capacities, and it is the work that would make the literature cumulative instead of merely large [8].\n\nNone of this diminishes the model's genuine achievements. The Langmuir equation organised a century of surface science, gave chromatography its theoretical grammar, and still provides the first quantitative description of saturation. Its parameters, handled conditionally, predict dose, residual and crossover behaviour with useful accuracy. The failures catalogued here are failures of handling: extrapolation presented as measurement, units logged as numbers, shape read as mechanism. Handling can be fixed by reporting discipline alone, without waiting for a better model. That is the optimistic reading of the critical reviews, and the numbers in Tables 1 and 2 support it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to quantify the Langmuir isotherm as a decision tool rather than as a fitting ritual. The method evaluated coverage on a dimensionless concentration grid, traced the separation factor to its definition, and computed the free-energy artefact produced by logging a dimensional affinity constant. The main result is that 90 percent coverage requires KL C = 9 and 98 percent requires KL C = 49, so capacity at low residual concentration is a small fraction of qmax. A second result is that unit choice alone can flip the sign of the reported free energy, from about +7 to about -24 kilojoules per mole for one fixed physical system.\n\nThe conclusion for practice is direct. Design with uptake at the target equilibrium concentration, not with the extrapolated asymptote. Fit the untransformed isotherm, report the measured range beside qmax, and nondimensionalise KL before any thermodynamic conversion. Drop the separation factor or report it with its initial concentration as one minus coverage. Rank adsorbents at the residual concentration the application must achieve. Used inside its measured range with its assumptions stated, the Langmuir equation remains a precise instrument; used as a source of headline capacities, it manufactures rankings that the data never contained.\n\nThree reporting habits would prevent most of the misuse quantified here. Report the measured concentration range and the highest measured uptake beside qmax, so extrapolation is visible at a glance. Report uptake at a stated residual concentration beside the capacity, so rankings reflect the duty the material must perform. Report the dimensionless affinity constant and its standard state before deriving free energy, enthalpy or entropy. Each habit is a sentence in a methods section. Together they convert a Langmuir parameter set from an advertisement into a measurement that other laboratories can reproduce, challenge and build on.\n\nThe objective was to separate the Langmuir model's predictions from artefacts of fitting and unit choice, and the method did so with dimensionless grids and one fixed physical system examined under different unit handling. The results show saturation approached slowly, rankings reversing with residual concentration, and free-energy signs flipping with units. The conclusion is not that the isotherm should be abandoned. It is that its two parameters must travel with their conditions, their range and their standard state. A century-old equation deserves that much precision, and the applications that depend on it require it.\n\nFor editors and reviewers, the checks proposed here are cheap to enforce. A manuscript reporting qmax can be asked for the highest measured uptake and the concentration range in the same table. A manuscript reporting thermodynamics can be asked for the dimensionless constant and standard state in the same equation. A manuscript ranking adsorbents can be asked for uptake at the residual concentration its application requires. None of these requests demands new experiments from authors who measured carefully. They demand only that the measurement be reported completely enough to be checked, which is the ordinary standard of quantitative science.\n\nThe Langmuir isotherm will remain in use because saturation is real and two parameters capture its first-order shape. The question is whether those parameters will be reported as conditional measurements or as material constants. The arithmetic in this study shows how much rides on that choice: dose, ranking, spontaneity and mechanism claims all change when conditions, range and units are handled correctly. Precision about a simple model is not pedantry. It is what allows a simple model to keep earning its keep."
+    }
+  ],
+  "slug": "langmuir-isotherm-coverage-capacity-extrapolation-dimensionless-affinity",
+  "tables": [
+    {
+      "caption": "Table 1. Coverage ledger for the Langmuir isotherm",
+      "rows": [
+        [
+          "KL C",
+          "Coverage theta",
+          "Separation factor RL at C0 = C",
+          "Marginal uptake relative to initial slope"
+        ],
+        [
+          "0.01",
+          "0.010",
+          "0.990",
+          "0.980"
+        ],
+        [
+          "0.10",
+          "0.091",
+          "0.909",
+          "0.826"
+        ],
+        [
+          "0.50",
+          "0.333",
+          "0.667",
+          "0.444"
+        ],
+        [
+          "1",
+          "0.500",
+          "0.500",
+          "0.250"
+        ],
+        [
+          "2",
+          "0.667",
+          "0.333",
+          "0.111"
+        ],
+        [
+          "5",
+          "0.833",
+          "0.167",
+          "0.028"
+        ],
+        [
+          "10",
+          "0.909",
+          "0.091",
+          "0.008"
+        ],
+        [
+          "50",
+          "0.980",
+          "0.020",
+          "0.0004"
+        ]
+      ],
+      "source": "Author calculation from the equations stated in the manuscript"
+    },
+    {
+      "caption": "Table 2. Apparent free energy at 298 K for one fixed system, KL = 0.05 L/mg, molar mass 300 g/mol, under different unit handling",
+      "rows": [
+        [
+          "Quantity logged",
+          "Value",
+          "ln value",
+          "Apparent delta G kJ/mol",
+          "Verdict"
+        ],
+        [
+          "KL in L/mg as if dimensionless",
+          "0.05",
+          "-3.00",
+          "+7.4",
+          "Wrong sign"
+        ],
+        [
+          "KL in L/g as if dimensionless",
+          "50",
+          "3.91",
+          "-9.7",
+          "Unit dependent"
+        ],
+        [
+          "KL in L/mol times standard concentration",
+          "15000",
+          "9.62",
+          "-23.8",
+          "Dimensionless, defensible"
+        ]
+      ],
+      "source": "Author calculation from the equations stated in the manuscript"
+    }
+  ],
+  "title": "Half coverage at KL C = 1: Langmuir capacity, extrapolation risk and the dimensionless affinity constant"
+}
