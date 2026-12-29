@@ -1,0 +1,248 @@
+{
+  "abstract": "Paint solvent used without an adequate mask in a closed room creates a problem that smell cannot quantify. The objective of this article is to audit paint solvent vapour, room ventilation and respirator cartridge breakthrough in one small storeroom. The method is a declared invented composite mass balance, not a measurement. Ninety grams of xylene-equivalent solvent evaporate during ninety minutes in a ten-cubic-metre room. Three ventilation rates are compared: 0.4, 2 and 8 air changes per hour. Results show peak room averages of about 1,559, 657 and 173 parts per million. The corresponding eight-hour averages, if the remaining shift were clean, are 161, 89 and 30 parts per million. A fitted half mask with an assigned protection factor of ten lowers inhaled peaks, but it does not remove vapour from the room. The same mask also collects several grams of solvent on its cartridge during the task. A dust mask without sorbent gives no comparable vapour reduction. The conclusion is that source control and exhaust ventilation must come first. Cartridge selection, fit and a written change schedule then protect the worker during the remaining exposure. Therefore, ninety grams in a small room is a ventilation design problem before it is a mask purchasing problem.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all room, emission, ventilation, exposure and cartridge values are invented declared composite teaching constructions, and no workplace was sampled.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Room volume: V = 2.0 m x 2.0 m x 2.5 m = 10 m3; airflow Q = ACH x V",
+    "Well-mixed concentration: C(t) = (G/Q) x (1 - exp(-ACH x t)), with G = 60000 mg per hour and t = 1.5 hours",
+    "Closed room peak: C = (60000/4) x (1 - exp(-0.6)) = 6768 mg per cubic metre = 1559 ppm as xylene",
+    "Parts per million conversion: ppm = mg per cubic metre x 24.45 / 106.16; 50 ppm = 217 mg per cubic metre",
+    "Eight-hour average: task average x 1.5 / 8, assuming zero exposure during the remaining 6.5 hours",
+    "Purge time after emission stops: t = ln(Cpeak/217) / ACH hours to reach the illustrative 50 ppm benchmark",
+    "Cartridge loading: task-average concentration x 1.8 cubic metres inhaled air = grams presented to the sorbent",
+    "Required steady airflow: Q = G/C = 60000/217 = 276 cubic metres per hour = 27.6 air changes per hour"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "paint solvent",
+    "xylene vapour",
+    "room ventilation",
+    "respirator cartridge",
+    "occupational exposure",
+    "mass balance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:21:32Z",
+  "references": [
+    {
+      "authors": "Riala, R.; Kalliokoski, P.; Pyy, L.; Wickström, G.",
+      "database": "",
+      "source": "Scandinavian Journal of Work, Environment and Health",
+      "source_site": "https://www.sjweh.fi/",
+      "title": "Solvent exposure in construction and maintenance painting",
+      "url": "https://doi.org/10.5271/sjweh.2332",
+      "year": 1984
+    },
+    {
+      "authors": "Wang, D.; Nie, L.; Shao, X.; Yu, H.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Exposure profile of volatile organic compounds receptor associated with paints consumption",
+      "url": "https://doi.org/10.1016/j.scitotenv.2017.05.247",
+      "year": 2017
+    },
+    {
+      "authors": "Sabic, S.; Bell, D.; Gasic, B.; Schmid, K.; Peter, T.; Marcolli, C.",
+      "database": "frontiers",
+      "source": "Frontiers in Public Health",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Exposure assessment during paint spraying and drying using PTR-ToF-MS",
+      "url": "https://doi.org/10.3389/fpubh.2023.1327187",
+      "year": 2024
+    },
+    {
+      "authors": "Karimi, A.; Jahangiri, M.; Zare Derisi, F.; Nourozi, M. A.",
+      "database": "",
+      "source": "Archives of Industrial Hygiene and Toxicology",
+      "source_site": "https://hrcak.srce.hr/",
+      "title": "Revising Organic Vapour Respirator Cartridge Change Schedule: a Case Study of a Paint Plant in Iran",
+      "url": "https://doi.org/10.2478/10004-1254-64-2013-2256",
+      "year": 2013
+    },
+    {
+      "authors": "Vincent, R.; Poirot, P.; Subra, I.; Rieger, B.; Cicolella, A.",
+      "database": "springer",
+      "source": "International Archives of Occupational and Environmental Health, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Occupational exposure to organic solvents during paint stripping and painting operations in the aeronautical industry",
+      "url": "https://doi.org/10.1007/bf00383247",
+      "year": 1994
+    },
+    {
+      "authors": "Whitehead, L. W.; Ball, G. L.; Fine, L. J.; Langolf, G. D.",
+      "database": "pubmed",
+      "source": "American Industrial Hygiene Association Journal",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/6507277/",
+      "title": "Solvent vapor exposures in booth spray painting and spray glueing, and associated operations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6507277/",
+      "year": 1984
+    },
+    {
+      "authors": "Jafari, M. J.; Karimi, A.; Rezazadeh Azari, M.",
+      "database": "pubmed",
+      "source": "Industrial Health",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "The Challenges of Controlling Organic Solvents in a Paint Factory due to Solvent Impurity",
+      "url": "https://doi.org/10.2486/indhealth.47.326",
+      "year": 2009
+    },
+    {
+      "authors": "Okrasa, M.; Hitz, J.; Nowak, A.; Brochocka, A.; Thelen, C.; Walczak, Z.",
+      "database": "pubmed central",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6603930/",
+      "title": "Adsorption Performance of Activated-Carbon-Loaded Nonwoven Filters Used in Filtering Facepiece Respirators",
+      "url": "https://doi.org/10.3390/ijerph16111973",
+      "year": 2019
+    },
+    {
+      "authors": "Brochocka, A.; Nowak, A.; Kozikowski, P.",
+      "database": "pubmed central",
+      "source": "Materials",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8781268/",
+      "title": "Influence of Carbon Sorbent Quantity on Breakthrough Time in Absorbent Filters for Antismog Half Mask Application",
+      "url": "https://doi.org/10.3390/ma15020584",
+      "year": 2022
+    },
+    {
+      "authors": "Liu, Y.; Stowe, M. H.; Bello, D.; Woskie, S. R.; Sparer, J.; Gore, R.; Youngs, F.; Cullen, M. R.; Redlich, C. A.",
+      "database": "taylor francis",
+      "source": "Journal of Occupational and Environmental Hygiene, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Respiratory Protection from Isocyanate Exposure in the Autobody Repair and Refinishing Industry",
+      "url": "https://doi.org/10.1080/15459620600628704",
+      "year": 2006
+    },
+    {
+      "authors": "Alexandersson, R.; Hedenstierna, G.",
+      "database": "taylor francis",
+      "source": "Archives of Environmental Health, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Respiratory hazards associated with exposure to formaldehyde and solvents in acid-curing paints",
+      "url": "https://doi.org/10.1080/00039896.1988.9934937",
+      "year": 1988
+    },
+    {
+      "authors": "Yarroo, M. Y. K.; Rathebe, P. C.",
+      "database": "taylor francis",
+      "source": "International Journal of Environmental Health Research, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Assessment of the effects of solvents on lung function among paint industry workers in Mauritius",
+      "url": "https://doi.org/10.1080/09603123.2022.2134558",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A painter cleans brushes and touches up a metal door inside a small storeroom. The door is shut because dust from the corridor would spoil the wet enamel. A paper dust mask hangs over the painter's nose. It feels like protection, and the solvent smell seems familiar rather than alarming. Yet the central question is chemical, not psychological. How much vapour accumulates, how fast does ventilation remove it, and what does the mask actually do? This article treats those three questions as one audit problem. The gap is practical. Product labels warn users to ventilate and to wear suitable respiratory protection. They rarely show how a modest evaporated mass behaves in a room of only ten cubic metres. Nor do they explain why a cartridge can be both protective and close to exhaustion during the same task.\n\nField studies have long shown that interior painting can produce high solvent concentrations. Riala and colleagues measured solvent exposure during construction and maintenance painting. Small, poorly ventilated rooms gave much higher concentrations than spaces with a strong draft [1]. Later work on paints consumption found a wide separation between water-based and solvent-based products. Breathing-zone concentrations for solvent-based paints reached thousands of milligrams per cubic metre in that study [2]. Time-resolved measurements during spraying and drying add another warning. Exposure does not end when application stops, because the wet film keeps emitting solvent [3]. Drying can therefore matter as much as the minutes spent holding a brush or spray gun.\n\nThe mask question is equally concrete. A filtering facepiece designed for particles intercepts droplets and dust. Solvent molecules in the gas phase pass through that fibre mat unless a sorbent layer captures them. Organic vapour cartridges use activated carbon, whose internal surface adsorbs many solvent molecules. That capacity is finite, and breakthrough begins when the carbon bed can no longer retain the incoming vapour. Karimi and colleagues found that an existing cartridge change schedule in a paint plant was too long at some workplaces [4]. Their revision shortened the interval from days to hours for the conditions studied. Odour was not a dependable signal for deciding when to change cartridges [4].\n\nThis article makes an original contribution by joining three ledgers that are often kept apart. The first ledger is room mass: grams evaporated, cubic metres of air and air changes per hour. The second ledger is human exposure: peak concentration, task average and eight-hour average. The third ledger is cartridge loading: grams presented to the sorbent during the task. A novel audit table then asks whether each control changes the right ledger. Ventilation lowers room concentration and cartridge loading together. A better mask lowers inhaled concentration without cleaning the room. Closing lids and shrinking the open tray lower the source term before either control is needed. This distinction prevents a common category error in small workshops.\n\nThe scenario is deliberately invented and declared as composite. No storeroom was sampled, no painter was monitored and no cartridge was weighed. Every input is stated so that a reader can repeat the arithmetic with other values. Xylene-equivalent solvent stands for a mixture whose exact composition is unknown. That simplification is useful for a first audit, but it is not a substitute for a safety data sheet. Real products contain several solvents with different volatilities, toxicities and carbon affinities. The calculations therefore test orders of magnitude and control logic. They do not certify any real room as safe.\n\nThree findings organise the argument. First, ninety grams is not a small amount when the receiving volume is ten cubic metres. Second, ordinary ventilation rates that feel fresh can still leave peaks far above a strict illustrative benchmark. Third, cartridge breakthrough cannot be judged from the clock alone, because concentration and breathing rate determine the mass delivered to the carbon. These findings support a hierarchy rather than a single gadget. Remove or enclose the source, exhaust vapour outdoors, keep people out during purging, and use a fitted respirator with the correct cartridge for the residual task. The sections that follow derive each step and state where the model can mislead.\n\nA storeroom also concentrates responsibility. In a large workshop, a supervisor may notice open tins, blocked vents or a missing respirator programme. In a cupboard-sized room, one worker makes every decision alone and quickly. The door is shut for a sensible reason, the tray is opened for convenience, and the dust mask is worn because it was sold beside the paint. None of those choices feels reckless in isolation. Together, they create a high concentration, a weak barrier and a long purge. Auditing the combination is therefore more useful than blaming a single habit. It shows which small change breaks the chain earliest and most cheaply."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solvent-borne paint is a delivery system that must lose part of itself. Pigment and binder remain as the film, while much of the solvent evaporates into the surrounding air. Evaporation is driven by vapour pressure, temperature, exposed area and air movement over the liquid surface. A brush tray, an open tin and a wet door present different areas and film thicknesses. Their emissions also change with time as the most volatile components leave first. A constant emission rate is therefore an audit simplification, not a physical law. It is still useful because it exposes the scale of accumulation in a small volume. Vincent and colleagues measured organic solvent exposure during paint stripping and painting in an aeronautical workshop [5]. Their results remind readers that task, product and workplace geometry jointly determine exposure.\n\nThe well-mixed room model begins with conservation of mass. Let G be the emission rate in milligrams per hour. Let V be room volume and Q be the outdoor airflow through the room. Concentration rises from emission and falls as contaminated air leaves. At steady state, the room average approaches G divided by Q. Before steady state, the approach is exponential, with a time constant set by air changes per hour. Whitehead and colleagues studied solvent vapour in booth spray painting and related operations [6]. Booths illustrate the same principle with engineered capture rather than hopeful dilution. General room ventilation can work, but only when airflow, supply position and exhaust position actually sweep the source zone.\n\nAir changes per hour can sound larger than they are. Two air changes per hour in a ten-cubic-metre room mean twenty cubic metres per hour. That is about 5.6 litres per second, less than many people imagine from an open window. Eight air changes per hour mean eighty cubic metres per hour. Even that flow may be modest beside a strong solvent source. Jafari and colleagues designed exhaust systems for a paint factory and monitored toluene and xylene before and after installation [7]. Ventilation brought those vapours below the recommended values used in that study. The same work also found benzene that had not been reported as a paint component. Composition uncertainty therefore survives even a successful ventilation calculation.\n\nConcentration units need care because milligrams and parts per million answer different questions. Milligrams per cubic metre describe mass in a volume of air. Parts per million describe mole fraction, scaled by one million. Conversion depends on molar mass, temperature and pressure. For xylene, with molar mass near 106 grams per mole, fifty parts per million correspond to about 217 milligrams per cubic metre at ordinary conditions. A heavier solvent gives more milligrams at the same parts per million. Comparing products by mass alone can therefore distort the inhalation picture. Comparing by parts per million alone can hide the grams that a cartridge must adsorb. Both units belong in the audit.\n\nExposure averaging creates another possible misunderstanding. A ninety-minute peak can be diluted arithmetically across an eight-hour shift. That calculation is legitimate for an eight-hour time-weighted average if the rest of the shift is truly clean. It does not erase irritation, dizziness or impaired judgement during the peak. Nor does it protect a second person who enters the room after the painter leaves. Short tasks in small rooms need peak, task-average and purge-time reporting together. Sabic and colleagues showed that drying-phase exposure can exceed spraying-phase exposure when outdoor air supply is weak [3]. A single shift average would conceal that sequence.\n\nThe breathing zone is not the room average. A painter leaning over a tray inhales air close to the source. That near field can be richer than air sampled at the door or ceiling. Conversely, a supply jet can give the painter cleaner air while pushing vapour toward another worker. Wang and colleagues reported that ambient concentration did not reliably represent breathing-zone concentration for painters [2]. The well-mixed result should thus be read as a room ledger, not as a personal dose. A near-field factor can be tested in sensitivity analysis. Doubling the breathing-zone concentration doubles inhaled mass and cartridge loading in a linear model.\n\nActivated carbon protects by adsorption, not by destroying solvent. Molecules accumulate on a vast internal surface inside pores. Capacity depends on the compound, concentration, temperature, humidity, flow and competing vapours. Okrasa and colleagues tested carbon-loaded nonwoven filters with cyclohexane vapour [8]. Breakthrough time fell as challenge concentration, relative humidity and flow rate increased. Those filters were thinner than typical cartridge beds, so their times cannot be transferred directly. The direction of the effects is nevertheless instructive. Hot, humid, hard breathing is harder on sorbent than cool, dry, light work.\n\nCartridge size matters for the same reason. Brochocka and colleagues varied carbon sorbent quantity in filtering materials and measured breakthrough for several vapours [9]. More sorbent generally prolonged protection, while also increasing mass and breathing resistance. A real cartridge pair contains a finite bed with its own geometry and manufacturer data. Service-life software or laboratory data should govern change schedules for a named product. The simplified gram capacity used later is only a stress test. It asks whether the delivered solvent mass is trivial, comparable with capacity, or plainly beyond it. That question can be answered before a precise breakthrough model is available.\n\nRespirator protection factors describe reduction inside a properly fitted facepiece. An assigned protection factor of ten means the expected inside concentration is one tenth of the outside concentration under a complete programme. Fit, training, cleaning, storage and medical suitability are part of that expectation. Facial hair crossing the seal can defeat the arithmetic. A dust mask may also have a particle protection factor, but that number does not apply to vapour without sorbent. Liu and colleagues measured workplace protection from half-facepiece respirators with organic vapour cartridges during autobody work [10]. Their study supports the value of fitted cartridge respirators for the hazards and programme conditions examined. It does not turn any mask into protection against any concentration.\n\nHealth evidence explains why these distinctions deserve effort. Alexandersson and Hedenstierna examined workers exposed to formaldehyde and solvents in acid-curing paints [11]. Irritation was more common among exposed workers, and lung-function changes were reported. Yarroo and Rathebe assessed solvent effects on lung function among paint industry workers in Mauritius [12]. Awareness and protective equipment were associated with lower likelihood of exposure in their analysis. Such studies differ in products and settings, so they cannot set the storeroom concentration. They do establish that solvent exposure is a health issue, not merely an odour nuisance. The audit therefore treats comfort, smell and visible mist as weak evidence.\n\nTemperature deserves a separate note because warm rooms accelerate both emission and discomfort. Higher vapour pressure pushes more solvent into air from the same liquid surface. Warm air also raises breathing rate during physical work and can reduce adsorption capacity. A summer storeroom under a roof is thus not equivalent to a cool basement store. Seasonal sensitivity should be tested whenever the same task is repeated across the year. The direction is unfavourable on both sides of the ledger: source strength rises while cartridge endurance falls."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent theoretical audit with declared invented inputs. The room measures two metres by two metres, with a ceiling height of two and a half metres. Its volume is therefore ten cubic metres. Painting and brush cleaning last ninety minutes. During that period, ninety grams of xylene-equivalent solvent evaporate at a constant sixty grams per hour. The painter remains in the room for the whole task. No other person enters until purging is discussed. These are composite teaching values chosen to be arithmetically clear. They are not measurements from a named workplace.\n\nThree ventilation cases are compared. The closed-room case uses 0.4 air changes per hour, representing leakage under a door and around fittings. The modest case uses two air changes per hour, representing a partly open window or weak fan. The strong case uses eight air changes per hour, representing deliberate cross-ventilation or exhaust. Airflow equals air changes multiplied by room volume. The three flows are four, twenty and eighty cubic metres per hour. Supply air is assumed clean. Exhaust air leaves at the room-average concentration. No adsorption onto walls, furniture or the wet film is credited.\n\nThe governing equation is the standard well-mixed mass balance. Concentration at time t equals the steady value multiplied by one minus the exponential decay term. The steady value is emission rate divided by airflow. The exponential term uses air changes per hour multiplied by elapsed hours. Task-average concentration is obtained by integrating the same curve over ninety minutes. The eight-hour average then spreads that task dose over eight hours. This last step assumes zero exposure for the remaining six and a half hours. Each result is reported in milligrams per cubic metre and parts per million. Conversion uses a molar mass of 106.16 grams per mole and a molar volume of 24.45 litres.\n\nA benchmark of fifty parts per million is used only as an illustrative ruler. It is not presented as a universal legal limit for xylene or for solvent mixtures. Occupational limits differ by jurisdiction, substance, averaging time and date. A real assessment must read the product safety data sheet and current local rules. The benchmark still helps readers see scale. A peak of 657 parts per million is about thirteen times that ruler. A peak of 173 parts per million is about three and a half times it. Ratios are easier to audit than adjectives such as strong or faint.\n\nPurge time is calculated after emission stops. Concentration then decays exponentially at the ventilation rate. The audit asks how long the room needs to reach the illustrative benchmark. This calculation assumes the wet film, tray and brushes stop emitting at the same moment. Real drying continues, so the purge estimate is optimistic. Sabic and colleagues demonstrated why drying emissions deserve separate attention [3]. A cautious protocol therefore removes open solvent containers and keeps exhaust running after work. Entry for sleeping, eating or unprotected storage should wait for a verified purge.\n\nCartridge loading is estimated from breathing volume. The painter is assumed to inhale twenty litres per minute during light to moderate work. Over ninety minutes, that is 1.8 cubic metres of air. Multiplying task-average concentration by inhaled volume gives solvent mass presented to the mask. This is an upper-bound capture ledger if the cartridge removes nearly all vapour before breakthrough. It ignores exhalation through a valve and any leakage around the seal. A declared stress-test capacity of ten grams for a cartridge pair is then applied. A humidity-derated capacity of five grams is also tested. These capacities are not manufacturer claims for any product.\n\nThree mask cases are compared at the breathing zone. The dust-mask case applies a vapour reduction factor of one, meaning no sorbent benefit. The half-mask case applies an assigned protection factor of ten. A full-facepiece sensitivity case applies a factor of fifty, while noting that cartridge loading remains unchanged. Near-field sensitivity doubles outside concentration before applying the mask factor. This separation matters because facepiece choice and cartridge exhaustion are different failure modes. Liu and colleagues measured protection under workplace conditions with fit-tested users [10]. The present factors are programme assumptions, not guarantees for an individual wearer.\n\nSource-control sensitivity reduces emission from sixty to fifteen grams per hour. That change represents lids, a smaller open tray, pre-measured thinner and prompt sealing of waste. Required airflow for a steady fifty parts per million is then recalculated. The comparison shows whether ventilation alone can plausibly reach the benchmark. It also shows why moving brush cleaning outdoors or into a ventilated booth changes the problem. Jafari and colleagues used engineered exhaust rather than relying on dilution alone [7]. Karimi and colleagues likewise treated cartridge schedules as workplace-specific decisions [4]. The protocol therefore ranks controls by which ledger they change.\n\nUncertainty is handled by ranges and explicit refusal rules. If solvent identity is unknown, the xylene-equivalent result cannot support a safety verdict. If airflow is guessed from a fan label, installed flow may be far lower. If the painter leans into the tray plume, room average understates inhalation. If humidity is high, cartridge capacity may fall. Okrasa and colleagues found large breakthrough reductions from humidity and flow in carbon-loaded media [8]. Brochocka and colleagues showed that sorbent quantity changes breakthrough time [9]. The audit consequently reports scenario bands, not a single safe minute.\n\nA final protocol step is to record the decision before work starts. The record names the product, solvent mass expected to evaporate, room volume, ventilation setting and cartridge opening date. It also names the purge interval and the person allowed to re-enter first. Such a record turns private judgement into an inspectable plan. If measured airflow or product composition later changes, the calculation can be revised rather than reconstructed from memory. That discipline mirrors the workplace-specific cartridge scheduling reported by Karimi and colleagues [4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the room ledger. Sixty grams per hour sounds modest beside a one-litre tin of thinner. In a ten-cubic-metre storeroom, however, each hour of emission adds six grams per cubic metre before removal. Ventilation must export that mass continuously. At 0.4 air changes per hour, only four cubic metres leave each hour. The steady concentration would approach 15,000 milligrams per cubic metre if emission continued. Ninety minutes is not long enough to reach that ceiling. The calculated peak is still 6,768 milligrams per cubic metre, or about 1,559 parts per million. That is roughly thirty-one times the illustrative fifty-part benchmark.\n\nModest ventilation improves the picture without making it acceptable. At two air changes per hour, airflow rises to twenty cubic metres per hour. The steady value falls to 3,000 milligrams per cubic metre. Because the room approaches steady state faster, the ninety-minute peak reaches 2,851 milligrams per cubic metre. That equals about 657 parts per million. A person entering at the end of the task would meet that room average before considering the tray plume. The painter's task average is lower, at 2,050 milligrams per cubic metre, because concentration builds during the first part of the job. Peak and average therefore tell different stories, and both are needed.\n\nStrong ventilation changes the order of magnitude again. At eight air changes per hour, eighty cubic metres per hour pass through the room. The steady and ninety-minute values are both near 750 milligrams per cubic metre. That is about 173 parts per million. The result is roughly nine times lower than the closed-room peak. It remains about three and a half times the illustrative benchmark. Calling eight air changes strong is therefore relative to the building, not proof of adequate control. Riala and colleagues likewise found that a strong draft reduced solvent concentrations greatly during interior painting [1]. Reduction and sufficiency are separate judgements.\n\nEight-hour averaging can make the same task look deceptively calm. If the painter spends the rest of the shift in clean air, the closed-room task gives an eight-hour average near 161 parts per million. The modest-ventilation task gives about 89 parts per million. Strong ventilation gives about 30 parts per million. Only the last value falls below the illustrative ruler. Yet the strong-ventilation peak was 173 parts per million during work. A report that quoted only the shift average would hide the period when irritation and error risk were greatest. It would also hide exposure for anyone entering before purging.\n\nPurge time exposes the cost of closing the door. After emission stops in the closed-room case, reaching fifty parts per million takes about 8.6 hours. That estimate already assumes no further drying emission. At two air changes per hour, purge time falls to about 1.3 hours. At eight air changes per hour, it falls to about nine minutes. The contrast explains why a room can smell acceptable at the doorway yet remain contaminated inside. It also shows why exhaust should continue after the painter leaves. Wet film and contaminated rags can extend every one of these times.\n\nRequired airflow is the most uncomfortable result. Holding a steady fifty parts per million against sixty grams per hour needs about 276 cubic metres per hour. In this room, that is 27.6 air changes per hour. Such flow may be possible with engineered local exhaust, but it is not a casual window opening. It may also disturb the coating, spread dust or pull vapour past the painter. Source reduction is more elegant. Cutting emission to fifteen grams per hour lowers required airflow to about sixty-nine cubic metres per hour. That is 6.9 air changes per hour, close to the strong case. Lids and smaller open surfaces thus buy the same benefit as a much larger fan.\n\nThe mask ledger begins with a blunt distinction. A paper dust mask does not adsorb xylene vapour. In the modest-ventilation case, its wearer still faces a room-average peak near 657 parts per million. A near-field factor of two would raise the breathing-zone peak to about 1,313 parts per million. Particle filtration may reduce paint droplets, but droplets are not the whole hazard. Wang and colleagues found high breathing-zone concentrations with solvent-based paints [2]. Treating a dust mask as solvent protection is therefore a mechanism error, not a minor understatement.\n\nA fitted half mask with organic vapour cartridges changes inhaled concentration substantially. Applying a protection factor of ten to the modest-ventilation peak gives about 66 parts per million inside the facepiece. The closed-room peak becomes about 156 parts per million inside. Strong ventilation plus the same mask gives about 17 parts per million. These values assume fit, training and cartridges that have not broken through. They also assume the outside concentration is the room average. Doubling for the near field doubles each inside value. The mask is powerful, but it does not repeal source strength or poor fit.\n\nA full facepiece sensitivity case shows both promise and limits. A protection factor of fifty would reduce the modest-ventilation peak to about 13 parts per million inside. Eye irritation would also be reduced because the eyes are enclosed. Cartridge loading, however, stays essentially the same. The carbon still receives the solvent mass carried by inhaled air. A better seal cannot create more adsorption capacity. This is why facepiece selection and change schedule must be audited separately. Liu and colleagues evaluated half-facepiece protection with organic vapour cartridges in autobody shops [10]. Their workplace factors depended on a functioning respiratory protection programme.\n\nCartridge loading is large enough to deserve a written schedule. In the closed-room case, task-average concentration is 3,720 milligrams per cubic metre. Inhaling 1.8 cubic metres presents about 6.7 grams of solvent to the mask. Modest ventilation presents about 3.7 grams. Strong ventilation presents about 1.2 grams. Against a declared ten-gram stress-test capacity, those loads are about 67, 37 and 12 percent. Against a humidity-derated five-gram capacity, they are about 134, 74 and 25 percent. The closed-room case exceeds the derated capacity before the task ends. The modest case consumes most of it in one job.\n\nThose percentages must not be read as a manufacturer's service-life prediction. Real breakthrough depends on carbon type, bed depth, mixture composition and the concentration at which breakthrough is defined. Low-boiling components can break through earlier than xylene. Water vapour competes for adsorption sites and can shorten service life. Okrasa and colleagues measured breakthrough shortening with humidity, concentration and flow [8]. Brochocka and colleagues showed that more carbon sorbent prolongs breakthrough in test materials [9]. The gram ledger is a screening audit. If it already approaches capacity, precise modelling or earlier cartridge change is necessary.\n\nOdour cannot rescue the schedule. Solvent smell may fade through adaptation while concentration remains high. Some components have poor warning properties relative to their health limits. Breakthrough may be noticed only after vapour has passed the carbon. Karimi and colleagues rejected odour threshold reliance for cartridge change decisions in a paint plant [4]. A schedule based on product data, concentration estimate, work rate, humidity and safety margin is more defensible. Cartridges should also be stored sealed, because an opened cartridge can adsorb contaminants between jobs. Writing the opening date on the cartridge is a small act with large audit value.\n\nMixture effects widen the uncertainty band. Paint thinner may contain toluene, xylene, ethylbenzene, ketones, esters and aliphatic hydrocarbons. Each component has its own vapour pressure and exposure limit. An additive index can exceed one even when every component sits below its individual limit. Jafari and colleagues found unreported benzene during paint-factory solvent control [7]. That finding warns against trusting a short ingredient list. A xylene-equivalent model is useful for scale, but a real verdict needs the safety data sheet and, where risk warrants, air sampling. The model should trigger measurement, not replace it.\n\nFlammability is a separate boundary that should not be confused with toxicity. The closed-room peak of 1,559 parts per million is far below xylene's lower explosive limit, which is around eleven thousand parts per million. That comparison does not make the air healthy. Toxic effects occur at concentrations far below flammable mixtures for many solvents. Local pockets near an open tray can also exceed the room average. Ignition sources, static and hot work still require control. A room can pass a fire check and fail an inhalation audit by a wide margin.\n\nPractical control follows the ledgers in order. First, reduce emission: use water-based products where performance allows, decant small quantities, keep lids closed and seal waste rags in a metal container. Second, move brush cleaning outdoors or into a ventilated booth. Third, exhaust air outdoors so that flow moves from clean supply, past the painter, toward the source and out. Fourth, keep unprotected people away during work and purging. Fifth, use a fit-tested respirator with organic vapour cartridges, plus particle filtration when spraying creates mist. Finally, change cartridges on a documented schedule and record opening dates.\n\nEducation should make the arithmetic visible before work begins. A trainee can weigh a thinner container before and after a practice task. The mass loss, room volume and fan flow then feed the same equations used here. That exercise teaches conservation of mass through a real occupational decision. It also reveals why a bigger room, a smaller tray or a shorter open time matters. Alexandersson and Hedenstierna linked solvent work with irritation and lung-function findings [11]. Yarroo and Rathebe found protective equipment and awareness associated with lower exposure likelihood [12]. Numbers give those health warnings a local, actionable form.\n\nThe model has clear limits. Constant emission ignores the early burst from fresh paint and the long tail from drying. Perfect mixing ignores stratification, dead corners and the painter's plume. Clean supply air may fail if exhaust re-enters through a nearby window. Wall adsorption can lower peaks while creating a later secondary source. Temperature changes vapour pressure and carbon capacity. Breathing rate rises with climbing, sanding or carrying loads. Each limit pushes the result in a known direction, so sensitivity cases are more honest than decimal precision. The central conclusion survives those uncertainties because the gaps are large, not marginal.\n\nSensitivity to emission rate is linear and therefore easy to communicate. Halving evaporation to thirty grams per hour halves every concentration and cartridge load in the model. Doubling it to one hundred and twenty grams per hour doubles them. That linearity helps a supervisor test a smaller tray or a shorter open time without new software. It also warns against averaging a brief brush-cleaning burst into a quiet hour. A ten-minute burst at high rate can dominate inhalation even when the hourly mean looks moderate. Task design should spread or enclose bursts, not hide them inside averages.\n\nSensitivity to room volume is equally direct. The same ninety grams in a fifty-cubic-metre workshop would produce far lower room averages at equal air changes. Yet the painter leaning over the tray could still inhale a rich plume. Large volume protects bystanders and shortens purge burden, but it does not guarantee a clean breathing zone. Local exhaust near the tray addresses that remaining near field. This is why booth and capture studies remain relevant even when general dilution appears adequate [6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Paint solvent vapour in a closed room is governed by mass, volume and airflow before it is governed by intention. The objective of this audit was to join room ventilation, occupational exposure and respirator cartridge breakthrough in one checkable calculation. The method used a declared invented composite: ninety grams of xylene-equivalent solvent, ninety minutes, and a ten-cubic-metre storeroom. Results show peaks of about 1,559 parts per million at 0.4 air changes per hour, 657 at two, and 173 at eight. Eight-hour averages can look lower, but they do not erase peaks, purge time or the exposure of the next entrant.\n\nThe mask conclusion is equally specific. A dust mask without sorbent does not provide the vapour reduction that painters may imagine. A fitted half mask with organic vapour cartridges can reduce inhaled concentration by about tenfold under programme conditions. It still leaves vapour in the room and loads its carbon with grams of solvent. In the closed-room case, about 6.7 grams are presented during one task. That load can exceed a humidity-derated stress-test capacity. Cartridge change therefore needs a schedule based on concentration, work rate, humidity and manufacturer data, not smell.\n\nTherefore, control should start at the source. Close containers, shrink open surfaces, choose lower-solvent products and move cleaning to a ventilated place. Exhaust vapour outdoors, purge before unprotected entry, and reserve the respirator for residual exposure. This contribution is a reusable audit framework: state the grams, state the room, state the airflow, then state what the cartridge must carry. When those four numbers are visible, ninety grams in a small storeroom stops looking trivial. It becomes a design problem with a safer sequence of decisions.\n\nThe practical sequence can be remembered as four questions. How many grams will evaporate? Into how many cubic metres? With what verified airflow outdoors? And how many grams must the cartridge carry before it is changed? A team that cannot answer those questions is not ready to call the room safe. A team that can answer them may still choose measurement, stronger exhaust or a different product. Either way, the decision becomes evidence-based rather than odour-based.\n\nFor the storeroom audited here, the safest redesign is plain. Clean brushes outside the closed room or inside a ventilated enclosure. Keep the enamel tin lidded between dips and decant only a small working quantity. Run exhaust during painting and continue it through purging. Keep unprotected people out until the purge interval has elapsed. Wear a fit-tested half mask with organic vapour cartridges for the residual task, and change those cartridges on a written schedule. Those steps respect the chemistry: less solvent emitted, more vapour exported, lower inhaled concentration and a sorbent bed that is retired before breakthrough.\n\nThe wider lesson reaches beyond one storeroom. Kitchens, bathrooms, garages and maintenance cupboards often combine small volume with strong products and improvised ventilation. A label instruction to use in a well-ventilated area becomes meaningful only when airflow is estimated. Likewise, a mask instruction becomes meaningful only when filter type, fit and cartridge life are named. Chemistry education can teach both translations with a balance, a tape measure and the mass-balance equation. Students then see that safety is not a slogan printed on a tin. It is a set of quantities that can be measured, compared and improved before anyone breathes the result. That habit protects the painter, the next entrant and the person who later sleeps or works in the room. None of this requires exotic equipment for the first screening. It requires honesty about grams, volume, airflow and sorbent capacity, followed by controls matched to those numbers. When the numbers disagree with habit, the numbers should lead the redesign, because vapour follows mass balance whether or not anyone notices the smell."
+    }
+  ],
+  "slug": "paint-solvent-closed-room-vapour-mass-balance-ventilation-cartridge-breakthrough-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented storeroom scenarios for ninety grams of xylene-equivalent paint solvent evaporating over ninety minutes.",
+      "rows": [
+        [
+          "Ventilation case",
+          "Airflow (m3 per hour)",
+          "Peak at 90 min (ppm)",
+          "Task average (ppm)",
+          "Eight-hour average (ppm)",
+          "Purge to 50 ppm"
+        ],
+        [
+          "Closed room, 0.4 ACH",
+          "4",
+          "1559",
+          "857",
+          "161",
+          "8.6 hours"
+        ],
+        [
+          "Modest ventilation, 2 ACH",
+          "20",
+          "657",
+          "472",
+          "89",
+          "1.3 hours"
+        ],
+        [
+          "Strong ventilation, 8 ACH",
+          "80",
+          "173",
+          "158",
+          "30",
+          "9 minutes"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no room was sampled and no painter was monitored."
+    },
+    {
+      "caption": "Mask and cartridge loading audit for the same declared task, using 1.8 cubic metres inhaled air.",
+      "rows": [
+        [
+          "Ventilation case",
+          "Solvent presented to mask",
+          "Share of 10 g stress capacity",
+          "Share of 5 g derated capacity",
+          "Half-mask peak inside (ppm)"
+        ],
+        [
+          "Closed room, 0.4 ACH",
+          "6.7 g",
+          "67 percent",
+          "134 percent",
+          "156"
+        ],
+        [
+          "Modest ventilation, 2 ACH",
+          "3.7 g",
+          "37 percent",
+          "74 percent",
+          "66"
+        ],
+        [
+          "Strong ventilation, 8 ACH",
+          "1.2 g",
+          "12 percent",
+          "25 percent",
+          "17"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario; capacities are stress-test assumptions, not manufacturer service-life data."
+    }
+  ],
+  "title": "Ninety Grams in a Ten-Cubic-Metre Storeroom: Paint Solvent Vapour, Room Ventilation and Respirator Cartridge Breakthrough"
+}

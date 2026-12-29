@@ -1,0 +1,262 @@
+{
+  "abstract": "An intermediate colour on pH indicator paper can reflect observer uncertainty or a film that shifted during wetting. The objective of this article is to audit dye loading against buffer capacity in weakly buffered water. The method uses a declared invented composite scenario with ten nanomoles of total dye. Effective proton exchange is set at three nanomoles inside a nought point one zero millilitre film. Carbonate buffer capacity is calculated at pH six point eight for four inorganic carbon scenarios. The results show comparability in very soft water and safety in moderately buffered water. At one hundred micromoles per litre inorganic carbon, the linear shift estimate exceeds half a pH unit. At two thousand micromoles per litre, the estimate falls near nought point zero three units. Bulk volume can remain unchanged while the paper film moves appreciably. The conclusion is that volume, matrix and contact time belong in soft-water strip reporting. A ratio test and simple volume diagnostics are proposed for teaching and screening use.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all dye, film, water and diagnostic values are invented declared composite teaching constructions, and no strip or sample was tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Indicator equilibrium: HIn <-> H+ + In-, with pH = pKa + log10([In-] / [HIn])",
+    "Effective dye exchange: 10 nmol total dye x 0.30 exchange fraction = 3.0 nmol exchangeable protons",
+    "Film load concentration: 3.0 nmol / 0.10 mL = 30 micromol per litre; bulk load: 3.0 nmol / 50 mL = 0.06 micromol per litre",
+    "Carbonate buffer capacity: beta = 2.303 x CT x alpha(H2CO3) x alpha(HCO3-) + 2.303 x ([H+] + [OH-])",
+    "At pH 6.8 and pKa 6.35: alpha(H2CO3) = 0.262 and alpha(HCO3-) = 0.738, so beta is about 0.450 x CT",
+    "Film reserve for a 0.5 pH shift: beta x 0.10 mL x 0.5; for CT = 100 micromol per litre, 45.0 x 0.00010 x 0.5 = 2.25 nmol",
+    "Loading ratio: R = effective dye exchange / film reserve; central values give R = 6.4, 1.33, 0.27 and 0.067 across the four scenarios",
+    "Threshold for a 0.10 pH shift: beta must exceed 30 / 0.10 = 300 micromol per litre per pH, giving CT near 667 micromol per litre"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "pH indicator paper",
+    "dye loading",
+    "buffer capacity",
+    "weakly buffered water",
+    "film volume",
+    "measurement uncertainty"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:17:11Z",
+  "references": [
+    {
+      "authors": "Buck, R. P.; Rondinini, S.; Covington, A. K.; Baucke, F. G. K.; Brett, C. M. A.; Camoes, M. F.; Milton, M. J. T.; Mussini, T.; Naumann, R.; Pratt, K. W.; Spitzer, P.; Wilson, G. S.",
+      "database": "crossref",
+      "source": "Pure and Applied Chemistry",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Measurement of pH. Definition, standards, and procedures (IUPAC Recommendations 2002)",
+      "url": "https://doi.org/10.1351/pac200274112169",
+      "year": 2002
+    },
+    {
+      "authors": "Barboza, R. S.; Vale, D. L.; Gomes, T. C. A.; Mesquita, T. L.; Silva, C. A. C. da; Camargo, G. do N.",
+      "database": "scielo",
+      "source": "Quimica Nova",
+      "source_site": "https://quimicanova.sbq.org.br/",
+      "title": "Interdisciplinary education through the development of a cost-effective photometric pH meter sensor using natural pigments",
+      "url": "https://doi.org/10.21577/0100-4042.20170869",
+      "year": 2022
+    },
+    {
+      "authors": "Covington, A. K.; Whalley, P. D.; Davison, W.",
+      "database": "crossref",
+      "source": "Pure and Applied Chemistry",
+      "source_site": "https://www.degruyter.com/",
+      "title": "Recommendations for the determination of pH in low ionic strength fresh waters",
+      "url": "https://doi.org/10.1351/pac198557060877",
+      "year": 1985
+    },
+    {
+      "authors": "Stumm, W.; Morgan, J. J.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "source_site": "https://www.wiley.com/",
+      "title": "Aquatic Chemistry: Chemical Equilibria and Rates in Natural Waters, 3rd edition",
+      "url": "https://www.wiley.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Harris, D. C.",
+      "database": "macmillan learning",
+      "source": "W. H. Freeman and Company",
+      "source_site": "https://www.macmillanlearning.com/",
+      "title": "Quantitative Chemical Analysis, 9th edition",
+      "url": "https://www.macmillanlearning.com/",
+      "year": 2016
+    },
+    {
+      "authors": "Covington, A. K.; Bates, R. G.; Durst, R. A.",
+      "database": "iupac",
+      "source": "Pure and Applied Chemistry",
+      "source_site": "https://iupac.org/",
+      "title": "Definition of pH scales, standard reference values, measurement of pH and related terminology (Recommendations 1984)",
+      "url": "https://web-wp.archive.org/web/20250926171414/http://www.iupac.org/publications/pac/1985/pdf/5703x0531.pdf",
+      "year": 1985
+    },
+    {
+      "authors": "Kadis, R.; Leito, I.",
+      "database": "elsevier",
+      "source": "Analytica Chimica Acta",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluation of the residual liquid junction potential contribution to the uncertainty in pH measurement: a case study on low ionic strength natural waters",
+      "url": "https://doi.org/10.1016/j.aca.2010.02.007",
+      "year": 2010
+    },
+    {
+      "authors": "Young, F. L.; Shangguan, Q.; Beatty, C. M.; Gilsdorf, M. D.; DeGrandpre, M. D.",
+      "database": "wiley",
+      "source": "Limnology and Oceanography: Methods",
+      "source_site": "https://aslopubs.onlinelibrary.wiley.com/",
+      "title": "Comparison of spectrophotometric and electrochemical pH measurements for calculating freshwater pCO2",
+      "url": "https://doi.org/10.1002/lom3.10501",
+      "year": 2022
+    },
+    {
+      "authors": "Nogueira, S. A.; Sousa, L. R.; Silva, N. K. L.; Rodrigues, P. H. F.; Coltro, W. K. T.",
+      "database": "pubmed central",
+      "source": "Micromachines",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6190109/",
+      "title": "Monitoring acid-base titrations on wax printed paper microzones using a smartphone",
+      "url": "https://doi.org/10.3390/mi8050139",
+      "year": 2017
+    },
+    {
+      "authors": "Ellison, S. L. R.; Williams, A. (eds.)",
+      "database": "eurachem",
+      "source": "Eurachem/CITAC",
+      "source_site": "https://www.eurachem.org/",
+      "title": "Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition",
+      "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+      "year": 2012
+    },
+    {
+      "authors": "Busenberg, E.; Plummer, L. N.",
+      "database": "usgs",
+      "source": "U.S. Geological Survey Water-Resources Investigations Report 87-4060",
+      "source_site": "https://pubs.usgs.gov/publication/wri874060",
+      "title": "pH measurement of low-conductivity waters",
+      "url": "https://doi.org/10.3133/wri874060",
+      "year": 1987
+    },
+    {
+      "authors": "Ozeki, T.; Tsubosaka, Y.; Nakayama, S.; Ogawa, N.; Kimoto, T.",
+      "database": "crossref",
+      "source": "Analytical Sciences",
+      "source_site": "https://www.jstage.jst.go.jp/",
+      "title": "Study of errors in determination of hydrogen ion concentrations in rainwater samples using glass electrode method",
+      "url": "https://doi.org/10.2116/analsci.14.749",
+      "year": 1998
+    },
+    {
+      "authors": "Harbinson, T. R.; Davison, W.",
+      "database": "acs publications",
+      "source": "Analytical Chemistry",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Performance of flowing and quiescent free-diffusion junctions in potentiometric measurements at low ionic strengths",
+      "url": "https://pubs.acs.org/",
+      "year": 1987
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pH indicator strip looks passive because it only changes colour. That appearance can mislead when the sample resists pH change very weakly. The dye on the paper is itself a weak acid or a weak base. Wetting the strip therefore starts a small acid-base negotiation. In a buffered sample, the sample wins that negotiation easily. In rainwater, condensate or very soft water, the strip may partly win. The colour then reports a local film that the strip helped to create. This possibility differs from ordinary colour-matching error by an observer. It also differs from a faded chart or poor lighting during reading. The problem is chemical before it becomes visual or statistical.\n\nFormal pH measurement rests on defined scales, standards and procedures [1]. A paper strip sits far from that metrological ideal in daily practice. Even so, its reading still invites a quantitative audit of bias. Photometric work with natural pigments shows how colour can encode pH [2]. Such work also shows that calibration conditions shape the reported value. Low ionic strength fresh waters have long demanded special pH precautions [3]. Those precautions usually concern electrodes, junctions and sample handling. The present article transfers the same caution to indicator paper. It asks when dye loading becomes large beside sample buffer capacity. That question is narrow, testable in principle and often skipped.\n\nAquatic chemistry separates pH intensity from neutralising capacity [4]. Two waters can share one pH value and resist change unequally. A strip responds to hydrogen ion activity near its dye molecules. It does not directly measure alkalinity, total inorganic carbon or reserve acidity. Weak buffering means a tiny proton exchange can move local pH. Strong buffering means the same exchange disappears into the carbonate system. Volume matters for the same reason as concentration in this audit. A drop spread over paper has far less reserve than a beaker. The strip, the film and the bulk sample must therefore be separated. Much confusion begins when those three compartments are treated as one.\n\nThe catalogue theme behind this article is an intermediate indicator colour. A colour between two chart blocks can look like simple indecision. Sometimes the observer truly cannot classify a hue with confidence. Sometimes the hue is intermediate because the film pH truly shifted. Those explanations require different remedies and different uncertainty statements. Better light helps the first case and not the second case. A larger sample volume helps the second case and not the first. This distinction gives the audit its practical value for school laboratories. It also matters for field screening of soft, poorly buffered waters. A single colour should not carry more certainty than chemistry allows.\n\nThe objective is to bound the dye-loading effect with declared numbers. All scenario values in this article are invented composite teaching constructions. No strip was wetted, no water was sampled and no colour was read. The contribution is a transparent threshold audit, not a product claim. A new approach is proposed here: compare exchangeable dye protons with film buffer reserve. That ratio turns a vague warning into a checkable order-of-magnitude test. The method uses carbonate buffer capacity, film volume and dye amount. It then maps where a half-unit local shift becomes chemically plausible. It also maps where the same strip should be effectively harmless. The conclusion will stay conditional on those declared assumptions throughout.\n\nThree claims organise the argument that follows in this article. First, total dye amount alone cannot decide whether bias matters. Effective proton exchange, film volume and buffer capacity decide jointly. Second, bulk sample volume can hide a local film effect. A fifty millilitre sample may stay unchanged while the paper film shifts. Third, simple volume and repetition diagnostics can expose the mechanism. Reading a drop, a cup and a second strip should not agree blindly. Disagreement patterns carry information about the measurement system itself. Agreement across volumes strengthens a screening result without proving accuracy. This framing keeps the strip useful while refusing false precision [1].\n\nA useful analogy is a thermometer warming a tiny droplet during measurement. Nobody expects the droplet temperature to remain untouched by contact. Chemists accept the same logic for titration indicators in analytical work. Indicator blank corrections exist because dye consumption is not always negligible [5]. Paper strips hide that blank inside a solid pad and a colour chart. Hiding a correction does not abolish the underlying proton balance. It only makes the correction harder for an ordinary user to estimate. Quantifying the hidden blank, even roughly, restores some analytical honesty. The estimate can then be compared with chart spacing and decision stakes. Low stakes tolerate rough screening; consequential decisions demand stronger methods."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "An acid-base indicator changes colour because protonation changes its structure. The protonated and deprotonated forms absorb light in different ways. Their ratio follows the indicator acid dissociation constant and local pH. Textbook treatments express that ratio with a Henderson-Hasselbalch form [5]. At pH equal to the indicator pKa, both forms are equal. One unit away, one form dominates by roughly ten to one. Universal indicator paper mixes several dyes with staggered transition ranges. Each dye therefore exchanges protons over a different pH interval. The mixture broadens the colour scale and complicates any single-dye model. A composite audit should state its simplification instead of hiding it.\n\npH itself is defined through hydrogen ion activity, not raw concentration [6]. Activity corrections grow with ionic strength and ion charge in solution. Very dilute water has activity coefficients close to one for monovalent ions. That simplification is reasonable for the soft-water scenarios considered here. It becomes weaker in brines, fertiliser solutions and concentrated extracts. Indicator dyes can also show salt effects on their apparent pKa. Those effects are separate from proton loading by the strip. Keeping mechanisms separate prevents one correction from absorbing every error. The audit below isolates loading while naming neighbouring mechanisms explicitly. Isolation is an analytical choice, not a claim about real samples.\n\nBuffer capacity measures how much strong acid or base shifts pH. It is commonly written as beta, with units of amount per volume per pH. Carbonate species dominate buffering in many natural fresh waters [4]. Dissolved carbon dioxide, bicarbonate and carbonate form a linked equilibrium system. Near pH 6.8, carbonic acid and bicarbonate both matter appreciably. The first carbonate pKa is near 6.35 at twenty-five degrees Celsius. Buffer capacity peaks near that pKa for a fixed inorganic carbon total. It falls as pH moves away and one species becomes scarce. Water itself adds a small term through hydrogen and hydroxide ions. At near-neutral pH, that water term is usually tiny.\n\nAlkalinity and buffer capacity are related but not interchangeable quantities. Alkalinity measures acid neutralising capacity toward a chosen endpoint [4]. Buffer capacity measures local resistance around the current pH value. A water can hold moderate alkalinity yet buffer weakly at one pH. Conversely, a weak acid near its pKa can buffer locally well. Indicator loading acts locally and quickly inside a thin wet film. Local buffer capacity is therefore the more relevant comparator here. Alkalinity still helps translate scenarios into familiar water-quality language. Five milligrams per litre as calcium carbonate is very soft water. One hundred milligrams per litre signals a much larger carbonate reserve.\n\nElectrode studies show why dilute waters punish casual pH measurement [3]. Residual liquid junction potentials can bias readings at low ionic strength [7]. Stirring, contamination and carbon dioxide exchange add further instability there. Indicator paper avoids electrodes and junctions, so those biases vanish. It introduces dye, paper, wetting and colour judgement instead. Trading one instrument for another trades one error budget for another. Spectrophotometric indicator methods can perform very well in fresh water [8]. Their success depends on controlled dye addition, calibration and optical reading. A dry strip controls none of those variables as tightly. The comparison is instructive precisely because the chemistry overlaps.\n\nPaper is not an inert stage for the dye molecules. Cellulose fibres carry hydroxyl groups and trace charged sites after manufacture. Fillers, sizing agents and residual salts can accompany the indicator layer. Wet paper can therefore exchange ions with the sample film. Fixed charges can also create a Donnan-like local environment near fibres. Local hydrogen ion activity near a charged fibre may differ from bulk. Dye molecules attached near fibres report that microenvironment, not the beaker. This mechanism can shift colour even without dye leaching into solution. Leaching adds a second route by moving dye into the sample. Both routes scale with contact area, time and film volume.\n\nContact time creates a race between several competing processes. Water wicks into paper and dissolves or mobilises part of the dye. Protons exchange between dye, carbonate species and fibre surface sites. Carbon dioxide enters or leaves the thin film from surrounding air. Evaporation concentrates solutes if reading is delayed in warm conditions. Diffusion from bulk sample replenishes buffer inside the film gradually. A quick reading may catch a transient local state before replenishment. A slow reading may catch drying, oxidation or carbon dioxide drift. Instructions to read at a fixed time exist for good reasons. Timing discipline reduces variance without removing a systematic loading bias.\n\nTemperature shifts equilibria for both carbonate and indicator dyes. The ion product of water also changes with temperature in solution. Neutral pH is therefore temperature dependent, a point textbooks stress [5]. A colour chart printed for room conditions may mislead in cold fieldwork. Temperature effects usually act more slowly than the loading effect. They can still move a borderline colour across a chart boundary. Ionic strength, temperature and loading should not be merged into one fudge factor. Each has a different diagnostic test and a different remedy. Warming a sample does not fix a dye-dominated film. Adding buffer does not fix a temperature-shifted dye equilibrium either.\n\nThe theoretical core can now be stated in one compact sentence. Bias becomes plausible when exchangeable dye protons rival film buffer reserve. Film buffer reserve equals buffer capacity times film volume times allowed shift. That product has units of amount, so comparison with dye is direct. The ratio of dye exchange to reserve is dimensionless and portable. Values far below one predict negligible local perturbation by loading. Values near one predict a shift worth reporting as uncertainty. Values far above one predict that the strip helps set film pH. The linear estimate then saturates, because dye protonation cannot exceed its total. Saturation is a warning flag, not a literal pH prediction.\n\nIonic strength also changes dye behaviour through activity and aggregation pathways. Charged dye forms interact with salts, proteins and surfactants in complex matrices. Protein binding can shift indicator colour in biological fluids, for example. Surfactants can create micellar environments with different apparent acidity near dye. Those matrix effects may dwarf loading in milk, soil extracts or wastewater. The present audit deliberately chooses clean, dilute water as its stage. Clean water isolates capacity because few competing buffers or binders intervene. That isolation makes the threshold calculation interpretable for teaching purposes. Extending the map to dirty matrices would require extra measured parameters. A narrow map with clear borders beats a broad map with invented terrain."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite scenario throughout the calculations. A strip carries ten nanomoles of total indicator dye in the central case. That amount corresponds to roughly three micrograms for a dye near three hundred grams per mole. Only part of the dye changes protonation during one reading. The central effective exchange fraction is set at thirty percent. Effective exchangeable protons therefore equal three nanomoles in the central case. Sensitivity cases later span two to twenty nanomoles of total dye. Exchange fractions from ten to fifty percent are also examined. These are audit assumptions, not measurements of any commercial product. Naming them plainly lets readers substitute better product-specific values later.\n\nThe wet film volume is set at nought point one zero millilitres centrally. That film represents water held in and immediately around the paper pad. Sensitivity cases use nought point zero five and nought point two zero millilitres. Bulk volumes of one, ten and fifty millilitres provide contrast. A drop placed on a strip may supply only the film itself. Dipping into a cup connects the film to a larger reservoir. Diffusion and convection then refill buffer consumed near the dye. The audit treats the film as the first compartment to check. Bulk calculations follow as a second, usually reassuring, compartment check. Paper microzone research shows how small volumes change analytical behaviour [9].\n\nFour carbonate scenarios span very soft to moderately buffered water. Total inorganic carbon values are twenty, one hundred, five hundred and two thousand micromoles per litre. The starting pH is fixed at six point eight for comparability. Carbonic acid pKa is taken as six point three five at twenty-five degrees. Activity corrections are neglected, consistent with dilute-water assumptions stated earlier. Other buffers, such as phosphate or organic acids, are excluded initially. Their exclusion is conservative for detecting a possible loading effect. Real waters with extra buffering would resist the strip more strongly. Real waters with acidic organic matter could behave differently again. The scenario grid is a map, not a census of natural waters.\n\nBuffer capacity is calculated from the carbonate distribution fractions. The formula multiplies total inorganic carbon by the two species fractions. A factor of two point three zero three converts natural to base-ten logarithms. The water term adds hydrogen and hydroxide contributions at the stated pH. Each scenario then gives beta in micromoles per litre per pH unit. Multiplying beta by film volume gives reserve per pH unit. Multiplying again by a half unit gives reserve for a half-unit shift. Comparing three nanomoles with that reserve yields the loading ratio. A linear shift estimate divides effective load concentration by beta. Estimates above half a unit are flagged rather than trusted literally.\n\nUncertainty language follows ordinary analytical measurement guidance in this audit [10]. A bias bound is not the same object as random repeatability. Repeating one flawed reading many times can produce precise wrong colours. The audit therefore separates mechanism plausibility from observer scatter. It asks whether chemistry permits a shift of a stated size. It does not assign a probability to any commercial strip failing. Probability would require product data, sampling design and blinded readings. None of those inputs exists inside the declared composite scenario. Honest limits protect the conclusion from outrunning the arithmetic. They also show exactly which measurements would upgrade the audit.\n\nThree diagnostic comparisons are designed alongside the numerical threshold test. The first compares a drop reading with a fifty millilitre dipping reading. The second compares a first strip with a second strip in one small volume. The third compares immediate reading with a timed reading after gentle mixing. Each comparison targets a different signature of film-scale perturbation. Volume dependence points toward loading or depletion near the paper. Sequential-strip drift points toward sample alteration by earlier strips. Time dependence points toward diffusion, drying or gas exchange instead. Low-conductivity guidance similarly stresses procedure checks over single readings [11]. Diagnostics cannot prove mechanism alone, but patterns can narrow explanations.\n\nA buffer-spike check completes the proposed diagnostic set for teaching use. One aliquot receives a known small bicarbonate addition before strip reading. Another aliquot receives an equal volume of unbuffered dilution water. If colours converge after buffering, loading becomes a stronger suspect. If colours stay apart, chart matching or dye ageing may dominate. The spike changes the sample, so it must never replace the original reading. Its role is explanatory, like a control lane in an experiment. Controls earn their keep by discriminating between rival explanations. This control discriminates capacity limits from purely visual limits. It also teaches that measurement can disturb the measured system.\n\nCalculations are reported with enough digits for independent checking by readers. Rounding is applied after multiplication, not before intermediate steps. Units are carried explicitly because nanomoles and micromoles invite factor errors. One nanomole in nought point one millilitres equals ten micromoles per litre. That conversion is the hinge of the whole film calculation. Three nanomoles in the same film equal thirty micromoles per litre. In fifty millilitres, three nanomoles equal only nought point zero six micromoles per litre. The five-hundred-fold volume ratio explains the compartment contrast immediately. Arithmetic transparency is part of the contribution claimed for this audit.\n\nA decision rule is fixed before results are interpreted in this audit. Ratios below nought point one are treated as negligible for screening. Ratios between nought point one and one are treated as uncertainty contributors. Ratios above one are treated as regime flags requiring method change. These cut points are declared conventions, not natural constants of chemistry. They align roughly with chart spacing and ordinary reading tolerance. A stricter application could demand ratios below nought point zero three. A rough classroom demonstration could tolerate larger ratios with explicit discussion. Declaring the rule prevents post hoc comfort after seeing the numbers. Readers can apply stricter rules to the same transparent arithmetic."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central film calculation is short enough to verify by hand. Effective dye exchange is three nanomoles in the declared central case. Spread through nought point one zero millilitres, that equals thirty micromoles per litre. Carbonate buffer capacity at twenty micromoles per litre total inorganic carbon is about nine point four. Dividing thirty by nine point four gives a linear estimate near three point two pH units. That number must not be read as a literal predicted pH. Dye protonation saturates, carbonate speciation changes and diffusion intervenes first. Its meaning is simpler: the film reserve is overwhelmed in that scenario. A colour from such a film cannot be trusted as bulk pH. The audit flags the regime instead of pretending to simulate it fully.\n\nAt one hundred micromoles per litre inorganic carbon, beta rises to about forty-five. The same thirty micromole per litre load then estimates a nought point six seven unit shift. That exceeds the half-unit spacing of many broad-range colour charts. A borderline colour could therefore move into the neighbouring chart block. The corresponding alkalinity is only about five milligrams per litre as calcium carbonate. Such water is plausible for rain, condensate and some soft upland streams. The scenario does not prove that real strips shift by that amount. It proves that the amounts are comparable, so dismissal needs evidence. Comparability is exactly what a threshold audit is meant to establish. Product-specific dye data could move the boundary in either direction.\n\nAt five hundred micromoles per litre, beta reaches about two hundred twenty-three. The linear shift estimate falls to roughly nought point one four pH units. That shift sits inside ordinary chart-reading uncertainty for many users. At two thousand micromoles per litre, beta is about eight hundred ninety-one. The estimate then falls near nought point zero three pH units. Loading becomes a minor term beside colour judgement and chart spacing. Moderately buffered tap water should therefore be far less vulnerable. The same strip can be adequate in one matrix and misleading in another. Matrix dependence is the central practical lesson of the numbers. A universal verdict about strip accuracy would erase that lesson.\n\nThreshold algebra converts the scenario grid into a usable boundary. For a shift below nought point one zero units, beta must exceed three hundred. At pH six point eight, beta is about nought point four five times inorganic carbon. Required inorganic carbon is therefore near six hundred seventy micromoles per litre. That corresponds to roughly thirty-three milligrams per litre alkalinity as calcium carbonate. For a shift below half a unit, beta must exceed sixty. Required inorganic carbon then falls near one hundred thirty micromoles per litre. That corresponds to roughly seven milligrams per litre as calcium carbonate. These boundaries move with dye load, exchange fraction and film volume. They are screening thresholds, not regulatory limits for water quality.\n\nBulk volume tells a calmer story that can hide the film problem. Three nanomoles in fifty millilitres give nought point zero six micromoles per litre. Even the weakest scenario beta of nine point four dwarfs that load. The bulk shift estimate is below nought point zero one pH units. A laboratory could therefore confirm unchanged bulk pH after dipping. That confirmation would not prove the strip colour reported bulk pH. The dye lived in the film, not averaged across the beaker. Compartment thinking prevents a reassuring bulk test from answering wrongly. Similar scale errors appear whenever sensors perturb their immediate surroundings. Electrode junction problems in dilute water offer a parallel warning [12].\n\nDrop testing removes even the theoretical comfort of a large reservoir. A nought point zero five millilitre drop doubles the film concentration estimate. Effective load becomes sixty micromoles per litre in that smaller volume. The one hundred micromole carbon scenario then estimates above one unit linearly. Again, saturation and diffusion prevent literal interpretation of that estimate. The flag nevertheless strengthens: drop-on-strip reading is the riskiest format. Dipping with gentle movement should replenish film buffer from bulk. Holding the strip still in a drop starves that replenishment pathway. Instructions that forbid stirring may protect colour development, however. Procedure design must balance colour formation against buffer replenishment needs.\n\nSensitivity analysis shows which assumptions deserve measurement first in practice. Total dye from two to twenty nanomoles spans a tenfold range. Exchange fraction from ten to fifty percent spans a fivefold range. Combined effective exchange therefore spans nought point two to ten nanomoles. That is a fiftyfold uncertainty before film volume even enters. Film volume uncertainty adds another factor of four across stated cases. Buffer capacity uncertainty follows water composition and starting pH together. Dye loading data from manufacturers would shrink the largest unknown. A simple extraction and absorbance assay could estimate total dye per strip. Exchangeable fraction would still depend on storage state and sample pH. The audit identifies measurement priorities rather than hiding behind averages.\n\nStorage state matters because dry dye begins at some protonation balance. A strip stored acidic may donate protons to a near-neutral film. A strip stored alkaline may accept protons and push film pH upward. Direction of bias therefore need not always be toward acidity. Universal indicator mixtures contain dyes with different transition ranges and charges. Net exchange is the sum of several signed contributions across dyes. Cancellation is possible, but cancellation should be demonstrated, not assumed. Humidity during storage can pre-wet paper and mobilise salts or dye. Aged strips may also lose dye unevenly across the pad area. These product histories sit outside the declared composite numbers entirely.\n\nCarbon dioxide exchange competes with dye loading in thin films. Pure water equilibrated with air drifts toward mildly acidic pH values. A thin film has high surface area relative to its tiny volume. Gas exchange can therefore move film pH during a slow reading. That drift may add to or partly cancel dye-driven displacement. Blaming every unstable colour on dye loading would be unjustified. The volume diagnostic helps because gas exchange also scales with exposure. Covered and uncovered readings can separate air exposure from strip contact. Timing records matter as much as the final colour category chosen. A reading without time, volume and matrix notes is hard to audit.\n\nObserver and chart effects remain real beside the chemical mechanism. Printed colours fade, screens distort hues and lighting changes perception. Colour vision differences add legitimate variation between honest readers. Those effects explain scatter around a colour, not volume-dependent drift. The proposed diagnostics exploit that difference in signatures deliberately. If drop and beaker readings differ repeatedly in one direction, chemistry speaks. If readers differ while volumes agree, perception or chart quality speaks. If second strips drift in small volumes, sample alteration speaks. Pattern recognition across controlled comparisons beats arguing over one strip. This is the new approach in operational form for classroom investigation.\n\nElectrode confirmation also needs care in very soft water samples. Glass electrode readings can carry junction bias at low ionic strength [7]. Free-diffusion junctions were developed partly to reduce such problems [13]. A disagreement between strip and electrode does not automatically convict the strip. Both devices may struggle, through unrelated mechanisms, in the same matrix. Spectrophotometric indicator measurement offers a third route with controlled dye dose [8]. Its dye perturbation can be modelled because added amount is known. That known-dose feature is precisely what dry strips usually lack. The audit therefore suggests reporting strip results as screening categories in soft water. Categories with stated volume and timing are more honest than decimals.\n\nTeaching use may be the strongest immediate application of this audit. Students can predict which scenario should show volume dependence before testing. They can then compare drop, cup and buffered aliquot readings. Prediction first prevents the activity from becoming colour-matching theatre. Numbers give the prediction a stake that observation can challenge. Disagreement between prediction and observation opens discussion of hidden buffers. Agreement strengthens the mechanism without proving product-specific dye amounts. Either outcome teaches measurement as interaction, not passive revelation. That lesson transfers to electrodes, thermometers and sampling bottles alike. Instruments always enter the system they claim only to observe.\n\nSeveral limitations bound the reach of every number reported here. Carbonate is treated as the only buffer in the scenario grid. Organic acids, phosphate, ammonia and mineral surfaces are omitted initially. Dye activity inside paper is approximated by solution-style proton exchange. Fibre charge, Donnan effects and dye aggregation are named but not modelled. Diffusion from bulk into film is discussed qualitatively, not solved numerically. Temperature is fixed at twenty-five degrees for equilibrium constants used. Real strips may carry far less dye than the central assumption. They may also carry salts that buffer the film protectively. The threshold map should therefore trigger questions, not accusations.\n\nThose limitations do not dissolve the main quantitative finding of comparability. Nanomole dye amounts and microlitre films naturally produce micromolar loads. Soft-water buffer capacities also live in the tens of micromoles per litre. Two quantities in the same range cannot be separated by intuition alone. Either product data show the load is far smaller in practice, or matrix limits belong on instructions. Silence about matrix limits leaves users to discover bias anecdotally. A short instruction could state minimum volume and soft-water caution plainly. Manufacturers could also publish dye amount per pad for auditability. Transparency would convert suspicion into a checkable specification for everyone. That modest proposal follows directly from the arithmetic presented here.\n\nDecision stakes decide how much of this uncertainty can be tolerated. Choosing whether rainwater looks mildly acidic is a low-stakes screening task. Certifying discharge compliance or dosing treatment chemicals is not low-stakes. The same colour can be adequate evidence for one decision and inadequate for another. Fitness for purpose is a standard analytical principle, not bureaucratic decoration [10]. Strip instructions rarely state the decision class they were validated for. Users then borrow a screening tool for judgement calls beyond its design. The loading audit gives teachers language for that boundary discussion. It also gives field teams a reason to escalate borderline soft-water results. Escalation is cheaper than confident error in consequential settings."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with an intermediate colour that resisted easy classification. It ends with a sharper question about where that colour was formed. If exchangeable dye protons rival film buffer reserve, classification is secondary. The film may have moved before the observer ever judged its hue. Central declared numbers make that rivalry plausible in very soft water. At one hundred micromoles per litre inorganic carbon, the estimated shift exceeds half a unit. At five hundred micromoles per litre, the estimate falls near chart noise. At two thousand, loading becomes a minor term in the budget. Matrix and volume therefore decide whether the strip is trustworthy. No single accuracy slogan survives that dependence intact.\n\nThe contribution is a portable ratio test built from checkable quantities. Effective dye exchange is compared with buffer capacity, film volume and allowed shift. Thresholds near seven and thirty-three milligrams per litre alkalinity illustrate its use. Those values depend on declared assumptions and must move with better data. The new approach also supplies diagnostics based on volume, sequence and buffering. Drop versus beaker, first versus second strip and spiked versus unspiked aliquots discriminate mechanisms. Each comparison is cheap enough for teaching laboratories and field screening. Together they replace argument over one colour with patterned evidence. That replacement is the practical heart of the proposal [10].\n\nReporting practice should change before product design necessarily must change. Soft-water strip results deserve volume, contact time and matrix notes. Decimal pH claims from broad colour charts deserve particular suspicion there. A category such as mildly acidic, with method notes, may be honest. Electrode confirmation needs low ionic strength precautions of its own [3]. Spectrophotometric confirmation needs known dye dose and proper calibration [8]. Each route can support the others when their biases differ. Agreement across unlike methods beats repetition within one method. That principle is old, but the film audit gives it local force. Measurement quality lives in the comparison design, not the gadget alone.\n\nFuture work should measure dye amount and exchangeable protons per strip. Extraction assays, titration of strip eluate and controlled film volumes would help. Known carbonate waters spanning the threshold grid would test predictions directly. Blinded colour reading would separate chemical shift from observer scatter. Temperature and storage humidity should enter as controlled factors, not anecdotes. Manufacturers could publish pad dye loading as a routine specification. Until such data exist, the declared composite audit remains a bound, not a verdict. Its numbers show where caution is chemically warranted and where reassurance is earned. A strip that titrates itself slightly is still useful, once users know when. Knowing when is the difference between screening and self-deception [1].\n\nThree habits would immediately improve soft-water strip practice without new equipment. First, dip into a generous volume instead of testing one isolated drop. Second, record contact time, volume and any colour drift after removal. Third, treat borderline colours as categories with uncertainty, not decimal values. A second strip in a fresh aliquot checks repeatability under identical conditions. A buffered aliquot checks whether capacity was the limiting factor. An electrode or spectrophotometric check should follow consequential borderline results. Each habit costs little and attacks a named failure mode directly. Together they convert a fragile colour into a small measurement system. Systems can be audited; isolated colours mostly invite opinion.\n\nManufacturers and instructors share responsibility for the remaining information gap. Pad dye loading, recommended minimum volume and soft-water limits are publishable specifications. Instructors can require matrix notes beside every strip result in laboratory notebooks. Students then learn that a number without conditions is an unfinished measurement. That lesson outlasts any single indicator, chart or water sample. It also prepares students to question electrodes and sensors with equal rigour. Every instrument perturbs, selects or averages something in its own way. Mature measurement practice names that something before trusting the readout. The strip is therefore a teacher as well as a tool. Its small proton negotiation reveals a general truth about observation.\n\nThe final message is therefore neither alarm nor dismissal about indicator paper. It is a boundary map with arithmetic attached to each border crossing. Inside the buffered region, the strip earns its convenience honestly. Inside the dye-dominated region, convenience must yield to better method design. Between those regions, uncertainty language carries the honest middle ground. Users who know their region can defend their reading to others. Users who ignore region boundaries defend only a colour, not a measurement. That distinction is small in wording and large in scientific consequence. It is also teachable in one laboratory session with cheap materials. Few analytical lessons offer so much insight for so little cost [2]."
+    }
+  ],
+  "slug": "ph-indicator-strip-dye-loading-weakly-buffered-water-shift-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented carbonate scenarios and film loading audit at pH 6.8.",
+      "rows": [
+        [
+          "Total inorganic carbon (micromol per litre)",
+          "Buffer capacity beta (micromol per litre per pH)",
+          "Reserve for 0.5 pH in 0.10 mL film (nmol)",
+          "Loading ratio for 3 nmol exchange",
+          "Linear shift estimate (pH units)"
+        ],
+        [
+          "20",
+          "9.4",
+          "0.47",
+          "6.4",
+          "3.2, flagged as saturated"
+        ],
+        [
+          "100",
+          "45.0",
+          "2.25",
+          "1.33",
+          "0.67"
+        ],
+        [
+          "500",
+          "223",
+          "11.2",
+          "0.27",
+          "0.13"
+        ],
+        [
+          "2000",
+          "891",
+          "44.5",
+          "0.067",
+          "0.034"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no strip or water sample was tested."
+    },
+    {
+      "caption": "Diagnostic comparisons proposed to separate dye loading from rival explanations.",
+      "rows": [
+        [
+          "Comparison",
+          "Loading signature",
+          "Rival explanation signature",
+          "Audit action"
+        ],
+        [
+          "Drop versus 50 mL dip",
+          "Drop colour drifts further from bulk expectation",
+          "Both volumes give the same borderline colour",
+          "Report volume and prefer dipped reading"
+        ],
+        [
+          "First versus second strip in 1 mL",
+          "Second strip drifts after first strip contact",
+          "Both strips match within chart spacing",
+          "Use fresh aliquot for confirmation"
+        ],
+        [
+          "Unspiked versus bicarbonate-spiked aliquot",
+          "Colours converge after buffering",
+          "Colours stay apart after buffering",
+          "Suspect capacity limit or visual limit accordingly"
+        ],
+        [
+          "Immediate versus timed covered reading",
+          "Early film colour relaxes as buffer diffuses in",
+          "Colour changes only when uncovered or drying",
+          "Record contact time and cover condition"
+        ]
+      ],
+      "source": "Proposed diagnostic design from the declared composite audit; no experiment was performed."
+    }
+  ],
+  "title": "The Strip That Titrates Itself: Dye Loading, Film Volume and Buffer Capacity in pH Indicator Paper Readings of Weakly Buffered Water"
+}
