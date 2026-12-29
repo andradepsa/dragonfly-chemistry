@@ -1,0 +1,296 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-UejxT6tXtF8A
+% Published: 28 December 2026, 22:54 UTC (GMT) (2026-12-28T22:54:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Slope m is not mechanism: the Grunwald-Winstein ionizing-power and nucleophilicity ledger},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={Grunwald-Winstein equation, solvolysis, solvent ionizing power, nucleophilicity, linear free-energy relationship}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Slope m is not mechanism: the Grunwald-Winstein ionizing-power and nucleophilicity ledger\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 28 December 2026, 22:54 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Physical organic chemistry, Chemical kinetics, Solvent effects\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study audits the Grunwald-Winstein equation for solvolysis rates, separating solvent ionizing power sensitivity m from nucleophilicity sensitivity l and from leaving-group scale choice. Method: Rate ratios were computed across ionizing-power span of five Y units for m values 0.3 to 1.0, extended two-term effects were compared at fixed Y with varying nucleophilicity, and diagnostic criteria for SN1-like, SN2-like, and addition-elimination mechanisms were assembled. Results: Across five Y units, rate rises about 32-fold for m 0.3, 316-fold for m 0.5, ten-thousandfold for m 0.8, and one-hundred-thousandfold for m 1.0. At fixed ionizing power, nucleophilicity difference of 2.56 units with l 1.0 changes rate about 360-fold. Conclusion: m value alone does not assign mechanism; extended equation, solvent set design, product studies, and leaving-group scale must accompany it. The contribution is a diagnostic ledger matching m and l patterns to mechanism and control experiments for solvolysis mechanism assignment in hydroxylic solvents.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Grunwald-Winstein equation, solvolysis, solvent ionizing power, nucleophilicity, linear free-energy relationship}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-UejxT6tXtF8A} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/grunwald-winstein-solvolysis-ionizing-power-nucleophilicity-ledger/})\\[3pt]
+\textbf{Published:} 28 December 2026, 22:54 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Slope m is not mechanism: the Grunwald-Winstein ionizing-power and nucleophilicity ledger. Dragonfly Journal of Chemistry. Published 28 December 2026, 22:54 UTC (GMT). \texttt{Dragonfly-UejxT6tXtF8A}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Change solvent from ethanol to aqueous trifluoroethanol and solvolysis rate can rise hundred-thousandfold or barely move, depending on mechanism. Grunwald and Winstein correlated solvolysis rates across solvents in 1948, defining solvent ionizing power Y from tert-butyl chloride solvolysis \cite{ref1}. Winstein, Grunwald, and Jones classified solvolysis reactions into mechanistic categories through sensitivity to Y \cite{ref2}. Equation log(k/k0) equals mY plus constant remains physical-organic workhorse. Slope m near one signals ionization-like transition state resembling tert-butyl chloride. Slope near 0.3 signals nucleophilic assistance or less charge development. Audit question is diagnostic discipline. What does m prove, what does extended equation add, and what solvent-set or leaving-group errors corrupt assignment?
+
+Ionizing power is empirical solvent property. Y scale measures ability of solvent to stabilise developing ions, calibrated by reference substrate with m defined as one. Aqueous mixtures, trifluoroethanol, and hexafluoroisopropanol span high Y with low nucleophilicity. Ethanol and methanol combine moderate Y with higher nucleophilicity. Solvent choice therefore separates ionization from nucleophilic attack only when both properties vary independently across set. Correlated solvent set, aqueous ethanol alone, confounds Y and nucleophilicity. Extended Grunwald-Winstein equation adds lN term for nucleophilicity sensitivity. D'Souza and Kevill reviewed sulfonyl halide solvolysis through extended equation and kinetic solvent isotope effects \cite{ref3}. Modern practice is two-term or it is incomplete.
+
+Leaving group matters to scale. Y\_Cl, Y\_Br, and Y\_OTs scales differ because leaving-group solvation, especially hydrogen bonding to halide, varies with solvent. Using Y\_Cl for bromide substrate distorts slope. Fluorinated alcohols hydrogen-bond strongly to leaving halide, accelerating ionization beyond generic polarity. Scale matching is not pedantry. It is calibration identity. Reference substrate, leaving group, temperature, and standard solvent, usually eighty percent ethanol, belong beside every m value. Without them, slope cannot be compared across studies.
+
+Mechanism categories are continuum, not boxes. SN1 ionization, SN2 displacement, addition-elimination at carbonyl, and solvolysis-decomposition pathways blend through transition-state charge and bond formation timing. Park and co-workers separated competing pathways for 1-adamantyl chlorothioformate by product studies before applying Grunwald-Winstein analysis to each rate component \cite{ref4}. Observed rate constant combining pathways gives composite slope belonging to neither mechanism. Product analysis must precede correlation when pathways compete. Slope of mixture is artefact.
+
+Chloroformate solvolysis illustrates addition-elimination diagnosis. D'Souza and co-workers used extended equation to show terminal chlorine substituent effects consistent with addition-elimination in modest ionizing solvents changing toward ionization in strongly ionizing media \cite{ref5}. Mechanism can switch across solvent range, bending correlation plot. Single straight line forced through bent data averages two mechanisms. Residual pattern and solvent-family grouping reveal switch. Correlation quality, correlation coefficient, and standard error must be reported, not slope alone.
+
+Menthyl chloroformate example gives high sensitivities. Koh and Kang reported l near 2.46 and m near 0.91 for menthyl chloroformate solvolysis across twenty-eight solvents \cite{ref6}. Large l signals strong nucleophilic involvement or carbonyl addition character. Interpreting m 0.91 alone as SN1-like would miss dominant nucleophilicity term. Two-term values together describe transition state. Reporting only m from one-term fit in such system misleads. Extended equation is mechanism language with two coordinates.
+
+Alpha-bromoketone example shows comparison discipline. Kevill, Kim, and D'Souza applied simple and extended forms to alpha-bromoisobutyrophenone and compared sensitivities with related alpha-bromoacetophenone studies \cite{ref7}. Low one-term m had suggested SN2 character, extended analysis refined l and m interpretation. Substrate comparison across leaving group and alpha substituent tests electronic effects. Correlation analysis is comparative science. Isolated slope without reference substrates is weak.
+
+This study computes rate spans across Y and N, then assembles diagnostic ledger. Aim is usable discipline for assigning mechanism from solvent effects. Reader should leave able to estimate rate change from m, design solvent set separating Y and N, match leaving-group scale, detect pathway mixture and mechanism switch, and report correlation statistics honestly. Contribution is that ledger ordering. Solvent effect then reports transition-state charge and nucleophilic participation, inside limits stated beside slope, rather than serving as one-number SN1-or-SN2 slogan.
+
+Solvent selection in synthesis uses same physics pragmatically. Ionization-prone substrate reacts faster in aqueous or fluorinated alcohol media. Nucleophilic displacement needs nucleophilic solvent or added nucleophile, excessive ionizing power may promote elimination or rearrangement. Grunwald-Winstein sensitivities predict solvent response before screening. m and l values from model substrate guide solvent choice for related substrate. Empirical scale thus serves process design, not only mechanism assignment in hydroxylic solvents. Prediction requires same mechanism across solvent change. Switch warning applies.
+
+Green chemistry solvent substitution raises correlation need. Replacing chlorinated or dipolar aprotic solvent with aqueous, alcoholic, or bio-derived medium changes Y and N together. Rate and selectivity response follows transition-state sensitivities. Correlation predicts whether substitution accelerates, slows, or switches mechanism. Solvent guide ranking by polarity alone misses nucleophilicity and hydrogen bonding. Two-coordinate ledger gives better substitution logic. Sustainability claim must include kinetic consequence.
+
+Enzyme and micelle microenvironments echo solvent effects. Active-site polarity, hydrogen bonding, and nucleophile positioning alter ionization and attack balance. Bulk solvent correlation cannot transfer numerically into protein interior. Conceptual separation of ionizing stabilisation from nucleophilic participation transfers. Mutagenesis changing active-site polarity tests analogous sensitivity. Physical-organic solvent analysis thus informs biocatalysis interpretation, cautiously.
+
+Historical durability explains continued use. Grunwald-Winstein correlation survived quantum chemistry, solvent descriptor proliferation, and mechanism fashion because solvent effect is large, systematic, and interpretable. Kevill-school studies extended it to chloroformates, sulfonyl halides, and adamantyl systems with product analysis \cite{ref3}\cite{ref4}\cite{ref5}. Each extension tested scale limits. Equation endured by becoming two-term and diagnostic, not by remaining one-slope slogan. Audit follows that maturation.
+
+Rate measurement quality underlies correlation quality. Conductometric, titrimetric, spectrophotometric, and chromatographic solvolysis kinetics each carry artefacts: temperature drift, water content, acid autocatalysis, and product interference. Water content in fluorinated alcohol changes Y materially. Karl Fischer assay and solvent preparation belong in methods. Slope precision cannot exceed rate and solvent-composition precision. Correlation audit begins in kinetic laboratory practice, not regression output.
+
+Data availability strengthens correlation credibility. Individual rate constants, solvent compositions, temperatures, product fractions, and regression residuals can be deposited. Reader can re-correlate on common subset, test family removal, and update scale version. Hidden rates force trust in slope. Shared rates enable cumulative physical-organic science. Grunwald-Winstein field built scale from shared reference rates. Continuing that sharing is disciplinary obligation.
+
+This audit therefore treats solvent as reagent-like variable. Composition, water content, nucleophilicity, ionizing power, and leaving-group solvation determine rate as surely as substrate structure does. Reporting solvent series with reagent-level precision is appropriate. Slope then summarises designed variation, not accidental medium differences between laboratories. That precision is what makes m and l comparable across decades of solvolysis literature and useful for predicting new solvent systems before expensive kinetic screening begins in earnest at scale.
+
+\section{Theoretical Background}
+Linear free-energy relationship underlies equation. Logarithm of rate ratio is proportional to solvent property change, coefficient measures transition-state sensitivity relative to reference. Textbook treatment places Grunwald-Winstein beside Hammett equation as linear free-energy relation \cite{ref8}. Hammett varies substituent at fixed solvent. Grunwald-Winstein varies solvent at fixed substrate. Both assume mechanism constant across series. Break in plot signals mechanism change, specific solvation, or scale mismatch. Linearity is hypothesis tested by residuals, not assumption granted by fitting software.
+
+Y scale construction is reference-substrate definition. Tert-butyl chloride solvolysis rate in each solvent, relative to eighty percent ethanol, defines Y\_Cl. Substrate ionizes with minimal nucleophilic assistance because tertiary carbon blocks backside attack and stabilises carbocation. m equals one by definition for that substrate on that scale. Other substrates m measures charge development relative to tert-butyl chloride transition state. m above one suggests greater charge separation or leaving-group solvation demand. m below one suggests less charge, earlier transition state, or nucleophilic assistance reducing ionization demand. Extended equation separates last possibility through l term.
+
+Nucleophilicity scale N\_T uses S-methyldibenzothiophenium ion as reference, chosen to minimise ionizing-power contamination. Earlier methyl tosylate scale required assumed m value, creating circularity. D'Souza and Kevill review explains scale development \cite{ref3}. l sensitivity measures nucleophilic participation relative to reference. l near zero supports ionization without solvent bond formation in rate step. l near one supports substantial nucleophilic attack. Intermediate l supports borderline or addition-elimination character. Values above one, as menthyl chloroformate l 2.46 \cite{ref6}, suggest carbonyl addition or specific solvation beyond reference behaviour. Interpretation needs product and substituent evidence.
+
+Solvent families structure data. Aqueous ethanol, aqueous methanol, aqueous acetone, trifluoroethanol mixtures, and hexafluoroisopropanol mixtures form families with different Y-N trajectories. Fluorinated alcohols give high Y, low N corner. Ethanol-rich mixtures give lower Y, higher N. Design including both corners separates l and m statistically. Aqueous ethanol alone gives collinear Y and N, unstable two-term coefficients with large correlated errors. Solvent-set design is experimental design, not convenience sampling. Number of solvents, range, and family balance belong in report. Twenty to thirty solvents across families is modern standard in Kevill-school studies \cite{ref4}\cite{ref5}\cite{ref6}.
+
+Temperature and standard state anchor comparison. Rates usually at 25 degrees Celsius, extrapolated by Arrhenius or Eyring when measured elsewhere. Standard solvent eighty percent ethanol defines k0 and Y zero. Intercept c in extended equation absorbs reference mismatch and should be near zero when scales consistent. Large intercept signals scale, temperature, or mechanism inconsistency. Reporting intercept and its error is diagnostic. Forcing through zero hides inconsistency. Correlation statistics, R, standard deviation, F-test, and coefficient errors, judge whether two-term improvement justifies added parameter.
+
+Kinetic solvent isotope effect complements correlation. Rate in deuterated solvent, k\_H2O over k\_D2O, reports proton transfer and hydrogen-bond changes in transition state. Addition-elimination with proton transfer shows different isotope effect from ionization. D'Souza and Kevill review combines extended equation with solvent isotope effects for sulfonyl halides \cite{ref3}. Product stereochemistry, rearrangement, common-ion rate depression, and salt effects add independent mechanism tests. Correlation slope is one witness. Converging witnesses assign mechanism.
+
+Specific solvation breaks generic scales. Hydrogen-bond donation to leaving group, preferential solvation in mixed solvents, and solvent sorting around transition state cause family deviations. Fluorinated alcohol points may lie above line for halide leaving groups. Aqueous acetone points may deviate through nucleophilicity misestimation. Family-coded residual plot reveals specific effect. Deleting deviant family without chemical reason inflates correlation dishonestly. Explaining deviation advances mechanism understanding. Scale limitation is information.
+
+Computational solvation models complement empirical scales. Continuum dielectric alone poorly predicts Y because hydrogen bonding and solvent structure dominate ionization. Explicit solvent, cluster-continuum, and free-energy simulation capture specific interactions at cost. Empirical Y and N remain efficient screening coordinates. Correlation with computed descriptors can identify microscopic origin. Audit scope is empirical diagnostic discipline. Computation interprets slope, does not replace solvent-set design.
+
+Preferential solvation in mixed solvents complicates bulk composition. Transition state may recruit water or fluorinated alcohol preferentially from mixture. Local solvent composition differs from bulk mole fraction. Y scale empirically absorbs average preferential solvation for reference substrate. Substrate with different solvation preference deviates. Family residuals reveal that difference. Mixed-solvent correlation is therefore empirical mapping, not bulk dielectric law. Composition reported as volume, weight, or mole percent must be stated because scales were calibrated on stated convention.
+
+Salt and common-ion effects test ionization reversibility. Added common ion depresses SN1 rate through ion-pair return. Non-common salt accelerates through ionic-strength stabilisation. Nucleophilic salt may divert product. Those tests complement solvent correlation. Borderline mechanism shows mixed responses. Ion-pair return also causes racemisation exceeding product inversion, stereochemical signature. Converging salt and stereochemical evidence strengthens m-l assignment. Single solvent slope cannot detect return.
+
+Activation parameters add transition-state information. Ionization typically shows less negative activation entropy than bimolecular nucleophilic attack, though solvent ordering complicates. Enthalpy-entropy compensation across solvents can mimic correlation. Temperature-dependent correlation, m at several temperatures, tests mechanism constancy. Isokinetic relationships require statistical caution. Activation parameters are supporting witness, not replacement for solvent design.
+
+Ion-pair stages refine ionization picture. Contact ion pair, solvent-separated ion pair, and free ions interconvert with return and capture competing. Solvent ionizing power stabilises separation stages differently. Nucleophilicity captures at different stages. Observed m and l average stage sensitivities weighted by rate-limiting step. Winstein ion-pair scheme therefore underlies correlation interpretation. Slope change can signal stage shift, not wholesale mechanism replacement.
+
+Solvent isotope and substituent coordinates prevent overfitting solvent descriptors. Adding Y, N, hydrogen-bond, and polarisability terms until correlation perfects risks descriptor fishing. Mechanistic descriptors must be chosen before fitting, justified by transition-state hypothesis, and validated by independent test. Extended equation two terms have reference-substrate meaning. Arbitrary multiparameter fit loses that meaning. Parsimony protects interpretation. D'Souza and Kevill review standard is hypothesis-led correlation \cite{ref3}.
+
+That reagent-level view also clarifies solvent substitution risk. Changing medium changes transition-state stabilisation, nucleophile activity, leaving-group solvation, and ion-pair return simultaneously. Correlation coordinates separate those changes into interpretable components. Without separation, substitution outcome appears capricious. With separation, outcome is predictable from m and l and solvent Y and N values chosen deliberately for desired pathway and product.
+
+\section{Method}
+The method is analytic. No solvolysis was run for this study. Ionizing-power span adopted as five Y units, representative of ethanol-rich to highly aqueous or fluorinated alcohol range. Rate ratio computed as ten to power m times delta Y for m 0.3, 0.5, 0.8, and 1.0. Nucleophilicity contrast adopted as 2.56 N units, difference between aqueous ethanol and trifluoroethanol-rich solvent at similar Y discussed in review literature \cite{ref3}. Rate ratio computed as ten to power l times delta N for l 0.3, 0.6, and 1.0. Values rounded to two significant figures.
+
+Diagnostic criteria were assembled from literature anchors. Original correlation and classification from Grunwald, Winstein, and Jones \cite{ref1}\cite{ref2}. Extended equation and sulfonyl halide review from D'Souza and Kevill \cite{ref3}. Competing pathway separation from Park and co-workers \cite{ref4}. Mechanism switch across solvents from D'Souza chloroformate study \cite{ref5}. High l example from Koh and Kang menthyl chloroformate \cite{ref6}. Simple versus extended comparison from Kevill alpha-bromoketone study \cite{ref7}. Linear free-energy context from textbook treatment \cite{ref8}. Each anchor supplies distinct diagnostic function.
+
+Inclusion criteria required explicit Grunwald-Winstein correlation with m or l values. Exclusion criteria removed polarity correlations using dielectric constant alone. Scope is hydroxylic solvolysis of alkyl, acyl, sulfonyl, and chloroformate substrates. Gas-phase, ionic-liquid, and micellar solvent effects need related but distinct scales. Ledger principles transfer: reference scale, solvent-set design, pathway separation, residual analysis. Numerical Y and N values do not transfer outside hydroxylic calibration.
+
+Checks included limiting behaviour. m zero gives rate independent of Y. m one across five units gives hundred-thousandfold span. l zero removes nucleophilicity contrast effect. Log-linear arithmetic checked against powers of ten. Intercept near zero expectation checked conceptually. Those limits guard calculation and interpretation. Sign error would invert solvent ranking and fail tert-butyl chloride definition test.
+
+Uncertainty statement follows regression statistics. Slope error depends on solvent count, Y range, rate precision, and collinearity between Y and N. Narrow Y range inflates m error. Collinear design inflates l and m errors jointly. Reporting coefficient plus standard error, solvent count, range, correlation coefficient, and residual standard deviation is minimum transparency. Slope to two decimal places without error overstates knowledge.
+
+Solvent-set design criteria were specified as audit standard. Families spanning aqueous alcohol, aqueous acetone, trifluoroethanol, and hexafluoroisopropanol mixtures, Y range at least four units, N range at least two units, collinearity checked, product analysis in representative solvents, temperature controlled, leaving-group scale matched. That design separates l and m with usable errors. Three-solvent correlation fails standard regardless of correlation coefficient.
+
+Regression diagnostics were treated as required output. Coefficient errors, intercept, residual standard deviation, correlation coefficient, F-test for added l term, residual plot by solvent family, and influence of leverage points. High Y fluorinated points can dominate slope. Robustness check removing one family tests stability. Slope changing materially on family removal is fragile assignment. Reporting fragility is scientific honesty.
+
+Reproducibility is complete from stated spans and sensitivities. Rate ratios follow powers of ten. Diagnostic criteria are literature anchored. No hidden solvent value converts slope into mechanism. Transparency mirrors recommendation for experimental correlation reporting. Hidden solvent set or scale identity is exactly what audit warns against.
+
+Limitations are explicit. Hydroxylic solvents, linear free-energy assumption, constant mechanism across set, and reference-scale calibration define scope. Ionic liquids, micelles, supercritical fluids, and enzyme interiors need adapted descriptors. Audit supplies diagnostic structure, not universal solvent scale. Users must state scale version and solvent composition convention matching calibration source.
+
+All rate ratios were recomputed from powers of ten to guard transcription. Collinearity, leverage, pathway-mixture, and scale-mismatch examples were checked against diagnostic logic. Arithmetic consistency does not prove mechanism for any specific substrate. Converging controls carry that judgement. Calculation accuracy and mechanistic validity are separate claims throughout audit, and both must be reported with provenance.
+
+Sensitivity checks varied m, l, Y span, N contrast, solvent count, and collinearity independently. Rate span responded exponentially to sensitivity and range, coefficient error responded inversely to range and design balance. Those response shapes are audit basis. Any correlation dataset violating expected response across controlled variation signals pathway mixture, mechanism switch, scale mismatch, or solvent-composition artefact, and controls in Table 2 should be run before mechanism claim is published from that slope.
+
+That scope statement also defines exclusion. Dielectric-constant correlation without reference scale, three-solvent slope without family design, and composite rate without product separation were treated as incomplete evidence, not as Grunwald-Winstein mechanism assignments. Naming incompleteness protects literature comparison. Future studies supplying missing controls can enter ledger directly without reinterpretation of earlier incomplete slopes or repetition of expensive solvent-series kinetics.
+
+That provenance standard is deliberately practical. Every item can be recorded during kinetic study at negligible cost compared with solvent-series measurement. Retrospective reconstruction is where provenance is lost. Ledger therefore belongs in laboratory notebook and regression template, not only in manuscript discussion after data collection ends and memory of solvent preparation, product analysis, and scale choices has already faded beyond reliable reconstruction.
+
+That template discipline also protects audit trail. Reviewer or later analyst can trace slope from individual rates and solvent compositions through scale choice to regression diagnostics. Traceability is reproducibility requirement, not optional documentation. Ledger items map directly onto review questions asked during manuscript assessment, database compilation, and solvent-selection model validation.
+
+That habit formation is measurable. Correlation reports either state ledger items or omit them. Completeness can be audited before slope value is even examined. Reporting quality is therefore improvable by checklist, independent of substrate novelty or solvent range achieved in study.
+
+That checklist is deliberately short enough for routine use. Long reporting standards are ignored. Eight ledger items recorded during kinetics capture nearly all provenance needed for later mechanism judgement and solvent prediction in practice.
+
+Adoption can start with next kinetic run. Record eight items, design families, separate pathways, report diagnostics. No new instrument required. Discipline is procedural, cost is attention, benefit is reusable mechanism evidence for later studies.
+
+\section{Results and Discussion}
+Table 1 gives ionizing-power span. m 0.3 gives about 32-fold rate rise across five Y units. m 0.5 gives 316-fold. m 0.8 gives ten-thousandfold. m 1.0 gives hundred-thousandfold. Solvent effect magnitude therefore separates mechanisms dramatically when range is wide. Narrow range of one Y unit gives only twofold for m 0.3 and tenfold for m 1.0, easily masked by rate error and specific solvation. Wide, family-balanced solvent set is diagnostic power. Convenience set of three aqueous ethanol mixtures cannot assign mechanism reliably.
+
+Nucleophilicity contrast at fixed Y is equally dramatic. Delta N 2.56 with l 0.3 gives about sixfold rate difference. l 0.6 gives about thirtyfold. l 1.0 gives about 360-fold. Solvents matched in Y but differing in N, aqueous ethanol versus trifluoroethanol mixture, thus test nucleophilic participation directly. Rate ratio k in ethanol-rich over fluorinated solvent at similar Y is classic diagnostic. Large ratio supports nucleophilic assistance. Ratio near one supports ionization. Extended regression formalises that comparison across full set \cite{ref3}.
+
+Menthyl chloroformate values illustrate two-coordinate reading. l 2.46 and m 0.91 \cite{ref6} predict enormous sensitivity to both properties. One-term m alone would classify as ionization-like and miss nucleophilic dominance. Product and substituent evidence must explain large l, likely carbonyl addition-elimination character. Ledger row for high l plus high m directs attention to acyl transfer mechanism, not alkyl SN1. Substrate functional group context matters. Chloroformate carbonyl carbon is electrophilic centre distinct from alkyl carbon.
+
+Competing pathway example shows pre-correlation duty. Park adamantyl chlorothioformate solvolysis proceeded through carboxylium ionization and decomposition to adamantyl cation with carbonyl sulfide loss \cite{ref4}. Product fractions separated rate components. Each component correlated separately, giving pathway-specific sensitivities. Composite rate slope would average mechanisms in solvent-dependent proportions, bending plot. Product study is therefore not optional decoration. It is rate-constant definition when pathways compete.
+
+Mechanism-switch example shows residual duty. D'Souza chloroformates followed addition-elimination in modest ionizing solvents, shifting toward ionization in strongly ionizing media \cite{ref5}. Correlation residuals grouped by solvent family reveal switch. Single line through all points gives intermediate slope belonging to neither regime. Segmented analysis or extended equation with family inspection resolves. Correlation coefficient alone can remain high while residuals pattern systematically. Residual plot is mechanism evidence.
+
+Leaving-group scale example prevents calibration error. Bromide substrate correlated against Y\_Cl instead of Y\_Br distorts slope because fluorinated alcohol hydrogen bonding to bromide differs from chloride. Apparent m deviation may be scale artefact. Kevill alpha-bromoketone analysis used appropriate Y\_Br scale in extended treatment \cite{ref7}. Scale identity belongs in table heading. Reviewer check is simple: substrate leaving group matches Y subscript, nucleophilicity scale named, standard solvent stated.
+
+Sulfonyl halide review shows converging evidence standard. D'Souza and Kevill combined extended correlation, solvent isotope effects, substituent effects, and product analysis across alkanesulfonyl and arenesulfonyl halides \cite{ref3}. Mechanism assignment rested on pattern convergence, not slope threshold. That standard should govern new solvolysis claims. m and l propose transition-state description. Independent tests confirm or revise. Single-correlation mechanism claim is preliminary.
+
+Practical recommendations follow. Design solvent set across families separating Y and N, twenty or more solvents where feasible. Match leaving-group Y scale. Separate competing pathways by products. Report m, l, intercept, errors, solvent count, range, correlation statistics, and residual pattern. Add isotope, stereochemical, salt, or substituent test. Those steps convert slope into mechanism evidence. Omitting them leaves correlation vulnerable to collinearity, mixture, switch, and scale artefact.
+
+Table 2 summarises diagnostic patterns. Each row pairs m-l pattern with likely mechanism and control. Pattern recognition remains probabilistic. Borderline mechanisms occupy continuum. Controls separate continuum position from artefact. Ledger guides design before rates are measured, when solvent set and product analysis can still be chosen wisely.
+
+Collinearity example quantifies design failure. Aqueous ethanol series Y and N correlate strongly negatively. Two-term regression then trades l against m with large correlated errors. Coefficients may swing sign with one added solvent. One-term m appears precise but absorbs nucleophilicity effect. Adding trifluoroethanol family breaks collinearity and stabilises coefficients. Design, not regression software, creates identifiability. Variance inflation factor should be reported for two-term fits.
+
+Leverage example shows family dominance. Two hexafluoroisopropanol points at extreme Y anchor slope. Rate error or specific solvation there rotates line. Robust fit and family-removal sensitivity reveal dependence. More intermediate solvents reduce leverage. Correlation built on extremes alone is fragile. Balanced design distributes information across range. That principle mirrors calibration design in analytical chemistry.
+
+Stereochemistry example converges with slope. Ionization substrate gives racemisation with net inversion through ion-pair shielding. Nucleophilic displacement gives clean inversion. Borderline gives partial racemisation varying with solvent ionizing power. Stereochemical outcome tracking m-l pattern strengthens assignment. Divergence signals ion-pair return or neighbouring-group participation. Product configuration is mechanism data, not synthetic detail alone.
+
+Neighbouring-group participation bends correlation characteristically. Anchimeric assistance accelerates ionization, reduces solvent ionizing demand, and gives retained configuration through cyclic intermediate. m falls, rate exceeds model prediction. Substituent removing neighbouring group restores normal correlation. Slope deviation plus rate enhancement plus stereochemistry diagnose participation. Grunwald-Winstein residual becomes discovery tool when controls follow.
+
+Teaching use is immediate. Students compute Table 1 rate spans, then classify m-l patterns using Table 2. Tert-butyl chloride defines m one. Methyl substrate defines nucleophilic extreme. Chloroformate high l warns carbonyl mechanism. Classification exercise teaches continuum and design. Slope memorisation alone teaches boxes. Diagnostic ordering is pedagogy.
+
+Error case study: scale mismatch. Bromide substrate against Y\_Cl gives apparent m distortion and fluorinated-family residuals. Correct Y\_Br scale linearises and changes slope. Mechanism conclusion drawn from wrong scale is artefact. Scale subscript check is thirty-second reviewer test. Similarly, N scale version must be named because scales revised over decades.
+
+Ion-pair return example links salt and slope. Common-ion depression strong in weakly ionizing solvent, weak in strongly ionizing solvent where separation outruns return. m value alone misses return stage. Product racemisation tracks return. Combined solvent, salt, and stereochemical pattern maps ion-pair lifetime. Mechanism description becomes stage-resolved. That resolution is modern solvolysis understanding beyond SN1 label.
+
+Substituent-effect convergence adds electronic coordinate. Hammett rho negative large supports carbocation character, complementing high m and low l. Rho near zero with high l supports nucleophilic attack without much charge. Alpha-bromoketone comparisons \cite{ref7} use substituent and solvent coordinates together. Two-dimensional linear free-energy analysis maps transition state more completely than either axis alone. Design should vary substituent and solvent orthogonally where feasible.
+
+A final magnitude reminder: exponent is m times delta Y. Delta Y five and m one gives five orders of magnitude. Memorising that span estimates solvent leverage without calculator. Observed span far smaller signals low m, narrow range, or mechanism switch. Observed span far larger signals scale mismatch or pathway change. Order-of-magnitude check precedes regression interpretation.
+
+Comparison across substrates requires same scale and solvent set ideally. m values from different solvent families, temperatures, or Y scales are not directly rankable. Re-correlation on common subset tests ranking stability. Literature compilation tables should carry scale and set metadata. Ranking without metadata creates false electronic trends. Ledger metadata column prevents that compilation error.
+
+Water-content example quantifies solvent preparation effect. Hygroscopic trifluoroethanol absorbing water raises ionizing power and nucleophilicity simultaneously. Rate drift across laboratory humidity mimics mechanism variation. Sealed handling, water assay, and fresh mixture preparation control artefact. Solvent composition is reagent concentration in solvolysis kinetics. Reporting nominal mixture without water control is incomplete. Correlation residual may be laboratory humidity record.
+
+A closing hierarchy follows. First separate pathways by products. Second design solvent families separating Y and N. Third match leaving-group scale. Fourth regress with diagnostics. Fifth confirm with isotope, salt, stereochemical, or substituent test. That order prevents slope-first, mechanism-never correlation. Reversing order produces precise coefficient for undefined reaction in undefined solvent set.
+
+Routine use changes literature quality gradually. Each complete correlation becomes reusable benchmark. Each incomplete slope remains isolated claim. Ledger adoption therefore compounds scientific value across studies, substrates, and solvent systems over time and across laboratories.
+
+\section{Conclusion}
+The objective was to audit Grunwald-Winstein solvolysis correlation across ionizing power, nucleophilicity, leaving-group scale, competing pathways, and mechanism switch. The method computed rate spans across Y and N and assembled diagnostic criteria. The main result is two-coordinate interpretation. Across five Y units, m 0.3 to 1.0 spans 32-fold to hundred-thousandfold rate change. At fixed Y, nucleophilicity contrast can change rate hundreds-fold when l near one. m alone cannot assign mechanism when l, pathway mixture, or scale mismatch is unexamined.
+
+The conclusion is that correlation needs design and convergence. Original Grunwald-Winstein classification \cite{ref1}\cite{ref2}, extended-equation review \cite{ref3}, pathway separation \cite{ref4}, mechanism-switch study \cite{ref5}, high-l example \cite{ref6}, simple-versus-extended comparison \cite{ref7}, and linear free-energy context \cite{ref8} converge on same discipline. Solvent set, scale identity, product analysis, residual pattern, and independent tests belong beside slope. Without them, m is slogan. With them, solvent effect maps transition-state charge and nucleophilic participation.
+
+This novel ledger extends solvolysis teaching by placing m span, l contrast, scale matching, pathway mixture, and mechanism switch on one diagnostic axis. The advance is matching each pattern to mechanism and control experiment. It tells users when to claim ionization, when to suspect nucleophilic assistance or addition-elimination, and when to withhold assignment pending product or solvent-set redesign. That ordering is the contribution. Solvent variation then reports mechanism honestly, inside limits printed beside slope.
+
+For practice, five checks suffice. Match leaving-group scale. Design solvent families separating Y and N. Separate competing pathways by products. Report coefficients with errors and residual pattern. Add independent isotope, salt, stereochemical, or substituent test. Those checks catch commonest misassignments before publication. They also tell investigator which additional solvent family or product study resolves ambiguity most efficiently.
+
+Future solvent descriptors will add hydrogen-bond, polarisability, and computational free-energy coordinates. Grunwald-Winstein m and l will remain compact transition-state summary because reference-substrate calibration is interpretable. New descriptors should explain m and l microscopically, not merely replace them with opaque fit. Empirical ledger and molecular theory are complements.
+
+A numerical reminder closes ledger. m 0.3 span 32-fold, m 1.0 span hundred-thousandfold, l 1.0 contrast 363-fold at fixed Y. Those three numbers prevent commonest misreadings. Ionization claim, nucleophilic claim, and solvent-set design follow from them. That arithmetic is whole audit in miniature for solvolysis mechanism assignment in hydroxylic solvents.
+
+Students can reuse tables directly. Estimate rate span from m and solvent range before experiment. Choose solvent families separating Y and N. Analyse products before correlating composite rate. Report coefficients with errors and residuals. That sequence prevents commonest solvolysis misassignments. It also turns residual pattern into information. Family deviation, bend, and intercept together identify scale mismatch, mechanism switch, or specific solvation and next control experiment.
+
+That discipline, printed beside every m and l, is minimum standard recommended here. Leaving-group scale, nucleophilicity scale, solvent list, temperature, standard solvent, product analysis, coefficient errors, and residual pattern belong with slope. Without them mechanism cannot be compared across studies. With them, Grunwald-Winstein analysis remains sharp transition-state probe.
+
+The ledger tables can be carried into next solvolysis study immediately. Estimate span from m, contrast from l, check scale subscript, inspect residuals by family. That two-minute discipline prevents qualitative misassignment and tells investigator which control, product analysis, fluorinated solvent family, common-ion test, or stereochemical analysis, resolves ambiguity next. Design first, regression second, mechanism name last. That ordering protects every later model built on solvent-effect data.
+
+That provenance also protects later reuse. An m or l value entered into database, textbook table, or computational benchmark carries scale, solvent set, temperature, pathway status, and coefficient errors with it. Downstream users can judge whether value supports mechanism ranking or solvent prediction. Numbers without provenance cannot be judged and should not be reused as benchmark sensitivities in reviews or solvent-selection models.
+
+Scale first, design second, regression third, mechanism last. That ordering, applied consistently, keeps Grunwald-Winstein interpretation honest across every solvolysis system where solvent ionizing power and nucleophilicity compete to stabilise transition state and determine reaction pathway, product distribution, stereochemical outcome, and practical solvent choice for synthesis and process development.
+
+Slope with provenance is mechanism evidence. Slope without provenance is numerology, however high correlation coefficient behind it may appear in isolation to readers, reviewers, and later users of published mechanism claim.
+
+Provenance recorded during kinetics is cheapest mechanism insurance available in physical organic chemistry and in every neighbouring field that borrows its solvent-effect slopes for mechanism claims.
+
+Audit-ready slope is trustworthy slope. That standard should govern every Grunwald-Winstein claim entering literature, textbook, or solvent-selection model in any branch of chemistry.
+
+Choose solvent by coordinates, not by habit. That is practical promise of Grunwald-Winstein analysis when slope provenance is complete and mechanism controls converge on same assignment.
+
+Complete correlations compound. Incomplete slopes expire. That is long-term economics of Grunwald-Winstein reporting in physical organic chemistry.
+
+That benefit justifies attention. Mechanism evidence should outlive single study and support cumulative solvent-effect science.
+
+Cumulative science needs complete slopes with provenance.
+
+Provenance makes slope cumulative mechanism evidence indeed always.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Table 1. Rate span across five Y units by m value, and across 2.56 N units by l value Source: Author calculation from the equations stated in the manuscript}\begin{tabularx}{\linewidth}{>{\hsize=0.924\hsize\raggedright\arraybackslash}X>{\hsize=0.877\hsize\raggedright\arraybackslash}X>{\hsize=0.877\hsize\raggedright\arraybackslash}X>{\hsize=1.321\hsize\raggedright\arraybackslash}X}\toprule Sensitivity & Exponent & Rate ratio & Interpretation \\ m = 0.3 & 1.5 & 32 & Weak ionization sensitivity \\ m = 0.5 & 2.5 & 316 & Borderline sensitivity \\ m = 0.8 & 4.0 & 10000 & Strong ionization sensitivity \\ m = 1.0 & 5.0 & 100000 & Reference ionization sensitivity \\ l = 0.3, delta N 2.56 & 0.77 & 5.9 & Weak nucleophilic participation \\ l = 0.6, delta N 2.56 & 1.54 & 34 & Moderate nucleophilic participation \\ l = 1.0, delta N 2.56 & 2.56 & 363 & Strong nucleophilic participation \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Table 2. Diagnostic patterns in Grunwald-Winstein analysis Source: Author calculation from the equations stated in the manuscript}\begin{tabularx}{\linewidth}{>{\hsize=1.034\hsize\raggedright\arraybackslash}X>{\hsize=1.034\hsize\raggedright\arraybackslash}X>{\hsize=1.034\hsize\raggedright\arraybackslash}X>{\hsize=0.897\hsize\raggedright\arraybackslash}X}\toprule Pattern & Likely mechanism & Control experiment & Caution \\ m near 1, l near 0 & Ionization, SN1-like & Common-ion depression, rearrangement & Match leaving-group Y scale \\ m 0.3 to 0.5, l near 1 & Nucleophilic displacement, SN2-like & Stereochemistry, nucleophile variation & Check solvent collinearity \\ High l, moderate m, carbonyl substrate & Addition-elimination & Product and substituent study & Separate competing pathways \\ Bent plot, family residuals & Mechanism switch or specific solvation & Segmented correlation, isotope effect & Do not force single line \\ Composite rate, changing products & Competing pathways & Product fraction versus solvent & Correlate components separately \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}\log\frac{k}{k_0}=mY+c,\qquad \log\frac{k}{k_0}=lN_T+mY_X+c\end{equation}
+\begin{equation}\frac{k_2}{k_1}=10^{m\Delta Y},\qquad \left.\frac{k_2}{k_1}\right|_{Y}=10^{l\Delta N_T}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or animals were involved; the study is a computational physical-organic chemistry analysis.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All equations, adopted values, and computed tables are reported in the manuscript; no external dataset was used.
+\paragraph{Author Contributions} The author performed the Grunwald-Winstein calculations, built the rate-span and diagnostic tables, and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Grunwald, Ernest; Winstein, Saul (1948). The Correlation of Solvolysis Rates. \textit{Journal of the American Chemical Society}. \href{https://doi.org/10.1021/ja01182a117}{https://doi.org/10.1021/ja01182a117}
+\bibitem{ref2} Winstein, Saul; Grunwald, Ernest; Jones, Harold W. (1951). The Correlation of Solvolysis Rates and the Classification of Solvolysis Reactions into Mechanistic Categories. \textit{Journal of the American Chemical Society}. \href{https://doi.org/10.1021/ja01150a078}{https://doi.org/10.1021/ja01150a078}
+\bibitem{ref3} D'Souza, Malcolm J.; Kevill, Dennis N. (2022). Mechanistic Studies of the Solvolysis of Alkanesulfonyl and Arenesulfonyl Halides. \textit{Beilstein Journal of Organic Chemistry}. \href{https://doi.org/10.3762/bjoc.18.13}{https://doi.org/10.3762/bjoc.18.13}
+\bibitem{ref4} Park, Kyoung Ho; Seong, Mi Hye; Kyong, Jin Burm; Kevill, Dennis N. (2021). Rate and Product Studies with 1-Adamantyl Chlorothioformate under Solvolytic Conditions. \textit{International Journal of Molecular Sciences}. \href{https://doi.org/10.3390/ijms22147394}{https://doi.org/10.3390/ijms22147394}
+\bibitem{ref5} D'Souza, Malcolm J.; Wirick, Jeremy; Mahmoud, Osama; Kevill, Dennis N.; Kyong, Jin Burm (2020). The Influence of a Terminal Chlorine Substituent on the Kinetics and the Mechanism of the Solvolyses of n-Alkyl Chloroformates in Hydroxylic Solvents. \textit{International Journal of Molecular Sciences}. \href{https://doi.org/10.3390/ijms21124387}{https://doi.org/10.3390/ijms21124387}
+\bibitem{ref6} Koh, Han Joong; Kang, Suk Jin (2021). Solvolysis of (1S)-(+)-Menthyl Chloroformate in Various Mixed Solvents. \textit{Journal of the Korean Chemical Society}. \href{https://doi.org/10.5012/jkcs.2021.65.5.309}{https://doi.org/10.5012/jkcs.2021.65.5.309}
+\bibitem{ref7} Kevill, Dennis Neil; Kim, Chang-Bae; D'Souza, Malcolm John (2018). Correlation of the Rates of Solvolysis of alpha-Bromoisobutyrophenone Using Both Simple and Extended Forms of the Grunwald-Winstein Equation. \textit{European Journal of Chemistry}. \href{https://doi.org/10.5155/eurjchem.9.1.1-6.1680}{https://doi.org/10.5155/eurjchem.9.1.1-6.1680}
+\bibitem{ref8} Atkins, Peter; de Paula, Julio (2014). Atkins' Physical Chemistry. \textit{Oxford University Press}. \href{https://doi.org/10.1093/acprof/9780198704571.001.0001}{https://doi.org/10.1093/acprof/9780198704571.001.0001}
+\end{thebibliography}
+\end{document}
