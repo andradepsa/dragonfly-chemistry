@@ -1,0 +1,265 @@
+{
+  "abstract": "A lemon cell is often described as electricity stored in fruit. The objective of this article is to audit which reactant actually limits its charge capacity. The method is a declared invented composite scenario, not an experiment. One lemon contains 30.0 millilitres of juice with 48.0 grams per litre of citric acid. A galvanized nail provides 0.120 grams of accessible zinc coating. A solid 2.00 gram zinc strip provides the comparison case. Faraday's law converts zinc mass and acid proton equivalents into coulombs and milliampere-hours. The results show that the nail coating supports about 354 coulombs, or 98.4 milliampere-hours. The acid supports about 201 milliampere-hours counting one proton per molecule. It supports about 603 milliampere-hours counting all three protons. Copper is treated as a non-consumable hydrogen-forming surface. A solid zinc strip reverses the ranking and makes acid limiting. The conclusion is that lemon-cell capacity is a limiting-reagent ledger. Electrode mass and juice volume must be reported before running-time claims can be checked.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all lemon, juice, coating, current and efficiency values are invented declared composite teaching constructions, and no cell was built or discharged.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Anode: Zn(s) -> Zn2+(aq) + 2e-; cathode: 2H+(aq) + 2e- -> H2(g); overall: Zn + 2H+ -> Zn2+ + H2",
+    "Acid amount: 48.0 g per litre x 0.0300 L = 1.44 g; 1.44 / 192.12 = 0.00750 mol citric acid",
+    "Formal acid charge: 3 x 0.00750 mol x 96485 C per mol = 2170 C = 603 mAh",
+    "Nail coating charge: 2 x (0.120 / 65.38) mol x 96485 C per mol = 354 C = 98.4 mAh",
+    "Ideal time at 0.250 mA: 354 C / 0.000250 A = 1.42 x 10^6 s = 394 hours",
+    "Zinc specific capacity: 2 x 96485 / 65.38 / 3.6 = 820 mAh per gram",
+    "Nernst sensitivity at 25 C: two pH units shift hydrogen potential by 2 x 0.05916 = 0.118 V"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "lemon cell",
+    "Faraday capacity",
+    "limiting reagent",
+    "citric acid",
+    "zinc anode",
+    "galvanic cell"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:24:38Z",
+  "references": [
+    {
+      "authors": "Swartling, D. J.; Morgan, C.",
+      "database": "crossref",
+      "source": "Journal of Chemical Education",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Lemon Cells Revisited - The Lemon-Powered Calculator",
+      "url": "https://doi.org/10.1021/ed075p181",
+      "year": 1998
+    },
+    {
+      "authors": "Goodisman, J.",
+      "database": "crossref",
+      "source": "Journal of Chemical Education",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Observations on Lemon Cells",
+      "url": "https://doi.org/10.1021/ed078p516",
+      "year": 2001
+    },
+    {
+      "authors": "Arnold, N. A.; Kyasa, S. K.",
+      "database": "acs publications",
+      "source": "Journal of Chemical Education",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Electronic Half-Cell Module to Demonstrate an Electrochemical Series and a Citrus Fruit Battery for Remote Students",
+      "url": "https://pubs.acs.org/jceda8/article-abstract/100/9/3739/319320/Electronic-Half-Cell-Module-to-Demonstrate-an?redirectedFrom=fulltext",
+      "year": 2023
+    },
+    {
+      "authors": "Khan, A. M.; Obaid, M.",
+      "database": "scielo",
+      "source": "Journal of Energy in Southern Africa",
+      "source_site": "https://www.scielo.org.za/",
+      "title": "Comparative bioelectricity generation from waste citrus fruit using a galvanic cell, fuel cell and microbial fuel cell",
+      "url": "https://doi.org/10.17159/2413-3051/2015/v26i3a2143",
+      "year": 2015
+    },
+    {
+      "authors": "Penniston, K. L.; Nakada, S. Y.; Holmes, R. P.; Assimos, D. G.",
+      "database": "pubmed",
+      "source": "Journal of Endourology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/18290732/",
+      "title": "Quantitative Assessment of Citric Acid in Lemon Juice, Lime Juice, and Commercially-Available Fruit Juice Products",
+      "url": "https://doi.org/10.1089/end.2007.0304",
+      "year": 2008
+    },
+    {
+      "authors": "Karadeniz, F.",
+      "database": "crossref",
+      "source": "Turkish Journal of Agriculture and Forestry",
+      "source_site": "https://journals.tubitak.gov.tr/",
+      "title": "Main Organic Acid Distribution of Authentic Citrus Juices in Turkey",
+      "url": "https://doi.org/10.55730/1300-011X.2173",
+      "year": 2004
+    },
+    {
+      "authors": "Haynes, W. M. (ed.)",
+      "database": "taylor francis",
+      "source": "CRC Press, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "CRC Handbook of Chemistry and Physics, 97th edition",
+      "url": "https://doi.org/10.1201/9781315380476",
+      "year": 2016
+    },
+    {
+      "authors": "Flowers, P.; Theopold, K.; Langley, R.; Robinson, W. R.",
+      "database": "openstax",
+      "source": "OpenStax, Rice University",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e, Chapter 17 Electrochemistry",
+      "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells",
+      "year": 2019
+    },
+    {
+      "authors": "Bard, A. J.; Faulkner, L. R.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "source_site": "https://www.wiley.com/",
+      "title": "Electrochemical Methods: Fundamentals and Applications, 2nd edition",
+      "url": "https://www.wiley.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Wang, F.; Borodin, O.; Gao, T.; Fan, X.; Sun, W.; Han, F.; Faraone, A.; Dura, J. A.; Xu, K.; Wang, C.",
+      "database": "nature",
+      "source": "Nature Materials",
+      "source_site": "https://www.nature.com/",
+      "title": "Highly reversible zinc metal anode for aqueous batteries",
+      "url": "https://doi.org/10.1038/s41563-018-0063-z",
+      "year": 2018
+    },
+    {
+      "authors": "Boukerche, I.; Djerad, S.; Larba, R.; Benmansour, L.; Tifouti, L.",
+      "database": "researchgate",
+      "source": "Environmental Research and Technology",
+      "source_site": "https://www.researchgate.net/",
+      "title": "Dissolution behavior of metallic zinc in organic acid",
+      "url": "https://www.researchgate.net/publication/327346115_Dissolution_behavior_of_metallic_zinc_in_organic_acid",
+      "year": 2018
+    },
+    {
+      "authors": "Mohr, P. J.; Newell, D. B.; Taylor, B. N.; Tiesinga, E.",
+      "database": "nist",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "source_site": "https://physics.nist.gov/",
+      "title": "CODATA recommended values of the fundamental physical constants: 2022",
+      "url": "https://doi.org/10.1063/5.0279860",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A zinc nail and a copper strip pushed into a lemon make a familiar classroom cell. The voltmeter usually reads close to one volt. That single reading invites a misleading question. Students ask how much electricity is inside the lemon. The fruit, however, is not a sealed store of electrons. It is one part of a chemical system with consumable materials.\n\nThe zinc is consumed by oxidation. Acidic species in the juice accept the electrons indirectly. The copper mainly provides a surface where hydrogen can form. Capacity therefore belongs to an inventory of reactants, not to the lemon alone [1][2]. Earlier classroom work established that lemon cells can power small devices. Swartling and Morgan used them for calculators, clocks, buzzers and light-emitting diodes [1].\n\nGoodisman then examined the mechanism more carefully. His experiments showed that the cell is not a simple pair of metal and metal-ion half-cells. The more active metal dissolves, while hydrogen is generated on the less active metal [2]. That distinction matters greatly for a capacity audit. Copper should not be counted as a consumed cathode material. Nor should copper ions be invented in juice that initially contains essentially none.\n\nRecent teaching work still uses citrus cells to introduce electrochemical series and voltaic behaviour [3]. Comparative studies of citrus fruit also report that series connection raises voltage. Parallel connection instead raises the current that the arrangement can supply [4]. Those observations concern power delivery at a moment in time. They do not answer how long a particular cell could continue. Duration requires charge accounting.\n\nCharge accounting requires knowing which reactant is present in the smallest electrochemical amount. That is the limiting-reagent question examined here. The catalogue theme behind this article is scientific investigation in chemistry. Its concrete scene is a test lamp connected to lemon juice with copper electrodes. The present audit changes the angle of investigation. It does not ask whether several lemons can cross a lamp threshold.\n\nIt asks which material would run out first if current kept flowing. Three candidates are compared on the same charge scale. They are the zinc coating on a galvanized nail, the citric acid in the juice, and the copper strip. A fourth candidate, free hydrogen ions alone, is also tested. That last candidate exposes a common confusion between pH and total acidity. The scenario is invented, declared and deliberately simple.\n\nNo lemon was cut, weighed, titrated or discharged for this article. One composite lemon contains 30.0 millilitres of accessible juice. Its citric acid concentration is set at 48.0 grams per litre. That value is anchored in published measurements discussed later. The galvanized nail carries an invented accessible zinc coating of 0.120 grams. A solid zinc strip of 2.00 grams is used as a comparison case.\n\nThe copper strip is assigned no consumable capacity in the base model. A steady load current of 0.250 milliamperes is used only to convert charge into ideal time. The central result can be stated before the details. A thin zinc coating is the first hard inventory limit in the nail version. Its theoretical charge is about 354 coulombs, or 98.4 milliampere-hours. The citric acid in 30.0 millilitres could support about 603 milliampere-hours if all three acidic protons were used.\n\nEven counting only the first proton, the acid could support about 201 milliampere-hours. Both acid figures exceed the coating figure. Replacing the nail with a heavy zinc strip reverses the verdict. The acid then becomes the limiting inventory. The answer therefore depends on hardware that classroom descriptions often leave unspecified. This dependence is the educational value of the audit.\n\nA lemon cell demonstration usually names the fruit and the two metals. It rarely states the mass of zinc actually available. A galvanized nail and a zinc strip look similar in a diagram. Electrochemically, they can differ by more than an order of magnitude in capacity. The same warning applies to the juice volume. A whole fruit, a squeezed portion and a beaker of juice are different inventories.\n\nWithout those quantities, claims about running time have no firm meaning. The audit supplies a transparent way to make such claims checkable. Three limits must not be confused with one another. The first is stoichiometric capacity, calculated from moles and Faraday's constant. The second is useful capacity before voltage falls below a chosen threshold. The third is practical lifetime before drying, corrosion films or polarization spoil the cell.\n\nStoichiometry gives an upper bound, not a promise. A real lemon may fail long before its zinc coating is exhausted. Conversely, a cell that stops lighting a lamp may still contain much unused reactant. Keeping those meanings separate prevents both exaggeration and premature dismissal. The article proceeds in four steps. First, it sets out the electrode reactions and the acid chemistry.\n\nSecond, it defines the composite inventories and conversion rules. Third, it compares coating, strip, acid and free-proton capacities. Finally, it tests how efficiency, current, juice volume and concentration change the conclusion. Every numerical input is either a declared scenario value or a cited physical quantity. Every derived value can be recalculated from the equations shown. The aim is not to certify a product.\n\nThe aim is to replace a vague battery metaphor with a limiting-reagent ledger.\n\nThe contribution of this article is a novel limiting-reagent framework for a familiar demonstration. This new framework extends voltage-centred classroom accounts toward charge inventory and design matching."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The anode reaction is the oxidation of metallic zinc. Each zinc atom leaves the metal as a doubly charged zinc ion. Two electrons remain behind and travel through the external circuit. This is why zinc is the negative terminal in the galvanic arrangement. The reaction also explains why the anode loses mass during sustained operation. A galvanized nail is mostly iron or steel underneath.\n\nOnly its zinc-rich coating should be counted as zinc inventory. Once that coating is locally breached, iron chemistry can enter the system. The simple zinc audit then stops being a complete description [1][2]. The cathode reaction is usually written as hydrogen ion reduction. Two hydrogen ions gain two electrons and form one hydrogen molecule. In lemon juice, most acidity is stored in weak-acid molecules rather than free hydrogen ions.\n\nCitric acid and its partly deprotonated forms act as a proton reservoir. As free hydrogen ions are consumed at the copper surface, acid dissociation replenishes them. The net process can therefore consume titratable acidity while pH changes gradually. Copper is principally an electron conductor and reaction surface in this model. It is not converted into copper ions as a normal part of discharge [2]. Adding the half-reactions gives a compact overall picture.\n\nOne zinc atom reacts with two proton equivalents. The products are one zinc ion and one hydrogen molecule. Citrate species carry the negative charge left behind in solution. Zinc citrate complexes may also form and alter free zinc ion activity. Those complexes do not change the electron count per zinc atom. They can, however, change potential, solubility and film formation.\n\nStoichiometry is robust to such speciation details. Voltage and rate are much more sensitive to them. That contrast is central to the present method. Citric acid content gives the acid inventory its scale. Penniston and colleagues measured fresh lemon juice at 1.44 grams of citric acid per fluid ounce. Their tabulated mean for fresh lemon juice was 48.0 grams per litre [5].\n\nKaradeniz reported lemon juice values from 48.54 to 60.32 grams per litre in Turkish citrus samples [6]. The composite value of 48.0 grams per litre is therefore conservative rather than extreme. It sits at the low end of that reported range. Using a higher concentration would strengthen the conclusion for the nail case. It would make the acid inventory larger relative to the thin coating. Citric acid is triprotic, meaning each molecule has three carboxylic acid protons.\n\nIts successive pKa values are approximately 3.13, 4.76 and 6.40 at room temperature [7]. The three protons are not equally easy to remove. The first is released much more readily than the third. Counting all three therefore gives a formal upper bound. Counting only the first gives a stricter teaching bound. Real discharge may fall between those bookkeeping choices.\n\nAs pH rises, the second and third dissociations become progressively more relevant. Buffering by citrate species also spreads the pH change over a wide range. The distinction between pH and titratable acidity is decisive. pH reports the activity of free hydrogen ions at one moment. It does not report how many protons the weak acid can still supply. A juice at pH 2.3 contains only about five millimoles per litre of free hydrogen ions.\n\nThe same juice may contain about 250 millimoles per litre of citric acid molecules. Each molecule can supply more than one proton equivalent over time. Treating free hydrogen ions as the whole acid inventory understates capacity by a large factor. That error is chemically understandable but numerically severe. Standard electrode potentials explain the direction of the reaction. The zinc ion and zinc couple has a standard reduction potential near minus 0.76 volts.\n\nThe hydrogen ion and hydrogen couple is defined as zero volts under standard conditions [8]. Zinc is therefore thermodynamically capable of reducing hydrogen ions. The Daniell cell comparison is nevertheless imperfect. A Daniell cathode consumes copper ions from solution. A lemon cathode mainly consumes proton equivalents on a copper surface. Quoting the familiar 1.10 volt Daniell value for a lemon cell is thus a category error.\n\nSimilar metals do not guarantee identical cathode chemistry. Actual cell voltage also depends on activities and kinetics. The Nernst equation predicts shifts as pH and zinc ion activity change. At 25 degrees Celsius, a two-unit pH rise lowers the hydrogen electrode potential by about 118 millivolts. A hundredfold rise in zinc ion activity raises the zinc electrode potential by about 59 millivolts. Together, those changes would remove about 177 millivolts of thermodynamic headroom.\n\nHydrogen overpotential on copper removes still more voltage under load. Internal resistance in the juice and contacts adds another loss [9]. Capacity can remain while useful voltage disappears. Faraday's law converts chemical amount into electric charge. One mole of electrons carries 96,485 coulombs, to the precision needed here. Each mole of zinc supplies two moles of electrons.\n\nEach mole of proton equivalents accepts one mole of electrons. Charge capacity is therefore fixed by the smaller electron inventory. This is the same accounting used for engineered zinc anodes. Metallic zinc has a theoretical specific capacity near 820 milliampere-hours per gram [10]. That impressive figure does not make a nail coating large. One tenth of a gram still provides only about 82 milliampere-hours.\n\nSpecific capacity and total capacity answer different questions. Self-corrosion complicates the ideal ledger. Zinc can react with acid locally without sending electrons through the load. Hydrogen may then form directly on or near the zinc surface. Such local action consumes both zinc and acid while delivering no useful charge. Surface films can slow that waste, but they can also raise resistance.\n\nCitrate can chelate metal ions and disturb passive films. The net effect depends on concentration, temperature, surface state and time. A Faradaic efficiency factor is therefore included in the sensitivity analysis. It represents the fraction of zinc oxidation that becomes external current. Oxygen introduces another possible cathode pathway. Dissolved oxygen can be reduced on suitable surfaces in acidic solution.\n\nThat pathway would consume protons without producing hydrogen gas. It would not change the zinc electron count per atom. It could, however, change voltage, corrosion rate and gas observations. The base audit does not assign oxygen a separate inventory. Lemon juice in a closed fruit has limited oxygen access compared with an open beaker. Declaring that omission is better than hiding it inside a fitted number.\n\nThe stoichiometric comparison remains useful as an upper-bound framework. Temperature affects rate more than inventory. Warmer juice generally conducts better and reacts faster. It may also dry faster and corrode the zinc more rapidly. Colder juice raises resistance and slows electrode kinetics. Neither change creates new zinc atoms or new citric acid molecules.\n\nTemperature therefore belongs in a power and lifetime discussion. It does not overturn the limiting-reagent ranking unless it changes accessible inventory. Freezing, evaporation or leakage can change accessibility. Those are physical losses, not changes in the underlying electron stoichiometry."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not an experiment. All scenario quantities are invented teaching constructions unless a citation states otherwise. The base lemon has 30.0 millilitres of accessible juice. Accessible means juice that can plausibly contact both electrodes and exchange ions. It does not mean every drop that could be squeezed from the fruit. The citric acid concentration is 48.0 grams per litre.\n\nThe molar mass of anhydrous citric acid is taken as 192.12 grams per mole. Zinc is assigned a molar mass of 65.38 grams per mole. These rounded values are sufficient for the comparisons made. Two anode cases are defined. The nail case has 0.120 grams of accessible zinc coating. That mass is invented and should not be read as a specification for commercial nails.\n\nThe strip case has 2.00 grams of accessible metallic zinc. That mass is also invented, but it represents a deliberately substantial electrode. The copper electrode is treated as non-consumable in both cases. Its area may affect current and polarization. Its mass does not enter the stoichiometric capacity. This treatment follows the mechanism supported by Goodisman's experiments [2].\n\nThree acid-counting rules are compared. The formal rule counts all three protons on each citric acid molecule. The strict rule counts only the first proton. The free-proton rule counts only hydrogen ions present at an assumed pH of 2.3. The formal and strict rules bracket a plausible titratable-acidity range. The free-proton rule is included as a diagnostic error case.\n\nIt shows what happens when pH is mistaken for total acidity. No rule is presented as a measured discharge endpoint. Each rule answers a clearly stated bookkeeping question. Charge is calculated with Faraday's constant. The value used is 96,485 coulombs per mole of electrons. Zinc capacity uses two electrons per zinc atom.\n\nAcid capacity uses one electron per proton equivalent. Results are reported in coulombs and milliampere-hours. One milliampere-hour equals 3.6 coulombs. Ideal running time is charge divided by a declared constant current. The reference current is 0.250 milliamperes. Other currents are tested in the sensitivity section.\n\nConstant current is an accounting device, not a prediction that a lemon holds current steady. Hydrogen production is calculated as a cross-check. Each zinc atom oxidized through the ideal overall reaction corresponds to one hydrogen molecule. Gas volume is estimated at 25 degrees Celsius and one atmosphere. The molar volume used is 24.45 litres per mole. This estimate ignores gas dissolution, leakage and bubble retention in pulp.\n\nIt also ignores oxygen reduction as an alternative cathode path. The gas figure is therefore a stoichiometric equivalent, not a collection forecast. Its purpose is to make the invisible reaction tangible. Even a small charge corresponds to a visible amount of gas if collected efficiently. Energy is estimated only as a secondary quantity. A declared average terminal voltage of 0.700 volts is multiplied by charge.\n\nThat voltage is not claimed as a measured lemon property. It is a round scenario value below typical open-circuit readings. Real terminal voltage varies with load, time, temperature and electrode condition. Energy results must therefore be read as conditional illustrations. Charge capacity is the primary result because it follows directly from inventory. Energy additionally depends on the voltage path taken during discharge.\n\nConfusing those two levels would weaken the audit. Sensitivity tests vary one assumption at a time. Zinc coating mass is varied from 0.050 to 0.300 grams. Juice volume is varied from 20.0 to 40.0 millilitres. Citric acid concentration is tested across the published lemon range already cited. Faradaic efficiency is set at 100, 70 and 40 percent.\n\nLoad current is varied from 0.100 to 1.00 milliamperes. Each test asks whether the limiting-reagent verdict changes. A conclusion that survives broad variation is stronger than a single-point calculation. A conclusion that flips identifies the measurement that matters most. Zinc dissolution in citric acid is known to depend strongly on conditions. Boukerche and colleagues found substantial zinc dissolution in concentrated citric acid experiments.\n\nAnions, temperature and concentration changed the rate markedly [11]. Those laboratory conditions were harsher than a lemon interior. They nevertheless warn against treating zinc as inert until a load is connected. The efficiency scenarios in this audit absorb that warning in a simple way. They do not model the detailed corrosion kinetics. A kinetic model would require surface area, film state and transport data that the composite scenario does not possess.\n\nThe Faraday constant itself is not a source of meaningful uncertainty. Modern CODATA values give 96,485.33212 coulombs per mole, exact through the defining constants [12]. Rounding it to 96,485 changes results by far less than one thousandth of one percent. Molar masses and scenario inventories dominate the uncertainty. That ordering is useful for students. Precision in constants cannot rescue an unspecified electrode mass.\n\nA beautiful calculation with an invented coating mass remains conditional. The article therefore labels invented inputs every time they drive a conclusion. Decision rules are stated before results are interpreted. If zinc charge is below acid charge under both acid rules, zinc is the robust limit. If zinc charge exceeds formal acid charge, acid is the robust limit. If zinc falls between strict and formal acid charge, the verdict depends on proton counting.\n\nThat intermediate zone is scientifically interesting rather than embarrassing. It identifies where pH endpoint and buffer chemistry must be specified. The nail and strip cases were chosen to sit outside that ambiguous zone. A heavier coating case is included to show the boundary region.\n\nThe protocol treats each declared sample quantity as data with a named source. Selection criteria for the sensitivity cases were fixed before the comparison step of the analysis."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The acid inventory is larger than intuition often suggests. Thirty millilitres at 48.0 grams per litre contain 1.44 grams of citric acid. Dividing by 192.12 grams per mole gives 7.50 millimoles of citric acid. Counting three protons per molecule gives 22.5 millimoles of proton equivalents. Each millimole of electrons carries about 96.5 coulombs. The formal acid charge is therefore about 2,170 coulombs.\n\nConverted to battery units, that is about 603 milliampere-hours. Neutralizing that formal inventory would require about 0.735 grams of zinc. It would also correspond to about 275 millilitres of hydrogen gas at room conditions. The strict acid rule still leaves a substantial inventory. Counting only the first proton gives 7.50 millimoles of electron equivalents. The corresponding charge is about 723 coulombs.\n\nThat equals about 201 milliampere-hours. The zinc required under this stricter rule is about 0.245 grams. A nail coating below that mass cannot exhaust even the first-proton inventory. This threshold is more informative than a vague claim that lemons contain plenty of acid. It tells the investigator exactly what coating mass would change the ranking. Weighing or stripping the coating would test the assumption directly.\n\nThe base nail coating falls well below both thresholds. Its 0.120 grams of zinc equal about 1.84 millimoles of zinc atoms. Two electrons per atom give 3.67 millimoles of electrons. The charge is about 354 coulombs, or 98.4 milliampere-hours. That is only about 16 percent of the formal acid charge. It is about 49 percent of the strict first-proton charge.\n\nThe nail therefore runs out first under either acid-counting rule. This is the robust limiting-reagent verdict for the base case. Copper does not rescue or alter that ranking because copper is not the consumed reactant. Ideal time makes the same point in classroom language. At a steady 0.250 milliamperes, 354 coulombs would last about 394 hours. That is about 16.4 days of continuous ideal discharge.\n\nThe number sounds surprisingly long for a lemon. It is not a prediction that a real lemon lamp shines for sixteen days. It assumes constant current, full coating access and no self-corrosion. It also assumes voltage stays useful until the coating is gone. Real cells usually fail by polarization, drying or film growth much earlier. The calculation separates chemical inventory from practical endurance.\n\nCurrent choice changes time but not inventory ranking. At 0.100 milliamperes, the same coating charge would last about 984 ideal hours. At 0.500 milliamperes, it would last about 197 ideal hours. At 1.00 milliampere, it would last about 98.4 ideal hours. Those times scale inversely with current by construction. A larger load may also pull terminal voltage down through internal resistance.\n\nThe lamp could therefore go dark while zinc remains unused. Reporting only hours without current and voltage threshold is incomplete. Charge in milliampere-hours is the more portable quantity. The solid zinc strip reverses the limiting reagent. Two grams of zinc equal about 30.6 millimoles of zinc atoms. Their theoretical charge is about 5,900 coulombs.\n\nThat equals about 1,640 milliampere-hours. The formal acid charge of 603 milliampere-hours is far smaller. Even the strict acid charge is smaller by a factor above eight. With a substantial strip, acid inventory is unambiguously limiting. The same lemon can thus support opposite conclusions with different electrodes. Any statement about what runs out must name the electrode construction.\n\nA heavier coating shows where ambiguity begins. A coating of 0.300 grams of zinc would provide about 246 milliampere-hours. That exceeds the strict acid figure of 201 milliampere-hours. It remains below the formal acid figure of 603 milliampere-hours. The verdict then depends on how many citric acid protons are counted as usable. It also depends on the pH endpoint chosen for useful discharge.\n\nThis intermediate case is not a failure of arithmetic. It is a signal that buffer chemistry and voltage threshold must enter the model. Good audits identify such boundary zones explicitly. A lighter coating strengthens the base conclusion. A coating of 0.050 grams provides about 41.0 milliampere-hours. That is roughly one fifth of the strict acid inventory.\n\nIt is less than one fifteenth of the formal acid inventory. Even large errors in juice volume would not overturn the ranking. The nail case is therefore not balanced on a knife edge. Its conclusion survives plausible variation in acid concentration. It would fail only if accessible zinc were several times larger than assumed. That is a concrete, testable condition rather than a rhetorical caveat.\n\nJuice volume variation also leaves the nail verdict intact. Twenty millilitres at the same concentration give about 402 milliampere-hours formally. Forty millilitres give about 804 milliampere-hours formally. The strict figures are one third of those values. Even twenty millilitres provide about 134 milliampere-hours under strict counting. That still exceeds the base coating capacity of 98.4 milliampere-hours.\n\nA very small juice volume could eventually make acid limiting. The crossover under strict counting occurs near fifteen millilitres. Under formal counting it occurs near five millilitres. Those crossovers assume the electrodes remain properly wetted, which may fail physically first. Published concentration variation has a similar effect. At 60.32 grams per litre, thirty millilitres contain about 9.42 millimoles of citric acid.\n\nThe formal charge rises to about 757 milliampere-hours [6]. At the base concentration it is 603 milliampere-hours. The increase is meaningful for exact accounting. It does not change which reactant limits the nail case. Concentration uncertainty matters most near a crossover threshold. Far from the threshold, ranking is stable even when capacity estimates move.\n\nStudents should learn to ask whether uncertainty changes a decision. Not every uncertain digit deserves equal anxiety. The free-proton calculation shows the opposite error. At pH 2.3, thirty millilitres contain only about 0.150 millimoles of free hydrogen ions. Their charge equivalent is about 14.5 coulombs. That is only about 4.03 milliampere-hours.\n\nAt 0.250 milliamperes, that inventory would last about sixteen ideal hours. Someone using pH alone might declare acid the overwhelming limit. That declaration would ignore the weak-acid reservoir. Citric acid molecules continue dissociating as protons are consumed. The reservoir is roughly fifty times the free-proton amount under strict counting. Under formal counting it is roughly one hundred fifty times larger.\n\nFaradaic efficiency reduces useful charge without changing total consumption. At 70 percent efficiency, the nail coating delivers about 248 useful coulombs. At 40 percent efficiency, it delivers about 142 useful coulombs. The corresponding ideal times at 0.250 milliamperes are about 276 and 157 hours. The missing zinc is assumed lost to local corrosion or inaccessible regions. Acid is also consumed by that waste pathway.\n\nEfficiency therefore shortens useful life while still exhausting the coating first. A low efficiency does not make copper a reactant. It makes the zinc inventory less productive. Hydrogen volume provides a tangible check on scale. Complete useful oxidation of the base coating corresponds to 1.84 millimoles of hydrogen. At room conditions that is about 44.9 millilitres of gas.\n\nA classroom cell rarely collects that gas quantitatively. Bubbles cling to electrodes, dissolve partly and escape through pulp. Oxygen reduction could also divert some cathode current. The absence of a collected 45 millilitres does not refute the charge calculation. It shows that gas collection is a poor capacity meter in fruit. Electrical charge integration would be the cleaner measurement.\n\nEnergy estimates are modest even under generous assumptions. Multiplying 354 coulombs by an assumed average 0.700 volts gives about 248 joules. That is about 0.0689 watt-hours. The formal acid inventory at the same voltage would give about 0.422 watt-hours. These are tiny energies compared with household electricity use. They can nevertheless run a calculator or clock for a long time.\n\nLow-power electronics need very little energy per hour. The lemon cell is therefore neither magical nor useless. It is a low-voltage, low-current source with a chemically understandable inventory. Voltage decay explains why practical life is shorter than stoichiometric life. As discharge proceeds, pH near the cathode rises. Zinc ion concentration near the anode also rises.\n\nBoth changes reduce thermodynamic cell voltage through the Nernst relation [8][9]. Hydrogen bubbles can block part of the copper surface. Zinc corrosion products can coat the anode and raise resistance. Juice can dry, leak or lose contact with an electrode. Microbial growth and pulp collapse can change the ionic path. Any of these processes can end useful operation before reactants are exhausted.\n\nThe audit also clarifies what series connection does not do. Putting lemons in series adds their voltages. It does not multiply the charge capacity of each individual cell. The same current passes through every cell in the string. Each nail coating is consumed at a rate set by that current. A string can light a higher-voltage lamp while each coating lasts no longer.\n\nParallel strings share current and can extend time. They also multiply the number of coatings and lemons used. Voltage, charge and energy must be tracked as separate ledgers [3][4]. Several misconceptions are corrected by the ledger approach. The lemon does not contain ready-made electricity waiting to leak out. Copper is not normally eaten away to supply electrons.\n\npH alone does not measure total acid capacity. A bigger fruit does not automatically mean a bigger usable inventory. A heavier zinc electrode can matter more than a slightly larger lemon. Conversely, adding zinc beyond the acid threshold adds no stoichiometric capacity. Balanced design requires matching anode and acid inventories. That matching principle is exactly how practical battery design begins [10].\n\nThe result has limits that should be stated plainly. Coating mass was invented, not measured from a real nail. Accessible juice volume was invented as a round composite value. Citric acid concentration was anchored in literature but not measured in the scenario fruit. Other acids, sugars, salts and pulp structure were ignored. Oxygen reduction and zinc citrate speciation were discussed but not quantified.\n\nTemperature was fixed at room conditions for gas and Nernst estimates. These limits affect exact capacity values. They do not erase the large separation between coating and acid inventories in the base case. A real follow-up investigation could test the ranking directly. Students could weigh a zinc strip before and after controlled discharge. They could titrate juice acidity before and after operation.\n\nThey could integrate current over time to obtain delivered charge. They could compare galvanized nails with solid zinc strips of known mass. They could also record voltage against a stated load threshold. Such measurements would convert this composite audit into experimental evidence. Until then, the numbers remain conditional teaching calculations. Their value lies in showing which measurements would decide the question.\n\nSafety and disposal deserve a brief note. Lemon cells operate at low voltage, but electrodes have sharp points. Juice that has contacted metals should not be eaten or drunk. Zinc-containing residues should not be treated as food waste without thought. Hands should be washed after handling corroded electrodes. These precautions are simple and proportionate.\n\nThey also reinforce that a kitchen material becomes a chemical system once metals are inserted. Familiarity should not be confused with edibility after an experiment.\n\nMatching the two inventories can be expressed per ampere-hour. One ampere-hour requires about 1.22 grams of zinc under ideal Faraday accounting. The same charge requires about 2.39 grams of citric acid if all three protons count. Under strict first-proton counting it requires about 7.17 grams of citric acid. Those three numbers form a simple design recipe. A builder who wants one ampere-hour must supply both sides of the recipe. Supplying ten grams of zinc beside one small lemon wastes most of the metal. Supplying a large beaker of juice beside a thin nail coating wastes most of the acid. Balanced excess is a separate engineering choice. Deliberate excess can protect voltage or compensate for corrosion. Accidental imbalance, by contrast, usually reflects an unspecified demonstration rather than a design.\n\nThe per-ampere-hour recipe also exposes a scale problem. Kitchen demonstrations operate in milliampere-hours, not ampere-hours. Dividing the recipe by one thousand gives milligram quantities. One milliampere-hour needs about 1.22 milligrams of zinc. It needs about 2.39 milligrams of citric acid under formal counting. The base coating of 120 milligrams therefore matches its 98.4 milliampere-hour capacity. The base acid mass of 1,440 milligrams matches a much larger formal capacity. This milligram view may help students who find coulombs abstract. Mass can be weighed on a school balance. Charge can then be predicted before any wire is connected. Prediction followed by measurement is the core of the investigation skill."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The limiting reagent in a lemon cell depends on construction. With an invented 0.120 gram zinc coating, zinc runs out first. Its theoretical capacity is about 98.4 milliampere-hours. The citric acid in 30.0 millilitres supports about 201 milliampere-hours under strict counting. Under formal three-proton counting it supports about 603 milliampere-hours. Copper is not the consumed inventory in the accepted mechanism [2].\n\nFree hydrogen ions alone give a misleading capacity near 4 milliampere-hours. That figure ignores the weak-acid reservoir that replenishes protons. A solid 2.00 gram zinc strip reverses the answer. Its capacity near 1,640 milliampere-hours exceeds the acid inventory. Acid then becomes the stoichiometric limit. The crossover is therefore a design variable, not a property of lemons alone.\n\nReporting electrode mass and juice volume is essential. Without them, running-time claims cannot be checked. With them, Faraday's law turns a demonstration into a quantitative investigation [12]. Practical endurance will usually be shorter than stoichiometric endurance. Polarization, films, drying and self-corrosion can end useful voltage early. Those effects reduce delivered charge but do not change the inventory ranking in the base case.\n\nThe nail coating remains the first hard limit. The acid reservoir remains comparatively large. That separation is the main finding of the audit. For teaching, the lemon cell should be presented as a matched chemical ledger. Zinc supplies electrons and is consumed. Citric acid supplies proton equivalents through a buffered reservoir.\n\nCopper provides a surface for hydrogen formation. Charge capacity follows the smaller electron inventory. Once students can calculate that inventory, the fruit stops looking like a tiny power station. It becomes what it really is: a visible, measurable limiting-reagent problem [1][3].\n\nThe audit therefore gives teachers a question with a calculable answer. Which inventory is smaller in electron equivalents, the zinc or the acid? Students can estimate both sides before building the cell. They can then test whether voltage collapse matches stoichiometric exhaustion or practical polarization. Either outcome teaches something real about electrochemical systems. Agreement supports the inventory model within its stated limits. Early failure directs attention to resistance, films, drying and self-corrosion. That diagnostic separation is more valuable than a lamp merely lighting. It turns a familiar demonstration into evidence about mechanism, capacity and design."
+    }
+  ],
+  "slug": "lemon-cell-zinc-mass-acid-limit-faraday-capacity-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite inventories converted to charge capacity.",
+      "rows": [
+        [
+          "Inventory",
+          "Declared amount",
+          "Electron equivalents",
+          "Charge capacity",
+          "Audit reading"
+        ],
+        [
+          "Zinc nail coating",
+          "0.120 g Zn",
+          "3.67 mmol",
+          "354 C = 98.4 mAh",
+          "Limiting in nail case"
+        ],
+        [
+          "Citric acid, first proton only",
+          "7.50 mmol acid",
+          "7.50 mmol",
+          "723 C = 201 mAh",
+          "Strict acid bound"
+        ],
+        [
+          "Citric acid, three protons",
+          "7.50 mmol acid",
+          "22.5 mmol",
+          "2170 C = 603 mAh",
+          "Formal acid bound"
+        ],
+        [
+          "Solid zinc strip",
+          "2.00 g Zn",
+          "61.2 mmol",
+          "5903 C = 1640 mAh",
+          "Acid limits instead"
+        ],
+        [
+          "Free hydrogen ions at pH 2.3",
+          "0.150 mmol H+",
+          "0.150 mmol",
+          "14.5 C = 4.03 mAh",
+          "Diagnostic error case"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no lemon was discharged."
+    },
+    {
+      "caption": "Sensitivity of the nail-coating verdict to declared assumptions.",
+      "rows": [
+        [
+          "Variation",
+          "Charge or time",
+          "Comparison",
+          "Verdict"
+        ],
+        [
+          "Coating 0.050 g Zn",
+          "41.0 mAh",
+          "Below strict acid 201 mAh",
+          "Zinc limits"
+        ],
+        [
+          "Coating 0.300 g Zn",
+          "246 mAh",
+          "Between strict and formal acid",
+          "Proton counting decides"
+        ],
+        [
+          "Juice 20.0 mL, strict acid",
+          "134 mAh",
+          "Above coating 98.4 mAh",
+          "Zinc still limits"
+        ],
+        [
+          "Efficiency 70 percent",
+          "248 C useful",
+          "276 ideal hours at 0.250 mA",
+          "Useful life shortened"
+        ],
+        [
+          "Efficiency 40 percent",
+          "142 C useful",
+          "157 ideal hours at 0.250 mA",
+          "Coating still exhausted first"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and equations in this article."
+    }
+  ],
+  "title": "The Nail Runs Out First: A Faraday Capacity and Limiting-Reagent Audit of the Zinc-Copper Lemon Cell"
+}

@@ -1,0 +1,253 @@
+{
+  "abstract": "A tyre parked in one orientation can age unevenly across its two sidewalls. The objective of this article is to audit that sun and shade gradient quantitatively. The method uses a declared invented composite scenario lasting 180 days. Temperature blocks for the outer and inner faces are integrated with an Arrhenius dose model. Eight invented Shore A readings per face are compared with simple statistics. Activation energy sensitivity and parking counterfactuals test the robustness of the result. The results show mean hardness values of 69.25 and 62.75 Shore A. The 6.50 point gradient has an approximate interval from 5.5 to 7.5 points. At 80 kilojoules per mole, the exposed face receives about 3.15 times the thermal dose. The dose ratio stays above two across the tested sensitivity range. Turning the car redistributes dose, while shade reduces the peak driven total. The conclusion is that heat is a major, checkable contributor to sidewall hardening. Hardness alone still cannot certify safety or remaining service life. Paired face comparison prevents one convenient reading from representing the whole tyre.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all temperatures, hardness readings and reference values are invented declared composite teaching constructions, and no tyre was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Arrhenius rate: k = A exp(-Ea / (R T)), with T in kelvin",
+    "Rate factor at 55 C for Ea = 80 kJ per mole: exp[-80000/8.314 x (1/328.15 - 1/298.15)] = 19.1",
+    "Outer daily dose: 6 x 19.115 + 6 x 4.692 + 12 x 1.379 = 159.4 equivalent hours",
+    "Inner daily dose: 6 x 3.851 + 6 x 2.097 + 12 x 1.240 = 50.6 equivalent hours",
+    "Equivalent days: outer 159.4 x 180 / 24 = 1,195; inner 50.6 x 180 / 24 = 379; ratio = 3.15",
+    "Hardness gradient: 69.25 - 62.75 = 6.50 Shore A points; 6.50 / 62.75 x 100 = 10.4 percent",
+    "Pooled error: standard error of difference = 0.44 points; t = 6.50 / 0.44 = 14.7"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "tyre rubber",
+    "sidewall hardness",
+    "Arrhenius dose",
+    "thermo-oxidative ageing",
+    "ozone cracking",
+    "Shore A durometer"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:19:18Z",
+  "references": [
+    {
+      "authors": "Baldwin, J. M.; Bauer, D. R.",
+      "database": "crossref",
+      "source": "Rubber Chemistry and Technology",
+      "source_site": "https://www.crossref.org/",
+      "title": "Rubber Oxidation and Tire Aging - A Review",
+      "url": "https://doi.org/10.5254/1.3548213",
+      "year": 2008
+    },
+    {
+      "authors": "Baldwin, J. M.; Bauer, D. R.; Ellwood, K. R.",
+      "database": "elsevier",
+      "source": "Polymer Degradation and Stability, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Rubber aging in tires. Part 1: Field results",
+      "url": "https://doi.org/10.1016/j.polymdegradstab.2006.08.030",
+      "year": 2007
+    },
+    {
+      "authors": "Bauer, D. R.; Baldwin, J. M.; Ellwood, K. R.",
+      "database": "elsevier",
+      "source": "Polymer Degradation and Stability, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Rubber aging in tires. Part 2: Accelerated oven aging tests",
+      "url": "https://doi.org/10.1016/j.polymdegradstab.2006.08.014",
+      "year": 2007
+    },
+    {
+      "authors": "Rezig, N.; Bellahcene, T.; Aberkane, M.; Nait Abdelaziz, M.",
+      "database": "springer",
+      "source": "Journal of Polymer Research, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Thermo-oxidative ageing of a SBR rubber: effects on mechanical and chemical properties",
+      "url": "https://doi.org/10.1007/s10965-020-02330-y",
+      "year": 2020
+    },
+    {
+      "authors": "Carpenedo, G. A.; Demori, R.; Carli, L. N.; Giovanela, M.; De Paoli, M. A.; Crespo, J. S.",
+      "database": "scielo",
+      "source": "Materials Research, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Evaluation of Stabilizing Additives Content in the Mechanical Properties of Elastomeric Compositions Subject to Environmental and Accelerated Aging",
+      "url": "https://doi.org/10.1590/1980-5373-MR-2020-0139",
+      "year": 2020
+    },
+    {
+      "authors": "Treib, C.; Loos, K.; Johlitz, M.; Lion, A.",
+      "database": "springer",
+      "source": "Continuum Mechanics and Thermodynamics, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Ozone ageing: experimental methods on pristine and protected natural rubber",
+      "url": "https://doi.org/10.1007/s00161-022-01148-x",
+      "year": 2022
+    },
+    {
+      "authors": "Datta, R. N.; Huntink, N. M.; Datta, S.; Talma, A. G.",
+      "database": "crossref",
+      "source": "Rubber Chemistry and Technology",
+      "source_site": "https://www.crossref.org/",
+      "title": "Rubber vulcanizates degradation and stabilization",
+      "url": "https://doi.org/10.5254/1.3548174",
+      "year": 2007
+    },
+    {
+      "authors": "Atkins, P. W.; de Paula, J.; Keeler, J.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Atkins' Physical Chemistry, 11th edition",
+      "url": "https://books.google.com/books?id=3QpDDwAAQBAJ",
+      "year": 2018
+    },
+    {
+      "authors": "Gillen, K. T.; Bernstein, R.; Celina, M.",
+      "database": "crossref",
+      "source": "Rubber Chemistry and Technology",
+      "source_site": "https://www.crossref.org/",
+      "title": "Challenges of accelerated aging techniques for elastomer lifetime predictions",
+      "url": "https://doi.org/10.5254/rct.14.85930",
+      "year": 2015
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 48-4:2018 Rubber, vulcanized or thermoplastic - Determination of hardness - Part 4: Indentation hardness by durometer method (Shore hardness)",
+      "url": "https://www.iso.org/standard/74969.html",
+      "year": 2018
+    },
+    {
+      "authors": "Evans, L. R.; MacIsaac, J. D.",
+      "database": "nhtsa",
+      "source": "National Highway Traffic Safety Administration",
+      "source_site": "https://www.nhtsa.gov/",
+      "title": "NHTSA Tire Aging Test Development Project Phase 2 - Evaluation of Laboratory Tire Aging Methods",
+      "url": "https://www.nhtsa.gov/sites/nhtsa.gov/files/811885_tireagingtestdevelopmentprojectphase2evallab.pdf",
+      "year": 2014
+    },
+    {
+      "authors": "Michelin North America",
+      "database": "michelin",
+      "source": "Michelin",
+      "source_site": "https://www.michelinb2b.com/",
+      "title": "Service Life for RV/Motorhome Tires, Technical Bulletin revised July 2021",
+      "url": "https://www.michelinb2b.com/wps/b2bcontent/PDF/TB_Service_Life_RV_Tires.pdf",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A parked car can give one tyre two different climates at the same time. Its outer sidewall faces the afternoon sun for months. Its inner sidewall sits in the shadow of the wheel arch and bodywork. Both sides share the same manufacture date, compound batch, inflation pressure and road history. Yet they do not share the same temperature, ultraviolet exposure or ozone dose at the surface. This article audits that hidden gradient as a chemistry problem, not as a tread depth problem. The catalogue theme is the hardening of tyre rubber after years under strong sun. The new angle here is a paired comparison within a single tyre. That pairing removes many excuses that weaken comparisons between different cars. Age, mileage, brand and storage city are held fixed by construction. What remains is exposure geometry, and exposure geometry can be measured and modelled.\n\nThe problem is that a single hardness reading is often treated as a property of the whole tyre. A technician presses a durometer on the accessible outer sidewall and records one number. That number may describe the most weathered surface rather than the average material. Conversely, a reading taken after the car has been turned around may describe a newly shaded face. Neither reading is false, but neither is complete without an exposure history. Rubber oxidation and tyre ageing are known to depend strongly on heat and oxygen supply [1]. Field studies show that tyres retrieved from hot climates age faster than comparable tyres from cooler places [2]. The paired sidewall design turns that climate effect into a small, inspectable experiment.\n\nThe objective of this article is to quantify how large a sun and shade gradient could plausibly become. The contribution is a novel audit framework that separates three different claims. The first claim concerns surface hardness measured today under controlled conditions. The second claim concerns cumulative thermal dose reconstructed from an invented temperature profile. The third claim concerns safety, which hardness alone cannot settle. Keeping those claims apart prevents a tidy number from doing work it cannot do. It also shows students why materials chemistry needs both molecular mechanisms and honest metrology. A durometer reading without temperature, dwell time and position is only half a measurement. An Arrhenius dose without an activation energy range is only half a model.\n\nThe scenario used throughout is an invented declared composite teaching construction. No car was parked for this article and no tyre was measured. The invented car stands outdoors for 180 days in the same orientation. Its left front tyre receives direct sun on the outer sidewall each afternoon. The inner sidewall of that same tyre remains shaded by the arch. Temperature blocks, hardness readings and the reference value for a new tyre are all invented. They are declared as invented wherever they appear, and every derived number can be recomputed. That transparency is deliberate, because the audit method matters more than the particular values. Readers can replace the invented profile with logged temperatures from their own street. The equations and the decision rules would remain unchanged.\n\nThree questions organise the audit from start to finish. How different are the two sidewall hardness distributions in the invented data? How different are the thermal doses implied by the two temperature profiles? And how much of the hardness gap can heat alone explain before other mechanisms must be invoked? Ultraviolet light, ozone, antioxidant migration and surface cracking also differ between the faces. A serious audit must therefore resist attributing the whole gap to temperature. It must also resist the opposite error of dismissing temperature because other factors exist. The calculations below show that heat is quantitatively large enough to matter. They also show that the exact equivalent age is sensitive to an assumed activation energy. Both statements can be true at once, and the conclusion will keep them together.\n\nThe practical stakes are modest but real for owners of little used cars. A vehicle parked in one orientation through a hot season ages asymmetrically. Rotating the parking direction, using a cover or choosing shade changes the dose distribution. None of those actions reverses oxidation that has already occurred. They only slow the accumulation of further damage on the exposed face. Understanding the gradient helps an owner decide where to look for cracks. It also helps an inspector avoid sampling only the most convenient rubber. The outer face is easy to reach, but ease is not representativeness. In this invented case the easy face is also the harder face. That coincidence is exactly why the audit is worth doing carefully.\n\nA further reason to study the gradient is that it is easy to miss in routine records. Service notes usually record tread depth, pressure and visible damage. They rarely record which side of the car faced the sun during storage. Two identical tyres can therefore enter a workshop with different surface histories. Without that history, a hardness difference looks like a manufacturing mystery. With it, the difference becomes a predictable consequence of exposure. Chemistry teaching benefits from such ordinary mysteries with quantitative resolutions. The tyre is familiar, but the radical chain behind its hardening is not. Connecting the two is the pedagogical purpose of the audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Tyre sidewall rubber is a crosslinked elastomer network filled with carbon black and protective additives. Natural rubber, polybutadiene and styrene butadiene rubber all contain carbon carbon double bonds. Those double bonds give the chains flexibility, but they also create reactive sites. Oxygen, ozone, heat and ultraviolet light can attack the neighbourhood of those sites. The result is a competition between chain scission and additional crosslinking. Scission cuts load bearing strands and can weaken or soften the material. Extra crosslinks shorten the strands between junctions and usually raise modulus and hardness. In many aged tyre compounds the practical symptom is hardening with reduced extensibility. Reviews of rubber oxidation describe this balance as central to tyre ageing [1]. The balance depends on polymer type, cure system, filler, stabilisers and exposure conditions.\n\nThermo oxidative ageing begins with radical chemistry that is familiar from polymer degradation textbooks. Heat, light or mechanical stress can generate carbon centred radicals on the chain. Oxygen adds rapidly to those radicals and forms peroxyl radicals. A peroxyl radical can abstract hydrogen and become a hydroperoxide. Hydroperoxides can decompose into further radicals, especially with heat or metal catalysis. The cycle therefore propagates oxidation through the material while oxygen remains available. Antioxidants interrupt the cycle by scavenging radicals or decomposing peroxides. Their protection is finite because the stabiliser molecules are consumed, volatilised or extracted. Once local protection falls, oxidation can accelerate even if the weather stays constant. That induction behaviour is one reason calendar age alone predicts ageing poorly.\n\nOven ageing experiments show how strongly temperature accelerates these reactions in tyre rubber. Bauer and colleagues aged inflated tyres in ovens and compared them with field retrieved tyres [3]. Their work supported oven ageing as a way to reproduce important material changes. Temperatures up to about 70 degrees Celsius accelerated ageing in their protocol. Above that region the mechanism and the apparent rate could change. That warning matters for any Arrhenius extrapolation made in this article. A model fitted at one temperature range should not be stretched without checking the mechanism. The invented sidewall profile stays below 55 degrees Celsius, which is less extreme. Even so, the activation energy remains an assumption rather than a measured property.\n\nHardness is a useful symptom of network change, but it is not a direct count of crosslinks. Rezig and colleagues studied thermo oxidatively aged styrene butadiene rubber in detail [4]. They reported increased crosslink density and increased hardness as ageing progressed. Ultimate mechanical properties fell while those network indicators rose. That pairing is chemically intelligible, because shorter network strands stretch less before failure. It also warns against reading a higher hardness number as an improvement. A harder sidewall is not a stronger sidewall in the sense that matters for flexing. The sidewall must bend thousands of times without cracking at the surface. Loss of extensibility attacks exactly that function, even when tread remains deep.\n\nSidewall compounds contain stabilisers chosen for this hostile surface environment. Carpenedo and colleagues evaluated 6PPD and TMQ stabilisers in tyre sidewall compositions [5]. Their samples faced thermo oxidative, photochemical and ozone ageing as well as environmental exposure. Thermo oxidative ageing caused the greatest loss of mechanical properties in that study. It also reduced the measured 6PPD content of the compounds. That finding connects the molecular story to the paired sidewall geometry. The sun facing surface is hotter, so stabiliser consumption should be faster there. Ultraviolet exposure adds a photochemical route that the shaded face largely escapes. A hardness gradient is therefore expected before any numbers are invented. The audit question is its size and its interpretation, not its mere existence.\n\nOzone adds a second surface specific mechanism that heat calculations cannot capture. Ozone reacts with double bonds in strained rubber and can open cracks perpendicular to tension. Treib and colleagues compared pristine and protected natural rubber under controlled ozone ageing [6]. Antiozonants and paraffinic wax reduced measurable damage in their experiments. Wax protects by blooming to the surface and forming a physical barrier. Chemical antiozonants such as p phenylenediamines react preferentially with ozone. Both defences depend on migration, temperature, strain and time. A parked tyre is strained by inflation and by the weight of the car. The lower sidewall bulge is therefore a plausible place to inspect first. Cracks there would support an ozone contribution beyond bulk thermal oxidation.\n\nThe broader stabilisation literature explains why protection can look good until it suddenly does not. Datta and colleagues reviewed degradation and stabilisation of rubber vulcanizates in air and ozone [7]. They emphasised antidegradants based on substituted p phenylenediamines for dynamic ozone protection. Such molecules must migrate to where ozone arrives, yet migration also depletes the reservoir. Heat speeds migration and reaction at the same time. Sunlight can also transform protective species at the exposed surface. The shaded inner face keeps a cooler and darker reservoir for longer. A gradient in remaining stabiliser is thus plausible alongside a gradient in hardness. Measuring hardness alone cannot reveal how much protection remains. Chemical analysis of stabiliser content would be needed for that claim.\n\nTemperature dependence is summarised by the Arrhenius equation in chemical kinetics [8]. The rate constant grows exponentially with absolute temperature for a fixed mechanism. The activation energy controls how steep that growth is. A large activation energy means hot hours count disproportionately more than mild hours. This is why a daily average temperature is a poor summary of ageing dose. Six hours at 55 degrees can outweigh the remaining eighteen hours combined. The audit therefore integrates rate factors over temperature blocks instead of averaging temperatures. That choice is the mathematical heart of the article. It converts a weather story into an equivalent time at a reference temperature. Equivalent time is a model output, not a birthday that the tyre has secretly reached.\n\nDiffusion limited oxidation complicates the picture inside thick rubber sections. Gillen, Bernstein and Celina reviewed the pitfalls of accelerated ageing for elastomer lifetime prediction [9]. When oxygen is consumed faster than it diffuses inward, oxidation becomes heterogeneous. The surface can be heavily oxidised while the interior remains comparatively protected. A durometer samples the near surface region, so it is sensitive to that oxidised skin. Belt skim rubber inside a tyre faces a different oxygen supply from the sidewall surface. Internal ageing is fed by oxygen permeating from the inflation gas. External sidewall ageing is fed by air, ozone and sunlight at the surface. The paired audit concerns the external skin, not the hidden belt package. Conclusions must stay inside that boundary to remain honest.\n\nCarbon black also plays a double role in the exposed face. It reinforces the compound and screens ultraviolet light within a shallow surface layer. That screening protects the bulk, but it also makes the surface absorb solar energy. A black sidewall in direct sun can become much hotter than the surrounding air. The same filler that limits photochemistry therefore amplifies thermal oxidation. This trade off is a neat example of materials design without a free lunch. Removing carbon black would cool the surface slightly but expose the polymer to light. Keeping it accepts heat in exchange for screening and reinforcement. The shaded face receives the reinforcement benefit without paying the full heat penalty. Geometry, not formulation, creates that difference within one tyre.\n\nModern tread compounds may also contain silica and coupling agents for wet grip and rolling resistance. Sidewall compounds have a different job, dominated by flex fatigue and weather resistance. That division of labour explains why one hardness number cannot describe a whole tyre. Tread, shoulder, sidewall, bead area and inner liner are different materials. Each region also sees a different mixture of heat, strain and oxygen. The paired audit isolates one region and one contrast within it. Narrowing the claim in that way is a strength, not a retreat. Broad claims about tyre ageing need evidence from every region. This article claims only that two faces of one sidewall can diverge. The literature makes that divergence chemically expected, and the arithmetic sizes it."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses a declared invented composite scenario with paired faces of one tyre. The invented car is parked outdoors for 180 consecutive days without changing orientation. The outer sidewall of the left front tyre faces the afternoon sun. The inner sidewall faces the wheel arch and receives no direct sun. Both faces belong to the same tyre, so manufacture date and compound are identical. Inflation pressure, load and road use are also identical by construction. The only systematic differences are temperature, sunlight, ozone access and splash exposure. Those differences are the treatment whose size the audit estimates. No real vehicle, tyre or measurement is reported anywhere in this article.\n\nTemperature is represented by three blocks in each invented day. The outer face spends 6 hours at 55 degrees Celsius in direct sun. It then spends 6 hours at 40 degrees and 12 hours at 28 degrees. The inner face spends 6 hours at 38 degrees in warm shade. It then spends 6 hours at 32 degrees and 12 hours at 27 degrees. These blocks are invented teaching values, not logged weather data. They are plausible for a black surface in strong sun and a shaded arch. Their purpose is to make the dose arithmetic transparent and replaceable. A reader with a data logger could substitute hourly readings directly. The block structure would then become a sum over many smaller intervals.\n\nThe thermal dose model compares each block with a reference temperature of 25 degrees. For a chosen activation energy, the rate factor is an Arrhenius ratio. Equivalent hours are the sum of block hours multiplied by their rate factors. Equivalent days are equivalent hours divided by 24. Three activation energies are tested, namely 60, 80 and 100 kilojoules per mole. The middle value is used for the headline comparison. The other two values form a sensitivity range rather than a confidence interval. That distinction matters, because no activation energy was measured for this invented compound. Reporting only the middle value would hide the largest model uncertainty. Reporting the range shows which conclusions survive that uncertainty.\n\nHardness is represented by eight invented Shore A readings on each face. The outer readings are 68, 69, 70, 68, 71, 69, 70 and 69. The inner readings are 62, 63, 62, 64, 63, 62, 63 and 63. A reference value of 61 Shore A is invented for the same model when new. Readings are imagined after overnight equilibration at 23 degrees Celsius. That condition matters because rubber hardness depends on test temperature. The same durometer, operator, dwell time and spacing are assumed for both faces. Points avoid raised lettering, mould marks and visible cracks. These controls make the comparison fairer than a casual roadside reading. They do not turn a curved sidewall into a standard test specimen.\n\nThe hardness standard clarifies both the value and the limit of those readings [10]. ISO 48-4 specifies durometer indentation hardness for vulcanised and thermoplastic rubber. Its A scale covers rubbers in the normal hardness range. Standard test pieces are flat and at least 6 millimetres thick for type A. A tyre sidewall is curved, layered and backed by air and cord. Readings on it are therefore comparative indications, not certified material properties. The audit respects that limit by comparing faces under identical geometry. It never converts Shore A points into a crosslink density. It also never converts them into a remaining service life. Those conversions would require calibration data that the invented scenario does not contain.\n\nSimple statistics summarise the invented hardness distributions without exaggeration. Means and sample standard deviations describe each face separately. The difference of means is the headline gradient in Shore A points. A pooled standard error and an approximate t ratio test whether the gap dwarfs reading scatter. An approximate 95 percent interval for the difference is also reported. That interval covers only the invented reading scatter, not systematic durometer bias. Curvature, operator pressure and surface texture could bias both faces together. A shared bias would shift both means while leaving the difference less affected. A face specific bias, such as rougher sun damaged texture, would remain a concern. The discussion therefore treats statistics as a floor for uncertainty, not the whole of it.\n\nTwo counterfactuals test whether parking choices could change the dose materially. In the first, the car is turned around halfway through the 180 days. Each face then receives half of the sun profile and half of the shade profile. In the second, a cover or deeper shade caps the outer peak at 40 degrees. The other outer blocks stay unchanged in that calculation. These counterfactuals are arithmetic exercises on invented profiles. They estimate dose reduction, not guaranteed extra years of service. Real guidance still depends on age, inspection and manufacturer instructions. Laboratory ageing programmes likewise separate accelerated dose from field service decisions [11]. The audit follows that separation throughout the discussion.\n\nThe decision rules are stated before the results so that the verdict cannot drift. Heat is called quantitatively important if the dose ratio exceeds two across the sensitivity range. The hardness gradient is called clear if its interval excludes zero by a wide margin. Safety is never declared from hardness or dose alone. Cracks, bulges, pressure loss, vibration or age limits would override the audit. A finding of lower dose on the shaded face never certifies the tyre. It only shows that the two faces have not aged identically. That modest claim is the one the invented data can actually support. Stronger claims would need destructive testing and a validated lifetime model.\n\nReplication in a real setting would require more than one tyre and more than one car. Each tyre would contribute a paired difference, reducing between tyre variation. Parking orientation, hemisphere, season and shade pattern would be recorded daily. Temperature loggers would sit on both faces without shading the surface themselves. Hardness mapping would use marked positions revisited at each inspection. Photographs would document cracking before any reading was taken. Analysis would then estimate the average paired gradient across tyres. That design is sketched here only to show what evidence would upgrade the audit. The present article remains theoretical and uses invented values throughout. Its numbers demonstrate the method; they do not substitute for that field study."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The invented hardness readings show a clear gradient between the two faces. The outer sun facing mean is 69.25 Shore A. The inner shaded mean is 62.75 Shore A. The difference is 6.50 Shore A points in favour of the exposed face. Relative to the shaded mean, that gap is about 10.4 percent. The outer sample standard deviation is about 1.04 points. The inner sample standard deviation is about 0.71 points. No outer reading falls below 68, and no inner reading rises above 64. The two invented distributions do not overlap at all. That separation is larger than ordinary durometer reading scatter in this scenario.\n\nThe pooled standard deviation is about 0.89 Shore A points. The standard error of the difference is about 0.44 points. The resulting t ratio is about 14.7 with fourteen degrees of freedom. An approximate 95 percent interval for the difference runs from 5.5 to 7.5 points. Statistically, the invented gradient is not a borderline effect. Chemically, the interval still deserves a cautious reading. It assumes independent readings and no face specific systematic bias. Sun damaged texture could change indenter contact on the outer face. Curvature could differ slightly between outer and inner sidewall regions. Those caveats weaken the exact value more than the direction of the gap.\n\nComparison with the invented new tyre reference sharpens the interpretation. The reference hardness is 61 Shore A for the same model when new. The shaded face sits 1.75 points above that reference. The sun facing face sits 8.25 points above it. In other words, most of the apparent hardening is concentrated on one face. A single outer reading would suggest a uniformly old and hard tyre. A single inner reading would suggest only mild ageing since manufacture. Both impressions would be incomplete in opposite directions. The paired audit replaces them with a gradient and an exposure explanation. That is the first practical lesson for inspectors and owners.\n\nThe thermal dose calculation explains why such a gradient is plausible. At an activation energy of 80 kilojoules per mole, the rate factor at 55 degrees is about 19.1. One hour on the hot outer face therefore counts like about nineteen hours at 25 degrees. The 6 hot hours contribute about 114.7 equivalent hours each day. The 6 hours at 40 degrees contribute about 28.2 equivalent hours. The 12 night hours at 28 degrees contribute about 16.6 equivalent hours. The outer total is about 159.4 equivalent hours per calendar day. Over 180 days that becomes about 1,195 equivalent days at 25 degrees. The hot block supplies roughly 72 percent of the outer daily dose. Afternoon exposure dominates the audit, exactly as the Arrhenius form predicts.\n\nThe shaded inner face accumulates dose much more slowly in the same model. Its 6 hours at 38 degrees contribute about 23.1 equivalent hours daily. The 6 hours at 32 degrees contribute about 12.6 equivalent hours. The 12 hours at 27 degrees contribute about 14.9 equivalent hours. The inner total is about 50.6 equivalent hours per calendar day. Over 180 days that becomes about 379 equivalent days at 25 degrees. The outer to inner dose ratio is therefore about 3.15. The absolute gap is about 816 equivalent days over one invented season. That gap is a model comparison, not a claim that the outer face is literally years older. Equivalent days compress temperature history into a common currency for comparison.\n\nSensitivity analysis shows which parts of that conclusion are robust. At 60 kilojoules per mole, the outer dose is about 669 equivalent days. The inner dose is then about 308 equivalent days, giving a ratio near 2.17. At 100 kilojoules per mole, the outer dose rises to about 2,244 equivalent days. The inner dose becomes about 474 equivalent days, giving a ratio near 4.73. The ratio therefore exceeds two across the whole tested range. By the decision rule stated earlier, heat is quantitatively important. The exact equivalent age, however, varies by more than a factor of three. Any headline that quoted only 1,195 days would pretend to know too much. The honest headline is a ratio with a range and a stated assumption.\n\nThe hardness gap and the dose ratio point in the same direction. That agreement supports heat as a major contributor to the gradient [3][4]. It does not prove that heat caused all 6.50 Shore A points. Ultraviolet exposure differs completely between the faces in the invented geometry. Ozone access and stabiliser depletion also differ, as the theory section explained. Splash, dust and cleaning history could differ as well. A real investigation would need surface chemistry to separate those contributions. Infrared spectra could track oxidation products on each face. Stabiliser analysis could test whether 6PPD depletion follows the hardness map [5]. Crack depth measurements could reveal an ozone signature near the bulge [6][7]. The invented audit deliberately stops before those laboratory claims.\n\nA useful check is to ask what temperature error would erase the dose gap. The outer peak would need to fall dramatically for the ratio to approach one. Even capping the peak at 45 degrees leaves a large outer dose. With that cap, the outer total is about 678 equivalent days at the middle activation energy. Capping the peak at 40 degrees gives about 546 equivalent days. That is still well above the shaded value of about 379 days. The reason is that the outer face remains warmer in every block. Shade that only trims the peak helps, but it does not equalise the faces. Full shade or a cover would need to change the whole profile. This sensitivity check protects the conclusion from small thermometer errors.\n\nTurning the car around halfway through the season changes the distribution, not the total. Each face would then average the sun and shade profiles. The shared dose would be about 787 equivalent days per face. The hardest face would improve from about 1,195 to about 787 equivalent days. The previously shaded face would worsen from about 379 to about 787. Total dose across both faces stays the same in this simple model. The benefit is therefore fairness between faces, not a reduction in total ageing. Fairness still matters because failure begins at the most damaged location. Lowering the maximum dose can be worthwhile even when the average is unchanged. That is a general lesson for asymmetric exposure problems.\n\nA cover or reliable shade acts differently because it removes dose from the system. Capping the outer peak at 40 degrees cuts the outer dose to about 546 equivalent days. Compared with 1,195 days, that is a reduction of roughly 54 percent. The calculation assumes the other blocks remain at 40 and 28 degrees. A real cover might also lower those blocks and block ultraviolet light. It might also trap moisture or rub against the sidewall if poorly fitted. The arithmetic therefore estimates an upper benefit for peak trimming alone. Even with that caution, peak temperature is clearly the lever that matters most. Six hot hours outweigh the rest of the day combined. Owners who can only change one thing should change the afternoon exposure.\n\nThe audit also clarifies what a hardness gradient cannot tell an owner. It cannot reveal the condition of the belt skim rubber inside the tyre. Internal oxidation depends on inflation gas, permeation and internal temperature history. It cannot measure remaining stabiliser or crack growth resistance. It cannot certify that the shaded face is safe for continued service. Manufacturer guidance still treats age and inspection as separate gates [12]. Michelin recommends professional inspection after five years of use. It also recommends replacement ten years after manufacture as a precaution. Those rules apply regardless of a reassuring hardness reading on one face. The gradient audit supplements such guidance; it never overrides it.\n\nSeveral alternative explanations deserve explicit testing before heat receives all the credit. The outer face may have received tyre shine products that extracted surface oils. It may have been scrubbed more often because it is visible and accessible. Road splash could deposit different contaminants on the inner face. The invented scenario excludes those histories by declaration, but real cars rarely do. A field version of this audit should record cleaning products and parking orientation. It should also photograph both faces under the same lighting. Hardness points should be mapped so that later readings revisit comparable positions. Temperature loggers on both faces would replace invented blocks with evidence. Those steps would turn a teaching audit into a defensible field study.\n\nThe educational value of the paired design is considerable for chemistry students. It links radical oxidation, stabiliser consumption and ozone cracking to a visible object. It shows why exponential temperature dependence defeats simple averaging. It also shows how a standard method can be borrowed honestly for comparison. Students can recompute every number from the stated blocks and readings. They can then challenge the activation energy and watch the conclusion bend without breaking. That experience teaches sensitivity analysis better than a single polished answer. It also teaches that invented data must be labelled as invented. The label is not a weakness when the purpose is method training. It becomes a weakness only if invented values masquerade as measurements.\n\nFor an owner, the practical sequence follows directly from the audit. First, note the manufacture date and follow age based inspection guidance. Second, inspect the sun facing sidewall and bulge for cracks or damage. Third, check pressure cold and look for uneven wear or vibration. Fourth, change parking orientation or add shade during long hot storage. Fifth, ask a tyre professional to judge any doubtful tyre in person. Hardness readings, if taken, should cover both faces at similar temperature. A large gradient is a reason to look closer, not a verdict by itself. A small gradient is not a certificate of youth either. The chemistry explains the pattern; professional inspection decides the action.\n\nOne more comparison helps students see why daily mean temperature misleads. The outer invented profile has a time weighted mean of 37.75 degrees Celsius. The inner profile has a time weighted mean of 31.0 degrees. That difference of less than seven degrees sounds modest. Yet the dose ratio is about 3.15 at the middle activation energy. The exponential rate law amplifies the hot tail of the distribution. Reporting only mean temperatures would hide the mechanism almost completely. Weather summaries for materials ageing should therefore preserve hot hours. A histogram of surface temperature is more informative than a single average. That reporting lesson extends to roofs, cables, seals and outdoor plastics. Wherever oxidation is thermally activated, peaks deserve their own column.\n\nThe gradient also reframes what rotating tyres can and cannot achieve. Rotation evens tread wear between positions on the car. It does not erase sidewall oxidation already accumulated on an exposed face. Moving a sun hardened tyre to a shaded position slows further surface dose. The hardened skin remains, together with any cracks already formed. Owners should therefore not treat rotation as rejuvenation. Storage orientation and covers act before damage accumulates. Inspection acts after damage to decide whether service may continue. Confusing prevention, redistribution and inspection leads to false reassurance. The audit keeps those three actions in separate boxes."
+    },
+    {
+      "title": "Conclusion",
+      "text": "One tyre parked in strong sun can carry two different ageing histories. In the invented composite audit, the sun facing sidewall averaged 69.25 Shore A. The shaded inner sidewall of the same tyre averaged 62.75 Shore A. The 6.50 point gradient was far larger than the invented reading scatter. An Arrhenius dose model gave the exposed face about 3.15 times the thermal dose. That ratio stayed above two across activation energies from 60 to 100 kilojoules per mole. Heat is therefore a quantitatively important explanation for the gradient. Ultraviolet light, ozone and stabiliser depletion remain plausible additional contributors. The audit supports that combined reading without pretending to separate every mechanism.\n\nThe method is the main contribution of this article. Paired faces hold age, compound and road history fixed by construction. Temperature blocks are integrated as rate factors instead of being averaged. Hardness readings are compared under stated conditions and standard limits. Sensitivity ranges replace false precision about equivalent age. Counterfactuals show that turning the car redistributes dose between faces. Shade or a cover reduces the peak driven dose itself. Those distinctions give owners and students a usable way to think. They also prevent a single durometer number from representing a whole tyre.\n\nThe limits are equally clear and should travel with the results. All temperatures, readings and the new reference value are invented teaching values. No tyre was measured and no service life was predicted. Shore A readings on a curved sidewall are comparative, not certified properties. Internal belt ageing, remaining stabiliser and crack resistance were not assessed. Age based inspection and replacement guidance still governs real decisions. Within those limits, the conclusion is firm enough to act on. Look at the sun facing face first, reduce afternoon exposure during storage, and never let one convenient hardness reading speak for both sides of the tyre.\n\nFuture work could replace every invented input with paired field evidence. Logged surface temperatures would test the block profile against real afternoons. Mapped hardness readings would test whether the gradient repeats across tyres. Surface spectra and stabiliser assays would separate heat from light and ozone. Until such evidence exists, the present audit stands as a transparent teaching model. Its numbers are checkable, its assumptions are declared, and its claims stay narrow."
+    }
+  ],
+  "slug": "sun-facing-tyre-sidewall-shaded-side-hardness-gradient-arrhenius-dose-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented Shore A readings for the two faces of one tyre.",
+      "rows": [
+        [
+          "Face",
+          "Readings (Shore A)",
+          "Mean",
+          "Standard deviation"
+        ],
+        [
+          "Outer sun facing",
+          "68, 69, 70, 68, 71, 69, 70, 69",
+          "69.25",
+          "1.04"
+        ],
+        [
+          "Inner shaded",
+          "62, 63, 62, 64, 63, 62, 63, 63",
+          "62.75",
+          "0.71"
+        ],
+        [
+          "Difference",
+          "No overlap between faces",
+          "6.50 points",
+          "Interval about 5.5 to 7.5"
+        ],
+        [
+          "New reference",
+          "Invented same model value",
+          "61.00",
+          "Outer +8.25; inner +1.75"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no tyre was measured."
+    },
+    {
+      "caption": "Arrhenius equivalent dose for 180 invented days at a 25 degree reference.",
+      "rows": [
+        [
+          "Activation energy",
+          "Outer equivalent days",
+          "Inner equivalent days",
+          "Dose ratio"
+        ],
+        [
+          "60 kJ per mole",
+          "669",
+          "308",
+          "2.17"
+        ],
+        [
+          "80 kJ per mole",
+          "1,195",
+          "379",
+          "3.15"
+        ],
+        [
+          "100 kJ per mole",
+          "2,244",
+          "474",
+          "4.73"
+        ],
+        [
+          "Turned halfway, 80 kJ per mole",
+          "787 per face",
+          "787 per face",
+          "1.00"
+        ],
+        [
+          "Peak capped at 40 C, 80 kJ per mole",
+          "546",
+          "379",
+          "1.44"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented temperature blocks in this article."
+    }
+  ],
+  "title": "One Tyre, Two Climates: A Sun-Facing and Shaded Sidewall Hardness Gradient and Arrhenius Dose Audit"
+}
