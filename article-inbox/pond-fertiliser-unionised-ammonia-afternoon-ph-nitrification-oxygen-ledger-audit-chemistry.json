@@ -1,0 +1,272 @@
+{
+  "abstract": "The objective of this theoretical audit is to test whether a morning total ammonia reading can verdict a fertilised farm pond for the whole day. The method is a declared invented composite calculation: a 3,000 cubic metre pond holding total ammonia nitrogen at 2.40 milligrams per litre as nitrogen, speciated at dawn and afternoon pH with the ammonium equilibrium, then followed through nitrification oxygen and alkalinity ledgers. Results show un-ionised ammonia nitrogen rising from 0.065 milligrams per litre at dawn pH 7.60 to 1.262 at afternoon pH 9.20 and 28 degrees Celsius, a nineteen-fold increase that flips a declared screening trigger without any new fertiliser input. Nitrifying 60 percent of the pool would consume about 19.7 kilograms of oxygen and 10.3 milligrams per litre of alkalinity. The conclusion is that total ammonia must be paired with pH and temperature, sampled in the afternoon for speciation and at dawn for oxygen, while fertiliser losses are reduced at the source.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all pond, fertiliser, fish, oxygen and counterfactual values are invented declared composite teaching constructions, and no pond was sampled or fish exposed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Pond volume: V = 2000 m2 x 1.50 m = 3000 m3 = 3000000 L",
+    "Total ammonia nitrogen pool: 2.40 mg/L x 3000000 L = 7200000 mg = 7.20 kg nitrogen",
+    "Ammonium pKa at 28 degrees Celsius: pKa = 0.09018 + 2729.92 / (273.15 + 28) = 9.16",
+    "Un-ionised fraction: f = 1 / (1 + 10^(pKa - pH)); at pH 9.20, f = 1 / (1 + 10^(-0.045)) = 0.5258",
+    "Afternoon un-ionised ammonia nitrogen: 2.40 mg/L x 0.5258 = 1.262 mg/L; as ammonia, 1.262 x 17 / 14 = 1.532 mg/L",
+    "Dawn un-ionised ammonia nitrogen: 2.40 mg/L x 0.0271 = 0.065 mg/L; afternoon to dawn ratio = 1.262 / 0.065 = 19.4",
+    "Nitrification reaction: NH4+ + 2 O2 -> NO3- + 2 H+ + H2O, requiring 64 / 14 = 4.57 g oxygen per g nitrogen",
+    "Oxygen for nitrifying 60 percent: 0.60 x 7.20 kg x 4.57 = 19.7 kg oxygen",
+    "Alkalinity consumption: 0.60 x 7.20 kg x 100 / 14 = 30.9 kg as CaCO3, equal to 10.3 mg/L in 3000000 L",
+    "Afternoon dilution target: total ammonia nitrogen = 0.10 / 0.5258 = 0.190 mg/L, a 92.1 percent reduction from 2.40 mg/L"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "un-ionised ammonia",
+    "total ammonia nitrogen",
+    "pond eutrophication",
+    "afternoon pH",
+    "nitrification oxygen demand",
+    "fertiliser runoff"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:42:02Z",
+  "references": [
+    {
+      "authors": "Smith, V. H.; Tilman, G. D.; Nekola, J. C.",
+      "database": "elsevier",
+      "source": "Environmental Pollution",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Eutrophication: impacts of excess nutrient inputs on freshwater, marine, and terrestrial ecosystems",
+      "url": "https://doi.org/10.1016/S0269-7491(99)00091-3",
+      "year": 1999
+    },
+    {
+      "authors": "Conley, D. J.; Paerl, H. W.; Howarth, R. W.; Boesch, D. F.; Seitzinger, S. P.; Havens, K. E.; Lancelot, C.; Likens, G. E.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://www.science.org/",
+      "title": "Controlling Eutrophication: Nitrogen and Phosphorus",
+      "url": "https://doi.org/10.1126/science.1167755",
+      "year": 2009
+    },
+    {
+      "authors": "Camargo, J. A.; Alonso, Á.",
+      "database": "elsevier",
+      "source": "Environment International",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ecological and toxicological effects of inorganic nitrogen pollution in aquatic ecosystems: A global assessment",
+      "url": "https://doi.org/10.1016/j.envint.2006.05.002",
+      "year": 2006
+    },
+    {
+      "authors": "Randall, D. J.; Tsui, T. K. N.",
+      "database": "elsevier",
+      "source": "Marine Pollution Bulletin",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ammonia toxicity in fish",
+      "url": "https://doi.org/10.1016/S0025-326X(02)00227-8",
+      "year": 2002
+    },
+    {
+      "authors": "Emerson, K.; Russo, R. C.; Lund, R. E.; Thurston, R. V.",
+      "database": "crossref",
+      "source": "Journal of the Fisheries Research Board of Canada",
+      "source_site": "https://cdnsciencepub.com/",
+      "title": "Aqueous Ammonia Equilibrium Calculations: Effect of pH and Temperature",
+      "url": "https://doi.org/10.1139/f75-274",
+      "year": 1975
+    },
+    {
+      "authors": "Tomasso, J. R.; Goudie, C. A.; Simco, B. A.; Davis, K. B.",
+      "database": "oxford academic",
+      "source": "Transactions of the American Fisheries Society",
+      "source_site": "https://academic.oup.com/",
+      "title": "Effects of Environmental pH and Calcium on Ammonia Toxicity in Channel Catfish",
+      "url": "https://doi.org/10.1577/1548-8659(1980)109%3C229%3AEOEPAC%3E2.0.CO;2",
+      "year": 1980
+    },
+    {
+      "authors": "Miron, D. S.; Moraes, B.; Becker, A. G.; Crestani, M.; Spanevello, R.; Loro, V. L.; Baldisserotto, B.",
+      "database": "elsevier",
+      "source": "Aquaculture",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ammonia and pH effects on some metabolic parameters and gill histology of silver catfish, Rhamdia quelen (Heptapteridae)",
+      "url": "https://doi.org/10.1016/j.aquaculture.2008.02.023",
+      "year": 2008
+    },
+    {
+      "authors": "Lemos, C. H. P.; Chung, S.; Ribeiro, C. V. M.; Copatti, C. E.",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "https://www.scielo.br/",
+      "title": "Growth and biochemical variables in Amazon catfish (Pseudoplatystoma reticulatum x Leiarius marmoratus) under different water pH",
+      "url": "https://doi.org/10.1590/0001-3765201820180241",
+      "year": 2018
+    },
+    {
+      "authors": "Rodrigues, C. J.; Mercante, C. T. J.; Carmo, C. F.; Tucci, A.; Osti, J. A. S.; Di Genaro, A. C.",
+      "database": "scielo",
+      "source": "Acta Limnologica Brasiliensia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Diurnal dynamic of inorganic carbon and oxygen dissolved in a Nile tilapia (Oreochromis niloticus Linnaeus, 1758) fish pond, São Paulo, Brasil",
+      "url": "https://doi.org/10.4322/actalb.2011.010",
+      "year": 2010
+    },
+    {
+      "authors": "Chen, S.; Ling, J.; Blancheton, J.-P.",
+      "database": "elsevier",
+      "source": "Aquacultural Engineering",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Nitrification kinetics of biofilm as affected by water quality factors",
+      "url": "https://doi.org/10.1016/j.aquaeng.2005.09.004",
+      "year": 2006
+    },
+    {
+      "authors": "Liu, G.; Wang, J.",
+      "database": "elsevier",
+      "source": "Water Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Probing the stoichiometry of the nitrification process using the respirometric approach",
+      "url": "https://doi.org/10.1016/j.watres.2012.08.006",
+      "year": 2012
+    },
+    {
+      "authors": "Li, H.; Xu, J.; Wang, G.; Li, Z.; Zhang, K.; Tian, J.; Xia, Y.; Xie, W.; Zhong, Q.; Xie, J.; Gong, W.",
+      "database": "frontiers",
+      "source": "Frontiers in Physiology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Dissolved oxygen levels differentially regulate ammonia metabolism plasticity in mandarin fish (Siniperca chuatsi)",
+      "url": "https://doi.org/10.3389/fphys.2026.1912438",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Excess fertiliser reaching a small farm pond is often described as a single problem called eutrophication. That single word hides at least three different chemical clocks running inside the same water. Nutrient enrichment stimulates primary producers over days and weeks [1]. Nitrogen and phosphorus together shape how far that enrichment proceeds [2]. Inorganic nitrogen can also become directly toxic to aquatic animals [3]. A pond can therefore look productive at noon and still be chemically dangerous before the next sunrise.\n\nThe catalogue scene behind this audit is simple: fertiliser in excess, then dead fish in a pond. A simple scene invites a simple verdict, and simple verdicts are exactly where chemistry audits earn their keep. One common verdict reads a total ammonia nitrogen value, compares it with a remembered limit, and declares the water safe or unsafe. That verdict treats total ammonia nitrogen as if it were one substance with one toxicity. In water, however, total ammonia nitrogen is a sum of two forms in equilibrium. The un-ionised form, ammonia, crosses fish gills far more readily than the ammonium ion [4].\n\nThis article asks what changes when the same pond is audited twice in one day. At dawn the invented composite pond sits at pH 7.60 after a night of respiration. By mid-afternoon, photosynthesis has drawn down carbon dioxide and pushed pH to 9.20. Total ammonia nitrogen is held at 2.40 milligrams per litre as nitrogen in both readings. Holding that value fixed is deliberate, because it isolates the effect of the pH swing alone. Temperature is also held at 28 degrees Celsius for the central calculation. Everything else in the scenario is then allowed to move, including oxygen and alkalinity.\n\nThe problem addressed here is therefore not whether fertiliser can harm a pond. That broader harm is already well documented in the eutrophication literature [1][2]. The narrower problem is a measurement habit: reading total ammonia once, usually in the morning, and treating that reading as a verdict for the whole day. Morning sampling is convenient because dissolved oxygen is also lowest near dawn. Convenience, however, can align the sample with the least toxic ammonia speciation of the day. The afternoon water, warm and alkaline and bright with algae, may carry a very different toxic fraction.\n\nThe contribution of this audit is a two-ledger method that a teacher or pond keeper can check with a calculator. The first ledger converts total ammonia nitrogen into un-ionised ammonia at each pH. The second ledger follows nitrification, which removes ammonia while consuming oxygen and alkalinity. Keeping both ledgers matters because the cure for one problem draws on the budget of the other. Nitrifying bacteria lower the ammonia pool, yet their oxidation work competes with fish for dissolved oxygen. An audit that reports only the falling ammonia number would miss that cost.\n\nAll pond values in this article are invented declared composite teaching values. No pond was visited, no fish were exposed, and no fertiliser was applied for this work. The composite is built so that every number can be recomputed from stated inputs. Where a screening trigger is used, it is declared as an audit device rather than a legal standard. Real criteria depend on species, life stage, exposure time, temperature and jurisdiction. The audit therefore compares scenarios against each other before it compares them against any outside limit.\n\nThe research question can be stated plainly: how large is the gap between a dawn verdict and an afternoon verdict when total ammonia does not change? The objective is to measure that gap with equilibrium chemistry rather than rhetoric. A secondary question follows from the first. If nitrification closes the gap, what does the closure cost in oxygen and alkalinity? Those two questions define the challenge that the two-ledger method is built to answer. They also define what would count as failure: a ratio near one would make the whole audit unnecessary.\n\nThis is a novel framing for a familiar pond problem, and the new approach is deliberately modest. No new chemistry is claimed, and no new threshold is proposed for regulation. The advance lies in joining speciation, oxygen inventory and alkalinity into one checkable account. Teachers can extend the composite by changing pond depth, temperature or fertiliser load. Each extension keeps the same equations, so students can see which input actually controls the verdict. That pedagogical transparency is part of the contribution, not decoration around it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Eutrophication begins when nutrient inputs exceed what a water body can process without changing its biology. Smith, Tilman and Nekola reviewed how excess nutrient inputs alter freshwater, marine and terrestrial ecosystems [1]. Their account stresses that restricting nutrient loading is the essential cornerstone of control. Conley and co-authors argued that nitrogen and phosphorus must both be considered, rather than phosphorus alone [2]. That dual-nutrient view matters in a fertilised pond catchment, where runoff rarely carries only one element. A bag label may emphasise one nutrient while the runoff delivers a mixture.\n\nCamargo and Alonso separated three harms from inorganic nitrogen pollution in aquatic ecosystems [3]. The first harm is acidification of poorly buffered fresh waters. The second harm is stimulation of primary producers, which is eutrophication itself. The third harm is direct toxicity when nitrogen compounds reach high enough concentrations. Among the inorganic nitrogen compounds animals take up from water, un-ionised ammonia is the most toxic [3]. Ammonium and nitrate sit at the less toxic end of that same family. A total ammonia reading therefore mixes the most toxic member with a much less toxic partner.\n\nRandall and Tsui reviewed ammonia toxicity in fish from the animal side of the gill [4]. Fish normally excrete nitrogenous waste as ammonia across the gill surface into the water. When external ammonia rises, that outward gradient weakens or reverses. Internal ammonia then accumulates, disturbing ion balance, acid-base balance and nerve function. Alkaline water makes the problem worse because it also impedes ammonia excretion. The fish is thus squeezed from both sides at high pH: more ammonia outside in the permeable form, and less ability to unload its own.\n\nThe chemical heart of the audit is the ammonium-ammonia equilibrium. Emerson, Russo, Lund and Thurston calculated how the percentage of un-ionised ammonia depends on pH and temperature [5]. Their tables remain the standard route from a total ammonia measurement to the toxic fraction. The governing relation uses the acid dissociation constant of ammonium, expressed as pKa. As pH approaches pKa, the un-ionised fraction rises steeply toward one half. As temperature rises, pKa falls, so the same pH produces a larger un-ionised fraction.\n\nExperimental fish studies show why that fraction deserves respect. Tomasso and co-authors exposed channel catfish to total ammonia nitrogen at pH 7, 8 and 9 [6]. The twenty-four hour median lethal concentration fell from about 264 milligrams per litre at pH 7 to about 4.5 at pH 9. Expressed as un-ionised ammonia nitrogen, the lethal values were much closer across pH. That pattern confirms that speciation, not the total alone, drives the acute hazard. Calcium and hardness modified the outcome in that study, which warns against universal thresholds [6].\n\nBrazilian work with native catfish points in the same direction. Miron and co-authors studied silver catfish exposed to ammonia at pH 6.0, 7.5 and 8.2 [7]. Gill damage, including lamellar fusion and oedema, appeared across ammonia treatments. Metabolic reserves in liver and muscle shifted under exposure. The authors treated those tissue changes as early indicators of ammonia toxicity [7]. Sublethal injury can therefore accumulate well below concentrations that kill fish outright. A pond audit that only asks about immediate death sets its bar too low.\n\nLemos and co-authors raised Amazon catfish juveniles at four water pH values for forty days [8]. Un-ionised ammonia was highest in the pH 8.90 treatment. Growth performance was generally lower at that alkaline extreme than at lower pH values. Their result connects the equilibrium calculation to a production outcome over weeks, not only to acute lethality [8]. For a farm pond, slower growth and stressed gills are economic harms even when no fish float. The audit trigger used later should be read against that chronic background.\n\nThe pH swing itself is a normal feature of productive ponds. Rodrigues and co-authors followed inorganic carbon and dissolved oxygen through the day in a Nile tilapia pond in Brazil [9]. Carbon dioxide and bicarbonate fractions shifted with the balance between photosynthesis and respiration. Bicarbonate predominated in the afternoon, while carbon dioxide rebuilt overnight. Their pond was described as intensely eutrophic, with metabolism driving the daily chemistry [9]. A dawn-to-afternoon pH rise of more than one unit is therefore a realistic audit stress test.\n\nNitrification is the microbial route that converts ammonium toward nitrate. Chen, Ling and Blancheton reviewed nitrification kinetics in biofilms as affected by water quality factors [10]. The first step oxidises ammonium to nitrite and releases hydrogen ions. The second step oxidises nitrite to nitrate. Both steps consume dissolved oxygen, and the first step consumes most of it. Biofilm location matters because the bacteria need surfaces, oxygen and time. A pond offers sediment and plant surfaces, but not the controlled conditions of a treatment reactor.\n\nLiu and Wang measured the stoichiometry of nitrification with a respirometric approach [11]. Complete nitrification required about 4.23 milligrams of oxygen per milligram of nitrogen oxidised in their system. The purely theoretical value, ignoring cell synthesis, is 4.57 grams of oxygen per gram of nitrogen. The difference arises because some nitrogen and electrons go into new bacterial biomass. This audit reports the theoretical value and then checks the measured value as a sensitivity case [11]. Either way, nitrification is an oxygen expense of the same order as the pond oxygen inventory.\n\nRecent work also links oxygen availability back to ammonia handling inside the fish. Li and co-authors reported that dissolved oxygen levels differentially regulate ammonia metabolism plasticity in mandarin fish [12]. That finding closes a loop that simple pond advice often leaves open. Low oxygen does not merely suffocate fish while ammonia separately poisons them. Oxygen status can change how the animal itself processes ammonia. The two ledgers of this audit, ammonia speciation and oxygen, are therefore coupled in the fish as well as in the water.\n\nCarbonate chemistry explains why photosynthesis moves pH so effectively in soft water. Dissolved carbon dioxide, bicarbonate and carbonate form another equilibrium ladder. Algae removing carbon dioxide pull that ladder toward bicarbonate and release hydroxide equivalents. Respiration at night returns carbon dioxide and reverses the shift [9]. Alkalinity measures how much acid the water can absorb before pH falls sharply. A pond with high alkalinity resists both the afternoon rise and the dawn fall. A pond with low alkalinity swings widely, which is precisely the dangerous configuration for ammonia speciation.\n\nFish gills sit at the junction of these equilibria, which is why chemistry and physiology cannot be separated here. Ammonia excretion depends on boundary layers at the gill surface and on water pH [4]. Blood ammonia, ion regulation and oxygen uptake interact during exposure [7][12]. A purely chemical audit therefore gives a hazard estimate, not a clinical prediction for individual fish. Species, size, feeding state and prior acclimation all modify the outcome. The audit respects that boundary by reporting exposure multiples rather than predicted deaths."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite calculation with four blocks: geometry, speciation, nitrification and sensitivity. Geometry fixes the pond volume so concentrations can be converted into masses. Speciation converts total ammonia nitrogen into un-ionised ammonia at several pH values. Nitrification converts a stated fraction of that nitrogen into oxygen demand and alkalinity consumption. Sensitivity checks then move temperature, pH reading and total ammonia within plausible errors. Each block uses only inputs stated in this section, so a reader can reproduce every result.\n\nThe composite pond covers 2,000 square metres with a mean depth of 1.50 metres. Multiplying area by mean depth gives a volume of 3,000 cubic metres. That volume equals 3,000,000 litres, the conversion used throughout the audit. Total ammonia nitrogen after the fertiliser event is set at 2.40 milligrams per litre as nitrogen. The phrase as nitrogen means the mass counted is nitrogen mass, not ammonia mass. Confusing those two bases inflates or deflates results by the ratio 17 to 14.\n\nThat total ammonia pool corresponds to 7.20 kilograms of nitrogen dissolved in the pond. One way to picture its origin is a urea back-calculation, offered only as a scale check. Urea fertiliser is about 46 percent nitrogen by mass. If one quarter of applied nitrogen reached the pond and appeared as total ammonia nitrogen, about 62.6 kilograms of urea would supply the pool. The audit does not claim that this happened in any real catchment. It simply shows that the composite pool is reachable with farm-scale quantities, not industrial ones.\n\nSpeciation uses the Emerson relation between pKa, temperature and pH [5]. At 28 degrees Celsius the calculated pKa is 9.16 when rounded to two decimals. The un-ionised fraction equals one divided by one plus ten raised to pKa minus pH. Four pH stations are audited: 7.60 at dawn, 8.20 mid-morning, 8.80 early afternoon and 9.20 mid-afternoon. Temperature stays at 28 degrees for this ladder so pH is the only moving variable. A separate sensitivity block then varies temperature at the afternoon pH.\n\nA screening trigger of 0.10 milligrams per litre of un-ionised ammonia nitrogen is declared for comparison. This trigger is an invented audit device, chosen to sit between the dawn and afternoon results. It is not presented as a water quality standard for any species or country. Published criteria and lethal values vary with species, duration, temperature and water chemistry [4][6]. Using a declared trigger keeps the arithmetic honest while avoiding a borrowed limit. The main finding is the ratio between dawn and afternoon, which does not depend on the trigger.\n\nThe nitrification block assumes 60 percent of the total ammonia nitrogen is oxidised to nitrate over the following day. Sixty percent of 7.20 kilograms is 4.32 kilograms of nitrogen. Complete oxidation follows the reaction from ammonium plus two oxygen molecules to nitrate, two hydrogen ions and water. That stoichiometry requires four point five seven grams of oxygen for each gram of nitrogen. It also consumes alkalinity equivalent to 7.14 grams of calcium carbonate per gram of nitrogen. Both coefficients come from balancing the reaction, not from fitting the composite.\n\nAlkalinity in the composite pond starts at 60 milligrams per litre as calcium carbonate. That is a modest buffer, typical of soft-water ponds rather than limestone-rich ones. The audit subtracts the nitrification alkalinity consumption from that starting value. It does not attempt to predict the exact new pH from alkalinity alone. Predicting pH would require the full carbonate system, carbon dioxide exchange and algal dynamics [9]. Instead, the audit reports alkalinity loss as a shrinking safety margin. A smaller margin means the next acid load moves pH further.\n\nThe oxygen block builds a one-night inventory for the same pond. Afternoon dissolved oxygen is set at 11.0 milligrams per litre under strong photosynthesis. That concentration corresponds to 33.0 kilograms of oxygen in the whole pond. Night respiration by algae, fish and sediment is set at 14.0 kilograms. Half of the nitrification oxygen demand is assigned to the night, about 9.87 kilograms. Reaeration from the air adds back 2.87 kilograms in the composite. The resulting dawn inventory is 12.0 kilograms, or 4.0 milligrams per litre.\n\nThree sensitivity checks guard the central result against measurement error. First, afternoon temperature is moved to 24 and 32 degrees Celsius at pH 9.20. Second, the afternoon pH reading is moved by plus and minus 0.10 units. Third, total ammonia nitrogen is moved by plus and minus ten percent. Each check recomputes un-ionised ammonia nitrogen from the same equations. If the afternoon verdict survives all three checks, it is not an artefact of one fragile input. The dawn verdict is checked the same way for symmetry.\n\nA final calculation asks how much dilution the afternoon water would need. The target total ammonia nitrogen at pH 9.20 is the trigger divided by the un-ionised fraction. Comparing that target with 2.40 milligrams per litre gives the required reduction. The same target is computed at dawn pH for contrast. Dilution is treated as arithmetic, not as a recommendation to flush the pond. Replacing most of a pond volume is rarely possible and merely exports the nitrogen downstream [1][2].\n\nThe procedure follows five explicit steps so the analysis can be audited in order. Step one fixes geometry and converts concentration into mass. Step two applies the speciation criteria at four pH stations. Step three compares each station with the declared trigger and with the dawn station. Step four runs the nitrification ledger for oxygen and alkalinity. Step five repeats the calculation under perturbed inputs as a sensitivity review. Data sources for the coefficients are the equilibrium and stoichiometry references already cited [5][10][11].\n\nSelection criteria for the composite values were stated before any result was computed. The pond had to be small enough for hand calculation yet large enough to resemble a farm pond. Total ammonia had to sit in a range where dawn and afternoon verdicts could plausibly differ. Temperature had to represent a warm-season afternoon rather than an annual average. Inclusion of a nitrite peak was excluded because kinetic data for the composite do not exist. That exclusion is recorded here so readers do not mistake silence for a claim of safety.\n\nA worked sample calculation shows the protocol in miniature. At pH 8.80, pKa minus pH equals 0.36 when rounded. Ten raised to 0.36 is about 2.27. One divided by 3.27 gives an un-ionised fraction near 0.306. Multiplying by total ammonia nitrogen of 2.40 gives about 0.735 milligrams per litre. Every table entry was produced by that same sequence, with unrounded values carried through. Rounding is applied only when results are reported, never between steps."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The speciation ladder is the central result of the audit. At dawn pH 7.60, only 2.71 percent of total ammonia nitrogen is un-ionised. That fraction gives 0.065 milligrams per litre of un-ionised ammonia nitrogen. Against the declared trigger of 0.10, the dawn water passes with room to spare. A keeper sampling only at dawn could reasonably record the pond as acceptable. The same keeper would be describing the least toxic hour of the day.\n\nBy mid-morning at pH 8.20, the un-ionised fraction has risen to 9.98 percent. Un-ionised ammonia nitrogen reaches 0.240 milligrams per litre, already 2.4 times the trigger. Nothing about the total ammonia reading has changed in this calculation. Only the hydrogen ion concentration has fallen as photosynthesis consumed carbon dioxide [9]. A total ammonia test kit, read alone, would report the same reassuring number at both hours. The kit is not wrong; the interpretation is incomplete.\n\nEarly afternoon at pH 8.80 pushes the un-ionised fraction to 30.62 percent. Un-ionised ammonia nitrogen is then 0.735 milligrams per litre. Expressed as ammonia rather than as nitrogen, the value is 0.892 milligrams per litre. That second expression matters because some tables and criteria report ammonia mass directly. Mixing the two bases in one comparison introduces a silent 21 percent error. The audit keeps the as-nitrogen basis throughout and states conversions explicitly.\n\nAt the mid-afternoon station, pH 9.20, the un-ionised fraction reaches 52.58 percent. More than half of the total ammonia pool is now in the permeable, toxic form. Un-ionised ammonia nitrogen equals 1.262 milligrams per litre, or 1.532 as ammonia. That is 12.6 times the declared screening trigger. It is also 19.4 times the dawn value from the same total ammonia pool. The verdict has flipped without a single extra gram of fertiliser entering the pond.\n\nTable 1 collects the ladder so the flip can be inspected line by line. Each row holds total ammonia and temperature fixed and moves only pH. The pattern matches the direction reported in catfish experiments, where lethal total ammonia fell sharply as pH rose [6]. It also matches the chronic picture in Amazon catfish, where alkaline water raised un-ionised ammonia and depressed growth [8]. The composite numbers are invented, but the shape of the ladder is dictated by equilibrium chemistry [5]. Any pond with a similar pH swing will show a similar multiplication.\n\nTemperature sensitivity strengthens rather than weakens the afternoon warning. At pH 9.20 and 24 degrees Celsius, the un-ionised fraction is 45.6 percent. Un-ionised ammonia nitrogen is then 1.095 milligrams per litre. At 32 degrees, the fraction climbs to 59.3 percent and the value to 1.423. Warm afternoons therefore stack two effects: higher pH from photosynthesis and lower pKa from heat. A cool, cloudy afternoon would soften the peak, which is why weather belongs in pond records.\n\nMeasurement error does not rescue the afternoon verdict either. If the true afternoon pH were 9.10 instead of 9.20, un-ionised ammonia nitrogen would be 1.124 milligrams per litre. If it were 9.30, the value would be 1.399 milligrams per litre. A ten percent error in total ammonia moves the afternoon result between 1.136 and 1.388. Every one of those values remains more than eleven times the declared trigger. The dawn value, by contrast, stays below the trigger under the same relative errors.\n\nThe dilution calculation shows how misleading a dawn-based target can be. At pH 9.20, keeping un-ionised ammonia nitrogen at the trigger requires total ammonia nitrogen of only 0.190 milligrams per litre. Reaching that target from 2.40 means removing 92.1 percent of the pool. At dawn pH 7.60, the same trigger allows total ammonia nitrogen up to 3.69 milligrams per litre. The allowable total thus differs by a factor of about nineteen between morning and afternoon. Managing to the morning number leaves the afternoon unprotected by design.\n\nNitrification now enters as both remedy and expense. Oxidising 60 percent of the pool removes 4.32 kilograms of nitrogen from the ammonia form. Residual total ammonia nitrogen falls to 0.96 milligrams per litre if no new nitrogen arrives. That is real progress, and biofilm surfaces in the pond deserve credit for it [10]. Yet the oxidation consumes 19.7 kilograms of oxygen at the theoretical coefficient. Using the measured coefficient of Liu and Wang lowers the bill to about 18.3 kilograms [11]. Either figure rivals the entire dawn oxygen inventory of 12.0 kilograms.\n\nTable 2 sets that oxygen bill inside the one-night inventory. The pond starts the night with 33.0 kilograms of dissolved oxygen after a bright afternoon. Respiration takes 14.0 kilograms, and the night share of nitrification takes about 9.87 kilograms. Reaeration returns only 2.87 kilograms in the composite, because the surface is calm. Dawn arrives with 12.0 kilograms, equivalent to 4.0 milligrams per litre. Fish then face low oxygen at exactly the hour when ammonia speciation is kindest. The two hazards take turns rather than coinciding, which can confuse diagnosis.\n\nThat alternation may explain why pond fish kills are often attributed to a single cause. Dead fish found at dawn suggest oxygen failure during the night. Stressed, gasping fish seen in the afternoon suggest ammonia or algal toxins. In this composite, both mechanisms are loaded by the same fertiliser event. Algae raise afternoon pH and oxygen together, then consume oxygen at night [9]. Nitrifiers remove ammonia while adding their own oxygen demand [10][11]. A one-cause story will always leave part of the evidence unexplained.\n\nAlkalinity is the quieter casualty in the second ledger. Nitrifying 4.32 kilograms of nitrogen consumes about 30.9 kilograms of alkalinity as calcium carbonate. Spread through 3,000,000 litres, that consumption equals 10.3 milligrams per litre. Starting alkalinity of 60 therefore falls to about 49.7 milligrams per litre. The pond has not become acidic, and the audit does not claim otherwise. It has, however, spent roughly one sixth of its buffer in a single day of cleanup. Repeated fertiliser events would spend the buffer faster than weathering or inflow replaces it.\n\nA thinner buffer changes the next day in two opposing ways. Lower alkalinity lets respiration pull dawn pH down more easily, which reduces the un-ionised fraction. It also lets photosynthesis push afternoon pH up more easily, which raises that fraction. The swing widens even as the average may drift downward. Camargo and Alonso warned that inorganic nitrogen can acidify poorly buffered fresh waters [3]. In a productive pond, that acidification arrives as a wider daily swing before it arrives as a low mean pH.\n\nThe residual pool after one day of nitrification still deserves an afternoon check. Total ammonia nitrogen of 0.96 milligrams per litre at pH 9.20 gives un-ionised ammonia nitrogen of 0.505. That remains about five times the declared trigger. One good day of bacterial work has cut the hazard by more than half, not eliminated it. If fertiliser runoff continues, new nitrogen refills the pool while bacteria chase it. Source control therefore outranks in-pond cleanup, exactly as eutrophication reviews insist [1][2].\n\nNitrite is the intermediate that a two-step process can temporarily accumulate. The first oxidation step uses 3.43 grams of oxygen per gram of nitrogen. The second step uses the remaining 1.14 grams per gram. If the second-step bacteria lag, nitrite nitrogen builds up in the water. Nitrite is itself toxic to fish, a point included in global nitrogen assessments [3]. The composite does not assign a nitrite peak, because that would require kinetic assumptions beyond the stated inputs. Flagging the gap is part of the audit rather than a weakness to hide.\n\nAeration, the usual emergency response, helps one ledger more than the other. Bubbling air at night raises dissolved oxygen and protects fish until dawn. It does not directly change the afternoon un-ionised fraction, which is set by pH and temperature [5]. Vigorous aeration at high pH can strip some ammonia gas from water, but the composite does not credit that pathway. Crediting it without a gas-transfer coefficient would invent precision. The honest statement is narrower: aeration buys oxygen time while source control and nitrification reduce the pool.\n\nShade and plant management act on the pH swing itself. Less intense photosynthesis means a smaller afternoon carbon dioxide drawdown. A smaller drawdown means pH peaks lower, and the un-ionised fraction falls steeply. Moving the peak from pH 9.20 to 8.80 would cut un-ionised ammonia nitrogen from 1.262 to 0.735. That is a 42 percent reduction achieved without removing any nitrogen. It still leaves the water above the declared trigger, so shade is a complement, not a substitute.\n\nThe audit also clarifies what a better monitoring routine would record. Total ammonia nitrogen should be paired with pH and temperature at the same hour. An afternoon pair is the conservative choice for ammonia speciation. A dawn dissolved oxygen reading remains the conservative choice for oxygen. Recording both pairs costs one extra visit, or one logging probe, per day. Without the afternoon pair, the record systematically misses the toxic peak [4][5]. With it, the keeper can compute the un-ionised fraction before fish show distress.\n\nSeveral limits bound these conclusions and should travel with them. The composite assumes a well-mixed pond, while real ponds stratify by depth and shelter. It holds total ammonia fixed across the day, while excretion, uptake and volatilisation move it. It assigns nitrification a round 60 percent completion without kinetic modelling [10]. It uses a declared trigger instead of species-specific criteria [6][7][8]. None of those simplifications creates the nineteen-fold dawn-to-afternoon ratio. That ratio comes from equilibrium chemistry and survives every sensitivity check applied.\n\nA catchment view completes the discussion, because the pond boundary is not a chemical boundary. Fertiliser spread before heavy rain travels with runoff, eroded soil and drainage water. Buffer strips, timing applications away from storms and soil testing all reduce that delivery [1][2]. Those measures sound agricultural rather than chemical, yet they set the nitrogen pool that chemistry later speciates. Once 7.20 kilograms of nitrogen sit dissolved in a small pond, every remedy charges a price. Prevention upstream is cheaper than oxygen, alkalinity and fish downstream.\n\nEconomic framing makes the same point in farm language. The urea scale check suggested roughly 62.6 kilograms of product behind the composite pool. Losing even part of that nitrogen to a pond wastes purchased fertility. The crop never receives it, the pond receives too much of it, and the fish pay twice. Nutrient budgeting therefore protects yield and water quality with the same ledger habit. A farmer who records application timing against rainfall already holds half the audit data. Adding afternoon pH to that notebook completes the picture at almost no cost."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test a morning total ammonia verdict against the afternoon chemistry of the same pond. The method held total ammonia nitrogen and temperature fixed while pH followed a realistic photosynthetic swing. The ladder climbs from 0.065 milligrams per litre at dawn to 1.262 in mid-afternoon [5]. That nineteen-fold rise flips the declared screening verdict without any new fertiliser input. A dawn sample, however carefully analysed, cannot speak for the alkaline afternoon.\n\nThe second ledger shows why cleanup is not free. Nitrifying 60 percent of the pool consumes about 19.7 kilograms of oxygen and 10.3 milligrams per litre of alkalinity [10][11]. Those costs land on a pond whose dawn oxygen inventory is already thin. Ammonia hazard peaks in the afternoon, oxygen hazard peaks at dawn, and both trace back to the same nutrient excess [1][3]. Managing only the number that is easiest to measure leaves the other hazard unmanaged.\n\nThe conclusion for practice is therefore procedural as much as chemical. Pair every total ammonia reading with pH and temperature, and take the pair in the afternoon. Keep dawn oxygen checks for the night ledger. Reduce fertiliser losses at the source, because in-pond processes charge oxygen and alkalinity for every gram they clean [2]. Fish kills after fertiliser excess are rarely a single-variable event. Auditing both ledgers, at the right hours, is how the chemistry becomes visible before the fish make it obvious [12].\n\nFor teaching, the composite offers a compact lesson in why units and bases matter. Milligrams per litre as nitrogen and as ammonia differ by a fixed ratio. Total ammonia and un-ionised ammonia differ by a pH-dependent fraction. Oxygen concentration and oxygen inventory differ by pond volume. Each confusion produces a different wrong verdict from the same raw numbers. Naming the basis every time is slow, unfashionable and absolutely necessary. The habit transfers directly to fertiliser labels, water reports and medicine doses.\n\nFuture work could replace the composite with logged pond data across a fertiliser event. Continuous pH, temperature and dissolved oxygen records would test the assumed swing. Paired total ammonia samples at dawn and afternoon would test the fixed-pool simplification. Alkalinity titrations before and after would test the nitrification ledger. Such a study would still need the same two-ledger structure to interpret its numbers. Until then, the declared composite stands as a transparent warning: the safest-looking hour can hide the most toxic one.\n\nThe numbers worth remembering are few and portable. A pH rise from 7.60 to 9.20 multiplied the toxic fraction about nineteen times. Nitrification charged roughly four and a half grams of oxygen per gram of nitrogen cleaned. Alkalinity fell by about ten milligrams per litre in one day of that cleanup. None of those figures required exotic equipment to estimate. A pH meter, a thermometer, a total ammonia kit and this arithmetic would have revealed the danger. That accessibility is the practical heart of the audit.\n\nThat is the final lesson of the two ledgers. Chemistry in a living pond keeps office hours set by sunlight, not by sampling convenience. Respecting those hours turns a confusing fish kill into a readable sequence of causes. It also turns prevention into a schedule: feed the crop, spare the pond, and check the water when its chemistry is least forgiving. A verdict earned at dawn must be re-earned in the afternoon. The equilibrium will not wait for a more convenient hour, and neither should the audit."
+    }
+  ],
+  "slug": "pond-fertiliser-unionised-ammonia-afternoon-ph-nitrification-oxygen-ledger-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite un-ionised ammonia ladder at total ammonia nitrogen 2.40 mg/L as nitrogen and 28 degrees Celsius.",
+      "rows": [
+        [
+          "Station",
+          "pH",
+          "Un-ionised fraction (%)",
+          "Un-ionised ammonia nitrogen (mg/L)",
+          "As ammonia (mg/L)",
+          "Multiple of declared 0.10 trigger"
+        ],
+        [
+          "Dawn",
+          "7.60",
+          "2.71",
+          "0.065",
+          "0.079",
+          "0.65"
+        ],
+        [
+          "Mid-morning",
+          "8.20",
+          "9.98",
+          "0.240",
+          "0.291",
+          "2.4"
+        ],
+        [
+          "Early afternoon",
+          "8.80",
+          "30.62",
+          "0.735",
+          "0.892",
+          "7.4"
+        ],
+        [
+          "Mid-afternoon",
+          "9.20",
+          "52.58",
+          "1.262",
+          "1.532",
+          "12.6"
+        ]
+      ],
+      "source": "Declared invented composite; equilibrium calculation stated in the Approach section."
+    },
+    {
+      "caption": "Declared invented composite one-night oxygen and alkalinity ledger for the 3,000 cubic metre pond.",
+      "rows": [
+        [
+          "Ledger item",
+          "Oxygen (kg)",
+          "Concentration equivalent (mg/L)",
+          "Note"
+        ],
+        [
+          "Afternoon inventory at 11.0 mg/L",
+          "33.0",
+          "11.0",
+          "Photosynthetic peak"
+        ],
+        [
+          "Night respiration",
+          "-14.0",
+          "-4.67",
+          "Algae, fish and sediment"
+        ],
+        [
+          "Night share of nitrification",
+          "-9.87",
+          "-3.29",
+          "Half of 19.7 kg total"
+        ],
+        [
+          "Reaeration from air",
+          "+2.87",
+          "+0.96",
+          "Calm surface"
+        ],
+        [
+          "Dawn inventory",
+          "12.0",
+          "4.0",
+          "Before sunrise"
+        ],
+        [
+          "Alkalinity after nitrifying 60 percent",
+          "not oxygen",
+          "49.7 as CaCO3",
+          "Down from 60 mg/L"
+        ]
+      ],
+      "source": "Declared invented composite; stoichiometry and inventory inputs stated in the Approach section."
+    }
+  ],
+  "title": "Safe at Dawn, Toxic by Afternoon: An Un-ionised Ammonia and Nitrification Oxygen Ledger Audit for a Fertilised Fish Pond"
+}
