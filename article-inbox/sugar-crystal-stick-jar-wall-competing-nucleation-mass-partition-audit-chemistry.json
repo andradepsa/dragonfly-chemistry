@@ -1,0 +1,266 @@
+{
+  "abstract": "A sugar crystal stick can look disappointing even when the syrup chemistry worked. The objective of this article is to audit where the crystallised sucrose actually went. The method uses a declared invented composite jar containing 720 g of sucrose and 300 g of water. Solubility at 25 degrees Celsius, evaporation, surface areas and crystal masses are combined in checkable balances. The results show an initial supersaturation ratio of 1.135 and an equilibrium crystal excess of 111.2 g after evaporation. Only 38.4 g of the 105.1 g formed is assigned to the stick, while 44.6 g coats the jar wall. The wall therefore receives 42.4 percent of formed crystal, against 36.5 percent on the intended stick. Per unit area, however, the seeded stick collects about eighteen times more crystal than the wall. A clean-wall counterfactual raises stick crystal to 71.2 g without changing total crystal formation. The conclusion is that competing nucleation sites, not a shortage of excess sucrose, explain the modest stick. Reporting stick, wall, bottom, fines and residual supersaturation separately turns a kitchen disappointment into a measurable mass partition.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all jar, syrup, crystal, count and counterfactual values are invented declared composite teaching constructions, and no syrup was prepared or crystals were grown.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Initial concentration: c = 100 x 720 g / 300 g water = 240 g sucrose per 100 g water",
+    "Initial supersaturation: S = 240 / 211.4 = 1.135 at 25 degrees Celsius",
+    "Saturated capacity after evaporation: 211.4 x 288 / 100 = 608.8 g dissolved sucrose",
+    "Equilibrium crystal excess: 720 - 608.8 = 111.2 g of sucrose",
+    "Formed crystal partition: 38.4 + 44.6 + 18.9 + 3.2 = 105.1 g",
+    "Residual concentration: 100 x (720 - 105.1) / 288 = 213.5 g per 100 g water, so S = 213.5 / 211.4 = 1.010",
+    "Wall area: pi x 8.6 cm x 7.5 cm = 202.6 cm2; stick area: pi x 0.45 cm x 7.0 cm = 9.9 cm2",
+    "Area-normalised collection: stick 38.4 / 9.9 = 3.88 g per cm2; wall 44.6 / 202.6 = 0.22 g per cm2"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "sucrose crystallization",
+    "supersaturation",
+    "competing nucleation",
+    "jar wall",
+    "mass partition",
+    "sugar crystal stick"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:32:27Z",
+  "references": [
+    {
+      "authors": "Crestani, C. E.; Bernardo, A.; Costa, C. B. B.; Giulietti, M.",
+      "database": "elsevier",
+      "source": "Journal of Food Engineering",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Experimental data and estimation of sucrose solubility in impure solutions",
+      "url": "https://doi.org/10.1016/j.jfoodeng.2017.08.023",
+      "year": 2018
+    },
+    {
+      "authors": "Khaddour, I. A.; Bento, L. S. M.",
+      "database": "elsevier",
+      "source": "Surface Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Kinetics and thermodynamics of sucrose crystallization from pure solution at different initial supersaturations",
+      "url": "https://doi.org/10.1016/j.susc.2010.04.005",
+      "year": 2010
+    },
+    {
+      "authors": "Powers, H. E. C.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Sucrose Crystallization",
+      "url": "https://doi.org/10.1038/205796a0",
+      "year": 1965
+    },
+    {
+      "authors": "Astolfi-Filho, Z.; Souza, A. C.; Reipert, E. C. D.; Telis, V. R. N.",
+      "database": "scielo",
+      "source": "Food Science and Technology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Encapsulation of passion fruit juice by co-crystallization with sucrose: crystallization kinetics and physical properties",
+      "url": "https://doi.org/10.1590/S0101-20612005000400027",
+      "year": 2005
+    },
+    {
+      "authors": "Queiroz, M. B.; Kieckbusch, T. G.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Food Technology",
+      "source_site": "https://www.scielo.br/",
+      "title": "Optimization of the crystallization process in a continuous beater for fondants",
+      "url": "https://doi.org/10.1590/s1981-67232012005000024",
+      "year": 2012
+    },
+    {
+      "authors": "Gonzales, P. E. M.; Peloso, M. A. S.; Olivo, J. E.; Andrade, C. M. G.",
+      "database": "mdpi",
+      "source": "Processes",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Fed-Batch Sucrose Crystallization Model for the B Massecuite Vacuum Pan, Solution by Deterministic and Heuristic Methods",
+      "url": "https://doi.org/10.3390/pr8091145",
+      "year": 2020
+    },
+    {
+      "authors": "Hartge, H. M.; Floeter, E.; Vilgis, T. A.",
+      "database": "aip publishing",
+      "source": "Physics of Fluids",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Crystallization in highly supersaturated, agitated sucrose solutions",
+      "url": "https://doi.org/10.1063/5.0150227",
+      "year": 2023
+    },
+    {
+      "authors": "Schugmann, M.; Foerst, P.",
+      "database": "mdpi",
+      "source": "Pharmaceutics",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Tailoring Crystallization Kinetics in Thin Sucrose Films during Convective Drying: Impact of Temperature and Humidity on Onset, Growth, and Nucleation Rate",
+      "url": "https://doi.org/10.3390/pharmaceutics16101260",
+      "year": 2024
+    },
+    {
+      "authors": "Price, H. C.; Mattsson, J.; Murray, B. J.",
+      "database": "royal society of chemistry",
+      "source": "Physical Chemistry Chemical Physics",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Sucrose diffusion in aqueous solution",
+      "url": "https://doi.org/10.1039/C6CP03238A",
+      "year": 2016
+    },
+    {
+      "authors": "Ahn, B.; Bosetti, L.; Mazzotti, M.",
+      "database": "acs publications",
+      "source": "Crystal Growth and Design",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Secondary Nucleation by Interparticle Energies. II. Kinetics",
+      "url": "https://doi.org/10.1021/acs.cgd.1c00928",
+      "year": 2022
+    },
+    {
+      "authors": "Nanev, C. N.",
+      "database": "iucr",
+      "source": "Journal of Applied Crystallography",
+      "source_site": "https://journals.iucr.org/",
+      "title": "On some aspects of crystallization process energetics, logistic new phase nucleation kinetics, crystal size distribution and Ostwald ripening",
+      "url": "https://doi.org/10.1107/S1600576717007105",
+      "year": 2017
+    },
+    {
+      "authors": "Alexandrov, D. V.",
+      "database": "royal society",
+      "source": "Philosophical Transactions of the Royal Society A",
+      "source_site": "https://royalsocietypublishing.org/",
+      "title": "From nucleation and coarsening to coalescence in metastable liquids",
+      "url": "https://doi.org/10.1098/rsta.2019.0247",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A wooden stick hangs in a jar of clear syrup. After one week, its crystals are smaller than expected. The jar wall, meanwhile, wears a sparkling white crust. A gritty layer also covers the bottom of the jar. The obvious verdict is that crystallisation failed. That verdict confuses the desired location with the total amount formed. Sucrose may have left the solution in large quantity. It simply chose several competing surfaces instead of one favoured stick. This article audits that choice with explicit masses and areas. Every scenario value is an invented declared composite for teaching. No jar was prepared, weighed, photographed or tasted for this analysis. The composite nevertheless uses realistic solubility and internally consistent arithmetic. Its purpose is to separate three questions often merged together. How much sucrose could crystallise at equilibrium? How much crystal actually formed in the stated interval? Where did that formed crystal accumulate? [1]\n\nSucrose is unusually soluble in water, even at room temperature. Published solubility data cover pure and impure aqueous solutions across wide temperatures [1]. Heating therefore lets a syrup carry far more sucrose than cold water permits. Cooling that syrup creates supersaturation, the driving force for crystal formation. Supersaturation alone does not guarantee crystals on a chosen object. A dissolved molecule must reach a surface and join an ordered lattice. Existing seed crystals lower the barrier for that attachment. Scratches, dust, fibres and rough glass can also provide starting sites. The stick is thus one competitor among many possible nucleation surfaces. Its seed coating gives it a strong advantage per unit area. The jar wall answers with a much larger available area. The bottom adds a third destination, helped by settling fragments. Fine suspended crystals form a fourth, easily overlooked destination.\n\nCrystal growth from sucrose solution depends strongly on supersaturation level. Khaddour and Bento measured growth kinetics at several initial supersaturations [2]. Their work also describes a metastable zone for unseeded sucrose solutions. Inside that zone, existing crystals can grow without rapid spontaneous nucleation. Beyond it, new nuclei appear much more readily throughout the liquid. A kitchen jar rarely sits at one perfectly uniform supersaturation. The wall may be cooler than the centre near a window. Evaporation concentrates the surface layer faster than the deeper syrup. Moving the jar can detach fragments and create fresh growth sites. Each disturbance changes the competition among stick, wall and bottom. A single final stick mass cannot reveal which mechanism dominated. A partition audit records all destinations before assigning blame or praise. That accounting discipline is the central contribution of this article.\n\nOlder observations already warned that sucrose crystallisation changes form with supersaturation. Powers reported spherulitic multicrystals when nucleation occurred at high supersaturation [3]. Such branching aggregates differ from large, well separated single crystals. A crust on glass may therefore signal many small growth centres. It need not mean that the syrup contained too little sugar. Nor does a heavy stick prove that supersaturation was ideal. The same stick mass could arise from different total crystal formation. It could also arise from different shares of one fixed total. Those alternatives require different remedies in a repeated demonstration. More sugar helps only when excess sucrose is genuinely limiting. Cleaner glass helps when wall nucleation steals the available excess. Longer waiting helps when residual supersaturation remains substantial. The audit below distinguishes those cases numerically rather than rhetorically.\n\nThe catalogue theme is sugar crystals growing on a stick in saturated syrup. The new angle here is competing nucleation expressed as a mass partition. Saturated is treated carefully, because the growing syrup begins supersaturated. It approaches saturation only as crystal formation removes dissolved sucrose. Evaporation pushes in the opposite direction by removing water. Temperature drift changes solubility and therefore changes the equilibrium target. Those three effects can operate during one ordinary week on a counter. Ignoring them makes the final stick mass appear mysterious. Including them produces a ledger that a student can recalculate. The ledger also exposes which inputs matter most to the conclusion. Solubility uncertainty turns out larger than balance readability. Wall area turns out more important than a small seed-mass correction. Residual supersaturation explains why the process need not be finished. This novel audit is a new approach to a familiar classroom jar.\n\nThree claims are tested in the composite audit. First, the syrup contains enough excess sucrose for a substantial stick. Second, the wall can still win the largest share through area alone. Third, suppressing wall nucleation changes location more than total formation. Each claim is checked with arithmetic stated beside its inputs. Counterfactuals hold total formed crystal constant where that assumption is declared. Sensitivity cases vary evaporation and temperature one factor at a time. The article does not present the composite as a laboratory measurement. It presents a transparent model whose assumptions can be replaced. A real class could substitute its own masses into the same equations. That reusability matters more than the particular invented gram values. The final recommendation is therefore a reporting format, not a recipe. Weigh every destination, state the water loss, and report residual supersaturation."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Solubility sets the equilibrium boundary for the whole system. Crestani and co-workers measured sucrose solubility in pure and impure solutions [1]. Their temperature range extended from 10 to 100 degrees Celsius. Impurities typical of sugarcane juice increased sucrose solubility in their experiments. Kitchen sugar is not perfectly pure, so equilibrium values carry uncertainty. The audit uses 211.4 g per 100 g of water at 25 degrees. That value is an input, not a result derived from the composite. Concentration is expressed per mass of water, not per syrup volume. This choice avoids density corrections as crystals remove sucrose from solution. Water mass changes only through declared evaporation in the model. Sucrose mass is conserved across dissolved and crystalline destinations. Those two conservation statements make the ledger auditable line by line. Any missing gram must appear as residual dissolved excess or error.\n\nSupersaturation ratio compares actual concentration with saturated concentration at one temperature. A ratio of one denotes equilibrium with solid sucrose present. Values above one favour crystal growth on suitable surfaces. Values below one favour dissolution of existing crystals. Khaddour and Bento found birth-and-spread growth behaviour in their range [2]. They estimated a metastable zone from a ratio of 1 to 1.2. Primary homogeneous nucleation was expected beyond that zone in unseeded solution. The composite begins at a ratio of 1.135 after cooling. It therefore sits inside that reported metastable interval. Seeded growth should be possible without inevitable bulk nucleation. Yet real jars contain surfaces, particles and thermal gradients. Those features can trigger heterogeneous nucleation below a homogeneous threshold. The metastable zone is a guide, not a guarantee of cleanliness. [2]\n\nIndustrial sucrose crystallisation makes the same competition explicit and measurable. Co-crystallisation concentrates sucrose syrup until supersaturation, then induces nucleation by agitation [4]. Astolfi-Filho and co-workers followed that process with passion fruit juice. Their product was a porous conglomerate of sucrose microcrystals. Agitation there was a tool for creating many small crystals quickly. A rock-candy jar wants nearly the opposite outcome. Stillness favours fewer centres and larger crystals on the stick. The comparison clarifies why shaking a jar is counterproductive. Mechanical disturbance can generate fragments that become secondary centres. Those fragments may settle, stick to glass or remain suspended. Each new centre claims part of a finite excess of sucrose. Location control is therefore partly a nucleation-count problem. [4]\n\nFondant production also depends on controlling crystal number and size. Queiroz and Kieckbusch optimised crystallisation in a continuous fondant beater [5]. Formulation, temperature, equipment geometry and beating speed affected texture. Their fondant contained many small sucrose crystals in saturated liquid. A smooth fondant succeeds precisely because crystals stay tiny and numerous. A crystal stick succeeds when fewer crystals grow much larger. Both products obey the same solubility and mass-balance constraints. They differ in how nucleation sites are created and distributed. This contrast prevents a common classroom misreading of crystal mass. More total crystal does not automatically mean larger individual crystals. Dividing one mass among more centres reduces average crystal size. The partition audit therefore reports counts beside destination masses. [5]\n\nMass and energy balances are standard tools in sugar crystallisation modelling. Gonzales and co-workers modelled a fed-batch sucrose vacuum pan [6]. Their model linked crystal mass and size to measurable process variables. A kitchen jar is far simpler than an industrial vacuum pan. It has no feed stream, vacuum control or deliberate crystal removal. Still, the accounting principle transfers directly to the smaller system. Inputs, outputs and accumulation must reconcile at every stage. Evaporation is the only declared output from the composite jar. Crystal destinations and mother liquor are the accumulation terms. Temperature enters through solubility rather than through a full energy balance. That simplification is acceptable for a theoretical teaching audit. It would not suffice for predicting an industrial crystalliser. [6]\n\nAgitation can transform a metastable sucrose solution very rapidly. Hartge, Floeter and Vilgis studied highly supersaturated agitated sucrose solutions [7]. Kneading promoted fast crystallisation in their fondant model systems. Torque changes reflected liquid concentration, conglomerate formation and particle breakage. A still jar removes most of that mechanical energy input. Diffusion and weak natural convection then control molecular transport. Crystals near a nutrient-rich region may outgrow distant competitors. Wall crystals also benefit when the glass is slightly cooler. Local supersaturation can exceed the jar-average value near that wall. A bulk ratio of 1.135 may hide such local excursions. The audit therefore treats its ratio as a jar-average descriptor. It does not claim spatial uniformity inside the syrup. [7]\n\nThin sucrose films show how drying conditions alter nucleation timing. Schugmann and Foerst varied temperature and humidity during convective drying [8]. Nucleation onset, nucleation rate and growth rate responded differently. Humidity affected onset and rate, while growth depended strongly on temperature. A jar surface resembles a slowly drying film in one respect. Evaporation concentrates the meniscus and the syrup film on glass. That film can nucleate crystals above the main liquid level. Splashes during filling create similar vulnerable patches on the wall. Covering the jar reduces evaporation but does not erase splash marks. Rinsing the wall before filling removes stray seed crystals. The audit's clean-wall counterfactual represents that combined housekeeping effect. It is a scenario, not a promised experimental outcome. [8]\n\nTransport through concentrated syrup is slow compared with dilute solutions. Price, Mattsson and Murray measured sucrose diffusion in aqueous solution [9]. At very high sucrose content, diffusion fell by orders of magnitude. Their conditions were more concentrated than the present composite syrup. The qualitative lesson still applies to a viscous supersaturated jar. Molecules do not instantly erase concentration gradients around growing crystals. A crystal depletes its neighbourhood and then waits for replenishment. Neighbouring crystals compete for the same local supply. Distance from the stick therefore matters, not only total area. Wall crystals spread across a large surface sample many neighbourhoods. Stick crystals crowd onto a narrow cylinder and share one neighbourhood. Area-normalised collection must be read with that geometry in mind. [9]\n\nSeed crystals can generate further nuclei without violent breakage. Ahn, Bosetti and Mazzotti modelled secondary nucleation by interparticle energies [10]. Interactions near seed surfaces can stabilise clusters at low supersaturation. Secondary nucleation may thus occur where primary nucleation remains unlikely. Detached or newly formed nuclei can seed the bottom and wall. This mechanism links the intended stick to its own competitors. A heavily seeded stick is beneficial, but loose seed grains are risky. Grains falling from the stick become bottom crystals instead. Grains splashed onto glass become wall crystals instead. Careful seeding therefore means adhesion as well as quantity. The composite assigns the stick a small initial seed mass. Net stick gain excludes that seed mass from formed crystal. [10]\n\nCrystal populations continue changing after the first growth stage. Nanev discussed nucleation, crystal size distribution and Ostwald ripening together [11]. During ripening, smaller crystals dissolve while larger crystals grow. The driving force is the higher solubility of very small crystals. In a one-week jar, ripening may be modest but not imaginary. Fine crystals can feed larger neighbours through the mother liquor. Destination masses measured late may differ from early formation shares. A wall crust could lose fines while its larger crystals persist. Bottom sediment could consolidate into fewer, larger grains. The audit snapshot is therefore dated at seven days. It should not be extrapolated to a month without new assumptions. [11]"
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a fixed protocol with five explicit steps. Step one defines the composite sample and its declared data inputs. Step two applies solubility criteria from the cited source values. Step three compares destinations by mass, share, area and count. Step four tests counterfactuals under stated inclusion and exclusion rules. Step five repeats the analysis under evaporation and temperature sensitivity cases. Selection of destinations follows one rule throughout the procedure. Every gram of sucrose must appear exactly once in the ledger. That rule excludes double counting between wall, bottom and fines. It also includes residual dissolved excess as a separate term. The procedure is theoretical, so no laboratory sample was handled. [6]\n\nThe composite jar is defined before any result is calculated. It contains 720 g of sucrose dissolved in 300 g of water. The syrup is cooled to 25 degrees Celsius and left still. A seeded wooden stick hangs without touching wall or bottom. Seven days pass before the destination masses are assigned. Evaporation removes 12 g of water during that week. The jar inner diameter is 8.6 cm at the syrup level. Syrup depth against the wall is 7.5 cm. The submerged stick length is 7.0 cm. Its diameter is 0.45 cm before crystal growth. Initial seed adhering to the stick weighs 0.60 g. That seed is not counted as crystal formed during the week. All values in this paragraph are invented declared composite inputs. [1]\n\nConcentration is calculated as grams of sucrose per 100 g of water. The initial value is 720 divided by 300, multiplied by 100. That gives exactly 240 g per 100 g of water. Saturated concentration at 25 degrees is taken as 211.4 g. Supersaturation ratio is 240 divided by 211.4, or 1.135. Initial mass fraction is 720 divided by 1020, or 70.6 percent. Saturated capacity before evaporation is 211.4 times 3.00. That capacity equals 634.2 g of dissolved sucrose. Equilibrium excess before evaporation is 720 minus 634.2. The result is 85.8 g available for crystal formation. This is an equilibrium ceiling, not a seven-day promise. Kinetics and residual supersaturation decide how much actually forms. [2]\n\nEvaporation changes the ceiling by removing solvent water. Twelve grams lost leaves 288 g of water in the jar. Saturated capacity becomes 211.4 multiplied by 2.88. The product is 608.832 g, reported as 608.8 g. Equilibrium crystal excess becomes 720 minus 608.832. That difference is 111.168 g, reported as 111.2 g. Evaporation therefore adds 25.4 g to the equilibrium excess. The increment equals 12 g of water times 2.114. Each gram of water lost strands about 2.11 g of sucrose. Covering the jar thus changes both rate and final ceiling. A loose cover is not a neutral detail in the audit. Water loss must be weighed or explicitly assumed. [8]\n\nFormed crystal is assigned to four destinations at day seven. The stick gains 38.4 g net of its initial seed. The wall crust contains 44.6 g of crystal. Bottom sediment contains 18.9 g of crystal. Loose fines recovered from the mother liquor weigh 3.2 g. Their sum is 105.1 g of crystal formed. Dissolved sucrose remaining equals 720 minus 105.1. That remainder is 614.9 g in 288 g of water. Its concentration is 213.5 g per 100 g of water. Residual supersaturation ratio is 213.5 divided by 211.4. The ratio is 1.010, so growth could continue slowly. Residual excess above saturation is 6.1 g. [6]\n\nShares are reported against two different denominators. The first denominator is 105.1 g of crystal actually formed. Stick share is 38.4 divided by 105.1, or 36.5 percent. Wall share is 44.6 divided by 105.1, or 42.4 percent. Bottom share is 18.9 divided by 105.1, or 18.0 percent. Fines share is 3.2 divided by 105.1, or 3.0 percent. Rounded shares sum to 99.9 percent, not exactly 100. The second denominator is 111.2 g of equilibrium excess. Against that ceiling, the stick holds 34.5 percent. The wall holds 40.1 percent of the ceiling. Residual dissolved excess accounts for the remaining 5.5 percent. Naming the denominator prevents exaggerated success claims. [6]\n\nSurface areas explain how the wall can win despite weaker seeding. Wall lateral area is pi times 8.6 times 7.5. That area is 202.6 square centimetres of wetted glass. Bottom area is pi times 4.3 squared. That area is 58.1 square centimetres. Stick lateral area is pi times 0.45 times 7.0. That area is only 9.9 square centimetres. Total audited surface is 270.6 square centimetres. The wall supplies 74.9 percent of that surface. The stick supplies only 3.7 percent of it. Seed roughness could triple effective stick area to 29.7. Even then, the wall remains almost seven times larger. Geometry is therefore a first-order variable, not a footnote. [10]\n\nMass per unit area reverses the apparent ranking of destinations. Stick collection is 38.4 g over 9.9 square centimetres. That equals 3.88 g per square centimetre. Wall collection is 44.6 g over 202.6 square centimetres. That equals 0.22 g per square centimetre. Bottom collection is 18.9 g over 58.1 square centimetres. That equals 0.33 g per square centimetre. The seeded stick collects about eighteen times the wall rate. Seeding clearly worked where the seed was placed. The problem is the enormous competing area elsewhere. A remedy should shrink or deactivate competing surfaces. Adding still more seed to the stick addresses the wrong bottleneck. [10]\n\nCrystal counts convert destination masses into average crystal sizes. The stick carries an invented count of 240 visible crystals. Average stick crystal mass is 38.4 divided by 240. That average is 0.160 g per crystal. The wall carries an invented count of 5200 crystals. Average wall crystal mass is 8.6 mg. The bottom carries 3100 crystals averaging 6.1 mg. Fines number 20000 particles averaging 0.16 mg. Sucrose crystal density is taken as 1.587 g per cubic centimetre. Cube-equivalent side lengths follow from mass divided by density. Stick crystals average about 4.7 mm per side. Wall and bottom crystals average under 2 mm. Counts are composite assumptions, clearly separated from mass conservation. [11]\n\nUncertainty is propagated for the inputs that matter most. Solubility slope near 25 degrees is approximated from tabulated values. Between 20 and 30 degrees, solubility rises by 15.6 g. That slope is 1.56 g per 100 g of water per degree. A temperature uncertainty of 2 degrees changes solubility by 3.12 g. Multiplied by 2.88, capacity uncertainty becomes 9.0 g. Evaporation uncertainty of 1 g changes capacity by 2.1 g. Balance readability of 0.1 g barely affects destination shares. Seed-mass uncertainty is likewise small beside wall mass. Temperature control therefore deserves more attention than decimal places. Reporting 111.168 g without uncertainty would imply false precision. The audit rounds equilibrium excess to 111.2 g. [1]\n\nA clean-wall counterfactual isolates location from total formation. Total formed crystal stays fixed at 105.1 g. Wall crystal falls from 44.6 g to 6.8 g. Stick crystal rises from 38.4 g to 71.2 g. Bottom crystal rises slightly to 19.4 g. Fines rise to 7.7 g in the same scenario. The four destinations still sum to 105.1 g. Stick gain increases by 32.8 g, or 85.4 percent. Not every gram denied to the wall reaches the stick. Some becomes bottom sediment or suspended fines instead. That leakage keeps the counterfactual honest and physically plausible. It remains a scenario, not a measured treatment effect. [4]\n\nSensitivity cases vary evaporation and temperature separately. With no evaporation, equilibrium excess stays at 85.8 g. Applying the same formed fraction gives 81.1 g formed. At the same stick share, stick gain would be 29.6 g. With 24 g evaporation, water falls to 276 g. Equilibrium excess then rises to 136.5 g. The same formed fraction gives 129.1 g formed. Stick gain at the same share would reach 47.2 g. Cooling to 20 degrees raises excess to 132.8 g. Warming to 30 degrees lowers excess to 87.8 g. These cases hold shares constant only to expose scale. Real shares would also shift with nucleation conditions. [3]"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that sucrose supply was never the main limit. Equilibrium excess after evaporation reached 111.2 g. Crystal actually formed reached 105.1 g in seven days. That is 94.5 percent of the equilibrium ceiling. Residual supersaturation was only 1.010 at the snapshot. Waiting longer could add at most about 6.1 g. Even perfect capture of that residue would not transform the stick. It would raise stick gain from 38.4 g to 44.5 g. The wall crust already weighed more than that hypothetical stick. Time was therefore not the principal missing ingredient. Location control was the principal missing ingredient. This distinction is the audit's most useful diagnostic output. [2]\n\nThe second result is that the wall won by area, not efficiency. It collected 44.6 g, the largest single destination mass. Yet it collected only 0.22 g per square centimetre. The stick collected 3.88 g per square centimetre. Seeding gave the stick an eighteen-fold area-normalised advantage. The wall overcame that advantage with twenty times the area. A student who weighs only the stick misses this mechanism. A student who photographs only the wall may misjudge seeding. Both measurements are needed for a fair interpretation. The stick performed well on the surface it controlled. The jar performed poorly as a location-control device. Those statements can both be true at once. [10]\n\nBottom sediment deserves separate treatment from wall crust. Its 18.9 g represents 18.0 percent of formed crystal. Some bottom crystals may have nucleated on the glass base. Others may have fallen from the stick or wall. Detached fragments carry their history into a new destination. Final location is therefore not proof of nucleation location. Secondary nucleation and breakage blur that attribution further [10]. A time-lapse record would help separate falling from growing. Without it, the audit reports destination, not origin. That restraint prevents overclaiming a mechanism from final masses. Bottom mass still matters for the sucrose ledger. Every gram there is unavailable to the stick. [10]\n\nFines are small in mass but large in number. They weigh only 3.2 g, or 3.0 percent of formed crystal. Their invented count is 20000 particles. Average fines mass is only 0.16 mg per particle. Such particles present enormous surface area for further growth. They can also dissolve during ripening and feed larger crystals [11]. Ignoring fines because their mass is small would be shortsighted. They signal that nucleation occurred away from intended surfaces. They also cloud the mother liquor and complicate recovery. Filtering and drying fines is difficult in a school setting. Estimating them by difference is possible within the ledger. That estimate inherits every other weighing error, however. [11]\n\nResidual supersaturation explains why the jar had not finished. Dissolved concentration remained 213.5 g per 100 g of water. Saturated concentration was 211.4 g at the same temperature. The difference looks tiny beside the original concentration. Multiplied by 288 g of water, it equals 6.1 g. Small concentration differences carry substantial mass in large jars. Conversely, a large ratio in a tiny jar may mean little mass. Ratio and mass must therefore be reported together. Ratio describes driving force for further growth. Mass describes how much crystal that force can still deliver. Confusing the two leads to poor waiting-time decisions. The composite had force remaining, but not much mass. [1]\n\nEvaporation quietly enlarged the crystal budget during the week. Without evaporation, equilibrium excess would have been 85.8 g. With 12 g of water lost, excess became 111.2 g. The difference is 25.4 g of additional potential crystal. That increment exceeds the entire bottom sediment mass. It also equals two thirds of the stick gain. An uncovered jar is thus a different experiment from a covered jar. Evaporation also concentrates the surface film and meniscus. That local concentration can promote wall nucleation above the syrup line. Covering helps twice, by limiting excess and protecting the wall. A cover that sheds fibres or dust could still cause trouble. Clean covering material matters as much as covering itself. [8]\n\nTemperature drift can rival evaporation in importance. At 20 degrees, saturated capacity falls to 587.2 g. Equilibrium excess rises to 132.8 g at the same water mass. At 30 degrees, capacity rises to 632.2 g. Equilibrium excess falls to 87.8 g instead. A five-degree warming removes 23.4 g from the ceiling. That change is comparable to the evaporation effect. A jar near a sunny window may cycle through both states. Warming can dissolve the smallest crystals first. Cooling then regrows sucrose onto surviving larger centres. Such cycling acts like a crude ripening treatment [12]. It may improve crystal size while reducing total crystal mass. [12]\n\nThe clean-wall counterfactual shows the size of the location prize. Stick gain rises from 38.4 g to 71.2 g. Total formed crystal remains 105.1 g by construction. The improvement is 32.8 g, an 85.4 percent increase. Wall crystal falls by 37.8 g in that scenario. Bottom and fines together absorb 5.0 g of the difference. Leakage is expected because other surfaces remain available. Perfect transfer to the stick would be an unrealistic promise. Even with leakage, housekeeping beats adding more sugar. Extra sugar would raise supersaturation and invite more nucleation. That could enlarge the wall crust as fast as the stick. Suppressing competitors targets the diagnosed bottleneck directly. [4]\n\nAdding sugar is the remedy most likely to backfire. Higher initial concentration raises supersaturation after cooling. Beyond the metastable zone, spontaneous nucleation becomes much likelier [2]. New nuclei then appear on wall, bottom and suspended particles. Total crystal mass may rise while stick share falls. The stick could even gain mass while looking relatively worse. Judging by stick mass alone would call that outcome success. Judging by partition would reveal poorer location control. A demonstration aiming at large stick crystals should protect selectivity. Moderate supersaturation plus clean surfaces serves that aim better. Industrial seeding practice follows the same selectivity principle [6]. Number of centres is controlled before growth is encouraged. [6]\n\nAgitation is another remedy that serves the opposite goal. Fondant makers beat supersaturated syrup to create many microcrystals [5]. Hartge and co-workers showed rapid crystallisation under kneading [7]. Shaking a crystal jar borrows that fondant mechanism accidentally. Fragments multiply, fines increase and large crystals suffer. Gentle movement for photography can still detach weak crystals. Each detached fragment becomes a bottom or suspended competitor. The audit therefore treats stillness as an experimental condition. It should be recorded, not assumed from good intentions. A jar moved daily for inspection is not an undisturbed jar. Inspection through glass avoids that disturbance. [7]\n\nDiffusion limits how quickly distant sucrose reaches the stick. Concentrated sucrose solutions show strongly reduced molecular mobility [9]. An illustrative diffusion coefficient of 1e-11 square metres per second gives scale. Over seven days, the diffusion length is about 2.5 mm. At 1e-10, the length rises to about 7.8 mm. These are declared scale estimates, not measured composite properties. Either value is small beside the 8.6 cm jar diameter. Natural convection must assist transport across the jar. Thermal gradients can drive that convection unevenly. Wall crystals sit beside the very surface creating those gradients. Transport geometry again favours distributed wall growth. [9]\n\nAverage crystal size tells a different story from destination mass. Stick crystals average 4.7 mm in cube-equivalent side. Wall crystals average about 1.8 mm per side. Bottom crystals average about 1.6 mm per side. The stick therefore produced the largest individual crystals. It simply did not produce the largest total mass. A display judged by crystal size might call the stick successful. A yield judged by stick mass might call it disappointing. The audit keeps size, count and mass as separate outcomes. That separation mirrors industrial crystal size distribution practice [6]. Mean size without count hides how mass was divided. Count without mass hides how much sucrose each centre captured. [6]\n\nOstwald ripening could change the partition after day seven. Small fines have higher effective solubility than large crystals [11]. They may dissolve and redeposit onto stick or wall crystals. Total crystal mass would stay near the equilibrium ceiling. Destination shares could nevertheless drift over time. A later snapshot might credit the stick with recycled fines. That gain would reflect ripening, not original nucleation selectivity. Comparing jars at different ages would then mislead. Fixed harvest time is essential for fair partition comparisons. Temperature cycling would accelerate the redistribution process [12]. The seven-day snapshot is a defined endpoint, not a universal state. [11]\n\nA real classroom version should weigh five quantities separately. First, weigh sugar and water before dissolving. Second, weigh the whole jar to track evaporation. Third, weigh the stick before seeding and after harvest. Fourth, scrape and weigh wall and bottom crystals separately. Fifth, estimate fines and residual dissolved excess by difference. Photograph the wall before scraping to preserve spatial evidence. Record temperature beside the jar, not across the room. Note every movement, cover removal and visible splash. Those notes explain partition shifts between student groups. Without them, groups may argue from incompatible hidden conditions. The ledger turns that argument into comparable evidence. [5]\n\nThe audit also clarifies what a better stick would require. It would need fewer competing nucleation sites, not merely more sucrose. It would need a clean wall above and below the syrup line. It would need seed that adheres firmly to the stick. It would need stillness, stable temperature and controlled evaporation. It would need moderate supersaturation inside the metastable zone [2]. It would need harvest timing fixed before ripening redistributes mass. Each requirement maps to a term in the partition ledger. That mapping makes troubleshooting systematic rather than superstitious. Change one condition, then remeasure every destination. A remedy that only moves mass to the bottom will be exposed. [2]"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The composite jar did not suffer from a shortage of sucrose. It contained 111.2 g of equilibrium crystal excess after evaporation. Crystal formed reached 105.1 g within seven days. The stick captured 38.4 g, or 36.5 percent of formed crystal. The jar wall captured 44.6 g, or 42.4 percent. Bottom sediment and fines captured most of the remainder. Residual supersaturation of 1.010 left only 6.1 g unformed. Waiting longer was therefore a weak remedy. Competing nucleation on a large wall area was the main diagnosis. Seeding worked efficiently on the small stick surface. Location control failed at the scale of the whole jar. [2]\n\nArea-normalised collection reverses the naive ranking of surfaces. Stick collection reached 3.88 g per square centimetre of seeded surface. The wall collected only 0.22 g per square centimetre. That eighteen-fold difference proves the value of seeding. The wall won total mass through twenty-fold greater area. Clean-wall housekeeping could raise stick gain to 71.2 g. That counterfactual held total formed crystal constant at 105.1 g. It also allowed leakage into bottom sediment and fines. The promised improvement is therefore a scenario bound, not a guarantee. Still, it identifies the highest-value intervention clearly. Protect selectivity before increasing supersaturation or waiting time. [10]\n\nEvaporation and temperature deserve the same respect as recipe masses. Twelve grams of water loss added 25.4 g of crystal ceiling. Five degrees of warming removed 23.4 g from that ceiling. Either effect rivals the mass of an entire destination. Recording cover, temperature and jar mass is not bureaucratic excess. Those records determine what equilibrium target the jar pursued. Without them, stick masses from different jars cannot be compared fairly. With them, disagreements become testable partition differences. That is the standard this audit recommends for classroom crystallisation. [8]\n\nSugar crystals on a stick remain an excellent investigation theme. Their apparent simplicity hides nucleation, growth, transport and ripening. A mass partition audit makes each hidden process visible in grams. It also teaches denominator discipline and uncertainty awareness. Students learn that success depends on the chosen outcome measure. Largest crystals, largest stick mass and largest total formation differ. The wall crust is not merely a failed candy coating. It is quantitative evidence about competing surfaces in supersaturated syrup. Reporting every destination turns that evidence into chemistry. [11]\n\nThe final ledger can be stated in one breath. Excess sucrose was plentiful, formed crystal was plentiful, and selectivity was scarce. The stick captured 38.4 g while the wall captured 44.6 g. Bottom sediment took 18.9 g and fines took 3.2 g. Residual dissolved excess retained 6.1 g above saturation. Those five numbers sum to the 111.2 g equilibrium ceiling. They also explain why adding sugar would not repair the display. More excess would feed every competing surface in the jar. Cleaner glass, firmer seed and steadier temperature address the real bottleneck. That is the practical conclusion of the mass partition audit. [6]\n\nFor teaching, the partition format is as valuable as the result. Students must name denominators, separate size from mass, and declare assumptions. They must also distinguish equilibrium ceilings from seven-day outcomes. Those habits transfer far beyond sucrose and saturated syrup. They apply wherever a desired product competes with side destinations. The jar wall simply makes that competition impossible to ignore. [12]"
+    }
+  ],
+  "slug": "sugar-crystal-stick-jar-wall-competing-nucleation-mass-partition-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite crystal partition after seven days in saturated sucrose syrup.",
+      "rows": [
+        [
+          "Destination",
+          "Crystal mass (g)",
+          "Share of formed crystal (%)",
+          "Share of equilibrium excess (%)"
+        ],
+        [
+          "Stick, net of seed",
+          "38.4",
+          "36.5",
+          "34.5"
+        ],
+        [
+          "Jar wall",
+          "44.6",
+          "42.4",
+          "40.1"
+        ],
+        [
+          "Bottom sediment",
+          "18.9",
+          "18.0",
+          "17.0"
+        ],
+        [
+          "Loose fines",
+          "3.2",
+          "3.0",
+          "2.9"
+        ],
+        [
+          "Total formed",
+          "105.1",
+          "99.9 by rounding",
+          "94.5"
+        ],
+        [
+          "Residual dissolved excess",
+          "6.1",
+          "not formed",
+          "5.5"
+        ]
+      ],
+      "source": "Declared invented composite; calculations stated in the Approach section."
+    },
+    {
+      "caption": "Declared invented composite surface areas and area-normalised crystal collection.",
+      "rows": [
+        [
+          "Surface",
+          "Area (cm2)",
+          "Crystal mass (g)",
+          "Collection (g per cm2)"
+        ],
+        [
+          "Seeded stick",
+          "9.9",
+          "38.4",
+          "3.88"
+        ],
+        [
+          "Jar wall",
+          "202.6",
+          "44.6",
+          "0.22"
+        ],
+        [
+          "Jar bottom",
+          "58.1",
+          "18.9",
+          "0.33"
+        ],
+        [
+          "Clean-wall scenario stick",
+          "9.9",
+          "71.2",
+          "7.19"
+        ],
+        [
+          "Clean-wall scenario wall",
+          "202.6",
+          "6.8",
+          "0.03"
+        ]
+      ],
+      "source": "Declared invented composite geometry; calculations stated in the Approach section."
+    }
+  ],
+  "title": "The Wall Stole the Candy: A Competing Nucleation and Mass Partition Audit for Sugar Crystals Growing on a Stick in Saturated Syrup"
+}
