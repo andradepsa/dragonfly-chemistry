@@ -1,0 +1,271 @@
+{
+  "abstract": "Peeling lead paint in an old school classroom can leave one contaminated floor patch beside three much cleaner patches. The objective of this article is to audit what a four-wipe composite dust sample hides in that uneven pattern. The method is a declared invented composite scenario with checkable arithmetic. Four floor wipes each cover one square foot. Their lead loadings are 17, 1, 1 and 1 micrograms per square foot. The composite result, blank correction, area weighting, uncertainty and worst-case bound are calculated explicitly. The results show a composite mean of exactly 5.0 micrograms per square foot. That value sits at the current United States floor action level used here as a reference line. Yet the hot patch alone reaches 3.4 times that line and supplies 85 percent of the collected lead mass. A composite mean above 1.25 micrograms per square foot cannot guarantee that every individual patch stays at or below 5. The conclusion is that compositing is defensible as a screening step, not as location evidence. Individual wipes should follow whenever the composite crosses the guarantee bound or a peeling source remains visible.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all classroom, wipe, paint, blank, uncertainty and contact values are invented declared composite teaching constructions, and no school was visited or sampled.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Composite loading: L_c = (17 + 1 + 1 + 1) / 4 = 20 / 4 = 5.0 micrograms per square foot",
+    "Hot patch share: 17 / 20 x 100 = 85 percent of collected lead mass",
+    "Guarantee bound: L_c <= 5 / 4 = 1.25 micrograms per square foot ensures every patch is at or below 5",
+    "Unequal area weighting: (17 x 0.5 + 1 + 1 + 1) / 3.5 = 11.5 / 3.5 = 3.29 micrograms per square foot",
+    "Blank correction: (20 + 4 x 0.4) / 4 = 5.4 uncorrected, and 21.6 - 1.6 = 20.0 micrograms corrected",
+    "Paint inventory: 1.2 mg per square centimetre x 8000 square centimetres = 9600 mg = 9.6 g of lead",
+    "Windowsill analogue: (133 + 9 + 9 + 9) / 4 = 160 / 4 = 40 micrograms per square foot"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "lead paint",
+    "composite dust wipe",
+    "hot spot dilution",
+    "classroom dust",
+    "action level",
+    "clearance sampling"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:59:57Z",
+  "references": [
+    {
+      "authors": "U.S. Environmental Protection Agency",
+      "database": "epa",
+      "source": "U.S. Environmental Protection Agency",
+      "source_site": "https://www.epa.gov/",
+      "title": "Hazard Standards and Clearance Levels for Lead in Paint, Dust and Soil (TSCA Sections 402 and 403)",
+      "url": "https://www.epa.gov/lead/hazard-standards-and-clearance-levels-lead-paint-dust-and-soil-tsca-sections-402-and-403",
+      "year": 2024
+    },
+    {
+      "authors": "U.S. Environmental Protection Agency",
+      "database": "epa",
+      "source": "U.S. Environmental Protection Agency",
+      "source_site": "https://www.epa.gov/",
+      "title": "Technical Bulletin: Composite Dust Wipe Samples, EPA 747-F-00-004",
+      "url": "https://19january2021snapshot.epa.gov/sites/static/files/documents/composite.pdf",
+      "year": 2000
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Lead poisoning",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health",
+      "year": 2024
+    },
+    {
+      "authors": "Centers for Disease Control and Prevention",
+      "database": "cdc",
+      "source": "Centers for Disease Control and Prevention",
+      "source_site": "https://www.cdc.gov/",
+      "title": "About Childhood Lead Poisoning Prevention",
+      "url": "https://www.cdc.gov/lead-prevention/about/index.html",
+      "year": 2024
+    },
+    {
+      "authors": "Lanphear, B. P.; Matte, T. D.; Rogers, J.; Clickner, R. P.; Dietz, B.; Bornschein, R. L.; Succop, P.; Mahaffey, K. R.; Dixon, S.; Galke, W.; Rabinowitz, M.; Farfel, M.; Rohde, C.; Schwartz, J.; Ashley, P.; Jacobs, D. E.",
+      "database": "elsevier",
+      "source": "Environmental Research, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The contribution of lead-contaminated house dust and residential soil to children's blood lead levels: A pooled analysis of 12 epidemiologic studies",
+      "url": "https://doi.org/10.1006/enrs.1998.3859",
+      "year": 1998
+    },
+    {
+      "authors": "Lanphear, B. P.; Hornung, R.; Khoury, J.; Yolton, K.; Baghurst, P.; Bellinger, D. C.; Canfield, R. L.; Dietrich, K. N.; Bornschein, R.; Greene, T.; Rothenberg, S. J.; Needleman, H. L.; Schnaas, L.; Wasserman, G.; Graziano, J.; Roberts, R.",
+      "database": "semantic scholar",
+      "source": "Environmental Health Perspectives",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Low-level environmental lead exposure and children's intellectual function: An international pooled analysis",
+      "url": "https://doi.org/10.1289/ehp.7688",
+      "year": 2005
+    },
+    {
+      "authors": "Dixon, S.; Wilson, J.; Galke, W.",
+      "database": "taylor francis",
+      "source": "Journal of Occupational and Environmental Hygiene, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Friction and impact surfaces: Are they lead-based paint hazards?",
+      "url": "https://doi.org/10.1080/15459620701655770",
+      "year": 2007
+    },
+    {
+      "authors": "Gulson, B.; Anderson, P.; Taylor, A.",
+      "database": "elsevier",
+      "source": "Environmental Research, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Surface dust wipes are the best predictors of blood leads in young children with elevated blood lead levels",
+      "url": "https://doi.org/10.1016/j.envres.2013.06.002",
+      "year": 2013
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM International",
+      "source_site": "https://www.astm.org/",
+      "title": "ASTM E1728/E1728M-20 Standard Practice for Collection of Settled Dust Samples Using Wipe Sampling Methods for Subsequent Lead Determination",
+      "url": "https://store.astm.org/e1728-03.html",
+      "year": 2020
+    },
+    {
+      "authors": "U.S. Department of Housing and Urban Development",
+      "database": "hud",
+      "source": "U.S. Department of Housing and Urban Development",
+      "source_site": "https://www.hud.gov/",
+      "title": "Guidelines for the Evaluation and Control of Lead-Based Paint Hazards in Housing, 2012 Edition",
+      "url": "https://www.hud.gov/contactus/lead-based-paint-guidelines",
+      "year": 2012
+    },
+    {
+      "authors": "Agency for Toxic Substances and Disease Registry",
+      "database": "atsdr",
+      "source": "Agency for Toxic Substances and Disease Registry",
+      "source_site": "https://www.atsdr.cdc.gov/",
+      "title": "Toxicological Profile for Lead",
+      "url": "https://www.atsdr.cdc.gov/toxguides/toxguide-13.pdf",
+      "year": 2020
+    },
+    {
+      "authors": "Joseph, O.; Jandev, V.; Zhang, Z.; Kwon, D.; Cho, B.; Sammanasu, D.; Wicks, A.; Lieberman, M.",
+      "database": "royal society of chemistry",
+      "source": "Analytical Methods, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Adhesive tape for spatially resolved and sensitive detection of lead in dust using XRF",
+      "url": "https://doi.org/10.1039/d5ay01275a",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A peeling painted wall announces itself with curled flakes and a pale scar. The more consequential residue is often the dust that cannot be seen. Lead compounds once gave paint durability, opacity and colour. When that film cracks, rubs or separates from plaster, fragments and fine particles migrate to floors, sills and troughs [1]. A classroom concentrates the concern because children touch surfaces, drop objects and place hands near their mouths. The hazard therefore depends not only on how much lead the paint contains. It also depends on where the released dust settles and which patch a child actually contacts.\n\nDust wipe sampling turns that invisible residue into a mass per unit area. A moistened wipe is drawn over a measured surface, sealed, digested and analysed for lead. The laboratory reports a mass, and the sampler divides by the wiped area. Regulators can then compare the loading with a numerical action level [1]. In the United States rule finalised in 2024, the post-abatement action levels became 5 micrograms per square foot for floors, 40 for window sills and 100 for window troughs. The same rule separated hazard identification from action. Any reportable lead level from a recognised laboratory can identify a dust-lead hazard, while the action levels guide cleanup decisions [1].\n\nComposite sampling changes the question before chemistry begins. Instead of analysing each wipe separately, the laboratory digests two or more wipes together and returns one result [2]. Federal guidance has long allowed composites of the same surface type, commonly with no more than four wipes. The attraction is obvious. One digestion and one instrumental run can replace four, reducing cost and turnaround time. The loss is equally clear. The single number no longer says which location carried the lead, and a high patch can be diluted by cleaner neighbours [2].\n\nThis article examines that dilution with a deliberately simple classroom pattern. The problem is not whether the arithmetic mean is calculated correctly. It is whether a correct mean can support the wrong practical inference. Three floor patches are nearly clean, while the patch below the peeling wall is heavily loaded. A composite returns a borderline value. A reader who treats that value as a description of every patch would miss the only place needing focused recleaning. The novel contribution is a transparent audit rule that separates screening from clearance and states exactly when individual results become necessary.\n\nHealth context explains why spatial detail matters. The World Health Organization states that no level of lead exposure is known to be without harmful effects [3]. Young children absorb a larger fraction of ingested lead than adults and face risks to brain development. The United States Centers for Disease Control and Prevention uses a blood lead reference value of 3.5 micrograms per decilitre for children. That value identifies children with higher exposure than most peers; it is not a safety threshold [4]. A floor average cannot be converted directly into a child's blood lead level. Still, hiding a contact patch behind cleaner patches weakens the chain from measurement to prevention.\n\nThe catalogue theme behind this study is lead paint peeling from an old school wall. The new angle is the four-wipe composite as a dilution device. Earlier treatments often ask whether dust exceeds a limit or whether cleaning worked. Here the central object is the denominator. Four equal areas enter one tube, so the hot patch receives one quarter of the weight in the final mean. That weighting is mathematically fair for estimating average loading across the sampled area. It is not fair for locating a hazard, assigning recleaning or proving that each occupied patch meets an action level.\n\nThree questions organise the audit. First, how large can one patch become while a four-wipe composite still reports the floor action level? Second, how do unequal wiped areas, blanks and analytical uncertainty move that answer? Third, what composite value would guarantee, without extra assumptions, that no individual patch exceeds the action level? These questions have exact answers under declared inputs. They also expose the boundary where exact arithmetic stops and professional judgement must begin.\n\nAll classroom numbers in this article are invented composite teaching values. No school was visited, no wipe was collected and no laboratory result is reported. The regulatory reference values and sampling principles come from cited public sources. The invented pattern is chosen because its arithmetic is easy to verify with pencil and paper. That simplicity is a feature, not a claim about typical classrooms. Real dust is patchier, wipes recover imperfectly and paint condition varies across a wall. A method that fails logically on a clean numerical pattern deserves scrutiny before it is trusted on messy evidence.\n\nA school setting sharpens the governance question behind the chemistry. Managers must decide whether to close a room, stabilise paint, reclean one corner or repeat sampling. Each action costs money and disrupts teaching. A cheap composite that points to the wrong action is not economical. It can trigger whole-room work while leaving the source patch untouched. It can also reopen a room whose average looks acceptable while one contact zone remains loaded. The audit therefore treats sampling design as part of hazard control, not as a clerical prelude to laboratory analysis [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Lead paint is a reservoir, while settled dust is a transport and contact medium. Intact paint may hold a large lead inventory with limited immediate release. Deterioration converts part of that inventory into chips and particles. Friction at windows and doors grinds painted surfaces even without visible peeling. Impact, moisture damage and renovation can accelerate release. Once particles reach the floor, shoes and cleaning tools redistribute them. Some dust is removed, some is resuspended and some collects along walls and under furniture. The resulting map is rarely uniform, which is precisely why sampling location carries information.\n\nEpidemiological research linked interior dust lead loading with children's blood lead levels decades ago. A pooled analysis of twelve studies concluded that lead-contaminated house dust was a major exposure source for children [5]. The association persisted at dust loadings below the guidance values then in use. That finding matters for composite sampling because exposure follows contact, not an abstract room average. A child crawling or playing beside a deteriorated wall encounters the local loading. Cleaner square feet across the room do not dilute the dust on that child's hands. Averaging is useful for some population questions, but it cannot erase a completed exposure pathway at one location.\n\nLow-dose toxicology strengthens the caution. An international pooled analysis of 1,333 children found inverse associations between blood lead concentration and intelligence test scores [6]. The estimated decrement was proportionally larger at lower blood lead ranges than at higher ranges. Such evidence does not imply that every detectable dust particle produces a measurable injury. It does undermine the idea that a borderline average should be read as reassuring without asking what sits underneath it. Prevention aims to interrupt sources before exposure accumulates. A sampling design that obscures the source patch works against that aim, even when its laboratory chemistry is excellent.\n\nPaint condition and surface mechanics shape where hot patches form. Dixon, Wilson and Galke studied friction and impact surfaces in homes and their relation to dust lead [7]. Windows with rubbing or binding painted parts had higher sill dust lead than comparable windows without that mechanical action. The lesson extends beyond windows. A door edge, a radiator cover or a peeling classroom wall can generate a local source term. Sampling plans that pool across a source gradient mix unlike microenvironments. Guidance restricting composites to one component type, such as floors only, reduces one kind of mixing. It does not remove gradients within the floor itself.\n\nSurface wipes also predict exposure better than some bulk measures because they sample the accessible layer. Gulson, Anderson and Taylor compared blood lead isotope ratios with dust wipes, soil, water and paint in Australian dwellings [8]. Dust wipes showed the strongest association with blood lead isotopic composition. That study does not validate any particular composite design. It does show why the wipe location is scientifically meaningful. A wipe is not merely a container for lead mass. It is a spatial observation tied to a surface that hands, knees, toys and cleaning cloths may touch.\n\nThe chemistry of the measurement begins after collection. Acid digestion dissolves lead from the wipe and dust matrix. Atomic absorption, inductively coupled plasma optical emission or mass spectrometry then quantifies lead in solution. Calibration standards, blanks, spikes and duplicates control the analytical step. Those controls can prove that the tube contained a certain lead mass within stated uncertainty. They cannot reconstruct how that mass was distributed among four wipes. Information destroyed by physical pooling cannot be recovered by a more sensitive instrument. This is an information problem before it is an analytical chemistry problem.\n\nThree quantities must therefore be kept distinct. Loading is lead mass divided by sampled area for one patch. Composite loading is total lead mass divided by total sampled area. Maximum patch loading is the largest individual value in the set. Only the second quantity is observed when wipes are pooled. The first and third remain unknown unless separate samples are analysed. Decision rules written for individual surfaces cannot automatically be applied to a composite mean. Doing so confuses an area-weighted average with a set of location-specific verdicts.\n\nThe distinction between reportable level and action level also matters. Under the current United States framework described earlier, any reportable dust lead can identify a hazard [1]. A composite containing lead would normally remain reportable, so pooling does not usually hide presence altogether. The masking problem concerns magnitude and place. A composite at the action level may look like a uniform borderline floor. In reality it may contain one patch needing urgent attention and three patches needing little. Conversely, a composite above the action level tells managers to act but not where. Both outcomes can waste effort or delay source control.\n\nAverages remain valuable when the decision itself is about average loading. Estimating total lead mass across a defined floor area is one such decision. Comparing whole-room cleaning performance over time may be another, provided locations stay fixed. Screening many rooms cheaply can also justify pooling, if positive or ambiguous results trigger follow-up. The error lies in asking one statistic to do every job. A screening mean, a clearance verdict and a recleaning map require different evidence. The audit below keeps those jobs separate and prices the information lost by pooling.\n\nSpatial statistics offers a useful vocabulary for the same point. A mean summarises central tendency, while a maximum summarises the worst observed location. Clearance decisions usually protect occupants at each location, so the maximum is often the safer statistic. Composite sampling reports neither the individual maximum nor the individual mean of maxima across rooms. It reports a pooled mean whose denominator includes clean area. Naming the statistic correctly prevents category errors. Reviewers should ask which statistic a limit was written for before accepting any comparison [2][9].\n\nChemical form adds another layer that pooling cannot resolve. Lead carbonate, lead oxides and lead chromate differ in solubility and bioaccessibility. Dust near peeling paint may carry paint-derived particles with a different composition from tracked soil dust. A total lead digestion deliberately destroys that speciation information to measure elemental lead. That is appropriate for standard loading limits. Still, when one patch dominates the mass, its particle type may dominate exposure relevance. Separate sampling at least preserves the option of later mineralogical or bioaccessibility analysis [8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built from declared invented values. A composite classroom floor is divided into four sampled patches. Each patch measures one square foot, approximately 0.0929 square metres. Patch A lies below peeling paint on the old wall. Patches B, C and D lie progressively farther from that source. Their invented loadings are 17, 1, 1 and 1 micrograms per square foot. The values are not measurements and must not be quoted as field data. They form a controlled numerical pattern for testing composite logic.\n\nSampling practice in the scenario follows recognised wipe principles. ASTM E1728 covers collection of settled dust with wipe methods for later lead determination [9]. It emphasises a known area, suitable wipe material and consistent technique. The scenario assumes those requirements are met perfectly. That assumption isolates dilution from sloppy collection. If pooling misleads even with perfect wipes, the problem cannot be blamed on the sampler. Real investigations would also record surface type, visible paint condition, template dimensions and exact locations. Photographs and a room sketch would preserve the spatial context that a pooled tube discards.\n\nClearance practice supplies the decision context. The United States Department of Housing and Urban Development guidelines describe evaluation, hazard control, cleaning and clearance as connected steps [10]. Visual inspection comes before dust sampling because visible debris or deteriorated paint can fail a room regardless of a wipe result. The scenario therefore assumes peeling paint has been stabilised and the room cleaned before sampling. Patch A still carries residual dust. The question is whether a composite result would send cleaners back to that patch or allow the room to reopen with the hot spot unaddressed.\n\nToxicological framing comes from the Agency for Toxic Substances and Disease Registry profile for lead [11]. It describes dust and soil ingestion, hand-to-mouth activity and the vulnerability of young children. The audit does not estimate a dose or predict a blood lead concentration. A small hand-contact calculation appears later only to show why local loading matters. Its contact area, pickup fraction and frequency are invented and declared. It must not be used as a health risk assessment. Keeping that boundary explicit prevents a teaching illustration from masquerading as exposure science.\n\nRecent analytical work shows another route to spatial resolution. Joseph and co-workers tested adhesive tape with portable X-ray fluorescence for rapid lead dust measurement [12]. Their method aimed to quantify lead near current action levels while preserving location information on site. That technology is not assumed in the scenario. It is relevant because it attacks the same weakness from the opposite direction. Instead of pooling locations to save laboratory cost, it tries to make location-specific screening faster. The comparison clarifies that spatial resolution has value worth engineering for.\n\nThe core calculation is elementary. For equal areas, composite loading equals the arithmetic mean of patch loadings. For unequal areas, each loading is weighted by its sampled area. Equivalently, total lead mass is divided by total area. The audit computes both forms and checks that they agree. It then varies one input at a time. Patch area changes, blank mass changes and the number of pooled wipes changes. Each variation answers a practical question that a sampler or reviewer might ask.\n\nUncertainty is treated in two layers. Analytical uncertainty describes how precisely the laboratory measures lead mass in the tube. Spatial variability describes how different the four patches are from one another. Pooling averages the first layer in a predictable way. It conceals the second layer almost completely. The audit assigns an invented standard uncertainty of 0.6 micrograms per square foot to each individual loading. It also computes the standard deviation of the four invented patch values. Comparing those numbers shows why a precise composite can still be a poor description of place.\n\nA worst-case bound completes the method. Lead loadings cannot be negative. Therefore one patch cannot exceed the total lead mass divided by its own area. With four equal patches and a composite mean of 5, one patch could in principle reach 20 if the other three were zero. To guarantee that no patch exceeds 5, the composite mean must be no higher than 1.25. That bound uses no distributional assumption. It is conservative, and the discussion examines when conservatism is worth its cost.\n\nThe audit also tests a windowsill analogue. Four sill wipes carry invented loadings of 133, 9, 9 and 9 micrograms per square foot. Their mean is exactly 40, the sill action level used as reference. This parallel case checks whether the dilution logic depends on the floor numbers. It does not. The same fractions and the same guarantee bound appear after rescaling. A trough analogue would behave identically with its own reference level. The general result depends on the number of pooled wipes and the decision line, not on the room furniture.\n\nSuccess criteria are stated before the results. The audit succeeds if every number can be recomputed from declared inputs. It must distinguish observed composite evidence from unobserved individual values. It must state when compositing is acceptable and when it is not. It must avoid claiming that a United States action level is a universal legal standard. Other jurisdictions may set different values or prohibit composites for clearance. The transferable product is the reasoning template, into which local limits and laboratory reporting rules can be inserted.\n\nTwo sensitivity checks guard against cherry-picking the invented pattern. First, the clean patches are raised from 1 to 3 while the hot patch stays at 17. The composite becomes 6.5, so the verdict changes although the hot patch did not. Second, the hot patch falls to 13 while clean patches stay at 1. The composite becomes 4.0, below the reference line, although the hot patch remains 2.6 times that line. These checks show that the composite verdict tracks the whole pattern, not the worst location. Any protocol using it must state that limitation in the sampling plan [2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the four floor patches at 17, 1, 1 and 1 micrograms per square foot. Each covers one square foot, so the lead masses are 17, 1, 1 and 1 micrograms. Total mass is 20 micrograms. Total sampled area is four square feet. Dividing mass by area gives 5.0 micrograms per square foot. The arithmetic mean gives the same result because the areas are equal. That composite sits exactly at the floor action level used in this audit [1]. A report containing only the composite would describe a borderline floor.\n\nThe individual pattern tells a different story. Patch A is 3.4 times the action level. Patches B, C and D are each one fifth of that level. The median patch loading is 1, and the range is 16. Patch A supplies 17 of the 20 micrograms, or 85 percent of the collected lead. A cleaning crew given the individual map would return to the wall base. A crew given only the composite might reclean the whole room lightly or debate whether exactly 5 passes. Neither response targets the source efficiently.\n\nUnit conversion does not change the conclusion. One square foot equals 0.092903 square metres. A loading of 5 micrograms per square foot equals about 53.8 micrograms per square metre. Patch A equals about 183 micrograms per square metre. Each clean patch equals about 10.8 micrograms per square metre. Metric reporting may help readers outside the United States. It cannot repair the loss of location. Dilution is a property of pooling, not of the unit system chosen for the report.\n\nThe masking capacity grows with the number of pooled wipes. Suppose three patches remain at 1 and the composite must stay at or below 5. With two wipes, the hot patch can reach 9 because 9 plus 1, divided by 2, equals 5. With four wipes, it can reach 17. With a hypothetical eight wipes, it could reach 33, although guidance commonly limits composites to four [2]. Each added clean patch buys more room for one dirty patch. Cost saving and masking capacity therefore rise together. That trade-off should be acknowledged in any sampling plan that pools.\n\nThe guarantee bound reverses the calculation. If a four-wipe composite mean is 1.25, total lead mass across four square feet is 5 micrograms. Even if every microgram came from one patch, that patch would equal 5. No individual patch could exceed the action level. If the composite mean is 2, total mass is 8 micrograms. One patch could be 8 while the others were zero, or all four could be 2. The composite alone cannot distinguish those states. The interval between 1.25 and 5 is thus an ambiguity zone for location-specific clearance.\n\nThat ambiguity zone is wide. Its upper end is four times its lower end because four wipes were pooled. A composite of 4.9 might reflect four patches near 4.9. It might also reflect one patch at 16.6 and three at 1. Both patterns sum to 19.6 across four square feet. The first pattern suggests general recleaning. The second demands focused source work. Treating both as the same borderline result discards the very information needed to choose the intervention. A screening programme can accept that loss only if follow-up sampling resolves it.\n\nBlank correction adds a smaller but instructive distortion. Imagine each wipe contributes an invented blank of 0.4 micrograms of lead. Four wipes add 1.6 micrograms to the tube. Measured total mass becomes 21.6 micrograms, and the uncorrected composite becomes 5.4. Subtracting the blank returns the result to 5.0. With individual analysis, the same blank would move a clean patch from 1.0 to 1.4. That is a 40 percent relative shift for the clean patch but only about 2.4 percent for patch A. Pooling spreads blank effects across the mean and hides where they matter most.\n\nReporting limits interact with pooling in the opposite direction. A laboratory may quantify total lead mass in a composite tube more easily than tiny masses on separate clean wipes. Pooling can therefore improve detection of presence. That benefit aligns with a reportable-level hazard framework [1]. Presence, however, is not the only decision. Once lead is known to be present, managers need magnitude by place. A method optimised for detection should not automatically become the method for clearance. The audit separates those purposes instead of letting analytical convenience decide policy.\n\nUnequal areas complicate the weighting further. Suppose patch A is sampled over only half a square foot because furniture blocks the template. Its loading remains 17, so its lead mass is 8.5 micrograms. The other three patches still contribute 1 microgram each. Total mass is 11.5 micrograms over 3.5 square feet. The composite becomes about 3.29 micrograms per square foot. The hot patch has not improved. It has simply received less weight in the denominator. A smaller template near the source can make the room look cleaner on paper.\n\nThe reverse weighting is equally possible. If patch A covers two square feet at loading 17, its mass is 34 micrograms. Adding three clean micrograms gives 37 over five square feet. The composite rises to 7.4 and clearly exceeds the action level. Area weighting is correct for estimating average loading over the sampled footprint. The problem arises when the sampled footprint is chosen unevenly around a source. Sampling design then controls the verdict through geometry. Recording each area is necessary, but recording alone does not make a pooled verdict location-specific.\n\nAnalytical uncertainty looks reassuring until spatial variability enters. Assign each patch loading an invented standard uncertainty of 0.6. For the mean of four independent measurements, standard uncertainty falls to 0.3. An expanded uncertainty with coverage factor two is 0.6. The composite would be reported as 5.0 plus or minus 0.6. That interval crosses the action level, so even the mean is not decisively below it. Yet the larger issue is elsewhere. The four patch values have a sample standard deviation of 8. Their coefficient of variation is 160 percent. Laboratory precision is tiny compared with spatial unevenness.\n\nA paint inventory calculation shows why residual dust deserves respect. Assume the peeling area is 0.8 square metres and an invented X-ray fluorescence reading gives 1.2 milligrams of lead per square centimetre. The area equals 8,000 square centimetres. Multiplying gives 9,600 milligrams, or 9.6 grams of lead in that paint film. The four wipes collected only 20 micrograms. That is about 0.00021 percent of the paint inventory. A minute release fraction can therefore sustain measurable dust loadings. Stabilising the source matters more than repeatedly averaging its residue.\n\nHand contact illustrates the local pathway without pretending to assess risk. Take an invented contact area of 50 square centimetres, equal to about 0.0538 square feet. At patch A loading, the lead present under that hand area is about 0.915 micrograms. If 10 percent transfers to skin, one contact picks up about 0.092 micrograms. Twenty such contacts would pick up about 1.83 micrograms before washing or mouthing losses. Using the composite mean of 5 instead would estimate about 0.54 micrograms. The ratio is again 3.4. Location changes the exposure illustration even when every other assumption stays fixed.\n\nThe windowsill analogue confirms the pattern at a different scale. Loadings of 133, 9, 9 and 9 average exactly 40. The hot sill is about 3.3 times the sill action level. It supplies 133 of 160 total loading units, or about 83 percent. The guarantee bound is 40 divided by 4, namely 10. A sill composite between 10 and 40 cannot prove that every sill patch is at or below 40. Friction surfaces make such gradients plausible [7]. Pooling sills from different windows is therefore especially risky when one window binds and the others move freely.\n\nCost arguments deserve a fair hearing. Suppose one laboratory analysis costs one unit and four individual analyses cost four units. Compositing saves three units, a 75 percent reduction in analytical count. If the composite mean is at or below 1.25 for floors, the guarantee bound protects every patch. No follow-up is needed for that specific clearance question. If the mean lies in the ambiguity zone, individual retesting may erase the saving. A two-stage design can still win when most rooms are very clean. It loses when borderline composites are common and each triggers four new wipes.\n\nRetesting after compositing has a practical flaw. The original wipes have been digested, so the same dust cannot be analysed separately. New wipes sample a surface that has already been wiped once. The first wiping removed part of the dust, so the second result may be lower. Cleaners may also have intervened between rounds. A follow-up map is still useful, but it is not a recovery of the original individual values. Where location evidence is likely to matter, collecting separate wipes from the start preserves options. Laboratories can hold them and analyse individually only if the composite triggers that step, subject to holding-time rules.\n\nA defensible protocol follows from the arithmetic. Use composites only within one surface type and one room or decision unit. Record every location, area and paint condition before pooling. Treat a floor composite at or below one quarter of the action level as guaranteeing individual compliance under equal areas. Treat any higher composite as a screen that requires individual wipes for clearance. Never pool a visibly source-adjacent patch with distant patches when the decision is recleaning. Report the composite as an average, never as four identical results.\n\nThe protocol also needs a visual override. Peeling paint, visible debris or a binding window should trigger source control regardless of a low composite. Clearance guidance already places visual assessment before dust sampling [10]. A numerical average must not outrank direct evidence of deterioration. Conversely, a high composite with no visible source should prompt a search for hidden friction surfaces, tracked soil or renovation residue. Numbers and inspection correct each other. Either one alone can mislead.\n\nLimitations bound the claim. The invented pattern is extreme enough to expose dilution but not a prevalence estimate. Real composite programmes may already restrict pooling, require follow-up or apply local rules stricter than the reference values used here. Wipe recovery, dust heterogeneity within one square foot and laboratory digestion efficiency add further uncertainty. The guarantee bound assumes non-negative loadings and correctly measured areas. It does not guarantee safety, because action levels are management lines rather than biological thresholds [3][4]. Within those limits, the central result is exact. A four-wipe mean cannot describe four places."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with peeling lead paint on an old school classroom wall. Its objective was to test what a four-wipe composite dust result hides. The method used declared invented loadings of 17, 1, 1 and 1 micrograms per square foot. Each patch covered one square foot. The composite mean was exactly 5.0, matching the floor action level used as a reference. That borderline average concealed a hot patch at 3.4 times the reference line. The hot patch supplied 85 percent of the collected lead mass.\n\nResults from the variations point the same way. More pooled wipes allow a larger hot patch under the same mean. Unequal areas can shrink or enlarge the composite without changing local contamination. Blank correction moves the mean modestly while affecting clean patches proportionally more. Analytical uncertainty is small beside spatial variability. The windowsill analogue reproduces the dilution at the 40 microgram reference level. None of these findings requires exotic chemistry. They follow from mass, area and the decision to pool.\n\nThe guarantee bound gives practitioners a usable rule. With four equal floor wipes, a composite at or below 1.25 proves that no patch exceeds 5. A composite between 1.25 and 5 leaves individual compliance undecided. A composite above 5 requires action but does not locate it. The same logic divides any action level by the number of pooled wipes. That simple division separates screening evidence from clearance evidence. It also prevents a correct average from being read as four identical patch results.\n\nCompositing is not condemned by this analysis. It can detect presence cheaply and estimate average loading across a defined footprint. It becomes indefensible only when asked to locate a hazard, direct recleaning or clear individual surfaces without follow-up. Separate wipes preserve the map that prevention needs. Where budgets force pooling, the ambiguity zone must trigger individual sampling. Visible peeling or friction damage should override a reassuring average every time.\n\nThe conclusion is therefore narrow and firm. In a classroom with a peeling lead paint source, one hot square foot must not be averaged into invisibility. Report the composite honestly as an average. Then sample the places separately whenever the bound is crossed. Children contact patches, not means [3][4][5].\n\nFor a school manager, the practical sequence is short. Stabilise peeling paint before trusting dust numbers. Sample source-adjacent floor separately from distant floor. Use a composite only as a screen with the guarantee bound written into the plan. Reclean the mapped hot patch, then verify that patch with its own wipe. Keep the room closed when visual deterioration persists, whatever the average says. Document areas, locations and paint condition beside every result. That sequence costs more thought than pooling four wipes into one tube. It buys the one thing prevention requires: knowledge of where the lead actually is [10][12].\n\nFor researchers, the next step is empirical rather than arithmetical. Paired individual and composite wipes from real classrooms would measure how often ambiguity zones occur. Such a study should stratify by paint condition, distance from source and surface type. It should report maxima beside means and publish the full patch distribution. It should also track recleaning success by location, not only by room. Those data would show where two-stage screening saves money without hiding hot spots. Until then, the conservative bound remains the honest bridge between a pooled number and a location-specific promise.\n\nThe wider lesson reaches beyond lead. Any pooled environmental sample can dilute a local exceedance with clean material. Water composites, soil composites and air filters all face versions of the same geometry. The remedy is not to ban pooling. The remedy is to match the statistic to the decision and to state the worst case that pooling cannot exclude. In this classroom audit, that worst case is neither rare nor exotic. It is one dirty square foot beside three clean ones, exactly where peeling paint would put it."
+    }
+  ],
+  "slug": "four-wipe-composite-lead-dust-classroom-hot-spot-dilution-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented four-wipe floor composite and the individual pattern it conceals.",
+      "rows": [
+        [
+          "Patch",
+          "Area (square feet)",
+          "Loading (micrograms per square foot)",
+          "Lead mass (micrograms)",
+          "Reading"
+        ],
+        [
+          "A below peeling wall",
+          "1",
+          "17",
+          "17",
+          "3.4 times the 5 reference line"
+        ],
+        [
+          "B near wall",
+          "1",
+          "1",
+          "1",
+          "One fifth of the reference line"
+        ],
+        [
+          "C room centre",
+          "1",
+          "1",
+          "1",
+          "One fifth of the reference line"
+        ],
+        [
+          "D far corner",
+          "1",
+          "1",
+          "1",
+          "One fifth of the reference line"
+        ],
+        [
+          "Composite",
+          "4",
+          "5.0",
+          "20",
+          "Exactly at the reference line"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no classroom was sampled."
+    },
+    {
+      "caption": "Audit variations showing how pooling, area and blanks move the composite verdict.",
+      "rows": [
+        [
+          "Variation",
+          "Calculation",
+          "Composite result",
+          "Audit meaning"
+        ],
+        [
+          "Equal areas",
+          "(17+1+1+1)/4",
+          "5.0",
+          "Hot patch diluted to the reference line"
+        ],
+        [
+          "Guarantee bound",
+          "5/4",
+          "1.25",
+          "At or below this mean no patch can exceed 5"
+        ],
+        [
+          "Hot patch half area",
+          "11.5/3.5",
+          "3.29",
+          "Smaller hot template lowers the mean"
+        ],
+        [
+          "Hot patch double area",
+          "37/5",
+          "7.4",
+          "Larger hot template raises the mean"
+        ],
+        [
+          "Blank uncorrected",
+          "21.6/4",
+          "5.4",
+          "Four 0.4 microgram blanks shift the verdict"
+        ],
+        [
+          "Windowsill analogue",
+          "(133+9+9+9)/4",
+          "40",
+          "Same dilution at the sill reference line"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; reference lines from cited United States guidance."
+    }
+  ],
+  "title": "One Hot Square Foot: A Four-Wipe Composite Lead Dust Dilution Audit for Peeling Paint in an Old School Classroom"
+}
