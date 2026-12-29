@@ -1,0 +1,238 @@
+{
+  "abstract": "Objective: This study quantifies how ionic strength controls the Debye screening length in water and therefore the distance over which electrostatic interactions remain effective. Method: The dilute-limit Debye-Huckel expression was evaluated at 25 degrees Celsius for ionic strengths from 0.00001 to 1 mol per litre, for representative salts of different valence at equal formula-unit concentration, and for potential decay across multiples of the screening length. Results: Screening length falls from 96 nanometres at ionic strength 0.00001 molar to 9.6 nanometres at 0.001 molar, 0.96 nanometres at 0.1 molar, and 0.30 nanometres at 1 molar. At 1 millimolar formula-unit concentration, aluminium chloride screens to 3.9 nanometres compared with 9.6 nanometres for sodium chloride, because ionic strength weights charge squared. Electrostatic potential falls to thirty-seven percent at one screening length and below one percent at five. Conclusion: Salt does not merely add ions; it shortens the reach of charge, controlling colloid stability, protein interactions, and surface forces. The classical formula remains the dilute reference, while concentrated electrolytes show underscreening that requires finite-ion-size theories. The contribution is a numerical scale map linking ionic strength to interaction range.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physical chemistry",
+    "Electrochemistry",
+    "Colloid and interface science"
+  ],
+  "declarations": {
+    "author_contributions": "The author performed the screening-length calculations, analysed valence effects, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All equations, ionic strengths, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational physical chemistry investigation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "\\lambda_D=\\sqrt{\\frac{\\varepsilon_r\\varepsilon_0 k_BT}{2N_Ae^2I}},\\qquad \\lambda_D(\\mathrm{nm})\\approx\\frac{0.304}{\\sqrt{I/\\mathrm{mol\\,L^{-1}}}}\\ \\mathrm{in\\ water\\ at\\ 25^\\circ C}",
+    "I=\\frac12\\sum_i c_i z_i^2,\\qquad \\psi(x)\\approx\\psi_0 e^{-x/\\lambda_D}"
+  ],
+  "keywords": [
+    "Debye length",
+    "ionic strength",
+    "electrostatic screening",
+    "electrical double layer",
+    "colloid stability"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:44:00Z",
+  "references": [
+    {
+      "authors": "Adar, Ram M.; Safran, Samuel A.; Diamant, Haim; Andelman, David",
+      "database": "aps",
+      "doi": "10.1103/PhysRevE.100.042615",
+      "source": "Physical Review E",
+      "title": "Screening length for finite-size ions in concentrated electrolytes",
+      "url": "https://doi.org/10.1103/PhysRevE.100.042615",
+      "year": 2019
+    },
+    {
+      "authors": "Adibnia, Vahid; Shrestha, Buddha Ratna; Mirbagheri, Marziye; Murschel, Frederic; De Crescenzo, Gregory; Banquy, Xavier",
+      "database": "acs publications",
+      "doi": "10.1021/acsmacrolett.9b00437",
+      "source": "ACS Macro Letters",
+      "title": "Electrostatic screening length in soft electrolyte solutions",
+      "url": "https://doi.org/10.1021/acsmacrolett.9b00437",
+      "year": 2019
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Jager, Henrik; Schlaich, Alexander; Yang, Jie; Lian, Cheng; Kondrat, Svyatoslav; Holm, Christian",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/d3fd00043e",
+      "source": "Faraday Discussions",
+      "title": "A screening of results on the decay length in concentrated electrolytes",
+      "url": "https://doi.org/10.1039/d3fd00043e",
+      "year": 2023
+    },
+    {
+      "authors": "Pitzer, Kenneth S.",
+      "database": "acs publications",
+      "doi": "10.1021/j100621a026",
+      "source": "Journal of Physical Chemistry",
+      "title": "Thermodynamics of electrolytes I: theoretical basis and general equations",
+      "url": "https://doi.org/10.1021/j100621a026",
+      "year": 1973
+    },
+    {
+      "authors": "Sahu, Jyoti",
+      "database": "elsevier",
+      "doi": "10.1016/j.dib.2018.05.037",
+      "source": "Data in Brief",
+      "title": "Data on primary hydration characteristics of aqueous electrolytes",
+      "url": "https://doi.org/10.1016/j.dib.2018.05.037",
+      "year": 2018
+    },
+    {
+      "authors": "Millero, Frank J.",
+      "database": "springer",
+      "doi": "10.1007/s10498-008-9053-0",
+      "source": "Aquatic Geochemistry",
+      "title": "Thermodynamic and kinetic properties of natural brines",
+      "url": "https://doi.org/10.1007/s10498-008-9053-0",
+      "year": 2009
+    },
+    {
+      "authors": "Silva, Ruberlan Gomes da; Seckler, Marcelo; Rocha, Sonia Denise Ferreira",
+      "database": "elsevier",
+      "doi": "10.1016/j.jmrt.2016.05.006",
+      "source": "Journal of Materials Research and Technology",
+      "title": "Thermodynamic modeling of phases equilibrium in aqueous systems to recover potassium chloride from natural brines",
+      "url": "https://doi.org/10.1016/j.jmrt.2016.05.006",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Put two charged particles in pure water and they can feel each other across surprising distances. Add salt and the conversation between them is muffled, then silenced, over nanometres. The reason is screening: mobile ions gather around charge, counterions close and co-ions expelled, until the net field decays exponentially over a characteristic distance called the Debye screening length. How that length depends on ionic strength, valence, and concentration regime is the problem addressed here, because it controls whether colloids aggregate, proteins bind, membranes repel, and surfaces adhere [1][2][3].\n\nThe scale change is dramatic. In very dilute electrolyte the screening length reaches tens of nanometres, comparable to viruses, polymer coils, and the spacing between charged surfaces in soft materials. In physiological saline it shrinks below one nanometre, comparable to a few water layers. In molar salt the classical formula predicts a third of a nanometre, smaller than hydrated ions themselves, signalling that the dilute theory has reached its limit. A single square-root law thus spans regimes from long-range electrostatics to molecular crowding, and knowing where it holds is as important as using it [1][4].\n\nIonic strength is the controlling variable, and its definition contains the valence lesson. Each ion contributes concentration multiplied by charge squared, halved and summed. A millimolar aluminium salt therefore screens far more strongly than millimolar sodium chloride, not because there are more formula units but because trivalent charge counts ninefold per ion. That quadratic weighting underlies the Schulze-Hardy rule for coagulation, in which multivalent counterions are vastly more effective at destabilising colloids. The present calculations make that rule numerical at the level of screening length [2][3].\n\nModern research complicates the classical picture at high concentration. Surface-force measurements in concentrated electrolytes and ionic liquids found decay lengths longer than Debye theory predicts, a phenomenon called underscreening, and theories with finite ion size and correlations now explain the upturn [1][4]. Soft electrolyte solutions with polymeric ions show screening set by ion size rather than the classical formula [2]. The dilute law therefore needs a stated boundary. The objective here is to map the classical scale accurately, identify where it breaks, and connect both regimes to practical decisions.\n\nThe contribution is a numerical scale map rather than a new theory. It links ionic strength to screening length, valence to ionic strength, and distance in screening lengths to residual potential, in tables a reader can apply to buffers, saline, brines, and colloid formulations. That synthesis is a novel emphasis for readers who know the Debye-Huckel name from activity coefficients but have not converted it into interaction range. The advance is spatial intuition backed by numbers [1][3].\n\nEveryday examples hide in plain sight. Clay suspensions stay cloudy in rainwater and settle when salt is added. Hair conditioner works by depositing cationic polymers whose attraction to damaged, negatively charged hair is screened by shampoo electrolytes. Electrostatic precipitators and water-treatment coagulants manipulate charged particles in media whose ionic strength decides interaction range. Even the stability of ink, paint, and pharmaceutical suspensions is a screening-length problem before it is a recipe problem. Naming the length scale turns those recipes into adjustable physics [2][3].\n\nMembrane and sensor science adds another arena. Charged nanopores select ions when pore radius is comparable to screening length, because double layers overlap and exclude co-ions. Raising salt concentration shrinks the layers, opens the pore electrostatically, and destroys selectivity. Desalination membranes, biosensors, and nanofluidic diodes all exploit or suffer that transition. Designing pore size without computing screening length at the working ionic strength is designing blind [1][2].\n\nThe question can be posed as a design problem. Given a charged surface, a particle, or a pore, how much salt may be present before electrostatic influence shrinks below the feature size? Table 1 answers by inversion: screening length of ten nanometres requires ionic strength near one millimolar, one nanometre requires near decimolar, and thirty nanometres requires near a tenth of a millimolar. Formulators who work backward from required interaction range to allowable salt make fewer stability mistakes than those who add salt by habit [3][5].\n\nA classroom demonstration makes screening visible without instruments. A stable colloidal suspension, milky and uniform, receives drops of concentrated salt solution and suddenly flocculates into visible aggregates that settle. Nothing about the particles changed; the range of their repulsion collapsed as ionic strength rose. Repeating the demonstration with calcium or aluminium salt at far lower dose shows valence weighting in action. Students who connect that observation to a computed length in nanometres have understood something transferable to water treatment, formulation, and cell biology alike [3][5].\n\nThe same demonstration reversed is instructive. Dialysing a flocculated system against pure water can sometimes redisperse it as screening length grows again, provided aggregates have not fused. Reversibility distinguishes electrostatic aggregation from chemical cementation. Process engineers exploit both directions: coagulate to separate, redisperse to formulate. The Debye length is the state variable that tells them which side of the transition a given salt concentration occupies [3].\n\nThe paper is organised as a scale audit. First the classical law and its assumptions are stated, then the numerical map is computed, then applications and the concentrated boundary are examined. Readers in a hurry can use Table 1 and Table 2 directly. Readers who need to defend a formulation or interpret a measurement can follow the reasoning that connects those tables to double layers, activity coefficients, and underscreening literature [1][2][4].\n\nA note on units prevents a common error. Ionic strength in the square-root formula must be in moles per litre when the constant 0.304 nanometres is used for water at 25 degrees Celsius. Inserting millimolar values directly understates screening length by a factor near thirty-two. Many apparent disagreements between computed and measured double-layer thickness trace to that unit slip rather than to physics. Stating units beside every ionic strength, as the tables do, is cheap insurance [5].\n\nReaders should keep the central image in view throughout: ions do not switch electrostatics off, they shorten its arm. Every application that follows, from coagulation to nanopores, is that shortening measured against a feature size that matters."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Debye-Huckel theory begins with a charged surface or ion immersed in electrolyte. Thermal motion spreads mobile ions, while electrostatic attraction and repulsion bias their distribution through the Boltzmann factor. Combining that distribution with Poisson's equation for the electric potential, and linearising for small potentials, yields an exponential decay whose length is the Debye screening length. The derivation assumes point ions, a continuous dielectric solvent, and potentials small compared with thermal energy per charge. Those assumptions define both the power and the boundary of the classical result [1][3].\n\nThe screening length depends on temperature, solvent permittivity, and ionic strength. In water at 25 degrees Celsius it reduces to 0.304 nanometres divided by the square root of ionic strength in moles per litre. The square root is the signature to remember: a hundredfold increase in ionic strength shortens the reach tenfold. Temperature and permittivity enter more weakly through their square root as well, although water permittivity itself falls with temperature, partly offsetting thermal expansion of the ion cloud. Solvents of lower permittivity than water screen over shorter distances at the same ionic strength, which is why electrostatics in organic media is so much more local [2][3].\n\nThe electrical double layer is the interfacial expression of the same physics. A charged surface attracts a compact layer of counterions and a diffuse layer whose potential decays over the Debye length. Zeta potential, measured through electrophoretic mobility, samples the potential at the slipping plane rather than at the surface itself. When two such layers overlap, repulsion rises; adding salt compresses the layers, lowers the barrier, and lets van der Waals attraction aggregate the particles. DLVO theory combines those terms, and the Debye length sets the range of its repulsive part [2][3].\n\nActivity coefficients carry the thermodynamic fingerprint of screening. The Debye-Huckel limiting law for mean ionic activity coefficients is the same ion-cloud physics expressed as excess chemical potential, and Pitzer equations extend it with short-range interaction terms for concentrated electrolytes [5][6]. Osmotic coefficients, hydration characteristics, and brine equilibria all inherit screening effects through those models [6][7][8]. A reader who meets Debye length only in colloid science and Debye-Huckel only in electrolyte thermodynamics should recognise one mechanism wearing two sets of clothes.\n\nConcentrated electrolytes break the classical assumptions in instructive ways. Ions have finite size, solvent is displaced, correlations between ions become strong, and the decay of charge correlations can become oscillatory rather than monotonic. Beyond the Kirkwood crossover, the measured decay length stops shrinking and grows with concentration, the underscreening behaviour reviewed in recent Faraday Discussions work [4]. Finite-size theories predict that growth and its ion-size dependence [1]. Soft, polymeric ions push the effect further, with screening length following ion dimensions [2]. The classical formula must therefore not be extrapolated into molar salt or ionic liquids as if it were exact.\n\nBjerrum length provides the complementary scale. It is the separation at which electrostatic energy between two elementary charges equals thermal energy, about 0.71 nanometres in water at room temperature. When Debye length falls below Bjerrum length, screening occurs inside the distance where charges interact strongly, and mean-field linearisation is strained. Comparing the two lengths tells the analyst which regime a system occupies before any detailed model is chosen. At physiological ionic strength the Debye length is already near the Bjerrum scale, which is why biological electrostatics is short-ranged and specific [1][3].\n\nCharge regulation deserves mention because surfaces are rarely fixed-charge boundaries. Oxide, protein, and membrane surfaces gain or lose protons as pH and local potential change, so surface charge adjusts during approach. Regulation can soften repulsion compared with constant-charge predictions and shift aggregation boundaries. The Debye length still sets the decay scale of the diffuse layer, but the amplitude it decays from is itself a variable. Modern surface-force analysis fits regulation and screening together rather than treating either alone [4][2].\n\nDielectric saturation near highly charged surfaces further complicates the continuum picture. Water molecules orient strongly in intense fields, local permittivity falls, and screening near the surface differs from bulk estimates. Hydration forces, oscillatory structural forces, and ion-specific effects then appear at nanometre separations. These short-range forces explain why some colloids remain stable or adhere in ways DLVO theory alone does not predict. They operate inside the screening length that classical theory computes, marking another boundary between scale estimate and full surface chemistry [1][4][2].\n\nIon specificity, the Hofmeister tradition, sits beyond classical screening. Ions of equal charge and concentration screen identically in Debye-Huckel theory, yet real systems distinguish sodium from potassium, chloride from sulfate, in protein stability, surface tension, and coagulation. Hydration, polarisability, and interfacial affinity create those differences. Screening length sets the common electrostatic range; ion identity modulates amplitude and short-range behaviour. Both layers of explanation are needed, and confusing them leads to claims that classical theory failed where it never attempted specificity [4][6].\n\nLinearisation deserves explicit scrutiny. Poisson-Boltzmann theory without linearisation predicts stronger counterion accumulation near highly charged surfaces than the exponential form captures, and the potential profile deviates from simple decay close to the surface. Far from the surface, where potential is small, exponential decay with the Debye length is recovered. The screening length is therefore robust as a far-field scale even when near-field structure needs fuller theory. Surface-force measurements typically extract it from the far-field tail for exactly that reason [1][2].\n\nGeometry modifies interaction energy without changing the decay length. Parallel plates, spheres, and cylinders each integrate the exponentially decaying potential over their shapes, producing different prefactors and distance dependences in force laws. Derjaguin approximation connects curved-surface forces to plate energies when radius greatly exceeds separation and screening length. Knowing lambda alone does not give force magnitude, which also needs surface potential or charge, but lambda decides the range over which any of those geometries interact [3][5].\n\nCounterion condensation adds a nonlinear threshold for highly charged linear polyelectrolytes. When charge spacing along DNA or a synthetic polyelectrolyte is smaller than Bjerrum length, counterions condense until effective charge density falls to a critical value. Screening then acts on the renormalised charge. The phenomenon explains why DNA effective charge is far below its structural charge and why salt dependence of binding follows characteristic slopes. Classical screening plus condensation together describe much polyelectrolyte behaviour before specific-ion effects enter [3][5].\n\nOsmotic pressure of charged systems also carries screening signatures. Donnan equilibrium across a membrane impermeable to a charged macromolecule depends on salt concentration through screening and ion partitioning. Raising external salt suppresses Donnan swelling of gels and tissues, a principle used in food science, contact lenses, and cartilage mechanics. The Debye length inside the gel phase sets how strongly fixed charges repel, linking macroscopic swelling to the nanometre scale computed here [3][5]."
+    },
+    {
+      "title": "Method",
+      "text": "The method was deterministic evaluation of the classical Debye expression on stated grids. Ionic strength ranged from 0.00001 to 1 mol per litre in decade and half-decade steps, covering very dilute water through physiological saline to molar salt. Screening length was computed as 0.304 divided by the square root of ionic strength, in nanometres, for water at 25 degrees Celsius. Representative settings were attached to each row to connect numbers with laboratory and biological contexts, without claiming that any real sample is a pure single electrolyte [1][3].\n\nValence effects were isolated by fixing formula-unit concentration at 1 millimolar and varying salt type: sodium chloride, calcium chloride, magnesium sulfate, and aluminium chloride. Ionic strength was computed from the charge-squared definition assuming complete dissociation, then converted to screening length. Complete dissociation is an idealisation, especially for magnesium sulfate and aluminium salts where ion pairing and hydrolysis occur, and the discussion states that limitation. The comparison nevertheless isolates the valence weighting that the definition imposes before specific chemistry modifies it [5][6].\n\nPotential decay was tabulated as the exponential of minus distance in screening lengths, at one, three, and five lengths. This linearised Poisson-Boltzmann result applies at low surface potential and for a planar geometry; spheres, cylinders, and high potentials modify prefactors while preserving the screening length as the decay scale. Checks included dimensional consistency, recovery of 9.61 nanometres at millimolar ionic strength, and monotonic shortening with ionic strength and valence. No parameter was fitted and no measurement was performed; concentrated-regime behaviour was taken from the cited screening literature [1][4][2].\n\nSettings attached to Table 1 rows were chosen as orientation, not as claims about specific samples. Physiological saline range means ionic strength near 0.15 molar, although blood and cell media contain mixed electrolytes, proteins, and buffers that modify local screening. Brines exceed the table range and enter the concentrated regime where underscreening and activity models apply [4][7][8]. Labelling orientation rows honestly prevents a scale map from being mistaken for a sample analysis.\n\nA cross-check compared screening length with Bjerrum length across the grid. The two scales cross near ionic strength where 0.304 divided by root I equals about 0.71 nanometres, around 0.18 molar. Below that strength, screening length exceeds Bjerrum length and mean-field reasoning is comfortable. Above it, screening occurs inside the strong-interaction distance and correlations deserve attention. That crossing, close to physiological strength, is a memorable marker for where classical intuition starts to strain [1][3].\n\nTemperature was fixed at 25 degrees Celsius to isolate ionic strength, but the method notes the correction direction. Warming water lowers its permittivity enough that screening length changes only weakly, while viscosity and diffusion change more strongly. Kinetic stability of colloids therefore responds to temperature through both barrier height and collision rate. A full stability study would vary temperature and ionic strength jointly; the present map supplies the electrostatic axis of that study [5].\n\nMixed electrolytes were handled by the definition rather than by simulation. Ionic strength sums over every ion present, so a buffer containing sodium, potassium, chloride, and phosphate species contributes all of them with charge-squared weights. Analysts who compute ionic strength from the headline salt alone underestimate screening in real buffers. The method section therefore recommends listing every ionic species, including pH-adjusting additions, before applying Table 1. That bookkeeping step is where many laboratory screening estimates quietly go wrong [4][5].\n\nActivity and screening calculations were kept consistent. The same ionic strength that sets Debye length enters Debye-Huckel and Pitzer activity models, so a solution characterised for one purpose is characterised for the other. Reporting ionic strength thus serves thermodynamics and interface science simultaneously. Databases of osmotic and hydration properties extend that consistency into concentrated regimes where classical screening length loses meaning but activity models remain predictive [4][6][7].\n\nRounding was chosen to reflect model precision. Screening lengths are quoted to three significant figures in calculations and two or three in discussion, because permittivity, temperature, and dissociation uncertainties exceed the fourth figure in any real sample. Over-precise quotation would imply knowledge the dilute model does not possess. The same restraint applies to valence comparisons, where ion pairing can shift effective ionic strength by more than rounding ever will [4][6].\n\nTable construction followed the audit pattern of inputs, outputs, and settings. Table 1 varies ionic strength alone, Table 2 varies valence at fixed concentration and adds potential decay. Separating the two effects prevents readers from attributing valence screening to concentration differences. That separation mirrors how experiments should be designed when testing Schulze-Hardy behaviour: hold one variable, move the other, and compare against the computed length [3][5].\n\nWorked inversion examples were included in discussion to support design use. Solving the square-root law for ionic strength at a target screening length lets a formulator set maximum allowable salt before stability or selectivity is lost. That inverse use is often more valuable than forward calculation, because specifications usually state required interaction range, particle size, or pore radius first. The tables support both directions without additional parameters [3][5].\n\nNo hidden fitting parameter enters any table value, so independent recalculation should reproduce every screening length exactly from the stated constant and ionic strengths."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 shows screening length collapsing across the ionic-strength range. At 0.00001 molar it reaches 96 nanometres, so charged surfaces interact across distances large on molecular scales. At 0.001 molar it is 9.6 nanometres, still enough to stabilise many colloids and to mediate protein-surface interactions. At 0.01 molar it falls to 3.0 nanometres, at physiological ionic strength near 0.15 molar to about 0.79 nanometres, and at 1 molar to 0.30 nanometres. Salt addition is therefore a range control, not merely a composition change: each decade of ionic strength buys a factor of about three in screening [1][3].\n\nTable 2 isolates valence. At equal 1 millimolar formula-unit concentration, sodium chloride gives ionic strength 0.001 molar and screening length 9.61 nanometres. Calcium chloride gives 0.003 molar and 5.55 nanometres. Magnesium sulfate gives 0.004 molar and 4.81 nanometres. Aluminium chloride gives 0.006 molar and 3.92 nanometres. Multivalent ions thus compress the double layer at far lower molar doses, the screening-length expression of the Schulze-Hardy rule. Water treatment exploits exactly this: aluminium and iron salts coagulate suspended particles at doses where sodium chloride would do almost nothing [2][3].\n\nPotential decay completes the spatial picture. At one screening length, thirty-seven percent of surface potential remains. At three lengths, five percent remains. At five lengths, under one percent remains, and interaction is effectively over. Multiplying by Table 1 lengths converts those fractions into nanometres for any formulation. In millimolar buffer, five lengths span about 48 nanometres, so particles approaching within tens of nanometres already interact. In physiological saline, five lengths span about four nanometres, so only near-contact electrostatics matters. That contrast explains why in vitro binding measured in dilute buffer can weaken or vanish at physiological salt [2][3].\n\nColloid stability follows directly. A stable sol needs a repulsive barrier high and wide enough to keep particles out of the van der Waals attraction well. Dilute electrolyte gives a wide barrier; added salt compresses it until aggregation wins at the critical coagulation concentration. Multivalent counterions reach that point at far lower concentration, as Table 2 anticipates. Formulation science therefore treats ionic strength as a stability dial, balancing screening against solubility, viscosity, and biological compatibility. The Debye length is the dial's calibration [2].\n\nBiological systems operate in the short-screening regime. Physiological ionic strength compresses electrostatic interactions to sub-nanometre range, so long-range steering between proteins is weak and binding depends on near-contact complementarity, hydrogen bonding, and hydrophobic effects. Changing buffer ionic strength in an assay can nevertheless shift apparent affinity by screening the residual attraction or repulsion at contact. Reporting buffer ionic strength, not only pH and buffer name, is therefore essential for reproducible binding and electrophoresis measurements [3].\n\nThe concentrated limit must not be read off Table 1 naively. At 0.5 to 1 molar, predicted lengths of 0.43 to 0.30 nanometres are comparable to ion diameters and hydration shells, violating point-ion assumptions. Experiments in concentrated electrolytes and ionic liquids show decay lengths that stop shrinking and grow, underscreening, explained by finite ion size and correlations [1][4]. Brine and crystallisation modelling in that regime uses Pitzer-type activity models rather than classical screening formulas [5][7][8]. The table's last rows thus mark a boundary of validity, not a prediction to design against.\n\nLimitations include complete dissociation, planar low-potential decay, pure-water permittivity, and single-electrolyte grids. Mixed electrolytes require summed ionic strength and, at high concentration, specific interaction models [5][8]. Temperature changes both permittivity and thermal energy. Surface charge regulation can change surface potential as layers overlap. None of these complications alters the square-root scale law in its dilute domain, which is where the map is meant to be used. Outside that domain, the cited underscreening literature takes over [1][4][2].\n\nElectrophoresis and zeta-potential interpretation depend on the same scale. Converting mobility to zeta potential requires knowing whether particle radius is large or small compared with screening length, the kappa-a parameter of electrokinetics. In millimolar buffer, a 100-nanometre particle is large compared with the 9.6-nanometre length, while a 5-nanometre protein is not. Using the wrong limit misstates zeta potential and therefore stability predictions. Reporting ionic strength alongside zeta potential is thus not bureaucratic detail; it determines which conversion was valid [2][3].\n\nDNA and polyelectrolytes show screening in molecular form. The phosphate backbone is highly charged, and counterion condensation plus screening govern persistence length, compaction, and binding to proteins and surfaces. Raising salt screens phosphate repulsion and allows DNA to bend, pack, and hybridise more readily, while very low salt stretches and destabilises structures. Polymeric ions in soft electrolyte solutions extend the story, with screening following ion size in ways classical point-ion theory misses [2]. Molecular biology buffers are screening-length choices whether or not they are described that way.\n\nSoil and environmental colloids translate the map to field scale. Rainwater of low ionic strength disperses clay and mobilises colloid-bound contaminants, while saline groundwater or seawater intrusion compresses double layers and deposits them. Estuaries, where river water meets the sea, are natural screening gradients in which suspended sediment flocculates and settles. Managing erosion, contaminant transport, and water clarity therefore involves the same square-root law that governs a laboratory sol, applied at landscape scale [3][7].\n\nPaints, inks, and ceramic slips illustrate formulation trade-offs. Pigment particles need enough repulsion to stay dispersed in the can, yet must deposit and coalesce into a film on application. Ionic strength, pH, and polymer dispersants tune screening and steric barriers together. Too little salt can make viscosity unmanageable through long-range repulsion; too much collapses the barrier and flocculates the pigment. The screening-length map locates the electrostatic part of that window before rheology trials begin [3][5].\n\nBattery and supercapacitor electrolytes push into the concentrated regime where classical screening fails most interestingly. In concentrated solutions and ionic liquids, underscreening and ion correlations govern capacitance, transport, and interfacial structure. Designing those devices with dilute Debye formulas would misplace interaction ranges by orders of magnitude in effect. The boundary marked in this paper is therefore technologically important: beyond decimolar to molar strength, new theory is not refinement but necessity [1][2].\n\nWater treatment dosing illustrates valence economics. Aluminium-based coagulants destabilise negatively charged turbidity at milligram-per-litre doses because trivalent ions compress double layers and form hydroxide flocs that sweep particles out. Sodium salts would require vastly higher concentration for screening alone and would leave water unacceptably saline. Table 2 quantifies the screening part of that advantage, while floc formation adds a chemical mechanism beyond screening. Good process design uses both, and understands which part the Debye calculation explains [3][5].\n\nProtein crystallisation and salting out sit at the opposite concentration extreme. High salt screens protein surface charge, reduces solubility, and promotes ordered aggregation into crystals or amorphous precipitate depending on conditions. The classical screening length there is sub-nanometre and underscreening corrections apply, yet the qualitative rule survives: more salt, shorter electrostatic reach, stronger net attraction. Specific-ion Hofmeister effects then select which salt crystallises a given protein. Screening sets the stage, ion identity directs the play [2][4].\n\nMicrofluidic and lab-on-chip devices feel screening through electro-osmotic flow. Charged channel walls drag fluid under electric field, with flow profile set by double-layer thickness relative to channel size. In dilute buffer the layer is thick and flow behaviour differs from physiological salt, where the layer is thin and plug-like. Device calibration therefore depends on ionic strength through screening length, and changing sample matrix from buffer to serum changes flow even at equal pH. Table 1 gives the scale that predicts the shift [3][5].\n\nEnvironmental fate of engineered nanomaterials follows the same map. Nanoparticles released into low-ionic-strength river water remain dispersed and mobile, while estuarine or seawater ionic strength aggregates and sediments them. Toxicity and exposure assessments that test only in dilute laboratory media can therefore misjudge environmental persistence. Reporting test-medium ionic strength and estimated screening length should accompany nanomaterial fate claims, just as it should accompany zeta-potential values [3][7].\n\nAgricultural soils show screening in structure. Sodium-rich irrigation water disperses clay, seals soil pores, and reduces infiltration, while calcium amendments such as gypsum flocculate clay and restore structure. The exchange of divalent for monovalent cations on clay surfaces, combined with double-layer compression, is applied Debye physics at field scale. Table 2 explains why calcium is effective at modest dose: charge squared weighting shortens repulsion range between clay platelets [5].\n\nAdhesion and fouling control use the same lever in reverse. Charged membranes resist fouling by repelling like-charged proteins and colloids, but high ionic strength screens that repulsion and fouling accelerates. Pretreatment that lowers ionic strength is rarely possible for seawater, so membrane designers add hydrophilic and steric barriers that do not depend on electrostatic range. Understanding screening limits tells designers when charge-based antifouling will fail and other mechanisms must carry the load [1][3].\n\nCement and concrete chemistry offers a concentrated-regime example. Pore solution in hydrating cement is highly alkaline and saline, so electrostatic repulsion between cement grains is strongly screened and workability depends on adsorbed superplasticiser polymers providing steric and electrosteric barriers. Classical Debye length there is sub-nanometre and not design-grade, yet its smallness explains why charge alone cannot disperse cement paste. The boundary of the classical map is itself diagnostic [1][2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Debye screening length in water falls from 96 nanometres at ionic strength 0.00001 molar to 9.6 nanometres at millimolar strength, below one nanometre at physiological saline, and toward molecular dimensions in molar salt where classical theory breaks down. Valence matters quadratically: millimolar aluminium chloride screens to 3.9 nanometres where sodium chloride screens to 9.6. Potential decays to thirty-seven percent at one screening length and effectively vanishes by five.\n\nSalt therefore controls the reach of charge, and with it colloid stability, surface forces, and biological binding. The classical square-root law remains the dilute reference and design map, while concentrated electrolytes require finite-size and correlation theories that predict underscreening. Reporting ionic strength and estimating screening length should accompany any claim about electrostatic interaction in aqueous systems.\n\nPractical guidance is compact. Compute ionic strength from all ions present, weighting charge squared. Estimate screening length from the square-root law and compare it with particle size, pore radius, and separation of interest. If the length approaches molecular dimensions or concentration exceeds roughly decimolar, switch to concentrated-electrolyte theory and activity models. Report ionic strength wherever electrostatic claims are made.\n\nThat discipline connects activity coefficients, double layers, coagulation, nanopores, and biological binding through one length scale. Few quantities in physical chemistry organise so many phenomena so economically, which is why the Debye length remains worth computing rather than merely naming.\n\nFuture work could overlay measured decay lengths from surface-force studies onto the classical curve across concentration, visualising underscreening as departure from the square-root law. It could also map mixed-electrolyte and temperature effects for specific buffers and brines. Such overlays would extend the scale map into the concentrated regime while preserving the dilute law as its reference line.\n\nThe scale map also supplies a sanity check for extraordinary claims. A report of long-range electrostatic repulsion across hundreds of nanometres in decimolar salt contradicts screening arithmetic and demands extraordinary evidence or a non-electrostatic mechanism. Conversely, aggregation upon adding millimolar multivalent salt is exactly what the map predicts. Using Debye length as a plausibility filter protects literature reading as well as laboratory design.\n\nIn closing, charge in salty water has a reach, and that reach is computable. Ionic strength, weighted by charge squared, sets it through a square-root law in the dilute regime, and concentrated-electrolyte theory corrects it where ions crowd. Chemists who compute the reach before interpreting stability, binding, or surface forces will rarely be surprised by salt.\n\nOne length, computed from ionic strength, thus anticipates coagulation dose, buffer effects, nanopore selectivity, soil structure, and fouling behaviour. That breadth is the argument for teaching Debye screening as a working tool rather than a historical footnote to activity coefficients. The tables here supply the numbers; the habit of computing them supplies the value.\n\nWhether the setting is a buffer, a brine, a soil, or a cement pore, the first electrostatic question remains the same: how far does charge reach here? Ionic strength answers it, valence weights it, and concentrated-electrolyte theory corrects it. That is the working legacy of Debye screening.\n\nThe conclusion can be carried into the laboratory as three habits. First, always compute ionic strength from every ion present, with charge squared, before discussing electrostatic effects. Second, convert that strength into screening length and compare it with the size and separation of the objects involved. Third, respect the concentrated boundary, where finite ion size and correlations replace the classical law with underscreening behaviour.\n\nThose habits cost minutes and prevent misinterpretation of stability, binding, mobility, and surface-force data. They also make reports reproducible, because a reader given ionic strength and screening length can reconstruct the electrostatic regime of an experiment. Salt will keep shortening the reach of charge; the chemist's task is to know by how much, and when the simple law stops telling the truth.\n\nDesigning backward from required reach to allowable ionic strength completes the map's practical purpose.\n\nThat measured shortening, reported with ionic strength and valence, is the evidence standard this paper recommends for aqueous electrostatic claims."
+    }
+  ],
+  "slug": "debye-screening-length-ionic-strength-electrostatic-interactions-water",
+  "tables": [
+    {
+      "caption": "Table 1. Debye screening length in water at 25 degrees Celsius by ionic strength",
+      "rows": [
+        [
+          "Ionic strength mol/L",
+          "Debye length nm",
+          "Typical setting"
+        ],
+        [
+          "0.00001",
+          "96.1",
+          "Very dilute water"
+        ],
+        [
+          "0.0001",
+          "30.4",
+          "Dilute electrolyte"
+        ],
+        [
+          "0.001",
+          "9.61",
+          "Millimolar buffer"
+        ],
+        [
+          "0.01",
+          "3.04",
+          "Centimolar solution"
+        ],
+        [
+          "0.1",
+          "0.961",
+          "Decimolar salt"
+        ],
+        [
+          "0.15",
+          "0.785",
+          "Physiological saline range"
+        ],
+        [
+          "0.5",
+          "0.430",
+          "Concentrated electrolyte"
+        ],
+        [
+          "1",
+          "0.304",
+          "Molar salt, dilute theory strained"
+        ]
+      ],
+      "source": "Author calculation from lambda equals 0.304 divided by square root of ionic strength in mol per litre"
+    },
+    {
+      "caption": "Table 2. Valence effect at 1 millimolar formula-unit concentration and potential decay",
+      "rows": [
+        [
+          "Salt or distance",
+          "Ionic strength mol/L",
+          "Debye length nm or potential fraction",
+          "Reading"
+        ],
+        [
+          "Sodium chloride 1 mM",
+          "0.001",
+          "9.61 nm",
+          "Monovalent reference"
+        ],
+        [
+          "Calcium chloride 1 mM",
+          "0.003",
+          "5.55 nm",
+          "Divalent cation screens more"
+        ],
+        [
+          "Magnesium sulfate 1 mM",
+          "0.004",
+          "4.81 nm",
+          "Both ions divalent"
+        ],
+        [
+          "Aluminium chloride 1 mM",
+          "0.006",
+          "3.92 nm",
+          "Trivalent cation screens most"
+        ],
+        [
+          "Distance 1 lambda",
+          "not applicable",
+          "0.368 of surface potential",
+          "One e-folding"
+        ],
+        [
+          "Distance 3 lambda",
+          "not applicable",
+          "0.050 of surface potential",
+          "Weak residual interaction"
+        ],
+        [
+          "Distance 5 lambda",
+          "not applicable",
+          "0.007 of surface potential",
+          "Effectively screened"
+        ]
+      ],
+      "source": "Author calculation from ionic strength definition and exponential decay"
+    }
+  ],
+  "title": "How far does charge reach in salty water? Debye screening length, ionic strength and electrostatic decay"
+}
