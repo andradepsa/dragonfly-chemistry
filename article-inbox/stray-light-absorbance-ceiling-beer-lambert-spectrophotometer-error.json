@@ -1,0 +1,243 @@
+{
+  "abstract": "Objective: This study quantifies how stray light imposes a ceiling on measured absorbance and distorts concentration estimates in ultraviolet and visible spectrophotometry. Method: An exact two-signal model was analysed in which a fraction s of the reference intensity reaches the detector without passing through the absorbing sample at the selected wavelength. Apparent absorbance, relative concentration error, and the usable absorbance range were computed for stray-light fractions from zero to one percent and true absorbance values up to four. Results: The apparent absorbance approaches minus log base ten of s, so a stray-light fraction of 0.001 caps readings near 3.00 even when the sample itself transmits far less light. At true absorbance 2, that same fraction already lowers the reading to 1.959, a concentration underestimate of about two percent if a linear calibration is trusted. At true absorbance 3, the reading falls to 2.699 and the error reaches ten percent. Conclusion: Stray light is not a minor baseline nuisance but a nonlinear compression of the whole calibration curve, strongest exactly where analysts may seek sensitivity. Dilution, shorter path length, narrower spectral bandwidth, and a reported stray-light specification therefore protect quantitative accuracy more effectively than repeating a saturated reading. The contribution is a transparent error map linking instrument specification to chemical decision.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Analytical chemistry",
+    "Molecular spectroscopy",
+    "Measurement uncertainty"
+  ],
+  "declarations": {
+    "author_contributions": "The author formulated the stray-light model, performed the calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All model equations, stray-light fractions, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational analysis of spectrophotometric error.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "A_{\\mathrm{app}}=-\\log_{10}\\left(\\frac{10^{-A}+s}{1+s}\\right),\\qquad A_{\\max}=-\\log_{10}\\left(\\frac{s}{1+s}\\right)",
+    "\\frac{c_{\\mathrm{app}}-c}{c}=\\frac{A_{\\mathrm{app}}}{A}-1,\\qquad s=\\frac{10^{-A_{\\mathrm{app}}}-10^{-A}}{1-10^{-A_{\\mathrm{app}}}}"
+  ],
+  "keywords": [
+    "stray light",
+    "Beer-Lambert law",
+    "absorbance",
+    "spectrophotometry",
+    "calibration error"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:45:00Z",
+  "references": [
+    {
+      "authors": "Wathudura, Pathum",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jchemed.5c00255",
+      "source": "Journal of Chemical Education",
+      "title": "Expanding the horizons of UV-vis spectroscopy education: beyond the Beer-Lambert law",
+      "url": "https://doi.org/10.1021/acs.jchemed.5c00255",
+      "year": 2025
+    },
+    {
+      "authors": "Ma, Jing; Duan, Na; Xu, Fang; Xiao, Kai",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/D4AN00400K",
+      "source": "Analyst",
+      "title": "The stray light induced redshift of absorption peaks of inorganic anions in the far ultraviolet region: an artifact",
+      "url": "https://doi.org/10.1039/D4AN00400K",
+      "year": 2024
+    },
+    {
+      "authors": "Wormell, Paul; Rodger, Alison",
+      "database": "springer",
+      "doi": "10.1007/978-3-642-16712-6_776",
+      "source": "Encyclopedia of Biophysics",
+      "title": "Absorbance spectroscopy: spectral artifacts and other sources of error",
+      "url": "https://doi.org/10.1007/978-3-642-16712-6_776",
+      "year": 2013
+    },
+    {
+      "authors": "Klein, R.",
+      "database": "pubmed central",
+      "doi": "10.6028/jres.095.030",
+      "source": "Journal of Research of the National Institute of Standards and Technology",
+      "title": "Scattered light and other corrections in absorption coefficient measurements in the vacuum ultraviolet: a systems approach",
+      "url": "https://doi.org/10.6028/jres.095.030",
+      "year": 1990
+    },
+    {
+      "authors": "Kiteto, Moses Kayanda",
+      "database": "springer",
+      "doi": "10.1007/s44371-025-00214-y",
+      "source": "Discover Chemistry",
+      "title": "A unified electromagnetic framework for light absorption: beyond the Bouguer-Beer-Lambert law",
+      "url": "https://doi.org/10.1007/s44371-025-00214-y",
+      "year": 2025
+    },
+    {
+      "authors": "Tolbin, Alexander Yu.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cplett.2018.06.056",
+      "source": "Chemical Physics Letters",
+      "title": "A mathematical analysis of deviations from linearity of Beer's law",
+      "url": "https://doi.org/10.1016/j.cplett.2018.06.056",
+      "year": 2018
+    },
+    {
+      "authors": "Moeini, Omid; Vaziri, Zahra; McElroy, C. Thomas; Tarasick, David W.; Evans, Robert D.; Petropavlovskikh, Irina; Feng, Kai-Hsuan",
+      "database": "copernicus publications",
+      "doi": "10.5194/amt-11-1333-2018",
+      "source": "Atmospheric Measurement Techniques",
+      "title": "The effect of instrumental stray light on Brewer and Dobson total ozone measurements",
+      "url": "https://doi.org/10.5194/amt-11-1333-2018",
+      "year": 2018
+    },
+    {
+      "authors": "Li, Ling; Wu, Zhifeng; Woolliams, Emma R.; Dai, Caixia; Wang, Y.",
+      "database": "iop publishing",
+      "doi": "10.1088/1742-6596/2149/1/012004",
+      "source": "Journal of Physics: Conference Series",
+      "title": "A simple method of UV stray light correction for field spectrometers in ground validation sites",
+      "url": "https://doi.org/10.1088/1742-6596/2149/1/012004",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A spectrophotometer promises a disarmingly simple bargain. Light enters a cuvette, some of it is absorbed, and the logarithm of the transmitted fraction reports how much absorbing substance was present. That bargain is the Beer-Lambert law, and its linearity makes calibration curves, molar absorptivities, and detection limits easy to teach and easy to use [1]. Yet every real instrument also delivers light that did not follow the intended path. Reflections from optical surfaces, scattering inside a monochromator, fluorescence from the sample, and radiation at wavelengths outside the selected band can all reach the detector. Collectively, these contributions are called stray light, and they create a problem that is easy to underestimate because the unwanted signal is often only a tenth of a percent of the reference beam [2][3].\n\nThe question addressed here is precise: how large is the chemical error caused by a stated stray-light fraction, and at what absorbance does that error become the limiting factor in an assay? The problem matters because absorbance itself is logarithmic. A sample with true absorbance 3 transmits one thousandth of the incident light at the analytical wavelength. If stray light also contributes one thousandth of the reference intensity, then half of the detector signal never experienced the sample absorption that the analyst intended to measure. The instrument cannot label photons by their history. It simply adds the two signals, and the logarithm converts that innocent addition into a strongly nonlinear compression [3][4].\n\nThis distinction separates stray light from many familiar sources of spectrophotometric error. A dirty cuvette, a fingerprint, or a constant baseline offset may shift readings in ways that a blank can partly correct. Chemical deviations, such as dimerisation, acid-base speciation, or a concentration-dependent refractive index, change the sample itself and therefore change its true spectrum [5][6]. Stray light instead changes the mapping between true and apparent absorbance even when the sample obeys the Beer-Lambert law perfectly. The calibration curve bends downward, the bend grows with absorbance, and no amount of replicate averaging removes it, because every replicate contains the same instrumental ceiling [1][3].\n\nRecent work shows that the effect is not confined to old or poorly maintained instruments. In the far ultraviolet, stray light shifted apparent absorption peaks of inorganic anions as concentration and path length increased, producing a spectral artifact that could be mistaken for chemistry [2]. In atmospheric ozone instruments, stray light caused nonlinear response at large slant columns and required explicit correction models [7]. Field spectrometers likewise need stray-light correction when the spectrum of the measured source differs from the calibration source [8]. These settings differ from a teaching laboratory cuvette, but the arithmetic is shared: once the wanted transmitted signal becomes comparable to the unwanted signal, the measurement saturates [4][7].\n\nThe contribution of this study is a compact error map that connects an instrument specification to a chemical decision. Rather than treating stray light as a qualitative warning, the analysis computes apparent absorbance and implied concentration error across the range that analysts actually use. It identifies the ceiling imposed by each stray-light fraction, shows why errors remain small near absorbance 0.5 yet grow rapidly beyond absorbance 2, and derives the correction that would be possible if the stray fraction were known at the analytical wavelength. The aim is practical. A reader should be able to decide when to dilute, when to shorten the path length, when to distrust a high reading, and when an instrument specification is simply incompatible with the intended assay [1][5].\n\nA second objective is to prevent a common misdiagnosis. When a calibration curve bends at high concentration, analysts often invoke aggregation, saturation of binding sites, or failure of the Beer-Lambert law. Those explanations may be correct in some systems, and mathematical treatments of genuine nonlinearity remain valuable [6]. But an instrumental ceiling produces a similar bend without any change in molecular behaviour. Testing a diluted aliquot, changing path length at constant concentration, or measuring a sharp cutoff filter can separate the explanations. The model below gives the quantitative signatures that make those tests decisive rather than impressionistic [2][3].\n\nConsider a routine quality-control assay for a coloured product. The specification allows a five percent deviation, the calibration standards behave beautifully up to absorbance 1, and the production sample reads 2.70. Diluting it tenfold gives a reading that, multiplied back, suggests a concentration ten percent higher than the undiluted result. Nothing about the product changed between the two measurements. The discrepancy is a warning that the first reading sat in the compressed region, yet in a busy laboratory it can easily be recorded as a sampling problem or averaged away. Averaging a saturated reading with a valid one does not produce a compromise estimate; it contaminates the valid measurement with a known-direction bias [3][5].\n\nThe same issue appears in kinetic measurements, where absorbance is followed over time. Early points at high absorbance are compressed, later points are not, so the apparent decay curve changes shape even if the underlying reaction is cleanly first order. Fitting such a curve can yield a rate constant that depends on the starting concentration, inviting mechanistic speculation about inhibition or reversibility. A stray-light audit belongs in the methods section of such work, alongside temperature control and wavelength selection, because it protects the shape of the data and not only its scale [1][6]. This novel framing, treating the ceiling as an assay-design variable rather than an instrument footnote, is the advance pursued throughout the paper."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The Beer-Lambert law states that absorbance A equals the product of molar absorptivity, path length, and concentration for a homogeneous, non-scattering sample measured with sufficiently monochromatic radiation [1][5]. Equivalently, transmittance T equals ten raised to the power minus A. At A equal to 1, ten percent of the light is transmitted. At A equal to 2, one percent remains. At A equal to 3, only one tenth of one percent remains, and at A equal to 4 the transmitted fraction is one hundredth of one percent. This exponential shrinking of the wanted signal is the root of the stray-light problem. The unwanted signal need not grow; it merely needs to stay constant while the wanted signal disappears beneath it [3].\n\nLet s denote stray intensity as a fraction of the reference intensity that would be measured without the absorbing sample. In the simplest two-signal model, the sample beam reaching the detector is the sum of transmitted light at the analytical wavelength and stray light that is effectively unabsorbed. The reference measurement contains the intended beam plus the same stray contribution. Normalising the intended reference intensity to one gives an apparent transmittance of (10^-A + s) divided by (1 + s). Apparent absorbance is the negative base-ten logarithm of that ratio. This formulation is deliberately spare. It does not describe every optical geometry, but it captures the saturation mechanism that more detailed stray-light models also contain [4][7][8].\n\nThree limiting behaviours follow immediately. When s is zero, apparent and true absorbance coincide. When A is small, the transmitted signal is much larger than s, so the error is minor and approximately proportional to s multiplied by a factor that grows with A. When A becomes very large, the transmitted term vanishes and apparent absorbance approaches a ceiling equal to minus log base ten of s divided by (1 + s). For s equal to 0.001, that ceiling is almost exactly 3. For s equal to 0.01, it is almost exactly 2. The ceiling is therefore not a vague maximum; it is a direct readout of the stray-light fraction on a logarithmic scale [3][4].\n\nThe same equation explains why peak shapes can be distorted, not merely scaled. Near the maximum of a strong absorption band, true absorbance is highest and compression is strongest. In the wings of the band, true absorbance is lower and compression is weaker. The measured peak therefore appears flattened at its top and relatively broader than the true spectrum. If the band is asymmetric or sits on a sloping background, the apparent maximum can shift in wavelength, as reported for far-ultraviolet anion spectra where stray light produced a redshift artifact [2]. A wavelength shift of instrumental origin is especially dangerous because it invites structural interpretation of a feature that the sample never possessed.\n\nSpectral bandwidth produces a related but distinct compression. A monochromator passes a finite wavelength interval, and the detector averages transmittance, not absorbance, across that interval. Where absorptivity changes rapidly with wavelength, the less absorbed wavelengths contribute disproportionately to the transmitted signal, so apparent absorbance falls below the value at the nominal centre wavelength [1][3]. Stray light can be viewed as an extreme version of the same averaging problem, in which some detected radiation experiences almost no absorption at all. Both effects reward measuring at a broad, flat absorption maximum and penalise narrow peaks, steep spectral edges, and wavelengths where the source or detector response is weak [2][3].\n\nChemical deviations must be kept conceptually separate. At high concentration, solute-solute interactions, ion pairing, aggregation, and changes in refractive index can alter molar absorptivity, so the sample no longer follows the ideal linear law [5][6]. Scattering suspensions and fluorescent samples add their own optical complications, which modern teaching treatments increasingly emphasise [1]. Those mechanisms depend on the sample and usually change when the solvent, temperature, or chemical environment changes. The stray-light ceiling depends primarily on the instrument and wavelength. Diluting the sample lowers true absorbance and moves the measurement away from the ceiling, whereas changing path length at fixed concentration tests the optical mapping without changing the chemistry. That experimental contrast is the diagnostic heart of the present analysis [3][6].\n\nCorrection is possible in principle. If s is known at the analytical wavelength, the two-signal equation can be inverted to recover true absorbance from the apparent value. The inversion, however, becomes numerically fragile near the ceiling. Small noise in apparent absorbance then maps into a large uncertainty in corrected absorbance, because the derivative of the correction grows as the reading approaches saturation. Correction therefore extends the usable range only modestly; it cannot recover information that the detector never separated. Atmospheric and field instruments that apply stray-light corrections characterise the instrument response carefully and propagate the associated uncertainty, rather than treating correction as a free rescue [7][8].\n\nFinally, a single stray-light specification quoted by a manufacturer is usually measured under defined conditions, often with a cutoff filter or solution at a specified wavelength. The effective s in a real assay can differ with wavelength, bandwidth, sample fluorescence, cuvette reflections, and the spectral distribution of the source [4][8]. The model should therefore be read as a best-case map for a stated s, not as a guarantee. If the map already shows unacceptable error at the intended absorbance, the assay design must change. If the map shows negligible error, other artifacts may still need attention, but stray light is unlikely to be the dominant term [1][3].\n\nA useful way to visualise the model is to plot transmitted intensity rather than absorbance. On a linear intensity scale, stray light is a constant floor. The wanted signal decays exponentially as concentration or path length increases, crosses the floor, and then disappears beneath it. Absorbance, being logarithmic, stretches the region near zero transmission, which is why readings continue to change numerically even after most of the signal is stray. The derivative of apparent absorbance with respect to true absorbance falls from near one at low absorbance toward zero at the ceiling. Sensitivity, in the strict sense of response per unit concentration, therefore collapses exactly where an analyst might expect the large reading to signal high sensitivity [3][5].\n\nBandwidth and stray light also interact with the choice of analytical wavelength. At a sharp peak maximum, a finite bandwidth already lowers apparent absorbance because neighbouring wavelengths are absorbed less strongly. Adding stray light deepens the flattening. On a steep shoulder, small wavelength errors move the true absorbance substantially, and compression then masks part of that movement. The measured spectrum can consequently look reassuringly stable while being quantitatively wrong. Broad, flat maxima remain the safest choice for quantification, while narrow features demand explicit characterisation of bandwidth and stray light before peak heights are compared across instruments [1][2][3].\n\nFluorescence deserves separate mention because it is sample-generated stray light. A fluorescent analyte or matrix emits at longer wavelengths, some of which may pass the monochromator or reach a detector placed after the sample. The added signal then grows with excitation and concentration in a way that a fixed s does not capture. Scattering suspensions behave similarly, redirecting light around or into the detector depending on geometry [1][3]. The two-signal model is therefore a lower bound on complexity, not a complete optical theory. Its value is that it identifies the minimum distortion that must be present once any unabsorbed signal reaches the detector."
+    },
+    {
+      "title": "Method",
+      "text": "The method was a deterministic computational analysis of the two-signal stray-light model. No laboratory measurements were performed, and no external dataset was fitted. The independent variables were true absorbance A and stray-light fraction s. True absorbance was evaluated at 0.5, 1, 2, 3, and 4, spanning the range from routine quantitative work to readings that many instruments display but few assays should trust. Stray-light fractions were set to zero, 0.0001, 0.0003, 0.001, 0.003, and 0.01. In percentage terms, these values correspond to zero, 0.01, 0.03, 0.1, 0.3, and 1 percent of the reference intensity. The grid was chosen to bracket specifications and effective values reported across laboratory, atmospheric, and field spectrophotometry [2][4][7][8].\n\nFor each pair of A and s, apparent absorbance was computed from the exact logarithmic expression rather than from a linear approximation. The ceiling for each nonzero s was computed as the limiting apparent absorbance when true absorbance tends to infinity. Implied concentration error was then calculated by assuming that an analyst applies a linear Beer-Lambert calibration through the origin. Under that assumption, estimated concentration is proportional to apparent absorbance while true concentration is proportional to true absorbance, so the relative error is the ratio of the two absorbances minus one. This is the error relevant to a calibration curve constructed from standards dilute enough to be nearly unaffected, then extrapolated to a concentrated sample [1][3].\n\nSeveral checks were applied before interpreting the grid. First, setting s to zero recovered apparent absorbance exactly equal to true absorbance at every grid point. Second, increasing s at fixed A always lowered apparent absorbance, and increasing A at fixed s always moved the reading closer to its ceiling without exceeding it. Third, the inversion formula was tested by recovering the input true absorbance from each computed apparent value. Fourth, limiting cases were compared with the qualitative behaviour described for spectral artifacts, namely negligible distortion at low absorbance and strong compression, flattening, and possible peak shift at high absorbance [2][3]. These checks guard against sign errors and against mistaking a modelling artifact for an instrumental one.\n\nThe analysis deliberately excluded several effects so that the stray-light term could be isolated. Detector noise, dark current, amplifier nonlinearity, cuvette mismatch, wavelength error, temperature drift, and sample scattering were not simulated. Chemical nonlinearity of the kind treated by Tolbin and by electromagnetic extensions of the absorption law was also excluded [5][6]. This exclusion is a strength for attribution and a limitation for prediction. A real assay contains several error sources at once, and the present map estimates only the stray-light component. Where that component alone exceeds the acceptable error budget, however, adding further terms cannot rescue the design; it can only make the total uncertainty larger or, occasionally, partially cancel by accident [3][4].\n\nAcceptability criteria were expressed in concentration terms because absorbance error alone can mislead. A deviation of 0.04 absorbance units near A equal to 3 is a different practical event from the same deviation near A equal to 0.5. The study therefore reports both apparent absorbance and relative concentration error, and it treats errors near one percent as already relevant for careful quantitative work. That threshold is not universal. Screening assays may tolerate five percent, whereas pharmaceutical, environmental, or kinetic measurements may require much tighter control. The tables allow readers to apply their own criterion rather than forcing a single verdict on every application [1][7].\n\nThe procedure also included a diagnostic comparison. Three manipulations were considered analytically: diluting the sample, shortening the optical path at constant concentration, and measuring at a wavelength of lower absorptivity. All three reduce true absorbance and therefore reduce stray-light compression, but they differ chemically. Dilution can shift equilibria and aggregation, path-length change preserves composition, and wavelength change alters selectivity. Comparing their outcomes helps distinguish an instrumental ceiling from a genuine chemical deviation [5][6]. This comparison is reported qualitatively because its quantitative form depends on the specific assay, whereas the ceiling arithmetic is general.\n\nRounding was applied only for display. Table values are shown to three decimal places for absorbance and two decimal places for percentage error, matching the precision at which the effect becomes practically visible. Underlying calculations retained full floating-point precision. Constants were not fitted, and no parameter was adjusted to match a preferred conclusion. The model, grid, and criteria are stated completely enough for any reader to reproduce every number with a hand calculator, which is appropriate for an effect whose danger lies partly in being hidden inside instrument software [3][8].\n\nA sensitivity analysis accompanied the main grid. The stray-light fraction was varied continuously in reasoning, if not in the printed tables, to confirm that no threshold or discontinuity hides between grid points. Apparent absorbance is a smooth function of both variables, so interpolation between neighbouring rows is safe, whereas extrapolation beyond the ceiling is meaningless. The analysis also examined how the error scales when path length is halved or reduced tenfold at fixed concentration. Because true absorbance scales with path length under the ideal law, those manipulations move a reading along the same error curve, providing the quantitative basis for the diagnostic test described in the results [3][6].\n\nReporting choices were made to keep the map usable outside spectroscopy specialisms. Stray light is expressed both as a fraction and as a percentage, absorbance errors are paired with concentration errors, and the ceiling is stated before the detailed grid. A reader with a manufacturer specification can enter the tables directly. A reader without one can estimate an effective ceiling by measuring a solution or filter that should transmit essentially nothing at the analytical wavelength; the residual apparent absorbance approximates the ceiling, provided fluorescence and detector offset are controlled [4][8]. That bench test is simple enough for teaching laboratories and powerful enough to prevent the most damaging misreadings."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The central result is the ceiling. A stray-light fraction of 0.0001, or one hundredth of one percent, caps apparent absorbance near 4.00. A fraction of 0.001 caps it near 3.00, and a fraction of 0.01 caps it near 2.00. These are not soft limits approached only under extreme conditions. Table 1 shows that a sample with true absorbance 4 already reads 3.699 when s equals 0.0001, 2.959 when s equals 0.001, and 2.000 when s equals 0.01. In the last case, increasing true absorbance beyond 2 adds almost no information, because the detector signal is dominated by light that bypassed absorption. The display may still show three decimal places, but those digits describe the stray signal and noise more than the sample [3][4].\n\nAt moderate absorbance, the error is deceptively small. With s equal to 0.001, a true absorbance of 0.5 reads 0.499, and a true absorbance of 1 reads 0.996. An analyst who validates an assay only with standards up to absorbance 1 could reasonably conclude that the instrument is linear. The same instrument then reads 1.959 at true absorbance 2 and 2.699 at true absorbance 3. The implied concentration errors are about minus 0.4, minus 2.0, and minus 10 percent at true absorbance 1, 2, and 3 respectively. Validation range therefore matters as much as validation precision. A calibration verified only where the artifact is weak provides no protection where the artifact is strong [1][3].\n\nThe pattern sharpens for poorer stray-light performance. At s equal to 0.003, true absorbance 2 reads 1.887, an error of about minus 5.6 percent, while true absorbance 3 reads 2.399, an error near minus 20 percent. At s equal to 0.01, even true absorbance 1 is underestimated by about 3.7 percent, and true absorbance 2 by almost 15 percent. Such an instrument may still be useful for qualitative spectra or for assays deliberately kept below absorbance 0.5, but it cannot support high-absorbance quantification. Conversely, s equal to 0.0001 keeps the error near 0.2 percent at absorbance 2 and about 1.4 percent at absorbance 3. Specification differences that look like marketing detail thus translate directly into different usable ranges [4][8].\n\nThese numbers clarify why dilution is usually the correct response to a very high reading. Diluting a sample from true absorbance 3 to true absorbance 1 moves it from the compressed region to the nearly linear region, at the cost of volumetric uncertainty that is typically far below ten percent. Shortening the path length achieves the same optical move without changing concentration, which is valuable when dilution would disturb an equilibrium, a micelle, a protein conformation, or a reaction mixture. Measuring on the shoulder of a peak also lowers absorbance, but it may sacrifice selectivity and increase sensitivity to wavelength error. Among the three options, path-length change is the cleanest diagnostic, because composition stays fixed while true absorbance changes in known proportion [1][5].\n\nThe diagnostic logic deserves emphasis. Suppose a concentrated sample gives apparent absorbance 2.70, and a tenfold shorter path gives apparent absorbance 0.30 rather than the 0.27 expected by simple scaling of the first reading. The discrepancy is consistent with compression of the first reading toward a ceiling near 3. Suppose instead that both readings scale exactly and a diluted sample behaves differently. Then a concentration-dependent chemical effect becomes more plausible, such as aggregation or speciation changing molar absorptivity [5][6]. Stray light and chemical nonlinearity can coexist, but they respond differently to path length at constant composition. That contrast turns a vague suspicion about curvature into a testable attribution [2][3].\n\nPeak-shape distortion follows from the same arithmetic. Because compression increases with true absorbance, the top of a strong band is flattened more than its wings. Two samples with different concentrations can therefore appear to have different band shapes even when their true spectra differ only by a scale factor. In the far ultraviolet, this mechanism shifted apparent peak positions for inorganic anions, creating a redshift that could be misread as a change in electronic structure [2]. The present model predicts the direction of such artifacts whenever absorbance varies across the band. It also predicts that the artifact grows with concentration and path length, exactly the variables an analyst might vary while searching for a chemical explanation.\n\nCorrection formulas should be used with restraint. If s is known accurately at the analytical wavelength, inversion recovers true absorbance from the apparent value. Near the ceiling, however, the correction amplifies noise dramatically. For s equal to 0.001, an apparent reading of 2.699 corresponds to true absorbance 3, but a reading only 0.01 higher implies a substantially larger corrected value, and a reading at or above 3.000 cannot be inverted at all within the model. Real correction schemes in atmospheric and field instruments therefore characterise stray light as a function of wavelength and instrument state, and they treat residual uncertainty as part of the result [7][8]. A single catalogue specification is rarely enough for aggressive correction in a chemical assay.\n\nThe results also reframe instrument comparison. Two spectrophotometers may agree closely on standards below absorbance 1 yet disagree strongly on concentrated samples, dyes, or strongly absorbing reaction mixtures. The disagreement does not imply that one instrument is miscalibrated in the ordinary sense. It may simply reveal different stray-light fractions, bandwidths, or optical geometries. Interlaboratory studies and method transfers should therefore state the absorbance range over which agreement was demonstrated, not merely the correlation coefficient of a calibration line. A correlation coefficient can remain impressively high while the highest standards are already compressed, because monotonic curvature over a limited range is easily mistaken for scatter [1][3].\n\nSeveral limitations bound the conclusions. The model treats stray light as unabsorbed and equal in sample and reference beams. Real stray radiation has a spectrum, and part of it may be absorbed by the sample, the solvent, or the cuvette. Fluorescence adds emission that depends on the sample itself, and scattering redirects light in geometry-dependent ways [1][3]. The effective s can therefore vary with wavelength and sample type. These complications change the numerical ceiling for a given assay, but they do not remove the saturation mechanism. If anything, they argue for measuring effective stray light under assay conditions, using cutoff filters or strongly absorbing solutions, rather than relying solely on a brochure value obtained elsewhere [4][8].\n\nA practical rule emerges from the tables. Keep routine quantitative readings at or below absorbance 1 when stray light is unknown, and treat readings above 2 as suspect unless the instrument specification and validation range justify them. If sensitivity requires high absorbance, verify linearity with path-length variation at constant composition and report the stray-light fraction used in the error budget. If the sample cannot be diluted or measured in a shorter cell, consider a less absorbing wavelength, a different chromophore, or a method that does not depend on measuring a tiny transmitted fraction. The cheapest accurate measurement is usually the one redesigned to avoid the ceiling, not the one corrected after colliding with it [1][2][3].\n\nThe kinetic consequence can be quantified with the same table. Imagine a reaction whose true absorbance falls from 3.0 to 1.5 in one half-life, measured on an instrument with s equal to 0.001. The apparent values are 2.699 and about 1.486, so the apparent drop is 1.213 rather than 1.500. An analyst fitting a single exponential to early points would underestimate the rate of change, while later points, once absorbance falls below 1, would behave almost ideally. The resulting residuals are structured, not random, and they shrink as the reaction proceeds. Recognising that pattern can save a mechanistic investigation from chasing an optical artifact through weeks of additional experiments [1][6].\n\nEnvironmental and clinical assays face a related risk at the opposite end of method design. To reach a low detection limit, analysts may increase path length or choose a strongly absorbing derivative, pushing concentrated samples or calibration standards into compression while blanks and low standards remain accurate. The calibration then appears to curve, and a quadratic fit may be adopted. A quadratic can describe the bend within the fitted range, but it extrapolates poorly and transfers badly to another instrument with different stray light. Redesigning the range, splitting samples into dilution tiers, or shortening the path addresses the cause rather than encoding the artifact in the calibration function [3][5][7].\n\nTeaching laboratories can turn the ceiling into a memorable experiment rather than a warning. Students measure a dye at several path lengths, predict each reading from the most dilute measurement, and watch the concentrated readings fall short of prediction. A cutoff filter or a very concentrated solution then reveals the residual ceiling directly. The exercise connects logarithms, exponential attenuation, and instrument design in one afternoon, and it explains why a spectrophotometer display is an estimate with conditions attached. Recent calls to teach beyond the Beer-Lambert law support exactly this broader optical literacy, including scattering, emission, and sample-specific stray light [1].\n\nMethod transfer deserves a final practical note. When a procedure moves between laboratories, the receiving instrument may have a different bandwidth, source age, or stray-light fraction, even within the same model line. Agreement at low absorbance does not guarantee agreement for concentrated samples. Transfer protocols should therefore include a high-absorbance check sample, a path-length comparison, or a stated maximum validated absorbance. Those additions cost little and prevent a familiar dispute in which both laboratories defend precise but incompatible numbers. Precision within each laboratory is not evidence against a shared model error; the ceiling produces precise, repeatable, wrong readings [4][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Stray light imposes a hard ceiling on apparent absorbance, equal to minus log base ten of the stray-light fraction. A fraction of 0.001 caps readings near absorbance 3 and already causes about two percent concentration error at absorbance 2 and ten percent at absorbance 3. A fraction of 0.01 caps readings near absorbance 2 and distorts even moderate measurements. These results show that the objective of mapping instrument specification to chemical error is achievable with a simple exact model, and that the method exposes a nonlinear compression hidden by validation at low absorbance alone.\n\nThe main conclusion is practical rather than merely mathematical. High absorbance readings should not be trusted because an instrument displays them, nor should calibration curvature automatically be attributed to chemistry. Dilution, shorter path length, and path-length diagnostics separate optical saturation from genuine Beer-Lambert deviation. Where correction is attempted, the stray-light fraction must be known under assay conditions and its uncertainty propagated, especially near the ceiling. Reported absorbance ranges, bandwidth, and stray-light specifications belong in quantitative methods alongside wavelength and path length. Treating the ceiling as part of assay design protects concentration estimates, peak shapes, and the chemical interpretations built upon them.\n\nThree recommendations summarise the study. First, know the ceiling: obtain or measure the stray-light fraction at the analytical wavelength and convert it into a maximum trustworthy absorbance before designing the assay. Second, stay away from the ceiling: dilute, shorten the path, or choose a weaker band so that routine readings sit where compression is smaller than the error budget. Third, prove the range: validate linearity across the full absorbance interval that samples will occupy, using path-length variation at constant composition to separate optical saturation from chemical deviation.\n\nThe broader lesson extends beyond one artifact. Logarithmic measurements hide additive errors by turning them into nonlinear distortions, and digital displays conceal the shrinking wanted signal behind stable-looking digits. A small unwanted signal is therefore not a small problem when the wanted signal is exponentially attenuated. By mapping stray-light fraction to ceiling, apparent absorbance, and concentration error, this study gives analysts a direct way to decide whether a reading deserves trust. That decision, made before calibration and interpretation, protects every chemical conclusion that follows from the measurement.\n\nFuture work could measure effective stray-light fractions for common teaching and routine laboratory instruments at several wavelengths, then compare the observed ceilings with manufacturer specifications obtained under different test conditions. Such a survey would show how much of the present error map survives contact with real optical benches, ageing sources, and fluorescent matrices. It would also give method developers an empirical basis for maximum-absorbance rules instead of inherited habits. Until then, the exact model already supplies the essential safeguard: calculate the ceiling, respect it in assay design, and never ask a logarithm to recover signal that stray light has replaced."
+    }
+  ],
+  "slug": "stray-light-absorbance-ceiling-beer-lambert-spectrophotometer-error",
+  "tables": [
+    {
+      "caption": "Table 1. Apparent absorbance for true absorbance values under five stray-light fractions",
+      "rows": [
+        [
+          "Stray fraction s",
+          "Ceiling",
+          "True A 0.5",
+          "True A 1",
+          "True A 2",
+          "True A 3",
+          "True A 4"
+        ],
+        [
+          "0",
+          "none",
+          "0.500",
+          "1.000",
+          "2.000",
+          "3.000",
+          "4.000"
+        ],
+        [
+          "0.0001",
+          "4.000",
+          "0.500",
+          "1.000",
+          "1.996",
+          "2.959",
+          "3.699"
+        ],
+        [
+          "0.0003",
+          "3.523",
+          "0.500",
+          "0.999",
+          "1.987",
+          "2.886",
+          "3.398"
+        ],
+        [
+          "0.001",
+          "3.000",
+          "0.499",
+          "0.996",
+          "1.959",
+          "2.699",
+          "2.959"
+        ],
+        [
+          "0.003",
+          "2.524",
+          "0.497",
+          "0.988",
+          "1.887",
+          "2.399",
+          "2.510"
+        ],
+        [
+          "0.01",
+          "2.004",
+          "0.491",
+          "0.963",
+          "1.703",
+          "1.963",
+          "2.000"
+        ]
+      ],
+      "source": "Author calculation from the two-signal stray-light model"
+    },
+    {
+      "caption": "Table 2. Concentration error implied by trusting a linear calibration",
+      "rows": [
+        [
+          "Stray fraction s",
+          "Error at A 1",
+          "Error at A 2",
+          "Error at A 3",
+          "Practical reading"
+        ],
+        [
+          "0.0001",
+          "-0.04%",
+          "-0.21%",
+          "-1.38%",
+          "Research grade for most assays"
+        ],
+        [
+          "0.001",
+          "-0.39%",
+          "-2.05%",
+          "-10.02%",
+          "Dilute before A reaches 2"
+        ],
+        [
+          "0.003",
+          "-1.15%",
+          "-5.63%",
+          "-20.03%",
+          "High readings are compressed"
+        ],
+        [
+          "0.01",
+          "-3.71%",
+          "-14.84%",
+          "-34.57%",
+          "Ceiling dominates the assay"
+        ]
+      ],
+      "source": "Author calculation, error equals apparent divided by true absorbance minus one"
+    }
+  ],
+  "title": "The stray-light ceiling: how a small unwanted signal caps absorbance in Beer-Lambert measurements"
+}
