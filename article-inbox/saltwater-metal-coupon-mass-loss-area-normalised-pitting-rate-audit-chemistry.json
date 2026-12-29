@@ -1,0 +1,268 @@
+{
+  "abstract": "Which metal corrodes fastest in salt water depends on the failure criterion. The objective of this article is to audit that ambiguity quantitatively. The method uses a declared invented composite scenario with carbon steel, zinc, aluminium and copper coupons of equal area in 3.5 percent sodium chloride for fourteen days. Corrected mass losses are converted into area time flux, average penetration rate, pitting factor and Faraday equivalent current density, with cleaning blanks and replicate scatter included. The results show steel losing most mass, at 0.214 milligrams per square centimetre per day and 0.0996 millimetres per year average penetration, followed by zinc, aluminium and copper. Aluminium nevertheless has the deepest pit, 0.42 millimetres, giving a pitting factor near 227 and reversing the local perforation ranking. Weighing coupons with corrosion products attached even produces apparent mass gains. The conclusion is conditional: steel corrodes fastest by general loss in this scenario, aluminium penetrates fastest locally, and any single name answer must state its metric, environment, material grade and exposure time.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all coupon, mass, pit, scatter and exposure values are invented declared composite teaching constructions, and no metal was immersed or cleaned.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Exposed area: 2 x (5.0 x 2.5 + 5.0 x 0.20 + 2.5 x 0.20) = 28 cm2",
+    "Chloride concentration: 35 g per litre / 58.44 g per mol = 0.599 mol per litre",
+    "Corrected loss: raw cleaned loss - cleaning blank; steel 87 - 3 = 84 mg",
+    "Mass flux: corrected loss / (area x days); steel 84 / (28 x 14) = 0.214 mg per cm2 per day",
+    "Penetration index: 87600 x W(g) / (A(cm2) x T(h) x density); steel 87600 x 0.084 / (28 x 336 x 7.85) = 0.0996 mm per year",
+    "Uniform depth: penetration index x 14 / 365; aluminium 0.0483 x 14 / 365 = 0.00185 mm = 1.85 micrometres",
+    "Pitting factor: maximum pit depth / uniform depth; aluminium 420 / 1.85 = 227",
+    "Faraday equivalent: i = mass flux x n x F / (molar mass x 86400); steel gives 8.57 microA per cm2 for n = 2"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "salt water corrosion",
+    "metal coupon mass loss",
+    "pitting corrosion",
+    "penetration rate",
+    "chloride solution",
+    "Faraday current density"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:35:11Z",
+  "references": [
+    {
+      "authors": "Revie, R. W.; Uhlig, H. H.",
+      "database": "wiley",
+      "source": "John Wiley and Sons, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Corrosion and Corrosion Control: An Introduction to Corrosion Science and Engineering, 4th edition",
+      "url": "https://doi.org/10.1002/9780470277270",
+      "year": 2008
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM International",
+      "source_site": "https://store.astm.org/",
+      "title": "ASTM G31-21 Standard Guide for Laboratory Immersion Corrosion Testing of Metals",
+      "url": "https://store.astm.org/g0031-21.html",
+      "year": 2021
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM International",
+      "source_site": "https://store.astm.org/",
+      "title": "ASTM G46-21 Standard Guide for Examination and Evaluation of Pitting Corrosion",
+      "url": "https://doi.org/10.1520/G0046-21",
+      "year": 2021
+    },
+    {
+      "authors": "Melchers, R. E.",
+      "database": "crossref",
+      "source": "Corrosion, NACE International",
+      "source_site": "https://doi.org/",
+      "title": "Modeling of Marine Immersion Corrosion for Mild and Low-Alloy Steels - Part 1: Phenomenological Model",
+      "url": "https://doi.org/10.5006/1.3277564",
+      "year": 2003
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 9223:2012 Corrosion of metals and alloys - Corrosivity of atmospheres - Classification, determination and estimation",
+      "url": "https://committee.iso.org/standard/53499.html?browse=ics",
+      "year": 2012
+    },
+    {
+      "authors": "Szklarska-Smialowska, Z.",
+      "database": "elsevier",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Pitting corrosion of aluminum",
+      "url": "https://doi.org/10.1016/S0010-938X(99)00012-8",
+      "year": 1999
+    },
+    {
+      "authors": "Bard, A. J.; Faulkner, L. R.",
+      "database": "wiley",
+      "source": "John Wiley and Sons, Wiley",
+      "source_site": "https://www.wiley.com/",
+      "title": "Electrochemical Methods: Fundamentals and Applications, 2nd edition",
+      "url": "https://www.wiley.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Frankel, G. S.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Pitting Corrosion of Metals: A Review of the Critical Factors",
+      "url": "https://doi.org/10.1149/1.1838615",
+      "year": 1998
+    },
+    {
+      "authors": "Atkins, P. W.; de Paula, J.; Keeler, J.",
+      "database": "oxford university press",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Atkins Physical Chemistry, 11th edition",
+      "url": "https://academic.oup.com/",
+      "year": 2018
+    },
+    {
+      "authors": "Beverskog, B.; Puigdomenech, I.",
+      "database": "elsevier",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Revised Pourbaix diagrams for iron at 25-300 degrees C",
+      "url": "https://doi.org/10.1016/S0010-938X(96)00067-4",
+      "year": 1996
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 8407:2021 Corrosion of metals and alloys - Removal of corrosion products from corrosion test specimens",
+      "url": "https://www.iso.org:443/standard/71866.html?browse=tc",
+      "year": 2021
+    },
+    {
+      "authors": "NACE International",
+      "database": "ampp",
+      "source": "NACE International, AMPP",
+      "source_site": "https://content.ampp.org/",
+      "title": "International Measures of Prevention, Application and Economics of Corrosion Technology (IMPACT) study",
+      "url": "https://content.ampp.org/materials-performance/magazine-article/11516/NACE-IMPACT-Study-Sets-Course-to-Increase-Safety",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A classroom question sounds disarmingly simple. Which metal corrodes fastest in salt water? Students usually expect one name as the answer. They may point to the reddest coupon. They may point to the coupon that lost most mass. They may recall the reactivity series from earlier lessons. Each answer uses a different meaning of fastest. This article audits that ambiguity with explicit numbers. The problem is that a single ranking hides the metric. Mass loss, penetration rate and pit depth need not agree. A metal can lose little mass overall. The same metal can still suffer one deep local pit. For a thin sheet, that pit may matter most. For a thick beam, average thinning may matter more. The research question therefore needs a stated failure criterion. Corrosion science treats rate as an operational quantity [1]. Immersion standards likewise require area, time and cleaning details [2]. Pitting guidance separates local penetration from general attack [3]. Those distinctions motivate the present theoretical audit.\n\nThe objective of this article is quantitative comparison. Four familiar metals are placed in one declared scenario. Carbon steel, zinc, aluminium and copper share coupon geometry. They share exposure time and chloride solution. Their invented composite results are then converted several ways. First, mass loss is normalised by area and time. Second, mass loss becomes an average penetration rate. Third, deepest pits are compared with uniform thinning. Fourth, Faraday equivalents translate mass flux into current density. The contribution is a reproducible audit template. It shows exactly where a school ranking can reverse. It also shows where uncertainty makes ranking fragile. No coupon was actually immersed for this article. Every scenario value is invented and declared as composite. The chemistry and arithmetic, however, are fully checkable. That separation is essential for honest theoretical work.\n\nSalt water is chemically more than wet sodium chloride. Real seawater contains magnesium, calcium, sulfate and bicarbonate. It also contains dissolved gases and living organisms. The scenario instead uses 3.5 percent sodium chloride solution. That simplification is common for a controlled comparison. It is not a claim about harbour or ocean performance. Marine corrosion models stress exposure history and environment [4]. Atmospheric standards likewise classify environment before rating materials [5]. A fourteen day immersion cannot settle service life. It can still expose errors in reasoning. One error is weighing a coupon with rust attached. Rust incorporates oxygen and water from the environment. A corroding steel coupon can therefore gain apparent mass. Another error is ignoring coupon area. A large coupon naturally loses more total milligrams. A third error is treating standard potentials as rates. Aluminium is thermodynamically active yet often passive. Its oxide film changes the kinetic story completely [1][6]. Copper is comparatively noble yet chloride complexes matter. Zinc is deliberately sacrificial in galvanised steel. Context decides whether zinc loss is failure or protection.\n\nThe headline result can be stated before the details. By cleaned mass loss, steel ranks first. Zinc ranks second, aluminium third and copper fourth. Average penetration keeps that same order here. The gaps nevertheless change after density enters. Aluminium moves closer to zinc in penetration terms. Deepest pit depth reverses the practical warning. Aluminium has the deepest invented pit by far. Its pitting factor exceeds two hundred in this scenario. Copper also has a high pitting factor. That ratio is inflated by its tiny uniform loss. A ratio alone must never replace absolute depth. The conclusion is therefore conditional, not evasive. Steel corrodes fastest by general mass loss. Aluminium fails fastest by local perforation risk. Any shorter answer must name its criterion. The sections below justify that conditional answer carefully.\n\nThis framing also protects students from false precision. A rate quoted to three decimal places looks authoritative. Precision in arithmetic is not accuracy in prediction. The invented inputs carry no measurement pedigree. Their exact ratios are teaching conveniences, nothing more. Real coupons would scatter around any mean value. Surface finish alone can shift early attack noticeably. Crevices under supports can dominate a whole test. Dissolved oxygen can vary between nominally identical vessels. Temperature drift can change kinetics during exposure. The novel contribution here is therefore interpretive discipline. A new framework separates metric, mechanism and environment. That separation travels beyond these four metals. It applies to nails, coins, pipes and boat fittings. It also applies to claims in advertisements. Whenever fastest appears without a criterion, ask further. The question is incomplete until the criterion arrives [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Corrosion in aerated salt water is electrochemical. Oxidation occurs at anodic sites on the metal. Reduction occurs at cathodic sites nearby. Electrons travel through the metal between those sites. Ions travel through the electrolyte to complete the circuit. The two half reactions are coupled, not independent [1][7]. For iron, dissolution produces ferrous ions and electrons. Dissolved oxygen commonly accepts electrons in neutral solution. Hydroxide ions form at the cathodic reaction. Ferrous ions then oxidise and hydrolyse further. Hydrated iron oxides appear as familiar orange rust. Rust is porous and poorly protective on carbon steel. It can retain chloride and moisture against the surface. Attack can therefore continue beneath the visible layer. Zinc follows an analogous dissolution reaction. Its corrosion products can be more compact and adherent. On galvanised steel, zinc also protects exposed steel sacrificially. That protection works because zinc is electrochemically more active. Aluminium dissolves as trivalent ions when its film breaks. Before breakdown, a thin alumina film limits general attack. Chloride promotes local film breakdown and pit initiation [8][6]. Copper dissolution in chloride media involves complex ions. Cuprous chloride complexes can stabilise dissolved copper species. A simple copper two plus picture is therefore incomplete.\n\nStandard electrode potentials describe thermodynamic tendency. They do not, by themselves, predict corrosion rate. Zinc has a standard potential near minus 0.76 volts. Iron lies near minus 0.44 volts. Copper lies near plus 0.34 volts. Aluminium lies near minus 1.66 volts. Those values refer to specified standard conditions [7][9]. A passive film can override the naive ranking. Oxygen supply can also limit the cathodic reaction. Surface area ratios affect galvanic currents strongly. Solution resistance and geometry shape current distribution. Potential pH diagrams map stable species at equilibrium. Beverskog and Puigdomenech revised such diagrams for iron [10]. Those diagrams identify immunity, passivity and corrosion domains. They still do not give a penetration rate. Kinetics requires current density, transport and film behaviour. Mixed potential theory connects anodic and cathodic curves. At the corrosion potential, total oxidation equals total reduction. The corresponding corrosion current sets the dissolution flux. Faraday law then links charge passed to metal dissolved. That link assumes a stated electron number per atom. It also assumes current efficiency for metal dissolution. Side reactions or retained products can complicate interpretation. The audit states those assumptions rather than hiding them.\n\nChloride deserves separate attention in this system. Sodium chloride raises electrolyte conductivity markedly. Higher conductivity lets anodic and cathodic sites separate. Chloride also adsorbs at oxide film defects. Inside a growing pit, metal ions hydrolyse. Hydrolysis releases hydrogen ions and lowers local pH. Chloride migrates into the pit for charge balance. The pit interior becomes an aggressive occluded solution. Repassivation then becomes harder than outside the pit. Frankel reviewed initiation, metastable growth and stable growth [8]. Szklarska Smialowska examined aluminium pitting in particular depth [6]. This autocatalytic picture explains deep narrow attack. It also explains why average mass loss can mislead. Most of the surface may remain almost untouched. One small area carries intense local dissolution. Pit depth statistics add another complication. The deepest pit found depends on inspected area. Larger coupons sample more potential initiation sites. Longer exposure also allows more pits to stabilise. Comparing maximum depth without area is therefore unfair. Standards for pitting evaluation record size and density too [3]. The present scenario holds area and time constant. That control makes the invented comparison internally fair. It does not remove stochastic variation between replicates.\n\nMass loss testing remains valuable when done properly. ASTM guidance covers immersion testing and rate calculation [2]. Cleaning must remove products without removing base metal. ISO 8407 specifies procedures for that delicate step [11]. Unexposed cleaning blanks estimate attack by the cleaning bath. Subtracting the blank corrects a systematic bias. Overcleaning inflates apparent corrosion loss. Undercleaning leaves product mass on the coupon. Either error matters most for small losses. Copper illustrates that vulnerability in the scenario. Its corrected loss is only seven milligrams. A one milligram cleaning error changes it substantially. Steel loses eighty four milligrams in comparison. The same absolute error barely moves its rate. Relative uncertainty therefore differs by metal. Reporting one percentage for all coupons would mislead. Replicates are also essential in real testing. Duplicate uniform rates often agree only within limits [2]. Pitting maxima vary even more between nominally identical coupons. A theoretical audit can model those uncertainties explicitly. It must not present invented replicates as observations.\n\nEnvironment classification provides a further guardrail. ISO 9223 classifies atmospheric corrosivity by first year loss [5]. Immersion in sodium chloride is not atmospheric exposure. The standard is cited here for a methodological lesson. Rates belong to a material environment pair. They are not immutable properties of a metal name. Temperature changes reaction and transport rates. Oxygen concentration changes cathodic kinetics. Flow removes products and replenishes reactants. Biofilms can create local chemistry unlike bulk water. Melchers showed marine steel corrosion evolving through phases [4]. Early rates need not persist into later exposure. Rust layers, deposits and anaerobic processes alter behaviour. Linear annualisation is thus a reporting convention. It converts a short interval into familiar units. It does not promise that a year will follow. That distinction applies even more strongly to pits. A pit may initiate late and then grow quickly. Dividing final depth by total time understates growth speed. Conversely, a pit may repassivate and stop entirely. Annualised pit penetration is an index, not a forecast. The audit uses it only to expose metric sensitivity.\n\nDensity is the final theoretical ingredient. Equal mass losses remove different volumes of metal. Aluminium is much less dense than copper. One milligram of aluminium occupies more volume. Spread uniformly, it represents greater thickness loss. Penetration rate therefore divides by density. Engineering failure often depends on remaining thickness. Mass based ranking can understate light metal thinning. Area normalisation handles coupon size. Time normalisation handles exposure duration. Density normalisation handles material volume. Pit depth handles localisation. Current density handles electron flux. Each normalisation answers a different question. Confusing those questions produces false disagreement. Two observers can both calculate correctly yet rank differently. Their dispute is semantic before it is experimental. Naming the metric resolves most of that dispute. The approach section now defines every metric used."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit. No laboratory exposure was performed for this article. Four coupon materials are compared under identical geometry. Each coupon measures fifty by twenty five millimetres. Each coupon is two millimetres thick. Total exposed area includes both faces and all edges. The calculation gives twenty eight square centimetres. Edge area is not negligible at this size. Ignoring edges would understate area by about seven percent. Rates would then be overstated by a similar fraction. The hypothetical solution contains 35 grams per litre. That is 3.5 percent weight per volume sodium chloride. Its chloride concentration is about 0.60 moles per litre. Exposure lasts fourteen days, or 336 hours. Temperature is fixed at twenty five degrees Celsius. The solution is aerated and unstirred in the scenario. Coupons are electrically isolated from one another. That condition excludes deliberate galvanic coupling between metals. Each metal therefore corrodes on its own surface. A galvanic series experiment would ask another question.\n\nInvented mean mass changes define the scenario inputs. Steel gains 132 milligrams before cleaning. Zinc gains 41 milligrams with products attached. Aluminium gains 6 milligrams before cleaning. Copper gains 3 milligrams before cleaning. Those gains already challenge a naive visual ranking. After product removal, raw losses are recorded instead. Steel shows a raw loss of 87 milligrams. Zinc shows a raw loss of 58 milligrams. Aluminium shows a raw loss of 15 milligrams. Copper shows a raw loss of 8 milligrams. Cleaning blanks then correct each raw value. The invented blank corrections are 3, 2, 1 and 1 milligrams. Corrected losses become 84, 56, 14 and 7 milligrams. The sequence follows steel, zinc, aluminium and copper. Those round numbers were chosen for transparent arithmetic. Their ratios are twelve, eight, two and one. Transparency matters more here than simulated realism. Readers can verify every derived value by hand. Standards nevertheless inspire the cleaning and blank logic [2][11]. Real work would report individual replicate masses. It would also report cleaning solution and duration. This audit declares the absence of such observations.\n\nInvented replicate scatter accompanies each mean loss. Standard deviations are 6 milligrams for steel. Zinc has a standard deviation of 5 milligrams. Aluminium has a standard deviation of 2 milligrams. Copper has a standard deviation of 1.5 milligrams. Each mean represents three hypothetical coupons. Standard error divides deviation by square root of three. Those errors support a rough ranking check. They do not create genuine statistical evidence. The values remain part of the invented composite. Their purpose is to show propagation into conclusions. A difference should exceed combined uncertainty before ranking confidently. Steel and zinc differ by 28 milligrams. Their combined standard error is about 4.5 milligrams. That gap is comfortably larger than scatter. Aluminium and copper differ by 7 milligrams. Their combined standard error is about 1.4 milligrams. That gap also exceeds the invented scatter. Systematic cleaning bias could still affect both. Shared bias partly cancels in a difference. Metal specific cleaning bias would not cancel. ISO cleaning procedures exist precisely to limit that risk [11].\n\nDeepest pit depths are also invented scenario inputs. Steel has a maximum pit depth of 0.18 millimetres. Zinc has a maximum depth of 0.09 millimetres. Aluminium reaches 0.42 millimetres at its deepest pit. Copper reaches 0.03 millimetres at its deepest pit. Coupon thickness is 2.00 millimetres throughout. Aluminium therefore loses twenty one percent of thickness locally. Steel loses nine percent at its deepest point. Zinc loses four and a half percent locally. Copper loses one and a half percent locally. Those percentages use absolute depth over thickness. They speak directly to perforation margin. Pitting evaluation should also record pit density [3]. Density is omitted to keep the audit focused. That omission is a declared limitation, not an oversight. A surface with many moderate pits differs practically. It may leak sooner than one isolated deep pit. Real inspection would map the full pit population. The audit compares only the extreme value supplied.\n\nFour derived metrics are calculated from those inputs. Area time mass flux divides loss by 392. That denominator is 28 square centimetres times fourteen days. Units are milligrams per square centimetre per day. Average penetration uses the standard immersion formula [2]. Mass in grams is multiplied by 87600. The product is divided by area, hours and density. Densities are 7.85 for carbon steel. Zinc density is 7.14 grams per cubic centimetre. Aluminium density is 2.70 grams per cubic centimetre. Copper density is 8.96 grams per cubic centimetre. Uniform depth over fourteen days follows from penetration rate. It equals annual rate times fourteen over 365. Pitting factor divides maximum pit depth by uniform depth. Both depths must use the same unit before division. Faraday current density uses electron number and molar mass. Iron and zinc are assigned two electrons. Aluminium is assigned three electrons. Copper is assigned two electrons as a stated simplification. Chloride complex chemistry may alter copper dissolution pathways [1]. The copper current is therefore an equivalent index. It should not be read as a measured current.\n\nThree checks protect the arithmetic from silent error. First, ratios are recomputed from corrected masses directly. Second, penetration is checked through volume removed. Volume equals mass loss divided by density. Thickness equals volume divided by exposed area. Annualising that thickness must match the formula result. Third, pitting factors are checked in micrometres. Uniform depths are only a few micrometres. Pit depths are tens or hundreds of micrometres. Large pitting factors are therefore expected. Unit consistency is the main trap in that ratio. Millimetres divided by micrometres would inflate it thousandfold. The tables keep units in every column heading. Equations repeat the substitutions for one metal. Readers need not trust a hidden spreadsheet. Contribution claims stay tied to those visible calculations. Results are reported as scenario results throughout. No result is generalised to all salt water. That restraint follows marine corrosion modelling experience [4]. It also follows atmospheric corrosivity classification logic [5].\n\nThe audit procedure follows five explicit steps. Step one fixes geometry, area and exposure time. Step two states invented inputs and cleaning blanks. Step three selects metrics before ranking any metal. Step four converts units with visible substitutions. Step five tests rankings against scatter and localisation. Selection criteria are transparency and classroom relevance. Sample size is three hypothetical coupons per metal. Data sources are the declared inputs and cited standards. Inclusion requires equal area and equal duration. Exclusion removes galvanic coupling and coating effects. The protocol is analytical, not experimental. Analysis compares mass, penetration, pit depth and current. Each comparison is reported with its unit. That method detail lets readers reproduce every number. It also lets teachers substitute measured class data later. Safety review would precede any real classroom version [2][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns weighing before cleaning. Every coupon gains mass with products attached. Steel gains the most, at 132 milligrams. A student using that number alone sees growth. Yet steel also has the largest corrected metal loss. Oxygen and water incorporated into rust explain the paradox. Some dissolved iron remains on the coupon as product. Some may enter solution or detach as particles. The balance cannot distinguish those destinations. Product mass is not remaining metal mass. Cleaning reverses the sign of the measurement. Steel moves from plus 132 to minus 84 milligrams. The swing is 216 milligrams between weighings. That swing is not itself the corrosion loss. It combines product removal and blank correction. Teaching that distinction prevents a common misconception. Rusting does not create iron from nothing. Iron atoms leave the metallic lattice during oxidation. Oxygen atoms join them in the corrosion product. Total coupon mass can rise while metal thickness falls. Conservation of mass applies to the whole system. It does not require the coupon alone to lose mass. Reactants arrive from water and dissolved oxygen. Products may stay, dissolve or fall away. The system boundary decides the observed balance change.\n\nArea time normalisation gives the general corrosion ranking. Steel loses 0.214 milligrams per square centimetre daily. Zinc loses 0.143 milligrams in the same units. Aluminium loses 0.0357 milligrams per square centimetre daily. Copper loses 0.0179 milligrams per square centimetre daily. Steel therefore loses six times the aluminium flux. It loses twelve times the copper flux. Zinc loses four times the aluminium flux. Those ratios follow directly from corrected masses. Equal area and time make normalisation cancel in ratios. Normalisation still matters for comparison with other studies. A different coupon size would change total milligrams. A different duration would also change total milligrams. Flux units remove those design choices. They do not remove environment or surface preparation effects. Polishing, degreasing and edge condition still matter [2]. The invented scenario assumes identical preparation. Real coupons rarely achieve perfect identity. Scatter terms acknowledge that practical imperfection. The ranking steel, zinc, aluminium, copper is clear. It answers the general mass loss question only.\n\nDensity conversion compresses some differences. Steel penetration averages 0.0996 millimetres per year. Zinc penetration averages 0.0730 millimetres per year. Aluminium penetration averages 0.0483 millimetres per year. Copper penetration averages 0.00727 millimetres per year. The order remains steel, zinc, aluminium, copper. Ratios, however, no longer match mass ratios. Steel mass flux is six times aluminium flux. Steel penetration is only about twice aluminium penetration. Aluminium density explains that compression. Each aluminium milligram removes more volume. Zinc and steel densities are comparatively close. Their penetration ratio stays near their mass ratio. Copper density works in the opposite direction. Its small mass loss removes very little volume. Penetration makes copper look even more resistant. For a pressure boundary, thickness loss is decisive. For contamination of solution, mass flux may matter. For a sacrificial anode, charge capacity matters. Metric choice follows the engineering function. No metric is universally more scientific than others. Each is scientific when matched to a stated purpose.\n\nUniform depth over the exposure is surprisingly small. Steel uniform thinning is only 3.82 micrometres. Zinc uniform thinning is 2.80 micrometres. Aluminium uniform thinning is 1.85 micrometres. Copper uniform thinning is 0.279 micrometres. Those depths are far below coupon thickness. General thinning would not threaten a two millimetre sheet. Local pits tell a different story entirely. Aluminium deepest pit reaches 420 micrometres. That is 227 times its uniform depth. Steel deepest pit reaches 180 micrometres. Its pitting factor is about 47. Zinc pit depth is 90 micrometres. Its pitting factor is about 32. Copper pit depth is 30 micrometres. Its pitting factor is about 108. Copper ratio exceeds steel and zinc ratios. Yet copper absolute pit depth is smallest. Ratio and absolute depth must be reported together. Otherwise copper appears more dangerous than steel locally. In perforation terms, steel pit is six times deeper. Aluminium pit is fourteen times copper pit depth. Absolute remaining thickness gives the clearest warning. Aluminium retains 1.58 millimetres at the pit. Steel retains 1.82 millimetres there. Zinc retains 1.91 millimetres. Copper retains 1.97 millimetres. A leak criterion would flag aluminium first.\n\nAnnualised pit indices sharpen the same warning. Multiplying depth by 365 over fourteen gives an index. Aluminium index is 10.95 millimetres per year. Steel index is 4.69 millimetres per year. Zinc index is 2.35 millimetres per year. Copper index is 0.782 millimetres per year. Those numbers must not become service forecasts. Pit initiation time is unknown in the scenario. A pit starting on day thirteen grew very fast. A pit starting on day one grew more slowly. Final depth alone cannot separate those histories. Repassivation could stop growth after exposure ends. Continued exposure could also accelerate occluded chemistry. Frankel emphasises stability conditions for growing pits [8]. Melchers likewise separates corrosion phases over time [4]. The index is useful only for comparing metrics. It shows how localisation overturns general ranking. Presenting it without caveats would be irresponsible. The audit therefore labels it an index repeatedly. That labelling is part of the method, not decoration.\n\nFaraday equivalents add an electrochemical viewpoint. Steel mass flux corresponds to 8.57 microamperes per square centimetre. Zinc corresponds to 4.88 microamperes per square centimetre. Aluminium corresponds to 4.43 microamperes per square centimetre. Copper corresponds to 0.628 microamperes per square centimetre. Aluminium nearly matches zinc in current density. Its mass flux is only one quarter of zinc. Three electrons per aluminium atom explain part. Low molar mass explains another part. Each gram of aluminium carries more charge equivalents. Current density is the natural language of kinetics [7]. It connects dissolution to polarisation measurements. It also connects galvanic protection to charge delivery. Zinc anode performance depends on usable charge capacity. Mass efficiency and current efficiency both matter there. Aluminium alloys also serve as sacrificial anodes. Their activation in chloride media is deliberately engineered. Pure aluminium passivity should not be confused with alloy behaviour. The scenario metal is simply labelled aluminium. Real specification would name alloy and temper. That omission limits transfer to engineering practice. It remains acceptable for a chemistry teaching audit. The limitation is declared rather than disguised.\n\nUncertainty analysis tests whether rankings survive scatter. Steel corrected loss is 84 plus or minus 3.5 milligrams. That interval uses standard error of the invented mean. Zinc is 56 plus or minus 2.9 milligrams. Aluminium is 14 plus or minus 1.2 milligrams. Copper is 7 plus or minus 0.9 milligrams. Adjacent intervals do not overlap in this scenario. General ranking is robust to the stated scatter. Relative uncertainty is largest for copper. Its standard error is about thirteen percent of mean. Aluminium relative error is about eight percent. Steel and zinc relative errors are near four or five percent. Small losses demand more careful cleaning and weighing. Blank correction is one seventh of copper raw loss. It is only about three percent for steel. Systematic error could therefore reorder close small losses. Here aluminium loss is double copper loss. That margin survives plausible blank variation. A one milligram extra blank change would not reverse it. Copper would need several milligrams of hidden loss. Such error would signal failed cleaning procedure. ISO guidance aims to prevent exactly that failure [11]. Pit depth uncertainty is harder to summarise. Maximum values follow extreme value behaviour, not normal scatter. More inspected area tends to find deeper pits. Equal area control is therefore crucial [3]. Replicate maxima would still vary widely. One deepest pit should never define a material alone.\n\nSeveral tempting conclusions must be rejected. The scenario does not prove aluminium is unsafe at sea. Marine aluminium alloys perform well in many applications. Alloy choice, design and drainage dominate outcomes. The scenario does not prove copper is immune. Copper alloys can suffer erosion corrosion and dezincification. Brass is not pure copper in any case. The scenario does not prove zinc is a poor material. Zinc loss on galvanised steel is protective by design. Judging zinc without its substrate misses its function. The scenario does not prove steel always corrodes fastest. Stainless steels rely on chromium rich passive films. Weathering steels form more protective rust layers. Carbon steel in this audit is unalloyed and uncoated. Naming the exact material class matters. The word metal is too broad for engineering claims. Even steel is too broad without grade specification. Chemistry education should model that precision. A reactivity series is a starting heuristic. It is not a corrosion engineering database.\n\nEconomic context explains why metric errors matter. NACE estimated global corrosion cost at 2.5 trillion dollars [12]. That estimate referred to 2013 global product. It also suggested large savings from proven practices. Those figures are context, not scenario evidence. They show why inspection criteria deserve care. Replacing a component too early wastes resources. Missing a deep pit risks leakage or failure. Both errors carry cost and safety consequences. Standards convert judgement into repeatable procedures [2][3][11]. Classification systems prevent environment free comparisons [5]. Theory explains mechanisms behind the numbers [1][10][8]. The audit combines those layers at classroom scale. Its value lies in disciplined interpretation. Invented numbers cannot supply new empirical knowledge. They can reveal whether reasoning is coherent. That is a legitimate theoretical contribution. It aligns with constructing hypotheses and models from evidence. Students can replace invented inputs with measured class data. The same equations then audit their own experiment. Safety and waste rules would govern that real version. Chloride solutions and metal waste need teacher supervision. Cleaning chemicals from standards are not classroom reagents. School cleaning should use approved mild procedures only. The audit does not recommend copying industrial cleaning baths.\n\nA final sensitivity check varies exposure duration mentally. Doubling time need not double mass loss. Films may protect, or pits may accelerate attack. Oxygen depletion in a closed vessel could slow corrosion. Evaporation could concentrate chloride and accelerate it. Those competing effects defeat simple extrapolation. Melchers phase model captures changing marine behaviour [4]. Atmospheric first year rates carry similar warnings [5]. Fourteen days is enough for a teaching comparison. It is not enough for lifetime prediction. The honest answer keeps that boundary visible. Steel wins general loss in the stated scenario. Aluminium wins local penetration in the stated scenario. Copper is lowest by both absolute measures. Zinc sits between steel and aluminium generally. Its protective role needs separate galvanic analysis. Those sentences together answer the original question. Any one sentence alone would be incomplete."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with a deceptively simple question. Which metal corrodes fastest in salt water? The answer depends on the failure criterion. By cleaned mass loss, carbon steel ranks first. Its flux is 0.214 milligrams per square centimetre daily. Zinc ranks second by that general measure. Aluminium ranks third and copper ranks fourth. Average penetration preserves that same order. Steel reaches 0.0996 millimetres per year as an index. Aluminium reaches 0.0483 millimetres per year. Density compresses the mass based gap substantially. Local attack reverses the practical warning. Aluminium deepest pit reaches 0.42 millimetres. That depth is twenty one percent of thickness. Its pitting factor is about 227. Steel pit depth is 0.18 millimetres. Copper pit depth is only 0.03 millimetres. Absolute depth and pitting factor must travel together. Ratio alone exaggerates copper local danger. Depth alone hides how localised aluminium attack is.\n\nMethodological lessons are as important as rankings. Weighing with rust attached can show mass gain. Cleaning blanks protect small losses from systematic bias. Area, time and density normalisation answer different questions. Standard potentials predict tendency, not rate. Passive films and chloride pitting control aluminium behaviour. Standards separate immersion, cleaning and pitting evaluation [2][3][11]. Environment classification prevents universal material claims [5]. Marine models warn against linear lifetime extrapolation [4]. Faraday equivalents connect mass flux with current density. Aluminium nearly matches zinc by that electrochemical measure. Uncertainty is relatively largest for the smallest loss. Those points form a reusable classroom audit template. Students can insert measured values into the same framework. Teachers can insist on criterion before conclusion.\n\nLimitations remain explicit and substantial. All scenario numbers are invented composite values. No new empirical corrosion rate is claimed. Pure metal labels omit alloy and temper effects. Sodium chloride solution omits full seawater chemistry. Fourteen days cannot establish long term behaviour. Pit density and initiation time are not modelled. Galvanic coupling between metals is excluded. Cleaning follows standard logic, not a performed procedure. Those limits do not invalidate the arithmetic audit. They define where its conclusions stop. Future real work would need replicates and full reporting. It would specify alloys, preparation, aeration and temperature. It would map pit populations, not only maxima. It would track mass and depth over several times. Until then, the conditional answer stands. Steel corrodes fastest generally in this scenario. Aluminium penetrates fastest locally in this scenario. Naming the metric is the scientific answer.\n\nFor teaching, the sequence of questions matters. Ask first what failure would look like. Ask next which measurement detects that failure. Ask then whether products were removed before weighing. Ask whether area and time were held equal. Ask whether density conversion changes the ranking. Ask whether one pit outweighs average thinning. Ask finally whether uncertainty could reverse the order. Those questions turn a slogan into investigation. They also mirror professional corrosion assessment logic. Standards supply procedures for each measurement stage [2][3][11]. Theory supplies mechanisms for interpreting the outcome [1][8]. Environment classification supplies the boundary conditions [5]. Economics supplies the reason for caring [12]. None of those layers replaces the others. A number without mechanism invites superstition. A mechanism without measurement invites hand waving. A measurement without environment invites false generalisation. The audit keeps all three layers visible together.\n\nThe same discipline improves everyday material choices. A garden nail, a roof sheet and a boat fitting differ. Their thicknesses, coatings and wetting patterns differ too. Salt spray on a coast is not full immersion. A splash zone can be harsher than quiet seawater. Oxygen access and drying cycles change attack morphology. Galvanic contact with a nobler metal adds another cell. Paint defects concentrate attack at small exposed areas. Those realities explain apparently contradictory anecdotes. One aluminium object survives decades outdoors. Another perforates quickly in a chloride crevice. Both observations can be chemically honest. Alloy, geometry and environment separate the cases. The classroom scenario isolates one variable set deliberately. Isolation is how mechanisms become visible. Extrapolation beyond isolation requires new evidence. That boundary is a strength when declared clearly.\n\nFuture versions could add a galvanic couple module. Zinc coupled to steel would protect the steel. Aluminium coupled to copper would face accelerated attack. Area ratio would then become a central variable. A coating defect module would add another lesson. Small anodic areas suffer intense local current density. A time series module would test rate persistence. Early film formation could slow general attack. Pit stabilisation could later dominate perforation risk. Each module would need its own declared inputs. Each would also need its own failure criterion. The present audit provides the template for those extensions. Its central claim remains modest and durable. Fastest is not a property floating free of measurement. Fastest is an answer to a specified question. Chemistry begins when that question is stated precisely."
+    }
+  ],
+  "slug": "saltwater-metal-coupon-mass-loss-area-normalised-pitting-rate-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite coupon inputs for fourteen days in 3.5 percent sodium chloride; no coupon was immersed.",
+      "rows": [
+        [
+          "Metal",
+          "Mass change with products (mg)",
+          "Raw cleaned loss (mg)",
+          "Blank correction (mg)",
+          "Corrected loss (mg)",
+          "Deepest pit (mm)"
+        ],
+        [
+          "Carbon steel",
+          "+132",
+          "87",
+          "3",
+          "84",
+          "0.18"
+        ],
+        [
+          "Zinc",
+          "+41",
+          "58",
+          "2",
+          "56",
+          "0.09"
+        ],
+        [
+          "Aluminium",
+          "+6",
+          "15",
+          "1",
+          "14",
+          "0.42"
+        ],
+        [
+          "Copper",
+          "+3",
+          "8",
+          "1",
+          "7",
+          "0.03"
+        ]
+      ],
+      "source": "Declared invented composite teaching scenario; area 28 square centimetres and time 336 hours for every coupon."
+    },
+    {
+      "caption": "Derived corrosion metrics from the declared invented inputs; annual values are reporting indices, not service forecasts.",
+      "rows": [
+        [
+          "Metal",
+          "Mass flux (mg per cm2 per day)",
+          "Penetration index (mm per year)",
+          "Uniform depth (micrometres)",
+          "Pitting factor",
+          "Faraday equivalent (microA per cm2)"
+        ],
+        [
+          "Carbon steel",
+          "0.214",
+          "0.0996",
+          "3.82",
+          "47",
+          "8.57"
+        ],
+        [
+          "Zinc",
+          "0.143",
+          "0.0730",
+          "2.80",
+          "32",
+          "4.88"
+        ],
+        [
+          "Aluminium",
+          "0.0357",
+          "0.0483",
+          "1.85",
+          "227",
+          "4.43"
+        ],
+        [
+          "Copper",
+          "0.0179",
+          "0.00727",
+          "0.279",
+          "108",
+          "0.628"
+        ]
+      ],
+      "source": "Author calculations from Table 1 inputs using the equations stated in the article."
+    }
+  ],
+  "title": "Fastest by Which Metric? A Salt Water Metal Coupon Mass Loss, Penetration and Pitting Rate Audit"
+}
