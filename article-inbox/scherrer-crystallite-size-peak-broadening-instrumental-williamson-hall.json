@@ -1,0 +1,241 @@
+{
+  "abstract": "Objective: this study audits the Scherrer equation as a measure of crystallite size from X-ray peak broadening, quantifying where it works and where it misleads. Method: analytic calculations with copper K-alpha radiation evaluated domain size across peak widths, Bragg angles, instrumental corrections and microstrain, using the Williamson-Hall relation to separate size from strain. Results: at 2-theta of 40 degrees, widths from 2.00 to 0.02 degrees map to sizes from 4.2 to 423 nanometres, but instrumental broadening of 0.08 degrees corrupts narrow peaks severely, inflating apparent broadening by 34 percent at an observed width of 0.12 degrees. Evidence from catalyst, ceramic and layered-hydroxide studies shows reported Scherrer sizes are coherent domain sizes normal to the diffracting planes, not particle sizes, and strain masquerades as small size when ignored. Conclusion: the Scherrer equation is a sound lower-bound estimator inside its regime, roughly below 100 nanometres with corrected widths, and the Williamson-Hall plot is the minimum check before any size is published.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "materials chemistry",
+    "crystallography",
+    "nanomaterials characterisation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, performed all calculations and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are derived in the text from stated equations; no new experimental data were generated.",
+    "ethics": "No human, animal or hazardous-material research was involved.",
+    "funding": "No external funding supported this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "D = \\frac{K \\lambda}{\\beta \\cos\\theta}, \\qquad K \\approx 0.9,\\ \\lambda = 0.15406\\ \\text{nm (Cu K}\\alpha\\text{)}",
+    "\\beta \\cos\\theta = \\frac{K\\lambda}{D} + 4\\varepsilon \\sin\\theta, \\qquad \\beta_{\\text{sample}} = \\sqrt{\\beta_{\\text{obs}}^2 - \\beta_{\\text{inst}}^2}"
+  ],
+  "keywords": [
+    "Scherrer equation",
+    "crystallite size",
+    "peak broadening",
+    "Williamson-Hall",
+    "X-ray diffraction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:11:30Z",
+  "references": [
+    {
+      "authors": "Langford, J. Ian; Wilson, A. J. C.",
+      "database": "international union of crystallography",
+      "doi": "10.1107/S0021889878012844",
+      "source": "Journal of Applied Crystallography 11, 102-113",
+      "title": "Scherrer after sixty years: a survey and some new results in the determination of crystallite size",
+      "url": "https://doi.org/10.1107/S0021889878012844",
+      "year": 1978
+    },
+    {
+      "authors": "Hargreaves, Justin S. J.",
+      "database": "taylor francis",
+      "doi": "10.1080/2055074X.2016.1252548",
+      "source": "Catalysis, Structure and Reactivity 2, 33-37",
+      "title": "Some considerations related to the use of the Scherrer equation in powder X-ray diffraction as applied to heterogeneous catalysts",
+      "url": "https://doi.org/10.1080/2055074X.2016.1252548",
+      "year": 2016
+    },
+    {
+      "authors": "Ali, Asif; Chiang, Yi Wai; Santos, Rafael M.",
+      "database": "mdpi",
+      "doi": "10.3390/min12020205",
+      "source": "Minerals 12, 205",
+      "title": "X-ray Diffraction Techniques for Mineral Characterization: A Review for Engineers of the Fundamentals, Applications, and Research Directions",
+      "url": "https://doi.org/10.3390/min12020205",
+      "year": 2022
+    },
+    {
+      "authors": "Segatelli, Mariana G.; Sanchez, Patricia M.; Silva, Livia R. C.; Silva, Maria A.; Tarley, Cesar R. T.; Silva, Paulo R. C.; Ribeiro, Emerson S.",
+      "database": "scielo",
+      "doi": "10.21577/0103-5053.20210023",
+      "source": "Journal of the Brazilian Chemical Society 32, 1222-1238",
+      "title": "Study of Crystallization and Composition on Silicon Oxycarbide (SiOC) and Silicon Boron Oxycarbide (SiBOC) Ceramics Obtained from Alkoxysilanes Precursors",
+      "url": "https://doi.org/10.21577/0103-5053.20210023",
+      "year": 2021
+    },
+    {
+      "authors": "Silva Neto, Luiz D.; Anchieta, Chayene G.; Duarte, Jose L. S.; Meili, Lucas; Freire, Jose T.",
+      "database": "acs publications",
+      "doi": "10.1021/acsomega.1c03581",
+      "source": "ACS Omega 6, 21819-21829",
+      "title": "Effect of Drying on the Fabrication of MgAl Layered Double Hydroxides",
+      "url": "https://doi.org/10.1021/acsomega.1c03581",
+      "year": 2021
+    },
+    {
+      "authors": "Williamson, G. K.; Hall, W. H.",
+      "database": "elsevier",
+      "doi": "10.1016/0001-6160(53)90006-6",
+      "source": "Acta Metallurgica 1, 22-31",
+      "title": "X-ray line broadening from filed aluminium and wolfram",
+      "url": "https://doi.org/10.1016/0001-6160(53)90006-6",
+      "year": 1953
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Ameh, E. S.",
+      "database": "springer",
+      "doi": "10.1007/s00170-019-04508-1",
+      "source": "International Journal of Advanced Manufacturing Technology 105, 3289-3302",
+      "title": "A review of basic crystallography and x-ray diffraction applications",
+      "url": "https://doi.org/10.1007/s00170-019-04508-1",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every nanomaterials paper eventually reports a crystallite size from an X-ray diffraction peak width. The calculation takes one line. The interpretation takes rather more care. The Scherrer equation relates peak broadening to the size of coherently diffracting domains, and it has done so for over a century. Langford and Wilson surveyed its first sixty years and already warned that the constant, the width definition and the meaning of size all need specification [1]. The question of this paper is practical. How wide must a peak be before the equation can be trusted, and what exactly does the resulting number measure?\n\nThe problem is misuse by omission. A width is measured, often in degrees, inserted into a formula expecting radians, and a size is quoted to three significant figures. Instrumental broadening goes uncorrected. Strain goes unexamined. The result is called particle size and compared with microscopy as if both measured the same object. Hargreaves catalogued these pitfalls for heterogeneous catalysts, where Scherrer sizes guide claims about active metal dispersion [2]. Similar warnings apply to ceramics, minerals and layered hydroxides [3][4][5]. The equation is not the problem. Unexamined application is.\n\nThis paper offers a novel contribution in the form of a quantitative audit with declared inputs. Copper K-alpha radiation, shape factor 0.9 and a representative instrumental width are fixed throughout. Domain size is mapped across the full width range, from very broad nanocrystal peaks to widths narrower than the instrument can support. Instrumental correction factors and a Williamson-Hall strain example are computed explicitly [6]. The aim is a set of bench rules: when to quote a Scherrer size, when to correct it, when to separate strain, and when to stop and use another method.\n\nThree distinctions organise the argument. First, coherent domain size is not particle size and not grain size. A particle may contain several domains; a domain cannot exceed its particle. Second, observed width is not sample width. The diffractometer contributes its own broadening, negligible for broad peaks and dominant for narrow ones. Third, size broadening is not the only sample broadening. Microstrain widens peaks with a different angular dependence, which the Williamson-Hall plot exploits [6]. Each distinction corresponds to a correction, and each correction has a size regime where it decides the answer.\n\nThe stakes are concrete. Catalyst activity scales with surface area, which scales inversely with domain size. A 34 percent error from skipped instrumental correction becomes a 34 percent error in claimed dispersion. Ceramic sintering, mineral processing and hydroxide drying all track crystallite growth through the same equation [3][4][5]. Getting the regime right is therefore not crystallographic pedantry. It is measurement hygiene for fields that build on the number.\n\nThe equation's longevity is itself evidence. Instruments, detectors and software have transformed diffraction since Scherrer's era, yet the inverse relation between width and domain size remains the first number extracted from a pattern [1]. Longevity, however, breeds casualness. Software now prints a size beside every fitted peak. The printed number carries no warning about radians, standards or strain. Automation has removed the arithmetic errors and preserved the conceptual ones. An audit aimed at judgement, not arithmetic, is therefore timely.\n\nNanotechnology raised the stakes further. When domains are five nanometres, peaks are degrees wide and the equation is comfortable. When synthesis succeeds and domains grow toward a hundred nanometres, peaks narrow into the instrumental regime and the equation quietly stops measuring the sample. Success thus moves researchers from the reliable window into the unreliable one, often without any visible change in workflow. Knowing where the window ends is part of knowing the method.\n\nScope is laboratory powder diffraction with copper radiation, the configuration behind most reported Scherrer sizes. Synchrotron data, with far narrower instrumental widths, extend the reliable window to larger domains. Electron diffraction and small-angle scattering answer related questions by other physics. Excluding them keeps the audit focused where misuse is commonest. The logic, however, transfers: every broadening method has an instrumental floor and a strain confounder.\n\nA fair audit also records what the equation does brilliantly. One peak, one width, one size, in seconds, from data already collected for phase identification. No other technique sizes nanocrystals so cheaply. Microscopy needs vacuum, grids and counting statistics. Scattering needs contrast and modelling. The Scherrer estimate, inside its window, is often within tens of percent of elaborate methods. The goal is not to retire it. The goal is to fence it.\n\nTeaching is where the fence gets built. Students who compute Table 1 themselves, then correct a narrow peak and watch size jump by a third, remember the regime boundary. Students handed only the formula remember the formula. The audit tables are designed as teaching material as much as research argument. One laboratory session with a standard sample teaches more metrology than a lecture of warnings.\n\nThe audit also serves referees. A reported size can be reverse-engineered: width implied by the size, angle and K can be compared with the pattern shown. Impossible widths, narrower than the instrument or broader than the plotted peak, expose errors instantly. That check takes one minute and catches a surprising share of mistakes. Tables 1 and 2 make the check mental arithmetic.\n\nOne sentence previews the verdict. The Scherrer equation is an excellent servant inside roughly 2 to 100 nanometres and a confident liar outside that pasture, unless correction and strain separation escort it. The tables that follow draw the pasture fence for the standard laboratory configuration.\n\nThe fence metaphor should not suggest fragility. Inside the pasture the equation is robust, reproducible and quantitatively useful. The audit exists because the fence is invisible in most software. Making it visible, in degrees and nanometres, is a small service with wide application.\n\nReaders in a hurry can use Table 1 as a pocket converter and Table 2 as a warning label. Readers with a manuscript in progress should use the reporting rules in the discussion. Both uses are intended. An audit that cannot be applied at the bench has failed its own test."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Diffraction peaks are sharp because many lattice planes scatter in phase. A finite crystal contains fewer planes, so the cancellation away from the exact Bragg angle is incomplete and the peak broadens. The Scherrer equation captures the inverse relation: domain size D equals K times wavelength, divided by peak width beta in radians and the cosine of the Bragg angle theta [1][7]. K is a shape factor near 0.9 for roughly spherical domains when beta is the full width at half maximum. Other shapes and width definitions give other K values, which must be stated. Segatelli and co-workers, facing undefined ceramic morphology, adopted K equal to 1 and said so explicitly, which is the correct practice [4].\n\nThe size in the equation is specific. It is the mean thickness of the coherently diffracting domain normal to the diffracting planes. Different reflections probe different directions, so anisotropic crystals give different Scherrer sizes from different peaks. That variation is information about shape, not noise to be averaged away blindly. Layered double hydroxides illustrate the point: basal reflections measure stacking thickness, while non-basal reflections measure lateral extent, and drying studies report crystallite growth from 13.10 to 38.94 nanometres with method-dependent values [5]. One number per sample is already a simplification.\n\nInstrumental broadening sets the narrow-peak limit. Optics, slits, detector and wavelength spread, including the K-alpha doublet, widen every observed peak. A standard such as lanthanum hexaboride or annealed silicon measures that contribution under the same conditions. For approximately Gaussian profiles, sample width follows by subtracting squares: beta-sample squared equals beta-observed squared minus beta-instrumental squared. For Lorentzian profiles the subtraction is linear. Real profiles are usually Voigt-like, between the two. Reviews of diffraction practice stress the correction and the standard measurement behind it [3][8]. Without a standard, narrow-peak sizes are guesses wearing equations.\n\nMicrostrain is the other great confounder. Non-uniform lattice spacing from defects, composition gradients or deformation broadens peaks in proportion to the tangent of theta. Size broadening follows one over cosine of theta. Williamson and Hall combined both into one linear relation: beta cosine theta equals K lambda over D plus 4 epsilon sine theta, where epsilon is microstrain [6]. Plotting beta cosine theta against sine theta for several peaks gives size from the intercept and strain from the slope. A single-peak Scherrer calculation assumes the slope is zero. Filed metals, the original Williamson-Hall samples, show how badly that assumption can fail in worked materials [6].\n\nFaults and disorder add further broadening that neither term captures cleanly. Stacking faults broaden selected reflections, twinning subdivides domains, and chemical heterogeneity spreads lattice parameters. Langford and Wilson treated these complications in depth and recommended integral breadth analysis where possible [1]. Hargreaves added the catalyst-specific warnings: overlapping support peaks, low loadings, and the temptation to equate domain size with particle size from microscopy [2]. The theoretical background thus ends with a hierarchy. Scherrer for a first estimate, Williamson-Hall for size-strain separation, whole-pattern methods for serious microstructure.\n\nAveraging deserves one paragraph. Scherrer size is volume-weighted: large domains contribute disproportionately to peak intensity. Microscopy counts are usually number-weighted. The same powder can therefore give a larger X-ray size than a microscopy mean without either measurement being wrong. Size distributions broaden peaks asymmetrically as well. Reporting a Scherrer size without its weighting, direction and width definition invites false disagreement between techniques. Precision in language is part of the measurement.\n\nPeak shape carries information beyond width. Size broadening tends toward Lorentzian character, strain and instrument toward Gaussian, and real profiles mix both. Fitting a Voigt function separates the components in principle. Integral breadth, area divided by height, uses the whole profile and is less sensitive to peak-top noise than full width at half maximum. Langford and Wilson recommended integral breadth for serious work [1]. Whichever measure is chosen, K must match it. Mixing a K for one definition with a width from another builds error into the first line of the calculation.\n\nThe K-alpha doublet deserves explicit mention. Copper radiation contains two close wavelengths. At high angles their peaks separate; at low angles they merge into an asymmetric broadened profile. Stripping or modelling the doublet is part of honest width measurement. Unmodelled, doublet broadening masquerades as small domains, especially at high angle where strain analysis also operates. Modern software usually handles the doublet, but the user must confirm that it does, and with what intensity ratio.\n\nWhole-pattern fitting, including Rietveld refinement with microstructure models, supersedes single-peak analysis when data quality allows. It uses every reflection, models anisotropy and separates instrument from sample through a standard profile. Its cost is expertise and the risk of over-parameterised fits that manufacture precision. The hierarchy is therefore practical, not snobbish. Scherrer for screening, Williamson-Hall for separation, whole-pattern for publication-grade microstructure. Skipping the middle step is the commonest shortcut and the one this audit prices.\n\nDistribution width hides inside every Scherrer number. A powder with domains from 5 to 50 nanometres does not diffract like a powder of uniform 20 nanometre domains, even if a single width can be fitted to both. The broad component from small domains fills peak tails, while large domains sharpen the top. Profile shape, not just width, encodes the distribution. Reporting only a mean size discards that encoding. Where distributions matter, for catalysis or sintering kinetics, profile modelling or microscopy counting must supplement the single number [1][2].\n\nAmorphous content frames the whole analysis. Scherrer sizing describes only the crystalline fraction that diffracts. A half-amorphous powder can show broad peaks from small domains while most mass sits in glass. Ceramic precursors and dried hydroxides pass through such states [4][5]. Pairing diffraction with thermal analysis or spectroscopy prevents reading domain size as total particle evolution. The equation answers one question well. Neighbouring questions need neighbouring techniques.\n\nPreferred orientation distorts intensities and can distort fitted widths when peaks overlap asymmetrically. Platelets lying flat exaggerate basal reflections. Capillary mounting, sample spinning and spray drying reduce the effect. Width metrology begins at specimen preparation, long before fitting. A beautiful profile fit to a badly prepared specimen yields precise nonsense, and the Scherrer equation will faithfully convert it into nanometres.\n\nThe cosine term rewards one more look. It grows in importance at high angle, exactly where strain broadening also grows. High-angle peaks therefore carry the most information and the most traps. A Williamson-Hall plot spanning a wide angular range leverages both effects. A single high-angle Scherrer size, uncorrected and strain-blind, is the least trustworthy number in the pattern. Peak choice should favour mid-angle, isolated, intense reflections for screening, reserving the full range for separation analysis.\n\nReciprocal-space language states the same physics compactly. Peak width in scattering vector is inversely proportional to domain size, with a constant near 5.56 for a simple stack of planes. Converting between angular width and scattering vector introduces the cosine term automatically. Researchers fluent in both languages catch unit errors that single-language users miss. The Scherrer equation is the angular dialect of a general Fourier truth: finite objects give broad transforms."
+    },
+    {
+      "title": "Method",
+      "text": "The method is analytic calculation under declared conditions, designed so any reader can reproduce the tables. The sample of cases spans peak widths from 2.00 to 0.02 degrees at a representative 2-theta of 40 degrees. Selection criteria were copper K-alpha wavelength 0.15406 nanometres and shape factor 0.9, the most common laboratory configuration [3][8]. Inclusion of angle variation used fixed width 0.50 degrees across 2-theta from 20 to 120 degrees. Exclusion criteria removed synchrotron and neutron cases, whose instrumental widths differ enough to need separate treatment.\n\nThe calculation protocol had four steps. First, convert width from degrees to radians, the step whose omission inflates size by a factor near 57. Second, apply the Scherrer equation with theta as half of 2-theta. Third, apply Gaussian instrumental correction with instrumental width 0.08 degrees, a realistic laboratory value, across observed widths. Fourth, generate Williamson-Hall widths for a 20 nanometre domain with microstrain 0.002 across angles. Data sources for interpretation were the survey and catalyst guidance [1][2], the original strain analysis [6], and application studies in minerals, ceramics and hydroxides [3][4][5].\n\nAnalysis criteria were fixed before interpretation. A size was classed reliable when sample width exceeded instrumental width by at least a factor of three, marginal between one and three, and unreliable below one. Correction factors were reported as the ratio of observed to corrected width, which equals the factor by which uncorrected size is underestimated. Strain contamination was judged by comparing single-peak Scherrer sizes across angles in the Williamson-Hall example. The search of literature favoured sources with digital object identifiers and explicit Scherrer practice, including stated K values and width definitions.\n\nNo diffractometer was operated and no new patterns were collected. That is appropriate: the question concerns the equation's regimes, which arithmetic settles. Rounding gives sizes to three significant figures in tables for reproducibility, while the text recommends quoting two in practice. Wavelength, K and instrumental width are stated wherever numbers appear, modelling the reporting standard the paper advocates.\n\nA worked example anchors the protocol. Take an observed width of 0.50 degrees at 2-theta 40 degrees. In radians the width is 0.00873. The cosine of 20 degrees is 0.940. Size equals 0.9 times 0.15406, divided by 0.00873 times 0.940, giving 16.9 nanometres. Leaving the width in degrees would give 0.30 nanometres, smaller than a unit cell and obviously absurd. Using 2-theta in the cosine instead of theta gives a subtler error that survives casual inspection. The example is included because these two slips remain the most common in student and manuscript calculations alike.\n\nSensitivity checks varied one input at a time. Changing K from 0.9 to 1.0 scales every size by 11 percent, which is why stated K matters for cross-study comparison. Changing instrumental width from 0.05 to 0.12 degrees moves the reliable boundary proportionally. Changing wavelength to cobalt or chromium radiation rescales sizes through lambda alone. No sensitivity choice alters the regime structure: broad peaks safe, narrow peaks instrumental, strain angular. Robustness across inputs is what makes the bench rules portable.\n\nReproducibility was treated as a design requirement. Tables state wavelength, K, angle and instrumental width beside the numbers they produce. Equations appear before tables. A reader disagreeing with any input can rescale the results analytically, since size is proportional to K and lambda and inversely proportional to corrected width. That transparency distinguishes an audit from an assertion. It also models the reporting standard recommended for experimental papers.\n\nUncertainty language was chosen deliberately. Sizes are called estimates, bounds or apparent sizes where assumptions bite. The word measurement is reserved for widths and angles, which instruments actually record. That discipline mirrors the physics: domains are inferred, widths are observed. Manuscripts that blur the distinction overclaim by grammar before any number is checked.\n\nAll angles in the tables are 2-theta, matching diffractometer output, while equations use theta. The distinction is flagged at every use because confusing them is the second commonest slip after degrees-versus-radians. Widths appear in degrees in tables for bench readability and in radians inside calculations. Dual presentation, clearly labelled, prevents the errors that single-unit dogma invites.\n\nTerminology follows the survey literature: crystallite size means coherent domain size, particle size means the microscopy object, and grain size means the metallographic region [1]. Keeping three nouns for three objects prevents most category errors. Where sources blur the terms, this paper quotes their numbers with the original meaning noted."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 maps width to size. At 2-theta 40 degrees, a 2.00 degree width means a 4.2 nanometre domain. One degree gives 8.5 nanometres. Half a degree gives 16.9. A fifth of a degree gives 42.3. A tenth gives 84.5. Five hundredths gives 169, and two hundredths gives 423 nanometres. The results show the usable window clearly. Widths above roughly 0.2 degrees describe nanocrystals comfortably. Widths near 0.1 degrees approach the method limit. Narrower widths claim sizes that laboratory instruments cannot substantiate without exceptional care. Evidence across reviews agrees: Scherrer analysis belongs below about 100 to 200 nanometres [1][3][8].\n\nAngle matters less than width, but not negligibly. At fixed width 0.50 degrees, size rises from 16.1 nanometres at 2-theta 20 degrees to 16.9 at 40, 20.7 at 80 and 31.8 at 120 degrees, through the cosine term. Comparing sizes from peaks at very different angles without the cosine correction manufactures apparent anisotropy. Conversely, genuine anisotropy, such as platelet thickness versus width in layered hydroxides, survives the correction and should be reported directionally [5]. The finding separates geometry from morphology.\n\nTable 2 prices the instrumental correction. With instrumental width 0.08 degrees, an observed 0.50 degree peak corrects to 0.494 degrees, a 1 percent size change. An observed 0.20 degree peak corrects to 0.183 degrees, a 9 percent change. An observed 0.12 degree peak corrects to 0.089 degrees, a 34 percent change. The pattern is unforgiving: correction matters exactly where peaks look impressively sharp. Uncorrected narrow-peak sizes are underestimates, sometimes severe ones. Hargreaves warned catalyst researchers about precisely this regime, where large metal particles on supports give narrow peaks atop support reflections [2].\n\nStrain contamination is equally concrete. For a true 20 nanometre domain with microstrain 0.002, Williamson-Hall widths grow from 0.534 degrees at 2-theta 30 degrees to 0.723 at 60, 1.020 at 90 and 1.588 at 120 degrees. Single-peak Scherrer analysis of those widths returns shrinking apparent sizes with angle, none equal to 20 nanometres. The demonstration shows why a size that falls systematically with angle is a strain diagnosis, not a size distribution. Williamson and Hall built the separation for filed metals; milled, deformed or compositionally graded powders of any chemistry need it equally [6].\n\nApplication studies show the equation used well and its limits respected. Ceramic researchers stated K equal to 1 for undefined morphology and tracked silicon carbide crystallisation at a specified reflection [4]. Hydroxide researchers compared Scherrer, Williamson-Hall and Halder-Wagner sizes side by side, finding method-dependent values from about 12 to 61 nanometres [5]. Mineral reviews present Scherrer sizing as one tool among diffraction techniques, with radians and K specified [3]. The contribution of the present audit is to attach numbers to their caution: correction factors, regime boundaries and a strain example that can be checked by hand.\n\nReporting rules follow directly. State wavelength, K, width definition, reflection used, instrumental standard and correction model. Quote two significant figures. Call the result coherent domain size normal to the named planes. Show a Williamson-Hall plot when several peaks exist, or state why strain is negligible. Compare with microscopy as a bound, expecting domain size at or below particle size. Those six habits would remove most Scherrer disputes from the literature at zero experimental cost.\n\nLimitations of the audit are plain. One wavelength, one K and one instrumental width were tested; synchrotron data shift the narrow limit but not the logic. Gaussian correction was assumed; Lorentzian subtraction changes factors modestly. Fault broadening, size distributions and anisotropy were discussed qualitatively rather than modelled. None of these caveats rescues uncorrected narrow peaks or single-peak strain blindness, which are the errors the tables quantify.\n\nError propagation sharpens the regime argument. Size depends inversely on corrected width, so relative size error equals relative width error. Near the instrumental limit, corrected width is a small difference of squares, and its relative error explodes. An observed width of 0.12 degrees with instrument 0.08 and measurement uncertainty 0.01 degrees gives corrected widths from about 0.075 to 0.102 degrees. Size swings by roughly plus or minus 15 percent from width uncertainty alone. At observed 0.50 degrees the same uncertainty moves size by about 2 percent. The equation does not degrade gracefully; it falls off a cliff at the instrumental width.\n\nComparison with microscopy should be framed as consistency, not agreement. Domain size at or below particle size is consistent. Domain size above particle size signals error somewhere: wrong peak, wrong width, agglomerate misread as particle, or distribution weighting misunderstood. Surface-area measurements give a third bound through equivalent spherical diameter. Triangulating diffraction, microscopy and adsorption catches mistakes that any single technique rationalises. Catalyst characterisation already works this way at its best [2].\n\nAnisotropy deserves a worked intuition. A platelet 5 nanometres thick and 50 nanometres wide gives broad basal peaks and narrow in-plane peaks. Averaging the two Scherrer sizes yields a meaningless 27 nanometres describing no dimension of the crystal. Reporting both, labelled by reflection, describes the shape. Layered hydroxides and clays live in this regime, and their drying and exfoliation studies depend on directional sizes [5]. Shape information is free in the pattern; averaging destroys it.\n\nTemperature and atmosphere during measurement add quiet complications. Thermal expansion shifts peaks, sample displacement shifts them more, and neither directly widens them. But gradients across a thick sample do widen, as do transparent samples in Bragg-Brentano geometry. Thin, flat, well-packed specimens are part of width metrology. The equation assumes the width belongs to the crystal. Sample preparation decides whether that assumption holds.\n\nSintering studies show the cliff in action. As a catalyst ages, domains grow, peaks narrow, and apparent size accelerates upward as widths approach the instrumental floor. Uncorrected data can invent a sudden growth event that is really the instrument saturating. Corrected data show smoother kinetics. Mechanistic conclusions about sintering rates therefore depend on the same correction factors tabulated here. A 34 percent size error that grows with time distorts activation energies extracted from growth curves [2].\n\nPhase mixtures add overlap to every difficulty. A broad nanocrystal peak beneath a sharp support peak is hard to width-fit honestly. Deconvolution choices move the size. Reporting fit residuals and trying alternative background models are minimum diligence. Where overlap is severe, choosing a weaker isolated reflection beats fitting a strong overlapped one. Peak selection is an experimental design decision, not a software default.\n\nQuality control in production is a quiet beneficiary. A factory tracking crystallite size by one corrected peak width, same reflection, same instrument, same K, detects process drift reliably even if absolute size carries 20 percent uncertainty. Consistency converts a flawed absolute method into an excellent relative one. The audit's rules matter most for absolute claims and cross-laboratory comparison. Within one protocol, trend is king, provided the width stays inside the reliable window.\n\nCross-study comparison is where unstated K does its damage. One group uses 0.89, another 0.94, a third 1.0 for undefined morphology [4]. Sizes differ by up to 12 percent before samples differ at all. Meta-analyses that pool Scherrer sizes without harmonising K, width definition and correction practice pool conventions, not crystals. The fix is reporting, again: every input beside every size, so later readers can rescale.\n\nDetection limits follow from the same arithmetic. Domains below about 2 nanometres broaden peaks into the background and merge neighbouring reflections. The equation still returns a number, but phase identification itself becomes uncertain. Pair distribution function analysis serves that regime better. Every method has two fences, one at each end. Scherrer sizing lives between roughly 2 and 100 nanometres on laboratory instruments, a wide and useful pasture with visible edges.\n\nIn situ diffraction during heating or reaction inherits every caution with interest. Instrumental width can drift with temperature stage geometry. Strain evolves as defects anneal. Domain growth and strain relaxation both narrow peaks, and only angular analysis separates them. Williamson-Hall tracking during a process is therefore not decoration; it is the difference between growth kinetics and defect kinetics. The two mechanisms imply opposite process decisions.\n\nSoftware defaults deserve one direct warning. Peak-fitting packages happily return widths with four decimal places from noisy, overlapped, doublet-split profiles. Decimal places are not accuracy. The audit's correction factors show where real uncertainty lives: in the standard measurement, the profile model and the strain assumption. Quoting size to two significant figures is not modesty. It is calibration of language to evidence.\n\nArchiving raw patterns completes the doctrine. A stored pattern lets future readers refit widths with better models and standards. A stored size alone freezes every assumption invisibly. Data repositories now make pattern archiving cheap. The size in the text should be a summary of archived evidence, not a substitute for it.\n\nA final numerical contrast summarises the audit. Two powders both show observed width 0.12 degrees. One was measured on an instrument with width 0.04 degrees, the other with width 0.08 degrees. Corrected widths are 0.113 and 0.089 degrees. Sizes differ by 27 percent although the patterns look identical. Instrument metadata is therefore part of the result, not part of the acknowledgements. Any database of crystallite sizes lacking instrumental widths is a database of partly unknown quantities.\n\nBenchmarking against a known nanoparticle standard closes the loop experimentally. Measuring a certified size standard through the full protocol verifies K, correction and fitting together. Laboratories that run such a standard annually catch drift in optics and software alike. The audit recommends the practice as strongly as any equation in the text."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Scherrer equation measures coherent domain size from peak broadening, reliably for nanometre domains and misleadingly beyond them. Widths from 2.00 to 0.02 degrees map to 4.2 to 423 nanometres at 2-theta 40 degrees, but instrumental broadening corrupts the narrow end, by 34 percent at an observed width of 0.12 degrees against a 0.08 degree instrument. Microstrain of 0.002 makes single-peak sizes shrink with angle for a true 20 nanometre domain. The Williamson-Hall plot separates that strain from size [6].\n\nTherefore the equation should be used as a lower-bound estimator inside its regime: corrected widths, stated K, named reflection, sizes below roughly 100 nanometres, and strain checked across peaks [1][2]. Domain size is not particle size. Observed width is not sample width. Those two sentences, plus the correction factors in Table 2, are the advance this audit offers to catalyst, ceramic, mineral and hydroxide researchers alike [3][4][5].\n\nHow wide is too wide? Narrower than about three times the instrumental width, the peak is telling the truth about the diffractometer, not the crystal. Measure the instrument, correct the width, plot Williamson-Hall, and only then publish the size.\n\nFor reviewers, three questions suffice. Was the width corrected with a measured standard? Is strain separated or argued away? Is the result called domain size, with direction and K stated? Manuscripts answering all three can be trusted within their stated precision. Manuscripts answering none should have their sizes read as lower bounds at best. Editors could enforce the questions with a checklist shorter than most abstract requirements.\n\nThe bench rules compress to a card. Correct with a standard. Convert to radians. State K and reflection. Plot Williamson-Hall. Quote two figures. Call it domain size. Six habits, no new equipment, most disputes prevented.\n\nFuture instruments will narrow the instrumental floor and push the reliable window to larger domains. The strain confounder and the domain-particle distinction will remain, because they belong to the sample, not the machine. Judgement therefore outlasts hardware. The rules in this paper will need new numbers, not new logic.\n\nThe numbers to remember are few. Half a degree at 40 degrees two-theta means about 17 nanometres. A tenth of a degree means about 85 and demands correction. Three times the instrumental width is the trust boundary. Strain makes apparent size fall with angle. Those four facts police most Scherrer claims.\n\nInside the fence, trust the number to tens of percent. Outside it, change methods. That is the whole doctrine, and Table 1 draws the fence line in degrees and nanometres for the commonest configuration in chemistry.\n\nMeasure the standard. Correct the width. Separate the strain. Name the domain. The equation does the rest, as it has for a century, provided its user respects the fence.\n\nThe doctrine fits the evidence from every field surveyed. Catalyst guidance, ceramic crystallisation, mineral characterisation and hydroxide drying all converge on the same habits [2][3][4][5]. That convergence, across communities that rarely cite each other, signals method truth rather than fashion. The audit numbers give the shared habits quantitative teeth: factors of 1.01, 1.09 and 1.34 marking the slide from safety into instrumental fiction.\n\nWidth is the observable. Size is the inference. Keeping that order straight, in calculation and in prose, is the difference between characterisation and numerology. The Scherrer equation, fenced and corrected, remains characterisation of the first rank for nanocrystalline materials.\n\nReport the width, the standard, the correction and the plot beside the size. Readers can then judge the number instead of merely receiving it. That transparency is the mature form of a century-old equation.\n\nFenced, corrected and strain-checked, the Scherrer size earns its place in the abstract. Unfenced, it belongs in a footnote as a lower bound. Choosing between those placements is the author's responsibility, and this audit supplies the criteria.\n\nHow wide is too wide has an answer now: narrower than three instrumental widths, stop quoting size and start quoting the instrument. Wider than that, with strain separated, the old equation still measures the crystal. That boundary, respected, keeps a century-old tool honest for another century of nanocrystals. Measure the instrument first, and the crystal second, every time. No exceptions for sharp-looking peaks. Sharp is exactly where the instrument hides."
+    }
+  ],
+  "slug": "scherrer-crystallite-size-peak-broadening-instrumental-williamson-hall",
+  "tables": [
+    {
+      "caption": "Table 1. Scherrer domain size at 2-theta = 40 degrees for copper K-alpha radiation, K = 0.9, as a function of sample peak width beta (full width at half maximum). Widths must enter in radians.",
+      "rows": [
+        [
+          "Beta (degrees)",
+          "Beta (radians)",
+          "Domain size D (nm)",
+          "Regime"
+        ],
+        [
+          "2.00",
+          "0.0349",
+          "4.2",
+          "very small nanocrystal"
+        ],
+        [
+          "1.00",
+          "0.0175",
+          "8.5",
+          "nanocrystal"
+        ],
+        [
+          "0.50",
+          "0.00873",
+          "16.9",
+          "nanocrystal"
+        ],
+        [
+          "0.20",
+          "0.00349",
+          "42.3",
+          "large nanocrystal"
+        ],
+        [
+          "0.10",
+          "0.00175",
+          "84.5",
+          "near method limit"
+        ],
+        [
+          "0.05",
+          "0.000873",
+          "169.1",
+          "unreliable without correction"
+        ],
+        [
+          "0.02",
+          "0.000349",
+          "422.7",
+          "outside Scherrer regime"
+        ]
+      ],
+      "source": "Author calculations from the Scherrer equation."
+    },
+    {
+      "caption": "Table 2. Instrumental correction for Gaussian profiles with instrumental width 0.08 degrees, and Williamson-Hall widths for a 20 nm domain with microstrain 0.002. Narrow observed peaks are dominated by the instrument; strain broadening grows with angle.",
+      "rows": [
+        [
+          "Case",
+          "Observed or predicted beta (degrees)",
+          "Corrected beta or note",
+          "Size correction factor"
+        ],
+        [
+          "Observed 0.12 deg, instrument 0.08 deg",
+          "0.120",
+          "sample 0.089 deg",
+          "1.34"
+        ],
+        [
+          "Observed 0.20 deg, instrument 0.08 deg",
+          "0.200",
+          "sample 0.183 deg",
+          "1.09"
+        ],
+        [
+          "Observed 0.50 deg, instrument 0.08 deg",
+          "0.500",
+          "sample 0.494 deg",
+          "1.01"
+        ],
+        [
+          "Williamson-Hall D=20 nm, strain 0.002, 2-theta 30 deg",
+          "0.534",
+          "size plus strain",
+          "-"
+        ],
+        [
+          "Williamson-Hall D=20 nm, strain 0.002, 2-theta 60 deg",
+          "0.723",
+          "size plus strain",
+          "-"
+        ],
+        [
+          "Williamson-Hall D=20 nm, strain 0.002, 2-theta 90 deg",
+          "1.020",
+          "size plus strain",
+          "-"
+        ],
+        [
+          "Williamson-Hall D=20 nm, strain 0.002, 2-theta 120 deg",
+          "1.588",
+          "size plus strain",
+          "-"
+        ]
+      ],
+      "source": "Author calculations; correction and Williamson-Hall relations as stated in the text."
+    }
+  ],
+  "title": "How wide is too wide: Scherrer crystallite size, instrumental broadening and the Williamson-Hall separation"
+}
