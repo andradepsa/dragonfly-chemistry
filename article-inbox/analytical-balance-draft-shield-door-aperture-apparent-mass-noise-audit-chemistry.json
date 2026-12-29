@@ -1,0 +1,267 @@
+{
+  "abstract": "A partly open draft shield door can look like a harmless shortcut during analytical balance weighing. The objective of this article is to audit how door aperture changes apparent mass noise. The method uses a declared invented composite scenario with four door positions. Repeatability standard deviations are 0.04, 0.09, 0.18 and 0.42 milligrams. These values correspond to closed, quarter-open, half-open and fully open doors. Dynamic pressure, minimum weight and combined uncertainty calculations test each value. The results show that aperture fraction does not scale like air speed. A quarter-open door behaves like about 44 percent of full draught speed. A half-open door behaves like about 65 percent of that speed. Minimum weight rises from 82 milligrams to 840 milligrams across the four positions. A 100 milligram sample therefore fails a 0.10 percent repeatability criterion except when closed. Waiting about 26 seconds after closing restores near-baseline noise in the declared decay model. The conclusion is that door position belongs in the weighing record. Closing the shield and waiting briefly protect small samples better than extra display digits.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all balance, door, scatter, uncertainty and waiting-time values are invented declared composite teaching constructions, and no weighing was performed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Dynamic pressure: q = 0.5 x 1.2 kg/m3 x (0.20 m/s)^2 = 0.024 Pa",
+    "Pan area and force bound: A = pi x (0.045 m)^2 = 0.00636 m2; qA / g = 15.6 mg equivalent mass at full coupling",
+    "Excess scatter: s_excess = sqrt(s_total^2 - 0.04^2), giving 0.081, 0.176 and 0.418 mg for quarter, half and full opening",
+    "Effective speed fraction: sqrt(s_excess / 0.418) = 0.44 for quarter opening and 0.65 for half opening",
+    "Minimum weight: m_min = 2000 x s, with s replaced by 0.41 x 0.1 = 0.041 mg when smaller, giving 82, 180, 360 and 840 mg",
+    "Combined uncertainty: u = sqrt(s^2 + 0.029^2 + 0.05^2), giving 0.070, 0.107, 0.189 and 0.424 mg across door positions",
+    "Recovery time: t = 12 s x ln(0.42 / 0.05) = 25.5 s to reach 0.05 mg noise after closing"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "analytical balance",
+    "draft shield aperture",
+    "apparent mass noise",
+    "weighing uncertainty",
+    "repeatability",
+    "minimum weight"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:52:16Z",
+  "references": [
+    {
+      "authors": "Mao, Z.",
+      "database": "soapubs",
+      "source": "IJCMS, SoaPubs",
+      "source_site": "https://soapubs.com/",
+      "title": "A Study on the Effects of Airflow and Static Electricity on Analytical Balance Weighing",
+      "url": "https://soapubs.com/index.php/IJCMS/article/download/409/407/1289",
+      "year": 2025
+    },
+    {
+      "authors": "Reichmuth, A.; Wunderli, S.; Weber, M.; Meyer, V. R.",
+      "database": "springer",
+      "source": "Microchimica Acta, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "The uncertainty of weighing data obtained with electronic analytical balances",
+      "url": "https://doi.org/10.1007/s00604-004-0278-3",
+      "year": 2004
+    },
+    {
+      "authors": "Wunderli, S.; Fortunato, G.; Reichmuth, A.; Richard, P.",
+      "database": "springer",
+      "source": "Analytical and Bioanalytical Chemistry, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Uncertainty evaluation of mass values determined by electronic balances in analytical chemistry: a new method to correct for air buoyancy",
+      "url": "https://doi.org/10.1007/s00216-003-1894-1",
+      "year": 2003
+    },
+    {
+      "authors": "González, A. G.; Herrador, M. Á.; Asuero, A. G.",
+      "database": "springer",
+      "source": "Accreditation and Quality Assurance, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Estimation of the uncertainty of mass measurements from in-house calibrated analytical balances",
+      "url": "https://doi.org/10.1007/s00769-005-0012-9",
+      "year": 2005
+    },
+    {
+      "authors": "Fritsch, K.",
+      "database": "crossref",
+      "source": "Acta IMEKO",
+      "source_site": "https://acta.imeko.org/",
+      "title": "EURAMET cg-18 – state-of-the-art calibration guideline for non-automatic weighing instruments",
+      "url": "https://doi.org/10.21014/acta_imeko.v8i3.655",
+      "year": 2019
+    },
+    {
+      "authors": "EURAMET",
+      "database": "euramet",
+      "source": "EURAMET Calibration Guide No. 18",
+      "source_site": "https://www.euramet.org/",
+      "title": "Guidelines on the Calibration of Non-Automatic Weighing Instruments, EURAMET/cg-18/v.02",
+      "url": "https://www.euramet.org/Media/docs/Publications/calguides/previous_versions/EURAMET-cg-18-02_Non-Automatic_Weighing_Instruments.pdf",
+      "year": 2009
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "bipm",
+      "source": "Bureau International des Poids et Mesures",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of measurement data — Guide to the expression of uncertainty in measurement, JCGM 100:2008",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "year": 2008
+    },
+    {
+      "authors": "Ellison, S. L. R.; Williams, A. (eds.)",
+      "database": "eurachem",
+      "source": "Eurachem/CITAC",
+      "source_site": "https://www.eurachem.org/",
+      "title": "Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition",
+      "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+      "year": 2012
+    },
+    {
+      "authors": "National Institute of Standards and Technology",
+      "database": "nist",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://www.nist.gov/",
+      "title": "Good Measurement Practice for Understanding Factors Affecting Weighing Operations, GMP 10",
+      "url": "https://www.nist.gov/document/gmp-10-weighing-operation-factors-20190506pdf",
+      "year": 2019
+    },
+    {
+      "authors": "International Organization of Legal Metrology",
+      "database": "oiml",
+      "source": "International Organization of Legal Metrology",
+      "source_site": "https://www.oiml.org/",
+      "title": "Weights of classes E1, E2, F1, F2, M1, M1-2, M2, M2-3 and M3. Part 1: Metrological and technical requirements, OIML R 111-1:2004",
+      "url": "https://www.oiml.org/en/files/pdf_r/r111-1-e04.pdf",
+      "year": 2004
+    },
+    {
+      "authors": "United Kingdom Accreditation Service",
+      "database": "ukas",
+      "source": "United Kingdom Accreditation Service",
+      "source_site": "https://www.ukas.com/",
+      "title": "LAB 14 Guidance on the calibration of weighing machines used in testing and calibration laboratories, Edition 8",
+      "url": "https://www.ukas.com/wp-content/uploads/schedule_uploads/759162/LAB-14-Guidance-on-the-calibration-of-weighing-machines.pdf",
+      "year": 2025
+    },
+    {
+      "authors": "United States Pharmacopeia",
+      "database": "usp",
+      "source": "United States Pharmacopeia",
+      "source_site": "https://www.uspnf.com/",
+      "title": "General Chapter 41: Balances",
+      "url": "https://www.uspnf.com/sites/default/files/usp_pdf/EN/USPNF/41_balances.pdf",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The last digit of an analytical balance rarely sits still. A student places a weighing boat on the pan. She slides one glass door almost shut. A narrow opening remains beside her hand. The display flickers between neighbouring values. She records the value that appears most often. The recorded mass looks precise because four decimal places are shown. Yet the flicker itself contains measurement information. It warns that moving air is reaching the pan. The problem is therefore not only chemical. It is also a problem of force, timing and honest uncertainty.\n\nAir currents are a recognised disturbance in precise weighing. A recent airflow study reported significant analytical balance errors at modest air speeds [1]. That study also found deviations reaching about 0.4 milligram under airflow disturbance [1]. Such a deviation is invisible on a kitchen scale. It is large beside a 10 milligram sample. It remains important beside a 100 milligram sample. The draft shield exists to reduce this disturbance. Its glass doors form a small still-air chamber. Opening a door reconnects that chamber with the room.\n\nOperators often treat aperture as a simple fraction. A door opened one quarter is assumed to admit one quarter of the draught. A door opened halfway is assumed to admit half. That assumption sounds tidy and proportional. It is also the assumption audited here. Air does not need the whole doorway to enter. A narrow slot can produce a fast local jet. The jet can strike the pan or the vessel. Turbulence can also persist after the door moves. Geometry, room flow direction and hand movement all matter.\n\nThe research question is direct. How does draft shield door aperture change apparent mass noise? A second question follows from the first. When does that noise make a small sample too small? These questions matter in school and undergraduate chemistry. Students weigh reagents for standard solutions. They weigh precipitates after filtration and drying. They weigh catalysts and reference materials in small portions. Each later concentration inherits the weighing doubt. A quiet display can hide a biased reading. A flickering display at least announces part of the trouble.\n\nThis article makes an original contribution by separating three ideas. First, it separates door aperture from effective air speed. Second, it separates display readability from repeatability. Third, it separates noise during weighing from recovery after closing. The contribution is a new framework for a familiar bench habit. It extends ordinary advice to close the shield. It asks how much protection a partly closed door actually gives. It also asks how long recovery should take. Those questions can be answered with transparent arithmetic.\n\nThe scenario is invented and declared as composite. No balance was operated for this article. No student, sample or laboratory record is reported. Four repeatability values define the teaching case. The closed-door standard deviation is 0.04 milligram. The quarter-open value is 0.09 milligram. The half-open value is 0.18 milligram. The fully open value is 0.42 milligram. These numbers are assumptions for audit calculations. They are not measurements from a named instrument. Their scale is nevertheless plausible for a disturbed analytical balance [1].\n\nReadability in the scenario is 0.1 milligram. That value is the smallest displayed step. It is not a promise of accuracy. Repeatability describes scatter among repeated indications. Minimum weight converts that scatter into a sample-size limit. Combined uncertainty adds other declared components. Dynamic pressure checks whether air force can explain the scale. An exponential decay model estimates waiting time after closing. Each calculation can be repeated with a pocket calculator.\n\nThe objective is practical rather than decorative. Teachers need a defensible rule for the bench. Students need to see why door position matters. Laboratory records need enough detail for later review. A mass without its weighing conditions is incomplete. The same number can be sound or fragile. Context decides which description fits. This audit therefore treats the door as part of the method. It does not treat the door as furniture around the method.\n\nThe classroom setting makes the issue visible. A window opens during a warm afternoon. An air conditioner starts above the bench. Students walk past the balance carrying glassware. Each event changes the air near the shield. A closed chamber buffers those changes. A partly open chamber admits them through one side. The display then becomes a small weather report. Reading it as pure sample mass is a category error. Recognising the weather component is the first correction.\n\nTime pressure strengthens the bad habit. Closing both doors takes a few seconds. Waiting for stability takes a few more. A queue of students may stand behind the balance. The operator may hold a spatula in one hand. She may keep the door ajar for the next addition. Incremental addition is sometimes chemically necessary. It still needs a final closed-door reading. The audit distinguishes addition from measurement. Material can be added through an opening. The reported mass should be read after recovery.\n\nThe distinction also protects fairness between students. One student may weigh beside a quiet wall. Another may weigh under a ventilation outlet. Their samples may be identical in preparation. Their scatter may differ for environmental reasons. Assessment should not confuse bench location with competence. A shared door and waiting protocol reduces that unfairness. It also gives the teacher a concrete observation point. Technique becomes visible, teachable and repeatable."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "An electronic analytical balance responds to force on its pan. Electromagnetic force compensation holds the pan near equilibrium. The required current is converted into a mass indication. Gravity acting on the sample provides the intended force. Air pressure and moving air provide unintended forces. A downward current can imitate extra mass. An upward current can imitate missing mass. Sideways flow can also shake the vessel and pan. The instrument cannot label the source of each force. It reports one combined indication.\n\nWeighing uncertainty has been studied as a complete budget. Reichmuth and coauthors examined electronic analytical balance data in detail [2]. They stressed disturbances such as draughts and electrostatic charge [2]. Low relative uncertainty required simple goods and quiet conditions [2]. That warning fits the present door problem. A calibration certificate cannot remove room air. Good performance at calibration is not automatic performance later. Conditions during use remain part of the result.\n\nAir buoyancy is a separate and steadier effect. The sample displaces a volume of air. That displaced air produces an upward buoyant force. Calibration weights have their own density and displaced volume. Wunderli and coauthors treated buoyancy as a major systematic influence [3]. Their work evaluated combined uncertainty for electronic balances [3]. Buoyancy changes slowly with air density and sample volume. Draught noise changes quickly with gusts and door movement. Confusing these effects leads to poor corrections. A buoyancy formula cannot calm a flickering display.\n\nMass measurement uncertainty also depends on balance specifications. González and coauthors revisited in-house calibrated analytical balances [4]. Their procedure used calibration data and data-sheet specifications [4]. Repeatability, linearity and sensitivity all entered the evaluation. The present audit isolates one operational component. It does not replace a full calibration evaluation. Instead, it shows how one neglected habit can dominate. A dominant component deserves attention before minor refinements. That ordering principle is central to uncertainty work.\n\nCalibration guidance distinguishes calibration uncertainty from use uncertainty. Fritsch summarised the EURAMET cg-18 approach for weighing instruments [5]. The guide addresses performance during day-to-day use [5]. It also introduces minimum weight from weighing uncertainty [5]. This distinction is exactly what a door audit needs. A balance may pass tests with doors closed. The same balance may perform poorly with a door ajar. Both statements can be true at once. The method conditions explain the difference.\n\nThe EURAMET guideline gives tests for repeatability and indication error [6]. It also treats eccentricity and environmental influences [6]. Repeatability is estimated from repeated indications of a load. Environmental terms can include temperature and buoyancy changes. Door aperture is an environmental condition chosen by the operator. Recording it makes repeatability interpretable. Omitting it makes two scatter values look contradictory. One value may come from a closed chamber. Another may come from a slot facing the air conditioner.\n\nThe Guide to the Expression of Uncertainty in Measurement provides the general framework [7]. Standard uncertainties are combined through a measurement model [7]. Independent components are commonly combined in quadrature. Expanded uncertainty multiplies the combined value by a coverage factor. A factor of two is often used for approximate coverage. The arithmetic is simple once components are named. Naming the components is the harder scientific step. Door-induced scatter must be named before it can be budgeted.\n\nAnalytical chemistry guidance adapts that framework to laboratory methods [8]. The Eurachem and CITAC guide links uncertainty with validation data [8]. Weighing is one step inside a larger analytical procedure. Its relative contribution grows as sample mass falls. A fixed 0.2 milligram scatter is minor for one gram. The same scatter is serious for twenty milligrams. Relative thinking is therefore essential. Absolute noise alone cannot judge fitness for purpose.\n\nGood weighing practice begins before a sample reaches the pan. NIST guidance lists air currents among weighing error sources [9]. It also emphasises thermal equilibrium and careful handling [9]. A balance should sit away from strong air movement. Objects and balance should approach the same temperature. These precautions reduce several disturbances together. They do not make door position irrelevant. A well-placed balance can still receive a jet through a slot. Local geometry can defeat general room control.\n\nReference weights provide traceability for calibration and checks. OIML R 111-1 defines classes and requirements for weights [10]. Conventional mass uses reference air and weight densities [10]. That convention keeps weight certificates comparable across laboratories. It does not guarantee quiet air during a student weighing. Traceability and repeatability answer different questions. One asks whether the scale is anchored correctly. The other asks whether indications scatter under current conditions. Both questions must be answered.\n\nLaboratory guidance also separates calibration from routine checks [11]. UKAS LAB 14 discusses weighing machines in testing laboratories [11]. A check weight can reveal change without calibrating the machine. Repeated check weighings can reveal a draughty bench position. They can also compare door positions under one protocol. Such a check is inexpensive and instructive. It turns a vague warning into local evidence. Students can see scatter change with their own hands.\n\nPharmaceutical weighing rules give a clear repeatability criterion [12]. USP chapter 41 links twice the standard deviation to smallest net weight [12]. The ratio must not exceed 0.10 percent under that criterion. Rearrangement gives minimum weight as 2000 times the standard deviation. A floor based on readability prevents unrealistically small scatter claims. This rule is not universal law for every chemistry class. It is still a useful benchmark for small samples. It translates flicker into a decision about sample size.\n\nDynamic pressure supplies a physical scale for moving air. It equals one half of air density times speed squared. At 0.20 metre per second, the value is small. With density 1.2 kilograms per cubic metre, it is 0.024 pascal. A 90 millimetre pan has area near 0.00636 square metre. Full vertical coupling would equal about 15.6 milligrams. Real coupling is far weaker and unsteady. Only a few percent coupling explains sub-milligram noise. The calculation therefore supports plausibility without claiming exact prediction.\n\nStability indicators deserve the same scepticism. A balance may declare stability within a chosen band. A wide band can hide meaningful flicker. A narrow band can delay every reading. The chosen setting is part of the method. It should suit sample size and tolerance. Door closure makes any reasonable setting work better. It reduces the disturbance before electronics judge it. Filtering cannot recover information destroyed by gusts. Physical quiet remains the first filter.\n\nAperture fraction and air speed need not be proportional. Door position describes an opening width or area. Air speed describes flow through that opening. Pressure difference drives the flow. Slot shape can accelerate or redirect the stream. The hand and vessel also block part of the opening. Effective speed at the pan is the relevant variable. It must be inferred or measured locally. Assuming equality with aperture fraction is a modelling choice. This article tests that choice against declared scatter values."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit. Every scenario input is stated before calculation. No hidden laboratory data enter the analysis. The balance readability is 0.1 milligram. The nominal pan diameter is 90 millimetres. Room air density is 1.2 kilograms per cubic metre. Room air speed outside the shield is 0.20 metre per second. These are round teaching values. They support order-of-magnitude reasoning. They do not describe a particular room.\n\nFour door positions define the selection of cases. The first case has both doors closed. The second case is one quarter open. The third case is one half open. The fourth case is fully open. Aperture fractions are therefore 0, 0.25, 0.50 and 1.00. Each case receives one repeatability standard deviation. The values are 0.04, 0.09, 0.18 and 0.42 milligram. They are invented composite data for this audit. The fully open scale matches the disturbance scale reported elsewhere [1].\n\nThe first analysis step compares scatter ratios. Each standard deviation is divided by the closed-door value. This step shows how quickly protection is lost. The second step removes baseline scatter in quadrature. Excess scatter is the square root of total variance minus baseline variance. That procedure follows independent-component reasoning [7]. It prevents the closed-door floor from being counted twice. The resulting excess is attributed to door-admitted air. Attribution remains a model assumption. Other disturbances are held fixed by construction.\n\nThe third step infers effective air-speed fraction. Dynamic pressure varies with speed squared. Excess force noise is assumed proportional to dynamic pressure. Excess scatter is therefore proportional to speed squared. Effective speed fraction is the square root of excess scatter ratio. The fully open excess is the denominator. This is a deliberately simple protocol. It tests proportionality rather than simulating turbulent flow. A computational fluid model would need exact geometry. It would also need boundary conditions from a real room.\n\nThe fourth step applies the minimum-weight criterion. Minimum weight equals 2000 times the standard deviation [12]. The readability floor replaces scatter below 0.041 milligram. That floor is 0.41 times the 0.1 milligram scale interval. Closed-door scatter is 0.04 milligram. The floor therefore governs the closed case. Other cases use their declared scatter directly. Inclusion of the floor avoids overstating closed-door performance. Exclusion of tare mass follows the net-weight idea [12].\n\nThe fifth step tests three sample masses. The masses are 20, 100 and 500 milligrams. Twice the standard deviation is divided by sample mass. The result is expressed as a percentage. It is compared with the 0.10 percent benchmark [12]. This comparison is a decision aid. It is not a claim that every school task needs that limit. A rough preparation may tolerate more scatter. A primary standard preparation may need less. Criteria must match the analytical purpose [8].\n\nThe sixth step builds a small uncertainty budget. Readability contributes 0.029 milligram as a standard uncertainty. That value is 0.1 divided by the square root of twelve. A declared calibration component contributes 0.05 milligram. Door-case repeatability contributes its declared standard deviation. Components are combined in quadrature [7]. Expanded uncertainty uses a coverage factor of two. Buoyancy is discussed separately rather than hidden inside noise. Its correction depends on sample and weight densities [3].\n\nThe seventh step estimates recovery after closing. Excess noise is assumed to decay exponentially. The declared time constant is 12 seconds. Initial noise is the fully open value of 0.42 milligram. Target noise values are 0.05 and 0.041 milligram. Waiting time equals the time constant times a logarithm ratio. This model is intentionally transparent. Real chambers may decay faster or slower. Local check weighings can replace the assumed constant [11].\n\nSeveral exclusions keep the audit interpretable. Electrostatic charge is excluded from the numerical cases. Vibration is excluded as a separate component. Evaporation and hygroscopic uptake are excluded. Thermal convection from a warm vessel is excluded. Magnetic effects are also excluded. These exclusions do not deny their importance [2]. They prevent every disturbance from hiding the door effect. A real investigation would need controls for each one. The composite design holds them constant by declaration.\n\nSource selection favoured weighing-specific guidance and studies. Airflow evidence came from a recent analytical balance study [1]. Uncertainty structure came from balance-specific papers [2]. Calibration context came from EURAMET and UKAS guidance [5]. General combination rules came from the GUM framework [7]. Minimum weight came from the pharmaceutical benchmark [12]. This source mix supports each calculation step. It does not turn invented inputs into measured facts. The distinction is repeated wherever numbers appear.\n\nSensitivity checks test the main conclusions. Doubling room speed would quadruple dynamic pressure. The coupling fraction needed for the same noise would fall. Halving room speed would quarter dynamic pressure. A stronger coupling fraction would then be needed. Neither change alters the aperture comparison. Effective speed fractions come from scatter ratios. They do not depend on the declared room speed. That independence is useful for teaching. Students can debate room speed without losing the main result.\n\nBaseline sensitivity is also instructive. A quieter closed-door baseline would enlarge excess scatter. A noisier baseline would shrink the door component. The quarter-open conclusion would weaken only with a very noisy baseline. Such a baseline would itself demand investigation. Vibration, static charge or thermal drift might dominate. The audit therefore includes a diagnostic branch. If closed-door scatter is already large, fix the room first. Door discipline cannot compensate for every disturbance.\n\nRounding is kept visible throughout the calculations. Scatter values carry two significant figures. Percentages carry two or three significant figures. Minimum weights are rounded to whole milligrams. Combined uncertainties are rounded to three decimal places. Extra digits would imply false knowledge. The invented inputs do not deserve them. Transparent rounding also helps students reproduce results. Small differences in the last digit are not findings."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The declared scatter rises steeply with aperture. Closed-door scatter is 0.04 milligram. Quarter-open scatter is 0.09 milligram. The ratio is 2.25. Half-open scatter is 0.18 milligram. Its ratio to baseline is 4.50. Fully open scatter is 0.42 milligram. Its ratio is 10.50. A small opening therefore removes much protection. The result already challenges proportional intuition. One quarter of the doorway does not leave three quarters of the quiet.\n\nBaseline removal sharpens the comparison. Quarter-open excess scatter is about 0.081 milligram. It comes from the square root of 0.09 squared minus 0.04 squared. Half-open excess scatter is about 0.176 milligram. Fully open excess scatter is about 0.418 milligram. These excess values represent the door-admitted component. They grow less steeply than total scatter ratios suggest. Even so, the quarter-open excess is substantial. It is about one fifth of the fully open excess. That fraction is near the aperture fraction by coincidence. The speed interpretation tells a different story.\n\nEffective speed fractions reveal the non-linearity. Quarter-open excess divided by fully open excess is about 0.193. Its square root is about 0.439. The quarter-open door behaves like 44 percent of full speed. Half-open excess ratio is about 0.420. Its square root is about 0.648. The half-open door behaves like 65 percent of full speed. These are model inferences, not anemometer readings. They show why aperture language can mislead. A narrow slot can still deliver a fast stream.\n\nDynamic pressure explains the square relationship. Pressure rises with the square of speed. Halving speed quarters the pressure force. Conversely, modest speed recovery restores much force noise. At 44 percent speed, pressure is about 19 percent of full. At 65 percent speed, pressure is about 42 percent of full. Those percentages match the excess scatter ratios. The arithmetic is internally consistent by construction. Its value lies in interpretation. Door width is not the physical variable acting on the pan.\n\nThe force scale is plausible. Room speed is declared as 0.20 metre per second. Dynamic pressure is 0.024 pascal. Pan area is about 0.00636 square metre. Their product is about 0.000153 newton. Dividing by gravitational acceleration gives about 15.6 milligrams. That is an upper-bound equivalent mass. It assumes complete and steady vertical coupling. Real flow is angled, intermittent and partly blocked. Fully open noise of 0.42 milligram needs only about 2.7 percent coupling. Small coupling is enough at analytical sensitivity.\n\nMinimum weight turns scatter into an operational limit. The closed case uses the 0.041 milligram readability floor. Its minimum weight is 82 milligrams. Quarter-open minimum weight is 180 milligrams. Half-open minimum weight is 360 milligrams. Fully open minimum weight is 840 milligrams. The increase from closed to fully open is about tenfold. A partly open door more than doubles the limit. These results use the 2000-times-scatter rule [12]. They show a direct cost for casual door handling.\n\nSample mass decides whether that cost matters. For a 20 milligram sample, even closed-door weighing fails the benchmark. Twice the floor scatter divided by 20 milligrams is 0.41 percent. Quarter-open scatter gives 0.90 percent. Half-open scatter gives 1.80 percent. Fully open scatter gives 4.20 percent. Such a sample needs a better balance or larger portion. Closing the door helps but cannot rescue the design. Minimum weight must be considered before weighing begins [5].\n\nA 100 milligram sample sits near the decision boundary. Closed-door repeatability gives about 0.082 percent. That value passes the 0.10 percent benchmark. Quarter-open weighing gives 0.18 percent. It fails by nearly a factor of two. Half-open weighing gives 0.36 percent. Fully open weighing gives 0.84 percent. The same sample and balance change status with door position. This is the clearest classroom result. Technique can move a weighing across a quality line.\n\nA 500 milligram sample is more forgiving. Closed-door scatter gives about 0.016 percent. Quarter-open scatter gives 0.036 percent. Half-open scatter gives 0.072 percent. All three pass the benchmark. Fully open scatter gives 0.168 percent. It still fails. Larger samples dilute fixed absolute noise. They do not abolish poor conditions. The audit therefore avoids a universal door slogan. It links door discipline to sample size and tolerance.\n\nCombined uncertainty shows when door noise dominates. Readability contributes 0.029 milligram. Declared calibration uncertainty contributes 0.05 milligram. Their combined floor without repeatability is about 0.058 milligram. Adding closed-door scatter gives about 0.070 milligram. Quarter-open combined uncertainty is about 0.107 milligram. Half-open combined uncertainty is about 0.189 milligram. Fully open combined uncertainty is about 0.424 milligram. Expanded uncertainties at coverage factor two are double these values. Door scatter dominates once the door is half open.\n\nThe budget also prevents a common misreading. Display readability is only one component. A 0.1 milligram digit does not imply 0.1 milligram accuracy. Calibration uncertainty can exceed readability uncertainty. Repeatability can exceed both under draught. Eurachem guidance places weighing inside the whole method [8]. That wider view helps students rank improvements. Closing a door may beat buying a finer display. Increasing sample mass may beat both options. The cheapest effective change should come first.\n\nRecovery time gives the operator a waiting rule. Noise after closing is modelled with a 12 second time constant. Falling from 0.42 to 0.05 milligram takes about 25.5 seconds. Falling to the 0.041 milligram floor takes about 27.9 seconds. A practical declared rule is therefore about 30 seconds. That wait is short beside solution preparation. It is long beside impatient button pressing. The model does not prove every chamber behaves this way. It gives a testable local expectation.\n\nWaiting also has a chemical cost in some cases. Volatile samples lose mass while waiting. Hygroscopic samples gain water while waiting. Warm samples create convection while cooling. Electrostatic vessels may drift without obvious flicker. NIST guidance warns about several such factors together [9]. The correct response is not endless waiting. It is a defined stability criterion. Operators can record when successive indications stay within a limit. That criterion should suit the sample and tolerance.\n\nDoor position should enter the weighing record. A useful record names door state and waiting time. It also names sample mass and balance readability. Repeatability checks should state the test load. Calibration guidance already expects condition-aware interpretation [6]. Adding two short fields costs little. Those fields explain later disagreement between analysts. They also support training without blaming the instrument. A flickering result becomes diagnosable evidence.\n\nA local classroom check can replace the invented values. Students can weigh one stable check object repeatedly. They can randomise door positions across trials. They can keep vessel, load and bench position fixed. They should allow recovery between conditions. They should record every indication, not only stable ones. Standard deviations then describe their own room. UKAS guidance supports periodic checks without confusing them with calibration [11]. The exercise teaches uncertainty through direct observation.\n\nSeveral limitations bound the conclusions. The scatter values are invented composite assumptions. Effective speed is inferred through a simplified pressure model. Turbulence spectra are not represented. Door geometry is reduced to one aperture fraction. Hand movement and vessel shape are not modelled. Air direction relative to the slot is fixed by implication. Electrostatic and thermal effects are excluded. These limits prevent universal numerical claims. They do not remove the qualitative warning. Partly open doors can surrender disproportionate protection.\n\nThe findings align with broader weighing literature. Airflow can produce sub-milligram deviations on analytical balances [1]. Draughts are named among disturbances limiting weighing uncertainty [2]. Calibration guidance separates daily-use uncertainty from calibration tests [5]. Minimum weight converts repeatability into a sample-size requirement [12]. The present audit connects those established ideas. Its novelty is the aperture-to-effective-speed translation. That translation makes a habit visible in numbers. It also gives teachers a calculation students can audit.\n\nAveraging repeated flickering readings deserves caution. Averaging reduces random scatter in the mean. It does not remove a steady draught bias. It also hides the warning contained in the flicker. Ten readings through an open door may average neatly. Their mean can still sit away from the closed-door value. The standard error may look impressively small. That small value describes precision under one biased condition. It does not establish accuracy across conditions. Closing the door attacks the cause rather than the symptom.\n\nWeighing by difference partly helps and partly misleads. Gross and tare readings may share some disturbance. Shared bias can cancel in subtraction. Independent flicker does not cancel in the same way. Variances from two readings add when errors are independent. A draughty tare and a draughty gross reading can double variance. The net sample then carries both noise contributions. Quiet conditions for both readings remain preferable. Difference weighing is not a licence to leave doors open.\n\nContainer choice interacts with door position. A tall vessel presents more area to moving air. A wide boat catches flow across a larger surface. Light plastic vessels also invite electrostatic problems. A compact metal or glass vessel behaves differently. These details explain why one protocol may fail elsewhere. Local checks should use the actual vessel type. They should also use a load near the sample mass. Repeatability at one load may not transfer perfectly. Guidance on daily-use uncertainty supports that caution [5].\n\nThe economic argument is unusually favourable. Closing a door costs nothing. Waiting half a minute costs little. Recording two extra fields costs almost nothing. Increasing sample mass may cost reagent. Buying a finer balance costs much more. Moving a bench may cost a laboratory refit. The audit ranks interventions by effect and cost. Door discipline gives a large gain for no purchase. That ranking matters in schools with limited budgets."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit draft shield door aperture. The method used declared invented composite scatter values. Closed, quarter-open, half-open and fully open doors were compared. Apparent mass noise rose from 0.04 to 0.42 milligram. That rise was much faster than door fraction intuition suggests. A quarter-open door behaved like 44 percent of full draught speed. A half-open door behaved like 65 percent of full speed. The results therefore reject simple aperture proportionality.\n\nMinimum weight made the consequence concrete. It rose from 82 milligrams when closed to 840 milligrams when open. Quarter-open and half-open limits were 180 and 360 milligrams. A 100 milligram sample passed the repeatability benchmark only when closed. A 500 milligram sample passed except when fully open. A 20 milligram sample failed under every door position. Sample size, tolerance and door state must be judged together. Extra display digits cannot replace that judgement.\n\nCombined uncertainty reinforced the same lesson. Closed-door combined standard uncertainty was about 0.070 milligram. Fully open combined standard uncertainty was about 0.424 milligram. Readability and calibration components were comparatively small. Door-admitted air became the dominant component. Waiting about 26 seconds after closing restored near-baseline noise. That waiting estimate came from the declared decay model. Local check weighings should test it in each room.\n\nThe conclusion is a bench rule with numbers attached. Close the draft shield before recording small-sample masses. Wait for stability rather than chasing a favourite digit. Record door position and waiting time with the mass. Check minimum weight before choosing the sample portion. Investigate flicker instead of averaging it away silently. These habits protect concentration calculations that follow. They also teach uncertainty as observable behaviour. A partly open door is not a partly protected balance.\n\nThe audit also leaves a clear local task. Each laboratory can measure its own door effect. A stable check object and four door positions suffice. Randomised order prevents time drift from imitating aperture. Recovery intervals prevent one condition contaminating the next. Students can compute scatter, excess scatter and minimum weight. They can compare their room with the declared scenario. Differences become discussion material rather than embarrassment. A quiet room should show smaller effects. A draughty room may show larger ones. Either result teaches the same measurement principle.\n\nFuture work could measure air speed inside the chamber. A small anemometer could test the inferred speed fractions. Pressure sensors could separate steady bias from flicker. Video tracking could link door motion with indication changes. Different vessel shapes could be compared under one flow. Such work would replace composite assumptions with local evidence. It would also refine the waiting-time model. Until then, the declared audit gives a defensible starting rule. Close the shield, wait briefly, and record the conditions. That simple sequence protects the mass that chemistry depends on.\n\nOne final distinction deserves emphasis in teaching. Precision is not a property printed on the balance case. It is an outcome of instrument, sample, room and operator together. The same balance can earn different repeatability values. Those values can all be honest under their stated conditions. Trouble begins when conditions are omitted from the record. A later reader then treats unlike numbers as comparable. Door position is a small field with large explanatory power. Including it turns disagreement into information. Excluding it turns information into suspicion.\n\nThe declared numbers should therefore be used as a template. Replace the scatter values with local check data. Replace the waiting constant with observed recovery. Keep the equations and decision comparisons unchanged. The template travels between schools and laboratories. Its conclusions must be re-earned in each room. That is the proper fate of a composite audit. It begins as transparent arithmetic. It ends as a local measurement habit."
+    }
+  ],
+  "slug": "analytical-balance-draft-shield-door-aperture-apparent-mass-noise-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite repeatability by draft shield door aperture, with inferred effective speed and minimum weight.",
+      "rows": [
+        [
+          "Door position",
+          "Aperture fraction",
+          "Scatter s (mg)",
+          "Excess scatter (mg)",
+          "Effective speed fraction",
+          "Minimum weight (mg)"
+        ],
+        [
+          "Closed",
+          "0.00",
+          "0.04",
+          "0.000",
+          "0.00",
+          "82"
+        ],
+        [
+          "Quarter open",
+          "0.25",
+          "0.09",
+          "0.081",
+          "0.44",
+          "180"
+        ],
+        [
+          "Half open",
+          "0.50",
+          "0.18",
+          "0.176",
+          "0.65",
+          "360"
+        ],
+        [
+          "Fully open",
+          "1.00",
+          "0.42",
+          "0.418",
+          "1.00",
+          "840"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no balance was operated and no readings were collected."
+    },
+    {
+      "caption": "Repeatability percentage and combined uncertainty audit for three sample masses.",
+      "rows": [
+        [
+          "Door position",
+          "2s / 20 mg (%)",
+          "2s / 100 mg (%)",
+          "2s / 500 mg (%)",
+          "Combined u (mg)",
+          "Expanded U, k = 2 (mg)"
+        ],
+        [
+          "Closed",
+          "0.41",
+          "0.082",
+          "0.016",
+          "0.070",
+          "0.141"
+        ],
+        [
+          "Quarter open",
+          "0.90",
+          "0.18",
+          "0.036",
+          "0.107",
+          "0.214"
+        ],
+        [
+          "Half open",
+          "1.80",
+          "0.36",
+          "0.072",
+          "0.189",
+          "0.378"
+        ],
+        [
+          "Fully open",
+          "4.20",
+          "0.84",
+          "0.168",
+          "0.424",
+          "0.848"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario, the readability floor and the uncertainty framework of references [7] and [12]."
+    }
+  ],
+  "title": "A Quarter-Open Door Is Not a Quarter of the Draught: Draft Shield Aperture and Apparent Mass Noise on an Analytical Balance"
+}
