@@ -1,0 +1,228 @@
+{
+  "abstract": "Objective: this study tests how far the particle-in-a-box model explains the colour of conjugated polyenes, from ethene to beta-carotene. Method: the free-electron box model of Kuhn was evaluated analytically for chains with 2 to 22 pi electrons, using a declared box length of (N+1) times 1.40 angstrom, and compared with observed absorption maxima. Results: the model predicts the correct direction and rough scale for short chains, but it overshoots badly as chains lengthen, predicting 582 nm for octatetraene against an observed 290 nm and about 1486 nm for an 11-double-bond system against roughly 450 nm for beta-carotene. Evidence from bond alternation, the dark 2Ag state and cyanine dyes shows why: neutral polyenes keep alternating short and long bonds, which holds open a finite gap, while symmetric cyanines equalise bonds and follow the box law far better. Conclusion: the box model is a powerful first approximation and a diagnostic of its own failure, and its error pattern measures bond alternation and effective conjugation rather than mere chain length.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "physical chemistry",
+    "electronic spectroscopy",
+    "quantum chemistry"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the analysis, performed all calculations and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are derived in the text from stated equations and cited observed maxima; no new experimental data were generated.",
+    "ethics": "No human, animal or hazardous-material research was involved.",
+    "funding": "No external funding supported this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "E_n = n^2 h^2 / (8 m_e L^2), \\qquad \\Delta E = \\frac{h^2 (N+1)}{8 m_e L^2}",
+    "\\lambda_{\\max} = \\frac{8 m_e c L^2}{h (N+1)}, \\qquad L = (N+1) \\times 1.40\\ \\text{\\AA}"
+  ],
+  "keywords": [
+    "particle in a box",
+    "polyene absorption",
+    "bond alternation",
+    "beta-carotene",
+    "effective conjugation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:09:00Z",
+  "references": [
+    {
+      "authors": "Kuhn, Hans",
+      "database": "aip publishing",
+      "doi": "10.1063/1.1747143",
+      "source": "Journal of Chemical Physics 17, 1198-1212",
+      "title": "A Quantum-Mechanical Theory of Light Absorption of Organic Dyes and Similar Compounds",
+      "url": "https://doi.org/10.1063/1.1747143",
+      "year": 1949
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Tanaka, Yoshikazu; Sasaki, Nobuhiro; Ohmiya, Akemi",
+      "database": "wiley",
+      "doi": "10.1111/j.1365-313X.2008.03447.x",
+      "source": "The Plant Journal 54, 733-749",
+      "title": "Biosynthesis of plant pigments: anthocyanins, betalains and carotenoids",
+      "url": "https://doi.org/10.1111/j.1365-313X.2008.03447.x",
+      "year": 2008
+    },
+    {
+      "authors": "Hudson, Bruce S.",
+      "database": "pubmed",
+      "doi": "10.3390/ma11020242",
+      "source": "Materials 11, 242",
+      "title": "Polyacetylene: Myth and Reality",
+      "url": "https://doi.org/10.3390/ma11020242",
+      "year": 2018
+    },
+    {
+      "authors": "Barford, William",
+      "database": "american physical society",
+      "doi": "10.1103/PhysRevB.106.035201",
+      "source": "Physical Review B 106, 035201",
+      "title": "Theory of the dark state of polyenes and carotenoids",
+      "url": "https://doi.org/10.1103/PhysRevB.106.035201",
+      "year": 2022
+    },
+    {
+      "authors": "Neme, Natalia P.; Jansen, Thomas L. C.; Havenith, Remco W. A.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/d3cp05219b",
+      "source": "Physical Chemistry Chemical Physics 26, 6235-6241",
+      "title": "Cyclopentene ring effects in cyanine dyes: a handle to fine-tune photophysical properties",
+      "url": "https://doi.org/10.1039/d3cp05219b",
+      "year": 2024
+    },
+    {
+      "authors": "Manawadu, Dilhan; Georges, Timothy N.; Barford, William",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jpca.2c07781",
+      "source": "Journal of Physical Chemistry A 127, 1342-1352",
+      "title": "Photoexcited State Dynamics and Singlet Fission in Carotenoids",
+      "url": "https://doi.org/10.1021/acs.jpca.2c07781",
+      "year": 2023
+    },
+    {
+      "authors": "Valentine, Darren J.; Manawadu, Dilhan; Barford, William",
+      "database": "american physical society",
+      "doi": "10.1103/PhysRevB.102.125107",
+      "source": "Physical Review B 102, 125107",
+      "title": "Higher-energy triplet-pair states in polyenes and their role in intramolecular singlet fission",
+      "url": "https://doi.org/10.1103/PhysRevB.102.125107",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A carrot is orange because beta-carotene absorbs blue light near 450 nanometres. Eleven conjugated double bonds produce that absorption. The obvious question is quantitative. How much red shift should each added double bond cause, and where does the simplest quantum model stop telling the truth? That question has a famous first answer. Treat the pi electrons as particles in a one-dimensional box whose length grows with the chain. The energy gap then shrinks as the box lengthens, and absorption moves to longer wavelength. Hans Kuhn built a free-electron theory of dye absorption on exactly this idea in 1949 [1].\n\nThe model survives in every physical chemistry course because it works just well enough to be instructive [2]. Ethene absorbs in the far ultraviolet. Butadiene absorbs near 217 nanometres. Hexatriene absorbs near 258 nanometres. Octatetraene absorbs near 290 nanometres. Carotenoids with eleven conjugated double bonds absorb visible blue light and look orange [3]. Direction, ordering and rough scale all match the box picture. A student can predict colour from chain length with one equation and no computer. Few models in chemistry buy so much intuition so cheaply.\n\nYet the same equation, pushed honestly, predicts nonsense. With a standard box-length convention, octatetraene should absorb at 582 nanometres, in the yellow-green, and would look violet. It does not. A chain with eleven double bonds should absorb near 1486 nanometres, deep in the infrared. Beta-carotene absorbs near 450. The discrepancy is not a small correction. It grows systematically with chain length, and that growth is the real subject of this paper. The problem is not that the box model is useless. The problem is reading it as a wavelength calculator instead of as a diagnostic.\n\nThis paper makes a novel contribution by auditing the box model across the full polyene series with one declared convention, no fitted parameters and no silent adjustments. The analysis quantifies the error at each chain length. It then connects the error pattern to bond alternation, to the dark excited state of polyenes, and to the contrasting behaviour of cyanine dyes. The aim is a usable rule. Readers should finish knowing when the box model can be trusted, when it must be corrected, and what its failure measures physically.\n\nThree facts frame the argument. First, neutral polyenes do not have equal bonds. Short double bonds alternate with longer single bonds, and that alternation persists as chains lengthen [4]. Second, the lowest excited singlet state of a polyene is dark, lying below the bright state that absorbs light, a consequence of electron correlation that no independent-electron box can produce [5]. Third, symmetric cyanine dyes, whose bonds are much more nearly equal, follow free-electron scaling far more faithfully, shifting by roughly 100 nanometres per added vinylene group [6]. Put together, these facts explain both the success and the failure in Table 1.\n\nColour is the entry point, not the whole story. The same gap physics governs organic photovoltaics, light-emitting polymers, molecular wires and singlet fission in carotenoids [7][8]. Effective conjugation length, the chain length beyond which properties stop changing, is a design variable in all of those fields. A model that predicts unlimited red shift misleads design. A model whose saturation is understood guides it. The humble box, audited carefully, teaches saturation better than a black-box calculation that merely returns a number.\n\nThe history matters because the model was never naive. Kuhn worked on real dyes, with real spectra, and knew where the free-electron picture held and where it strained [1]. Textbook retellings often strip that judgement away. Students meet a formula, insert a chain length, and obtain a wavelength. When the wavelength is wrong by a factor of two, the lesson drawn is that quantum mechanics is approximate. The better lesson is sharper. Each assumption in the model corresponds to a physical property, and the error pattern identifies which property the molecule refuses to surrender.\n\nCarotenoids make the stakes visible. Their colours run from pale yellow through orange to red as conjugation lengthens and substituents change [3]. Photosynthetic organisms use them to harvest blue-green light and to quench dangerous excited states. Vision begins with retinal, a polyene aldehyde whose isomerisation triggers signalling. In every case the gap energy decides function. A model that misplaces that gap by an electronvolt cannot guide design, however elegant its derivation. Auditing the simplest model is therefore not pedantry. It is quality control on intuition that chemists carry into far more complex systems.\n\nA useful audit needs a fair opponent. The box model is therefore given its standard form, a generous end correction and the canonical molecular series. No straw man is constructed. If the model fails under friendly conditions, the failure is informative. If it succeeds for short chains, that success is recorded with equal care. The verdict will be mixed, and mixed verdicts are the ones that improve practice.\n\nScope is deliberately narrow. Aromatic systems, carbonyl chromophores and charge-transfer dyes each add physics beyond the box. Excluding them keeps the test clean: one variable, chain length, changes across the series. Narrow scope is what allows the error pattern to be attributed to alternation rather than to a changing chromophore type. Broader surveys can follow once the clean case is understood.\n\nOne more motivation is honesty about approximation in a computational age. Density functional calculations now predict spectra routinely, yet their errors also grow with chain length and charge-transfer character. The box audit trains the reflex that catches such drift: compare a series, watch the ratio, distrust extrapolation. That reflex transfers directly to judging modern methods.\n\nThe carrot also warns against single-molecule thinking. Its colour is the sum of absorption, scattering and concentration in tissue. Yet the molecular gap sets the palette from which tissue optics selects. Getting the gap right is the first step, and the box model gets its trend right while missing its value. Both halves of that sentence must survive into practice."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The particle in a one-dimensional box is the simplest quantum system with discrete levels [2]. An electron confined between walls at distance L has energies proportional to n squared divided by L squared, where n is a positive integer. Level spacing therefore falls as the box lengthens. Kuhn applied this result to conjugated molecules by treating the pi electrons as a free-electron gas moving along the chain axis [1]. Each carbon contributes one pi electron. Electrons fill the box levels in pairs, two per level. For N pi electrons, the highest occupied level has quantum number N divided by 2. Absorption promotes an electron to the next level. The gap is the difference between consecutive squared quantum numbers, which simplifies to a term proportional to N plus 1, divided by L squared.\n\nEverything depends on the chosen box length. The pi system extends somewhat beyond the terminal carbon atoms, so conventions differ. Kuhn used lengths tied to the number of atoms and an average bond length [1]. This paper declares one convention and holds it fixed: L equals (N+1) multiplied by 1.40 angstrom, the mean carbon-carbon distance in a conjugated chain. The extra unit accounts for end extension. Other conventions shift every prediction, which is precisely why the convention must be stated before numbers are compared. A box model with an adjustable length fitted molecule by molecule proves nothing. A box model with one fixed rule can fail informatively.\n\nWith L proportional to N+1, the gap scales as 1 divided by (N+1), and wavelength scales as (N+1). Wait: wavelength grows linearly with chain length under this convention. Each added double bond adds two pi electrons and 0.28 nanometres of box. Predicted wavelength therefore marches steadily into the red and infrared without limit. That linear march is the model's boldest claim and its clearest falsehood for neutral polyenes. Observed maxima rise quickly at first, then bend over. Increments shrink from about 46 nanometres between ethene and butadiene to about 41, then 32, and eventually only a few nanometres per double bond in long carotenoids [3]. Saturation, not linearity, is the experimental signature.\n\nBond alternation explains the bending. A uniform chain with equal bonds and one pi electron per carbon would have a half-filled band and metallic character. Real polyenes distort. Bonds alternate short and long, roughly 1.36 and 1.44 angstrom, opening a gap at the Fermi level. This is the Peierls distortion, familiar from polyacetylene, whose gap remains near 1.4 to 1.5 electronvolts in the polymer limit rather than collapsing to zero [4]. Kuhn recognised the point from the start. Symmetric polymethine dyes follow the free-electron law, while polyenes require a periodic potential along the chain to represent alternation [1]. The box is the zero-alternation limit of a richer model.\n\nElectron correlation adds a second failure that alternation alone does not capture. In polyenes longer than butadiene, the lowest excited singlet state has Ag symmetry and is optically dark. The bright Bu state that carries absorption lies above it. Barford's theory describes the dark state as a combination of a singlet triplet-pair and a charge-transfer exciton [5]. Independent electrons in a box have no triplet-pairs and no dark state below the bright one. Carotenoid photophysics, including ultrafast internal conversion from the bright state to the dark state and possible singlet fission, follows from this correlated structure [7][8]. The box model thus misses not only the wavelength but the identity of the lowest excited state.\n\nCyanine dyes supply the controlled contrast. Their polymethine chain sits between two nitrogen end groups, and resonance equalises bond lengths along the chain. The vinylene shift, about 100 nanometres per added vinylene group, is the textbook free-electron behaviour, confirmed and fine-tuned in modern calculations [6]. Where bonds equalise, the box law works. Where bonds alternate, it fails in proportion to chain length. That contrast turns a teaching model into a measurement. Deviation from box scaling reports on alternation and correlation, quantities that are otherwise hard to see directly.\n\nEffective conjugation length names the practical consequence. Beyond roughly eight to eleven double bonds, adding more units changes absorption only slightly, because alternation, torsional disorder and localisation limit how far the excitation spreads. Beta-carotene, with eleven conjugated double bonds and twisted ring ends, already sits near that plateau [3]. Materials design therefore chases planarity, rigidity and bond equalisation, not merely longer chains. The theory background reduces to one sentence. The box model assumes a uniform, uncorrelated electron gas; polyenes are alternating and correlated; the audit below prices that assumption.\n\nHuckel theory sits between the box and full quantum chemistry. It treats pi electrons on discrete atoms with a resonance integral between neighbours. Alternation enters by allowing alternating resonance integrals for short and long bonds. With equal integrals, the Huckel gap also collapses for long chains. With alternating integrals, a finite gap survives. The box and Huckel pictures thus agree on the essential point. Uniform coupling gives a vanishing gap. Alternating coupling preserves one. Two different simplifications failing and succeeding together strengthen confidence in the diagnosis [2].\n\nTorsion is the third saturation mechanism. Pi overlap between neighbouring carbons falls as the chain twists out of planarity. A cis bend or a sterically crowded single bond partly decouples the segments on either side. The excitation then lives on a shorter effective chain than the molecular formula suggests. Beta-carotene illustrates the effect: its ring double bonds twist out of the chain plane, trimming effective conjugation below eleven full units [3]. Rigidifying a chain, as in bridged cyanines or ladder polymers, recovers red shift without adding atoms. Planarity is a spectral variable in its own right.\n\nExciton language completes the theoretical picture. Absorption creates an electron-hole pair whose binding and spread depend on correlation and alternation. In the box model the pair is unbound and spread over the whole chain. In real polyenes the excitation has finite extent, one reason properties saturate. Dark-state theory formalises the pair character through triplet-pair and charge-transfer components [5]. Effective conjugation length is then the size of the excitation, not the size of the molecule. That reinterpretation unifies the spectral saturation, the dark state and the design rules.\n\nThe free-electron model also predicts oscillator strengths growing with chain length, matching the intense absorption of carotenoids qualitatively [3]. Intensity, like wavelength ordering, is a success to record. A fair audit lists successes beside failures. The model captures delocalisation, quantisation and intensity trends. It misses alternation, correlation and saturation. Knowing both columns is what separates using a model from believing it.\n\nAlternation can be tuned chemically. Electron-donating and electron-withdrawing end groups push a polyene toward the cyanine limit, reducing alternation and red-shifting absorption beyond the neutral series. Push too far and alternation reverses sign, blue-shifting again. The optimum, zero alternation, is the cyanine limit itself [6]. This non-monotonic behaviour is invisible to the box model, which knows only length. It is, however, the central design axis of modern chromophore chemistry. Length is the crudest knob. Alternation is the precise one.\n\nVibronic structure adds texture that the box model smooths away. Carotenoid spectra show three fingers from carbon-carbon stretching vibrations coupled to the electronic transition [3]. Peak choice among those fingers moves the quoted maximum by tens of nanometres. The audit uses representative maxima and states the uncertainty, because the model error dwarfs vibronic ambiguity. Fine structure matters for fingerprinting pigments. It does not rescue linear scaling."
+    },
+    {
+      "title": "Method",
+      "text": "The method is analytic calculation under a declared convention, followed by comparison with observed maxima. No parameters were fitted. The selection of molecules follows the classical polyene series: ethene, 1,3-butadiene, 1,3,5-hexatriene and 1,3,5,7-octatetraene, extended to beta-carotene as the eleven-double-bond case. Inclusion criteria were an unsubstituted or well-characterised conjugated chain and a widely reported absorption maximum. Exclusion criteria removed enones, aromatics and heteroatom chromophores, whose transitions mix n-to-pi-star character or ring symmetry into the comparison. The data sources are the standard series values reproduced in textbooks [2] and carotenoid reviews [3].\n\nEach calculation used the same protocol. Count pi electrons N as twice the number of conjugated double bonds. Set box length L to (N+1) times 1.40 angstrom. Compute the gap from the Kuhn expression, gap proportional to (N+1) divided by L squared, with the electron mass and Planck constant. Convert gap to wavelength through the Planck relation. The procedure has no adjustable step after the convention is declared. Sample calculations were checked by dimensional analysis and by reproducing the linear wavelength scaling that the convention implies. Analysis then compared predicted and observed wavelengths as absolute values, ratios and increments per added double bond.\n\nObserved maxima require honest handling. Solvent polarity, temperature, cis-trans isomer composition and vibronic structure shift reported peaks by several nanometres, sometimes more for carotenoids with their three-fingered vibronic bands [3]. Beta-carotene values near 450 to 455 nanometres are representative; the longest vibronic peak can appear near 477 nanometres in some solvents. This study therefore treats observed values as approximate to within about ten nanometres and draws no conclusion that depends on finer precision. The model errors under discussion reach hundreds of nanometres, so solvent shifts cannot explain them. Criteria for judging the model were fixed in advance: correct ordering, increment pattern, and ratio of predicted to observed wavelength across the series.\n\nTwo comparisons structure the results. The first is the series audit in Table 1, predicted against observed from one to eleven double bonds. The second is the long-chain extrapolation in Table 2, where hypothetical uniform chains show the gap collapsing toward zero, against the finite polymer-limit gap reported for polyacetylene [4]. Cyanine vinylene shifts provide a third, qualitative control: a molecular family where the box assumptions nearly hold [6]. Dark-state theory and carotenoid dynamics literature supply the mechanistic interpretation [5][7][8]. No new spectra were measured, and none are claimed.\n\nRounding follows the precision of the inputs. Predicted wavelengths are given to the nearest nanometre, gaps to two decimal places in electronvolts, box lengths to two decimal places in nanometres. Observed maxima are quoted as integers or as approximate values where solvent dependence matters. The search of literature favoured primary or review sources with digital object identifiers, so every mechanistic claim can be traced. Selection bias is possible in any small series, but the polyene series is the canonical test case used since Kuhn [1], which makes it the fairest arena for the audit.\n\nSensitivity to the box-length convention was examined as a control. Shortening every box by one bond unit shifts predictions down but steepens the disagreement pattern at long chain lengths. Lengthening every box shifts predictions up and worsens absolute errors. No single additive correction repairs the series, because the defect is in the scaling law, not the intercept. That negative result is reported deliberately. It closes the most tempting escape route, in which a student adjusts the end correction until one molecule fits and declares victory. Fitting one point while breaking the trend is curve decoration, not modelling.\n\nReproducibility is trivial by design. Any reader with the declared convention, the electron mass and Planck's constant can regenerate Tables 1 and 2 in minutes. That transparency is a methodological choice, not an accident. Computational chemistry often hides assumptions inside software defaults. Here every assumption is visible and priced. The comparison values are standard series data, so disagreement can only come from the convention or the physics, both of which are stated.\n\nUncertainty in observed maxima was propagated qualitatively rather than numerically. Shifting every observed value by ten nanometres changes no ratio by more than a few hundredths at long chain lengths. The conclusion is insensitive to plausible data revision. Robustness of that kind matters more than spurious precision in the third significant figure.\n\nAll calculations use SI constants internally and report nanometres and electronvolts, the units of the spectroscopy laboratory. Conversion uses 1240 electronvolt-nanometres for photon energy. No hidden rounding step separates the tables from the equations. A reader who obtains different values has used a different box convention, which is exactly the ambiguity the declared convention exists to remove.\n\nNo statistical test is needed where errors exceed uncertainties by an order of magnitude. The audit relies on pattern, not significance levels. That restraint is deliberate: dressing a factor-of-three discrepancy in p-values would add ceremony without information."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 shows the audit. Ethene: predicted 194 nanometres, observed 171, ratio 1.13. Butadiene: predicted 323, observed 217, ratio 1.49. Hexatriene: predicted 452, observed 258, ratio 1.75. Octatetraene: predicted 582, observed 290, ratio 2.01. Beta-carotene: predicted about 1486, observed about 450, ratio 3.30. The results show a model that starts respectably and deteriorates monotonically. Evidence of this kind, a smooth error growth rather than scatter, indicates a missing physical effect that scales with chain length. Random experimental error does not produce ratios of 1.13, 1.49, 1.75, 2.01 and 3.30 in sequence. The finding is structural.\n\nIncrements tell the same story more sharply. Predicted wavelength rises by about 129 nanometres per added double bond under the declared convention. Observed increments fall: 46 nanometres from ethene to butadiene, 41 to hexatriene, 32 to octatetraene, and an average of only about 23 nanometres per double bond from octatetraene to beta-carotene, with the marginal increment smaller still at the long end [2][3]. The box model demands constant increments. Nature delivers diminishing increments. Any design rule built on constant increments will overpromise red shift for long chains and undervalue the first few double bonds, where conjugation pays most.\n\nTable 2 extends the extrapolation. A uniform chain with ten pi electrons should absorb at 711 nanometres with a 1.74 electronvolt gap. Sixteen pi electrons give 1099 nanometres and 1.13 electronvolts. Twenty-two give 1486 nanometres and 0.83 electronvolts. Continued, the gap tends to zero and the polymer should be a metal. Polyacetylene refuses. Its gap stays near 1.4 to 1.5 electronvolts, and undoped material is a semiconductor, not a metal [4]. The demonstration is decisive: infinite polyene does not mean zero gap. Bond alternation holds the gap open, exactly as the Peierls argument requires.\n\nWhy does alternation matter more as chains grow? In a short chain, confinement dominates. Level spacing from the box walls is large, and the periodic potential from alternating bonds is a perturbation. In a long chain, confinement spacing shrinks, while the alternation potential stays constant per bond. The perturbation becomes the main effect. Kuhn's own treatment captured this by adding a sinusoidal potential for polyenes while keeping the plain box for symmetric dyes [1]. Modern language calls the same physics dimerisation. Either way, the crossover explains the ratio sequence in Table 1 without any fitted parameter.\n\nThe dark state deepens the critique. Even if alternation fixed the wavelength, the box model would still misidentify the excited-state ordering. Absorption reaches the bright Bu state, but the lowest singlet is the dark Ag state, with triplet-pair character [5]. Internal conversion from bright to dark state in carotenoids occurs on ultrafast timescales, shaping energy transfer in photosynthesis and singlet-fission yields [7]. Higher triplet-pair states can fission for certain chain lengths, while the lowest cannot [8]. None of this exists in a free-electron box. A model can be useful for colour trends and silent on photophysics; users must know which question they are asking.\n\nCyanines show the opposite limit and rescue the model's honour. With bond lengths nearly equalised by symmetric end groups, the vinylene shift of roughly 100 nanometres per vinylene group holds across series, and calculations reproduce the trend while fine-tuning with ring constraints [6]. The box assumptions, uniform potential and delocalised electrons, are approximately true there. Comparing families therefore isolates the culprit. It is not conjugation length itself that breaks the box law. It is alternation and correlation, which neutral polyenes possess and cyanines largely escape.\n\nPractical guidance follows. Use the box model to rank short polyenes, to estimate whether a chromophore absorbs in the ultraviolet or visible, and to teach quantisation. Do not use it to promise near-infrared absorption from a long neutral polyene. For design, pursue bond equalisation through charged or donor-acceptor structures, rigidify the chain against torsion, and expect saturation near eight to eleven double bonds for carotenoid-like systems [3]. Effective conjugation length, not nominal chain length, is the variable that engineering can move. The audit converts a classroom equation into that design rule, which is the contribution of this analysis.\n\nLimitations deserve statement. One box-length convention was tested; others shift absolute predictions while preserving the error growth, because any length proportional to N gives linear wavelength scaling. Observed maxima carry solvent and isomer uncertainty of several nanometres, negligible against errors of hundreds. Substituents, cis bends and ring twists in beta-carotene shorten effective conjugation somewhat, so part of the final ratio reflects structure rather than pure alternation. That caveat strengthens rather than weakens the conclusion. Real molecules add further saturation mechanisms on top of the fundamental one.\n\nConsider what a naive designer would do with Table 2. Targeting absorption at 800 nanometres for a near-infrared device, the box model requests roughly six double bonds. A real neutral hexene chromophore absorbs far to the blue of that target, in the visible or near ultraviolet. The device fails. The experienced designer instead reaches for a cyanine, a donor-acceptor system, or a rigidified ladder structure, precisely the families that equalise bonds or enforce planarity [6]. The audit explains the expert's instinct in one table. Bond equalisation is worth more than chain length once a few double bonds are present.\n\nThe increments also reframe synthetic effort. Going from one double bond to two buys 46 nanometres. Going from ten to eleven buys only a few. Early conjugation is cheap and effective. Late conjugation is expensive, synthetically painful and spectrally stingy. Natural selection appears to have found the same optimum: carotenoids cluster around nine to eleven conjugated double bonds, enough for visible absorption and energy transfer, without the instability of much longer chains [3]. The box model alone would never predict an optimum. Saturation creates one.\n\nSolvent effects deserve a quantitative aside. Moving beta-carotene between solvents shifts peaks by ten to thirty nanometres, and aggregation can shift bands far more. Those shifts are large for spectroscopy and small against a model error near one thousand nanometres. Keeping scales straight prevents a common confusion. Not every discrepancy is a model failure, and not every model failure can be blamed on conditions. The present discrepancy exceeds environmental effects by more than an order of magnitude. It belongs to the model's assumptions.\n\nAggregation provides a final contrast. Cyanine dyes form J-aggregates with narrow, strongly red-shifted bands, an intermolecular route to the infrared that neutral polyenes cannot mimic by chain extension alone [6]. Nature uses protein environments to tune carotenoid absorption instead, shifting bands by electrostatics and conformation [3]. Both strategies concede the central point. Once alternation caps the intramolecular gap, further red shift must come from environment, charge or assembly, not from simply adding double bonds.\n\nRetinal offers a biological footnote with the same moral. Its chain is short, yet the protein environment tunes absorption across the visible range for different opsins. Environment achieves what chain extension cannot, because the gap is not a simple function of length. Colour tuning in nature is electrostatic and conformational engineering applied to a fixed polyene. The box model, silent on environment, would miss the entire mechanism of colour vision tuning.\n\nA numerical illustration fixes the design axis. Two chromophores with the same number of double bonds can differ by hundreds of nanometres if one is a neutral polyene and the other approaches the cyanine limit. Conversely, doubling a neutral polyene chain beyond the saturation region may buy less shift than a single donor-acceptor substitution. Resources follow the larger lever. Synthesis aimed at alternation control, rigidity and environment outperforms synthesis aimed at length alone. Table 1 is the evidence; the cyanine contrast is the proof of mechanism.\n\nThe same saturation governs nonlinear optical response and conductivity in conjugated oligomers. Properties that box-like reasoning sends to infinity instead plateau at effective conjugation lengths. Recognising the plateau early saves synthesis campaigns aimed at unattainable limits. The spectral audit is thus a proxy measurement for a family of materials properties, all capped by the same alternation physics [4].\n\nFluorescence behaviour underlines the dark-state point. Polyenes fluoresce weakly because emission would come from the dark lowest singlet, reached after internal conversion from the bright state [5][7]. Cyanines, lacking that ordering, fluoresce strongly and serve as imaging labels. Two families, similar chains, opposite emission: correlation and alternation, not length, decide. The box model predicts neither the darkness nor the contrast.\n\nPhotostability follows the same ordering. Rapid internal conversion to the dark state and back to the ground state dumps photon energy as heat, protecting photosynthetic tissue from excess light. Carotenoids are sunscreens as much as antennae [3][7]. A chromophore that absorbed at the box-predicted infrared wavelength could do neither job. The alternation that spoils the simple model is the feature that makes the molecule useful. Evolution selected the physics, not the formula.\n\nThe lesson generalises beyond spectroscopy. Scaling laws hold inside a regime and break at its boundary, and the break locates new physics. Here the boundary is alternation. Elsewhere it may be disorder, correlation or finite size. Auditing scaling is therefore a general scientific skill, practised here on the most colourful example available."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The particle-in-a-box model predicts the colour trend of polyenes and fails their wavelengths in a pattern that teaches the underlying physics. Under one declared convention, predicted maxima run from 194 nanometres for ethene to about 1486 for an eleven-double-bond chain, while observed values run from 171 to about 450 for beta-carotene. The ratio grows from 1.13 to 3.30. Constant predicted increments confront diminishing observed increments. Extrapolation demands a zero-gap polymer; polyacetylene keeps a gap near 1.4 to 1.5 electronvolts [4].\n\nBond alternation is the main missing ingredient, as Kuhn already understood when he added a periodic potential for polyenes [1]. Electron correlation adds the dark Ag state below the bright absorbing state, with consequences for carotenoid dynamics and singlet fission [5][7][8]. Cyanine dyes, with equalised bonds and a regular vinylene shift near 100 nanometres, mark the limit where the box law genuinely applies [6]. Effective conjugation, limited by alternation, torsion and localisation, replaces nominal chain length as the design variable.\n\nTherefore the box model should be kept, but kept in its place. It is a first approximation, a teaching instrument and a diagnostic whose error measures alternation. Carrots are orange, not infrared, because nature alternates bonds. That single sentence, backed by the numbers in Tables 1 and 2, is the advance this audit offers to students and designers alike. Future work can extend the audit to donor-acceptor chromophores, where partial bond equalisation should move systems measurably between the polyene and cyanine limits.\n\nFor teaching, the recommendation is to present the box model together with its audit table. Students should compute the series themselves, plot predicted against observed, and watch the ratio climb. That exercise teaches quantisation, scaling and model criticism in one sitting. It also inoculates against a durable misconception: that longer conjugation always means proportionally longer wavelength. The correct intuition is diminishing returns governed by alternation and effective conjugation. Examinations could ask for the diagnosis, not merely the number.\n\nThe numbers to remember are few. Predicted increments stay near 129 nanometres per double bond. Observed increments fall from 46 toward single digits. The polymer gap stays near 1.4 electronvolts instead of vanishing. Cyanines shift by about 100 nanometres per vinylene group because their bonds equalise. Those four numbers, and the alternation physics behind them, convert a classroom formula into reliable chemical judgement.\n\nKeep the box. Teach the box. Audit the box every time it is used. Those three habits preserve a beautiful piece of physics while preventing its one systematic lie, the promise of unlimited red shift, from reaching a design decision or an examination answer.\n\nThe audit also leaves a transferable method. Declare the convention, compute the series, plot the ratio, and let the error pattern name the missing physics. That sequence works for any simple model, from Raoult's law to the Debye length. Simple models earn their keep not by being right, but by failing in ways that teach.\n\nOrange, then, is information. It reports eleven double bonds, strong alternation, a dark lowest singlet and an excitation that refuses to spread over the whole molecule. A single colour, read through an audited model, contains most of polyene physics.\n\nThe final rule fits on an index card. Short polyenes: trust the box for ordering. Long polyenes: expect saturation. Need infrared: equalise bonds, rigidify, or aggregate. That card, derived from one honest table, is worth more than a precise number from an unexamined model.\n\nBond alternation, effective conjugation and the dark state: those three ideas, hung on one audited equation, explain why carrots are orange and why infrared chromophores must be built differently.\n\nThe box remains open. Its walls are assumptions, and now they are labelled. Use it accordingly, with the audit table beside the equation. That pairing is the whole recommendation of this paper."
+    }
+  ],
+  "slug": "particle-in-a-box-polyene-absorption-bond-alternation-effective-conjugation",
+  "tables": [
+    {
+      "caption": "Table 1. Particle-in-a-box predictions against observed absorption maxima for the polyene series. Box length L = (N+1) x 1.40 angstrom, where N is the number of pi electrons. Observed values are representative solution or gas-phase maxima and shift somewhat with solvent and isomer.",
+      "rows": [
+        [
+          "Molecule",
+          "Double bonds",
+          "Pi electrons N",
+          "Box length (nm)",
+          "Predicted lambda (nm)",
+          "Observed lambda (nm)"
+        ],
+        [
+          "Ethene",
+          "1",
+          "2",
+          "0.42",
+          "194",
+          "171"
+        ],
+        [
+          "1,3-Butadiene",
+          "2",
+          "4",
+          "0.70",
+          "323",
+          "217"
+        ],
+        [
+          "1,3,5-Hexatriene",
+          "3",
+          "6",
+          "0.98",
+          "452",
+          "258"
+        ],
+        [
+          "1,3,5,7-Octatetraene",
+          "4",
+          "8",
+          "1.26",
+          "582",
+          "290"
+        ],
+        [
+          "Beta-carotene (11 conjugated)",
+          "11",
+          "22",
+          "3.22",
+          "1486",
+          "about 450"
+        ]
+      ],
+      "source": "Author calculations from the Kuhn free-electron model; observed maxima from standard polyene series data discussed in the text."
+    },
+    {
+      "caption": "Table 2. Box-model predictions for longer hypothetical uniform chains. The predicted gap collapses toward zero, whereas real alternating polyenes retain a finite gap of order 1.4 to 2.0 eV even in the polymer limit.",
+      "rows": [
+        [
+          "Pi electrons N",
+          "Double bonds",
+          "Box length (nm)",
+          "Predicted lambda (nm)",
+          "Predicted gap (eV)"
+        ],
+        [
+          "10",
+          "5",
+          "1.54",
+          "711",
+          "1.74"
+        ],
+        [
+          "12",
+          "6",
+          "1.82",
+          "840",
+          "1.48"
+        ],
+        [
+          "16",
+          "8",
+          "2.38",
+          "1099",
+          "1.13"
+        ],
+        [
+          "22",
+          "11",
+          "3.22",
+          "1486",
+          "0.83"
+        ]
+      ],
+      "source": "Author calculations; finite-gap comparison from polyacetylene literature discussed in the text."
+    }
+  ],
+  "title": "Why carrots are not infrared: particle-in-a-box polyene absorption, bond alternation and effective conjugation"
+}
