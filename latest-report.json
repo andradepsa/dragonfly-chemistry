@@ -1,50 +1,64 @@
 {
   "approved": [
     {
-      "slug": "job-plot-continuous-variation-binding-strength-peak-audit",
-      "title": "Flat peaks cannot assign stoichiometry: a Job-plot design ledger in binding strength",
+      "slug": "kohlrausch-onsager-molar-conductivity-extrapolation-audit",
+      "title": "Extrapolate strong, assemble weak: a Kohlrausch-Onsager conductivity ledger",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:06:00Z",
-      "published_long": "29 December 2026, 02:06 UTC (GMT)",
-      "abstract": "Objective: This study presents Job-plot continuous-variation design as a numerical ledger in binding strength. Method: Complex concentration was computed across mole fraction for 1:1 binding at stated dimensionless binding strengths, peak sharpness and position precision were measured, and signal weighting and total-concentration choice were audited. Results: Peak complex fraction rises from 0.321 at K C-tot = 10 to 0.434 at 100 and 0.478 at 1000, while signal at mole fraction 0.4 retains about 98 percent of peak value under weak binding, so noise can move maxima across stoichiometry assignments. Correct weighting and concentration invariance decide validity, and Job plots give ratio rather than molecularity. Conclusion: Total concentration should exceed Kd tenfold to hundredfold, weighting must be stated, and orthogonal corroboration should support consequential stoichiometry claims. The novel contribution is a quantitative design ledger extending protocol guidance. Equilibration, stock matching and orthogonal corroboration complete the audit for consequential claims. Design decides validity.",
+      "published_at": "2026-12-29T02:18:00Z",
+      "published_long": "29 December 2026, 02:18 UTC (GMT)",
+      "abstract": "Objective: This study presents Kohlrausch and Onsager conductivity analysis as a design and audit ledger. Method: Molar conductivity was evaluated against square root of concentration for a model strong electrolyte, limiting values were assembled by independent migration, and temperature, calibration and contamination errors were audited. Results: Illustrative sodium-chloride molar conductivity falls from about 125.5 at 0.0001 molar to 117.5 at 0.01 molar, weak-electrolyte limits such as acetic acid near 390.7 come only from ionic assembly, and temperature or carbon dioxide errors can exceed concentration effects. Concentrated electrolytes leave limiting-law territory entirely. Conclusion: Strong electrolytes should be extrapolated from dilute windows, weak limits assembled, cells calibrated and audit items reported with every conductivity claim. The novel contribution is a compact metrological ledger extending textbook conductivity theory. Transport numbers, Walden analysis and reference-material traceability complete the framework for concentrated, battery and ionic-liquid electrolytes beyond dilute limiting-law territory. Measurement discipline decides reproducibility. Discipline separates measurement from indication.",
       "keywords": [
-        "Job plot",
-        "continuous variation",
-        "binding stoichiometry",
-        "dissociation constant",
-        "host-guest complex"
+        "Kohlrausch law",
+        "molar conductivity",
+        "Onsager limiting law",
+        "independent migration",
+        "conductivity measurement"
       ],
-      "code": "lZOC2kasQdIa"
+      "code": "ZA9kwAHtFxDx"
+    },
+    {
+      "slug": "langmuir-isotherm-coverage-capacity-extrapolation-dimensionless-affinity",
+      "title": "Half coverage at KL C = 1: Langmuir capacity, extrapolation risk and the dimensionless affinity constant",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T01:18:00Z",
+      "published_long": "29 December 2026, 01:18 UTC (GMT)",
+      "abstract": "Objective: This study quantifies the Langmuir isotherm as a decision tool for adsorbent selection and dose design. Method: Coverage, the separation factor and marginal uptake were evaluated on a dimensionless KL C grid, parameter identifiability was assessed across measured ranges, and the free-energy artefact from logging a dimensional affinity constant was computed for one fixed physical system. Results: Ninety percent coverage requires KL C = 9 and 98 percent requires KL C = 49, so uptake at low residual concentration is a small fraction of the extrapolated capacity qmax. The separation factor is identically one minus coverage and carries no independent information. Logging KL in litres per milligram gives an apparent free energy near +7 kilojoules per mole, while correct nondimensionalisation gives about -24 kilojoules per mole for the same system. Conclusion: Design should use uptake at the target equilibrium concentration, nonlinear fitting with reported ranges, and a dimensionless affinity constant before any thermodynamic claim.",
+      "keywords": [
+        "Langmuir isotherm",
+        "adsorption capacity",
+        "separation factor",
+        "dimensionless equilibrium constant",
+        "isotherm fitting"
+      ],
+      "code": "Tx8YkTs6cbWz"
     }
   ],
   "rejected": [
     {
-      "file": "environmental-chemistry-of-indoor-formaldehyde-from-pressed-wood-resin-hydrolysis-emitting-formaldeh.json",
+      "file": "lindemann-falloff-reduced-pressure-broadening-extrapolation-error.json",
       "reasons": [
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: environmental-chemistry-of-indoor-formaldehyde-from-pressed-wood-resin-hydrolysis-emitting-formaldeh | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "heterogeneous-catalysis-rate-measurement-applied-to-catalytic-decomposition-of-peroxide-on-manganese.json",
-      "reasons": [
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heterogeneous-catalysis-rate-measurement-applied-to-catalytic-decomposition-of-peroxide-on-manganese | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lindemann-falloff-reduced-pressure-broadening-extrapolation-error | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145907,
+  "batch_inbox_bytes": 136398,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-lZOC2kasQdIa"
+    "Dragonfly-ZA9kwAHtFxDx",
+    "Dragonfly-Tx8YkTs6cbWz"
   ]
 }
