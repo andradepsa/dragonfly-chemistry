@@ -1,0 +1,294 @@
+{
+  "abstract": "A burning pile of dry trunks is often described as if every stored carbon atom became carbon dioxide on the day of the fire. The objective of this article is to audit that shortcut with a transparent carbon partition. The method uses a declared invented composite scenario, not a field measurement. Forty dry trunks on one hectare hold 12,000 kg of dry matter and 5,640 kg of carbon. That carbon is split among carbon dioxide, carbon monoxide, methane, particulate carbon and retained char or unburned wood. Modified combustion efficiency, emission factors, oxygen demand and moisture errors are then computed from the same ledger. The results show 14,052 kg of immediate carbon dioxide, not the 20,665 kg implied by complete conversion. A further 592 kg of carbon monoxide and 30.1 kg of methane leave in the smoke. About 1,495 kg of carbon stays on the ground after the flames pass. The conclusion is that timing, chemical form and the dry-mass denominator must be stated before any single emission number can be trusted.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all trunk, moisture, partition and emission values are invented declared composite teaching constructions, and no trunk was measured or burned.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Trunk volume: 40 x pi x (0.35/2)^2 x 8 = 30.79 cubic metres; dry mass 30.79 x 390 = 12,007 kg, rounded to 12,000 kg",
+    "Stored carbon: 12,000 kg dry matter x 0.47 = 5,640 kg carbon",
+    "Partition check: 68.0 + 4.5 + 0.4 + 0.6 + 26.5 = 100.0 percent of stored carbon",
+    "Carbon dioxide mass: 5,640 x 0.68 x 44.009/12.011 = 14,052 kg",
+    "Modified combustion efficiency: 3,835 / (3,835 + 254) = 0.938",
+    "Carbon monoxide emission factor: 592,000 g / 9,535 kg dry fuel lost = 62.1 g per kg",
+    "Oxygen demand: 3,835 x 31.998/12.011 + 254 x 15.999/12.011 = 10,555 kg oxygen",
+    "Moisture correction: 12,000 kg wet at 35 percent wet basis x 0.65 = 7,800 kg dry matter"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "biomass burning",
+    "carbon partition",
+    "modified combustion efficiency",
+    "pyrogenic carbon",
+    "emission factors",
+    "dry trunk combustion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T07:02:29Z",
+  "references": [
+    {
+      "authors": "Crutzen, P. J.; Andreae, M. O.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://www.science.org/",
+      "title": "Biomass burning in the tropics: impact on atmospheric chemistry and biogeochemical cycles",
+      "url": "https://doi.org/10.1126/science.250.4988.1669",
+      "year": 1990
+    },
+    {
+      "authors": "van der Werf, G. R.; Randerson, J. T.; Giglio, L.; van Leeuwen, T. T.; Chen, Y.; Rogers, B. M.; Mu, M.; van Marle, M. J. E.; Morton, D. C.; Collatz, G. J.; Yokelson, R. J.; Kasibhatla, P. S.",
+      "database": "copernicus publications",
+      "source": "Earth System Science Data",
+      "source_site": "https://essd.copernicus.org/",
+      "title": "Global fire emissions estimates during 1997-2016",
+      "url": "https://doi.org/10.5194/essd-9-697-2017",
+      "year": 2017
+    },
+    {
+      "authors": "Andreae, M. O.; Merlet, P.",
+      "database": "agu publications",
+      "source": "Global Biogeochemical Cycles",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Emission of trace gases and aerosols from biomass burning",
+      "url": "https://doi.org/10.1029/2000GB001382",
+      "year": 2001
+    },
+    {
+      "authors": "Akagi, S. K.; Yokelson, R. J.; Wiedinmyer, C.; Alvarado, M. J.; Reid, J. S.; Karl, T.; Crounse, J. D.; Wennberg, P. O.",
+      "database": "copernicus publications",
+      "source": "Atmospheric Chemistry and Physics",
+      "source_site": "https://acp.copernicus.org/",
+      "title": "Emission factors for open and domestic biomass burning for use in atmospheric models",
+      "url": "https://doi.org/10.5194/acp-11-4039-2011",
+      "year": 2011
+    },
+    {
+      "authors": "Urbanski, S.",
+      "database": "elsevier",
+      "source": "Forest Ecology and Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Wildland fire emissions, carbon, and climate: Emission factors",
+      "url": "https://doi.org/10.1016/j.foreco.2013.05.045",
+      "year": 2014
+    },
+    {
+      "authors": "Santín, C.; Doerr, S. H.; Preston, C. M.; González-Rodríguez, G.",
+      "database": "wiley",
+      "source": "Global Change Biology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Pyrogenic organic matter production from wildfires: a missing sink in the global carbon cycle",
+      "url": "https://doi.org/10.1111/gcb.12800",
+      "year": 2015
+    },
+    {
+      "authors": "Santín, C.; Doerr, S. H.; Kane, E. S.; Masiello, C. A.; Ohlson, M.; de la Rosa, J. M.; Preston, C. M.; Dittmar, T.",
+      "database": "wiley",
+      "source": "Global Change Biology",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Towards a global assessment of pyrogenic carbon from vegetation fires",
+      "url": "https://doi.org/10.1111/gcb.12985",
+      "year": 2016
+    },
+    {
+      "authors": "Jones, M. W.; Santín, C.; van der Werf, G. R.; Doerr, S. H.",
+      "database": "nature",
+      "source": "Nature Geoscience",
+      "source_site": "https://www.nature.com/",
+      "title": "Global fire emissions buffered by the production of pyrogenic carbon",
+      "url": "https://doi.org/10.1038/s41561-019-0403-x",
+      "year": 2019
+    },
+    {
+      "authors": "Doraisami, M.; Domke, G. M.; Martin, A. R.",
+      "database": "springer",
+      "source": "Carbon Balance and Management",
+      "source_site": "https://link.springer.com/",
+      "title": "Improving wood carbon fractions for multiscale forest carbon estimation",
+      "url": "https://doi.org/10.1186/s13021-024-00272-2",
+      "year": 2024
+    },
+    {
+      "authors": "Andreae, M. O.",
+      "database": "copernicus publications",
+      "source": "Atmospheric Chemistry and Physics",
+      "source_site": "https://acp.copernicus.org/",
+      "title": "Emission of trace gases and aerosols from biomass burning - an updated assessment",
+      "url": "https://doi.org/10.5194/acp-19-8523-2019",
+      "year": 2019
+    },
+    {
+      "authors": "Naus, S.; Domingues, L. G.; Krol, M.; Luijkx, I. T.; Gatti, L. V.; Miller, J. B.; Gloor, E.; Basu, S.; Correia, C.; Koren, G.; Worden, H. M.; Flemming, J.; Pétron, G.; Peters, W.",
+      "database": "copernicus publications",
+      "source": "Atmospheric Chemistry and Physics",
+      "source_site": "https://acp.copernicus.org/",
+      "title": "Sixteen years of MOPITT satellite data strongly constrain Amazon CO fire emissions",
+      "url": "https://doi.org/10.5194/acp-22-14735-2022",
+      "year": 2022
+    },
+    {
+      "authors": "Santos, Y. L. F.; Souza, R. A. F.; Souza, J. M.; Andreoli, R. V.; Kayano, M. T.; Ribeiro, I. O.; Guimarães, P. C.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Meteorologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Variabilidade espaço-temporal do monóxido de carbono sobre a América do Sul a partir de dados de satélite de 2003 a 2012",
+      "url": "https://doi.org/10.1590/0102-778632120150163",
+      "year": 2017
+    },
+    {
+      "authors": "Forster, P.; Storelvmo, T.; Armour, K.; Collins, W.; Dufresne, J.-L.; Frame, D.; Lunt, D. J.; Mauritsen, T.; Palmer, M. D.; Watanabe, M.; Wild, M.; Zhang, H.",
+      "database": "cambridge university press",
+      "source": "Climate Change 2021: The Physical Science Basis, Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Earth's Energy Budget, Climate Feedbacks, and Climate Sensitivity",
+      "url": "https://doi.org/10.1017/9781009157896.009",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dry trunk looks chemically simple from a distance. It is mostly carbon, hydrogen and oxygen arranged by years of photosynthesis. Fire seems to reverse that arrangement in an afternoon. The reversal is real, but it is not complete, and it is not instantaneous for every atom. Biomass burning has long been treated as a major source of trace gases and aerosol particles, not merely of carbon dioxide [1]. Global inventories likewise separate burned area, fuel consumption and emission factors before they quote a carbon total [2]. A single hectare of fallen trunks therefore deserves the same discipline as a global model, only with arithmetic that a reader can check by hand.\n\nThe common shortcut says that stored carbon multiplied by 44/12 gives the carbon dioxide released by a burn. That multiplication is correct stoichiometry for one narrow question. It answers how much carbon dioxide would exist if every carbon atom were fully oxidised. It does not answer how much carbon dioxide leaves during the fire itself. Some carbon leaves as carbon monoxide, methane, organic vapours and particles. Some carbon never leaves at all during the event. It remains in charcoal, in partly charred wood, or in trunk sections that the flame front only scorched. Emission factor compilations exist precisely because smoke composition varies with fuel and burning conditions [3].\n\nThis article audits the shortcut rather than the fire. The distinction matters for chemistry teaching and for public claims alike. A student who multiplies by 44/12 has learned a molar mass ratio. A student who stops there has also absorbed a false picture of combustion. Real flames have oxygen-starved pockets, wet interiors, bark shields and smouldering tails. Each feature diverts carbon into products other than carbon dioxide, or delays its release by months to centuries. The audit below keeps those diversions inside one ledger, so that every kilogram of carbon is accounted for exactly once.\n\nThe scenario is a declared invented composite, built for calculation rather than reported from a named forest. Forty dry trunks lie on one hectare after felling or storm fall. Each trunk is treated as a cylinder 0.35 m across and 8 m long. The pile is burned in one event under mixed flaming and smouldering conditions. No trunk was measured, no smoke was sampled, and no site is described. The numbers are chosen to be round, plausible and internally consistent. Their purpose is to expose where a careless emission claim gains or loses thousands of kilograms.\n\nThree questions organise the audit. First, how much carbon is actually present once geometry, dry density and carbon fraction are stated separately? Second, where does that carbon go during the burn, and what does the split imply for modified combustion efficiency and emission factors? Third, which bookkeeping errors move the final number most: wet mass used as dry mass, a generic carbon fraction, or the assumption that nothing is retained? The answers are quantitative, and each one can be recomputed from the inputs given in the Approach section.\n\nThe contribution of this audit is a reusable ledger, not a new emission factor. Published factors already describe smoke from many fuel types and fire regimes [3][4]. What a classroom, a land manager or a journalist often lacks is a way to test a single claim against conservation of carbon. The ledger extends the usual molar mass calculation in three directions at once. It follows carbon into minor gases and particles. It follows carbon into the solid residue. It also follows the denominator, from wet trunk to dry matter to mass actually lost. A claim that survives all three checks may still be uncertain, but it is no longer arithmetically impossible.\n\nRegrowth adds a second common shortcut that this article keeps separate. A burned hectare may regrow, and young vegetation can recapture carbon quickly. That recapture belongs to later years and to a land use decision, not to the chemistry of the burn day. Crutzen and Andreae made the same separation for tropical burning decades ago, noting that prompt release and net release are different quantities [1]. Mixing them produces claims that sound balanced while hiding both terms. The present ledger therefore reports the burn event alone. Regrowth appears only as an illustrative payback calculation in the discussion, clearly labelled as a separate process.\n\nDry trunks are a deliberately hard case for simple claims. Fine litter burns fast and almost completely, so a single factor can describe it tolerably. A trunk has a dry shell, a moist core, bark, cracks and a large thermal mass. Its surface flames while its interior pyrolyses without oxygen. Hours later the same trunk glows as char. One object thus passes through every combustion regime in sequence. If a bookkeeping method works for trunks, it will also work for easier fuels. If it fails for trunks, the failure shows exactly which term was assumed away."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Combustion of wood is a sequence, not a single reaction. Heat first drives off water, then pyrolyses cellulose, hemicellulose and lignin into volatile gases and a carbon-rich char. The volatiles burn in the flame zone when oxygen and temperature allow. The char then oxidises more slowly at the solid surface, often after visible flames have moved on. Carbon monoxide forms wherever oxidation stops halfway, and methane escapes where pyrolysis products leave before they can burn. Emission factors for open biomass burning are therefore reported per kilogram of dry fuel burned, with separate values for each emitted species [4].\n\nModified combustion efficiency, usually shortened to MCE, compresses part of that chemistry into one ratio. It is the molar amount of carbon dioxide divided by the sum of carbon dioxide and carbon monoxide, after background air is subtracted. Values near 0.99 indicate strongly flaming combustion. Values around 0.90 or lower indicate a large smouldering contribution. The ratio is useful because carbon monoxide rises sharply as combustion becomes less complete [4]. It is also limited, because methane, organic vapours, particles and retained char sit outside the ratio entirely. A high MCE can coexist with a large charcoal residue. A low MCE warns about smoke chemistry, but it does not by itself close the carbon balance.\n\nReviews of wildland fire emissions stress the same partition from the inventory side. Most emitted carbon leaves as carbon dioxide, carbon monoxide and methane, while aerosol carbon is smaller in mass but large in atmospheric effect [5]. The phrase emitted carbon carries a hidden condition. Carbon converted to charcoal on the ground is not emitted during the fire, even though the fuel was affected by fire. Inventories that multiply fuel load by an emission factor must decide whether their fuel term means fuel present, fuel consumed, or fuel carbon emitted. Those three denominators differ by tens of percent in a trunk burn, and confusing them is an arithmetic error before it is an atmospheric one.\n\nPyrogenic carbon research quantifies the retained side of the ledger. In an experimental boreal crown fire, about 27.6 percent of the carbon affected by fire remained in pyrogenic organic matter rather than entering the atmosphere at once [6]. Down wood and bark converted a particularly large share of their affected carbon into charred residue in that study [6]. Global assessments still carry wide ranges for pyrogenic carbon production, because definitions, fuel types and sampling depths differ between studies [7]. A later synthesis estimated that pyrogenic carbon production offsets roughly 12 percent of annual landscape fire carbon emissions at global scale [8]. None of those figures can be pasted onto a single hectare without thought. Together they show that retention is a first-order term, not a rounding error.\n\nThe carbon fraction of dry wood is another first-order term hiding inside a constant. A value of 0.47 kg of carbon per kilogram of dry matter is widely used as a default. Recent work argues that wood carbon fractions vary enough by species, tissue and method to move forest carbon estimates materially [9]. Dead trunks add decay, bark loss and hollow sections to that variability. An audit should therefore show the carbon fraction as an input with a sensitivity range. Burying it inside a single emission factor makes the result look measured when it is partly assumed.\n\nTiming completes the theoretical picture. Carbon dioxide from the flame enters the atmosphere immediately. Carbon monoxide oxidises to carbon dioxide over weeks to months, while also affecting hydroxyl radicals and ozone chemistry on the way [1]. Methane persists for about a decade and warms far more per kilogram than carbon dioxide over a century. Charcoal can persist for centuries, although some fraction oxidises, erodes or burns in a later fire [7]. Unburned wood decays over years to decades. One burn therefore creates a schedule of releases, not a single pulse. Any claim that names only one mass and one gas has silently chosen a time horizon.\n\nThe flaming and smouldering phases differ in where oxidation happens. Flaming combustion oxidises volatile gases above the solid surface. Temperatures are high, oxygen mixing is turbulent, and carbon dioxide dominates the carbon products. Smouldering combustion oxidises the char surface itself, at lower temperature and with oxygen diffusing through ash and pores. Carbon monoxide then forms a larger share of the gas, and unburned vapours can escape from cooler zones. A trunk pile contains both phases at the same time in different places. Any single efficiency number for the pile is therefore an average over space and time, weighted by carbon flow rather than by clock time [4][5].\n\nChar formation is a chemical transformation, not merely incomplete burning. As wood heats without enough oxygen, it loses water, carbon monoxide, carbon dioxide and organic vapours. The solid that remains becomes richer in carbon and more aromatic in structure. That aromatic condensation is why charcoal resists microbial decay far longer than raw wood [7]. The same process explains the energy density of char, near 30 MJ per kilogram against roughly 18.5 MJ per kilogram for dry wood. Carbon has been concentrated by expelling hydrogen and oxygen. A residue that looks like failure to burn is, chemically, a new material with its own stability and uses.\n\nParticles complicate the climate reading of the partition. Black carbon absorbs sunlight and warms the air layer that carries it. Organic carbon particles mostly scatter sunlight and can cool the surface below. Both leave in the same smoke, and their ratio shifts with MCE and fuel moisture [3][10]. The present ledger reports only their combined carbon mass, 33.8 kg, and assigns no radiative sign. That restraint is deliberate. A mass ledger can close without pretending to settle aerosol forcing, which needs optical properties and atmospheric lifetime as separate inputs.\n\nCarbon monoxide deserves similar care. It is toxic at high concentration near the fire, which matters for people working beside a burn. Downwind, it reacts with hydroxyl radicals, the main oxidising agent of the lower atmosphere. Removing hydroxyl lengthens the lifetime of methane and changes ozone production [1]. Satellite records over South America show carbon monoxide columns rising and falling with the burning season, confirming the regional scale of that chemistry [1]. A partition that omits carbon monoxide therefore misses a health term, a chemistry term and a delayed carbon dioxide term at the same time."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite scenario with fixed inputs. Forty trunks, each 0.35 m in diameter and 8 m long, give a wood volume of about 30.79 cubic metres. A dry density of 390 kg per cubic metre converts that volume to about 12,007 kg. The ledger rounds the dry mass to exactly 12,000 kg, or 300 kg per trunk. A carbon fraction of 0.47 then gives 5,640 kg of stored carbon, or 141 kg per trunk. Rounding is declared here so that later differences are chemistry and bookkeeping, not hidden changes in the fuel load.\n\nThe carbon partition is also declared rather than measured. Of the stored carbon, 68.0 percent leaves as carbon dioxide during the event. Carbon monoxide takes 4.5 percent, methane takes 0.4 percent, and particulate carbon takes 0.6 percent. The remaining 26.5 percent stays on the ground as char or unburned wood. The five fractions sum to exactly 100 percent. They were chosen to sit inside the behaviour described by emission factor and pyrogenic carbon studies, with a substantial smouldering tail from large diameter wood [4][6]. Changing any fraction is allowed in the sensitivity analysis, provided the sum remains 100 percent.\n\nRetained carbon is split once more, because char and unburned wood behave differently afterwards. The scenario leaves 1,200 kg of char at 75 percent carbon, holding 900 kg of carbon. The other 595 kg of retained carbon sits in about 1,265 kg of unburned or lightly scorched wood at the original carbon fraction. Residual solid mass is therefore about 2,465 kg. Mass loss during the event is about 9,535 kg of dry matter. That mass loss, not the original 12,000 kg, is the denominator for emission factors in grams per kilogram of dry fuel burned. Updated emission assessments keep that dry fuel basis explicit for exactly this reason [10].\n\nGas masses follow from molar masses. Carbon dioxide uses 44.009 g per mole against 12.011 g per mole for carbon, a factor of 3.664. Carbon monoxide uses 28.010 g per mole, a factor of 2.332 per unit of carbon. Methane uses 16.043 g per mole, a factor of 1.336. Particulate carbon is reported as carbon mass only, because real particles also carry hydrogen, oxygen and ash. MCE is computed from the carbon dioxide and carbon monoxide carbon amounts, which is equivalent to the molar ratio since each molecule carries one carbon atom. Oxygen demand counts two oxygen atoms for each carbon dioxide molecule and one for each carbon monoxide molecule, ignoring hydrogen oxidation as a declared simplification.\n\nThree error cases are then applied to the same ledger. The first treats a wet mass of 12,000 kg at 35 percent moisture on a wet basis as if it were dry. The second varies the carbon fraction between 0.44 and 0.50. The third varies retained carbon between 15 and 40 percent, letting carbon dioxide absorb the difference while the minor gases stay fixed. Satellite studies of Amazon carbon monoxide show why such ground level bookkeeping matters, because regional emissions are inferred from the same species ratios scaled upward [11]. Brazilian satellite records likewise tie seasonal carbon monoxide patterns to biomass burning, so a biased local factor propagates into a biased regional picture [12].\n\nUncertainty is handled by sensitivity ranges rather than false precision. Diameter enters volume as a square, so a 5 percent diameter error becomes roughly a 10 percent volume error. Density, length and carbon fraction add further relative errors. Combined in quadrature, illustrative errors of 10, 10, 3 and 6 percent give about 16 percent relative uncertainty in stored carbon. That band is reported as a property of the method. It is not a confidence interval for any real forest, because the scenario itself is invented.\n\nThe procedure follows five explicit steps, applied in the same order to every scenario. Step one fixes the fuel geometry and converts volume to dry mass. Step two applies the carbon fraction to obtain stored carbon. Step three partitions that carbon among the five fates, with fractions summing to 100 percent. Step four converts carbon masses to gas masses with molar mass ratios. Step five recomputes the ledger under each error case, changing one input at a time. The protocol is intentionally boring. Boredom is a virtue in bookkeeping, because it leaves no place for a factor to enter twice or a residue to vanish.\n\nSelection criteria for the partition values were stated before any result was computed. Carbon dioxide had to dominate emitted carbon, as in every published compilation [3][10]. Carbon monoxide had to be large enough to give an MCE below 0.95, matching mixed trunk combustion. Retained carbon had to sit between the global landscape average near 12 percent of emissions and the high down wood conversion reported in field inventories [6][8]. Methane and particulate carbon had to remain minor in carbon mass while staying visible in the ledger. Values meeting those criteria were then rounded to one decimal place. The rounding is part of the declared composite, not a claim of measurement precision.\n\nThree closure checks guard the analysis. The carbon check requires the five fates to sum to 5,640 kg. The mass check requires residual solid plus mass loss to return the original 12,000 kg of dry matter, apart from oxygen taken up into gases. The unit check requires every emission factor to name its denominator, either dry matter present or dry matter lost. A scenario failing any check was rejected and recomputed. Nitrogen and sulfur gases are excluded by design, since the audit concerns the carbon ledger. Their exclusion is a scope limit, and it is stated here rather than discovered later by a reader.\n\nComparison across scenarios uses one rule throughout. Only the named input changes, and all other inputs keep their base values. That rule makes the sensitivity ranking honest. Wet mass error, carbon fraction range and retention range can then be compared on the same hectare, with the same partition logic. Real fires couple these variables, since wet trunks also retain more char and emit more carbon monoxide. The one at a time design understates that coupling. It still identifies which single bookkeeping choice can move a claim by the largest amount, which is the question an auditor usually faces first."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base ledger gives a clear first result. Stored carbon is 5,640 kg on the hectare. Carbon dioxide carbon is 3,835 kg, which becomes 14,052 kg of carbon dioxide gas. Carbon monoxide carbon is 254 kg, which becomes 592 kg of carbon monoxide. Methane carbon is only 22.6 kg, yet it still forms 30.1 kg of methane. Particulate carbon emission is 33.8 kg as carbon. Retained carbon is 1,495 kg. The complete conversion shortcut would instead report 20,665 kg of carbon dioxide. That figure overstates immediate carbon dioxide by 6,613 kg, or by about 47 percent relative to the partitioned value.\n\nThe overstatement has two distinct sources, and separating them is the heart of the audit. About 5,478 kg of the gap is carbon that never left the ground, since 1,495 kg of retained carbon would have made that much carbon dioxide if fully oxidised. The remaining gap is carbon that left in other chemical forms. Carbon monoxide, methane and particles together carry 310 kg of carbon, equivalent to about 1,137 kg of carbon dioxide if later oxidised completely. A claim can therefore be wrong about the atmosphere today while being roughly right about eventual oxidation over centuries. The time horizon decides which error matters, so the horizon belongs in the claim.\n\nMCE for the scenario is 0.938. The calculation is 3,835 divided by the sum of 3,835 and 254, using carbon masses in place of moles. That value signals mixed combustion with a meaningful smouldering phase, which suits large trunks that flame at the surface and glow for hours inside. It also shows the blind spot of the ratio. MCE says nothing about the 26.5 percent of carbon retained on the ground. Two burns could share an MCE of 0.938 while retaining 10 percent or 40 percent of their carbon. Their smoke ratios would match, and their immediate carbon dioxide emissions would differ by thousands of kilograms. MCE must therefore travel with a retention term in any trunk burn audit [4].\n\nEmission factors sharpen the denominator lesson. Per kilogram of dry matter actually lost, the scenario emits 1,474 g of carbon dioxide, 62.1 g of carbon monoxide and 3.16 g of methane. Per kilogram of dry matter originally present, the same emissions read as 1,171 g, 49.3 g and 2.51 g. Both sets are arithmetically correct. They answer different questions, and mixing them corrupts comparisons with published factors, which use dry fuel burned as the basis [10]. A reader who applies a published factor to the original fuel load double counts the retained fraction. A reader who applies it to mass loss must first estimate that loss, which is the hard field measurement.\n\nMethane illustrates why small carbon fractions still deserve a line in the ledger. Its 30.1 kg is only 0.21 percent of the carbon dioxide mass. Weighted by a rounded 100 year global warming potential of 27 for non-fossil methane, it represents about 814 kg of carbon dioxide equivalent [13]. That is about 5.8 percent on top of the immediate carbon dioxide mass. Carbon monoxide adds a different kind of weight. Its eventual oxidation yields about 930 kg of carbon dioxide, and its atmospheric chemistry affects ozone and methane lifetime before that oxidation finishes [1]. Neither effect appears in a carbon dioxide only claim, yet both follow directly from the partition.\n\nOxygen demand gives a physical check on the scale of the event. Forming the carbon dioxide and carbon monoxide in the ledger consumes about 10,555 kg of oxygen, before hydrogen oxidation is counted. At an oxygen mass fraction of 0.232 in dry air, that requires roughly 45,500 kg of air. At 1.2 kg per cubic metre, the air volume is about 37,900 cubic metres. Spread over the hectare, that is a layer about 3.8 m deep with every oxygen molecule removed. Real fires entrain far more air and leave most oxygen unused. The calculation still explains the smouldering tail. Inside a trunk pile, oxygen delivery is local and slow, so pyrolysis can outrun oxidation for hours.\n\nThe wet mass error is larger than any chemical subtlety in the partition. Suppose the 12,000 kg figure came from weighing fresh trunks at 35 percent moisture on a wet basis. Dry matter would then be 7,800 kg, not 12,000 kg. Stored carbon would fall to 3,666 kg, and immediate carbon dioxide under the same partition would fall to 9,134 kg. Treating wet mass as dry inflates every emission by a factor of about 1.54. Moisture basis confusion adds a second trap. Thirty five percent moisture on a dry basis means water equal to 35 percent of dry mass, so a 12,000 kg wet load contains 8,889 kg of dry matter. The two conventions differ by more than a tonne of dry fuel on this hectare. No emission factor can repair a denominator error of that size.\n\nCarbon fraction uncertainty is smaller, but still visible at hectare scale. At a carbon fraction of 0.44, stored carbon is 5,280 kg and immediate carbon dioxide is 13,155 kg. At 0.50, stored carbon is 6,000 kg and immediate carbon dioxide is 14,949 kg. The spread is about 1,794 kg of carbon dioxide from one assumed constant. Recent criticism of generic wood carbon fractions suggests that species and tissue specific values should replace defaults where data allow [9]. For dead trunks, decay class matters as well, because fungi remove carbon and change density before fire arrives. The audit treats 0.47 as a transparent working value, not as a property of wood in general.\n\nRetention uncertainty moves the result most among the chemical terms. If retained carbon falls to 15 percent, carbon dioxide carbon rises to 79.5 percent of stored carbon and immediate carbon dioxide reaches 16,429 kg. If retention rises to 40 percent, carbon dioxide carbon falls to 54.5 percent and immediate carbon dioxide drops to 11,263 kg. MCE moves only from 0.946 to 0.924 across that wide retention range. Field evidence that down wood can convert much of its affected carbon to char makes the high retention end plausible for large trunks [6]. Global synthesis values near 12 percent describe all landscape fires together, including grass and litter that retain far less [8]. Applying a global mean to a trunk pile would erase the very feature that makes trunks different.\n\nAsh and mineral matter close the solid side of the balance. At an illustrative ash content of 1 percent of dry mass, the hectare holds 120 kg of mineral residue. Most of it stays in the char and soil surface rather than entering the smoke. Its mass is small beside 14 tonnes of carbon dioxide, but its chemistry is not trivial. Ash carries potassium, calcium and phosphorus back to the soil in plant available forms. It also raises surface pH for a time. A carbon only audit can note the ash term without modelling nutrient cycling. Ignoring it entirely would leave the solid residue unexplained.\n\nEnergy bookkeeping offers one more consistency check. The 9,535 kg of dry matter lost, at an illustrative higher heating value of 18.5 MJ per kilogram, represents about 176 GJ of chemical energy. Carbon monoxide leaving unburned carries away about 6.0 GJ of that energy, using 10.1 MJ per kilogram. Methane carries away about 1.7 GJ. The 1,200 kg of char retains roughly 36 GJ at 30 MJ per kilogram, available to a later fire or slow oxidation. These figures are approximate, because heating values vary with species and moisture. They still show that incomplete combustion is an energy partition as well as a carbon partition.\n\nThe audit also clarifies what a better field claim would contain. It would state dry fuel load and how moisture was measured. It would state mass loss or combustion completeness, with the method used to estimate it. It would report carbon dioxide, carbon monoxide and methane separately, or give MCE with its limits. It would weigh or sample the char and unburned residue. It would name the time horizon for any carbon dioxide equivalent. Satellite carbon monoxide constraints can test regional totals, but they cannot repair a hectare claim that never separated these terms [11][12]. The composite scenario is invented, yet the checklist it produces applies to real burns without change.\n\nPer trunk arithmetic makes the scale easier to inspect. Each of the forty trunks holds 300 kg of dry matter and 141 kg of carbon. Each trunk releases about 351 kg of carbon dioxide during the burn, about 14.8 kg of carbon monoxide and about 0.75 kg of methane. Each trunk leaves about 62 kg of residual solid, holding about 37 kg of carbon. A claim about one trunk can be checked against those figures with a tape measure and a scale. A claim about a landscape is the same arithmetic multiplied by area, plus every heterogeneity that multiplication hides.\n\nScaling exposes that hiding effect. Ten identical hectares would release about 141 tonnes of carbon dioxide in the event. One hundred hectares would release about 1,405 tonnes. Real hectares are never identical, because trunk load, moisture and wind vary across a burn unit. Global inventories handle that variation with burned area maps, fuel models and emission factors for each vegetation class [2]. The hectare ledger and the global inventory are the same idea at different resolutions. Both fail in the same way when fuel present is confused with fuel consumed.\n\nRegrowth payback can now be illustrated without mixing it into the burn. Emitted carbon in the base case is 4,145 kg, counting all gases and particles. If regrowing vegetation on the hectare sequestered carbon at an illustrative 4,000 kg of carbon per year, recapture of the emitted carbon would take just over one year. That rate is declared for arithmetic only, and real regrowth varies with species, soil, rainfall and management. The illustration still separates two questions that claims often merge. How much carbon left during the fire is a chemistry question. How fast vegetation takes carbon back is an ecology and land use question. A net figure needs both answers, each with its own evidence.\n\nThree claim wordings show how the ledger grades language. The statement that the burn emitted 20.7 tonnes of carbon dioxide fails, because it counts retained carbon as gas. The statement that the burn emitted 14.1 tonnes of carbon dioxide, plus carbon monoxide and methane, passes the partition check. The statement that the burn was carbon neutral fails at the event scale, whatever later regrowth may do. None of these judgements needs a satellite or a laboratory. Each follows from conservation of carbon and from naming the time horizon. That is the practical value of an audit built on round, declared numbers.\n\nHealth exposure sits beside the carbon ledger rather than inside it. Carbon monoxide at 592 kg and particulate carbon at 33.8 kg leave in a plume that people near the burn may breathe. Concentration depends on wind, distance and duration, none of which the composite scenario specifies. Regional satellite studies confirm that burning seasons raise carbon monoxide over large areas of South America [11][12]. A responsible burn claim should therefore report smoke species even when its headline concerns carbon. The partition already contains those species, so reporting them costs nothing.\n\nThe sensitivity ranking can now be stated plainly. Wet mass treated as dry is the largest single error, inflating results by about 54 percent. Retention between 15 and 40 percent moves immediate carbon dioxide between 16,429 and 11,263 kg. Carbon fraction between 0.44 and 0.50 moves it between 13,155 and 14,949 kg. The complete conversion shortcut sits outside that ranking, because it is not an uncertainty but a category error. It answers a different question from the one a burn claim asks. Auditors should correct category errors first, then argue about parameter ranges."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The partitioned ledger changes the headline number and the meaning behind it. Forty dry trunks holding 5,640 kg of carbon release 14,052 kg of carbon dioxide during the burn in this composite scenario. They also release 592 kg of carbon monoxide and 30.1 kg of methane. They leave 1,495 kg of carbon in char and unburned wood. The complete conversion figure of 20,665 kg describes a hypothetical endpoint, not the event itself. Quoting it as the emission of the burn overstates immediate carbon dioxide by about 47 percent.\n\nThree habits would prevent most errors of this kind. State the dry mass denominator and the moisture convention behind it. State the carbon partition, including the retained fraction, instead of hiding it inside one factor. State the time horizon whenever gases are merged into carbon dioxide equivalent [13]. MCE remains a useful smoke diagnostic, with a value of 0.938 here, but it cannot replace the retention term [4]. Char formation is a real carbon store on decadal to centennial scales, and trunk burns are exactly where it matters most [6][8].\n\nA burning trunk is therefore best read as a schedule. Some carbon leaves in minutes as carbon dioxide. Some leaves as reactive gases that oxidise or warm on longer clocks. Some stays in blackened wood on the ground. Chemistry teaching that shows all three fates keeps the molar mass ratio and loses the false shortcut.\n\nFor teaching, the ledger turns one multiplication into a small system of checks. Students can measure a log, estimate its dry mass, and defend a carbon fraction. They can then argue about retention using char they can see and weigh. MCE gives them a ratio that connects flame appearance to smoke chemistry [4]. The minor gases show why a small mass can carry a large effect, through toxicity, atmospheric chemistry or warming potency [1][13]. Each step uses school level stoichiometry. Together the steps teach that conservation laws constrain claims before any advanced model begins.\n\nThe same discipline serves public argument about fire and climate. Landscape fires emit about 2.2 petagrams of carbon per year globally, with pyrogenic carbon production buffering part of that flux [2][8]. Numbers at that scale are built from hectare scale ledgers exactly like this one. When a local claim hides its denominator, its partition or its time horizon, the global total inherits the hiding. When a local claim states all three, it can be checked, compared and improved. That checkability, more than any single figure, is what the audit is for."
+    }
+  ],
+  "slug": "dry-trunk-burn-carbon-partition-modified-combustion-efficiency-char-retention-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented carbon partition for forty dry trunks on one hectare.",
+      "rows": [
+        [
+          "Carbon fate",
+          "Share of stored carbon (%)",
+          "Carbon (kg)",
+          "Product mass (kg)",
+          "Timing"
+        ],
+        [
+          "Carbon dioxide",
+          "68.0",
+          "3,835",
+          "14,052",
+          "During the burn"
+        ],
+        [
+          "Carbon monoxide",
+          "4.5",
+          "254",
+          "592",
+          "Oxidises over weeks to months"
+        ],
+        [
+          "Methane",
+          "0.4",
+          "22.6",
+          "30.1",
+          "About a decade in air"
+        ],
+        [
+          "Particulate carbon",
+          "0.6",
+          "33.8",
+          "33.8 as carbon",
+          "Days to weeks in air"
+        ],
+        [
+          "Char and unburned wood",
+          "26.5",
+          "1,495",
+          "2,465 residual solid",
+          "Years to centuries on ground"
+        ],
+        [
+          "Total stored carbon",
+          "100.0",
+          "5,640",
+          "12,000 dry matter",
+          "Before the burn"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no trunk was measured or burned."
+    },
+    {
+      "caption": "Sensitivity of immediate carbon dioxide to bookkeeping and partition choices.",
+      "rows": [
+        [
+          "Scenario",
+          "Stored carbon (kg)",
+          "Immediate carbon dioxide (kg)",
+          "Reading"
+        ],
+        [
+          "Base partition",
+          "5,640",
+          "14,052",
+          "MCE 0.938, retention 26.5 percent"
+        ],
+        [
+          "Wet mass treated as dry",
+          "3,666 true value",
+          "9,134 true value",
+          "Claim inflated by factor 1.54"
+        ],
+        [
+          "Carbon fraction 0.44",
+          "5,280",
+          "13,155",
+          "Lower species or decay value"
+        ],
+        [
+          "Carbon fraction 0.50",
+          "6,000",
+          "14,949",
+          "Higher species value"
+        ],
+        [
+          "Retention 15 percent",
+          "5,640",
+          "16,429",
+          "More complete trunk consumption"
+        ],
+        [
+          "Retention 40 percent",
+          "5,640",
+          "11,263",
+          "Heavy char and unburned residue"
+        ],
+        [
+          "All carbon to carbon dioxide",
+          "5,640",
+          "20,665",
+          "Hypothetical endpoint, not the event"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article from the stated inputs."
+    }
+  ],
+  "title": "Not All at Once: A Carbon Partition and Modified Combustion Efficiency Audit of Burning Dry Trunks"
+}
