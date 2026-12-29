@@ -1,0 +1,265 @@
+{
+  "abstract": "Objective: This study explains the Boyle temperature as the point where attractive and repulsive corrections to ideal-gas behaviour cancel in the second virial coefficient, and tests how far the van der Waals equation predicts that cancellation for seven common gases. Method: Van der Waals constants for helium, hydrogen, nitrogen, oxygen, carbon dioxide, methane, and ammonia were used to compute Boyle temperature, critical temperature, second virial coefficient at 298 kelvin, and compressibility factor estimates at pressures up to 50 bar. Results: Predicted Boyle temperatures range from 17 kelvin for helium and 112 kelvin for hydrogen to 1026 kelvin for carbon dioxide and 1371 kelvin for ammonia, so the first two gases show positive virial coefficients at room temperature while the others show negative values. At 298 kelvin and 10 bar, estimated compressibility factors span 1.009 for helium to 0.946 for ammonia. Conclusion: The van der Waals model captures the sign, ordering, and physical origin of nonideality, but overestimates Boyle temperatures because its attraction term is too simple. The contribution is a transparent audit separating what the two-parameter model explains from what modern virial and equation-of-state treatments must supply.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physical chemistry",
+    "Chemical thermodynamics",
+    "Equations of state"
+  ],
+  "declarations": {
+    "author_contributions": "The author performed the equation-of-state calculations, compared model predictions, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All adopted constants, equations, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational thermodynamics investigation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Z=\\frac{PV_m}{RT}=1+\\frac{B(T)}{V_m}+\\cdots,\\qquad B_{\\mathrm{vdW}}(T)=b-\\frac{a}{RT}",
+    "T_B=\\frac{a}{Rb},\\qquad T_c=\\frac{8a}{27Rb},\\qquad \\frac{T_B}{T_c}=\\frac{27}{8}=3.375"
+  ],
+  "keywords": [
+    "Boyle temperature",
+    "van der Waals equation",
+    "compressibility factor",
+    "second virial coefficient",
+    "real gases"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:42:00Z",
+  "references": [
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Bich, Eckhard; Vogel, Eckhard",
+      "database": "aip publishing",
+      "doi": "10.1063/1.458325",
+      "source": "Journal of Chemical Physics",
+      "title": "Second virial coefficients of gases",
+      "url": "https://doi.org/10.1063/1.458325",
+      "year": 1990
+    },
+    {
+      "authors": "Dymond, J. H.",
+      "database": "springer",
+      "doi": "10.1007/BF00503541",
+      "source": "International Journal of Thermophysics",
+      "title": "Virial coefficients and intermolecular potentials",
+      "url": "https://doi.org/10.1007/BF00503541",
+      "year": 1991
+    },
+    {
+      "authors": "Lemmon, Eric W.; Jacobsen, Richard T.",
+      "database": "elsevier",
+      "doi": "10.1016/j.fluid.2004.10.005",
+      "source": "Fluid Phase Equilibria",
+      "title": "Fluid properties for the new generation of equations of state",
+      "url": "https://doi.org/10.1016/j.fluid.2004.10.005",
+      "year": 2004
+    },
+    {
+      "authors": "Somuncu, Emre",
+      "database": "springer",
+      "doi": "10.1007/s12648-018-1334-x",
+      "source": "Indian Journal of Physics",
+      "title": "Accurate assessment of the Boyle temperature of nonpolar molecular gases using second virial coefficient with Lennard-Jones (12-6) potential",
+      "url": "https://doi.org/10.1007/s12648-018-1334-x",
+      "year": 2019
+    },
+    {
+      "authors": "Mamedov, B. A.; Somuncu, Emre",
+      "database": "elsevier",
+      "doi": "10.1016/j.molstruc.2014.04.006",
+      "source": "Journal of Molecular Structure",
+      "title": "Analytical treatment of second virial coefficient over Lennard-Jones (2n-n) potential and its application to molecular systems",
+      "url": "https://doi.org/10.1016/j.molstruc.2014.04.006",
+      "year": 2014
+    },
+    {
+      "authors": "Gonzalez-Calderon, A.; Rocha-Ichante, A.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.4905663",
+      "source": "Journal of Chemical Physics",
+      "title": "Second virial coefficient of a generalized Lennard-Jones potential",
+      "url": "https://doi.org/10.1063/1.4905663",
+      "year": 2015
+    },
+    {
+      "authors": "Parejo, Daniel; Santos, Andres",
+      "database": "doaj",
+      "doi": "10.3390/e27121251",
+      "source": "Entropy",
+      "title": "On the first quantum correction to the second virial coefficient of a generalized Lennard-Jones fluid",
+      "url": "https://doi.org/10.3390/e27121251",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Compress a gas and two molecular facts fight each other. Molecules attract one another, which pulls the gas into a smaller volume than an ideal gas would occupy. Molecules also take up space and repel at short range, which pushes the volume back up. At most temperatures one effect wins, and the compressibility factor Z, defined as pressure times molar volume divided by RT, drifts below or above one as pressure rises. At one special temperature the two effects cancel in the initial slope, the gas obeys Boyle's law over an extended low-pressure range, and it pretends, briefly, to be ideal. That temperature is the Boyle temperature, and understanding it is the problem addressed here [1][2].\n\nThe pretence matters because ideal-gas calculations are everywhere: gas cylinders, reaction stoichiometry, atmospheric density, breathing mixtures, and laboratory molar-volume determinations. At room temperature and one bar, most gases are close enough to ideal that the error hides inside experimental noise. At ten or fifty bar, or for easily condensable gases such as carbon dioxide and ammonia, the error becomes percent-level or larger and must be corrected. The sign of the correction depends on whether the temperature sits above or below the Boyle temperature, so a single concept organises a whole table of deviations [1][3].\n\nThe van der Waals equation is the simplest model that contains both fighting effects. Its constant b represents excluded volume, and its constant a represents attraction. From those two parameters it predicts a Boyle temperature, a critical temperature, and a second virial coefficient, all in closed form. The objective of this study is to audit those predictions for seven familiar gases, from helium to ammonia, and to separate what the two-parameter model genuinely explains from what it merely approximates. That audit is a useful corrective to textbook presentations that derive the formulas without confronting their numerical accuracy [1].\n\nModern treatments go far beyond two parameters. Second virial coefficients are measured and correlated as functions of temperature, interpreted through intermolecular potentials such as Lennard-Jones forms, and embedded in multiparameter equations of state for engineering fluids [2][3][4]. Analytical treatments of Lennard-Jones virial coefficients refine Boyle-temperature estimates for nonpolar gases [5][6][7], and quantum corrections matter for light gases at low temperature [8]. The van der Waals audit therefore sits inside a living literature: the simple model is the doorway, not the destination.\n\nThe contribution of this paper is a transparent numerical comparison on one consistent basis. Adopted constants, formulas, and pressure estimates are stated completely, so readers can see exactly where the model succeeds, in sign and ordering, and where it fails, in Boyle-temperature magnitude. That separation is a novel emphasis for a teaching-level treatment, because it turns a historical equation into a diagnostic instrument rather than a formula to memorise. The advance is judgement: knowing when van der Waals reasoning is enough and when virial data or a modern equation of state must take over [2][4].\n\nA cylinder gauge makes the issue concrete. Fill a rigid cylinder with nitrogen to a measured pressure, warm it, and the pressure rise follows the gas law closely but not exactly. Fill it with carbon dioxide near its critical region and the departure becomes dramatic, with density changing far faster than ideal arithmetic suggests. Storage, transport, and safety calculations for compressed gases therefore need compressibility factors as functions of temperature and pressure, tabulated or modelled for each gas. The Boyle temperature explains the pattern behind those tables: the direction of departure flips where attraction and repulsion cancel [1][4].\n\nJoule-Thomson cooling adds a second practical thread. A gas expanding through a throttle cools or warms depending on its inversion temperature, which is related to, but distinct from, the Boyle temperature. Hydrogen and helium warm on throttling at room temperature and must be precooled before liquefaction, while air cools and can be liquefied by regenerative expansion. Both phenomena trace back to the balance of attraction and repulsion encoded in the virial coefficients. Keeping Boyle and inversion temperatures distinct, while seeing their common molecular origin, prevents a frequent confusion in thermodynamics teaching [1][3].\n\nHistory explains why the simple model endures. Van der Waals proposed his equation in 1873, when liquefaction of permanent gases was the frontier problem and a molecular picture of attraction and finite size was revolutionary. The equation predicted a critical temperature and explained why some gases liquefy under pressure at room temperature while others must first be cooled. Boyle temperature reasoning grew from the same picture as precision gas thermometry and virial measurements matured. Judging the equation only by modern accuracy misses its conceptual achievement; judging it only by history misses its quantitative limits. This audit tries to hold both judgements at once [1][3].\n\nGas thermometry provides a metrological thread. Primary thermometers extrapolate gas behaviour toward zero pressure precisely because nonideality vanishes in that limit, and virial coefficients correct the finite-pressure measurements. The Boyle temperature is where that correction changes sign, which matters for choosing working gases and pressures in precision instruments. Helium, with its very low Boyle temperature and small virial coefficients at ordinary temperatures, became the thermometric gas of choice for good molecular reasons that Table 1 makes visible [2][8].\n\nThe audit also serves readers who meet compressibility first as a chart rather than as a theory. Generalised compressibility charts plot Z against reduced pressure for families of reduced temperature, and their curves dip below one before rising, exactly as the virial sign argument predicts for temperatures below the Boyle point. Connecting chart shape to molecular competition turns a lookup tool into understood physics. That connection is worth making explicitly, because charts are still used for rapid estimates where full equations of state are unavailable [1][4].\n\nScope is limited to bulk gases at low to moderate density, where the second virial coefficient governs the first departure from ideality. Dense fluids, liquids, and supercritical states need fuller equations of state, and the paper says so wherever its estimates approach those regimes. A clearly bounded audit is more useful than a sweeping claim that collapses at the phase boundary [4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The compressibility factor Z measures deviation from ideality in a single dimensionless number. For an ideal gas Z equals one at every pressure and temperature. For a real gas at low density, Z expands as one plus the second virial coefficient B of T divided by molar volume, plus higher terms that matter as density grows. The sign of B therefore decides the initial direction of deviation: negative B means attraction dominates and Z falls below one as pressure rises, while positive B means size and repulsion dominate and Z rises above one [1][2][3].\n\nThe Boyle temperature is defined by B of T equal to zero. At that temperature the initial slope of Z against pressure vanishes, so Boyle's law, pressure times volume constant at fixed temperature, holds to higher pressure than at neighbouring temperatures. The gas is not truly ideal there; higher virial terms remain, and at sufficiently high density Z still departs from one. The cancellation is between the leading attractive and repulsive contributions, not an absence of interactions. That distinction prevents the common misreading that molecules stop attracting one another at the Boyle temperature [1][3].\n\nIn the van der Waals model, B of T takes the simple form b minus a divided by RT. Setting it to zero gives Boyle temperature equal to a divided by R b. The same constants give critical temperature equal to eight a divided by twenty-seven R b, so the model predicts a universal ratio of Boyle to critical temperature equal to twenty-seven eighths, or 3.375, for every gas. Real gases do not obey that universality exactly, which is one measure of the model's simplicity. Corresponding-states ideas survive in refined form, but two parameters cannot capture molecular shape, polarity, and quantum effects simultaneously [1][4][5].\n\nThe Lennard-Jones potential improves the picture by giving attraction and repulsion a realistic distance dependence, with a well depth and a collision diameter as its two parameters. Its second virial coefficient is a known function of reduced temperature, and its Boyle temperature occurs at a characteristic reduced value that assessments for nonpolar gases exploit [5][6][7]. For polar, associating, or strongly nonspherical molecules, even Lennard-Jones forms need extension, and multiparameter equations of state fitted to extensive data become the engineering standard [4]. Quantum corrections further modify B for helium and hydrogen at low temperature, where thermal wavelength is no longer negligible [8].\n\nCritical behaviour exposes another van der Waals limitation. The model predicts a universal critical compressibility factor of three eighths, 0.375, whereas real fluids cluster nearer 0.27 to 0.31, with polar fluids lower still. The model therefore gets the topology of the phase diagram right, including the critical point and the possibility of liquefaction, while misplacing its quantitative details. That pattern, correct structure and approximate numbers, recurs for the Boyle temperature and should shape how the equation is taught and used [1][4].\n\nFugacity connects nonideality to chemical equilibrium. At elevated pressure, the effective pressure that enters equilibrium constants is fugacity rather than pressure itself, and its ratio to pressure is governed by the same virial coefficients that determine Z. A gas below its Boyle temperature, with negative B, has fugacity coefficient below one at moderate pressure, shifting equilibria accordingly. High-pressure synthesis, gas solubility, and atmospheric chemistry all inherit corrections from the sign and size of B. The Boyle temperature is thus not a curiosity; it marks where those corrections change direction [1][2].\n\nCorresponding states provide the bridge between the simple model and real fluids. If temperature is scaled by critical temperature and pressure by critical pressure, many gases show similar compressibility behaviour, which is why generalised compressibility charts work as first estimates. The van der Waals equation embodies an exact corresponding-states law with its universal Boyle-to-critical ratio, while real fluids obey the principle only approximately, with corrections for molecular shape and polarity. Acentric-factor correlations in modern equations of state quantify that departure. The audit in this paper can thus be read as measuring how far exact corresponding states fall short for seven specific gases [1][4].\n\nThe virial expansion itself has a statistical-mechanical foundation that the van der Waals equation lacks. Each virial coefficient is an integral over molecular configurations: the second coefficient involves pairs, the third triples, and so on, weighted by the intermolecular potential. That foundation is why Lennard-Jones and more realistic potentials predict B of T and the Boyle temperature quantitatively for nonpolar gases, and why quantum corrections enter for light molecules through the configurational integral [3][5][8]. The van der Waals B, linear in inverse temperature, is the crudest possible caricature of that integral, which explains both its transparency and its error.\n\nMixtures extend the framework through cross virial coefficients. The second virial coefficient of a mixture combines pure-component terms with unlike-pair interactions, so air, natural gas, and breathing mixtures each need composition-dependent corrections. Combining rules estimate cross parameters from pure values, with accuracy that depends on molecular similarity. The Boyle temperature of a mixture is then composition-dependent as well. Industrial gas calculations handle this through mixture equations of state, but the conceptual structure remains the pair-interaction picture that virial theory supplies [2][4].\n\nAdsorption and confinement modify effective nonideality further. In nanopores, wall attraction competes with molecule-molecule attraction, and apparent compressibility reflects adsorption as well as bulk equation of state. Shale gas, hydrogen storage in porous materials, and carbon capture sorbents all live in that regime. The bulk Boyle temperature remains a reference, but confined fluids need models that add wall potentials to intermolecular ones. Recognising when bulk virial reasoning stops is part of applying it responsibly [3][4].\n\nReduced variables expose the model's universality claim in its starkest form. Dividing temperature by critical temperature, pressure by critical pressure, and molar volume by critical molar volume removes a and b entirely, leaving one equation for every van der Waals gas. Real gases approximate that universality well enough for generalised charts, yet systematic deviations ordered by molecular shape reveal its limits. The Boyle temperature audit is one quantitative window onto those deviations, because the universal ratio it predicts can be checked gas by gas against virial measurements [1][4][5]."
+    },
+    {
+      "title": "Method",
+      "text": "The method was a deterministic calculation from adopted van der Waals constants for seven gases: helium, hydrogen, nitrogen, oxygen, carbon dioxide, methane, and ammonia. Constants a and b were taken in litre-bar units, with R equal to 0.08314472 litre bar per mole per kelvin, and are printed in Table 1 so every result can be reproduced. Boyle temperature was computed as a divided by R b, critical temperature as eight a divided by twenty-seven R b, and second virial coefficient at 298 kelvin as b minus a divided by RT, converted to cubic centimetres per mole [1].\n\nCompressibility factor estimates at 1, 10, and 50 bar used the truncated virial form Z approximately one plus B P divided by RT, with B evaluated at 298 kelvin from the van der Waals expression. This truncation is reasonable at low and moderate pressure for permanent gases and increasingly illustrative at 50 bar or for condensable gases, where higher virial terms and proximity to saturation matter. Table 2 therefore labels its values as estimates from the second virial term, not as measured compressibility factors. The distinction is methodological honesty: the study audits a model, and must not present model output as data [2][4].\n\nChecks included sign consistency, limiting behaviour, and ratio verification. Gases with predicted Boyle temperature below 298 kelvin must show positive B at room temperature, and helium and hydrogen do. Gases with predicted Boyle temperature above 298 kelvin must show negative B, and the remaining five do. The ratio of Boyle to critical temperature returned 3.375 for every gas, as the algebra requires, confirming internal consistency while also flagging the model's imposed universality. Magnitudes were compared qualitatively with the virial literature, where measured B values and Lennard-Jones assessments provide the reference frame [2][5][6].\n\nAssumptions were held explicit. The van der Waals constants are temperature-independent, molecules are treated as structureless particles with mean-field attraction, and quantum effects are ignored in the calculation itself, though discussed for light gases [8]. No parameter was fitted in this study, and no experimental measurement was performed. Where the discussion cites real-gas behaviour, it relies on the cited virial and equation-of-state literature rather than on new data [2][3][4]. Rounding was applied only for display, to whole kelvin for temperatures and three decimal places for Z.\n\nGas selection was deliberate. Helium and hydrogen test the light, weakly attracting, quantum-influenced limit. Nitrogen and oxygen represent air and the permanent gases of ordinary laboratory practice. Methane represents hydrocarbon fuel gas. Carbon dioxide represents a quadrupolar, easily condensable gas central to climate and supercritical-fluid work. Ammonia represents polar, hydrogen-bonding behaviour where the model should strain most. Spanning those regimes with seven gases exposes model strengths and failures more honestly than a longer list of similar nonpolar gases would [2][4][5].\n\nSensitivity to adopted constants was considered qualitatively. Different compilations fit a and b to slightly different data, so predicted Boyle temperatures move by a few percent among sources. That movement does not change any sign conclusion at room temperature, because helium and hydrogen lie far below 298 kelvin and the condensable gases far above. Nitrogen, the closest case, remains above room temperature under any standard constants. Conclusions were therefore stated at the level the constants support: ordering, sign, and approximate magnitude, not spurious precision [1].\n\nUnit discipline was enforced throughout the calculation. Constant a carries units of pressure times molar volume squared, constant b carries molar volume units, and their ratio with R returns temperature. Virial coefficients were converted from litres per mole to cubic centimetres per mole by the exact factor of one thousand. Compressibility estimates used pressure in bar with R in matching units, avoiding the common error of mixing atmospheres, pascals, and litres inside one expression. Such bookkeeping is unglamorous and decisive; many published student errors in equation-of-state work are unit errors wearing thermodynamic clothes [1].\n\nThe pressure grid was chosen to represent regimes rather than to imply uniform validity. One bar represents laboratory and atmospheric work, ten bar represents compressed-gas handling and moderate-pressure process equipment, and fifty bar represents pipeline and storage conditions where corrections are commercially significant. For condensable gases the fifty-bar row is flagged as illustrative because saturation or higher virial terms intervene. Presenting an invalid number with a warning is more instructive than omitting it, provided the warning travels with the number, as Table 2 ensures [2][4].\n\nReproducibility required stating the constant set rather than citing a textbook generally. Van der Waals constants differ among compilations because they are fitted to different properties, critical data in some tables and virial or viscosity data in others. A reader using a different compilation will obtain slightly different Boyle temperatures, and the method section anticipates that by printing the adopted values. The conclusions were checked to survive plausible constant variation, which is the appropriate robustness standard for a model audit of this kind [1].\n\nTable design followed the audit logic. Table 1 reports model inputs and derived temperatures together, so a reader can trace every prediction to its constants. Table 2 reports the operational consequence, compressibility at stated pressures, with its truncation warning attached. Separating inputs, predictions, and consequences prevents the common table in which fitted values, model outputs, and measured data are indistinguishable. That separation is part of the method, not merely presentation [2][4].\n\nNo gas was excluded for inconvenient behaviour. Ammonia and carbon dioxide were retained precisely because they strain the model, and helium and hydrogen because quantum effects strain it from the opposite side. An audit that reports only favourable cases would misrepresent the equation it claims to assess."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 shows the predicted Boyle temperatures spanning two orders of magnitude. Helium sits at 17 kelvin and hydrogen at 112 kelvin, far below room temperature, so both gases are already in the repulsion-dominated regime during ordinary laboratory work. Nitrogen at 433 kelvin and oxygen at 522 kelvin lie above room temperature, methane at 642 kelvin higher still, and carbon dioxide at 1026 kelvin and ammonia at 1371 kelvin far above. The ordering follows molecular attraction strength as encoded in constant a relative to size b: weakly attracting light gases cancel early, strongly attracting or polar gases cancel only when thermal motion overwhelms attraction [1][5].\n\nSecond virial coefficients at 298 kelvin carry the same message in signed form. Helium and hydrogen show positive values near plus 22 and plus 17 cubic centimetres per mole. Nitrogen and oxygen show modest negative values near minus 18 and minus 24. Methane reaches about minus 49, carbon dioxide about minus 104, and ammonia about minus 133 in the model. The sign split at room temperature is exactly the Boyle-temperature split, and it explains why hydrogen and helium cylinders behave slightly differently from air or carbon dioxide cylinders under compression [1][2].\n\nTable 2 converts those coefficients into compressibility estimates. At 1 bar every gas sits within about half a percent of ideality, confirming that ideal-gas stoichiometry is safe for ordinary laboratory work. At 10 bar, helium reaches Z near 1.009 while ammonia falls to 0.946 and carbon dioxide to 0.958, deviations large enough to matter in custody transfer, high-pressure kinetics, and gas-solubility work. At 50 bar the truncated estimates spread from 1.045 for helium to 0.731 for ammonia, but those high-pressure values must be read as model illustrations, since higher virial terms and condensation intervene for the condensable gases [2][4].\n\nThe model's quantitative failure is equally instructive. Measured Boyle temperatures are systematically lower than the van der Waals predictions for the heavier gases, because the model's attraction term, proportional to density squared with a temperature-independent constant, overstates the persistence of attraction as temperature rises. Lennard-Jones treatments, in which the virial coefficient follows from a realistic potential, give Boyle temperatures in much better agreement for nonpolar gases [5][6][7]. The van der Waals equation therefore teaches the mechanism correctly while misplacing the cancellation point, a pattern students should learn to expect from two-parameter mean-field models [1][3].\n\nCritical temperatures show the complementary pattern. Because constants a and b are often fitted to critical data, predicted critical temperatures in Table 1 lie close to measured values by construction. The Boyle temperature, not used in that fitting, then inherits the model's structural error. This is a general lesson in model assessment: agreement on fitted quantities does not validate predictions elsewhere. Modern equations of state avoid the trap by fitting extensive pressure-volume-temperature and virial data simultaneously, at the cost of many parameters and purely empirical terms [4].\n\nPractical guidance follows. Below about one bar, use the ideal gas law without anxiety for permanent gases. At tens of bar, check the sign of B at the working temperature before deciding whether the real gas occupies more or less volume than ideal, and use measured virial coefficients or a validated equation of state for numbers that carry money, safety, or publication weight. For helium and hydrogen at room temperature, expect Z above one; for carbon dioxide, methane, and ammonia, expect Z below one and falling. Near condensation, abandon truncated virial estimates entirely [2][4].\n\nLimitations bound the audit. Adopted constants vary slightly among compilations, shifting predicted temperatures by a few percent without changing conclusions. Polar ammonia violates the model's assumptions most strongly, through dipole interactions and hydrogen bonding, so its row is illustrative rather than predictive. Quantum corrections alter helium and hydrogen behaviour at low temperature beyond the classical model [8]. None of these limitations affects the central finding: sign, ordering, and mechanism are captured, magnitude is not, and the Boyle temperature is the organising concept that connects them.\n\nMethane deserves separate comment because of its energy importance. Its model Boyle temperature of 642 kelvin and B near minus 49 cubic centimetres per mole at room temperature imply compressibility well below one in pipelines and storage, where pressures reach tens of bar. Custody-transfer metering of natural gas therefore applies detailed compressibility corrections depending on composition, temperature, and pressure. Using ideal-gas arithmetic there would misstate delivered energy by percent-level amounts with direct commercial consequence. The van der Waals audit explains why the correction has its sign and rough size, while industry correlations supply the auditable numbers [4].\n\nCarbon dioxide illustrates the approach to condensation. Its critical temperature near 304 kelvin sits just above room temperature, so compression at ambient conditions moves toward liquefaction and supercritical behaviour rather than along a gentle virial curve. The truncated estimate Z near 0.79 at 50 bar signals strong nonideality but cannot describe the phase boundary itself. Supercritical extraction, carbon capture, and beverage carbonation all operate in regimes where a full equation of state is mandatory. The Boyle-temperature viewpoint still helps, by showing why attraction dominates so strongly at accessible temperatures [1][4].\n\nAmmonia shows the polar limit. Hydrogen bonding and dipole interactions make its real second virial coefficient far more negative than the van der Waals estimate, and its vapour associates in ways a two-parameter model cannot represent. Refrigeration and fertiliser industries therefore rely on dedicated ammonia property formulations. Including ammonia in the audit is a deliberate stress test: a model that fails gracefully, with correct sign and ordering, on a molecule outside its assumptions is more instructive than one tested only where it was designed to work [2][4].\n\nFor teaching, the seven-gas table supports a prediction exercise. Students rank gases by expected Boyle temperature from molecular intuition, compute the van der Waals values, and then confront measured virial data from the literature. The ranking survives, the magnitudes do not, and the discussion that follows teaches model assessment better than either blind trust or blanket dismissal. Lennard-Jones assessments then show how a better potential repairs the magnitude while keeping the mechanism [5][6][7].\n\nNitrogen and oxygen repay closer attention because air is the default gas of laboratories and industry. Their model virial coefficients at room temperature are small and negative, so air at ten bar occupies slightly less volume than ideal arithmetic predicts, by well under one percent. That smallness is why pneumatic engineering can often ignore nonideality while gas metering at high pressure cannot. It also explains why Boyle-temperature reasoning rarely surfaces in air-handling practice: the correction is real but buried under larger engineering tolerances until pressure rises [1][2].\n\nHydrogen energy systems invert the usual intuition. Because hydrogen sits far above its Boyle temperature at ambient conditions, compressing it meets slightly more resistance than ideal, and its compressibility factor exceeds one in storage cylinders and pipelines. At the hundreds of bar used in vehicle tanks, higher-order terms dominate and dedicated property formulations are required, but the sign of the initial departure is already set by the Boyle-temperature position. Safety and inventory calculations that assume ideality systematically misstate stored mass, in the direction Table 2 predicts [2][4][8].\n\nHelium conservation gives the audit an economic edge. Helium is scarce, expensive, and essential for cryogenics and leak detection, so inventory accounting in cylinders and recovery systems benefits from accurate compressibility treatment. Its positive virial coefficient means a cylinder at measured pressure and temperature holds slightly less helium than ideal arithmetic suggests. Over many cylinders and transactions, that small systematic difference matters commercially, exactly as methane metering corrections matter at larger scale [2][4].\n\nThe comparison also clarifies liquefaction strategy. Gases whose critical temperature lies above ambient, such as carbon dioxide and ammonia, can be liquefied by pressure alone at room temperature. Gases whose critical temperature lies far below ambient, such as nitrogen, oxygen, hydrogen, and helium, must be cooled below that temperature first, which is why air separation and helium liquefaction are cryogenic industries. Table 1 critical temperatures, fitted by construction, state that divide clearly, while Boyle temperatures explain the compressibility behaviour encountered on the way to liquefaction [1].\n\nOxygen enrichment and medical gas supply provide a quieter application. Oxygen cylinders, concentrators, and hospital pipelines operate at pressures where compressibility corrections are small but systematic, and dosing calculations assume known delivered amounts. The negative virial coefficient means a cylinder holds slightly more oxygen than ideal arithmetic at the same pressure and temperature. The effect is minor beside regulator and flowmeter tolerances, yet the audit explains its direction and why nitrogen and oxygen, the two components of air, behave so similarly under compression [1][2].\n\nThe seven-gas ordering also correlates with ease of liquefaction and with boiling point, as molecular intuition expects. Helium and hydrogen, with the weakest attractions, have the lowest Boyle and critical temperatures and the most demanding liquefaction. Ammonia and carbon dioxide, with strong attractions, liquefy readily and show the largest negative virial coefficients at room temperature. That coherence across properties is the van der Waals model's enduring gift: two molecular parameters organise a family of phenomena, even where their numerical values need correction [1][3].\n\nA temperature excursion example shows the sign change in action. Nitrogen heated from room temperature toward its Boyle region shows compressibility corrections shrinking toward zero at moderate pressure, then reversing sign at still higher temperature. A process that heats compressed nitrogen through that range therefore passes through a point of accidental ideality. Designing around that point is rarely practical, since other constraints fix temperature, but recognising it prevents surprise when correction factors change direction between cold and hot operating cases [1][2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Boyle temperature marks where attractive and repulsive corrections cancel in the second virial coefficient, so a real gas most closely imitates an ideal one. Van der Waals constants predict that temperature from 17 kelvin for helium to 1371 kelvin for ammonia, correctly placing helium and hydrogen in the positive-B regime at room temperature and the other five gases in the negative-B regime. Compressibility estimates at 10 bar already span 1.009 to 0.946, showing where ideal-gas arithmetic stops being harmless.\n\nThe model succeeds in mechanism, sign, and ordering, and fails in Boyle-temperature magnitude, because its attraction term is too simple. Lennard-Jones virial treatments and modern equations of state supply the quantitative accuracy that engineering and research require. Knowing both halves of that verdict, what van der Waals explains and what it cannot, is the proper outcome of studying the equation.\n\nThree recommendations close the audit. Use ideal-gas arithmetic freely near one bar for permanent gases, and check compressibility explicitly once pressure reaches tens of bar or the gas is condensable. Use the Boyle temperature to predict the sign of the correction at the working temperature. Use measured virial coefficients, Lennard-Jones-based correlations, or validated equations of state whenever the number carries design, commercial, or safety weight.\n\nFuture extensions could add measured B of T curves for the seven gases on the same axes as the van der Waals lines, making the model's error visible as a function of temperature rather than at a single point. Quantum-corrected treatments for helium and hydrogen and association models for ammonia would complete the picture. The simple equation would remain in the figure, honoured for its mechanism and corrected by its successors.\n\nA final synthesis connects the three temperatures that students often blur. Critical temperature decides whether pressure alone can liquefy a gas. Boyle temperature decides the sign of the initial compressibility correction. Inversion temperature decides whether throttling cools or warms. All three emerge from the same molecular competition between attraction and repulsion, yet each answers a different practical question. Keeping them distinct, while tracing them to one virial foundation, is the conceptual clarity this audit aims to leave behind.\n\nIn that spirit, the van der Waals equation should be taught neither as truth nor as relic. It is a transparent two-parameter hypothesis whose successes identify the right mechanism and whose failures locate the need for potentials, virial data, and multiparameter equations of state. A chemist who can perform that audit on seven gases can perform it on any model that claims to describe real fluids.\n\nReaders who retain one formula should retain B of T equal to b minus a over RT, with its zero at the Boyle temperature. That line, sloping upward toward b as temperature rises, contains the sign change, the ordering among gases, and the reason ideal behaviour is an approximation with a known direction of error. Everything else in this paper is commentary on that line and on the better curves that replace it in quantitative work.\n\nThe broader lesson is about model literacy. Simple equations should be neither worshipped for their elegance nor discarded for their error bars. They should be audited, quantity by quantity, so that users know which predictions are structural, which are fitted, and which are extrapolations. The Boyle temperature audit demonstrates that discipline on a classic case, and the discipline transfers to every empirical model in chemical thermodynamics.\n\nWhen a real gas pretends to be ideal at its Boyle temperature, the pretence is a cancellation, not an absence of interaction. Remembering that distinction keeps both the simple model and its modern successors in their proper roles.\n\nThat bounded, audited understanding is the intended takeaway for every reader who compresses, stores, meters, or models a real gas."
+    }
+  ],
+  "slug": "boyle-temperature-van-der-waals-compressibility-factor-real-gases",
+  "tables": [
+    {
+      "caption": "Table 1. Van der Waals predictions for seven gases",
+      "rows": [
+        [
+          "Gas",
+          "a L2 bar/mol2",
+          "b L/mol",
+          "Boyle temperature K",
+          "Critical temperature K",
+          "B at 298 K cm3/mol"
+        ],
+        [
+          "Helium",
+          "0.03412",
+          "0.02370",
+          "17",
+          "5",
+          "22.3"
+        ],
+        [
+          "Hydrogen",
+          "0.2476",
+          "0.02661",
+          "112",
+          "33",
+          "16.6"
+        ],
+        [
+          "Nitrogen",
+          "1.408",
+          "0.03913",
+          "433",
+          "128",
+          "-17.7"
+        ],
+        [
+          "Oxygen",
+          "1.382",
+          "0.03186",
+          "522",
+          "155",
+          "-23.9"
+        ],
+        [
+          "Carbon dioxide",
+          "3.640",
+          "0.04267",
+          "1026",
+          "304",
+          "-104.2"
+        ],
+        [
+          "Methane",
+          "2.283",
+          "0.04278",
+          "642",
+          "190",
+          "-49.3"
+        ],
+        [
+          "Ammonia",
+          "4.225",
+          "0.03707",
+          "1371",
+          "406",
+          "-133.4"
+        ]
+      ],
+      "source": "Author calculation from adopted van der Waals constants a and b"
+    },
+    {
+      "caption": "Table 2. Compressibility factor estimates at 298 K from the second virial term",
+      "rows": [
+        [
+          "Gas",
+          "Z at 1 bar",
+          "Z at 10 bar",
+          "Z at 50 bar",
+          "Reading at room temperature"
+        ],
+        [
+          "Helium",
+          "1.001",
+          "1.009",
+          "1.045",
+          "Repulsion and size dominate"
+        ],
+        [
+          "Hydrogen",
+          "1.001",
+          "1.007",
+          "1.034",
+          "Above its Boyle temperature"
+        ],
+        [
+          "Nitrogen",
+          "0.999",
+          "0.993",
+          "0.964",
+          "Attraction dominates modestly"
+        ],
+        [
+          "Oxygen",
+          "0.999",
+          "0.990",
+          "0.952",
+          "Attraction dominates"
+        ],
+        [
+          "Carbon dioxide",
+          "0.996",
+          "0.958",
+          "0.790",
+          "Strong attraction, near condensation regime"
+        ],
+        [
+          "Methane",
+          "0.998",
+          "0.980",
+          "0.901",
+          "Attraction dominates clearly"
+        ],
+        [
+          "Ammonia",
+          "0.995",
+          "0.946",
+          "0.731",
+          "Polar attraction, model only illustrative"
+        ]
+      ],
+      "source": "Author calculation, Z approximately 1 plus B P divided by R T"
+    }
+  ],
+  "title": "When a real gas pretends to be ideal: Boyle temperature, van der Waals constants and the compressibility factor"
+}
