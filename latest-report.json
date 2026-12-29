@@ -1,56 +1,21 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "carothers-step-growth-polymerisation-conversion-stoichiometric-imbalance-ceiling",
-      "title": "The last one percent does the work: Carothers conversion, stoichiometric imbalance and the molar-mass ceiling",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:05:00Z",
-      "published_long": "29 December 2026, 02:05 UTC (GMT)",
-      "abstract": "Objective: This study quantifies why step-growth polymerisation demands extreme functional-group conversion and near-perfect stoichiometry to reach useful molar mass, using the Carothers equations as a design map. Method: Number-average degree of polymerisation was computed for balanced conversion from 0.50 to 0.999 and for stoichiometric ratios from 0.80 to 1.000 at conversion 0.99 and at complete reaction of the limiting group, with nylon-6,6 molar masses and ideal dispersity as illustrations. Results: Balanced chains averaged only 10 structural units at 90 percent conversion, 100 at 99 percent and 1000 at 99.9 percent. A 1 percent stoichiometric imbalance capped the average at 199 units even at complete conversion, and a 5 percent imbalance capped it at 39. Ideal dispersity approached 2 at high conversion. Conclusion: Monomer disappearance is a misleading progress metric in step-growth systems; end-group conversion, stoichiometric balance and by-product removal jointly set a hard molar-mass ceiling that no extra reaction time can cross.",
-      "keywords": [
-        "step-growth polymerisation",
-        "Carothers equation",
-        "degree of polymerisation",
-        "stoichiometric imbalance",
-        "dispersity"
+      "file": "how-methyl-salicylate-becomes-salicylic-acid-in-the-presence-of-aqueous-sodium-hydroxide-then-acidif.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published '1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate' (abstract similarity 0.68, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "jTgPeU2LC2bo"
-    },
-    {
-      "slug": "kapustinskii-lattice-enthalpy-ionic-radii-charge-covalency-limits",
-      "title": "Lattice enthalpy without a crystal structure: the Kapustinskii equation, ionic radii and the covalency limit",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:03:00Z",
-      "published_long": "29 December 2026, 02:03 UTC (GMT)",
-      "abstract": "Objective: This study tests how accurately the Kapustinskii equation estimates lattice enthalpy from ionic radii and charges alone, without a known crystal structure, and identifies where the purely ionic model breaks down. Method: Lattice enthalpy magnitudes were computed for eleven salts spanning alkali halides, alkaline-earth oxides, calcium fluoride, zinc sulfide and silver chloride, using six-coordinate ionic radii, and compared with Born-Haber reference values. Results: Errors were below 1 percent for the four oxides and calcium fluoride, between 5 and 7 percent low for alkali halides, about 11 percent low for zinc sulfide and about 22 percent low for silver chloride. Charge product dominated the scale, lifting magnesium oxide to about 3798 kilojoules per mole against 746 for sodium chloride. Conclusion: The equation is a reliable first estimate for hard, genuinely ionic solids and a diagnostic of covalency where it fails, provided sign convention, radii and coordination are stated explicitly in every reported estimate and comparison.",
-      "keywords": [
-        "Kapustinskii equation",
-        "lattice enthalpy",
-        "ionic radii",
-        "Born-Haber cycle",
-        "covalency"
-      ],
-      "code": "EcO9y9XRr8kP"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: how-methyl-salicylate-becomes-salicylic-acid-in-the-presence-of-aqueous-sodium-hydroxide-then-acidif | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published '1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate' (abstract similarity 0.68, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85033,
+  "batch_inbox_bytes": 49984,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-jTgPeU2LC2bo",
-    "Dragonfly-EcO9y9XRr8kP"
-  ]
+  "code_check": []
 }
