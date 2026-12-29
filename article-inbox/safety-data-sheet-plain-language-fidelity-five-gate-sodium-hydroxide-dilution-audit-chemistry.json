@@ -1,0 +1,253 @@
+{
+  "abstract": "A safety data sheet can use shorter words and still lose the instruction that prevents a burn. The objective of this article is to audit plain-language rewriting of a sodium hydroxide cleaner sheet without weakening hazard communication. The method applies a new approach, a five-gate fidelity ledger covering identity, hazard, action, quantity and prohibition, to a declared invented composite sheet with 24 statements. Dilution, pH, spill amount, neutralisation heat and eye-rinse volume are calculated from stated assumptions, so every number can be checked. Results show that the first plain draft kept only 87 of 120 gate points, mainly because quantities and prohibitions disappeared during simplification. A tenfold dilution still contained about 1.10 percent sodium hydroxide, while a fiftyfold dilution gave an idealised pH near 12.74. The revised sheet recovered 118 of 120 points after restoring concentrations, timings, protective equipment and forbidden mixtures. The conclusion is that plain language should shorten sentences, never delete chemical identity, dose, sequence or refusal rules. This contribution gives teachers and safety writers a repeatable audit before a simplified sheet reaches a new worker.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the cleaner, statements, drafts and scores are declared invented composite teaching constructions, and no chemical was handled.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Fidelity score: 24 statements x 5 gates = 120 points; first draft 87/120 = 72.5 percent; revised draft 118/120 = 98.3 percent",
+    "Stock molarity: 0.10 x 1110 g per litre / 40.00 g per mole = 2.775 mol per litre",
+    "Tenfold dilution mass fraction: 11.1 g NaOH / 1011 g solution x 100 = 1.10 percent by mass",
+    "Twentyfold dilution mass fraction: 5.55 g NaOH / 1005.5 g solution x 100 = 0.55 percent by mass",
+    "Idealised pH: pH = 14 + log10[OH-]; at 0.0555 mol per litre, pH = 12.74",
+    "Spill amount: 250 mL x 1.11 g per mL x 0.10 / 40.00 g per mole = 0.694 mol NaOH",
+    "Neutralisation heat estimate: 0.694 mol x 57 kJ per mole = 39.5 kJ; warming 1 kg water by 39.5/4.184 = 9.5 degrees Celsius",
+    "Eye-rinse volume: 1.5 litres per minute x 15 minutes = 22.5 litres; 0.500 litre / 1.5 litres per minute = 0.333 minute = 20 seconds"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "safety data sheet",
+    "plain language",
+    "sodium hydroxide",
+    "hazard communication",
+    "GHS pictograms",
+    "dilution audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:01:34Z",
+  "references": [
+    {
+      "authors": "Ho, K.; Tenkate, T.",
+      "database": "elsevier",
+      "source": "Safety and Health at Work, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Safety Data Sheets as a Hazard Communication Tool: An Assessment of Suitability and Readability",
+      "url": "https://doi.org/10.1016/j.shaw.2024.01.006",
+      "year": 2024
+    },
+    {
+      "authors": "Nicol, A.-M.; Hurrell, A. C.; Wahyuni, D.; McDowall, W.; Chu, W.",
+      "database": "wiley",
+      "source": "American Journal of Industrial Medicine, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Accuracy, comprehensibility, and use of material safety data sheets: A review",
+      "url": "https://doi.org/10.1002/ajim.20613",
+      "year": 2008
+    },
+    {
+      "authors": "United Nations Economic Commission for Europe",
+      "source": "United Nations",
+      "source_site": "https://digitallibrary.un.org/",
+      "title": "Globally Harmonized System of Classification and Labelling of Chemicals (GHS), Tenth Revised Edition",
+      "url": "https://digitallibrary.un.org/record/4030607?ln=en&v=pdf",
+      "year": 2023
+    },
+    {
+      "authors": "Occupational Safety and Health Administration",
+      "source": "United States Department of Labor",
+      "source_site": "https://www.osha.gov/",
+      "title": "Hazard Communication: Safety Data Sheets, Appendix D to 29 CFR 1910.1200",
+      "url": "https://www.osha.gov/hazcom/appendix-d",
+      "year": 2024
+    },
+    {
+      "authors": "European Chemicals Agency",
+      "source": "European Chemicals Agency",
+      "source_site": "https://echa.europa.eu/",
+      "title": "Guidance on the Compilation of Safety Data Sheets, Version 4.0",
+      "url": "https://doi.org/10.2823/77155",
+      "year": 2020
+    },
+    {
+      "authors": "Boelhouwer, E.; Davis, J.; Franco-Watkins, A.; Dorris, N.; Lungu, C.",
+      "database": "elsevier",
+      "source": "Journal of Safety Research, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Comprehension of hazard communication: effects of pictograms on safety data sheets and labels",
+      "url": "https://doi.org/10.1016/j.jsr.2013.06.001",
+      "year": 2013
+    },
+    {
+      "authors": "Marti Fernandez, F.; van der Haar, R.; Lopez Lopez, J. C.; Portell, M.; Torner Sole, A.",
+      "database": "scielo",
+      "source": "Archivos de Prevencion de Riesgos Laborales, SciELO",
+      "source_site": "https://scielo.isciii.es/",
+      "title": "Comprehension of hazard pictograms of chemical products among cleaning workers",
+      "url": "https://doi.org/10.12961/aprl.2015.18.2.03",
+      "year": 2015
+    },
+    {
+      "authors": "Mehrifar, Y.; Ramezanifar, S.; Khazaei, P.; Azimian, A.; Khadiv, E.; Dargahi-Gharehbagh, O.; Salehi Sahlabadi, A.",
+      "database": "biomed central",
+      "source": "BMC Public Health, BioMed Central",
+      "source_site": "https://link.springer.com/",
+      "title": "Safety culture and perception of warning signs of chemical hazards among hospital cleaning workers: a cross-sectional study",
+      "url": "https://doi.org/10.1186/s12889-023-15726-4",
+      "year": 2023
+    },
+    {
+      "authors": "Brody, C.; Avila, E.; Rosner, A.; Holzer, T.",
+      "source": "BlueGreen Alliance and Clearya",
+      "source_site": "https://www.bluegreenalliance.org/",
+      "title": "Obstructing the Right to Know: A BlueGreen Alliance and Clearya Analysis of the Chemical Industry Health Hazard Warnings on Safety Data Sheets",
+      "url": "https://www.bluegreenalliance.org/sdsreportpdf",
+      "year": 2022
+    },
+    {
+      "authors": "Plain Language Action and Information Network",
+      "source": "United States Federal Government",
+      "source_site": "https://www.plainlanguage.gov/",
+      "title": "Federal Plain Language Guidelines, Revision 1",
+      "url": "https://habitatx.com/wp-content/uploads/2012/06/FederalPlainLanguageGuidelines.pdf",
+      "year": 2011
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 9186-1:2014 Graphical symbols - Test methods - Part 1: Method for testing comprehensibility",
+      "url": "https://www.iso.org/standard/59226.html",
+      "year": 2014
+    },
+    {
+      "authors": "European Parliament and Council",
+      "source": "Official Journal of the European Union",
+      "source_site": "https://www.legislation.gov.uk/",
+      "title": "Regulation (EC) No 1272/2008 on classification, labelling and packaging of substances and mixtures",
+      "url": "https://www.legislation.gov.uk/eur/2008/1272/annex/VI/division/1/division/1.1/division/1.1.4/division/1.1.4.3/adopted",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A new cleaner meets the bottle before meeting any chemistry teacher. The label may show a corrosion pictogram, the signal word Danger and a product name. The longer safety data sheet sits in a folder, on a phone or behind a code. Its sixteen sections must turn a hazardous mixture into decisions about gloves, eyes, storage, spills and disposal. When that document reads like a legal archive, the worker may skim only the bold lines. A plain-language version promises relief, yet simplification can quietly remove the very detail that made the original protective.\n\nThat tension is the problem examined here. Shortening a sentence is not the same operation as preserving an instruction. Replacing a technical noun with a friendly noun can change identity. Dropping a number can change dose. Moving a warning after a task can change sequence. Turning a prohibition into a suggestion can change behaviour during the worst minute of a shift. The research question is therefore precise: which elements must survive rewriting before a simplified sheet can be trusted beside a corrosive cleaner?\n\nRecent evidence shows why the question matters beyond style. Ho and Tenkate assessed 45 safety data sheets and found dense technical text with readability scores above recommended levels [1]. Their suitability assessment also exposed layout and comprehensibility weaknesses for workers with lower literacy [1]. An earlier review reached a similarly uncomfortable conclusion about accuracy, completeness and use in workplaces [2]. Poor presentation and complex language were repeatedly associated with low comprehension in that literature [2]. A sheet can thus fail twice, first by being hard to read and later by being easy but wrong.\n\nThe Globally Harmonized System gives hazard communication a common grammar across borders. It links classification, pictograms, signal words, hazard statements and precautionary statements [3]. Its safety data sheet format places identification first and hazard identification second, before composition and first aid [3]. That order is not decorative, because a reader in an emergency searches by position as much as by meaning. Occupational guidance in the United States likewise requires a uniform sixteen-section structure with named headings [4]. A plain summary may guide the eye, but it should never pretend to replace the governed sheet.\n\nSodium hydroxide makes an instructive test case for a chemistry classroom. The substance is familiar as caustic soda, yet familiarity can breed casual handling. A ten percent concentrate can burn skin and seriously damage eyes. Dilution lowers concentration, although the pH falls slowly because the scale is logarithmic. A worker who hears only the word diluted may imagine that the liquid has become mild. Numbers interrupt that imagination with a boundary that can be inspected, taught and challenged.\n\nThis article uses a declared invented composite cleaner rather than a commercial product. No workplace was visited, no employee was interviewed and no bottle was opened for measurement. The invented sheet contains 24 statements drawn from common safety data sheet tasks. Each statement is rewritten in plain language and then audited against five gates. The gates ask whether identity, hazard, action, quantity and prohibition remain intact after editing. A statement earns one point at a gate only when a reader could still act correctly from the shorter text.\n\nThe contribution is a new approach that treats simplification as a chemical communication experiment. Instead of asking whether the prose feels friendly, the ledger counts what survived. Instead of trusting a readability score alone, it checks concentration, timing, equipment and forbidden mixtures. The approach also separates three different failures that are often merged. A missing chemical name is an identity failure, not a vocabulary success. A missing rinse duration is a quantity failure, even when the verb rinse remains. A softened never is a prohibition failure, even when the sentence becomes warmer.\n\nThree audiences can use the resulting audit. Chemistry teachers can show students why units and names belong inside safety language. Supervisors can test a one-page summary before printing it for a cleaning cupboard. Writers can revise a draft without waiting for an accident to reveal an omission. None of these uses authorises replacing a supplier sheet with a classroom invention. The supplier document, local law and workplace risk assessment remain controlling sources for real work.\n\nThe argument proceeds from evidence to calculation and then to revision. Theoretical background explains classification, pictograms, readability and concentration thresholds. The approach defines the composite scenario, scoring rules and arithmetic assumptions. Development and discussion reports gate losses, dilution results, spill quantities and rinse volumes. The conclusion restates the minimum content that a plain sheet must retain. Throughout, citations support the framework while invented values stay visibly labelled as teaching constructions.\nA final distinction frames the whole audit. Accessibility asks whether a reader can enter the text without unnecessary struggle. Fidelity asks whether the text still contains the instruction after entry becomes easier. Both virtues matter, and neither can substitute for the other. A locked door and an empty room are different failures. Safety writing must open the door while keeping the equipment, warnings and exits inside the room. That image also explains why user testing should follow, not precede, editorial accounting."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hazard communication begins with classification, not with adjectives. A substance or mixture is assigned to hazard classes and categories according to defined criteria [3]. Label elements then follow from that classification, including pictograms and precautionary statements [3]. This chain matters because a friendly summary should not invent a softer category. If the governed classification says skin corrosion, the plain text must still say that the liquid can burn skin. If the signal word is Danger, replacing it with careful quietly demotes the message.\n\nThe sixteen-section sheet extends the label into a reference document. Early sections identify the product, hazards, ingredients and first-aid measures [4]. Middle sections address fire, accidental release, handling, storage and personal protection [4]. Later sections record physical properties, reactivity, toxicology, ecology, disposal and transport information [4]. A one-page summary cannot carry all of that material with equal depth. It must therefore point back to the full sheet and preserve the actions needed before help arrives.\n\nEuropean guidance on compiling safety data sheets stresses competent preparation for the intended audience [5]. Information should be specific to the substance or mixture rather than generic filler [5]. That requirement cuts against a common plain-language temptation. Generic advice such as be careful or use protection sounds clear while saying almost nothing. Specific advice names the glove task, eye protection, ventilation step or storage neighbour. Clarity grows when the reader can picture the hand, container and next movement.\n\nPictograms help, but they do not carry the whole instruction. Boelhouwer and colleagues tested pictograms on safety data sheets and labels across user groups [6]. Adding symbols helped in some conditions and reduced response time, although benefits were not uniform [6]. A corrosion diamond can warn that tissue damage is possible. It cannot state the concentration, rinse duration, incompatible acid or emergency telephone route. Treating a symbol as a complete sentence leaves the most operational details outside the message.\n\nCleaning workers illustrate the gap between seeing a symbol and knowing its demand. In a Spanish study of 118 cleaning workers, only two pictograms exceeded minimum comprehension standards [7]. Corrosive, exclamation, environmental and explosive symbols fell into a middle band of correct answers [7]. Oxidising and gas-under-pressure symbols were understood by only a small minority in that sample [7]. Training, familiarity and age-related factors were linked with poorer comprehension in the analysis [7]. A plain sheet should therefore pair every symbol with words that name the action.\n\nHospital cleaning research gives a second warning against symbol-only confidence. Mehrifar and colleagues studied 68 hospital cleaning workers in Tehran during 2022 [8]. Correct perception for nine of eleven presented signs fell below the ANSI Z535.3 benchmark used by the authors [8]. Safety culture scores were positively related to overall perception of the signs [8]. The result suggests that documents, training and workplace norms reinforce one another. Printing a shorter sheet inside a weak safety culture would not repair the surrounding system.\n\nAccuracy is another limit that readability cannot cure. A large analysis of more than 650 safety data sheets reported inaccurate hazard warnings in about thirty percent [9]. Some sheets omitted carcinogenicity or reproductive toxicity warnings for listed substances in that analysis [9]. Although the present article concerns a corrosive cleaner, the lesson transfers directly. A beautifully simple summary of a wrong source remains wrong. Fidelity auditing must begin by checking the source statement, not merely by polishing its grammar.\n\nPlain-language guidance nevertheless offers tools that safety writing needs. Federal guidance urges writers to know the audience, organise for use and test the document [10]. It favours active voice, short sentences, common words and direct address [10]. Those habits can expose the actor hidden inside passive constructions. Wear splash goggles is stronger than eye protection should be utilised. Rinse for at least fifteen minutes is stronger than irrigation is recommended. The improvement comes from agency and quantity together, not from brevity alone.\n\nSymbol testing standards add a useful discipline for classroom discussion. ISO 9186-1 specifies a method for testing whether graphical symbols communicate their intended message [11]. Its approach can reveal when supplementary text is needed beside a symbol [11]. A teacher can adapt the spirit of that method without claiming formal certification. Students can state what a pictogram means, what action follows and what remains unknown. Wrong answers then become data for revision rather than embarrassment for the reader.\n\nSodium hydroxide classification depends strongly on concentration. The harmonised European entry assigns skin corrosion category 1A at five percent or more [12]. From two percent to below five percent, the entry assigns category 1B with the same H314 statement [12]. From half a percent to below two percent, skin and eye irritation statements apply instead [12]. These specific concentration limits show why the word diluted is chemically incomplete. A tenfold dilution of a ten percent concentrate still sits near one percent by mass. That liquid may leave the corrosion band while remaining an irritant requiring protection.\n\nThe hazard statement H314 says that the material causes severe skin burns and eye damage [12]. Precautionary language then converts that hazard into behaviour. Gloves and eye protection belong before opening, pouring or wiping. Eye contact demands cautious rinsing, contact-lens removal when easy and continued rinsing. Swallowing demands mouth rinsing without induced vomiting, followed by urgent medical advice. A plain rewrite must keep those verbs, objects, order and prohibitions attached to one another.\n\nConcentration also controls how a spill should be discussed. Amount of substance grows with volume, density and mass fraction. Neutralisation can release substantial heat, so a number can discourage improvised chemistry. The safe plain instruction for an untrained worker is usually isolation, protection and escalation. Calculating moles in a classroom does not authorise neutralising a real spill. It explains why a bucket, vinegar bottle and good intentions can create a second incident.\n\npH adds a logarithmic trap to the same lesson. Each tenfold dilution of a strong base lowers ideal pH by about one unit. A solution can therefore move from pH 13.44 to pH 12.44 and remain strongly alkaline. Students often read that change as a journey toward neutrality. The scale instead records a tenfold fall in hydroxide concentration from a very high starting point. Plain language must translate the logarithm into a warning that survives intuition.\n\nReadability formulas have a narrower role in this framework. Sentence length and syllable counts can flag dense prose for revision [1]. They cannot detect a deleted concentration or a reversed prohibition. A short sentence can be dangerously false, while a longer sentence can be precise. The five-gate ledger therefore complements readability with semantic and quantitative checks. It asks what the reader still knows after the editor has finished being helpful."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit begins with a fictional alkaline cleaner concentrate containing ten percent sodium hydroxide by mass. Its density is set at 1.11 grams per millilitre for calculation. The molar mass of sodium hydroxide is taken as 40.00 grams per mole. These inputs form a declared invented composite scenario for teaching, not a product specification. No supplier, brand, batch, workplace or exposed person is represented. Every derived value can be recalculated from the stated inputs without hidden data.\n\nTwenty-four source statements were constructed across six safety tasks. Four statements concern identity and composition, including chemical name and concentration. Four describe hazards to skin, eyes, metals and drains. Five give handling actions such as gloves, goggles, ventilation and slow pouring. Four state first-aid responses for eyes, skin, swallowing and inhalation of mist. Four cover storage neighbours, locked storage, labelling and disposal. Three prohibit mixing with acid, decanting into drink bottles and inducing vomiting.\n\nThe first plain draft was deliberately written the way a hurried editor might write. It used warm verbs, removed codes and shortened nearly every sentence. It also dropped several numbers that looked unfriendly on the page. Phrases such as plenty of water replaced measured dilution instructions. Words such as mild replaced concentration bands. Suggestions such as try not to mix replaced firm prohibitions. This draft is an audit object, not a recommended workplace document.\n\nEach statement then passed through five gates. The identity gate asks whether product and chemical remain unmistakable. The hazard gate asks whether the kind and severity of harm remain visible. The action gate asks whether the reader knows the next physical step. The quantity gate asks whether amount, concentration, time or distance survives. The prohibition gate asks whether forbidden behaviour remains forbidden without ambiguity. A gate receives one point only when the plain sentence preserves the operational meaning.\n\nScoring uses 24 statements multiplied by five gates, giving 120 possible points. The denominator stays fixed during revision, which prevents denominator shopping. A statement cannot earn extra credit for attractive typography or a reassuring tone. Missing information scores zero at the affected gate, even if another sentence sounds helpful. Ambiguous wording also scores zero because an emergency reader should not need interpretation. The rule is strict by design, since the audit aims to find losses before use.\n\nReadability was measured separately on an invented excerpt. The technical version contained 186 words in six sentences. Its average sentence length was therefore 31.0 words. The plain version contained 132 words in eleven sentences. Its average sentence length was 12.0 words, a reduction of about 29 percent in total words. These counts describe the constructed excerpt only and do not estimate worker comprehension. They show that prose became shorter while the gate ledger tested whether meaning survived.\n\nDilution calculations use mass balance rather than volume slogans. Concentrate volume is multiplied by density to obtain solution mass. That mass is multiplied by 0.10 to obtain sodium hydroxide mass. Water mass is added before the final mass fraction is calculated. Four cases are examined: 100, 50, 20 and 10 millilitres of concentrate brought toward one litre. The corresponding water volumes are 900, 950, 980 and 990 millilitres. Results are reported as percent by mass and compared with concentration bands [12].\n\nMolarity provides a second view of the same dilutions. Stock concentration equals 111 grams per litre divided by 40.00 grams per mole. The result is 2.775 moles per litre before dilution. Idealised hydroxide concentration after tenfold, twentyfold, fiftyfold and hundredfold dilution follows by division. pH is estimated as fourteen plus the base-ten logarithm of hydroxide molarity. Activity corrections, temperature variation and carbonate contamination are excluded from this teaching model. The approximation is adequate for showing logarithmic behaviour, not for classifying a real mixture.\n\nA spill case uses 250 millilitres of the same concentrate. Its solution mass is 277.5 grams at the assumed density. Sodium hydroxide mass is 27.75 grams, corresponding to 0.694 moles. Neutralisation heat is approximated with 57 kilojoules released per mole. The resulting 39.5 kilojoules would warm one kilogram of water by about 9.5 degrees Celsius under adiabatic assumptions. This calculation is a warning device, not a cleanup procedure. Real spill response follows the supplier sheet, local procedure and trained responders [4].\n\nEye-rinse arithmetic uses a flow of 1.5 litres per minute. Fifteen minutes at that flow requires 22.5 litres of water. A 500 millilitre bottle would last about twenty seconds at the same flow. The comparison exposes a common plain-language failure. Rinse well sounds kind, whereas rinse for at least fifteen minutes creates a measurable duty. Bottle size, flow and duration belong in the same sentence whenever first aid is summarised. The full sheet and local emergency plan still govern actual treatment [4].\n\nRevision rules were fixed before the second draft was scored. Chemical name and concentration return to the first line. Signal word and pictogram meaning stay beside the product name. Every action receives an actor, object and sequence. Every quantity keeps its unit and comparison point. Every prohibition uses a direct negative verb. A final pointer sends readers to the complete safety data sheet and emergency number. These rules follow plain-language advice while refusing semantic deletion [10].\n\nThe method has clear limits. It does not measure reading speed, memory, eyesight, language background or stress. It does not validate pictogram comprehension in the manner of ISO 9186-1 [11]. It does not replace toxicological review or legal checking of a supplier document. Its value lies in making editorial losses countable before human testing begins. A later study could pair the ledger with worker interviews and timed retrieval tasks. Until then, claims remain confined to the constructed statements and calculations.\nTwo reviewers could apply the ledger independently to the same draft. Disagreements would be resolved by pointing to the exact surviving words, not by voting on tone. A gate would remain zero when either reviewer needed outside knowledge to recover the instruction. That conservative rule mirrors emergency reading, where prior training may be absent. It also creates an audit trail for every restored number or prohibition. Future work can report inter-rater agreement, although the present constructed exercise does not claim it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first plain draft scored 87 of 120 gate points, or 72.5 percent. Identity retained 23 of 24 points because the product nickname usually remained clear. Hazard retained 21 points, since burns and eye damage were still named. Action fell to 18 points when several instructions lost their sequence or equipment. Quantity collapsed to 11 points, the weakest gate in the audit. Prohibition retained only 14 points after firm negatives became polite advice. The pattern is instructive: editors protected nouns more readily than numbers and refusals.\n\nQuantity losses were not minor rounding choices. Ten percent became strong, although strength has no unit. One hundred millilitres in nine hundred millilitres of water became add plenty of water. Fifteen minutes became rinse well, removing the stopping rule. Locked storage became keep away from children, which omitted the lock. A five percent corrosion threshold disappeared entirely from the summary. Each edit looked humane in isolation, yet together they removed the boundaries needed for judgement.\n\nProhibition losses created a different kind of danger. Do not mix with acid became avoid mixing if possible. Never decant into a drink bottle became use a labelled bottle when available. Do not induce vomiting became be careful after swallowing. The revised grammar invited negotiation at exactly the moment when negotiation is unsafe. Plain language should make a refusal easier to obey, not easier to reinterpret. Direct negatives are therefore a safety feature, not a failure of tone.\n\nAction losses often hid inside passive or vague verbs. Protection should be worn did not say who must wear what. Ventilation is advisable did not say to open a window or start extraction. Spills should be dealt with promptly named neither isolation nor escalation. The ledger marked those sentences down even when their vocabulary was simple. A worker needs a sequence that hands can follow under time pressure. Actor, verb, object and order form the minimum grammar of action.\n\nDilution results explain why quantity deserved its own gate. Mixing 100 millilitres of concentrate with 900 millilitres of water gives about 1.10 percent sodium hydroxide by mass. That value lies inside the half-to-two percent irritation band described earlier [12]. Mixing 50 millilitres with 950 millilitres of water gives about 0.55 percent. Even that twentyfold preparation remains just above the half percent boundary. The word diluted therefore cannot be translated as harmless. A summary that omits the recipe hides which side of a threshold the bucket occupies.\n\nSmaller concentrate volumes cross the concentration boundary without reaching neutrality. Twenty millilitres plus 980 millilitres of water gives about 0.22 percent by mass. Ten millilitres plus 990 millilitres gives about 0.11 percent. Those values fall below the specific irritation limits for sodium hydroxide in the cited entry [12]. Other ingredients, extreme pH considerations and local rules could still affect classification. The audit does not declare either mixture safe. It shows only that one threshold has been crossed while alkalinity remains substantial.\n\nIdealised pH values reinforce the warning. Tenfold dilution gives hydroxide concentration near 0.278 moles per litre and pH about 13.44. Twentyfold dilution gives about 0.139 moles per litre and pH near 13.14. Fiftyfold dilution gives about 0.0555 moles per litre and pH near 12.74. Hundredfold dilution gives about 0.0278 moles per litre and pH near 12.44. Each step sounds dramatic in kitchen language, yet the solution stays far from neutral. A plain sheet should say still strongly alkaline beside any dilution recipe.\n\nThe spill calculation turns an abstract prohibition into a physical scale. A 250 millilitre spill contains 27.75 grams of sodium hydroxide. That amount equals about 0.694 moles of hydroxide. Complete neutralisation would release roughly 39.5 kilojoules under the stated approximation. Spread through one kilogram of water, the heat could raise temperature by about 9.5 degrees Celsius. Local heating, splashing and gas formation from other ingredients could worsen a real event. The number supports a simple rule: isolate, protect, escalate and do not improvise neutralisation.\n\nEye-rinse volume exposes another quantity that friendly prose tends to erase. Fifteen minutes at 1.5 litres per minute requires 22.5 litres. A half-litre bottle supplies only about twenty seconds at that flow. Rinse well could therefore be satisfied emotionally while failing physically. The revised sentence names duration, continuous flow and urgent medical advice together. It also tells the reader to remove contact lenses only when that is easy. Sequence matters because lens removal must not delay the start of rinsing.\n\nThe revised plain draft recovered 118 of 120 points, or 98.3 percent. Identity and hazard each reached the full 24 points. Action rose to 24 after equipment and sequence were restored. Quantity rose to 23, with one storage distance left unspecified in the composite. Prohibition rose to 23 after direct negatives returned. The two missing points are useful because they prevent a victory narrative. Even a careful revision can leave a measurable gap for the next reviewer.\n\nSentence length improved without requiring those losses. The constructed excerpt fell from 186 words to 132 words. Average sentence length dropped from 31.0 to 12.0 words. The longest plain sentence contained nineteen words in the invented excerpt. Those gains came from splitting clauses and naming actors directly. They did not require deleting concentration, duration or refusal. This separation is the central result: readability and fidelity are different variables. Optimising one while ignoring the other produces a polished hazard.\n\nComparison with published studies keeps the result modest. Ho and Tenkate found poor readability and suitability across real sheets [1]. Boelhouwer and colleagues showed that pictograms can help some users and tasks [6]. Cleaning-worker studies show that symbols alone often fail minimum comprehension expectations [7][8]. The present ledger does not compete with those empirical designs. It prepares a document for such testing by removing obvious editorial losses first. Human comprehension remains the decisive evidence for workplace adoption.\n\nA classroom exercise can make the five gates visible in one lesson. Students receive the technical statement, the weak plain draft and the revised sentence. They mark which gate each edit damaged and defend the score with a quotation. Dilution arithmetic then tests whether the surviving quantity changes classification. Pictogram discussion tests whether symbol and sentence agree. The exercise joins language, stoichiometry and risk judgement without handling corrosive liquid. That combination fits scientific communication better than memorising a pictogram name alone.\n\nSupervisors can adapt the ledger to a one-page cupboard summary. The summary should carry product identity, concentration, signal word and pictogram meaning. It should list gloves, eye protection, dilution recipe and storage neighbours. It should state eye, skin and swallowing responses with durations and prohibitions. It should end with the emergency number and the location of the full sheet. Any statement that cannot fit should be omitted openly rather than compressed into ambiguity. A pointer is safer than a false miniature of the whole document.\n\nWriters should also preserve codes when codes help retrieval. H314 may look unfriendly, yet it links the summary to the governed classification [12]. The plain sentence can place the meaning first and the code after it. Causes severe skin burns and eye damage, H314, serves both audiences. Removing every code can break cross-checking by a supervisor or auditor. Plain language does not require hiding the technical address of an idea. It requires explaining why that address matters.\n\nSeveral failure modes deserve explicit refusal rules. A summary must be rejected when chemical identity is replaced by a nickname alone. It must be rejected when concentration or dilution ratio is missing. It must be rejected when first aid lacks duration or escalation. It must be rejected when acid mixing, drink-bottle decanting or vomiting prohibitions are softened. It must be rejected when the full sheet location and emergency contact are absent. These refusals convert the ledger from a score into a gatekeeping decision.\n\nThe audit also reveals a subtle problem with reassurance. Words such as gentle, mild and safe can smuggle a classification claim into prose. A diluted alkaline cleaner may be less hazardous than the concentrate and still irritate eyes. Comparative language needs a stated comparison point and threshold. Less corrosive than the concentrate is different from safe for skin. The quantity gate catches that difference by demanding numbers beside adjectives. Without numbers, reassurance becomes an unmeasured toxicological assertion.\n\nLimitations remain substantial. The composite statements were constructed for analysis, so gate scores are not prevalence estimates. The density and heat values are stated approximations, not measurements. Idealised pH ignores activity, temperature and other ingredients. Classification bands cited here come from a European harmonised entry and may differ elsewhere [12]. Local law, supplier data and workplace assessment must govern any real cleaner. The contribution is a transparent audit method, not a universal safety sheet."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Plain language succeeds when a worker can find, understand and use the instruction under pressure. The objective here was to test whether shorter safety prose preserved chemical meaning. The method counted identity, hazard, action, quantity and prohibition across 24 invented statements. Results showed a first draft keeping only 87 of 120 gate points. Quantity and prohibition suffered most when numbers and direct negatives were treated as unfriendly. Revision restored those elements and reached 118 of 120 points.\n\nThe calculations explain why restoration matters. A tenfold dilution of the composite concentrate still contained about 1.10 percent sodium hydroxide. A twentyfold dilution remained near 0.55 percent, above the cited irritation boundary [12]. Even a fiftyfold dilution gave idealised pH near 12.74. Diluted therefore needs a recipe, a concentration and a warning, not a reassuring adjective. Numbers protect the reader from logarithmic intuition and from editorial optimism.\n\nFirst-aid language needs the same discipline. Rinse well does not specify fifteen minutes, continuous flow or urgent medical advice. A half-litre bottle cannot supply 22.5 litres at the modelled flow. Spill language likewise needs scale, because 250 millilitres of concentrate contained about 0.694 moles of hydroxide. Approximate neutralisation heat near 39.5 kilojoules argues against improvised acid addition. The safe action is isolation, protection and escalation through the workplace procedure [4].\n\nThe contribution is a new approach for auditing simplification before human testing. It complements readability assessment, pictogram studies and supplier-sheet review [1][6][11]. It does not replace those empirical or legal checks. Teachers can use the ledger to join stoichiometry with scientific communication. Supervisors can use it to refuse a summary that deletes dose, timing or prohibitions. Writers can use it to shorten sentences while keeping the instruction intact.\n\nTherefore, a plain safety sheet should begin with chemical identity and concentration. It should keep signal word, pictogram meaning and hazard severity together. It should name protective equipment, sequence, dilution, storage neighbours and emergency contact. It should state first-aid duration and forbidden actions in direct language. It should point clearly to the complete safety data sheet. Shorter words are welcome only after those gates remain standing.\nThe same ledger can travel to other school and workplace chemicals. A bleach sheet would need identity, available chlorine, ventilation, acid prohibition and eye response. A solvent sheet would need flammability, vapour control, ignition distance and storage separation. A pesticide sheet would need active ingredient, dose, re-entry interval and container disposal. The gates stay constant while the quantities change with the hazard. That portability is useful only when each new source statement is checked against its governed sheet [3][5]. Copying scores from sodium hydroxide to another product would be a category error.\n\nImplementation should begin with refusal rather than decoration. Print the summary only after every critical gate reaches the agreed threshold. Keep the full sheet reachable at the point of use, not locked in an office. Train new workers with the pictogram, the plain sentence and the physical equipment together. Ask them to retrieve the dilution recipe, rinse duration and forbidden mixture under mild time pressure. Record failures as document problems first, not as personal defects. Revise the summary when products, concentrations, suppliers or local procedures change.\n\nResearch should next test comprehension with real readers and ethically chosen materials. Participants could compare technical, weak plain and revised plain versions without handling corrosive liquid. Timed questions could measure retrieval of concentration, protective equipment, first aid and prohibitions. Symbol questions could follow the spirit of ISO 9186-1 while reporting their limits honestly [11]. Accuracy checks should also compare summaries against supplier sheets, because readability cannot repair false source content [9]. Such evidence would show whether gate recovery predicts safer decisions.\n\nFor chemistry education, the lesson is broader than one cleaner. Names identify substances, units locate amounts, and verbs assign responsibility. Logarithms warn that equal steps on a scale can hide large concentration changes. Thresholds show where a category changes, while uncertainty reminds readers not to worship a boundary. Language is therefore part of laboratory technique, even when no liquid is poured. A student who can audit a safety sentence has practised measurement, classification and communication together."
+    }
+  ],
+  "slug": "safety-data-sheet-plain-language-fidelity-five-gate-sodium-hydroxide-dilution-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Five-gate fidelity scores for the declared invented composite plain-language drafts.",
+      "rows": [
+        [
+          "Gate",
+          "First draft",
+          "Revised draft",
+          "Main loss repaired"
+        ],
+        [
+          "Identity",
+          "23 of 24",
+          "24 of 24",
+          "Chemical name restored beside nickname"
+        ],
+        [
+          "Hazard",
+          "21 of 24",
+          "24 of 24",
+          "Burn and eye-damage severity restored"
+        ],
+        [
+          "Action",
+          "18 of 24",
+          "24 of 24",
+          "Actor, equipment and sequence restored"
+        ],
+        [
+          "Quantity",
+          "11 of 24",
+          "23 of 24",
+          "Concentration, recipe and rinse time restored"
+        ],
+        [
+          "Prohibition",
+          "14 of 24",
+          "23 of 24",
+          "Direct negative verbs restored"
+        ],
+        [
+          "Total",
+          "87 of 120",
+          "118 of 120",
+          "72.5 percent rising to 98.3 percent"
+        ]
+      ],
+      "source": "Declared invented composite audit constructed and scored in this article; no workplace sheet or worker was studied."
+    },
+    {
+      "caption": "Declared invented sodium hydroxide dilutions from a ten percent concentrate with density 1.11 grams per millilitre.",
+      "rows": [
+        [
+          "Concentrate plus water",
+          "Sodium hydroxide percent by mass",
+          "Idealised pH",
+          "Audit reading"
+        ],
+        [
+          "100 mL plus 900 mL",
+          "1.10 percent",
+          "13.44",
+          "Inside cited irritation band"
+        ],
+        [
+          "50 mL plus 950 mL",
+          "0.55 percent",
+          "13.14",
+          "Still above half percent boundary"
+        ],
+        [
+          "20 mL plus 980 mL",
+          "0.22 percent",
+          "12.74",
+          "Below cited irritation boundary"
+        ],
+        [
+          "10 mL plus 990 mL",
+          "0.11 percent",
+          "12.44",
+          "Strongly alkaline despite dilution"
+        ]
+      ],
+      "source": "Mass-balance and idealised pH calculations from stated invented inputs; concentration bands from reference [12]."
+    }
+  ],
+  "title": "Shorter Words, Same Burn: A Five-Gate Plain-Language Fidelity Audit for a Sodium Hydroxide Safety Data Sheet"
+}
