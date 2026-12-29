@@ -1,0 +1,240 @@
+{
+  "abstract": "Objective: This study tests how accurately the Kapustinskii equation estimates lattice enthalpy from ionic radii and charges alone, without a known crystal structure, and identifies where the purely ionic model breaks down. Method: Lattice enthalpy magnitudes were computed for eleven salts spanning alkali halides, alkaline-earth oxides, calcium fluoride, zinc sulfide and silver chloride, using six-coordinate ionic radii, and compared with Born-Haber reference values. Results: Errors were below 1 percent for the four oxides and calcium fluoride, between 5 and 7 percent low for alkali halides, about 11 percent low for zinc sulfide and about 22 percent low for silver chloride. Charge product dominated the scale, lifting magnesium oxide to about 3798 kilojoules per mole against 746 for sodium chloride. Conclusion: The equation is a reliable first estimate for hard, genuinely ionic solids and a diagnostic of covalency where it fails, provided sign convention, radii and coordination are stated explicitly in every reported estimate and comparison.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Inorganic chemistry",
+    "Chemical thermodynamics",
+    "Solid state chemistry"
+  ],
+  "declarations": {
+    "author_contributions": "The author performed the Kapustinskii calculations, compared them with Born-Haber values, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All radii, equations, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational thermochemistry investigation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "|U|\\approx \\frac{120200\\,\\nu |z_+z_-|}{r_++r_-}\\left(1-\\frac{34.5}{r_++r_-}\\right)\\ \\mathrm{kJ\\,mol^{-1}},\\qquad r\\ \\mathrm{in\\ pm}",
+    "U_{\\mathrm{Born-Mayer}}=-\\frac{N_A M |z_+z_-|e^2}{4\\pi\\varepsilon_0 r_0}\\left(1-\\frac{\\rho}{r_0}\\right)"
+  ],
+  "keywords": [
+    "Kapustinskii equation",
+    "lattice enthalpy",
+    "ionic radii",
+    "Born-Haber cycle",
+    "covalency"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:03:00Z",
+  "references": [
+    {
+      "authors": "Kapustinskii, A. F.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/QR9561000283",
+      "source": "Quarterly Reviews, Chemical Society",
+      "title": "Lattice energy of ionic crystals",
+      "url": "https://doi.org/10.1039/QR9561000283",
+      "year": 1956
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Born, M.; Mayer, J. E.",
+      "database": "springer",
+      "doi": "10.1007/BF01340511",
+      "source": "Zeitschrift für Physik",
+      "title": "Zur Gittertheorie der Ionenkristalle",
+      "url": "https://doi.org/10.1007/BF01340511",
+      "year": 1932
+    },
+    {
+      "authors": "Shannon, R. D.",
+      "database": "international union of crystallography",
+      "doi": "10.1107/S0567739476001551",
+      "source": "Acta Crystallographica Section A",
+      "title": "Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides",
+      "url": "https://doi.org/10.1107/S0567739476001551",
+      "year": 1976
+    },
+    {
+      "authors": "Jenkins, H. Donald B.; Roobottom, Helen K.; Passmore, Jack; Glasser, Leslie",
+      "database": "acs publications",
+      "doi": "10.1021/ic9812961",
+      "source": "Inorganic Chemistry",
+      "title": "Relationships among Ionic Lattice Energies, Molecular (Formula Unit) Volumes, and Thermochemical Radii",
+      "url": "https://doi.org/10.1021/ic9812961",
+      "year": 1999
+    },
+    {
+      "authors": "Glasser, Leslie; Jenkins, H. Donald Brooke",
+      "database": "acs publications",
+      "doi": "10.1021/ja992375u",
+      "source": "Journal of the American Chemical Society",
+      "title": "Lattice Energies and Unit Cell Volumes of Complex Ionic Solids",
+      "url": "https://doi.org/10.1021/ja992375u",
+      "year": 2000
+    },
+    {
+      "authors": "Kaya, Savaş; Robles-Navarro, Andrés; Mejía, Erica; Gómez, Tatiana; Cardenas, Carlos",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jpca.1c09898",
+      "source": "Journal of Physical Chemistry A",
+      "title": "On the Prediction of Lattice Energy with the Fukui Potential: Some Supports on Hardness Maximization in Inorganic Solids",
+      "url": "https://doi.org/10.1021/acs.jpca.1c09898",
+      "year": 2022
+    },
+    {
+      "authors": "Ropers, Jakob; Mosca, Marco M.; Anosova, Olga; Kurlin, Vitaliy; Cooper, Andrew I.",
+      "database": "arxiv",
+      "doi": "10.48550/arxiv.2108.07233",
+      "source": "arXiv",
+      "title": "Fast predictions of lattice energies by continuous isometry invariants of crystal structures",
+      "url": "https://doi.org/10.48550/arxiv.2108.07233",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "How much energy holds a crystal together? For sodium chloride the answer is about 787 kilojoules per mole of formula units, released when gaseous sodium and chloride ions assemble into the solid. That single number explains why table salt melts near 801 degrees Celsius, why it resists compression, and why dissolving it in water is a close contest between lattice and hydration. Yet lattice enthalpy cannot be measured directly. No instrument accepts a mole of gaseous ions and reports the heat of crystallisation. It must be inferred, either through a Born-Haber thermochemical cycle or through a model of the crystal.\n\nThe Kapustinskii equation is the most economical such model [1]. It asks for only three inputs. Those inputs are the ionic charges, the number of ions per formula unit, and the sum of the ionic radii. It does not ask for the crystal structure. It does not need a Madelung constant computed for a specific lattice. That economy makes it usable for hypothetical compounds, for salts whose structures are unknown, and for rapid screening before synthesis. The question addressed here is how far that economy can be trusted, and where its failures become chemically informative rather than merely numerical.\n\nTextbook treatments present lattice enthalpy as the electrostatic heart of ionic bonding [2]. Opposite charges attract, like charges repel, and short-range repulsion between closed electron shells stops collapse. The balance sets both the equilibrium spacing and the depth of the energy well. Doubling both charges roughly quadruples the attraction at fixed distance. Shrinking the ions deepens the well by bringing charge centres closer. These two scalings, charge product and inverse distance, already predict the great divide between sodium chloride at 787 kilojoules per mole and magnesium oxide near 3795.\n\nThe practical stakes are real. Lattice enthalpy enters Born-Haber cycles that predict whether a proposed compound can exist. It enters solubility arguments, where lattice cost competes with hydration gain. It enters the design of ionic liquids, battery electrolytes and energetic salts, where a first estimate guides synthesis priorities. A model that is accurate to a few percent for genuinely ionic solids, and that fails loudly for covalent ones, is therefore more useful than a black box of unknown domain. Mapping that domain is the objective of this paper.\n\nEleven salts were chosen to stress the model in different directions. Four alkali halides test the classic monovalent case across a wide radius range. Four alkaline-earth oxides test divalent ions with the same rock-salt structure. Calcium fluoride tests a three-ion formula unit with fluorite stoichiometry. Zinc sulfide and silver chloride test the boundary where polarisation and covalency undermine the ionic picture. Comparing all eleven against Born-Haber reference values exposes systematic patterns that a single worked example, usually sodium chloride, conceals.\n\nA novel aspect of the audit is its refusal to tune the constant. Many presentations quietly choose the prefactor that flatters their example. Here one standard form, with prefactor 120200 and repulsion length 34.5 picometres, is applied unchanged to every salt. The resulting errors are therefore properties of the model and the radii, not of selective calibration. Where the equation succeeds, the success is earned. Where it fails by 11 or 22 percent, the failure points at physics the ionic model omits.\n\nSign convention deserves an early warning, because the literature is split. Lattice formation enthalpy, for gaseous ions forming the solid, is negative. Lattice dissociation enthalpy, for the solid separating into gaseous ions, is positive. Tables here report magnitudes, so that larger numbers always mean a more strongly bound crystal. Every comparison uses the same convention for model and reference. Readers who prefer signed values may attach a minus sign throughout without changing any conclusion.\n\nBorn-Haber cycles deserve a sentence of their own, because they supply the reference values used here. A cycle decomposes formation of a salt from its elements into atomisation, ionisation, electron attachment and lattice formation steps. Every step except lattice formation can be measured or tabulated independently. Closing the cycle therefore yields lattice enthalpy as the balancing term [2]. The method is only as good as its weakest input, historically the electron affinity of oxygen or the second ionisation energies. Modern values are precise enough that reference lattice enthalpies for simple salts are trusted within a few kilojoules per mole. Model errors of 40 kilojoules per mole, as seen for sodium chloride here, cannot be blamed on the cycle.\n\nThere is also a historical reason the equation matters. Kapustinskii worked in an era when crystal structures were laborious to determine and many salts were uncharacterised [1]. A structure-free estimate let thermochemists predict stability, guide synthesis and detect anomalous bonding with pencil arithmetic. Computational chemistry has since changed the cost balance, but not eliminated the need. Screening thousands of candidate compositions still rewards a formula that costs microseconds and explains itself. The audit below therefore speaks to current practice, not only to the history of inorganic chemistry.\n\nA reader may ask why a 1956 equation deserves a fresh audit when electronic-structure codes are ubiquitous. The answer is scale and transparency. A density-functional calculation on one hypothetical salt costs minutes to hours and returns a number whose error depends on functional choice. The Kapustinskii estimate costs nothing and returns a number whose error pattern, once calibrated by family, is known in advance. In early screening, where thousands of compositions compete and most will be discarded, the cheap transparent estimate is the rational first filter. Expensive accuracy belongs on the shortlist that survives it.\n\nThe salts chosen also span the periodic table in a deliberate pattern. Lithium to caesium descends group 1, magnesium to barium descends group 2, and fluoride, oxide, chloride and sulfide cross groups 16 and 17. Trends down a group therefore appear twice, once at each charge level, letting the reader separate size effects from charge effects. Zinc and silver, both with filled d shells, stand outside the main-group pattern as the covalency test. A smaller set would have been easier to present and weaker as evidence. Eleven salts is the smallest set that varies charge, size, ion count and polarisability independently."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The starting point is the Born-Mayer picture of an ionic crystal [3]. Each ion is treated as a charged sphere. Coulomb attraction between opposite charges provides the cohesive energy, summed over the whole lattice through the Madelung constant. Exponential repulsion between overlapping closed shells provides the restoring force at short range. Minimising the total energy with respect to spacing gives the Born-Mayer equation, in which lattice energy scales with charge product over equilibrium distance, reduced by a repulsion factor of one minus rho over r nought [2]. The softness length rho is near 34.5 picometres for many salts.\n\nKapustinskii observed that the Madelung constant per ion varies surprisingly little between common structures [1]. Rock salt, caesium chloride, fluorite and rutile arrangements give values per ion within roughly ten percent of one another. Replacing the structure-specific constant by an average proportional to the number of ions per formula unit therefore sacrifices little accuracy. Simultaneously, the equilibrium distance is replaced by the sum of tabulated ionic radii. The crystal structure drops out of the equation entirely. What remains is a formula driven by charge, ion count and size.\n\nIonic radii are themselves model quantities, and their provenance matters. The radii used here follow the revised effective ionic radii systematised by Shannon from interatomic distances in halides and chalcogenides [4]. A radius depends on coordination number, because an ion surrounded by eight neighbours sits farther from each than an ion surrounded by four. It also depends on spin state for transition metals. Quoting a Kapustinskii result without stating which radii were used is therefore incomplete. Two honest calculations can differ by several percent through radius choice alone, before any physics is disputed.\n\nCharge product is the dominant scaling. Moving from a monovalent salt such as sodium chloride to a divalent oxide such as magnesium oxide multiplies the charge product by four. The radius sum shrinks at the same time, from 283 to 212 picometres in the present data. Both effects deepen the well, and together they explain a lattice enthalpy roughly five times larger. This is why oxides and nitrides are refractory, why doubly charged ions hydrate so strongly, and why the ionic model must be handled carefully whenever charges exceed one. Small errors in radius are amplified by the large prefactor.\n\nThermochemical radii extend the method to complex ions. Polyatomic ions such as sulfate, nitrate or ammonium have no single spherical radius from crystallography, yet salts containing them still need lattice estimates. Jenkins and co-workers derived radii for hundreds of complex ions by correlating lattice energies with formula-unit volumes [5]. Inserting such a radius into the Kapustinskii equation treats the complex ion as an effective sphere. The approximation is crude in shape but often accurate in energy, because electrostatics at lattice scale cares mainly about charge and volume.\n\nVolume-based methods offer a complementary route. Glasser and Jenkins showed that lattice potential energy correlates strongly with unit-cell volume and ionic strength, with no empirical constants in the limiting relation [6]. Where a unit cell is known but ionic radii are doubtful, volume methods can outperform Kapustinskii estimates. Where neither structure nor cell is known, radii are usually the only available input, and Kapustinskii remains the tool of choice. The two approaches agree closely for well-behaved ionic solids, which cross-validates both.\n\nThe ionic model has a known enemy, and its name is polarisation. A small, highly charged cation distorts the electron cloud of a large, soft anion. Electron density shifts toward the cation, introducing covalent character that pure electrostatics misses. Fajans rules summarise the trend. Covalency grows with cation charge density and anion polarisability, and it is stronger for cations with filled d shells, such as silver ion, than for noble-gas-configuration cations of similar size. The extra stabilisation from covalency makes real lattice enthalpies larger in magnitude than Kapustinskii predictions, so the model errs low, exactly as zinc sulfide and silver chloride will show.\n\nModern approaches attack the same quantity from electronic structure. A Fukui-potential model derived from conceptual density functional theory correlates lattice energies across alkali halides and even partly covalent solids [7]. Machine-learning models using geometric invariants of crystal structures predict lattice energies to within a few kilojoules per mole on large datasets [8]. These methods are more accurate where their inputs exist. They also demand structures, training data or quantum calculations. The Kapustinskii equation survives because it answers a different question, namely what can be estimated from radii and charges alone, in seconds, for a compound that may not yet exist.\n\nThe repulsion term repays attention. Without it, Coulomb attraction alone would collapse the crystal to zero spacing. With an exponential repulsion of softness length near 34.5 picometres, the energy minimum sits where attraction and repulsion balance [3]. The factor one minus rho over radius sum typically removes 10 to 16 percent of the pure Coulomb value in the present salts. For lithium fluoride, with sum 209 picometres, the factor is 0.835. For caesium chloride, with sum 348 picometres, it is 0.901. Small ions thus pay a larger fractional repulsion penalty, which tempers the naive inverse-distance scaling. Ignoring the factor overbinds small-ion salts most, distorting family trends.\n\nDispersion forces add a smaller attraction that the classical model omits. Between large, polarisable ions, fluctuating dipoles contribute a few percent of lattice binding. The omission helps explain why alkali chlorides, with big chloride ions, are underbound by the equation while compact oxides are not. Born and Mayer included van der Waals terms in their refined lattice theory for exactly this reason [3]. A structure-free equation cannot know the dispersion sum for an unknown lattice, so it absorbs an average into its prefactor. Families that deviate from that average inherit a systematic error, visible here as the uniform alkali-halide shortfall.\n\nTemperature separates lattice potential energy from lattice enthalpy, a distinction the equation glosses over. The electrostatic sum gives a static-lattice potential energy at zero kelvin. Enthalpy at room temperature adds thermal and pressure-volume corrections of a few kilojoules per mole. For sodium chloride the correction is small beside 787 kilojoules per mole. For precise Born-Haber work it is not negligible, and careful compilations state which quantity they tabulate. The present audit compares magnitudes at the level where thermal corrections sit inside the family error bars. Users needing better than 1 percent must attend to this distinction explicitly.\n\nRadius ratio rules connect geometry to the same radii. A cation much smaller than its anion cannot touch all neighbours in a high-coordination site, so lower coordination is favoured. The boundary ratios, near 0.414 for octahedral and 0.732 for cubic coordination, come from hard-sphere geometry. Real structures obey them loosely, because ions are not hard spheres and covalency distorts the picture. Zinc sulfide, with radius ratio near 0.40, adopts tetrahedral coordination as the rule suggests. Caesium chloride, with ratio near 0.92, adopts cubic coordination. The Kapustinskii equation sidesteps these choices by averaging the Madelung geometry, which is precisely why it remains usable when the structure is unknown."
+    },
+    {
+      "title": "Method",
+      "text": "The calculation used one fixed form of the Kapustinskii equation for every salt. The magnitude of lattice enthalpy equals 120200 times nu times the absolute charge product, divided by the radius sum in picometres, multiplied by one minus 34.5 over the radius sum. Here nu is the number of ions per formula unit, so nu equals 2 for sodium chloride and 3 for calcium fluoride. No constant was adjusted per salt, per family or per charge. That discipline is what makes the error pattern interpretable.\n\nRadii were six-coordinate values in picometres, chosen for consistency across the set. Cation radii were lithium 76, sodium 102, potassium 138, caesium 167, magnesium 72, calcium 100, strontium 118, barium 135, zinc 74 and silver 115. Anion radii were fluoride 133, chloride 181, oxide 140 and sulfide 184. These are standard effective ionic radii of the Shannon type [4]. Caesium chloride actually adopts eight-coordination and zinc sulfide four-coordination, so their six-coordinate radii introduce a deliberate, stated inconsistency. Its size can be judged from the results, since both salts still land within the family error pattern or fail for identifiable chemical reasons.\n\nReference values were Born-Haber lattice enthalpy magnitudes from standard thermochemical compilations, as reproduced in physical chemistry and inorganic texts [2]. Sodium chloride was taken as 787, potassium chloride 715, lithium fluoride 1036 and caesium chloride 657 kilojoules per mole. The oxides were magnesium oxide 3795, calcium oxide 3414, strontium oxide 3217 and barium oxide 3054. Calcium fluoride was 2630, zinc sulfide 3619 and silver chloride 915. These references carry their own uncertainties, inherited from electron affinities and formation enthalpies in the cycles, typically a few kilojoules per mole for simple salts and more for oxides.\n\nError was defined as model minus reference, divided by reference, expressed in percent. Negative error means the ionic model underbinds the crystal. That direction is expected when covalency adds stabilisation the model omits. Positive error would mean overbinding, pointing instead to radius choices that are too small or to reference-cycle problems. Keeping the sign, rather than reporting absolute error only, preserves the chemical diagnosis. A model that is 6 percent low for every alkali halide is telling a different story from one that scatters randomly around zero.\n\nSalt selection followed explicit criteria. Each family had to vary one factor at a time where possible. The alkali halides vary radius sum at fixed charge. The oxides vary cation radius at fixed charge and structure. Calcium fluoride changes ion count and charge balance together, testing the nu factor. Zinc sulfide and silver chloride introduce polarisable anions and d-shell cations, testing covalency. Salts with complex ions were excluded, because thermochemical radii would add a second approximation on top of the first. The aim was to audit the core equation, not its extensions.\n\nSensitivity was checked analytically. Because lattice magnitude scales roughly as inverse radius sum, a 5 picometre error in a 250 picometre sum shifts the result by about 2 percent. The repulsion factor partly compensates, since a larger sum also reduces the subtraction term. Charge errors are not a matter of degree. Misassigning an oxidation state changes the charge product by a factor, not a percent. The audit therefore treats radii as the main numerical uncertainty and covalency as the main physical one.\n\nThe analysis procedure followed a fixed protocol so that another worker could reproduce every number. Step one was data selection, applying the inclusion criteria described above and the exclusion of complex-ion salts. Step two was source checking, in which each radius and reference value was compared across at least two compilations before adoption. Step three was computation, evaluating the equation once per salt with no per-salt adjustment. Step four was comparison, forming signed percentage errors against the Born-Haber sample. Step five was review of outliers, asking whether each large residual had a chemical explanation or indicated an input mistake. This method mirrors how the equation should be used in screening practice.\n\nA second sensitivity analysis varied the prefactor. Using 121400 instead of 120200 raises every estimate by almost exactly 1 percent. Alkali-halide errors would move from about minus 6 percent to about minus 5 percent. Oxide errors would move from near zero to about plus 1 percent. Silver chloride would remain near minus 21 percent. The ranking of families and the covalency diagnosis are therefore insensitive to the prefactor dispute. What changes is only which family looks perfectly calibrated, a reminder that a single constant cannot flatter every chemistry at once.\n\nReproducibility was treated as part of the result. Every radius, reference value and constant needed to regenerate Tables 1 and 2 appears in the text. A reader with a hand calculator can verify any entry in under a minute. That verifiability is a scientific virtue that larger models often sacrifice. It also means disagreements can be localised. If a reader prefers eight-coordinate radii for caesium chloride, the affected entry changes in isolation, and the family conclusions can be retested immediately.\n\nNo fitting was performed, and that choice needs defence. Fitting the prefactor to the eleven salts would minimise average error while destroying the audit's purpose. The fitted constant would absorb covalency failures into a compromise that serves no family well. Keeping the literature constant fixed preserves comparability with published estimates. It also keeps the error pattern attributable to chemistry. A model audit that tunes away its own failures reports calibration, not validity.\n\nArithmetic was carried at full precision and rounded only for display. Lattice magnitudes appear as whole kilojoules per mole, radius sums as whole picometres and errors to one decimal place. Rounding at display stage cannot move any family conclusion, since the smallest chemically interesting gap, between oxide and alkali-halide behaviour, exceeds five percentage points. Readers reproducing the tables may obtain values differing by one unit in the last place if they round intermediate steps. Such differences are immaterial beside the effects discussed."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 shows the two well-behaved families. Among alkali halides, Kapustinskii magnitudes fall from 960 kilojoules per mole for lithium fluoride to 746 for sodium chloride, 672 for potassium chloride and 622 for caesium chloride. The trend tracks radius sum exactly as the equation intends. Lithium fluoride, with the smallest sum at 209 picometres, binds strongest. Caesium chloride, at 348 picometres, binds weakest. Against Born-Haber references, every alkali halide is underestimated, by 7.3 percent for lithium fluoride and by 5.2 to 6.0 percent for the chlorides. The bias is systematic, not random.\n\nThat systematic shortfall has a mundane partial explanation. The chosen prefactor, 120200, sits at the conservative end of values used in textbooks, some of which use about 121400. Raising the prefactor by 1 percent would trim each alkali-halide error by about one point. It would not erase a 5 to 7 percent gap. The remainder reflects real physics that the averaged Madelung constant and spherical-ion picture smooth away, including dispersion attraction between large polarisable ions and the detailed repulsion behaviour that Born and Mayer modelled with structure-specific data [3]. A structure-free equation pays a few percent for its freedom.\n\nThe oxides tell a strikingly different story. Magnesium oxide is predicted at 3798 against a reference of 3795 kilojoules per mole, an error of plus 0.1 percent. Calcium oxide errs by plus 0.5 percent, strontium oxide by plus 0.4 and barium oxide by plus 0.1. Four salts, spanning radius sums from 212 to 275 picometres, land within half a percent. For hard divalent ions in the rock-salt structure, the averaged Madelung constant and Shannon radii conspire to near perfection. Anyone estimating an unknown alkaline-earth oxide lattice enthalpy with this equation is on firm ground.\n\nWhy do oxides succeed where alkali halides fall short? Part of the answer is error cancellation. The same prefactor that underbinds monovalent salts is multiplied by a charge product of four for oxides, so any fractional shortfall should persist, yet it vanishes. The difference must lie in the radii and the repulsion term. Oxide radii from crystallography may be effectively slightly small for this formula, compensating the conservative prefactor. Dispersion, which adds binding for large chloride ions, matters less for compact oxide. The lesson is that Kapustinskii accuracy is family-dependent. Quoting a single percentage accuracy for the equation, without naming the family, is misleading.\n\nCalcium fluoride extends the success to a three-ion formula. With nu equal to 3, charge product 2 and radius sum 233 picometres, the equation gives 2637 against a reference of 2630 kilojoules per mole, an error of plus 0.3 percent. The nu factor is doing real work here. Omitting it, as careless applications sometimes do, would understate the lattice enthalpy by a third. Fluorite stoichiometry also reminds the reader that coordination differs between cation and anion sites. Effective radii absorb that asymmetry well enough for energetics, even though a structural description would need more detail.\n\nTable 2 then shows the boundary of the ionic world. Zinc sulfide is predicted at 3229 against a reference of 3619 kilojoules per mole, an error of minus 10.8 percent. The radius sum, 258 picometres, equals that of strontium oxide, and the charges match, so the equation returns the identical number for both salts. Reality disagrees by about 400 kilojoules per mole. Sulfide is large and polarisable, zinc ion is small with a filled d shell, and the zinc-blende structure is tetrahedral and directional. Covalent stabilisation, invisible to the model, supplies the missing binding.\n\nSilver chloride fails more dramatically. The equation gives 718 against a reference of 915 kilojoules per mole, an error of minus 21.5 percent. Silver ion has a filled 4d shell that shields poorly, making it strongly polarising for its size. Chloride is polarisable. The result is substantial covalent character in a salt that crystallises, deceptively, in the rock-salt structure like sodium chloride. Structure alone would not warn the user. The Kapustinskii shortfall itself is the warning, quantifying covalency as roughly 197 kilojoules per mole of extra binding beyond the ionic estimate.\n\nThis diagnostic use may be the equation's most valuable modern role. A large negative deviation from Born-Haber values flags covalency, just as Fajans rules predict qualitatively. Modern electronic-structure models confirm that partly covalent solids need descriptors beyond charge and radius, whether Fukui potentials [7] or learned geometric features [8]. The Kapustinskii residual provides a cheap first screen. Salts whose residuals exceed about 10 percent deserve electronic-structure treatment before their energetics are trusted in a cycle.\n\nPractical guidance follows. For hard ions with noble-gas configurations, expect errors within about 7 percent, and within 1 percent for divalent oxides and fluorides with the present constants. For salts of silver, copper, zinc, cadmium, mercury or lead, and for sulfides, iodides and other soft anions, expect underbinding and treat the estimate as a lower bound on magnitude. For complex ions, use thermochemical radii [5] or volume-based relations [6] and widen the uncertainty accordingly. Always state radii, coordination and sign convention, because those choices move the answer as surely as the equation does.\n\nA worked screening example shows the value. Suppose a proposed magnesium sulfide phase is considered for a battery electrode, with no crystal structure yet known. Magnesium radius 72 and sulfide radius 184 give a sum of 256 picometres, charge product 4 and nu 2. The equation returns about 3250 kilojoules per mole. The zinc sulfide result warns that sulfide covalency will add binding beyond this, perhaps 5 to 10 percent, while the oxide results suggest the ionic part is sound. A synthesis team thus obtains not just a number, but a number with a chemically reasoned uncertainty band, in under a minute.\n\nSolubility provides an independent arena where these numbers must perform. Dissolving sodium chloride costs about 787 kilojoules per mole of lattice enthalpy and gains a comparable sum from hydration of sodium and chloride ions. The near cancellation leaves a small positive enthalpy of solution, and entropy completes the dissolution. For magnesium oxide, lattice cost near 3795 kilojoules per mole overwhelms hydration gains for the doubly charged ions in the solid's favour, and the oxide is effectively insoluble, reacting only slowly with water at its surface. A Kapustinskii estimate accurate to a few percent is enough to place a salt on the correct side of such arguments, because the competing terms differ by hundreds of kilojoules between families.\n\nMelting behaviour follows the same ordering, with caveats. Lithium fluoride melts near 845 degrees Celsius, sodium chloride near 801 and potassium chloride near 770, tracking the falling lattice magnitudes in Table 1. Magnesium oxide melts near 2852 degrees Celsius, consistent with its fivefold lattice enthalpy. Melting does not fully separate ions, so the correlation is qualitative rather than proportional. Still, a screening estimate that ranks candidate refractory salts by Kapustinskii magnitude will rarely misorder them. The equation captures the dominant electrostatic term, and melting, hardness and thermal expansion all answer partly to that term.\n\nThe caesium chloride case tests coordination honesty. Its structure is eight-coordinate, yet six-coordinate radii were used for consistency. Eight-coordinate radii are larger, which would lower the estimate further and worsen the minus 5.3 percent error. The apparent adequacy of the present number therefore involves cancellation between radius choice and prefactor conservatism. This is not a flaw in the audit. It is a demonstration that reported accuracy can hide compensating choices, and that stating radii is essential for anyone reusing the result. A calculation with eight-coordinate radii and a larger prefactor could land at the same value by a cleaner route.\n\nComparing the two failure cases sharpens the covalency scale. Zinc sulfide misses by 390 kilojoules per mole on a divalent lattice. Silver chloride misses by 197 kilojoules per mole on a monovalent lattice. In percentage terms silver chloride is worse, at 21.5 against 10.8 percent. In absolute terms zinc sulfide hides more extra binding. Both statements are true, and which matters depends on the application. A Born-Haber prediction of formation enthalpy cares about absolute error. A classification of bonding character cares about percentage deviation from the ionic baseline. Reporting signed errors in both units, as done here, serves both uses.\n\nHydration enthalpies mirror the lattice trend and complete the solubility picture. Magnesium ion hydration releases far more energy than sodium ion hydration, because charge density is higher. That is why magnesium salts with large, weakly binding anions dissolve readily, while magnesium oxide, pairing the same cation with a small divalent anion, does not. Lattice and hydration terms both scale with charge density, so their difference is a small residue of two large numbers. Estimating the lattice term to within a few percent is often enough to predict the sign of that residue, which is the practically decisive quantity."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Kapustinskii equation earns its longevity. From charges, ion count and ionic radii alone, it reproduced Born-Haber lattice enthalpy magnitudes within half a percent for four alkaline-earth oxides and calcium fluoride. It underestimated four alkali halides systematically by 5 to 7 percent. It failed by about 11 percent for zinc sulfide and about 22 percent for silver chloride, exactly where polarisation and covalency should undermine a purely ionic model. Accuracy is therefore a property of the chemical family, not of the equation in isolation.\n\nThree rules summarise responsible use. State the radii, their coordination and the sign convention, since magnitudes and signed enthalpies circulate side by side in the literature. Trust the estimate for hard, noble-gas-configuration ions, and treat it as a lower bound on binding for soft, polarisable combinations. Read a large negative residual as evidence of covalency, not as a calculation mistake to be averaged away. Volume-based and electronic-structure methods can then refine the cases that the simple equation flags.\n\nThe contribution of this audit is a calibrated map rather than a new formula. Eleven salts, one unchanged equation and signed errors show where structure-free estimation is quantitative, where it is approximate, and where its failure becomes the most interesting result. A crystal structure is valuable information. This analysis shows how much thermochemistry can be done, honestly, before that information arrives.\n\nLimitations should be kept in view. Reference Born-Haber values carry uncertainties from electron affinities and formation enthalpies, especially for oxides and sulfides. Radii are effective quantities that absorb coordination, covalency and thermal motion into a single length. The equation assumes spherical, fully charged ions and an average Madelung geometry. None of these assumptions is exactly true for any real salt. The audit shows they are jointly good enough for hard ionic solids and jointly inadequate where covalency is strong. Extending the same protocol to complex-ion salts, using thermochemical radii [5], and to high-pressure phases, where coordination changes with compression, would test the boundaries further. Until then, the calibrated family errors reported here give users an honest uncertainty to attach to a one-line estimate.\n\nThe broader lesson extends beyond lattice enthalpy. Simple models with stated domains remain indispensable in a computational age, provided their errors are calibrated rather than assumed. The Kapustinskii equation, audited family by family, tells a user not only what a lattice enthalpy probably is, but also how much to trust the estimate and what a large deviation would mean chemically. That combination of number, uncertainty and diagnosis is the standard every screening tool should meet. Radii and charges, honestly handled, still carry a surprising amount of thermochemistry.\n\nFor teaching, the audit offers a compact exercise with a real payoff. Students compute eleven lattice enthalpies from one equation, plot signed error against radius sum, and watch three regimes separate. Oxides cluster near zero. Alkali halides sit in a band below zero. Zinc sulfide and silver chloride fall away from the band. The plot teaches electrostatics, Fajans rules and model criticism in a single figure. Few textbook exercises connect a formula, a trend and a failure mode so cleanly, which may explain why this equation has survived in curricula for seventy years.\n\nOne sentence carries the whole audit. Charge sets the scale, radius sets the trend, and covalency sets the limit of the ionic model. A user who remembers that sentence, and the family errors behind it, will apply the Kapustinskii equation neither too timidly nor too boldly. That calibrated confidence, more than any single number in the tables, is what a structure-free estimate should deliver."
+    }
+  ],
+  "slug": "kapustinskii-lattice-enthalpy-ionic-radii-charge-covalency-limits",
+  "tables": [
+    {
+      "caption": "Table 1. Kapustinskii lattice enthalpy magnitudes for alkali halides and oxides",
+      "rows": [
+        [
+          "Salt",
+          "Radius sum pm",
+          "Kapustinskii kJ/mol",
+          "Born-Haber kJ/mol",
+          "Error percent"
+        ],
+        [
+          "LiF",
+          "209",
+          "960",
+          "1036",
+          "-7.3"
+        ],
+        [
+          "NaCl",
+          "283",
+          "746",
+          "787",
+          "-5.2"
+        ],
+        [
+          "KCl",
+          "319",
+          "672",
+          "715",
+          "-6.0"
+        ],
+        [
+          "CsCl",
+          "348",
+          "622",
+          "657",
+          "-5.3"
+        ],
+        [
+          "MgO",
+          "212",
+          "3798",
+          "3795",
+          "+0.1"
+        ],
+        [
+          "CaO",
+          "240",
+          "3431",
+          "3414",
+          "+0.5"
+        ],
+        [
+          "SrO",
+          "258",
+          "3229",
+          "3217",
+          "+0.4"
+        ],
+        [
+          "BaO",
+          "275",
+          "3058",
+          "3054",
+          "+0.1"
+        ]
+      ],
+      "source": "Author calculation with six-coordinate ionic radii stated in the text; reference values are Born-Haber magnitudes"
+    },
+    {
+      "caption": "Table 2. Beyond simple salts: fluorite stoichiometry and covalent failure cases",
+      "rows": [
+        [
+          "Salt",
+          "Ions per formula nu",
+          "Radius sum pm",
+          "Kapustinskii kJ/mol",
+          "Born-Haber kJ/mol",
+          "Error percent"
+        ],
+        [
+          "CaF2",
+          "3",
+          "233",
+          "2637",
+          "2630",
+          "+0.3"
+        ],
+        [
+          "ZnS",
+          "2",
+          "258",
+          "3229",
+          "3619",
+          "-10.8"
+        ],
+        [
+          "AgCl",
+          "2",
+          "296",
+          "718",
+          "915",
+          "-21.5"
+        ]
+      ],
+      "source": "Author calculation as in Table 1, with nu equal to 3 for calcium fluoride"
+    }
+  ],
+  "title": "Lattice enthalpy without a crystal structure: the Kapustinskii equation, ionic radii and the covalency limit"
+}
