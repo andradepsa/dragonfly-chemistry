@@ -1,0 +1,230 @@
+{
+  "abstract": "Objective: This study shows how the Randles-Sevcik equation converts cyclic voltammetry peak currents into diffusion coefficients, electrode areas and mechanistic diagnostics, and where that conversion fails. Method: Peak currents were computed for a one-electron reversible couple at a 3 millimetre disk electrode with diffusion coefficient 7.6 times ten to the minus six square centimetres per second and concentration one millimole per litre, across scan rates from 0.01 to 1 volt per second, with variations in diffusion coefficient and electron number. Results: Peak current rose from 5.2 to 52.4 microamperes across the scan-rate range, scaling with the square root of scan rate, while tripling electron number raised it about fivefold through the n to the three-halves factor. Reversible peak separation was about 59 millivolts for one electron. Conclusion: Square-root scaling, peak separation and peak-current ratio jointly diagnose diffusion control, adsorption and slow kinetics, provided area, resistance and boundary conditions are reported honestly.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Electrochemistry",
+    "Analytical chemistry",
+    "Chemical kinetics"
+  ],
+  "declarations": {
+    "author_contributions": "The author performed the Randles-Sevcik calculations, built the peak-current tables, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All equations, adopted parameters, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational electrochemistry analysis.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "i_p=2.69\\times10^{5}\\,n^{3/2}AD^{1/2}Cv^{1/2}\\qquad (25^{\\circ}\\mathrm{C},\\ i_p\\ \\mathrm{in\\ A},\\ A\\ \\mathrm{in\\ cm^2},\\ D\\ \\mathrm{in\\ cm^2\\,s^{-1}},\\ C\\ \\mathrm{in\\ mol\\,cm^{-3}},\\ v\\ \\mathrm{in\\ V\\,s^{-1}})",
+    "\\Delta E_p\\approx\\frac{59.16}{n}\\ \\mathrm{mV},\\qquad i_p\\propto v^{1/2}\\ \\mathrm{(diffusion)},\\qquad i_p\\propto v\\ \\mathrm{(adsorbed\\ species)}"
+  ],
+  "keywords": [
+    "cyclic voltammetry",
+    "Randles-Sevcik equation",
+    "peak current",
+    "diffusion coefficient",
+    "reversibility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:06:00Z",
+  "references": [
+    {
+      "authors": "Nicholson, Richard S.; Shain, Irving",
+      "database": "acs publications",
+      "doi": "10.1021/ac60210a007",
+      "source": "Analytical Chemistry",
+      "title": "Theory of Stationary Electrode Polarography. Single Scan and Cyclic Methods Applied to Reversible, Irreversible, and Kinetic Systems",
+      "url": "https://doi.org/10.1021/ac60210a007",
+      "year": 1964
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Pajkossy, Tamás; Ceblin, Maximilian Urs; Mészáros, Gábor",
+      "database": "elsevier",
+      "doi": "10.1016/j.jelechem.2021.115655",
+      "source": "Journal of Electroanalytical Chemistry",
+      "title": "Dynamic electrochemical impedance spectroscopy for the charge transfer rate measurement of the ferro/ferricyanide redox couple on gold",
+      "url": "https://doi.org/10.1016/j.jelechem.2021.115655",
+      "year": 2021
+    },
+    {
+      "authors": "Voiry, Damien; Chhowalla, Manish; Gogotsi, Yury; Kotov, Nicholas A.; Li, Yan; Penner, Reginald M.; Schaak, Raymond E.; Weiss, Paul S.",
+      "database": "acs publications",
+      "doi": "10.1021/acsnano.8b07700",
+      "source": "ACS Nano",
+      "title": "Best Practices for Reporting Electrocatalytic Performance of Nanomaterials",
+      "url": "https://doi.org/10.1021/acsnano.8b07700",
+      "year": 2018
+    },
+    {
+      "authors": "Santos, Rafael S.; Felipe, Luiz F. Z.; Meloni, Gabriel N.",
+      "database": "acs publications",
+      "doi": "",
+      "source": "ACS Electrochemistry",
+      "title": "Theory in Practice: Testing the Limits of the Randles-Sevcik Equation",
+      "url": "https://pubs.acs.org/aeclc7/article/2/2/478/5105165/Theory-in-Practice-Testing-the-Limits-of-the",
+      "year": 2026
+    },
+    {
+      "authors": "Coelho, Dyovani; Luiz, Giuliana M.; Machado, Sergio A. S.",
+      "database": "scielo",
+      "doi": "10.21577/0103-5053.20210080",
+      "source": "Journal of the Brazilian Chemical Society",
+      "title": "Estimating the Electrochemically Active Area: Revisiting a Basic Concept in Electrochemistry",
+      "url": "https://doi.org/10.21577/0103-5053.20210080",
+      "year": 2021
+    },
+    {
+      "authors": "Granger, M. C.; Swain, G. M.",
+      "database": "iop publishing",
+      "doi": "10.1149/1.1392673",
+      "source": "Journal of The Electrochemical Society",
+      "title": "The influence of surface interactions on the reversibility of ferri/ferrocyanide at boron-doped diamond thin-film electrodes",
+      "url": "https://doi.org/10.1149/1.1392673",
+      "year": 1999
+    },
+    {
+      "authors": "Bettio, Guilherme; Okumura, Leonardo L.; Silva, Renê C.; Silva, Tiago A.",
+      "database": "scielo",
+      "doi": "10.21577/0103-5053.20230162",
+      "source": "Journal of the Brazilian Chemical Society",
+      "title": "Development of an Electroanalytical Method for Ronidazole Determination in Environmental and Food Matrices Using Boron-Doped Diamond Electrode",
+      "url": "https://doi.org/10.21577/0103-5053.20230162",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Cyclic voltammetry is the electrochemist's stethoscope. Sweep the potential of a working electrode linearly, reverse the sweep, and record the current. Peaks appear where a redox couple reacts. Their positions report formal potentials. Their separation reports kinetics. Their heights report how fast molecules arrive at the surface. Few techniques extract so much mechanism from so simple an experiment, which is why Nicholson and Shain's theory of stationary electrode polarography remains a foundation of the field [1].\n\nThe Randles-Sevcik equation is the quantitative heart of that reading. For a reversible, diffusion-controlled couple at a planar electrode, peak current is proportional to electrode area, concentration, the square root of the diffusion coefficient and the square root of scan rate. It also carries a striking electron-number factor, n to the power three halves. At 25 degrees Celsius the constants collapse into the familiar prefactor 2.69 times ten to the fifth, provided units are handled exactly as specified. Most misuse of the equation begins with units, not with theory.\n\nWhy does a peak form at all? As potential approaches the formal potential, surface concentrations follow the Nernst equation and current rises. Continued sweeping depletes reactant near the electrode faster than diffusion replenishes it. The diffusion layer thickens, flux falls, and current passes through a maximum even though driving force still increases. The peak is therefore a transport signature, not a thermodynamic one. Its height encodes diffusion, and its shape encodes the competition between electron transfer and mass transport [2].\n\nFerricyanide and ferrocyanide form the classic test couple. The reaction transfers one electron, is chemically stable, and is fast on clean metal surfaces. It is so familiar that it serves as a laboratory shibboleth for electrode quality. Yet even this couple is not unconditionally reversible. Charge-transfer rates depend on electrode material, surface preparation, supporting electrolyte cations and inhibiting films [3]. A peak separation far above 59 millivolts for ferricyanide usually indicts the surface or the cell, not the molecule.\n\nThis paper computes a baseline case in full and uses it to teach the diagnostics. A three-millimetre disk, one millimole per litre of a one-electron couple, and a ferricyanide-like diffusion coefficient give peak currents from about 5 to 52 microamperes as scan rate rises from 0.01 to 1 volt per second. Variations in diffusion coefficient and electron number show the equation's sensitivities. The objective is a quantitative map from voltammogram features to mechanism, with explicit boundary conditions. The contribution is to treat peak height, separation, ratio and scan-rate scaling as one diagnostic system rather than four isolated rules.\n\nThe stakes extend beyond teaching. Electroanalytical methods quantify drugs, pollutants and metabolites from peak currents, so a misread scaling law becomes a wrong concentration. Electrocatalysis papers normalise currents by electrochemically active area, often estimated from a redox probe through this same equation, so area errors propagate into claimed catalytic activity. Best-practice guidance for reporting electrocatalytic performance stresses exactly such normalisation honesty [4]. A equation this central deserves to be used with its assumptions attached.\n\nThree questions organise the analysis. First, how large should a peak be for stated area, concentration, diffusion coefficient and scan rate? Second, which scalings distinguish diffusion control from adsorption and thin-layer behaviour? Third, which distortions signal slow kinetics, uncompensated resistance, coupled chemistry or a failing boundary condition such as radial diffusion at small electrodes? Recent systematic testing of the equation's limits shows deviations exceeding 100 percent for small electrodes at slow scan rates, where radial diffusion and convection intrude [5]. Knowing where the equation stops is part of knowing the equation.\n\nA laboratory scene shows why prediction matters. A researcher modifies an electrode with a nanomaterial, records a ferricyanide voltammogram, and finds peak current doubled. Celebration follows, attributed to catalytic enhancement. But ferricyanide is an outer-sphere probe whose peak reports area and diffusion, not catalysis of a target reaction. Doubling may mean rougher surface, larger effective area, adsorbed probe or changed concentration. Without the baseline prediction and scaling tests, the claim is unfounded. With them, the same data become a useful area diagnostic. The equation protects researchers from their own enthusiasm.\n\nThe historical arc is worth recalling. Polarography at dropping mercury electrodes established diffusion-current theory. Stationary electrodes and triangular sweeps then demanded new mathematics, supplied by Randles, Sevcik and later Nicholson and Shain [1]. Modern potentiostats hide that mathematics behind software, plotting peaks at the press of a button. Convenience has outpaced understanding in many laboratories. Recovering the quantitative reading, with boundary conditions, is therefore a contemporary need rather than nostalgia. The equation is old. Its misuse is current.\n\nScope should be stated plainly. The analysis addresses soluble redox couples at macroelectrodes under diffusion control, the reference case for molecular electrochemistry. It does not model porous battery electrodes, gas diffusion electrodes or stripping analysis, although the diagnostics help recognise when those regimes intrude. That focus is a virtue. A reference case understood quantitatively is the instrument by which departures are detected. Without it, every voltammogram is merely a shape to be described in adjectives.\n\nThe baseline numbers also calibrate intuition about current scale. Tens of microamperes from a millimetre electrode and millimolar analyte is normal. Nanoamperes suggest microelectrodes or trace analyte. Milliamperes suggest large area, high concentration or catalysis. A researcher who knows the expected scale spots wiring errors, wrong ranges and unit slips immediately. Quantitative expectation is a safety net under every measurement.\n\nUnits deserve their reputation as the equation's trap. Concentration must enter in moles per cubic centimetre, not moles per litre. Area must enter in square centimetres, not square metres. Scan rate must enter in volts per second, not millivolts per second. Each slip changes the result by orders of magnitude while leaving a plausible-looking number. Writing units through the calculation, and checking the predicted scale against Table 1, catches nearly all such errors before they reach a manuscript."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theory begins with semi-infinite linear diffusion to a planar electrode. Fick's laws govern concentration profiles in solution. The Nernst equation governs surface concentrations for a reversible couple, linking their ratio to applied potential [2]. Solving the diffusion problem under a linear potential sweep gives a current function whose maximum is 0.4463 in dimensionless form. Restoring physical units yields the Randles-Sevcik equation. Nicholson and Shain extended the treatment to irreversible and kinetically coupled systems, deriving the diagnostic criteria still used to classify mechanisms [1].\n\nEach factor in the equation has a physical reading. Area scales current because a larger surface collects more flux. Concentration scales current because more reactant sustains a steeper gradient. The square root of diffusion coefficient appears because faster diffusion both supplies reactant and thickens the depleted layer, partly cancelling. The square root of scan rate appears for a mirror reason. Faster sweeping compresses the diffusion layer in time, steepening gradients and raising peak flux, but only as the square root. Doubling scan rate raises peak current by about 41 percent, never by 100 percent, for a diffusing species.\n\nThe electron-number factor, n to the three halves, combines two effects. Each molecule transfers n electrons, contributing one factor of n. The Nernstian potential scale also compresses by n, so the sweep traverses the wave faster in dimensionless terms, contributing a square root of n. Together they make multi-electron peaks disproportionately tall and narrow. A reversible two-electron peak is about 2.83 times the one-electron height at equal concentration and diffusion coefficient. A three-electron peak is about 5.20 times. Electron counting from peak height alone is therefore possible only when area, concentration and diffusion coefficient are independently known.\n\nPeak separation supplies the kinetic diagnostic. For a reversible couple at 25 degrees Celsius, anodic and cathodic peaks sit about 59 divided by n millivolts apart, independent of scan rate. The midpoint estimates the formal potential. As electron transfer slows relative to mass transport, the system becomes quasi-reversible. Peaks separate further, increasingly so at faster scan rates, and peak height falls below the reversible prediction. In the irreversible limit the return peak may vanish and peak potential shifts with logarithm of scan rate. Nicholson's working curves convert separation into a standard rate constant when diffusion coefficients are known [1].\n\nPeak-current ratio supplies the chemical diagnostic. For a stable product, reverse peak height nearly equals forward height after baseline correction. If the product reacts chemically before the reverse sweep, the return peak shrinks, especially at slow scan rates that allow time for reaction. Faster sweeping outruns the chemistry and restores the ratio. That scan-rate dependence distinguishes coupled homogeneous reactions from slow electron transfer. Catalytic regeneration produces the opposite distortion, enhancing forward current and suppressing the return peak in a characteristic plateau shape.\n\nAdsorption writes a different signature. A species confined to the surface is electrolysed completely during the sweep, so peak current scales linearly with scan rate rather than its square root. Peaks are sharper and more symmetric, and separation tends toward zero for a reversible adsorbed couple. A log-log plot of peak current against scan rate therefore gives slope near one half for diffusion and near one for adsorption. Intermediate slopes indicate mixed control, porous electrodes or thin-layer confinement. Battery and supercapacitor literature uses exactly this b-value analysis, with the same limiting slopes.\n\nSupporting electrolyte and resistance guard the boundary conditions. Excess inert electrolyte suppresses migration, so transport is by diffusion alone as the theory assumes. Uncompensated solution resistance, however, subtracts an ohmic drop from the applied potential. Peaks separate artificially, mimicking slow kinetics, and the distortion grows with current. Large electrodes, concentrated analyte and fast scans are most vulnerable. Positive-feedback compensation, careful reference placement and reporting of resistance are not refinements. They are prerequisites for kinetic claims [4].\n\nElectrode area is subtler than geometry suggests. A polished disk has a geometric area from its diameter, but microscopic roughness enlarges the true surface. Whether a diffusing redox probe sees that roughness depends on diffusion-layer thickness relative to roughness scale. Coelho and co-workers showed that ferricyanide peak currents on platinised platinum barely responded to roughness factors from about 3 to 26, because the outer-sphere probe samples a smoothed diffusion field [6]. Using such a probe to claim active area can therefore be circular or simply wrong. Area must be defined by the measurement that matches the application.\n\nSurface chemistry can dominate even a textbook couple. On boron-doped diamond, hydrogen-terminated surfaces gave ferricyanide peak separations of 60 to 80 millivolts, while anodic oxidation raised separation beyond 200 millivolts, reversibly with surface treatment [7]. The molecule did not change. The interface did. Any diagnostic reading that ignores electrode history risks attributing surface effects to molecular kinetics. Reporting pretreatment, polishing and conditioning is part of reporting the result.\n\nTemperature enters quietly through both diffusion and the Nernst factor. Diffusion coefficients in water rise roughly two percent per degree as viscosity falls. The prefactor 2.69 times ten to the fifth is specific to 25 degrees Celsius. At other temperatures the general form with RT must be used, and peak separation scales with absolute temperature. A separation of 59 millivolts at 25 degrees becomes about 54 millivolts at zero degrees for one electron. Laboratories that ignore temperature while claiming kinetic precision are measuring the weather as well as the molecule.\n\nMigration is the transport mode the theory excludes. Charged analyte in an electric field moves by migration as well as diffusion, distorting flux. Excess supporting electrolyte carries nearly all current and suppresses analyte migration to negligible levels. The usual rule is supporting electrolyte at least fifty to one hundred times analyte concentration. Without it, peak currents for charged species can be enhanced or suppressed depending on charge sign and reaction direction. Ferricyanide, triply charged, is especially sensitive. Electrolyte identity and concentration belong in every experimental section.\n\nConvection is the third transport mode, alongside diffusion and migration. Stirring, vibration, thermal gradients and density changes from electrolysis all move solution. At slow scan rates, natural convection replenishes the diffusion layer and raises current above planar prediction, contributing to the large positive deviations found in limit testing [5]. Quiet solution, thermal stability and moderate scan rates keep convection negligible. The boundary condition is experimental discipline, not a property of the equation.\n\nFormal potential and standard potential should not be conflated. The midpoint of reversible peaks gives the formal potential in the stated medium, including activity and junction effects. It shifts with electrolyte, pH for proton-coupled couples, and complexation. Comparing midpoints across media without those details invites false mechanistic claims. Separation, ratio and scaling remain the portable diagnostics.\n\nProton-coupled electron transfer adds pH as a diagnostic axis. When protons accompany electrons, formal potential shifts by about 59 millivolts per pH unit per proton-per-electron ratio at 25 degrees. Peak shape and separation may also change if proton transfer becomes rate-limiting. Quinones, nitro compounds and many catalysts live in this regime. The Randles-Sevcik height analysis still applies when the coupled transfer is fast and diffusion-controlled, but potential interpretation requires the pH dependence. Reporting buffer identity, concentration and pH is therefore mechanistic data, not recipe detail."
+    },
+    {
+      "title": "Method",
+      "text": "The study is a computational analysis built around one baseline case, varied systematically. The baseline represents a common laboratory configuration. Electrode area was 0.0707 square centimetres, corresponding to a disk of 3 millimetres diameter. Concentration was one millimole per litre, equal to one times ten to the minus six moles per cubic centimetre in the units the equation demands. Diffusion coefficient was 7.6 times ten to the minus six square centimetres per second, a ferricyanide-like value. Electron number was one and temperature 25 degrees Celsius.\n\nScan rate was varied through 0.01, 0.025, 0.05, 0.10, 0.25, 0.50 and 1.00 volts per second. That range spans slow analytical sweeps to fast mechanistic work on macroelectrodes. Peak current was computed from the Randles-Sevcik equation at each rate. The square root of scan rate is tabulated alongside, so linearity of peak current against that root can be inspected directly. A diffusion-controlled system must fall on a straight line through the origin in such a plot, after background correction.\n\nSensitivity analysis varied one parameter at a time at scan rate 0.10 volts per second. Diffusion coefficient took values 1.0, 5.0, 7.6, 10 and 20 times ten to the minus six square centimetres per second. Electron number took values one, two and three. Area and concentration were not tabulated separately because peak current is exactly proportional to each. Their effect can be read by simple scaling. Doubling either doubles every current in the tables, a linearity that calibration methods exploit.\n\nSelection criteria for literature sources matched defined roles. Nicholson and Shain supplied the theoretical framework and diagnostics [1]. A physical chemistry text supplied diffusion and Nernst background [2]. Ferricyanide kinetics work supplied the caution that reversibility is conditional [3]. Active-area research supplied the roughness critique [6]. An electroanalytical application supplied a real irreversible system with scan-rate study and diffusion coefficient determination [8]. Reporting guidance supplied normalisation standards [4]. Limit-testing work supplied boundary-condition failures [5]. Surface-interaction work supplied the electrode-history warning [7].\n\nThe analysis protocol followed five steps. First, units and baseline parameters were fixed in writing. Second, the scan-rate table was computed and checked for square-root scaling. Third, sensitivity tables were computed and checked against analytic ratios, including two to the three halves for electron number. Fourth, diagnostics were assembled into a decision sequence. Fifth, each diagnostic was compared with a literature case where it succeeds or fails. This procedure mirrors competent voltammetric practice, in which prediction precedes interpretation.\n\nExclusions were deliberate. Digital simulation of quasi-reversible and coupled mechanisms was not performed, because analytic diagnostics answer the questions posed. Microelectrode steady-state theory was discussed only as a boundary condition. Capacitive background was treated qualitatively, since its magnitude depends on electrode material and roughness. These exclusions keep the map usable at the bench, where the first need is to know what peak height and separation to expect before invoking simulation software.\n\nUncertainty was assessed by propagation. Peak current depends on area and concentration linearly, and on diffusion coefficient and scan rate as square roots. A 10 percent error in diffusion coefficient therefore causes only about 5 percent error in predicted current. Conversely, extracting diffusion coefficient from peak current doubles relative errors from area or concentration. A 5 percent area error becomes a 10 percent diffusion-coefficient error. That asymmetry should govern reporting. Diffusion coefficients from voltammetry deserve uncertainty statements that include area calibration, not only fit precision.\n\nBaseline correction conventions were fixed for interpretation. Peak current means height above the extrapolated background or charging baseline, not height above zero current. Peak separation means anodic minus cathodic peak potential. Peak-current ratio means reverse divided by forward height, each baseline-corrected. These conventions matter because uncorrected ratios systematically deviate from one even for ideal couples. Nicholson and Shain's diagnostics assume corrected values [1]. Reporting the correction method is therefore part of reporting the diagnostic.\n\nNumerical checks verified the tables. Quadrupling scan rate from 0.025 to 0.10 doubled peak current from 8.3 to 16.6 microamperes, as square-root scaling requires. Raising diffusion coefficient fourfold, from 5.0 to 20 times ten to the minus six, doubled current from 13.4 to 26.9. Electron-number ratios matched two and three to the three-halves powers. Identity checks of this kind catch unit errors, especially the concentration conversion from millimoles per litre to moles per cubic centimetre, where a factor of one thousand hides.\n\nReporting standards for the baseline case follow from the diagnostics. Area definition, concentration, electrolyte, temperature, scan-rate range, resistance compensation, background correction and electrode pretreatment are the minimum metadata. Each item guards a specific assumption. Omitting any one leaves a corresponding diagnostic unverifiable by the reader. Journals increasingly require such detail, and best-practice guidance for electrocatalysis makes the same demand [4]. Computational analysis should model the reporting it recommends.\n\nNo new experiments were performed. That is appropriate for the question, because the equation's predictions are analytic and the literature already supplies failure cases. The contribution is organisation and quantification, turning scattered cautions into one map with a worked baseline. Experimentalists can test the map against their own cells in an afternoon.\n\nRounding was fixed before interpretation. Currents appear to three significant figures, matching the precision of the prefactor. Scan rates and diffusion coefficients appear as stated inputs. No conclusion depends on the final digit. The tables are meant for bench comparison, where three figures already exceed experimental reproducibility for most cells."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 gives the baseline expectation. At scan rate 0.01 volts per second, peak current is 5.2 microamperes. At 0.05 it is 11.7, at 0.10 it is 16.6, at 0.50 it is 37.1 and at 1.00 it is 52.4 microamperes. A hundredfold increase in scan rate produces a tenfold increase in current, exactly the square-root law. An experimentalist who measures 16 microamperes near 0.10 volts per second for this configuration is seeing textbook behaviour. One who measures 160 microamperes is seeing a different area, concentration, electron number or mechanism, and should find out which before publishing a diffusion coefficient.\n\nThe diffusion-layer scale explains the numbers intuitively. At 0.10 volts per second, the characteristic diffusion length is roughly 14 micrometres for the baseline diffusion coefficient. That layer is thin compared with the 1.5 millimetre electrode radius, so planar diffusion holds and edge effects are minor. At 0.01 volts per second the layer grows to roughly 45 micrometres, still small. For a microelectrode of radius 5 micrometres, the same layer dwarfs the electrode, radial diffusion dominates, and the voltammogram becomes sigmoidal rather than peaked. Geometry decides which equation applies, through the ratio of diffusion length to electrode size [5].\n\nTable 2 shows diffusion-coefficient sensitivity. Raising D from 1.0 to 20 times ten to the minus six, a factor of twenty, raises peak current from 6.0 to 26.9 microamperes, a factor of about 4.5. The square root compresses differences. Small molecules in water, with D near ten to the minus five, and larger or viscous-medium species, with D near ten to the minus six, differ in peak height by only about threefold at equal concentration. Voltammetry is therefore a blunt instrument for distinguishing similar diffusion coefficients, unless area and concentration are known precisely.\n\nElectron number is the opposite, a sharp lever. At the baseline scan rate, one electron gives 16.6 microamperes, two give 46.9 and three give 86.2. The ratios, 2.83 and 5.20, are the n to the three-halves factors. Multi-electron analytes are correspondingly easier to detect, provided the transfer is reversible enough to realise the full peak. Irreversible multi-electron reductions, common for nitro compounds and other organic analytes, show broader peaks with a different prefactor and no return wave. The ronidazole method on boron-doped diamond, for example, found an irreversible cathodic process and determined an apparent diffusion coefficient of 8.20 times ten to the minus six by chronoamperometry rather than assuming reversible peak shape [8].\n\nPeak separation must be read with the same care. About 59 millivolts for one electron signals reversibility. Separation growing with scan rate signals quasi-reversible kinetics or uncompensated resistance. The two causes can be separated experimentally. Resistance distortion scales with current, so diluting analyte or shrinking electrode area reduces it. Kinetic separation persists on dilution. Ferricyanide charge-transfer rates near 0.11 centimetres per second on gold illustrate a fast but finite kinetics that careful measurement can resolve [3]. Calling every separation above 59 millivolts slow kinetics, without a resistance check, is a diagnostic error.\n\nAdsorption diagnosis protects analytical methods. If peak current scales linearly with scan rate, the analyte is surface-confined, accumulated or trapped in a film. Calibration may still work, and stripping methods exploit accumulation deliberately. But diffusion coefficients extracted through Randles-Sevcik from such peaks are meaningless. The log-log slope test costs one extra scan-rate series and prevents that category error. Intermediate slopes near 0.7 often indicate porous or rough electrodes where diffusion geometry is neither planar nor thin-layer. Reporting the slope should be as routine as reporting the peak potential.\n\nArea estimation is where the equation is most abused. Rearranged, it gives area from peak current if diffusion coefficient is assumed. For smooth macroelectrodes and a well-behaved probe, that is reasonable. For nanostructured or porous electrodes, the diffusion field smooths over fine roughness, and the probe reports an area near the geometric envelope, as the platinised-platinum study demonstrated [6]. Claiming a large active area from such a measurement, then normalising catalytic current by it, can manufacture or erase apparent activity. Best-practice guidance insists on stating how area was obtained and testing bare substrates [4]. The equation cannot certify its own input.\n\nBoundary conditions fail at both scan-rate extremes. At slow scans and small electrodes, radial diffusion and natural convection add flux beyond planar prediction, with deviations above 100 percent reported in systematic limit testing [5]. At fast scans on large electrodes, ohmic drop and capacitive current distort peaks, and the faradaic signal rides on a charging background that grows linearly with scan rate while the peak grows only as its square root. Signal-to-background therefore worsens at high scan rate even as absolute current rises. There is an optimum window, roughly 0.01 to 1 volt per second for millimetre electrodes in water, inside which the simple equation earns its keep.\n\nCapacitance deserves a number. A smooth electrode double-layer capacitance near 20 microfarads per square centimetre, times area 0.0707, times scan rate 0.10, gives charging current near 0.14 microamperes, negligible beside the 16.6 microampere peak. At 10 volts per second, charging current reaches about 14 microamperes while faradaic peak reaches only about 166, and baseline correction becomes delicate. Rough or porous electrodes multiply capacitance by roughness factor while faradaic peak, as shown, may not follow. Background subtraction using blank electrolyte scans is then essential, and its method should be reported.\n\nA decision sequence summarises competent reading. First, predict peak current from stated parameters and compare with measurement. Second, plot peak current against square root of scan rate and against scan rate, and take the log-log slope. Third, measure peak separation across scan rates and test resistance by dilution. Fourth, measure peak-current ratio across scan rates to expose coupled chemistry. Fifth, state area definition, pretreatment, electrolyte, resistance compensation and background correction. A voltammogram reported with those five items can be reinterpreted by any reader. One reported as a lone peak height cannot.\n\nConcentration linearity provides another check with analytical consequences. Peak current must double when concentration doubles, at fixed scan rate and area, for a diffusing species without adsorption or coupled reactions. Calibration curves that curve downward suggest adsorption saturation, film formation or resistance growing with current. Curves that curve upward suggest catalytic regeneration or accumulation. The baseline tables make the expected slope explicit. For the baseline configuration at 0.10 volts per second, sensitivity is about 16.6 microamperes per millimole per litre. A measured sensitivity far from prediction, after area verification, is mechanistic information, not merely a calibration constant.\n\nScan-rate choice is an optimisation, not a habit. Slow scans give small peaks but clean separation, low capacitance and time for coupled chemistry to reveal itself. Fast scans give large peaks, outrun chemistry and expose kinetics, at the cost of resistance and background distortion. A competent study records at least an order of magnitude in scan rate, often two, and shows the scaling plots. A single voltammogram at 0.10 volts per second, however beautiful, cannot distinguish diffusion from adsorption or kinetics from resistance. The diagnostics in this paper all require the scan-rate series.\n\nReference-electrode and junction effects shift peak positions without changing separations, provided the reference is stable during the scan. Formal potentials quoted against different references must be converted before comparison. Internal standards such as ferrocene in organic solvents anchor the scale. Separation and ratio diagnostics are reference-independent, which is part of their robustness. Height diagnostics are reference-independent too. Only absolute potential claims need the reference stated, yet those are often the claims compared across laboratories with least care.\n\nOxygen is a frequent silent interferent in aqueous voltammetry. Dissolved oxygen reduces in two steps, adding cathodic peaks that overlap analyte waves. Purging with inert gas removes it. Failure to purge can mimic coupled chemistry or extra electron transfer. The baseline prediction helps here as well. Extra peaks at oxygen potentials, shrinking after purging, identify themselves. A voltammogram recorded without stating degassing leaves the reader unable to judge such artefacts.\n\nFilm-modified electrodes complicate every diagnostic in instructive ways. A redox-active film gives surface-confined peaks scaling linearly with scan rate. A permeable film adds partition and diffusion within the film, producing intermediate scaling. A blocking film suppresses peaks and widens separation, mimicking slow kinetics. Comparing film and bare-electrode responses for a standard probe, under identical conditions, separates film effects from solution effects. The baseline prediction supplies the bare-electrode expectation. Without it, film claims float free of reference.\n\nChronoamperometry provides an independent cross-check through the Cottrell equation, where current decays as inverse square root of time after a potential step. Diffusion coefficients from Cottrell slopes and Randles-Sevcik slopes should agree for a well-behaved couple. The ronidazole study used chronoamperometry for its apparent diffusion coefficient precisely because the voltammetry was irreversible [8]. Agreement between two transport methods, with different time dependences, is stronger evidence than either alone. Disagreement localises adsorption, kinetics or area error."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The Randles-Sevcik equation turns a voltammogram from a picture into a measurement. For the baseline one-electron couple, peak current rises from 5.2 to 52.4 microamperes as scan rate rises from 0.01 to 1 volt per second, following square-root scaling. Diffusion coefficient enters as a square root, compressing differences. Electron number enters as n to the three halves, amplifying them. Peak separation near 59 divided by n millivolts, peak-current ratio near one, and log-log slope near one half jointly certify reversible diffusion control.\n\nDeviations are equally informative when read correctly. Linear scan-rate scaling exposes adsorption or confinement. Growing separation exposes slow kinetics or uncompensated resistance, distinguishable by dilution. Shrinking return peaks expose coupled chemistry. Excess current at small electrodes and slow scans exposes radial diffusion and convection beyond the planar boundary condition. Area claims from redox probes require the roughness caution, because diffusion fields smooth fine structure. Each failure mode has a signature, and the signatures differ.\n\nThe contribution of this analysis is a coupled diagnostic map with numbers attached. Prediction before interpretation, scaling before extraction of parameters, and boundary conditions before kinetic claims form a discipline that costs little and prevents the commonest voltammetric errors. Cyclic voltammetry remains simple to perform. Reading it quantitatively, with the equation's assumptions in view, is what makes it science.\n\nLimitations remain. The analysis treats reversible diffusion control as the reference and other behaviours as deviations, which suits soluble molecular couples. Porous battery electrodes, gas-evolving catalysts and stripping analyses need additional models. Digital simulation is required for quantitative coupled mechanisms. None of that weakens the baseline discipline. Simulation fitted to data that fail basic scaling checks merely parameterises confusion. The simple equation, applied first, tells the researcher whether simulation is warranted and which mechanism it should contain.\n\nFor teaching, the baseline case offers a complete laboratory exercise in one configuration. Students predict peak currents, record a scan-rate series for ferricyanide, plot both scalings, measure separation and ratio, then deliberately distort the system. Removing supporting electrolyte, fouling the electrode or adding a reacting species each breaks a different diagnostic. Comparing broken and intact readings teaches boundary conditions faster than any lecture. The equation becomes a hypothesis the experiment tests, which is its proper scientific role.\n\nOne sentence carries the discipline. Predict the peak, test the scaling, then interpret the deviation. Researchers who follow that order rarely publish diffusion coefficients for adsorbed species, areas for rough surfaces from smoothed probes, or kinetics for ohmic distortion. The Randles-Sevcik equation, used as a hypothesis rather than a calculator, remains the sharpest simple tool in electrochemistry.\n\nFuture practice should automate the discipline. Potentiostat software could require area, concentration and electrolyte entries, predict peak current, and flag scaling deviations before files are saved. Such guardrails would catch unit errors and adsorption misreadings at acquisition, when correction is cheap. Until software does it, the researcher must. The five-step reading sequence in this paper is short enough to tape above the bench, and strict enough to prevent the errors that fill correction notices.\n\nThe map also serves reviewers. A manuscript claiming diffusion control should show square-root scaling. A manuscript claiming fast kinetics should show separation near the reversible value across scan rates, with resistance addressed. A manuscript claiming active area should state the probe and its limits. Asking for those three items would raise the reliability of the electrochemical literature more than any new instrument. Editors and referees hold that lever already.\n\nThe baseline table can be scaled mentally to most bench situations. Halve the electrode diameter and current falls fourfold through area. Double concentration and current doubles. Move to a viscous ionic liquid with diffusion coefficient a hundredfold smaller and current falls tenfold. Such scaling fluency, built from one worked case, is the practical payoff. It turns the equation from a formula looked up into an instrument carried in the head.\n\nPredict, test the scaling, and only then interpret. That order is the whole method."
+    }
+  ],
+  "slug": "randles-sevcik-cyclic-voltammetry-peak-current-diffusion-diagnostics",
+  "tables": [
+    {
+      "caption": "Table 1. Peak current versus scan rate for the baseline reversible couple",
+      "rows": [
+        [
+          "Scan rate V/s",
+          "Square root of scan rate",
+          "Peak current microamperes"
+        ],
+        [
+          "0.01",
+          "0.100",
+          "5.2"
+        ],
+        [
+          "0.025",
+          "0.158",
+          "8.3"
+        ],
+        [
+          "0.05",
+          "0.224",
+          "11.7"
+        ],
+        [
+          "0.10",
+          "0.316",
+          "16.6"
+        ],
+        [
+          "0.25",
+          "0.500",
+          "26.2"
+        ],
+        [
+          "0.50",
+          "0.707",
+          "37.1"
+        ],
+        [
+          "1.00",
+          "1.000",
+          "52.4"
+        ]
+      ],
+      "source": "Author calculation, n equal to 1, area 0.0707 cm2, D 7.6e-6 cm2/s, concentration 1 mmol/L, 25 degrees Celsius"
+    },
+    {
+      "caption": "Table 2. Sensitivity of peak current to diffusion coefficient and electron number at 0.10 V/s",
+      "rows": [
+        [
+          "Case",
+          "Value",
+          "Peak current microamperes"
+        ],
+        [
+          "D cm2/s",
+          "1.0e-6",
+          "6.0"
+        ],
+        [
+          "D cm2/s",
+          "5.0e-6",
+          "13.4"
+        ],
+        [
+          "D cm2/s",
+          "7.6e-6",
+          "16.6"
+        ],
+        [
+          "D cm2/s",
+          "1.0e-5",
+          "19.0"
+        ],
+        [
+          "D cm2/s",
+          "2.0e-5",
+          "26.9"
+        ],
+        [
+          "n electrons",
+          "1",
+          "16.6"
+        ],
+        [
+          "n electrons",
+          "2",
+          "46.9"
+        ],
+        [
+          "n electrons",
+          "3",
+          "86.2"
+        ]
+      ],
+      "source": "Author calculation as in Table 1, varying one parameter at a time"
+    }
+  ],
+  "title": "Reading a voltammogram quantitatively: Randles-Sevcik peak currents, diffusion and reversibility diagnostics"
+}
