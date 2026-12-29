@@ -1,0 +1,265 @@
+{
+  "abstract": "Reading a graduated cylinder from above is usually treated as a small classroom fault. The objective of this article is to audit how large that fault can become. The method uses a declared invented composite cylinder and a transparent geometric model. Its internal diameter is 31.0 mm, giving 0.7548 mL per millimetre of height. The meniscus centre lies 17.0 mm behind the printed scale. Eye offsets from minus 40 to plus 60 mm are examined at 250 mm distance. The results show that an eye 20 mm too high adds 1.03 mL to a 50.00 mL reading. An eye 60 mm too high adds 3.08 mL, or 6.16 percent. Only 9.7 mm of eye offset consumes a half-division allowance of 0.50 mL. The same offset cancels in a two-reading difference when posture does not change. It creates a 15.4 percent error in a 20.00 mL difference when posture changes completely. The conclusion is that eye level is a quantitative control, not merely good laboratory manners.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all cylinder dimensions, eye offsets, tolerances, repeatability values and readings are invented declared composite teaching constructions, and no liquid was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Cross-sectional area: A = pi x D^2 / 4 = 3.1416 x 31.0^2 / 4 = 754.8 mm^2, so 1 mm of height represents 0.7548 mL",
+    "Separation: d = wall thickness + internal radius = 1.5 + 15.5 = 17.0 mm",
+    "Apparent height shift: s = d x H / L = 17.0 x H / 250 = 0.0680 x H mm, with H in mm",
+    "Volume bias: delta V = 0.7548 x s = 0.0513 x H mL, so H = 60 mm gives delta V = 3.08 mL",
+    "Relative bias at 60 mm: 100 x 3.08 / 50.00 = 6.16 percent",
+    "Half-division threshold: H = 0.50 / 0.0513 = 9.7 mm of eye offset",
+    "Concentration effect when filling to an apparent 50.00 mL from 60 mm above: actual volume = 50.00 - 3.08 = 46.92 mL and concentration factor = 50.00 / 46.92 = 1.0656",
+    "Combined standard uncertainty: u = sqrt(0.204^2 + 0.289^2 + 0.180^2 + 0.018^2) = 0.397 mL, expanded U = 2 x 0.397 = 0.79 mL"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "graduated cylinder",
+    "parallax error",
+    "meniscus reading",
+    "eye height",
+    "volume measurement uncertainty",
+    "measurement bias"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:47:15Z",
+  "references": [
+    {
+      "authors": "Flowers, P.; Theopold, K.; Langley, R.; Robinson, W. R.",
+      "database": "openstax",
+      "source": "OpenStax, Rice University",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e, Section 1.6: Measurement Uncertainty, Accuracy, and Precision",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-6-measurement-uncertainty-accuracy-and-precision",
+      "year": 2019
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 4788:2005 Laboratory glassware - Graduated measuring cylinders",
+      "url": "https://www.iso.org/standard/38679.html",
+      "year": 2005
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 4787:2021 Laboratory glass and plastic ware - Volumetric instruments - Methods for testing of capacity and for use",
+      "url": "https://www.iso.org/standard/74926.html",
+      "year": 2021
+    },
+    {
+      "authors": "Naghshineh, N.; Reinberger, W. C.; Barlow, N. S.; Samaha, M. A.; Weinstein, S. J.",
+      "database": "oxford academic",
+      "source": "IMA Journal of Applied Mathematics, Oxford Academic",
+      "source_site": "https://academic.oup.com/",
+      "title": "The shape of an axisymmetric meniscus in a static liquid pool: effective implementation of the Euler transformation",
+      "url": "https://doi.org/10.1093/imamat/hxad037",
+      "year": 2023
+    },
+    {
+      "authors": "Purata-Sifuentes, O.-J.; Gonzalez-Gomez, H.-L.; Echavarri-Rodriguez, J.-A.; Funes-Rodriguez, E.",
+      "database": "ieee",
+      "source": "IEEE Access",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Uncertainty Due to Meniscus Reading on Conical Graduated Volumetric Instruments",
+      "url": "https://doi.org/10.1109/ACCESS.2021.3123961",
+      "year": 2021
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "bipm",
+      "source": "Bureau International des Poids et Mesures",
+      "source_site": "https://www.bipm.org/",
+      "title": "Evaluation of measurement data - Guide to the expression of uncertainty in measurement, JCGM 100:2008",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+      "year": 2008
+    },
+    {
+      "authors": "Ellison, S. L. R.; Williams, A. (eds.)",
+      "database": "eurachem",
+      "source": "Eurachem/CITAC",
+      "source_site": "https://www.eurachem.org/",
+      "title": "Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition",
+      "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+      "year": 2012
+    },
+    {
+      "authors": "Harris, G. L.; Miller, V. R.",
+      "database": "nist",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://www.nist.gov/",
+      "title": "Selected Procedures for Volumetric Calibrations, NISTIR 7383 (2019 Edition)",
+      "url": "https://doi.org/10.6028/NIST.IR.7383-2019",
+      "year": 2019
+    },
+    {
+      "authors": "EURAMET Technical Committee for Flow",
+      "database": "euramet",
+      "source": "EURAMET",
+      "source_site": "https://www.euramet.org/",
+      "title": "Guidelines on the Determination of Uncertainty in Gravimetric Volume Calibration, EURAMET Calibration Guide No. 19, Version 3.0",
+      "url": "https://www.euramet.org/publications-media-centre/calibration-guidelines/",
+      "year": 2018
+    },
+    {
+      "authors": "Goncalves, L. M.",
+      "database": "scielo",
+      "source": "Quimica Nova, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "So erra quem faz, e quem faz erra! Um manifesto pelo calculo da propagacao de incertezas",
+      "url": "https://doi.org/10.21577/0100-4042.20170460",
+      "year": 2020
+    },
+    {
+      "authors": "Kadis, R.",
+      "database": "elsevier",
+      "source": "Talanta, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluation of measurement uncertainty in volumetric operations: the tolerance-based approach and the actual performance-based approach",
+      "url": "https://www.researchgate.net/publication/23437224_Evaluation_of_measurement_uncertainty_in_volumetric_operations_The_tolerance-based_approach_and_the_actual_performance-based_approach",
+      "year": 2004
+    },
+    {
+      "authors": "Royal Society of Chemistry",
+      "database": "royal society of chemistry",
+      "source": "Royal Society of Chemistry Education",
+      "source_site": "https://edu.rsc.org/",
+      "title": "Fundamentals of Chemistry F6: Recording Data and Uncertainty",
+      "url": "https://edu.rsc.org/download?ac=542189",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student fills a graduated cylinder on a bench and reads it while standing. The liquid surface is below the student's eyes. The bottom of the concave meniscus appears to touch the 50 mL line. The student records 50.0 mL and moves on with confidence. A second student bends down until the eye is level with the surface. That student reads a lower value from exactly the same liquid. Neither student has touched the cylinder between the two readings. The disagreement is therefore not caused by evaporation or spillage. It is caused by geometry, and geometry can be audited.\n\nIntroductory chemistry correctly teaches that volume is read at the bottom of a concave meniscus [1]. That rule identifies which point of the curved surface matters. It does not, by itself, say how much damage follows from viewing that point obliquely. Students may therefore treat eye level as a ritual rather than a measurement control. A ritual can be skipped when time is short. A control with a known numerical cost is harder to dismiss. This article supplies that numerical cost for a realistic school cylinder.\n\nThe problem addressed here is precise. How large is the parallax bias when a graduated cylinder is read from above? How quickly does that bias exceed the scale division and the printed tolerance? How does it change with cylinder diameter and viewing distance? When does it cancel, and when does it contaminate a result calculated from two readings? These questions matter because graduated cylinders are used for solutions, densities, displacement volumes and reaction mixtures. A biased volume rarely stays inside the volume column. It propagates into concentration, density, yield and every ratio built from them.\n\nGraduated measuring cylinders are standardised instruments, not improvised kitchen measures [2]. Their graduations, accuracy classes and reference temperature are specified. Yet a standardised scale can still be read through an unstandardised line of sight. The scale is printed on the outside of the front wall. The bottom of the meniscus is near the centre of the liquid. Those two features are separated by the wall thickness plus roughly one internal radius. Whenever the eye is above or below the surface, the sight line crosses the scale plane at the wrong height. The apparent alignment is then shifted, even though the liquid has not moved.\n\nThis separation is the central idea of the audit. Parallax in a cylinder is not mainly about the thickness of the glass. It is about the depth of the reference point behind the scale. A narrow burette hides this effect because its radius is small. A wide measuring cylinder exposes it because its radius is large. The same wide bore also converts each millimetre of height into more millilitres. Diameter therefore punishes the reader twice. It increases the apparent height shift and increases the volume represented by that shift.\n\nThe contribution of this article is a checkable new model for audit rather than another warning. Every input is declared as an invented composite value. Every result can be recomputed from the stated diameter, separation, eye offset and viewing distance. The model separates three effects that are often confused. The first effect is parallax from an oblique sight line. The second effect is reading the wrong edge of the meniscus. The third effect is ordinary uncertainty from tolerance, resolution, repeatability and temperature. Keeping those effects separate prevents double counting. It also shows which remedy fixes which problem.\n\nThe headline result is intentionally uncomfortable. In the composite 100 mL cylinder studied here, an eye only 20 mm too high adds about 1.03 mL. That is already two half-divisions on a scale marked every 1 mL. An eye 60 mm too high adds about 3.08 mL. On a true volume of 50.00 mL, the reading becomes 53.08 mL. The error is 6.16 percent before any chemical calculation begins. Standing over a bench cylinder can easily produce offsets of this order. The familiar instruction to bend down is therefore protecting several percent of the result.\n\nThe article also examines a subtler case. Many school measurements use the difference between two cylinder readings. Water displacement is the classic example. If the eye stays in exactly the same wrong position, both readings carry nearly the same bias. Their difference can then be almost correct. This cancellation is real, but it is fragile. Reading the first level standing and the second level bent down destroys it. A 20.00 mL displaced volume can then be wrong by 3.08 mL, or 15.4 percent. Consistency of posture is thus a measurable part of method, not a matter of style.\n\nThree practical conclusions follow from the audit. First, the cylinder should be raised or the reader should bend until the eye is level. Second, the smallest cylinder that safely contains the volume should be chosen. Third, a result that needs better than about one percent should not rely on a wide cylinder read casually. A pipette, burette or volumetric flask exists precisely for that territory. The sections below justify each conclusion with numbers rather than authority alone."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A graduated cylinder measures volume through height. For a cylindrical bore, equal height intervals contain equal volumes. The conversion factor is the internal cross-sectional area. If the internal diameter is D, the area is pi D squared divided by four. A height change of one millimetre therefore represents area times one millimetre of liquid. In the composite cylinder, D is 31.0 mm. The area is 754.8 square millimetres. One millimetre of height consequently represents 0.7548 mL. Conversely, one millilitre raises the surface by about 1.325 mm. This conversion is the bridge between an optical shift and a volumetric error.\n\nThe meniscus exists because the liquid surface meets the wall at a contact angle. Water wets clean glass, so the surface climbs near the wall. The centre of the surface is lower than its edge. Calibration conventions therefore refer to the lowest point of a concave meniscus [3]. For a convex meniscus, the corresponding reference point is the highest point. The convention matters because the surface is not a flat disc. Reading the edge instead of the centre selects a different height. In a wide cylinder, that height difference is multiplied by a large area.\n\nMeniscus shape is a genuine physical problem, not a decorative curve. Surface tension, gravity, density, contact angle and container radius all shape the interface. Mathematical studies of axisymmetric menisci show how strongly geometry controls the profile [4]. A school cylinder is much wider than a capillary tube. Its central surface is therefore flatter than the surface in a narrow tube. The climb is concentrated near the wall. Even so, a composite centre-to-edge depth of 1.2 mm is plausible for illustration. Multiplied by 0.7548 mL per millimetre, that depth represents 0.91 mL. Reading the wrong edge can thus cost almost a full scale division.\n\nParallax adds a second, independent shift. Consider the scale plane on the front of the cylinder. The bottom of the meniscus lies behind that plane. In the composite instrument, the wall is 1.5 mm thick. The internal radius is 15.5 mm. The centre of the meniscus is therefore about 17.0 mm behind the printed graduations. This distance is called the separation in this article. It is the lever arm through which an oblique sight line acts. Without separation, eye height would not matter. With separation, it matters in direct proportion.\n\nThe geometry can be stated in one sentence. The apparent height shift equals the separation multiplied by the tangent of the viewing angle. If the eye is H millimetres above the meniscus and L millimetres away horizontally, the tangent is H divided by L. The shift is therefore separation times H divided by L. An eye above the surface makes the centre appear against a higher graduation. An eye below the surface makes it appear against a lower graduation. The sign reverses with the posture, which is the signature of a systematic effect. Repeating the reading from the same wrong posture does not average it away.\n\nResearch on meniscus reading uncertainty reaches the same structural conclusion. The uncertainty contribution depends on the cross-sectional area at the reading point [5]. A vertical setting error becomes a volume error only after multiplication by that area. Wide instruments are therefore intrinsically less forgiving of reading position. This is why volumetric calibration treats meniscus setting as a named uncertainty component. It is also why narrow necks are used where accurate setting matters. A volumetric flask concentrates the reading task into a thin neck. A measuring cylinder spreads it across a wide bore.\n\nUncertainty language must be used carefully in this setting. The Guide to the Expression of Uncertainty in Measurement distinguishes error from uncertainty [6]. An error is a difference from a value. Uncertainty describes the dispersion of values reasonably attributed to the measurand. A known parallax bias should be corrected or eliminated. It should not simply be folded into a random uncertainty budget. If the eye position is unknown but bounded, a component may be justified. If the eye is deliberately level, the remaining component is much smaller. The audit therefore reports parallax as a bias first. Only afterwards does it compare that bias with an ordinary uncertainty budget.\n\nAnalytical uncertainty guidance makes the same point in chemical language [7]. The measurand must be specified before components are combined. Here the measurand is the volume contained at the reference condition. It is not the number that happens to align with the meniscus from a standing posture. That distinction sounds pedantic until the numbers are compared. A three-millilitre bias cannot be rescued by quoting the reading to one decimal place. Decimal places describe resolution. They do not certify that the sight line was horizontal.\n\nTolerance is another quantity that is often misread. A printed tolerance bounds the capacity error of the instrument under specified use. It does not license an additional reading bias of the same size. Nor does a half-division reading allowance absorb every human effect. In this audit, the composite cylinder carries a declared tolerance of plus or minus 0.50 mL. Its scale division is 1 mL, so the usual half-division allowance is also 0.50 mL. Those values provide a yardstick. The question is how little eye offset is needed to consume the whole yardstick. The answer, derived below, is less than one centimetre.\n\nTemperature belongs in the budget, but it is not the villain here. Water expands by roughly 0.021 percent per degree Celsius near room temperature. On 50 mL, a three-degree departure changes the volume by about 0.032 mL. That effect deserves respect in calibration work. It is nevertheless about one hundred times smaller than the standing-posture parallax bias. Ranking effects by size is part of honest measurement. A laboratory that corrects temperature while reading from above has polished the smallest term. The audit restores the correct order of attention.\n\nRefraction is the main physical simplification in the model. Light passing through glass and liquid does not travel in a perfectly straight line. The apparent position of the meniscus centre can therefore differ from the geometric prediction. The model should be read as a transparent first-order audit, not as an optical ray trace. Its purpose is to establish scale and sensitivity. The exact coefficient for a particular cylinder could be measured gravimetrically. Such a measurement would refine the number. It would not change the conclusion that centimetres of eye offset cost millilitres.\n\nCleanliness changes the meniscus as well as the chemistry. Grease or detergent residue can alter the contact angle around the wall. The climb then becomes uneven, and the lowest point is harder to identify. A dirty cylinder therefore attacks the reading in two ways. It distorts the reference feature and invites the reader to choose a convenient edge. Rinsing and draining are not cosmetic steps in volumetric work. They stabilise the surface that the scale assumes. This is another reason why calibration procedures specify surface condition so carefully [3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario. No cylinder was filled and no student was observed. The composite instrument is a 100 mL graduated cylinder with 1 mL divisions. Its internal diameter is 31.0 mm and its wall thickness is 1.5 mm. Its declared tolerance is plus or minus 0.50 mL. The true volume in the main scenario is 50.00 mL. The bottom of the concave meniscus is the reference point. The separation between scale plane and meniscus centre is 17.0 mm. These values are chosen to be ordinary rather than extreme.\n\nThe eye is placed 250 mm horizontally from the scale plane. Its vertical offset from the meniscus is varied from minus 40 mm to plus 60 mm. Positive offsets mean that the eye is above the surface. Negative offsets mean that the eye is below the surface. For each offset, the apparent height shift is separation times offset divided by distance. That shift is converted to volume with the area factor of 0.7548 mL per millimetre. The apparent reading is the true volume plus the signed volume bias. Relative bias is the bias divided by 50.00 mL. Every row of the first table follows from those operations alone.\n\nThree sensitivity checks accompany the main scenario. The first check changes viewing distance to 150 mm and 400 mm. The second check changes cylinder size to composite 25 mL and 250 mL instruments. The third check examines a difference between two readings. In that check, the true levels are 30.00 mL and 50.00 mL. The true difference is therefore 20.00 mL. Posture is either held constant or changed between readings. This design isolates cancellation from bias. It also mirrors displacement measurements used in school laboratories.\n\nA separate uncertainty budget provides the comparison scale. Reading resolution is treated as a triangular component with half-width 0.50 mL. Its standard uncertainty is 0.50 divided by the square root of six, or 0.204 mL. Tolerance is treated as a rectangular component with half-width 0.50 mL. Its standard uncertainty is 0.50 divided by the square root of three, or 0.289 mL. Repeatability is assigned an invented standard deviation of 0.180 mL. Temperature contributes a standard uncertainty of 0.018 mL. The components are combined in quadrature and expanded with a coverage factor of two.\n\nGravimetric calibration practice supports this separation of components [8]. Volume is established from mass, density, buoyancy and temperature corrections. Meniscus setting and repeatability enter as explicit terms. European guidance on gravimetric volume calibration follows the same architecture [9]. The present audit is far simpler than a calibration certificate. It borrows only the discipline of naming each component. That discipline prevents a large known bias from hiding inside a vague total. It also prevents small terms from being exaggerated for effect.\n\nThe propagation example uses a fixed amount of solute. The reader intends to prepare a solution in 50.00 mL. Standing above the cylinder, the reader fills until the apparent reading is 50.00 mL. Because the apparent reading is too high, the actual volume is smaller. With a bias of 3.08 mL, the actual volume is 46.92 mL. The same amount of solute now occupies less solvent volume. Concentration rises by the ratio 50.00 divided by 46.92. The increase is 6.56 percent. This example shows why the direction of the task matters. Reading an existing volume and filling to a mark produce opposite volume errors.\n\nSeveral limitations are declared before the results are interpreted. The bore is assumed perfectly cylindrical over the relevant height. The scale is assumed correctly placed for a level sight line. The meniscus centre is treated as a single reference point. Refraction, pupil size, line thickness and cylinder tilt are not modelled. The composite dimensions are not a survey of commercial cylinders. The repeatability value is invented for scale comparison. These limitations affect the second decimal place. They do not plausibly erase a bias measured in whole millilitres.\n\nThe acceptance logic of the audit is simple. A reading method is considered controlled when its bias stays below half a division. That threshold is 0.50 mL for the composite cylinder. A stricter laboratory might choose one quarter of a division. A rough preparation might accept a full division. The audit reports the eye offset corresponding to each threshold. Readers can therefore apply their own criterion. The central claim does not depend on one privileged threshold. It depends on the sensitivity coefficient linking eye offset to volume.\n\nThat coefficient is worth stating before the table. Each millimetre of eye offset changes the reading by 0.0513 mL. Each centimetre therefore changes it by about 0.513 mL. Each degree of viewing angle changes it by about 0.224 mL. These three forms describe the same geometry. The centimetre form is the most useful at the bench. A reader who is one centimetre too high has already spent the half-division allowance. A reader who is six centimetres too high has spent it six times over.\n\nRounding is applied only after the bias has been calculated. Intermediate values retain at least four significant figures. Final readings are reported to two decimal places for audit comparison. That reporting choice does not imply that a school reader can estimate hundredths of a millilitre. It preserves the arithmetic trail so that another reader can verify each row. Percentage biases are likewise calculated from unrounded millilitre values. Small differences in the last digit are therefore rounding artefacts, not disagreements. The audit treats any discrepancy above 0.01 mL as worth checking.\n\nThe procedure follows five explicit steps. The selection criteria favour ordinary school dimensions over extreme instruments. Each sample scenario is defined before any calculation begins. The data source for every input is the declared composite specification. Inclusion requires a stated diameter, separation, offset and distance. Exclusion removes scenarios with tilt or uncontrolled drainage. The analysis then compares bias against tolerance, resolution and expanded uncertainty. This protocol makes the audit repeatable by any reader with a calculator."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The main results are summarised in the first table. An eye 40 mm below the surface reads 47.95 mL for a true 50.00 mL. An eye 20 mm below reads 48.97 mL. A level eye reads 50.00 mL by construction. An eye 20 mm above reads 51.03 mL. An eye 40 mm above reads 52.05 mL. An eye 60 mm above reads 53.08 mL. The response is linear because the model is linear in eye offset. Each additional 20 mm adds another 1.03 mL. There is no safe plateau in which posture stops mattering.\n\nThe relative errors make the practical meaning clearer. Twenty millimetres of offset produces a bias of 2.05 percent. Forty millimetres produces 4.11 percent. Sixty millimetres produces 6.16 percent. These are not errors in the last decimal place. They are errors in the first significant figure of many school results. A density calculated from such a volume inherits the same relative error. A concentration prepared by filling to the apparent mark inherits a slightly larger error. The chemical arithmetic can be perfect while the answer remains wrong.\n\nThresholds sharpen the conclusion. Half a division is 0.50 mL. Dividing by the sensitivity of 0.0513 mL per millimetre gives 9.7 mm. Less than one centimetre of eye offset therefore consumes the half-division allowance. A full division is consumed by 19.5 mm. The declared tolerance of 0.50 mL is consumed by the same 9.7 mm. Even a generous allowance of 1.00 mL allows only 19.5 mm. Human posture is not normally controlled to within one centimetre by accident. It must be controlled deliberately, by bending or by raising the cylinder.\n\nViewing distance moderates the effect but does not remove it. With the eye 40 mm too high, the bias is 3.42 mL at 150 mm distance. At 250 mm, the bias is 2.05 mL. At 400 mm, the bias is still 1.28 mL. Stepping back helps because it reduces the viewing angle. It also makes the graduations harder to read. The correct remedy is not distance alone. The correct remedy is a horizontal sight line at a comfortable distance. A bench edge, a stool or a raised platform can achieve that geometry. The cylinder should not be lifted in the hand while being read, because tilt then enters.\n\nCylinder diameter is the strongest design variable in the audit. The composite 25 mL cylinder has an internal diameter of 17.0 mm. Its area factor is 0.2270 mL per millimetre. Its separation is 9.5 mm. With the eye 40 mm too high at 250 mm, its bias is 0.35 mL. The composite 100 mL cylinder gives 2.05 mL under the same posture. The composite 250 mL cylinder has a diameter of 42.0 mm. Its area factor is 1.3854 mL per millimetre and its separation is 23.0 mm. Its bias reaches 5.10 mL. The progression is faster than diameter alone would suggest.\n\nThe reason is the double penalty identified in the introduction. Area grows with the square of diameter. Separation grows roughly with radius. Their product therefore grows roughly with the cube of diameter. Moving from the 25 mL to the 250 mL composite multiplies the bias by about fifteen. This scaling explains a common laboratory intuition. Small cylinders feel forgiving and large cylinders feel treacherous. The intuition is correct, and now it has a mechanism. Choosing the smallest suitable cylinder is not tidiness. It is error control with a cubic reward.\n\nThe two-reading case produces the most instructive result. Suppose both levels are read with the eye 60 mm too high. The first true level of 30.00 mL reads 33.08 mL. The second true level of 50.00 mL reads 53.08 mL. Their difference is exactly 20.00 mL in the model. The common bias cancels. A displacement result can therefore be accurate even when both readings are individually wrong. This cancellation explains why some careless-looking procedures still give good differences. It also explains why the same procedure can fail without warning.\n\nNow suppose the first level is read from 60 mm above and the second at eye level. The readings are 33.08 mL and 50.00 mL. Their difference is 16.92 mL instead of 20.00 mL. The error is minus 3.08 mL, or minus 15.4 percent. Reversing the posture change gives 23.08 mL, an error of plus 15.4 percent. Nothing about the liquid or the object has changed. Only the reader's neck has moved. Method descriptions for displacement should therefore specify a fixed reading posture. Better still, they should specify eye level for both readings.\n\nUncertainty propagation gives the same warning in general form [10]. A difference inherits the uncertainty of both readings. Correlated errors may cancel, but cancellation must be earned by design. It cannot be assumed after the fact. If posture is fixed and documented, correlation is plausible. If posture is free, the biases are effectively independent. The audit thus distinguishes a controlled difference from a lucky difference. Only the controlled version deserves trust in a report.\n\nComparison with the ordinary uncertainty budget is decisive. The combined standard uncertainty from resolution, tolerance, repeatability and temperature is 0.397 mL. Expanded with a coverage factor of two, it is 0.79 mL. The bias from an eye 20 mm too high is 1.03 mL. That single posture effect already exceeds the expanded budget. The bias from an eye 60 mm too high is 3.08 mL. It is about 3.9 times the expanded uncertainty. Reporting 53.1 plus or minus 0.8 mL would therefore be misleading. The interval would not contain the true 50.00 mL. Precision language cannot cover an uncorrected systematic effect.\n\nThis comparison also guards against double counting. Tolerance-based volumetric uncertainty already includes some ordinary use effects [11]. Adding every imaginable component can inflate a budget without improving honesty. The present budget is deliberately modest and transparent. Its role is to provide scale, not to certify the composite cylinder. Even if the budget were doubled, the 60 mm posture bias would dominate it. The conclusion is robust to reasonable budget choices. Posture must be fixed before finer components deserve attention.\n\nReading the wrong meniscus edge is smaller than standing parallax, but still material. The composite centre-to-edge depth is 1.2 mm. Multiplied by the area factor, it represents 0.91 mL. A level reader who aligns the front edge with the mark overstates the volume by about that amount. A standing reader who also uses the edge combines two positive biases. The total can approach 4.0 mL in the main scenario. Conversely, some readers unconsciously align the front contact line. That habit reduces parallax because the feature is near the scale plane. It replaces parallax with the edge-depth bias. Neither habit equals reading the centre at eye level.\n\nTeaching materials already connect apparatus choice with percentage uncertainty [12]. The audit adds the missing posture coefficient to that lesson. Students can be asked to predict the bias before bending down. They can then compare a standing reading with a level reading. The difference should be near one millilitre for every two centimetres of eye offset. That prediction turns a rule into a testable claim. It also gives the teacher a diagnostic tool. A class whose readings fall by about 2 mL on bending was reading from roughly 40 mm above. The correction itself reveals the original posture.\n\nPractical guidance follows directly from the numbers. Place the cylinder on a flat surface and wait for the surface to settle. Bring the eye level with the bottom of the meniscus. Use a white card behind the cylinder if contrast is poor. Choose the smallest cylinder that contains the volume safely. Keep the same posture for paired readings, preferably level posture. Record the volume only after the sight line is horizontal. If the required accuracy is near one percent, change instrument rather than squinting harder. A pipette or volumetric flask removes most of the separation and area penalties.\n\nThe audit has limits that should be stated plainly. Real cylinders vary in diameter, wall thickness and graduation placement. Refraction may reduce or modify the effective separation. The meniscus profile depends on cleanliness, liquid composition and temperature. A coloured or opaque liquid may force reading at a different feature. The composite repeatability and tolerance are illustrative. None of these limits rescues casual standing readings. They argue for measuring the coefficient on the actual cylinder when high accuracy is claimed. A simple gravimetric check at several eye heights would do that.\n\nA final implication concerns reporting. A volume read from a cylinder should carry an uncertainty that reflects how it was read. If eye level was controlled, a sub-millilitre expanded uncertainty may be defensible. If posture was uncontrolled, the honest uncertainty is several millilitres. Significant figures should follow that reality. Writing 53.08 mL implies knowledge that the method did not provide. Writing about 53 mL with a stated posture limitation is more truthful. The audit therefore improves both bench technique and scientific writing. It replaces a vague warning with a coefficient, a threshold and a remedy.\n\nA density example shows how quietly the bias enters a final answer. Suppose a liquid sample has a mass of 49.85 g. Its true volume is 50.00 mL, so its density is 0.997 g per mL. A reader standing 60 mm too high records 53.08 mL instead. Dividing the same mass by the apparent volume gives 0.939 g per mL. The density error is minus 5.8 percent. No balance error is required to produce that result. The mass can be excellent while the density remains poor. Students often blame the balance first because it displays many digits. The audit suggests checking the neck before blaming the instrument.\n\nA photograph does not automatically solve the problem. A phone camera obeys the same sight-line geometry as an eye. If the lens is 60 mm above the meniscus, the image preserves the parallax. Enlarging the photograph only makes the wrong alignment easier to see. The camera must be level with the surface, just as the eye must be. A tripod or a stack of books can fix that height. The image then becomes useful evidence of a controlled reading. Without height control, it is evidence only of the reader's posture.\n\nContrast aids help with a different part of the task. A white card with a dark band can sharpen the meniscus outline. The band is placed behind the cylinder, just below the surface. Reflected darkness makes the curved edge easier to locate. This aid improves feature identification, especially with colourless liquids [3][12]. It does not horizontalise the sight line by itself. The reader must still bend or raise the cylinder. Combining contrast with eye level addresses both identification and geometry. Using either one alone leaves half the problem untouched.\n\nA bench protocol can be written in four lines. First, place the cylinder on a level surface away from the bench edge. Second, wait for drainage and surface motion to stop. Third, lower the eye until the front and back of the meniscus appear aligned. Fourth, read the bottom of the concave surface against the scale. For paired readings, repeat the same posture at the second level. The protocol costs a few seconds. In the composite cylinder, it protects up to 3.08 mL [4][7]. Few laboratory habits offer a better return on effort.\n\nThe angle form of the sensitivity is useful for taller benches. Each degree of viewing angle costs about 0.224 mL in the composite cylinder. A five-degree downward view therefore costs about 1.12 mL. A ten-degree view costs about 2.25 mL. These angles feel small to the person standing at the bench. Their volumetric price is not small. This mismatch between felt angle and measured cost is why the fault persists. The body judges posture coarsely, while the cylinder integrates it precisely. Explicit thresholds correct that mismatch.\n\nThere is also a fairness point in assessment. Two students can perform the same chemistry with different heights and bench positions. The taller student may read from farther above the surface. The shorter student may naturally read closer to eye level. Their recorded volumes then differ for a reason unrelated to chemical understanding. Teaching eye level as a measured control removes that hidden variable. It makes practical marks reflect method rather than stature. The audit coefficient gives teachers a fair way to explain the correction. Nobody is accused of carelessness when geometry is quantified."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a familiar classroom fault. The objective was to quantify the bias caused by reading a graduated cylinder from above. The method combined a declared composite cylinder with elementary sight-line geometry. The results show that the effect is large, linear and predictable. An eye 20 mm too high adds 1.03 mL to a 50.00 mL reading. At 60 mm above the surface, the bias reaches 3.08 mL, or 6.16 percent. Less than one centimetre of offset consumes a half-division allowance.\n\nThe mechanism is the separation between scale and meniscus centre. That separation acts as a lever arm for the viewing angle. Cylinder area then converts the apparent height shift into volume. Because area grows with diameter squared and separation grows with radius, wide cylinders are punished roughly with the cube of diameter. The composite 250 mL cylinder produced a bias of 5.10 mL under a posture that cost the 25 mL cylinder only 0.35 mL. Instrument choice is therefore part of reading accuracy.\n\nPaired readings require special care. A constant wrong posture can cancel in a difference. A changing posture can produce a 15.4 percent error in a 20.00 mL displacement volume. The safe method is not to rely on cancellation. The safe method is to read both levels at eye level. That single habit removes the bias at its source. It also makes the reported uncertainty honest.\n\nThe conclusion is simple enough for a laboratory wall. Bend down, or raise the cylinder, until the eye is level with the bottom of the meniscus. Choose the smallest suitable cylinder. Reserve wide cylinders for approximate volumes. When a result needs one-percent accuracy, use an instrument designed for it. Eye level is not good manners in the laboratory. It is a quantitative control worth several millilitres.\n\nFor teaching, the coefficient is as valuable as the warning. One centimetre of eye offset costs about half a millilitre in the composite cylinder. Students can predict that cost, test it by bending down, and explain the change. The rule then becomes evidence rather than obedience. That is the proper status of a measurement control. It should survive questioning because its numbers survive checking. That habit follows the standard meniscus rule [1] and keeps bias outside the uncertainty statement [6]."
+    }
+  ],
+  "slug": "graduated-cylinder-eye-height-parallax-meniscus-centre-separation-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite parallax bias for a true 50.00 mL volume read at 250 mm distance.",
+      "rows": [
+        [
+          "Eye offset (mm)",
+          "Apparent shift (mm)",
+          "Volume bias (mL)",
+          "Apparent reading (mL)",
+          "Relative bias (percent)"
+        ],
+        [
+          "-40",
+          "-2.72",
+          "-2.05",
+          "47.95",
+          "-4.11"
+        ],
+        [
+          "-20",
+          "-1.36",
+          "-1.03",
+          "48.97",
+          "-2.05"
+        ],
+        [
+          "0",
+          "0.00",
+          "0.00",
+          "50.00",
+          "0.00"
+        ],
+        [
+          "20",
+          "1.36",
+          "1.03",
+          "51.03",
+          "2.05"
+        ],
+        [
+          "40",
+          "2.72",
+          "2.05",
+          "52.05",
+          "4.11"
+        ],
+        [
+          "60",
+          "4.08",
+          "3.08",
+          "53.08",
+          "6.16"
+        ]
+      ],
+      "source": "Declared invented composite calculation: shift = 17.0 x offset / 250; bias = 0.7548 mL per mm x shift."
+    },
+    {
+      "caption": "Declared invented composite sensitivity to cylinder size at 40 mm eye offset and 250 mm distance.",
+      "rows": [
+        [
+          "Nominal cylinder (mL)",
+          "Internal diameter (mm)",
+          "Area factor (mL per mm)",
+          "Separation (mm)",
+          "Parallax bias (mL)"
+        ],
+        [
+          "25",
+          "17.0",
+          "0.2270",
+          "9.5",
+          "0.35"
+        ],
+        [
+          "100",
+          "31.0",
+          "0.7548",
+          "17.0",
+          "2.05"
+        ],
+        [
+          "250",
+          "42.0",
+          "1.3854",
+          "23.0",
+          "5.10"
+        ]
+      ],
+      "source": "Declared invented composite calculation: bias = area factor x separation x 40 / 250."
+    }
+  ],
+  "title": "Six Centimetres Too High: An Eye-Height Parallax and Meniscus-Centre Separation Audit for Graduated Cylinder Volume Reading"
+}
