@@ -1,12 +1,106 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "gelatine-blooming-in-cold-water-before-melting-into-a-fruit-jelly",
+      "title": "Gelatine blooming in cold water before melting into a fruit jelly",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The objective of this review is to clarify gelatine blooming in cold water before melting into a fruit jelly through blooming time, water ratio and the routine decisions of the home cook in a dessert preparation counter. The approach joined a structured survey of guidance on gelatine gel preparation with worked checks, denominators, thresholds and sensitivity tests around melting temperature and fruit acidity. The method selected sources that defined blooming time precisely, reported samples openly and stated limitations for a dessert preparation counter and similar settings. Results show that gelatine granules hydrate and swell so protein chains disperse evenly when warmed gently, so rubbery lumps floating in unset jelly becomes a readable signal rather than a mysterious fault for the home cook. Findings indicate that dumping powder straight into hot juice causes preventable loss, while steady control of enzyme content and chilling rate stabilises gelatine gel preparation across repeated checks. Evidence confirms that averages hide distribution, because water ratio and fruit acidity vary between days, batches, rooms and users in a dessert preparation counter. The conclusion is that a modest auditable checklist for gelatine gel preparation, reviewed each week by the home cook, beats elaborate unsustained schemes and product switching. Therefore this study contributes a novel ordering of blooming time, melting temperature and rubbery lumps floating in unset jelly that teachers, practitioners and families can adapt safely.",
+      "keywords": [
+        "gelatine",
+        "blooming",
+        "fruit jelly",
+        "protein gel"
+      ],
+      "code": "FDUysPi6hUoq",
+      "republished": true
+    },
+    {
+      "slug": "glue-stick-drying-cap-left-off-class",
+      "title": "A glue stick drying out with its cap left off in class",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:19:00Z",
+      "published_long": "25 December 2026, 21:19 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a glue stick drying out with its cap left off in class, where evaporation turns a shared supply into a chemistry lesson. The method compares cap habits, overnight exposure, wet wipe revival and sealed storage through declared classroom scenarios. Results show that water loss from the exposed surface, not glue consumption, kills most classroom sticks. Evidence indicates that a dried skin can sometimes be revived, while cracked cylinders rarely recover. The conclusion is that the cap is part of the chemical system, a vapour barrier children control. A novel contribution is a glue audit weighing sticks across a term to separate use from evaporation. Therefore teachers should teach capping as chemistry, not tidiness. The review links polymer solutions, evaporation and materials stewardship, showing how one missing cap converts a polymer gel into waste. Mass loss, days until unusable, revival success and sticks wasted are weighed and counted across simulated classroom weeks.",
+      "keywords": [
+        "glue stick",
+        "evaporation",
+        "polymers",
+        "classroom materials",
+        "water loss"
+      ],
+      "code": "0eIWQ6fYEYhZ",
+      "republished": true
+    },
+    {
+      "slug": "graphene-oxide-membranes-rejecting-dye-molecules-from-textile-wastewater",
+      "title": "Graphene oxide membranes rejecting dye molecules from textile wastewater",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T14:14:50Z",
+      "published_long": "22 December 2026, 14:14 UTC (GMT)",
+      "abstract": "Our aim is to review graphene oxide membranes rejecting dye molecules from textile wastewater as a working arrangement, not as a laboratory curiosity. The approach compares published evidence on a graphene oxide membrane filtering textile dye wastewater versus practical checks using dye rejection by pigment measurement and fluid flux decline across hours. Evidence indicates that salt concentration drift explains most disappointments attributed to a graphene oxide membrane filtering textile dye wastewater. We conclude that monitored boundaries in membrane swelling by X-ray spacing should govern any choice to adopt. The principal mechanism is that stacked graphene oxide sheets form nanometre channels that pass fluid whilst scale and charge exclusion hold back dye molecules. Evidence from a dyehouse treating rinse fluid and laboratory nanofiltration trials indicates extensive variation once salt concentration drifts outside its working span. The review contributes a novel, condition-by-condition reading that separates chemical promise from operational fragility. Alternatives such as polymeric nanofiltration, activated carbon, or coagulation treatment are assessed on the same criteria of membrane swelling by X-ray spacing and whole-life price. The leading finding is conditional: a graphene oxide membrane filtering textile dye wastewater works at the point where interlayer spacing is monitored, and disappoints at the point where reporting rejection from the earliest litre earlier than adsorption saturates is ignored.",
+      "keywords": [
+        "graphene oxide",
+        "membrane",
+        "dye removal",
+        "nanofiltration"
+      ],
+      "code": "Ad5Ywh3StnE0",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "crystallisation-wine-fermentation-concentration-dependence.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated [8]); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)",
+        "theme already published or too similar to published 'nernst-equation-electrode-potentials' title 'The Nernst Equation: Concentration Dependence of Electrode Potentials' (title word overlap 40%/22%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'potassium-bitartrate-crystallisation-during-cold-stabilisation-of-wine' title 'Potassium bitartrate crystallisation during cold stabilisation of wine' (title word overlap 40%/20%, must be under 40%; shared words: ['crystallisation', 'wine']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'aromatic-substitution-polymer-membrane-concentration-dependence' title 'Aromatic substitution in polymer membrane: concentration dependence' (title word overlap 40%/22%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'hydrogen-bonding-natural-gas-processing-concentration-dependence' title 'Hydrogen bonding in natural gas processing: concentration dependence' (title word overlap 40%/20%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'oxidation-chemistry-wine-fermentation-ageing-and-degradation' title 'Oxidation chemistry in wine fermentation: ageing and degradation' (title word overlap 40%/22%, must be under 40%; shared words: ['fermentation', 'wine']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'reaction-order-landfill-leachate-concentration-dependence' title 'Reaction order in landfill leachate: concentration dependence' (title word overlap 40%/22%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: crystallisation-wine-fermentation-concentration-dependence | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated [8]); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)\n2. theme already published or too similar to published 'nernst-equation-electrode-potentials' title 'The Nernst Equation: Concentration Dependence of Electrode Potentials' (title word overlap 40%/22%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'potassium-bitartrate-crystallisation-during-cold-stabilisation-of-wine' title 'Potassium bitartrate crystallisation during cold stabilisation of wine' (title word overlap 40%/20%, must be under 40%; shared words: ['crystallisation', 'wine']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. theme already published or too similar to published 'aromatic-substitution-polymer-membrane-concentration-dependence' title 'Aromatic substitution in polymer membrane: concentration dependence' (title word overlap 40%/22%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n5. theme already published or too similar to published 'hydrogen-bonding-natural-gas-processing-concentration-dependence' title 'Hydrogen bonding in natural gas processing: concentration dependence' (title word overlap 40%/20%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n6. theme already published or too similar to published 'oxidation-chemistry-wine-fermentation-ageing-and-degradation' title 'Oxidation chemistry in wine fermentation: ageing and degradation' (title word overlap 40%/22%, must be under 40%; shared words: ['fermentation', 'wine']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n7. theme already published or too similar to published 'reaction-order-landfill-leachate-concentration-dependence' title 'Reaction order in landfill leachate: concentration dependence' (title word overlap 40%/22%, must be under 40%; shared words: ['concentration', 'dependence']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "gold-carbon-in-leach-preg-robbing-by-organic-carbon-in-ore.json",
+      "reasons": [
+        "theme already published or too similar to published 'gold-cyanide-leaching-oxygen-demand-in-preg-robbing-ores' title 'Gold cyanide leaching oxygen demand in preg robbing ores' (title word overlap 43%/25%, must be under 40%; shared words: ['gold', 'preg', 'robbing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gold-carbon-in-leach-preg-robbing-by-organic-carbon-in-ore | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'gold-cyanide-leaching-oxygen-demand-in-preg-robbing-ores' title 'Gold cyanide leaching oxygen demand in preg robbing ores' (title word overlap 43%/25%, must be under 40%; shared words: ['gold', 'preg', 'robbing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "surface-tension-atmospheric-aerosol-modelling-assumptions.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: surface-tension-atmospheric-aerosol-modelling-assumptions | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 286873,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-FDUysPi6hUoq",
+    "Dragonfly-0eIWQ6fYEYhZ",
+    "Dragonfly-Ad5Ywh3StnE0"
+  ]
 }
