@@ -1,0 +1,269 @@
+{
+  "abstract": "A whole tablet and a crushed tablet can look like the same dose in warm water. The objective of this article is to audit that apparent sameness for a whole-versus-crushed tablet comparison. The method is a declared invented composite scenario, not a laboratory experiment. It follows one immediate-release tablet containing 100 mg of active substance. The tablet is placed, whole or crushed, in 250 mL or 900 mL of water at 37 degrees Celsius. Surface geometry, sink ratio, dissolution profiles, profile factors and powder loss are calculated explicitly. The results show a geometric area increase of 13.6 times after crushing to 0.50 mm particles. Yet the invented time to 50 percent dissolved falls only from 17.3 to 5.4 minutes in 250 mL. The smaller volume gives a sink ratio of 2.0, below the usual threefold sink rule. The larger volume gives a sink ratio of 7.2 and faster profiles for both forms. Similarity factors near 23 to 24 reject profile sameness under the usual comparison logic. A 2.5 percent powder loss would also remove 2.5 mg of active substance. The conclusion is that crushing changes rate, dose recovery and test interpretation together. Disintegration, dissolution and sink condition must therefore be reported as separate quantities.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals, patients or personal data were involved; all tablet, solubility, profile and loss values are invented declared composite teaching constructions, and no medicine was crushed or tested.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Whole tablet area: A = 2 pi r^2 + 2 pi r h = 157.1 + 125.7 = 282.7 mm^2",
+    "Crushed area for equal spheres: A = 6V / d = 6 x 320 / 0.50 = 3840 mm^2, ratio 3840 / 282.7 = 13.6",
+    "Saturation volume: V_sat = dose / C_s = 100 mg / 0.80 mg per mL = 125 mL",
+    "Sink ratios: 250 / 125 = 2.0 and 900 / 125 = 7.2, against a threefold sink criterion",
+    "Noyes-Whitney rate: dM/dt = (D A / h)(C_s - C), with area, layer thickness and gradient audited separately",
+    "Similarity factor: f2 = 50 log10{[1 + (1/n) sum(R_t - T_t)^2]^-0.5 x 100} = 24.2 in 250 mL",
+    "Powder loss: 100 mg x (1 - 0.025) = 97.5 mg recovered active substance under uniform loss"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "tablet crushing",
+    "dissolution profile",
+    "disintegration",
+    "sink condition",
+    "surface area",
+    "dose recovery"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:23:51Z",
+  "references": [
+    {
+      "authors": "Manrique, Y. J.; Lee, D. J.; Islam, F.; Nissen, L. M.; Cichero, J. A. Y.; Stokes, J. R.; Steadman, K. J.",
+      "database": "pubmed",
+      "source": "Journal of Pharmacy and Pharmaceutical Sciences",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/24934549/",
+      "title": "Crushed tablets: does the administration of food vehicles and thickened fluids to aid medication swallowing alter drug release?",
+      "url": "https://doi.org/10.18433/j39w3v",
+      "year": 2014
+    },
+    {
+      "authors": "Kawano, Y.; Tsuchida, T.; Rong, N.; Hirose, K.; Natori, N.; Maida, N.; Goto, S.; Hanawa, T.",
+      "database": "springer",
+      "source": "Journal of Pharmaceutical Health Care and Sciences, Springer Nature",
+      "source_site": "https://link.springer.com/",
+      "title": "Effects of tablet crushing methods on solid-state properties, dissolution behavior, and dispensability of acetaminophen tablets",
+      "url": "https://doi.org/10.1186/s40780-026-00641-8",
+      "year": 2026
+    },
+    {
+      "authors": "Dokoumetzidis, A.; Macheras, P.",
+      "database": "elsevier",
+      "source": "International Journal of Pharmaceutics, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A century of dissolution research: from Noyes and Whitney to the Biopharmaceutics Classification System",
+      "url": "https://doi.org/10.1016/j.ijpharm.2006.07.011",
+      "year": 2006
+    },
+    {
+      "authors": "Hixson, A. W.; Crowell, J. H.",
+      "database": "acs publications",
+      "source": "Industrial and Engineering Chemistry, ACS Publications",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Dependence of reaction velocity upon surface and agitation",
+      "url": "https://doi.org/10.1021/ie50260a018",
+      "year": 1931
+    },
+    {
+      "authors": "Amidon, G. L.; Lennernas, H.; Shah, V. P.; Crison, J. R.",
+      "database": "springer",
+      "source": "Pharmaceutical Research, Springer Nature",
+      "source_site": "https://link.springer.com/",
+      "title": "A theoretical basis for a biopharmaceutic drug classification: the correlation of in vitro drug product dissolution and in vivo bioavailability",
+      "url": "https://doi.org/10.1023/A:1016212804288",
+      "year": 1995
+    },
+    {
+      "authors": "Arrunategui, L. B.; Silva-Barcellos, N. M.; Bellavinha, K. R.; Ev, L. S.; Souza, J.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Pharmaceutical Sciences, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Biopharmaceutics classification system: importance and inclusion in biowaiver guidance",
+      "url": "https://doi.org/10.1590/S1984-82502015000100015",
+      "year": 2015
+    },
+    {
+      "authors": "U.S. Food and Drug Administration",
+      "database": "fda",
+      "source": "U.S. Food and Drug Administration",
+      "source_site": "https://www.fda.gov/",
+      "title": "Guidance for Industry: Dissolution Testing of Immediate Release Solid Oral Dosage Forms",
+      "url": "https://www.fda.gov/media/70936/download?attachment=",
+      "year": 1997
+    },
+    {
+      "authors": "Costa, P.; Sousa Lobo, J. M.",
+      "database": "elsevier",
+      "source": "European Journal of Pharmaceutical Sciences, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modeling and comparison of dissolution profiles",
+      "url": "https://doi.org/10.1016/S0928-0987(01)00095-1",
+      "year": 2001
+    },
+    {
+      "authors": "Zhang, Y.; Huo, M.; Zhou, J.; Zou, A.; Li, W.; Yao, C.; Xie, S.",
+      "database": "springer",
+      "source": "The AAPS Journal, Springer Nature",
+      "source_site": "https://link.springer.com/",
+      "title": "DDSolver: an add-in program for modeling and comparison of drug dissolution profiles",
+      "url": "https://doi.org/10.1208/s12248-010-9185-1",
+      "year": 2010
+    },
+    {
+      "authors": "Sleziona, D.; Mattusch, A.; Schaldach, G.; Ely, D. R.; Sadowski, G.; Thommes, M.",
+      "database": "pubmed",
+      "source": "Pharmaceutics, MDPI",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/33499428/",
+      "title": "Determination of inherent dissolution performance of drug substances",
+      "url": "https://doi.org/10.3390/pharmaceutics13020146",
+      "year": 2021
+    },
+    {
+      "authors": "Blaszczyk, A.; Brandt, N.; Ashley, J.; Tuders, N.; Doles, H.; Stefanacci, R. G.",
+      "database": "springer",
+      "source": "Drugs and Aging, Springer Nature",
+      "source_site": "https://link.springer.com/",
+      "title": "Crushed tablet administration for patients with dysphagia and enteral feeding: challenges and considerations",
+      "url": "https://doi.org/10.1007/s40266-023-01056-y",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tablet dropped into warm water invites a simple visual judgement. The whole unit softens, swells, cracks and gradually loses its outline. The crushed unit becomes a cloudy suspension almost at once. An observer may say that crushing merely helps the same dose dissolve sooner. That sentence contains three separate claims. It assumes that the recovered dose stays complete. It assumes that breaking apart and dissolving are one event. It also assumes that the water volume does not distort the comparison. Each assumption can fail, and each failure has a different chemical meaning.\n\nCrushing is not a neutral act of subdivision. Studies of crushed immediate-release tablets show that the vehicle mixed with the powder can retard or preserve release, depending on the drug and the medium [1]. Recent work on acetaminophen tablets also found that the crushing method changed particle size, crystallinity, dissolution behaviour and powder loss during handling [2]. Those findings warn against treating every crushed tablet as an ideal powder. A mortar, a screw crusher and a ball mill do not produce interchangeable materials. Even careful technique leaves a distribution of fragments, fines and adherent dust.\n\nThe problem addressed here is therefore narrower than asking which form disappears first. The central question is what a whole-versus-crushed comparison actually proves. Does a faster cloudy suspension demonstrate faster molecular dissolution? Does a thirteenfold geometric area increase predict a thirteenfold rate increase? Does a glass of warm water provide sink conditions for the chosen dose and solubility? What happens to the dose that remains on the mortar wall? These questions matter because a visually convincing demonstration can support an overconfident conclusion.\n\nThis article makes a novel contribution by auditing those questions inside one transparent numerical scenario. The new approach separates four ledgers that are often merged. The first ledger is geometry, meaning external area before and after crushing. The second is thermodynamics, expressed through saturation solubility and sink ratio. The third is kinetics, described by invented dissolution profiles and their summary measures. The fourth is mass recovery, including powder retained during crushing and transfer. Keeping the ledgers apart prevents a gain in one column from hiding a loss in another.\n\nThe scenario is deliberately composite and invented. No tablet was crushed, no solution was sampled and no patient outcome is claimed. A fictional immediate-release tablet contains 100 mg of active substance in a 400 mg unit. Its saturation solubility in water at 37 degrees Celsius is set at 0.80 mg per millilitre. Two volumes are compared, namely 250 mL, resembling a glass, and 900 mL, resembling a compendial vessel. The values are chosen so that every calculation can be checked with arithmetic alone.\n\nThat design also imposes a safety boundary. The article does not recommend crushing any real medicine. Modified-release, enteric-coated, hazardous and irritant products can behave very differently from the fictional immediate-release unit. Real decisions require the product information and professional advice for the specific formulation. Here, the tablet is a chemical model for surface, saturation and recovery. It is not a prescription, a dosing instruction or a substitute for a validated dissolution method.\n\nThe argument proceeds from mechanism to measurement. First, disintegration is distinguished from dissolution and from deaggregation. Next, the audit protocol defines its sample, selection criteria, data and analysis steps. The development then calculates area, sink ratio, profile times, dissolution efficiency, similarity factors and dose loss. Sensitivity checks ask how particle size, cooling, boundary-layer thickness and incomplete recovery alter the verdict. The conclusion returns to the opening visual judgement and states what it can legitimately support.\n\nOne further distinction frames the whole analysis. A percentage dissolved is a ratio, not a direct observation of molecules. Its denominator may be the labelled dose, the recovered dose or the amount initially placed in the vessel. If powder is lost before immersion, those denominators diverge. A profile can then reach a high percentage of a smaller dose while delivering less active substance. Reporting the percentage without the recovered mass hides that possibility. The audit therefore tracks milligrams alongside percentages throughout.\n\nA classroom demonstration adds a further reason for precision. Students often meet surface area through sugar cubes, effervescent tablets or crushed chalk. Those demonstrations teach a real principle, but they can also teach a shortcut. The shortcut says that smaller pieces always dissolve proportionally faster. A careful audit keeps the principle and rejects the shortcut. It asks how much area was created, how much solid was recovered and how close the liquid came to saturation. Those three questions travel well beyond pharmaceutics. They apply to fertiliser granules, mineral ores, food powders and environmental particles. The tablet is therefore a convenient model, not an isolated curiosity [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Disintegration, deaggregation and dissolution name different stages of release. Disintegration is the breakup of a tablet into smaller fragments. Deaggregation is the further separation of granules into primary particles. Dissolution is the transfer of molecules from solid into solution. A tablet may disintegrate rapidly while its particles dissolve slowly. Conversely, a soluble compact may erode from the surface without dramatic fragmentation. Historical reviews of dissolution research show that these stages became scientifically important once release was linked to bioavailability [3].\n\nThe distinction matters because each stage has a different observable. Disintegration is often judged by fragments passing a mesh or losing a coherent core. Dissolution requires an assay of dissolved substance in sampled liquid. Turbidity sits awkwardly between the two observations. Suspended particles scatter light whether or not their molecules have entered solution. A cloudy crushed preparation can therefore look advanced while much of its dose remains solid. Clarity is equally ambiguous, because insoluble excipients may remain visible after the active substance has dissolved.\n\nThe classical kinetic starting point is the Noyes-Whitney relation. In its diffusion-layer form, the dissolution rate increases with diffusion coefficient and exposed area. It also increases with the gap between saturation solubility and bulk concentration. It decreases as the stagnant diffusion layer becomes thicker. The equation is compact, but none of its terms is automatically constant. Area changes during wetting, swelling, erosion and fragmentation. Bulk concentration rises as dissolution proceeds. Agitation and particle motion alter the effective layer thickness.\n\nCrushing acts most directly on the area term. For a fixed solid volume divided into equal spheres, total area varies inversely with particle diameter. Halving the diameter doubles the geometric area. That scaling explains why milling can accelerate release. It does not guarantee the same factor in observed rate. Fine particles may agglomerate, float, trap air or form a paste. Their diffusion layers may overlap in a concentrated suspension. The wetted and accessible area can be far smaller than the area calculated from an ideal diameter [3].\n\nHixson and Crowell added an important correction for shrinking particles. Their cube-root law treats surface area as changing while mass dissolves. A dissolving sphere does not retain its initial area until the final moment. Its radius, area and remaining mass decline together. The model is useful when particle geometry is approximately preserved and sink conditions hold [4]. Real crushed tablets violate both simplifications to some degree. Their fragments are angular, porous and polydisperse, and the smaller volume in this audit is not a sink.\n\nSolubility imposes a ceiling that area cannot repeal. Saturation solubility states how much substance a given volume can hold at equilibrium under specified conditions. If the dose approaches that capacity, the concentration gradient shrinks during the test. Dissolution then slows for a thermodynamic reason, even with abundant surface. The biopharmaceutics classification tradition made solubility and permeability central to interpreting oral absorption [5]. A bench comparison in water cannot capture permeability, but it must still respect solubility.\n\nSink condition is the practical guard against that ceiling. A common rule requires at least three times the volume needed to saturate the dose. The rule is operational rather than magical. A ratio slightly below three does not stop dissolution. It means that bulk concentration becomes large enough to bend the profile. Comparisons then mix formulation behaviour with vessel capacity. Brazilian guidance discussions likewise treat solubility, dissolution and biowaiver logic as connected but distinct requirements [6].\n\nTemperature enters through several routes at once. Warm water usually raises molecular diffusion and may raise solubility. It also lowers viscosity, which assists transport away from the surface. Yet a glass of warm water cools during a slow test. A thermostatically controlled vessel holds temperature steadier than a kitchen glass. The phrase warm water is therefore incomplete without a temperature history. Two observers may both use warm water while running materially different experiments.\n\nAgitation is another hidden variable. Stirring thins the diffusion layer and renews liquid at particle surfaces. It also keeps dense fragments suspended instead of resting in a sediment bed. Excessive agitation can mask formulation differences by making transport uniformly fast. Weak agitation can create position effects inside the vessel. A whole tablet at the bottom experiences a different microenvironment from powder dispersed through the liquid. Crushing thus changes hydrodynamics as well as area.\n\nExcipients complicate any purely geometric story. Binders, disintegrants, lubricants and fillers govern wetting and breakup. A hydrophobic lubricant film may delay water entry into the whole tablet. Crushing exposes interior surfaces that carry less of that film. A swelling disintegrant may rupture the compact from within. Once crushed, that internal mechanism has already been replaced by mechanical force. The comparison consequently tests formulation architecture, not only particle size.\n\nProfile models must be read with the same caution. First-order, Weibull and cube-root equations can summarise a curve without proving its mechanism. A good fit may arise from several combinations of lag, area change and saturation. Model parameters become misleading when the denominator ignores powder loss. They also mislead when early time points are sparse. The first two minutes may contain the very difference that crushing creates. Sampling design is therefore part of the theory, not a clerical afterthought.\n\nWetting deserves separate attention because dry area is not yet reactive area. Water must displace air from pores and spread across particle surfaces. Contact angle, surfactants and soluble excipients influence that first contact. Crushed powder sprinkled onto liquid may raft at the surface. The same powder poured into a vortex may disperse immediately. Addition technique can thus change the early profile without changing particle size. A whole tablet faces a related problem at its outer film. Once water penetrates, capillary channels can carry liquid inward. Internal wetting may then accelerate breakup from the centre outward [3].\n\nParticle-size distributions also shape the tail of a profile. Fine fragments dissolve early and raise bulk concentration. Coarse fragments remain after the easy fraction has gone. The late curve therefore reflects the stubborn tail, not the average particle. A narrow distribution and a broad distribution can share a median size. Their dissolution profiles may still differ markedly. Reporting only a mean diameter hides that difference. Sieve fractions, laser diffraction or image analysis would be needed for real material. The idealised sphere calculation marks the limit of what geometry alone can say [5]."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite sample. The fictional tablet has a total mass of 400 mg and contains 100 mg of active substance. Its shape is a flat cylinder of 10 mm diameter and 4 mm thickness. Its apparent density is set at 1.25 grams per cubic centimetre. The corresponding solid volume is 320 cubic millimetres. Saturation solubility is fixed at 0.80 mg per millilitre at 37 degrees Celsius. These inputs are assumptions for calculation, not measurements from a commercial product.\n\nThe selection criteria exclude several real-world complications by design. The fictional unit is immediate-release and uncoated. It contains no enteric layer, osmotic pump or modified-release matrix. The active substance is assumed chemically stable in warm water during the test. No food, thickener, gastric acid or intestinal fluid is present. Those exclusions isolate geometry, sink ratio and recovery. They also limit the conclusions, because excluded features are precisely the ones that can make real crushing unsafe.\n\nStep one of the protocol calculates external area for the whole cylinder. Step two represents crushed material as equal spheres of stated diameter. The base case uses 0.50 mm particles. Sensitivity cases use 1.00 mm and 0.25 mm particles. Step three calculates saturation volume and sink ratio for 250 mL and 900 mL. Step four analyses four invented dissolution profiles. Step five applies a powder-loss ledger to the crushed form. Each step uses only the declared inputs and standard arithmetic.\n\nThe data table gives percentage of labelled dose dissolved at 2, 5, 10, 15, 30 and 45 minutes. Separate profiles describe whole and crushed forms in each volume. The numbers are invented to be plausible, monotonic and internally comparable. They are not fitted measurements and carry no sampling uncertainty. That absence is intentional for a theoretical audit. It also means that no statistical significance can be claimed. Differences are interpreted as consequences of the scenario, not as evidence about a real batch.\n\nProfile analysis uses several complementary summaries. Linear interpolation estimates the times to 50 percent and 85 percent dissolved. Trapezoidal integration gives area under the percentage-time curve to 45 minutes. Dissolution efficiency divides that area by the rectangle for instant complete dissolution. A truncated mean dissolution time weights each increment by its interval midpoint. These measures describe different features of the same curve. Agreement among them strengthens a descriptive conclusion, while disagreement exposes shape effects.\n\nDifference and similarity factors provide a stricter comparison language. Regulatory guidance for immediate-release dissolution describes the difference factor f1 and similarity factor f2 for profile comparison [7]. Reviews of dissolution modelling likewise place f1 and f2 among model-independent tools, alongside kinetic models and dissolution efficiency [8]. Software such as DDSolver was developed to reduce calculation errors across these methods [9]. In this audit, f1 and f2 are calculated transparently from the invented means. They are not used as a bioequivalence verdict.\n\nThe f2 calculation uses the 2, 5, 10, 15 and 30 minute points. That choice keeps one point after both profiles pass 85 percent in the crushed case and avoids stacking plateau points. The whole tablet in 250 mL reaches 92 percent only at 45 minutes. Including every late point would reward eventual convergence and dilute the early separation. Excluding all points beyond 15 minutes would exaggerate the contrast. The chosen window is declared so that readers can recalculate alternatives. Sensitivity to that window is itself part of the audit.\n\nMass recovery is treated as a separate measurement. The base case assumes that 2.5 percent of the crushed powder remains on equipment or is otherwise not transferred. If the powder is uniform, active substance loss is also 2.5 percent. The recovered dose is then 97.5 mg rather than 100 mg. A second sensitivity case considers nonuniform loss, where fines richer in active substance adhere preferentially. That case is illustrative only. It shows why percentage dissolved should state its denominator.\n\nThree decision criteria govern the final interpretation. First, crushing is called faster only if several profile summaries move in the same direction. Second, profiles are called similar only if f2 reaches at least 50 under the declared window. Third, a volume is called a sink only if its ratio reaches at least three. These criteria are stated before the results are discussed. They prevent the narrative from shifting thresholds after seeing the numbers. The criteria are audit conventions, not universal regulatory approvals.\n\nUncertainty handling is deliberately qualitative in this theoretical design. Invented means have no replicate spread, so confidence intervals would be fictitious. Instead, sensitivity cases bound the interpretation. Particle diameter varies fourfold across the stated cases. Powder loss varies from uniform to active-rich. Temperature falls by seven degrees in the cooling check. Those ranges show which conclusions are robust and which depend on a chosen input. The direction of the crushing effect survives every case. Its exact magnitude does not. That distinction is the honest output of a composite scenario [8].\n\nThe audit also records what was not varied. Stirring speed, vessel shape and sampling position remain fixed in the background. Their constancy is an assumption, not a finding. In a real experiment, each would require specification and control. A paddle, a basket and a spoon do not create the same flow field. Powder added to a moving vortex differs from powder resting in a corner. Naming the fixed conditions prevents silent generalisation. The conclusions travel only as far as those conditions allow [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The whole cylinder has a geometric external area of 282.7 square millimetres. Its two flat faces contribute 157.1 square millimetres. Its curved side contributes another 125.7 square millimetres. In square centimetres, the total is 2.83. That area is the starting interface only if every face is wetted. A tablet resting on a vessel floor may shield part of one face. Air bubbles or a hydrophobic film can reduce access further. Geometric area is therefore an upper bound on initial effective area.\n\nCrushing the same 320 cubic millimetres into 0.50 mm spheres gives about 4,889 particles. Their combined geometric area is 3,840 square millimetres, or 38.4 square centimetres. The ratio to the whole tablet is 13.6. Coarser 1.00 mm fragments give 1,920 square millimetres and a ratio of 6.8. Finer 0.25 mm fragments give 7,680 square millimetres and a ratio of 27.2. The inverse-diameter scaling is exact for the idealised spheres. Real fragments would depart from it through shape, porosity and size spread.\n\nThe area result already contains a warning. A single nominal particle size hides the contribution of fines. Small particles carry disproportionate area per unit mass. A modest mass fraction of very fine dust can dominate the calculated interface. Conversely, a few large fragments can retain much of the dose while contributing little area. Mean diameter alone cannot describe that mixture. Recent crushing research confirms that method and duration alter size distribution and solid-state properties together [2]. Geometry must therefore be reported as a distribution when real material is studied.\n\nSink calculations separate the two volumes sharply. At a solubility of 0.80 mg per millilitre, saturating 100 mg requires 125 mL. A 250 mL glass provides twice that volume, giving a sink ratio of 2.0. It fails the threefold sink criterion. A 900 mL vessel provides 7.2 times the saturation volume. It passes the criterion comfortably. If dissolution were complete, final concentration would be 0.40 mg per millilitre in the glass. That is 50 percent of saturation. In the larger vessel it would be 0.111 mg per millilitre, or 13.9 percent of saturation.\n\nThe concentration gradient consequently behaves differently in the two vessels. In 900 mL, the gradient remains at least 86 percent of its initial value. In 250 mL, it falls to 50 percent by complete dissolution. The smaller volume progressively throttles its own test. That throttling affects the crushed form sooner, because it releases substance earlier. A fast start can thus create the conditions for its own slowdown. Comparing only final percentages would miss this feedback.\n\nThe invented profiles show crushing ahead at every sampled time. In 250 mL, the whole tablet reaches 4, 12, 28, 45, 78 and 92 percent. The crushed form reaches 22, 48, 71, 85, 96 and 99 percent at the same times. In 900 mL, the whole tablet reaches 6, 18, 38, 58, 88 and 97 percent. The crushed form reaches 30, 62, 84, 94, 99 and 100 percent. The ordering is consistent, but the size of the gap changes with time and volume. Early separation is large, while late values converge toward the ceiling.\n\nInterpolated half-dissolution times quantify that separation. In 250 mL, the whole tablet needs 17.3 minutes to reach 50 percent. The crushed form needs 5.4 minutes. Crushing shortens the half-time by a factor of about 3.2. In 900 mL, the corresponding times are 13.0 and 3.9 minutes. The factor there is about 3.4. Both factors are far below the geometric area ratio of 13.6. Area helps, but it does not translate proportionally into time.\n\nTimes to 85 percent tell a related story. The whole tablet reaches that level at 37.5 minutes in 250 mL and 28.5 minutes in 900 mL. The crushed form reaches it at 15.0 and 10.5 minutes respectively. Volume therefore matters even when the form is unchanged. Moving the whole tablet from the glass to the vessel saves 9.0 minutes at the 85 percent mark. Moving the crushed form saves 4.5 minutes. A study that changed both form and volume could wrongly assign the whole gain to crushing.\n\nDissolution efficiency to 45 minutes integrates the entire curve. Values are 55.7 percent for the whole tablet in 250 mL and 80.8 percent for the crushed form. In 900 mL, they rise to 64.5 and 87.1 percent. Truncated mean dissolution times are 17.7 and 8.3 minutes in the smaller volume. In the larger volume they are 15.1 and 5.8 minutes. Every summary agrees that crushing is faster in this scenario. None supports a thirteenfold kinetic claim.\n\nThe similarity factor rejects the idea that the profiles are interchangeable. For whole versus crushed in 250 mL, f1 is 92.8 and f2 is 24.2. For the same contrast in 900 mL, f1 is 77.4 and f2 is 22.9. Both f2 values sit far below the conventional similarity threshold of 50. That result is unsurprising, because early differences reach 43 to 46 percentage points. The factors add discipline rather than surprise. They prevent late convergence from being described as profile sameness [7].\n\nA subtler comparison concerns volume alone. Whole-tablet profiles in 250 mL and 900 mL give f1 of 17.8 and f2 of 53.4 across all six points. By the f2 threshold alone, those curves would be called similar. Yet their 85 percent times differ by 9.0 minutes. Their dissolution efficiencies differ by 8.8 percentage points. The example shows why a single factor cannot carry the whole interpretation. Thresholds compress shape, timing and context into one number [8].\n\nNoyes-Whitney arithmetic explains why intact area alone underpredicts the whole tablet. With a diffusion coefficient of 6 times 10 to the minus 6 square centimetres per second, the initial rate is small. Using a 30 micrometre diffusion layer gives about 0.27 mg per minute for the intact cylinder. The invented whole-tablet profile averages 2.0 mg per minute over the first two minutes. Disintegration must therefore create new area quickly. The whole tablet does not remain a smooth cylinder. Its internal disintegrant architecture is doing kinetic work.\n\nFor the crushed form, the same constants give about 3.69 mg per minute initially. Across the opening two minutes, the invented crushed profile averages eleven milligrams each minute. That gap can be closed by a thinner diffusion layer, stronger convection or finer particles. A 10 micrometre layer raises the estimate to 11.06 mg per minute. The calculation is not a measurement of layer thickness. It shows that area, agitation and particle size are entangled. Attributing the whole acceleration to area would overstate what geometry proves. Intrinsic dissolution studies similarly separate surface reaction, diffusion and convection rather than merging them [10].\n\nCooling adds another modest but real distortion. If the glass falls from 37 to 30 degrees Celsius, diffusion slows through temperature and viscosity effects. Using water viscosities near 0.691 and 0.797 millipascal seconds gives a diffusion ratio near 0.85. The transport coefficient falls by about 15 percent, before any solubility change. A slow whole tablet experiences more of that cooling than a fast crushed suspension. Temperature history can therefore widen the apparent crushing effect. Reporting only the starting temperature hides the bias.\n\nPowder loss changes the meaning of the crushed profile. A uniform 2.5 percent loss leaves 390 mg of powder and 97.5 mg of active substance. If 99 percent of the recovered dose dissolves by 45 minutes, dissolved mass is 96.5 mg. Expressed against the labelled 100 mg, that is 96.5 percent, not 99 percent. The whole tablet at 92 percent has dissolved 92.0 mg. Crushing still leads in this base case. The margin, however, is smaller than the headline percentages suggest.\n\nNonuniform loss could narrow or reverse a closer comparison. Suppose adherent fines carry 5.0 mg of active substance while total powder loss remains 10 mg. Recovered active substance would be 95.0 mg. Complete dissolution of that recovered material could never reach the labelled dose. A percentage based on recovered dose could still display 100 percent. That display would be technically defined and clinically misleading. Dose recovery belongs beside every crushed-tablet profile. Clinical reviews of crushed administration likewise warn that improper technique can reduce the dose actually received [11].\n\nThe results also expose a denominator problem in area claims. Crushing increases area per recovered mass, but lost fines may carry the highest area. The material left in the mortar is not a random sample of the powder. It may be the finest and most adhesive fraction. Removing it reduces both dose and effective area. The geometric ratio calculated before transfer then overstates the interface in the vessel. Mass balance and area balance should be audited together.\n\nSeveral limitations bound the conclusion. The profiles are invented means without replicate variability. No assay error, sampling replacement or filter adsorption is modelled. Particle shape is idealised as spheres. Solubility is fixed despite possible pH and excipient effects. The active substance has no permeability, metabolism or therapeutic window in the model. Those omissions are acceptable for a theoretical audit of arithmetic and interpretation. They would be unacceptable for approving a real formulation change.\n\nA stronger empirical design would measure what this scenario assumes. It would assay recovered powder and dissolved substance independently. It would record particle-size distribution, temperature and agitation. It would sample early enough to capture lag and burst phases. It would compare equal volumes before changing vessel size. It would also test whether the specific product may be crushed at all. That final check precedes kinetics, because a faster profile is not a benefit if crushing destroys a protective design [11].\n\nA numerical cross-check guards against arithmetic theatre. The area ratio, sink ratio and half-time ratio answer different questions. Area ratio compares interfaces before immersion. Sink ratio compares vessel capacity with saturation demand. Half-time ratio compares two points on invented kinetic curves. None can substitute for another. Presenting all three prevents a large geometric number from masquerading as a kinetic proof. It also prevents a modest kinetic gain from denying the real increase in surface. The audit succeeds when each number stays inside its own meaning [9].\n\nThe comparison with a compendial vessel should not be read as a recommendation to use more water with a real dose. Vessel volume is an analytical condition, not a dosing instruction. A patient takes medicine as directed for that product. The 900 mL case exists here to isolate sink effects. It shows how test design changes the curve. Translating an analytical volume into household advice would repeat the category error this article criticises. Method conditions and administration instructions belong to different ledgers [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a whole-versus-crushed tablet comparison in warm water. The method used a declared invented composite scenario with explicit geometry, sink and profile calculations. Its central result is a separation of effects. Crushing to 0.50 mm particles raises geometric area 13.6 times. The invented half-dissolution time improves only about 3.2 times in 250 mL. Faster does not mean proportional, and cloudy does not mean dissolved.\n\nVolume is not a passive container in that result. A 250 mL glass gives a sink ratio of 2.0 for the stated dose and solubility. It therefore fails the usual threefold sink rule. A 900 mL vessel gives a ratio of 7.2 and preserves most of the concentration gradient. Whole and crushed profiles both accelerate in the larger volume. Any comparison that changes form and volume together confounds crushing with sink condition.\n\nProfile factors reinforce the same caution. Whole-versus-crushed f2 values near 23 to 24 reject similarity under the declared window. Late convergence toward complete dissolution does not erase early separation. At the same time, a volume-only f2 of 53.4 shows that threshold language can hide a meaningful timing shift. Dissolution efficiency, half-time, 85 percent time and mean dissolution time should accompany f1 and f2. No single summary owns the interpretation [7].\n\nMass recovery is the fourth ledger and the easiest to forget. A uniform 2.5 percent powder loss removes 2.5 mg of active substance from the fictional dose. Percentages based on recovered material can then look complete while labelled-dose delivery remains incomplete. Nonuniform loss of active-rich fines would deepen that gap. Crushed-tablet claims should therefore report recovered milligrams beside percentage dissolved. Clinical guidance on crushing stresses the same practical point for real administration [11].\n\nThe contribution of this audit is a reusable checking sequence. First, state whether the product may be crushed. Second, calculate geometric area and its particle-size sensitivity. Third, calculate saturation volume and sink ratio before interpreting speed. Fourth, compare full profiles with several summaries. Fifth, close the mass balance for powder retained during crushing and transfer. That sequence turns a visual demonstration into a defensible chemical argument.\n\nThe conclusion is deliberately limited. Crushing the fictional immediate-release tablet makes dissolution faster in both volumes. It does not make the profiles similar, the glass a sink, or the recovered dose automatically complete. Disintegration, dissolution, sink condition and dose recovery remain separate quantities. Reporting them separately is the difference between watching a tablet disappear and proving what entered solution.\n\nFor teaching, the scenario offers a compact exercise in chemical reasoning. Learners can reproduce the cylinder area from radius and height. They can derive crushed area from volume and particle diameter. They can test sink condition from dose and solubility alone. They can then confront the mismatch between area ratio and half-time ratio. That mismatch opens discussion of wetting, agglomeration, diffusion layers and saturation. It also shows why experimental design must control volume and recovery. The numbers are invented, but the reasoning habits are transferable. Declaring the invention keeps the exercise honest [2].\n\nFor research practice, the message is stricter. A crushed-tablet profile without recovered mass is incomplete. A dissolution claim without sink calculation is ambiguous. A similarity claim without a declared time window is fragile. A safety claim without product-specific permission is unjustified. Those four requirements cost little compared with the cost of a wrong conclusion. They also make negative results informative. If crushing fails to help, the ledgers show whether area, saturation, recovery or formulation architecture was responsible. That diagnostic value is the lasting contribution of the audit [11].\n\nOne final boundary concerns language. Words such as dissolved, dispersed, disintegrated and disappeared are not synonyms. Each names a different physical state and demands a different measurement. Careless language lets a visual impression borrow the authority of an assay. Precise language does the opposite. It states what was seen, what was sampled and what was calculated. That discipline is especially important when a demonstration looks obvious. The more convincing the cloud in the glass, the more carefully its meaning should be audited [3]."
+    }
+  ],
+  "slug": "whole-versus-crushed-tablet-warm-water-disintegration-dissolution-sink-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented dissolution profiles, percentage of labelled 100 mg dose dissolved.",
+      "rows": [
+        [
+          "Time (min)",
+          "Whole in 250 mL",
+          "Crushed in 250 mL",
+          "Whole in 900 mL",
+          "Crushed in 900 mL"
+        ],
+        [
+          "2",
+          "4",
+          "22",
+          "6",
+          "30"
+        ],
+        [
+          "5",
+          "12",
+          "48",
+          "18",
+          "62"
+        ],
+        [
+          "10",
+          "28",
+          "71",
+          "38",
+          "84"
+        ],
+        [
+          "15",
+          "45",
+          "85",
+          "58",
+          "94"
+        ],
+        [
+          "30",
+          "78",
+          "96",
+          "88",
+          "99"
+        ],
+        [
+          "45",
+          "92",
+          "99",
+          "97",
+          "100"
+        ]
+      ],
+      "source": "Declared invented composite scenario; no tablet was tested."
+    },
+    {
+      "caption": "Audit summary for the declared invented whole-versus-crushed tablet scenario.",
+      "rows": [
+        [
+          "Quantity",
+          "Whole tablet",
+          "Crushed tablet",
+          "Audit reading"
+        ],
+        [
+          "Geometric area",
+          "282.7 mm2",
+          "3840 mm2 at 0.50 mm",
+          "Area ratio 13.6"
+        ],
+        [
+          "Sink ratio in 250 mL",
+          "2.0",
+          "2.0",
+          "Below threefold sink rule"
+        ],
+        [
+          "Sink ratio in 900 mL",
+          "7.2",
+          "7.2",
+          "Sink criterion met"
+        ],
+        [
+          "Time to 50 percent in 250 mL",
+          "17.3 min",
+          "5.4 min",
+          "Speed factor about 3.2"
+        ],
+        [
+          "Dissolution efficiency in 250 mL",
+          "55.7 percent",
+          "80.8 percent",
+          "Crushed profile ahead"
+        ],
+        [
+          "Recovered active substance",
+          "100 mg assumed",
+          "97.5 mg after 2.5 percent loss",
+          "Denominator must be stated"
+        ]
+      ],
+      "source": "Calculations from the declared invented inputs in the article."
+    }
+  ],
+  "title": "Whole Versus Crushed Tablet in Warm Water: A Disintegration, Dissolution and Sink Audit"
+}
