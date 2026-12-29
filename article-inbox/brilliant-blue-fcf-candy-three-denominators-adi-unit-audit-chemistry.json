@@ -1,0 +1,266 @@
+{
+  "abstract": "A blue candy can look alarming when two numbers share the same unit shape. The objective of this article is to audit that confusion for Brilliant Blue FCF in coloured candy. The method uses a declared invented composite bag, drink and ice lolly. It keeps three denominators apart throughout every calculation. The first denominator is one kilogram of food. The second denominator is one eaten portion. The third denominator is one kilogram of body mass. The results show that an invented bag at 180 milligrams per kilogram of candy supplies 10.8 milligrams in 60 grams. For a 20 kilogram child, that portion equals 0.54 milligrams per kilogram of body mass. This value uses 9.0 percent of the acceptable daily intake of 6. A same-day stack with a drink and an ice lolly reaches 34.4 milligrams. That stack uses 28.7 percent of the same daily budget. Reaching the full budget from the bag alone would require about 55.6 small pieces. The conclusion is that a food concentration must never be compared directly with a body-mass intake limit. Portion mass and body mass complete the chemical meaning of the label.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all candy, drink, ice lolly, concentration, portion, body-mass, sugar and energy values are invented declared composite teaching constructions, and no food was sampled.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Portion dose: 180 mg per kg candy x 0.060 kg = 10.8 mg per invented bag",
+    "Body-mass exposure: 10.8 mg / 20 kg = 0.54 mg per kg body mass; 0.54 / 6 = 9.0 percent of the ADI",
+    "High scenario: 300 mg per kg candy x 0.060 kg = 18.0 mg; 18.0 / 20 / 6 = 15.0 percent of the ADI",
+    "Same-day stack: 10.8 + 0.350 x 40 + 0.080 x 120 = 10.8 + 14.0 + 9.6 = 34.4 mg",
+    "Pieces to budget: 120 mg / 2.16 mg per piece = 55.6 pieces; 55.6 x 12 g = 667 g of candy",
+    "ADI derivation check: 631 mg per kg body mass per day / 100 = 6.31, expressed as an ADI of 6",
+    "Molar amount: 10.8 mg / 792.85 mg per millimole = 0.0136 millimole = 13.6 micromoles",
+    "Sodium from colour salt: 10.8 mg x 45.98 / 792.85 = 0.63 mg of sodium"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "Brilliant Blue FCF",
+    "E 133",
+    "acceptable daily intake",
+    "food colour exposure",
+    "candy portion",
+    "body mass denominator"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:12:17Z",
+  "references": [
+    {
+      "authors": "EFSA Panel on Food Additives and Nutrient Sources added to Food (ANS)",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Scientific Opinion on the re-evaluation of Brilliant Blue FCF (E 133) as a food additive",
+      "url": "https://doi.org/10.2903/j.efsa.2010.1853",
+      "year": 2010
+    },
+    {
+      "authors": "Joint FAO/WHO Expert Committee on Food Additives",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Summary and conclusions of the eighty-fourth meeting: Brilliant Blue FCF evaluation",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/3309",
+      "year": 2017
+    },
+    {
+      "authors": "Amchova, P.; Siska, F.; Ruda-Kucerova, J.",
+      "database": "pubmed",
+      "source": "Toxics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/39058118/",
+      "title": "Food Safety and Health Concerns of Synthetic Food Colors: An Update",
+      "url": "https://doi.org/10.3390/toxics12070466",
+      "year": 2024
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Brilliant Blue FCF, PubChem CID 19700",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/19700",
+      "year": 2026
+    },
+    {
+      "authors": "U.S. Food and Drug Administration",
+      "database": "fda",
+      "source": "Code of Federal Regulations",
+      "source_site": "https://www.fda.gov/",
+      "title": "21 CFR 74.101 FD&C Blue No. 1",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/xhtml/CFR-2025-title21-vol1-sec74-101.html",
+      "year": 2025
+    },
+    {
+      "authors": "Ferreira, L. G. B.; Faria, R. X.; Ferreira, N. C. S.; Soares-Bezerra, R. J.",
+      "database": "pubmed central",
+      "source": "International Journal of Food Science",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5090090/",
+      "title": "Brilliant Blue Dyes in Daily Food: How Could Purinergic System Be Affected?",
+      "url": "https://doi.org/10.1155/2016/7548498",
+      "year": 2016
+    },
+    {
+      "authors": "Lucova, M.; Hojerova, J.; Pazourekova, S.; Klimova, Z.",
+      "database": "elsevier",
+      "source": "Food and Chemical Toxicology, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Absorption of triphenylmethane dyes Brilliant Blue and Patent Blue through intact skin, shaven skin and lingual mucosa from daily life products",
+      "url": "https://doi.org/10.1016/j.fct.2012.10.027",
+      "year": 2013
+    },
+    {
+      "authors": "Tanaka, T.; Takahashi, O.; Inomata, A.; Ogata, A.; Nakae, D.",
+      "database": "wiley",
+      "source": "Birth Defects Research Part B, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Reproductive and neurobehavioral effects of brilliant blue FCF in mice",
+      "url": "https://doi.org/10.1002/bdrb.21029",
+      "year": 2012
+    },
+    {
+      "authors": "Kus, E.; Eroglu, H. E.",
+      "database": "pubmed",
+      "source": "Pakistan Journal of Pharmaceutical Sciences",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Genotoxic and cytotoxic effects of Sunset Yellow and Brilliant Blue, colorant food additives, on human blood lymphocytes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25553699/",
+      "year": 2015
+    },
+    {
+      "authors": "Olas, B.; Kontek, B.; Slawinska, N.; Bialecki, J.",
+      "database": "pubmed central",
+      "source": "Nutrients",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11243173/",
+      "title": "New Findings Regarding the Effects of Selected Blue Food Colorants (Genipin, Patent Blue V, and Brilliant Blue FCF) on the Hemostatic Properties of Blood Components In Vitro",
+      "url": "https://doi.org/10.3390/nu16131985",
+      "year": 2024
+    },
+    {
+      "authors": "Amchova, P.; Kotolova, H.; Ruda-Kucerova, J.",
+      "database": "elsevier",
+      "source": "Regulatory Toxicology and Pharmacology, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Health safety issues of synthetic food colorants",
+      "url": "https://doi.org/10.1016/j.yrtph.2015.09.026",
+      "year": 2015
+    },
+    {
+      "authors": "Porto, L. B. G.; Bragotto, A. P. A.",
+      "database": "pubmed",
+      "source": "Foods",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/39766949/",
+      "title": "Food Colors Dietary Exposure in the Brazilian Population Using the 2008-2009 and 2017-2018 POF Food Consumption Databases",
+      "url": "https://doi.org/10.3390/foods13244006",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A shopper reads that a colour limit equals 300 milligrams per kilogram. Another page states that the acceptable daily intake equals 6 milligrams per kilogram. The second number looks fifty times smaller than the first number. A quick division therefore suggests a dramatic safety failure. That division is chemically empty, however, because the two kilograms name different objects. One kilogram belongs to candy in a factory specification. The other kilogram belongs to a child who eats the candy. Brilliant Blue FCF, also coded E 133, gives a clear case for separating those meanings [1]. The colour is authorised in several food categories under category-specific conditions [1]. Its vivid shade makes the question visible on a tongue, a wrapper and a school desk. Visibility, though, is not a dose. A blue stain records contact and dilution, not milligrams absorbed into blood. The audit below treats colour intensity as a prompt for arithmetic rather than as evidence of harm.\n\nThe central problem is a denominator error disguised as a unit match. Milligrams per kilogram of food describe a recipe concentration. Milligrams per portion describe what one eating episode delivers. Milligrams per kilogram of body mass describe exposure after body size enters the calculation. Only the third quantity can be compared with an acceptable daily intake. The European Food Safety Authority set that intake at 6 milligrams per kilogram of body mass per day [1]. The Joint FAO and WHO Expert Committee later reached the same numerical ceiling [2]. Neither authority promised that every blue sweet is nutritionally wise. Neither authority said that a concentration in food could replace an exposure estimate. Recent reviews still place Brilliant Blue FCF inside a wider debate about synthetic colours [3]. That debate becomes sharper, not weaker, when each quantity keeps its proper denominator. Confusing denominators manufactures either panic or false reassurance from the same label.\n\nThis article uses an invented composite scenario, declared openly from the start. No candy was bought, weighed, dissolved or analysed for this work. No child was observed, questioned or assigned a body mass. The bag contains five invented pieces of 12 grams each. Its invented colour concentration is 180 milligrams per kilogram of candy. A second calculation tests 300 milligrams per kilogram as a high category-style scenario. Two invented body masses, 20 and 30 kilograms, show why one portion cannot carry one universal percentage. A drink and an ice lolly enter later as a same-day stacking test. Their concentrations are also invented teaching values, not market measurements. Every derived number can be checked with the equations and tables supplied here. The scenario therefore audits reasoning, not a brand, a shop or a family.\n\nThe contribution of this article is a three-denominator ledger for one familiar colour. It follows one quantity from recipe concentration to portion dose and then to body-mass exposure. It also converts the result into pieces, bags, sugar load and percentage of the daily budget. Those translations expose where a claim changes meaning during retelling. A statement about 300 milligrams per kilogram of candy may be accurate as a specification. The same statement becomes false when a speaker silently treats it as intake per kilogram of child. The ledger prevents that silent substitution by naming the object after every kilogram. It also separates an acceptable daily intake from a poisoning threshold. Crossing a budget line on one day is not the same event as acute toxicity. Staying below the line is not a certificate that sugar, acidity or dental exposure deserve no attention.\n\nA new approach is needed because ordinary label reading rarely supplies the missing masses. Ingredient lists usually name E 133 without giving its concentration in the finished candy. A parent may know the bag mass but not the colour mass inside it. A teacher may know the daily intake value but not the portion actually eaten. A headline may quote a legal maximum as though every product sat at that ceiling. Each missing input invites a different shortcut. The approach here makes every shortcut visible and prices its effect numerically. It asks what changes when concentration rises by two thirds. It asks what changes when body mass rises by one half. It asks how many pieces would be needed before the daily budget is exhausted. Those questions turn a colour name into a bounded exposure statement.\n\nThree verdicts will be tested against the ledger. The first verdict says that one blue bag must exceed the daily limit because 180 is larger than 6. The second verdict says that colour exposure can be ignored whenever one bag stays below the budget. The third verdict says that laboratory effects at high concentration settle the candy question directly. Each verdict contains a fragment of a real concern. Each one also skips a necessary conversion or a necessary boundary. Authoritative assessments use toxicology, exposure estimates and uncertainty factors together [1][2]. Reviews of synthetic colours likewise distinguish hazard signals from dietary exposure [3]. The following sections rebuild that chain at classroom scale. The aim is neither to defend candy nor to condemn a blue molecule. The aim is to make the arithmetic honest enough for a benefit and risk discussion.\n\nA wrapper photograph cannot settle any of those questions. It shows shade, branding and net mass, but rarely the colour concentration. Even a laboratory result in milligrams per kilogram needs the portion actually eaten. Even a portion dose needs the body mass of the eater. Even that exposure needs a time frame before it meets a chronic guide. The ledger therefore begins with humility about what a picture proves. It then adds one missing mass at a time. Each addition narrows the claim and makes disagreement more precise. Two readers can finally dispute concentration, portion or frequency instead of trading slogans about blue food. That precision is the practical value of the audit."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Brilliant Blue FCF is a synthetic triarylmethane dye with three sulfonate groups. Its disodium salt has the formula C37H34N2Na2O9S3 [4]. The molar mass is about 792.85 grams per mole [4]. Sulfonate groups carry negative charge in water and favour aqueous solubility. The conjugated aromatic system absorbs strongly in the red-orange region. Reflected and transmitted light therefore appears blue to the eye. A small mass can colour a much larger mass of sugar syrup. That optical efficiency explains why recipe concentrations are measured in milligrams per kilogram. It also explains why a tongue can look intensely blue after a modest dose. Colour strength depends on molar absorptivity, path length and the food matrix. It does not scale in a simple way with toxicological potency. Chemistry separates the chromophore that catches light from the dose that reaches tissue.\n\nNames for the same substance change across regulatory systems. E 133 is the European additive code for Brilliant Blue FCF [1]. FD&C Blue No. 1 is the certified colour name used in the United States [5]. INS 133 appears in Codex-style ingredient numbering. Colour Index 42090 identifies the dye in colourant references. These aliases can make one ingredient look like several unrelated chemicals. A careful audit first establishes identity before it compares limits. The United States rule specifies identity, purity limits and batch certification for FD&C Blue No. 1 [5]. It permits food use in amounts consistent with good manufacturing practice, subject to stated restrictions [5]. European authorisation instead assigns maximum levels by food category. Different legal instruments can therefore govern the same molecule through different controls. Comparing a category maximum with an intake ceiling still requires portion and body-mass conversion.\n\nThe acceptable daily intake, or ADI, is a chronic exposure guide. It estimates an amount that can be ingested daily over a lifetime without appreciable risk. The value for Brilliant Blue FCF is 6 milligrams per kilogram of body mass per day [1][2]. The derivation began with a no-observed-adverse-effect level of 631 milligrams per kilogram per day in rats [1]. An uncertainty factor of 100 was applied to that animal value [1]. Simple division gives 6.31, which the assessment expressed as an ADI of 6. The factor covers differences between species and variation among humans. It is not a measured cliff edge in a child. It is also not a target that a diet should try to reach. The ADI already contains a large protective margin below the animal no-effect level. That margin must be remembered before a percentage of ADI is described as a percentage of danger.\n\nExposure assessment begins where toxicology leaves off. A concentration in candy must be multiplied by the mass eaten. The resulting milligrams must then be divided by body mass. Frequency matters because the ADI addresses repeated daily intake. Other foods matter because the same colour can appear in drinks, desserts and decorations. A refined assessment uses consumption surveys and reported use levels. A screening assessment may deliberately assume maximum permitted levels everywhere. The European assessment found refined estimates below the ADI at maximum reported use levels [1]. Its more conservative tier placed high-consuming children above the ADI when maximum levels were assumed [1]. The international committee noted a conservative child estimate of 5 milligrams per kilogram per day [2]. Those findings show why assumptions deserve as much attention as the final percentage. A single invented bag can illustrate the method, but it cannot replace population exposure data.\n\nAbsorption adds another boundary between intake and internal dose. Brilliant Blue FCF is poorly absorbed from the gastrointestinal tract. Reviews report that most ingested dye leaves the body unchanged in faeces [6]. The large, charged molecule crosses lipid membranes poorly. A small absorbed fraction can be excreted through bile or urine. This behaviour helps explain blue or green stool after a strongly coloured food. It does not mean that the dye is biologically invisible in every tissue. Lingual mucosa can allow a very small fraction to penetrate during prolonged contact [7]. In one ex vivo experiment, 34 nanograms per square centimetre crossed after a heavy surface loading [7]. The applied loading was 15,000 nanograms per square centimetre in that experiment [7]. The transferred fraction was therefore only about 0.23 percent. A blue tongue mainly proves surface retention, while systemic uptake remains a much smaller quantity.\n\nAnimal and cell studies answer narrower questions than a candy label. A mouse study tested dietary levels of 0.08, 0.24 and 0.72 percent across generations [8]. It reported a few reproductive and neurobehavioural effects, mainly at the highest dietary level [8]. Those percentages describe dye in total diet, not dye in one sweet. Cultured human lymphocytes showed cytotoxic and genotoxic signals at high test concentrations [9]. A later blood-component study found pro-coagulant activity in vitro at micromolar concentrations [10]. Such findings identify biological activity under controlled exposure conditions. They do not, by themselves, convert a 10.8 milligram portion into a blood concentration. Absorption, distribution, protein binding and clearance stand between the portion and the test well. Reviews continue to debate how much weight selected in vitro signals should carry [3][11]. The denominator ledger keeps that debate from collapsing into a unit error.\n\nMixtures complicate the picture in a practical way. Green candy often combines a blue colour with a yellow colour. The blue component may then sit well below a group maximum for several colours. A wrapper naming two colours does not reveal the split between them. Assuming that each colour sits at the full category ceiling can overstate both exposures. Assuming that the split is equal can also mislead when the shade needs little blue. Analytical chemistry can resolve the mixture by chromatography and calibrated standards. Label reading alone cannot perform that separation. Population studies in Brazil combined food-consumption databases with maximum permitted levels for screening [12]. Their Brilliant Blue FCF estimates stayed below the ADI in the reported screening [12]. That result depended on conservative concentration assumptions and national consumption patterns [12]. It supports the method used here while warning against universal claims from one product.\n\nSugar and acid belong in the same conversation, but on separate ledgers. A candy bag can stay below a colour budget while delivering a large sugar load. Dental erosion depends on acid exposure, frequency and saliva, not on blue intensity. Energy intake depends on total diet and activity, not on the E number. Treating the ADI as a general health score would hide those issues. Treating sugar content as proof of dye toxicity would commit the opposite error. A sound school discussion can hold both statements at once. The colour dose may be modest under declared assumptions. The eating pattern may still deserve criticism for nutritional reasons. Chemical risk assessment becomes credible when it refuses to borrow evidence across categories. That refusal is the theoretical basis for the audit that follows.\n\nAnalytical measurement would use the dye absorption maximum near 630 nanometres in water. A calibration curve would relate absorbance to known concentrations of a reference standard. Extraction from candy would need recovery checks because sugar, acid and other colours can interfere. Chromatography would separate Brilliant Blue FCF from a yellow partner in a green sweet. Those laboratory steps produce a concentration in the food, not an exposure in a child. The distinction survives even excellent analytical chemistry. A precise recipe value still needs portion mass and body mass. Measurement quality and exposure interpretation are complementary, never interchangeable. This boundary protects both the analyst and the parent from overclaiming."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit begins by fixing the invented product in plain language. One bag has a net mass of 60 grams. It contains five pieces, and each piece has a mass of 12 grams. The base concentration is 180 milligrams of Brilliant Blue FCF per kilogram of candy. The high scenario uses 300 milligrams per kilogram of candy. Neither concentration is presented as a measured market value. The base value sits below the high scenario so that sensitivity can be tested. The invented label also states 78 grams of sugar per 100 grams. Its invented energy value is 380 kilocalories per 100 grams. Those nutritional values are included only to price the ADI-equivalent amount of candy. They are not used to judge dye toxicity. Declaring every invented input prevents a teaching scenario from masquerading as surveillance.\n\nThree body masses frame the exposure calculation. A 20 kilogram child represents the smaller denominator. A 30 kilogram child represents a larger denominator. A 70 kilogram adult appears only as a scale check in the discussion. No age is assigned to either child mass. Body mass alone does not determine maturity, health status or sensitivity. The ADI already includes an intraspecies uncertainty factor for human variation [1]. Using two masses therefore tests arithmetic sensitivity, not individual medical risk. A real assessment would need age-specific consumption data and total diet information. It would also need the actual colour concentration in each food. The present method is deliberately narrower and fully reproducible. Its value lies in showing which missing number changes the verdict most.\n\nThe first equation converts concentration into portion dose. Concentration in milligrams per kilogram is multiplied by portion mass in kilograms. The base bag gives 180 multiplied by 0.060, which equals 10.8 milligrams. One piece gives 180 multiplied by 0.012, which equals 2.16 milligrams. The second equation divides portion dose by body mass. For the 20 kilogram child, the bag gives 0.54 milligrams per kilogram of body mass. The third equation divides that exposure by the ADI of 6. The result is 0.090, or 9.0 percent of the daily budget. Each step changes the denominator in a named way. Skipping the portion step compares a recipe with a body. Skipping the body step compares a portion with a chronic guide. The ledger forbids both shortcuts.\n\nA stacking day tests whether several modest sources remain modest together. The invented drink has a volume of 350 millilitres. Its invented colour concentration is 40 milligrams per litre. Multiplication gives 14.0 milligrams from the drink. The invented ice lolly has a mass of 80 grams. Its invented concentration is 120 milligrams per kilogram. Multiplication gives 9.6 milligrams from the ice lolly. Adding the 10.8 milligram bag gives a total of 34.4 milligrams. The stack is intentionally same-colour and same-day. It does not include medicines, toothpaste or other coloured foods. It also does not assume that such a day repeats throughout childhood. The ADI comparison is therefore a budget check for one constructed day. Chronic interpretation would require frequency across many days.\n\nSensitivity tests move one input at a time. Concentration rises from 180 to 300 milligrams per kilogram of candy. Portion size falls from a full bag to one piece. Body mass rises from 20 to 30 kilograms. A further test applies a plus or minus 25 percent concentration band. That band represents recipe variation or analytical uncertainty in a purely illustrative way. It is not a confidence interval from laboratory replicates. The audit also calculates how many pieces would exhaust the ADI. That inverse calculation often communicates scale better than a percentage. It must still be read beside sugar and energy loads. Eating enough candy to reach a colour budget would create a nutritional problem first. The inverse number is a scale marker, never a serving suggestion.\n\nTwo chemical translations guard against overreading the dose. The molar translation divides 10.8 milligrams by 792.85 milligrams per millimole. The bag therefore contains about 0.0136 millimoles, or 13.6 micromoles, of dye salt. The sodium translation uses two sodium atoms in each formula unit. Sodium contributes about 5.8 percent of the salt mass. The bag thus carries roughly 0.63 milligrams of sodium from the colour itself. That amount is tiny beside sodium from a savoury meal. Neither translation changes the ADI percentage. Both translations show why mass, amount of substance and elemental load answer different questions. A claim about sodium needs the elemental ledger. A claim about receptor exposure needs absorption and distribution data. A claim about daily intake needs portion and body mass.\n\nThe decision rules are stated before the results are interpreted. A claim passes only when its denominator matches the ADI denominator. A percentage is reported with the body mass that produced it. A high scenario is labelled as a scenario, not as a typical product. In vitro concentrations are compared with dietary concentrations only after unit conversion. Absorption fractions are treated as illustrative bounds, not personal measurements. The invented scenario cannot prove that any real candy is safe. It also cannot prove that any real candy is dangerous. It can prove that a particular argument is invalid. That distinction follows the structure of regulatory assessment itself [1][2]. Hazard, exposure and uncertainty must remain visible as separate entries. The results section now applies those rules without changing them midway.\n\nA worked adult scale check is included only to prevent a common substitution. A 70 kilogram adult eating the same invented bag would receive about 0.154 milligrams per kilogram of body mass. That exposure would use about 2.6 percent of the ADI. The adult percentage must never be quoted for a child. Smaller bodies turn the same milligrams into larger body-mass exposures. The audit therefore reports child masses first and treats the adult value as a contrast. Any summary that drops the body mass has already lost the result."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base bag delivers 10.8 milligrams of Brilliant Blue FCF. One 12 gram piece delivers 2.16 milligrams. For a 20 kilogram child, the full bag gives 0.54 milligrams per kilogram of body mass. That exposure uses 9.0 percent of the ADI. One piece gives 0.108 milligrams per kilogram of body mass. That smaller portion uses 1.8 percent of the ADI. For a 30 kilogram child, the full bag gives 0.36 milligrams per kilogram. The corresponding share falls to 6.0 percent of the daily budget. Nothing about the candy changed between those two percentages. Only the body-mass denominator changed. A report that quotes 9 percent without naming 20 kilograms is incomplete. A report that quotes 6 percent without naming 30 kilograms is equally incomplete.\n\nThe false fiftyfold claim collapses at the first conversion. The number 180 describes milligrams in one kilogram of candy. The child does not eat one kilogram of candy in the base scenario. The child eats 0.060 kilograms, which is one sixteenth of a kilogram, approximately. Multiplying by that fraction reduces 180 to a 10.8 milligram portion dose. Dividing by 20 kilograms of body mass gives 0.54, not 180. Comparing 0.54 with the ADI of 6 gives 9.0 percent. The apparent fiftyfold excess was created by deleting two masses. Restoring those masses reverses the verdict for this invented bag. The reversal does not depend on trusting the manufacturer. It depends only on keeping objects attached to units. Any future claim can be tested by asking two questions. How much food was eaten, and how large is the eater?\n\nThe high concentration scenario still stays below the budget for one bag. At 300 milligrams per kilogram, the 60 gram bag contains 18.0 milligrams. For the 20 kilogram child, exposure becomes 0.90 milligrams per kilogram of body mass. That value uses 15.0 percent of the ADI. One high-scenario piece contains 3.6 milligrams. Its share for the smaller child is 3.0 percent of the budget. For the 30 kilogram child, the high-scenario bag uses 10.0 percent. The increase from base to high scenario is exactly proportional. Concentration rose by 66.7 percent, and every dose rose by 66.7 percent. Linear scaling is expected because portion and body mass were held fixed. A real product at a legal ceiling would still need its actual portion size. Legal compliance and exposure share remain different statements.\n\nThe stacking day produces a larger but still bounded share. The bag contributes 10.8 milligrams. The drink contributes 14.0 milligrams. The ice lolly contributes 9.6 milligrams. Their sum is 34.4 milligrams for the constructed day. For the 20 kilogram child, exposure equals 1.72 milligrams per kilogram of body mass. That total uses 28.7 percent of the ADI. For the 30 kilogram child, exposure equals about 1.15 milligrams per kilogram. The corresponding share is 19.1 percent of the budget. The drink is the largest single contributor in this invented stack. Its volume outweighs its lower concentration. This result warns against auditing candy while ignoring beverages. It also shows why total-diet assessment matters more than colour visibility [12]. A pale drink can deliver more dye than a dramatic blue sweet.\n\nInverse arithmetic gives the scale in pieces and bags. The 20 kilogram child has an ADI budget of 120 milligrams per day. Dividing 120 by 2.16 milligrams per piece gives about 55.6 pieces. Those pieces would weigh about 667 grams. They would fill about 11.1 of the invented bags. At the high concentration, the same budget would require about 33.3 pieces. That amount would weigh about 400 grams. The 30 kilogram child has a budget of 180 milligrams. At the base concentration, that budget equals about 83.3 pieces. The corresponding candy mass is about 1,000 grams. These numbers are not allowances to eat. They show how far one bag sits from the chronic budget under declared assumptions. Frequency would still matter if such intake repeated daily.\n\nSugar arithmetic changes the practical meaning of that distance. The invented candy contains 78 grams of sugar per 100 grams. One 60 gram bag therefore contains 46.8 grams of sugar. The 667 grams needed to reach the smaller child colour budget would contain about 520 grams of sugar. Its invented energy value would reach roughly 2,533 kilocalories. Long before the colour budget became the binding constraint, nutrition would dominate the discussion. This comparison does not make the dye harmless by association. It shows that the first harm pathway in an extreme candy scenario may not be the colour. Public advice that focuses only on E 133 could miss the larger dietary issue. Conversely, advice that focuses only on sugar could miss a high colour exposure from drinks. Separate ledgers allow both concerns to keep their proper weight.\n\nThe margin below the animal no-effect level is also instructive. The smaller child bag exposure is 0.54 milligrams per kilogram of body mass. Dividing the rat NOAEL of 631 by 0.54 gives a margin of about 1,168. The stacking exposure of 1.72 gives a margin of about 367. These margins are larger than the uncertainty factor of 100 already built into the ADI [1]. They should not be read as proof of zero risk. Species differences, endpoint choice and human variability motivated that factor. A margin calculation simply locates the scenario relative to the toxicological anchor. It also prevents a percentage of ADI from sounding like a percentage of a toxic dose. Nine percent of the ADI is not nine percent of the rat no-effect level. It is roughly one tenth of one percent of that level in this scenario.\n\nAbsorption bounds make the internal dose smaller than the swallowed dose. If five percent of the bag dose were absorbed, the absorbed amount would be 0.54 milligrams. That illustrative bound follows reports of poor gastrointestinal absorption [6][11]. The remaining 10.26 milligrams would continue through the gut in this simple split. Real absorption varies with dose, matrix, gut integrity and individual physiology. The five percent figure must not become a personal prediction. Its role is to separate intake from systemic exposure. The ADI is expressed as intake, so the audit correctly compares swallowed milligrams with the ADI. Dividing by an absorption fraction before using the ADI would double-count protection. The animal studies behind the ADI also began with oral intake. Consistent denominators matter inside the body as well as on the wrapper.\n\nLaboratory concentrations need the same discipline. A test concentration of 10 milligrams per millilitre equals 10,000 milligrams per litre. Dividing by the molar mass gives about 12.6 millimoles per litre. The invented drink contains 40 milligrams per litre. The test solution is therefore 250 times more concentrated than that drink. Cultured lymphocytes also lack a gut barrier, liver clearance and whole-body dilution [9]. Their response signals a hazard property under direct contact. It does not assign that concentration to a child blood sample. The micromolar blood-component experiments sit much closer to beverage concentrations after conversion [10]. Ten micromoles per litre equals about 7.93 milligrams per litre for this dye. Even there, direct addition to blood components differs from swallowing candy. Absorption would first reduce and delay any systemic peak. Honest comparison states both the numerical distance and the biological distance.\n\nUncertainty in concentration does not overturn the base verdict. A 25 percent lower concentration gives 135 milligrams per kilogram of candy. The bag dose then falls to 8.1 milligrams. For the smaller child, the ADI share becomes 6.75 percent. A 25 percent higher concentration gives 225 milligrams per kilogram. The bag dose rises to 13.5 milligrams. The ADI share becomes 11.25 percent. The interval from 6.75 to 11.25 percent is wide enough to matter for reporting. It remains far from 100 percent for one bag. Portion uncertainty can matter more than recipe uncertainty. Eating half a bag halves the dose, while eating two bags doubles it. Body-mass uncertainty also scales the result directly. A careful report therefore gives a range and names the dominant assumption.\n\nThe second false verdict also fails, though less dramatically. One bag below the ADI does not make colour exposure irrelevant. The stacking day reached 28.7 percent for the smaller child. A different day could add coloured desserts, medicines or another drink. A smaller child would carry a larger percentage from the same foods. A product at a higher concentration would raise every contribution. Regulatory screening sometimes assumes maximum levels precisely to find such pressure points [1][12]. The correct conclusion is bounded, not dismissive. Under the declared base assumptions, one bag uses a modest share of the budget. Under repeated stacking, the share can grow and deserve attention. That sentence preserves both the calculation and its limits. It also gives families a usable question for the next label. Which foods today share the same colour, and how much of each was eaten?\n\nA green version of the sweet would change the allocation problem. Suppose the same 180 milligrams per kilogram represented total colour rather than blue colour alone. Suppose further that one third of that total were Brilliant Blue FCF. The blue concentration would then be 60 milligrams per kilogram of candy. One bag would supply 3.6 milligrams of the blue dye. For the smaller child, the share would fall to 3.0 percent of the ADI. The yellow partner would need its own ledger and its own intake guide. Adding percentages across different colours would be meaningless without a common toxicological basis. Mixture labels therefore demand allocation before interpretation. Shade alone cannot reveal that allocation."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The three-denominator ledger resolves the original fiftyfold illusion. A concentration of 180 milligrams per kilogram of candy is not an intake of 180 milligrams per kilogram of child. The invented 60 gram bag supplies 10.8 milligrams. For a 20 kilogram child, that portion uses 9.0 percent of the ADI [1][2]. For a 30 kilogram child, the same bag uses 6.0 percent. A high scenario at 300 milligrams per kilogram raises the smaller child share to 15.0 percent. Those results are conditional on declared invented inputs. They are not measurements of any product on a shelf. Their strength is methodological rather than commercial. They show exactly which masses must accompany a colour claim before the claim can be judged.\n\nStacking keeps the conclusion from becoming complacent. A bag, a drink and an ice lolly together supplied 34.4 milligrams in the constructed day. That total used 28.7 percent of the smaller child budget. The drink contributed more dye than the candy despite its lower concentration. Volume and frequency can therefore matter as much as shade. Population assessments use consumption data for precisely this reason [12]. A single-product audit should end by asking about the rest of the day. It should also ask whether the pattern repeats. The ADI addresses daily intake over a lifetime, not one colourful afternoon [1]. A bounded percentage for one day is useful information. It becomes misleading only when its time frame is forgotten.\n\nToxicology and nutrition must remain on separate ledgers. The ADI of 6 already contains an uncertainty factor below a rat no-effect level of 631 [1]. Poor absorption further separates swallowed dose from systemic dose [6][11]. Cell and animal findings still deserve scientific attention at their own exposure scales [8][9][10]. None of those statements cancels the sugar load in the invented bag. One bag carries 46.8 grams of sugar under the declared label. Reaching the colour budget through candy alone would require an implausible and nutritionally damaging amount. A family can therefore limit candy for sound reasons without misstating dye arithmetic. Accuracy strengthens, rather than weakens, that advice.\n\nThe contribution of this article is a portable audit sentence. It reads as follows in structure, with numbers replaced for each case. This food contains a stated concentration per kilogram of food. This portion therefore supplies a stated number of milligrams. For a stated body mass, that portion uses a stated percentage of the ADI. The new approach is to refuse any shorter version that deletes a denominator. Teachers can apply the sentence to drinks, desserts and decorations. Journalists can apply it before comparing a legal maximum with an intake limit. Regulators already separate these quantities in formal assessment [1][2]. The classroom version simply makes that separation visible at the point of purchase.\n\nA blue tongue is a beginning for inquiry, not a verdict. It tells an observer that a strong chromophore touched a wet surface. It does not tell how many milligrams were swallowed. It does not reveal body mass, frequency or other sources that day. Those missing values decide the exposure percentage. When they are supplied, Brilliant Blue FCF can be discussed without unit theatre. The colour may still be unnecessary in a child diet. The candy may still be too sweet or too acidic. The dose may still deserve monitoring when several sources stack together. Each concern becomes clearer once the kilograms are named. That clarity is the chemical lesson hidden inside the blue sweet.\n\nThe final check is simple enough for a classroom wall. Name the kilogram, name the portion, and name the body. If one of those names is missing, the percentage is not ready. If all three are present, disagreement can focus on real inputs. That habit serves chemistry, nutrition and public communication at once."
+    }
+  ],
+  "slug": "brilliant-blue-fcf-candy-three-denominators-adi-unit-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite Brilliant Blue FCF portions converted through three denominators.",
+      "rows": [
+        [
+          "Scenario",
+          "Concentration",
+          "Portion dose",
+          "20 kg child share of ADI",
+          "30 kg child share of ADI"
+        ],
+        [
+          "One piece, base",
+          "180 mg per kg candy",
+          "2.16 mg",
+          "1.8 percent",
+          "1.2 percent"
+        ],
+        [
+          "One bag, base",
+          "180 mg per kg candy",
+          "10.8 mg",
+          "9.0 percent",
+          "6.0 percent"
+        ],
+        [
+          "One bag, high scenario",
+          "300 mg per kg candy",
+          "18.0 mg",
+          "15.0 percent",
+          "10.0 percent"
+        ],
+        [
+          "Same-day stack",
+          "Bag plus drink plus ice lolly",
+          "34.4 mg",
+          "28.7 percent",
+          "19.1 percent"
+        ],
+        [
+          "ADI budget",
+          "6 mg per kg body mass per day",
+          "120 mg at 20 kg",
+          "100 percent",
+          "180 mg at 30 kg"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no candy, drink or ice lolly was measured."
+    },
+    {
+      "caption": "Denominator and sensitivity audit for the invented blue candy scenario.",
+      "rows": [
+        [
+          "Check",
+          "Declared change",
+          "Result",
+          "Audit meaning"
+        ],
+        [
+          "Concentration band low",
+          "135 mg per kg candy",
+          "Bag dose 8.1 mg; 6.75 percent at 20 kg",
+          "Recipe variation lowers the share"
+        ],
+        [
+          "Concentration band high",
+          "225 mg per kg candy",
+          "Bag dose 13.5 mg; 11.25 percent at 20 kg",
+          "Recipe variation raises the share"
+        ],
+        [
+          "Pieces to ADI, base",
+          "120 mg divided by 2.16 mg",
+          "About 55.6 pieces or 667 g",
+          "Scale marker, not a serving suggestion"
+        ],
+        [
+          "Sugar at ADI-equivalent candy",
+          "667 g at 78 g sugar per 100 g",
+          "About 520 g sugar",
+          "Nutrition binds before colour in this extreme"
+        ],
+        [
+          "Tongue transfer fraction",
+          "34 divided by 15,000 ng per square centimetre",
+          "About 0.23 percent",
+          "Surface colour is not systemic dose"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and the lingual transfer values in reference [7]."
+    }
+  ],
+  "title": "Three Kilograms, One Blue Sweet: A Brilliant Blue FCF Candy Denominator and Acceptable Daily Intake Audit"
+}
