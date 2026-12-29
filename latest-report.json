@@ -1,34 +1,99 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "aluminium-can-body-lid-alloy-magnesium-remelt-downgrading-ledger-audit-chemistry",
+      "title": "One Can, Two Alloys: A Magnesium and Manganese Ledger Audit for Body and Lid Remelting",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T14:52:33Z",
+      "published_long": "29 December 2026, 14:52 UTC (GMT)",
+      "abstract": "A recycled aluminium can contains two alloys rather than one uniform metal. The objective of this article is to audit that fact through a magnesium and manganese ledger for body and lid remelting. The method uses a declared invented composite charge of 1000 kilograms. Body stock forms 720 kilograms at 1.0 percent magnesium and 1.2 percent manganese. End and tab stock forms 280 kilograms at 4.5 percent magnesium and 0.35 percent manganese. Dilution, magnesium removal, magnesium addition and partial end separation are then compared against body-stock and end-stock composition windows. The results show a mixed melt containing 1.98 percent magnesium and 0.962 percent manganese. That melt exceeds the body magnesium ceiling while falling below its manganese floor. It also contains far too little magnesium and too much manganese for new ends. Dilution to the body ceiling needs 523 kilograms of primary metal. Removing magnesium to the same ceiling sacrifices 6.89 kilograms of magnesium to oxide or spinel. Separating 80 percent of the end fraction leaves a stream inside both body limits. The conclusion is that aluminium atoms recycle readily, whereas alloy identity needs separation, dilution or chemical correction.",
+      "keywords": [
+        "aluminium can recycling",
+        "alloy downgrading",
+        "magnesium removal",
+        "manganese balance",
+        "used beverage cans",
+        "circular materials"
+      ],
+      "code": "oLc2rDlcYQdJ"
+    },
+    {
+      "slug": "galvanized-steel-zinc-coating-thickness-mass-service-life-audit-chemistry",
+      "title": "Half the Zinc, Twice the Promise: A Coating Mass, Thickness and Service Life Audit for Galvanized Steel in Salt Air",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T14:59:05Z",
+      "published_long": "29 December 2026, 14:59 UTC (GMT)",
+      "abstract": "A galvanized coating can be described by mass, by thickness, or by years of protection. Those three descriptions are related, but they are not interchangeable. The objective of this article is to audit how a common reading error changes a service life claim. The method uses a declared invented composite scenario for galvanized steel in salt air. A Z275 sheet coating is compared with a batch hot-dip coating on thick steel. Coating mass is converted to thickness per face with the density of zinc. Linear life ranges are then calculated from standard first-year zinc corrosion bands. A power-law sensitivity test shows why first-year rates must not be treated as forecasts. The results show that Z275 means about 19.3 micrometres per face, not 38.5. Reading the total mass as a per-face mass exactly doubles every linear life estimate. In a C4 atmosphere, the corrected linear range is 4.6 to 9.2 years. The mistaken reading gives 9.2 to 18.3 years for the same sheet. An 85 micrometre batch coating gives 20.2 to 40.5 years under the same screen. The conclusion is that every zinc life claim must state its mass basis. It must also state the face, the local or mean thickness, and the corrosion band.",
+      "keywords": [
+        "galvanized steel",
+        "zinc coating mass",
+        "coating thickness",
+        "atmospheric corrosion",
+        "sacrificial protection",
+        "service life"
+      ],
+      "code": "uzk9rlPC6yez"
+    },
+    {
+      "slug": "sunset-yellow-candy-adi-allocation-body-mass-ladder-source-budget-audit-chemistry",
+      "title": "Sunset Yellow Candy and the Acceptable Daily Intake: A Body Mass Ladder and Source Allocation Audit for Child Exposure",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T14:46:12Z",
+      "published_long": "29 December 2026, 14:46 UTC (GMT)",
+      "abstract": "A coloured candy rarely carries a dose on its wrapper. The objective of this article is to audit how Sunset Yellow food colouring in candy should be compared with the acceptable daily intake for child exposure. The method is a declared invented composite scenario, not a measurement of any real product or child. It combines the acceptable daily intake of 4 milligrams per kilogram of body mass per day with a body mass ladder, a five gram candy piece, and a source allocation budget for drinks, desserts and snacks. The results show that a 20 kilogram child has an 80 milligram daily budget, while one invented candy at 120 milligrams per kilogram supplies only 0.60 milligram. Twelve such candies supply 7.2 milligrams, or 9.0 percent of that budget. Other invented sources add 22.5 milligrams, so the combined day reaches 29.7 milligrams, or 37.1 percent. A party day with thirty candies reaches 50.6 percent for the same child and 67.5 percent at 15 kilograms. The conclusion is that candy counting alone misleads unless body mass, concentration, other sources and weekly averaging enter the same audit. A ten percent allocation for candy gives a clear, checkable household rule without treating the intake limit as a cliff.",
+      "keywords": [
+        "Sunset Yellow FCF",
+        "food colouring candy",
+        "acceptable daily intake",
+        "body mass ladder",
+        "source allocation",
+        "child exposure"
+      ],
+      "code": "chiCK6Pow1wn"
+    }
+  ],
   "rejected": [
     {
-      "file": "chemistry-forces-polymers-university-classrooms-language-and-representation-1172.json",
+      "file": "combustion-chemistry-atmospheric-aerosol-temperature-dependence.json",
       "reasons": [
-        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)",
+        "theme already published or too similar to published 'combustion-chemistry-battery-electrolyte-temperature-dependence' title 'Combustion chemistry in battery electrolyte: temperature dependence' (title word overlap 67%/50%, must be under 40%; shared words: ['chemistry', 'combustion', 'dependence', 'temperature']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'combustion-chemistry-battery-electrolyte-temperature-dependence' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'combustion chemistry' like 2 already published in this discipline ['combustion-chemistry-zeolite-bed-measurement-uncertainty', 'combustion-chemistry-battery-electrolyte-temperature-dependence']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-forces-polymers-university-classrooms-language-and-representation-1172 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: combustion-chemistry-atmospheric-aerosol-temperature-dependence | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: writing quality 20.0/100 (ruim, minimum 55, separate from references); penalties {'frase_sem_sentido': 45.0, 'repeticao_molde': 35.0}; rewrite nonsense/broken/repeated mould sentences about this exact theme)\n2. theme already published or too similar to published 'combustion-chemistry-battery-electrolyte-temperature-dependence' title 'Combustion chemistry in battery electrolyte: temperature dependence' (title word overlap 67%/50%, must be under 40%; shared words: ['chemistry', 'combustion', 'dependence', 'temperature']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'combustion-chemistry-battery-electrolyte-temperature-dependence' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. repeated series theme: title starts with 'combustion chemistry' like 2 already published in this discipline ['combustion-chemistry-zeolite-bed-measurement-uncertainty', 'combustion-chemistry-battery-electrolyte-temperature-dependence']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "chemistry-precipitation-polymers-university-classrooms-language-and-representation-1174.json",
+      "file": "electron-transport-chain-proton-pumping-mitochondrial-oxygen-electrode-traces.json",
       "reasons": [
-        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "abstract too similar to published 'environmental-chemistry-of-tire-wear-particle-runoff-zinc-load-storm-drain-particle-counts-and-zinc' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-precipitation-polymers-university-classrooms-language-and-representation-1174 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-solubility-polymers-university-classrooms-language-and-representation-1173.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-solubility-polymers-university-classrooms-language-and-representation-1173 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-bonding-titration-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: electron-transport-chain-proton-pumping-mitochondrial-oxygen-electrode-traces | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n2. abstract too similar to published 'environmental-chemistry-of-tire-wear-particle-runoff-zinc-load-storm-drain-particle-counts-and-zinc' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 145409,
+  "batch_inbox_bytes": 236388,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-oLc2rDlcYQdJ",
+    "Dragonfly-uzk9rlPC6yez",
+    "Dragonfly-chiCK6Pow1wn"
+  ]
 }

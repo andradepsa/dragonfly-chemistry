@@ -1,0 +1,273 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-uzk9rlPC6yez
+% Published: 29 December 2026, 14:59 UTC (GMT) (2026-12-29T14:59:05Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Half the Zinc, Twice the Promise: A Coating Mass, Thickness and Service Life Audit for Galvanized Steel in Salt Air},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={galvanized steel, zinc coating mass, coating thickness, atmospheric corrosion, sacrificial protection, service life}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Half the Zinc, Twice the Promise: A Coating Mass, Thickness and Service Life Audit for Galvanized Steel in Salt Air\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 14:59 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A galvanized coating can be described by mass, by thickness, or by years of protection. Those three descriptions are related, but they are not interchangeable. The objective of this article is to audit how a common reading error changes a service life claim. The method uses a declared invented composite scenario for galvanized steel in salt air. A Z275 sheet coating is compared with a batch hot-dip coating on thick steel. Coating mass is converted to thickness per face with the density of zinc. Linear life ranges are then calculated from standard first-year zinc corrosion bands. A power-law sensitivity test shows why first-year rates must not be treated as forecasts. The results show that Z275 means about 19.3 micrometres per face, not 38.5. Reading the total mass as a per-face mass exactly doubles every linear life estimate. In a C4 atmosphere, the corrected linear range is 4.6 to 9.2 years. The mistaken reading gives 9.2 to 18.3 years for the same sheet. An 85 micrometre batch coating gives 20.2 to 40.5 years under the same screen. The conclusion is that every zinc life claim must state its mass basis. It must also state the face, the local or mean thickness, and the corrosion band.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} galvanized steel, zinc coating mass, coating thickness, atmospheric corrosion, sacrificial protection, service life}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-uzk9rlPC6yez} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/galvanized-steel-zinc-coating-thickness-mass-service-life-audit-chemistry/})\\[3pt]
+\textbf{Published:} 29 December 2026, 14:59 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Half the Zinc, Twice the Promise: A Coating Mass, Thickness and Service Life Audit for Galvanized Steel in Salt Air. Dragonfly Journal of Chemistry. Published 29 December 2026, 14:59 UTC (GMT). \texttt{Dragonfly-uzk9rlPC6yez}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A buyer reads Z275 on a galvanized sheet certificate. The number looks large beside a coating gauge reading near 19 micrometres. A seller may then promise several decades beside the sea. The promise may rest on a quiet unit error. The 275 is a coating mass in grams per square metre. For continuously coated sheet, that mass normally covers both faces together. The gauge, by contrast, reads the thickness on one face. Comparing those two numbers without halving the mass creates zinc that does not exist.
+
+This article audits that error with checkable arithmetic. The problem is practical as well as chemical. Zinc protects steel by forming a barrier and by corroding sacrificially at small defects. Its useful life therefore depends on how much zinc is present on the exposed face. It also depends on how fast the local atmosphere consumes that zinc. A factor of two in thickness becomes a factor of two in a linear life estimate. No later refinement can repair a doubled starting inventory.
+
+Batch hot-dip galvanizing uses a different reporting habit. For fabricated steel thicker than 6 millimetres, ISO 1461 specifies local and mean minima. The familiar values are 70 micrometres locally and 85 micrometres on average \cite{ref1}. Those values refer to a coating on a significant surface. They are not totals shared between two sheet faces. ISO 14713-1 then links coating choice to design and corrosion resistance \cite{ref2}. The contrast between sheet mass and article thickness is the centre of this audit.
+
+Atmospheric corrosivity adds a second source of spread. ISO 9223 classifies atmospheres by first-year corrosion loss of standard specimens \cite{ref3}. For zinc, category C3 spans more than 0.7 to 2.1 micrometres in the first year. Category C4 spans more than 2.1 to 4.2 micrometres. Category C5 spans more than 4.2 to 8.4 micrometres. Even a correct thickness therefore yields a range, not a birthday for rust. The American Galvanizers Association likewise defines time to first maintenance carefully \cite{ref4}. That endpoint is five percent rusting of the steel surface. It is not the end of the steel member itself.
+
+The contribution of this article is a transparent audit ledger. It separates four questions that sales language often merges. How much zinc mass was specified, and on how many faces? What thickness does that mass imply on the exposed face? Which corrosion band is being used for the site? Is the calculation a conservative screen or a long-term forecast? Each answer is stated before any year is quoted.
+
+The scenario is a declared invented composite, not a field trial. No sheet was bought, weighed, exposed, or measured for this article. The gauge readings used later are invented teaching values. Their purpose is to test the logic of local and mean acceptance. The corrosion bands and coating minima come from the cited standards and literature. The arithmetic can be repeated with a pocket calculator. That repeatability is the point of the exercise.
+
+Salt air makes the distinction visible. A thin sheet coating may perform well inland for many years. The same coating near breaking surf faces chloride deposition and long wetness. A thick batch coating carries several times more zinc per face. Calling both products simply galvanized hides that inventory difference. Chemistry begins when the adjective is replaced by a mass balance.
+
+The article also asks which metal corrodes first, and why that helps. Zinc is electrochemically more active than iron in most outdoor electrolytes. At a scratch, nearby zinc can protect exposed steel cathodically. That protection consumes zinc near the defect. Sacrificial action is therefore a benefit with a finite budget. The budget can be expressed in grams, micrometres, coulombs, or years. A sound claim keeps those expressions consistent.
+
+A useful analogy is a bank account shared by two people. The statement may show the combined balance of both holders. One holder cannot spend the combined balance alone. Likewise, one face of a sheet cannot spend zinc deposited on the other face. The other face has its own exposure, scratches, and drainage pattern. It may face a wall, a cavity, or the weather. Each face therefore needs its own inventory line. Combined mass is a manufacturing specification, not a local protection budget.
+
+The error is easy to make because both numbers sound technical. Grams per square metre and micrometres are both respectable units. Their relationship is simple once density and faces are stated. Without those two facts, a reader can connect them wrongly. A certificate, a gauge, and a brochure may each be correct alone. The failure appears when their bases are silently exchanged. Auditing the joins between documents is therefore as important as auditing the chemistry.
+
+One more distinction deserves emphasis at the start. A coating designation is not a warranty period. Z275 names a mass class for sheet, not a number of years. ISO 1461 minima name acceptance thresholds for fabricated articles, not coastal promises \cite{ref1}. Corrosivity categories name atmospheric severity, not a maintenance contract \cite{ref3}. Years appear only after those separate facts are combined with a model. Keeping the facts separate until that moment prevents false precision. It also shows exactly where judgement enters the calculation.
+
+\section{Theoretical Background}
+Galvanizing is not paint with a metallic colour. In hot-dip galvanizing, steel reacts with molten zinc to form alloy layers. An outer zinc-rich layer normally covers those iron-zinc intermetallic layers. The coating is metallurgically bonded to the substrate. Zhang gives a detailed account of zinc corrosion and electrochemistry \cite{ref5}. That account treats the coating as an electrochemical system, not a passive wrapper. Water films, oxygen, salts, and corrosion products all participate.
+
+The anodic reaction is the oxidation of zinc to zinc ions. In simplified form, zinc releases two electrons per atom. Oxygen reduction commonly consumes those electrons in neutral aerated moisture. Hydroxide formed near cathodic sites can precipitate zinc hydroxide. Carbon dioxide then helps convert surface products toward basic zinc carbonate. Graedel organized these atmospheric reactions and product families in a classic review \cite{ref6}. The resulting patina can slow further attack when it remains compact and adherent.
+
+Chloride changes that comfortable picture. Sea salt deposits hygroscopic material on the surface. The surface then stays wet at lower relative humidity. Chloride also enters zinc corrosion products such as simonkolleite. Sulphur pollutants can acidify thin moisture films and dissolve protective products. Leygraf and coauthors describe these coupled atmospheric processes in depth \cite{ref7}. Time of wetness is therefore as important as annual rainfall alone. A sheltered surface may stay damp while receiving little washing rain.
+
+Cole reviewed recent progress in atmospheric corrosion of galvanised steel and zinc \cite{ref8}. The review stresses layered patinas and local corrosion attack. Average thinning is only a first approximation to that behaviour. Pits, droplet edges, crevices, and deposits can concentrate attack. A mean thickness can coexist with a locally thin or damaged region. This is one reason standards distinguish local thickness from mean thickness. It is also why a single gauge reading cannot certify a whole structure.
+
+Runoff is related to corrosion, but it is not the same quantity. Some corroded zinc remains in the patina on the surface. Some zinc leaves with rainwater as dissolved or particulate material. Wallinder and Leygraf reviewed corrosion and runoff from zinc-based alloys \cite{ref9}. Their distinction matters for environmental accounting. It also matters here, because mass loss from the coating is the life-limiting inventory change. Runoff alone would understate zinc retained in surface products.
+
+Long-term exposure studies show why patina history matters. Lindström and Odnevall Wallinder examined galvanized steel in external applications \cite{ref10}. They discussed patina formation, runoff, surface treatments, and environmental fate. A coating that has formed a stable patina may corrode more slowly later. A coating repeatedly washed, abraded, or kept under deposits may not. The first year is therefore a classification tool, not a complete biography. Any honest extrapolation must declare its kinetic assumption.
+
+The electrochemical series explains sacrificial protection in simple terms. The standard potential of zinc is near minus 0.76 volts. The standard potential of iron is near minus 0.44 volts. Those standard values do not predict outdoor rates by themselves. Films, pH, chloride, oxygen access, and area ratios modify real potentials. Still, the sign of the difference explains the direction of galvanic protection. Zinc is the anode when it is coupled to exposed steel in a conductive film. The steel receives electrons and its own oxidation is suppressed.
+
+Area ratio controls how expensive that protection becomes. A narrow scratch exposes little steel beside a large zinc reservoir. A wide bare patch demands current from a comparatively small zinc border. The same chemistry can therefore look protective in one geometry and exhausted in another. Cut edges, drilled holes, welds, and fasteners deserve separate attention. They are not represented by an average flat-panel thickness. Design guidance exists precisely because geometry changes corrosion outcomes \cite{ref2}.
+
+Density connects the mass and thickness languages. Pure zinc has a density near 7.14 grams per cubic centimetre. One micrometre over one square metre has a volume of one cubic centimetre. That layer therefore has a mass near 7.14 grams. Standards often use a nominal density near 7.2 for coating conversion \cite{ref1}. The small difference between 7.14 and 7.2 is below one percent. It cannot explain a doubled service life claim. The large error comes from counting both faces as one face.
+
+Corrosion bands also need careful reading. ISO 9223 categories are defined by first-year loss \cite{ref3}. A C4 site is not a promise that zinc loses exactly 3 micrometres yearly. It is a band bounded by 2.1 and 4.2 micrometres for the first year. Using the midpoint without saying so hides a factor of two. Using the lower bound gives the longest life in the band. Using the upper bound gives the shortest life in the band. An audit should report both ends before choosing a planning value.
+
+Time to first maintenance adds an endpoint definition. Five percent red rust is a maintenance trigger, not structural failure \cite{ref4}. Much zinc may remain elsewhere on the surface at that point. Conversely, a client may reject visible rust well before five percent. The endpoint is therefore partly technical and partly contractual. Years without an endpoint are incomplete information. This article uses full consumption of the stated thickness as a screening endpoint. That choice is explicit, conservative in some ways, and still not a forecast.
+
+Patina composition depends on the anions available at the surface. Carbonate-rich products are favoured where carbon dioxide and drying cycles dominate. Chloride-rich products become important where sea salt accumulates. Sulphate-bearing products record sulphur pollution and acid deposition. These products differ in solubility, compactness, and adherence. They also differ in how they respond to rain washing. A single word such as rust hides that mineralogical variety for zinc. White or grey zinc products should not be read like red iron rust. Their presence may signal protection, consumption, or both at once \cite{ref6}\cite{ref7}.
+
+Wetting and drying cycles drive much of the outdoor chemistry. During wetting, ions move and electrochemical cells operate. During drying, salts concentrate and corrosion products precipitate. Repeated cycles can build a layered patina over months and years. The same cycles can crack or detach weak deposits. Orientation matters because sun and rain reach faces unequally. A vertical panel, a horizontal ledge, and a sheltered underside age differently. Category labels average over such microclimates, so local inspection remains necessary \cite{ref3}\cite{ref8}.
+
+Iron-zinc alloy layers complicate the idea of pure zinc thickness. Layers nearer the steel contain progressively more iron. Their corrosion behaviour differs from the outer zinc-rich layer. When the outer layer is consumed, protection does not vanish instantly. Alloy layers can continue to protect, though appearance and rate may change. This staged consumption is another reason full-thickness arithmetic is only a screen. It treats a layered coating as a uniform slab. The simplification is useful for comparing inventories, not for predicting the exact rust date.
+
+\section{Approach}
+The method is a declared invented composite audit. It combines standard coating values with invented gauge readings. No laboratory exposure was performed. No commercial product was tested. The aim is to expose unit, basis, and endpoint errors. Every input is either cited or labelled as invented. Every output follows by arithmetic shown in the text, tables, or equations.
+
+Three coating cases are compared. The first is Z180 sheet, with 180 grams per square metre in total. The second is Z275 sheet, with 275 grams per square metre in total. The third is batch hot-dip coating on steel thicker than 6 millimetres. Its local minimum is 70 micrometres and its mean minimum is 85 micrometres \cite{ref1}. A fourth, deliberately mistaken case reads Z275 as mass per face. That error case is included only to measure the size of the mistake.
+
+Sheet mass is first divided by two faces. The per-face mass is then divided by 7.14 grams per square metre per micrometre. This gives a nominal uniform thickness per face. Real coatings are not perfectly uniform. The calculation nevertheless gives the correct inventory scale. A sensitivity check with density 7.2 changes Z275 from 19.3 to 19.1 micrometres. That difference is small beside the corrosion-band width.
+
+Linear screening life is thickness divided by corrosion rate. The rates are the C3, C4, and C5 first-year zinc bands from ISO 9223 \cite{ref3}. The lower rate gives the upper life in each band. The upper rate gives the lower life in each band. This screen answers a narrow question. How long would the inventory last if the first-year rate continued unchanged? It does not claim that the rate will continue unchanged.
+
+A power-law sensitivity test then relaxes that assumption. Cumulative loss is written as rate multiplied by time raised to an exponent. Exponents below one represent slowing corrosion as patina develops. The values 0.75 and 0.85 are declared illustrative choices. They are not presented as site-specific ISO parameters. ISO 9224 provides guiding values for exposures longer than one year \cite{ref11}. Its existence warns against treating first-year loss as a constant annual tax.
+
+Invented gauge readings test acceptance language. Ten invented readings on Z275 sheet range from 16 to 22 micrometres. Their mean is exactly 19.0 micrometres. Ten invented readings on a batch-coated article range from 74 to 91 micrometres. Their mean is 83.6 micrometres. The batch example passes a 70 micrometre local screen at every point. It still falls below an 85 micrometre mean requirement. That contrast is intentional and purely illustrative.
+
+Faraday accounting provides an independent check. Zinc mass is converted to moles with a molar mass of 65.38 grams per mole. Each zinc atom supplies two electrons on oxidation. The Faraday constant converts electron moles to coulombs. Dividing charge by one year gives an equivalent average current. This does not mean the outdoor surface carries a uniform measurable current. It simply expresses the same corrosion inventory in electrical units.
+
+A scratch inventory is also calculated. The invented scratch is 2 millimetres wide and one metre long. Zinc within 5 millimetres on each side is treated as the nearby reservoir. That reservoir covers 0.01 square metres per metre of scratch. At 137.5 grams per square metre, it contains 1.375 grams of zinc. The calculation ignores current distribution and patina resistance. Its role is to show scale, not to certify scratch protection.
+
+Required thickness is calculated in reverse for planning horizons. A 15-year and a 25-year horizon are tested at C4 rates. Required thickness equals rate multiplied by years in the linear screen. Required mass per face equals thickness multiplied by 7.14. This reverse calculation exposes what a promise demands. If the demanded thickness exceeds the supplied coating, the promise needs another basis. That basis might be slower long-term kinetics, maintenance, paint, or a milder site.
+
+Several exclusions are stated before the results. Immersion, burial, chemical splash, and de-icing salt spray are excluded. Abrasion, impact damage, and poor drainage are also excluded. Duplex paint systems are not credited with extra life. Alloy coatings such as zinc-aluminium are not treated as pure zinc. The audit concerns atmospheric exposure of zinc coatings on steel. Wider claims would need different evidence.
+
+Reference use follows the same discipline. Standards supply definitions, minima, and corrosion bands \cite{ref1}\cite{ref2}\cite{ref3}. Reviews supply mechanisms and warnings about patina and runoff \cite{ref8}\cite{ref9}. Long-term studies supply context for changing rates \cite{ref10}\cite{ref12}. The zinc identity and molar mass are consistent with the PubChem record \cite{ref13}. Invented values are never attributed to those sources. That separation keeps the composite scenario honest.
+
+Rounding is controlled throughout the audit. Thickness values are reported to one decimal place in micrometres. Life ranges are reported to one decimal place in years. Mass values are reported to one decimal place where the division requires it. Extra digits would imply measurement precision that the composite scenario does not possess. The important comparisons survive rounding easily. Doubling remains doubling, and the batch coating remains several times thicker. Small rounding choices cannot rescue a wrong basis.
+
+A second sensitivity check varies density and gauge error together. Using density 7.2 lowers Z275 thickness from 19.3 to 19.1 micrometres. Subtracting an invented 3 micrometre gauge error lowers a reading to 16.3. Adding the same error raises it to 22.3 micrometres. The C4 linear range then moves from about 3.9 to 7.8 years at the low reading. At the high reading it moves to about 5.3 to 10.6 years. Measurement uncertainty matters, but it still does not reach the mistaken range. Basis error and measurement error must not be confused.
+
+\section{Development and Discussion}
+The first result is the conversion that sales language often skips. Z180 provides 90 grams per square metre on each face. Dividing by 7.14 gives 12.6 micrometres per face. Z275 provides 137.5 grams per square metre on each face. Dividing by 7.14 gives 19.3 micrometres per face. The mistaken per-face reading gives 275 divided by 7.14, or 38.5 micrometres. Exactly twice as much zinc has been imagined on the exposed face.
+
+Batch coating belongs to a different inventory class. A local thickness of 70 micrometres corresponds to about 500 grams per square metre. A mean thickness of 85 micrometres corresponds to about 607 grams per square metre. The standard table rounds the paired masses to 505 and 610 grams \cite{ref1}. Those masses use the nominal conversion adopted by the standard. Either way, the batch mean carries about 4.4 times the Z275 per-face thickness. The batch local minimum carries about 3.6 times that thickness.
+
+Table 1 makes the basis impossible to miss. Its central lesson is not that sheet is bad. Thin sheet coatings are useful, economical, and often entirely appropriate. The lesson is that sheet and batch article coatings should not share a life claim. Product form, steel thickness, and specification route all matter. The word galvanized alone carries almost no quantitative information.
+
+The linear screen shows the consequence in salt air. In C3, Z275 lasts 9.2 to 27.5 years if first-year rates persist. In C4, the range falls to 4.6 to 9.2 years. In C5, it falls further to 2.3 to 4.6 years. The mistaken 38.5 micrometre reading doubles each range. It turns C4 into 9.2 to 18.3 years without adding any zinc. A client comparing bids would see a different product from the one supplied.
+
+The batch mean tells a different story under the same screen. In C3, 85 micrometres gives 40.5 to 121.4 years. In C4, it gives 20.2 to 40.5 years. In C5, it gives 10.1 to 20.2 years. Even the 70 micrometre local minimum gives 16.7 to 33.3 years in C4. These are screening ranges, not guarantees. They nevertheless show why thick steel articles are galvanized after fabrication for harsh sites.
+
+Table 2 should be read from left to right with care. Moving from C3 to C5 shortens life because the atmosphere consumes zinc faster. Moving from Z275 to batch coating lengthens life because inventory rises. Moving from the correct Z275 row to the mistaken row changes only bookkeeping. That third move is the audit failure. It produces years from a denominator error rather than from metal.
+
+The invented gauge readings reinforce the same point. The sheet readings average 19.0 micrometres, close to the nominal 19.3. Their sample standard deviation is about 1.8 micrometres. A single reading of 22 micrometres would overstate mean inventory by about 16 percent. A single reading of 16 micrometres would understate it by about 16 percent. Neither reading changes the specification basis. Acceptance needs a sampling rule, not a favourite point.
+
+The batch readings average 83.6 micrometres with a standard deviation near 5.3. Every invented reading exceeds the 70 micrometre local minimum. The mean still misses the 85 micrometre mean minimum by 1.4 micrometres. That shortfall is only about 1.6 percent. It is nevertheless a different verdict from the local test. Reporting only the minimum reading would hide the mean failure. Reporting only the mean would hide local thin spots in other cases. Both statistics answer different questions \cite{ref1}.
+
+Gauge uncertainty has unequal effects on thin and thick coatings. An invented uncertainty of plus or minus 3 micrometres is 15.6 percent of 19.3. The same uncertainty is only 3.5 percent of 85 micrometres. Thin coatings therefore need especially careful gauge calibration and sampling. Surface roughness, curvature, alloy layers, and probe placement can matter. A life claim built on one thin-coating reading is fragile. The fragility is mathematical before it is commercial.
+
+Reverse planning exposes unrealistic promises quickly. At the C4 upper rate of 4.2 micrometres per year, 25 linear years need 105 micrometres. That thickness corresponds to about 750 grams of zinc per square metre per face. At the C4 midpoint rate of 3.15, 25 years need 78.8 micrometres. At the C4 lower rate of 2.1, they need 52.5 micrometres. Z275 at 19.3 micrometres meets none of those linear demands. A 25-year C4 promise for Z275 must therefore invoke slower later kinetics. It cannot rest on the first-year linear screen.
+
+A 15-year horizon is less demanding but still revealing. The C4 upper, midpoint, and lower rates require 63.0, 47.3, and 31.5 micrometres. The mistaken Z275 thickness of 38.5 micrometres passes only the lower-rate case. The correct 19.3 micrometres passes none of the three. Batch local thickness at 70 micrometres passes all three. This reverse view is useful in procurement. It asks what inventory a promise requires before debating adjectives.
+
+Power-law sensitivity shows why the linear screen is not a forecast. With a first-year rate of 2.1 and exponent 0.85, Z275 reaches 13.6 years. With exponent 0.75, it reaches 19.2 years. The linear value at the same rate is 9.2 years. For 85 micrometres, the same exponents give 77.8 and 139.0 years. The linear value is 40.5 years. Small exponent changes therefore create large year changes. Anyone quoting the larger number must justify the exponent for the site.
+
+That sensitivity cuts both ways. Patina formation can slow zinc corrosion in many atmospheres \cite{ref7}\cite{ref8}. Chloride accumulation, shelter, and repeated wetting can prevent that comfort. Tidblad and coauthors found that zinc kinetics varied substantially among sites \cite{ref12}. Their long-term programme warns against one universal exponent. A defensible forecast needs local corrosivity data and a stated model. ISO 9224 guiding values are a better starting point than a sales multiplier \cite{ref11}.
+
+Faraday accounting gives the inventory an electrical scale. One square metre of Z275 face contains 137.5 grams of zinc. That is about 2.10 moles of zinc. Complete oxidation would release about 4.21 moles of electrons. The charge is about 113 ampere-hours per square metre. At a loss rate of 2.1 micrometres per year, mass loss is about 15.0 grams yearly. The equivalent average current density is about 0.14 microamperes per square centimetre. Tiny currents, integrated over years, consume a real coating.
+
+The scratch calculation shows sacrificial protection as a budget. The nearby zinc reservoir contains 1.375 grams per metre of invented scratch. Complete oxidation of that reservoir represents about 1.13 ampere-hours. The exposed steel strip has an area of 0.002 square metres per metre. The nearby zinc area is five times the exposed steel area. That favourable ratio helps explain protection at narrow defects. A wider bare area would reverse the comfort. Geometry can spend the same zinc much faster.
+
+Environmental release should not be confused with coating consumption. Some zinc remains in patina, and some leaves in runoff \cite{ref9}\cite{ref10}. A runoff measurement therefore cannot be inverted naively into remaining thickness. Likewise, a shiny surface is not proof of a thick coating. Fresh zinc can be thin, and weathered zinc can retain substantial inventory. Appearance, runoff, mass, and thickness are four different observables. The audit keeps them separate.
+
+The practical specification checklist follows from the arithmetic. State whether coating mass is total or per face. State nominal, local, and mean thickness separately. State the steel thickness and product form. State the corrosivity category and how it was determined. State whether years mean full consumption or five percent rust. State the kinetic model behind any long-term extrapolation. Those six statements would prevent most of the confusion audited here.
+
+For a coastal school gate, the choice becomes clearer. Z275 sheet may suit replaceable panels with planned maintenance. Batch galvanizing after fabrication suits posts, frames, and welded assemblies. The thicker coating buys inventory where repair is disruptive. Paint over galvanizing may add further protection as a duplex system. That benefit needs its own specification and surface preparation. It should not be smuggled into a zinc-only calculation.
+
+The audit also protects honest thin coatings from unfair comparison. A Z275 panel that lasts a decade in C3 has not failed chemistry. It has delivered the inventory that was specified. Failure begins when that panel is sold with batch-coating years. Clear basis language protects buyer, seller, and maintainer. It also directs zinc to the places where extra decades are worth paying for.
+
+Limitations remain substantial. The scenario is invented and cannot rank commercial suppliers. Corrosion bands are wide because atmospheres differ. Local sheltering can move a surface into harsher behaviour than the site label. Alloy layers contain iron and do not behave exactly like pure zinc. Mechanical damage can bypass the uniform-thinning model entirely. The results are therefore an audit screen, not a design certification. A real project needs site data, standards compliance, and inspection planning \cite{ref2}\cite{ref3}.
+
+The same audit can be applied to a purchase specification. Suppose a tender asks for 25 years in a C4 atmosphere. One bidder offers Z275 sheet and quotes the mistaken thickness. Another bidder offers batch galvanizing at 85 micrometres mean. On paper, the sheet bid may appear cheaper and nearly adequate. After correction, its linear C4 range is only 4.6 to 9.2 years. The batch bid offers 20.2 to 40.5 years on the same screen. The price difference now buys a visible inventory difference. Procurement can then decide whether maintenance or replacement is acceptable.
+
+Maintenance planning also changes after correction. A panel with a corrected range near one decade needs inspection within that decade. Spare panels, access equipment, and repainting can be scheduled honestly. A panel believed to last two decades may receive no inspection budget. Rust then appears as a surprise rather than a planned endpoint. The chemistry has not changed between those two plans. Only the bookkeeping has changed. Good bookkeeping is therefore a corrosion-control measure in its own right.
+
+Education is a natural home for this example. Students can weigh the meaning of per face and both faces. They can convert mass to thickness with one density value. They can divide thickness by a corrosion band and obtain a range. They can then discuss why a range is more honest than a single year. The exercise joins stoichiometry, electrochemistry, units, and uncertainty. It also shows how a technically literate reader questions a brochure. That habit transfers far beyond galvanized steel.
+
+There is also an environmental side to using enough zinc, but not excess. Too little zinc can cause early replacement of steel components. Replacement consumes energy, transport, and new material. Too much zinc everywhere wastes a finite metal resource. Correct inventory accounting helps place zinc where exposure demands it. Sheltered indoor parts rarely need coastal coating thickness. Exposed coastal assemblies may justify much more than sheet minima. Sustainability begins with matching inventory to environment, not with a universal adjective \cite{ref9}\cite{ref10}.
+
+Inspection after installation should record the same bases. Gauge reports should identify face, location, and reference area. Photographs should show drainage, shelter, and contact with other metals. Rust percentage should be estimated against a stated endpoint. Remaining thickness should not be inferred from colour alone. Those records let a future auditor separate consumption from original thinness. Without them, every later argument becomes speculation. With them, the coating tells a measurable history.
+
+A final numerical contrast summarises the whole audit. Correct Z275 in C4 gives a midpoint-rate life near 6.1 years. The mistaken reading gives about 12.2 years at the same midpoint. Batch mean coating gives about 27.0 years at that rate. Those three numbers describe two real coatings and one error. Presenting them together makes the error impossible to hide. It also avoids disparaging the sheet product. Sheet, batch coating, and mistaken sheet are simply different offers. Only two of them can be delivered.
+
+\section{Conclusion}
+The objective was to audit a zinc life claim from first principles. The method converted coating mass to per-face thickness. It then applied standard corrosion bands and declared sensitivity tests. The central result is simple enough to check on one line. Z275 sheet provides about 19.3 micrometres of zinc per face. Reading 275 grams as a per-face mass invents 38.5 micrometres. Every linear life estimate then doubles without any extra metal.
+
+In C4 salt air, the corrected linear screen gives 4.6 to 9.2 years. The mistaken reading gives 9.2 to 18.3 years. An 85 micrometre batch coating gives 20.2 to 40.5 years under the same screen. Those ranges still depend on endpoint and kinetic assumptions. Patina slowing can extend life beyond the linear screen. Chloride, shelter, damage, and local thinning can shorten useful life. Neither direction excuses a doubled starting inventory.
+
+The conclusion is a reporting rule for galvanized steel. Never quote years without the mass basis and face basis. Never merge local thickness with mean thickness. Never present a first-year band as a precise annual rate. Never call five percent rust the death of the steel. With those rules, zinc remains what chemistry says it is. It is a finite, measurable, sacrificial inventory that protects steel by being consumed first.
+
+The wider lesson reaches beyond one coating designation. Any protective layer can be misread through its specification basis. Paint thickness, concrete cover, and sacrificial anode mass raise similar questions. In each case, inventory, exposure rate, and endpoint must be stated together. Chemistry supplies the reactions, but arithmetic decides whether the claim survives. A doubled inventory is not a conservative assumption. It is simply zinc that was never there.
+
+For the reader who checks only one number, check the denominator. Ask whether the mass covers one face or two. Ask whether the thickness is local, mean, or nominal. Ask which corrosion band and endpoint produced the years. Those questions take less than a minute to ask. They can remove a decade of imaginary protection from a claim. They can also reveal when a thicker coating is genuinely worth buying. That is the practical value of this audit.
+
+Future work could replace the invented readings with measured panels. It could pair gauge maps with local chloride and wetness records. It could compare linear, power-law, and standard guiding-value predictions. Such work would test kinetics rather than bookkeeping. The bookkeeping rule would remain unchanged. No kinetic model, however refined, can spend zinc from the other face.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared coating cases converted from mass basis to thickness per exposed face. Source: Declared invented composite cases converted with zinc density 7.14 g per cm3; batch minima from reference [1].}\begin{tabularx}{\linewidth}{>{\hsize=1.016\hsize\raggedright\arraybackslash}X>{\hsize=0.991\hsize\raggedright\arraybackslash}X>{\hsize=0.912\hsize\raggedright\arraybackslash}X>{\hsize=1.116\hsize\raggedright\arraybackslash}X>{\hsize=0.965\hsize\raggedright\arraybackslash}X}\toprule Coating case & Stated basis & Mass per face (g per m2) & Thickness per face (micrometres) & Audit reading \\ Z180 sheet & 180 g per m2, both faces & 90.0 & 12.6 & Thin sheet inventory \\ Z275 sheet, correct & 275 g per m2, both faces & 137.5 & 19.3 & Correct per-face inventory \\ Z275 sheet, mistaken & 275 g per m2 read per face & 275.0 & 38.5 & Invented double inventory \\ Batch coating, local minimum & 70 micrometres on a surface & about 500 & 70.0 & Local acceptance value \\ Batch coating, mean minimum & 85 micrometres on a surface & about 607 & 85.0 & Mean acceptance value \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Linear screening life ranges from first-year zinc corrosion bands, before patina slowing. Source: Declared linear screen: thickness divided by the ISO 9223 first-year zinc bands in reference [3]; not a service-life forecast.}\begin{tabularx}{\linewidth}{>{\hsize=1.164\hsize\raggedright\arraybackslash}X>{\hsize=0.973\hsize\raggedright\arraybackslash}X>{\hsize=0.973\hsize\raggedright\arraybackslash}X>{\hsize=0.973\hsize\raggedright\arraybackslash}X>{\hsize=0.916\hsize\raggedright\arraybackslash}X}\toprule Thickness case & C3 life, 0.7-2.1 (years) & C4 life, 2.1-4.2 (years) & C5 life, 4.2-8.4 (years) & Meaning \\ Z275 correct, 19.3 micrometres & 9.2-27.5 & 4.6-9.2 & 2.3-4.6 & Correct sheet screen \\ Z275 mistaken, 38.5 micrometres & 18.3-55.0 & 9.2-18.3 & 4.6-9.2 & Doubled by bookkeeping \\ Batch local, 70 micrometres & 33.3-100.0 & 16.7-33.3 & 8.3-16.7 & Local minimum screen \\ Batch mean, 85 micrometres & 40.5-121.4 & 20.2-40.5 & 10.1-20.2 & Mean minimum screen \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Anodic zinc oxidation: Zn -> Zn2+ + 2e-; cathodic oxygen reduction in neutral moisture: O2 + 2H2O + 4e- -> 4OH-\end{equation}
+\begin{equation}Per-face sheet mass: 275 g per m2 / 2 faces = 137.5 g per m2 per face\end{equation}
+\begin{equation}Thickness conversion: 137.5 / 7.14 = 19.3 micrometres per face; mistaken reading: 275 / 7.14 = 38.5 micrometres\end{equation}
+\begin{equation}Linear screening life: years = thickness / corrosion rate; Z275 in C4: 19.3 / 4.2 = 4.6 years and 19.3 / 2.1 = 9.2 years\end{equation}
+\begin{equation}Batch comparison: 85 / 19.3 = 4.4 times the Z275 per-face thickness; 70 / 19.3 = 3.6 times\end{equation}
+\begin{equation}Required thickness for 25 years at C4 upper rate: 4.2 x 25 = 105 micrometres, or 105 x 7.14 = about 750 g per m2 per face\end{equation}
+\begin{equation}Power-law sensitivity: cumulative loss D = r t^b, so t = (D / r)^(1/b); for D = 19.3, r = 2.1, b = 0.75, t = 19.2 years\end{equation}
+\begin{equation}Faraday inventory: 137.5 g / 65.38 g per mol x 2 x 96485 C per mol / 3600 = about 113 Ah per m2 per face\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; all gauge readings and scenario values are invented declared composite teaching constructions, and no steel was bought, exposed or measured.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} International Organization for Standardization (2022). ISO 1461:2022 Hot dip galvanized coatings on fabricated iron and steel articles - Specifications and test methods. \textit{International Organization for Standardization}. \url{https://www.iso.org/}
+\bibitem{ref2} International Organization for Standardization (2017). ISO 14713-1:2017 Zinc coatings - Guidelines and recommendations for the protection against corrosion of iron and steel in structures - Part 1: General principles of design and corrosion resistance. \textit{International Organization for Standardization}. \url{https://www.iso.org/standard/71135.html?browse=tc}
+\bibitem{ref3} International Organization for Standardization (2012). ISO 9223:2012 Corrosion of metals and alloys - Corrosivity of atmospheres - Classification, determination and estimation. \textit{International Organization for Standardization}. \url{https://committee.iso.org/standard/53499.html?browse=ics}
+\bibitem{ref4} American Galvanizers Association (2026). Estimating the Life of Hot-Dip Galvanized Coatings. \textit{American Galvanizers Association}. \url{https://galvanizeit.org/knowledgebase/article/estimating-the-life-of-hot-dip-galvanized-coatings}
+\bibitem{ref5} Zhang, X. G. (1996). Corrosion and Electrochemistry of Zinc. \textit{Springer}. \url{https://doi.org/10.1007/978-1-4757-9877-7}
+\bibitem{ref6} Graedel, T. E. (1989). Corrosion Mechanisms for Zinc Exposed to the Atmosphere. \textit{Journal of the Electrochemical Society}. \url{https://doi.org/10.1149/1.2096868}
+\bibitem{ref7} International Organization for Standardization (2012). ISO 9224:2012 Corrosion of metals and alloys - Corrosivity of atmospheres - Guiding values for the corrosivity categories. \textit{International Organization for Standardization}. \url{https://www.iso.org/standard/53500.html}
+\bibitem{ref8} Cole, I. S. (2017). Recent Progress and Required Developments in Atmospheric Corrosion of Galvanised Steel and Zinc. \textit{Materials}. \url{https://doi.org/10.3390/ma10111288}
+\bibitem{ref9} Odnevall Wallinder, I.; Leygraf, C. (2017). A Critical Review on Corrosion and Runoff from Zinc and Zinc-Based Alloys in Atmospheric Environments. \textit{Corrosion}. \url{https://doi.org/10.5006/2458}
+\bibitem{ref10} Lindström, D.; Odnevall Wallinder, I. (2011). Long-term use of galvanized steel in external applications: Aspects of patina formation, zinc runoff, barrier properties of surface treatments, and coatings and environmental fate. \textit{Environmental Monitoring and Assessment, Springer}. \url{https://doi.org/10.1007/s10661-010-1377-8}
+\bibitem{ref11} Tidblad, J.; Kreislová, K.; Faller, M.; de la Fuente, D.; Yates, T.; Verney-Carron, A.; Grøntoft, T.; Gordon, A.; Hans, U. (2017). ICP Materials Trends in Corrosion, Soiling and Air Pollution (1987-2014). \textit{Materials}. \url{https://doi.org/10.3390/ma10080969}
+\bibitem{ref12} Leygraf, C.; Wallinder, I. O.; Tidblad, J.; Graedel, T. (2016). Atmospheric Corrosion, 2nd edition. \textit{John Wiley and Sons}. \url{https://doi.org/10.1002/9781118762134}
+\bibitem{ref13} National Center for Biotechnology Information (2026). Zinc, PubChem CID 23994. \textit{PubChem}. \url{https://pubchem.ncbi.nlm.nih.gov/compound/23994}
+\end{thebibliography}
+\end{document}
