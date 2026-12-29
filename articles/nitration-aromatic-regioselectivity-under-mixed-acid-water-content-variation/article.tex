@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -66,7 +66,7 @@
 {\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
 \vspace{3pt}
 {\small\sffamily\color{dggray}Published: 22 December 2026, 22:53 UTC (GMT)\par}
-\vspace{3pt}{\small\color{dggray}BNCC EM13CNT102 · Chemistry, Review\par}
+\vspace{3pt}{\small\color{dggray}Chemistry, Review\par}
 \end{center}
 \vspace{8pt}
 \begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
@@ -81,7 +81,7 @@ This review pursues a curing objective: assessing nitration aromatic regioselect
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-PU1yT0l9Phx3} (\url{https://d-fly.pages.dev/r/Dragonfly-PU1yT0l9Phx3})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-PU1yT0l9Phx3} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/nitration-aromatic-regioselectivity-under-mixed-acid-water-content-variation/})\\[3pt]
 \textbf{Published:} 22 December 2026, 22:53 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Nitration aromatic regioselectivity under mixed acid water content variation. Dragonfly Journal of Chemistry. Published 22 December 2026, 22:53 UTC (GMT). \texttt{Dragonfly-PU1yT0l9Phx3}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -184,8 +184,8 @@ The contribution stands: mechanism, hygroscopic measurement and management of mi
 
 Throughput pressure tempts project engineers to defer the disposable check on water content of spent acid, long before those metastable losses forces the issue.
 
-\begin{table}[htbp]\centering\caption{Operating variables for nitration aromatic regioselectivity under mixed acid water content variation in explosives and dye intermediate plants nitrating aromatic substrates, with ranges drawn from the duties reviewed. Source: Compiled from the sources and operating records discussed in this review of nitration.}\begin{tabular}{llll}\toprule Variable & Unit & Typical range & Why it matters \\ sulphuric acid strength & percent by mass & 80 to 98 & Tracks nitronium ion concentration governed by sulphuric acid strength \\ nitric acid ratio & mole per mole substrate & 1 to 3 & Tracks water formed during reaction diluting the mixed acid \\ reaction temperature & degrees Celsius & 0 to 120 & Tracks substituent directing effects competing with steric hindrance \\ ortho to para ratio & ratio units & 0.2 to 3 & Tracks temperature shifting ortho para selectivity and dinitration rates \\ water content of spent acid & percent by mass & 5 to 35 & Tracks nitronium ion concentration governed by sulphuric acid strength \\ campaign duration & days & 1 to 365 & Tracks water formed during reaction diluting the mixed acid \\ \bottomrule\end{tabular}\end{table}
-\begin{table}[htbp]\centering\caption{Failure modes and responses for nitration, pairing each penalty with the lever that addresses it in those polished operations. Source: Compiled from the evidence on nitration assembled in the Development and Discussion section.}\begin{tabular}{lll}\toprule Failure mode & Early signal & Preferred response \\ isomer ratios drifting with acid recycle quality & Drift in sulphuric acid strength & Mixed acid composition control by density and titration \\ dinitration impurities raising hazard profiles & Drift in nitric acid ratio & Staged acid addition managing water formation \\ spent acid disposal costs eroding margins & Drift in reaction temperature & Isomer separation by crystallisation or distillation \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Operating variables for nitration aromatic regioselectivity under mixed acid water content variation in explosives and dye intermediate plants nitrating aromatic substrates, with ranges drawn from the duties reviewed. Source: Compiled from the sources and operating records discussed in this review of nitration.}\begin{tabularx}{\linewidth}{>{\hsize=0.855\hsize\raggedright\arraybackslash}X>{\hsize=0.764\hsize\raggedright\arraybackslash}X>{\hsize=0.681\hsize\raggedright\arraybackslash}X>{\hsize=1.699\hsize\raggedright\arraybackslash}X}\toprule Variable & Unit & Typical range & Why it matters \\ sulphuric acid strength & percent by mass & 80 to 98 & Tracks nitronium ion concentration governed by sulphuric acid strength \\ nitric acid ratio & mole per mole substrate & 1 to 3 & Tracks water formed during reaction diluting the mixed acid \\ reaction temperature & degrees Celsius & 0 to 120 & Tracks substituent directing effects competing with steric hindrance \\ ortho to para ratio & ratio units & 0.2 to 3 & Tracks temperature shifting ortho para selectivity and dinitration rates \\ water content of spent acid & percent by mass & 5 to 35 & Tracks nitronium ion concentration governed by sulphuric acid strength \\ campaign duration & days & 1 to 365 & Tracks water formed during reaction diluting the mixed acid \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Failure modes and responses for nitration, pairing each penalty with the lever that addresses it in those polished operations. Source: Compiled from the evidence on nitration assembled in the Development and Discussion section.}\begin{tabularx}{\linewidth}{>{\hsize=1.052\hsize\raggedright\arraybackslash}X>{\hsize=0.792\hsize\raggedright\arraybackslash}X>{\hsize=1.157\hsize\raggedright\arraybackslash}X}\toprule Failure mode & Early signal & Preferred response \\ isomer ratios drifting with acid recycle quality & Drift in sulphuric acid strength & Mixed acid composition control by density and titration \\ dinitration impurities raising hazard profiles & Drift in nitric acid ratio & Staged acid addition managing water formation \\ spent acid disposal costs eroding margins & Drift in reaction temperature & Isomer separation by crystallisation or distillation \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}nitronium ion concentration governed by sulphuric acid strength rate rises as sulphuric acid strength moves beyond its proven envelope\end{equation}
 \begin{equation}margin index = (sulphuric acid strength) / (nitric acid ratio + 1) tracked against nitration isomer ratios that hold steady from batch to batch\end{equation}
 
@@ -202,14 +202,16 @@ Throughput pressure tempts project engineers to defer the disposable check on wa
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Hartwig, J. F. (2010). Organotransition Metal Chemistry. \textit{University Science Books}. \url{https://www.uscibooks.com/}
-\bibitem{ref2} Crabtree, R. H. (2014). The Organometallic Chemistry of the Transition Metals. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref3} Elschenbroich, C. (2016). Organometallics. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref4} Thomas, J. M.; Thomas, W. J. (2015). Principles and Practice of Heterogeneous Catalysis. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref5} Beller, M.; Renken, A.; van Santen, R. A. (2012). Catalysis: From Principles to Applications. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref6} Hagen, J. (2015). Industrial Catalysis: A Practical Approach. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
+\bibitem{ref1} Brennecke, H.; Kobe, K. (1956). Mixed Acid Nitration of Toluene. \textit{Industrial \&amp; Engineering Chemistry}. \href{https://doi.org/10.1021/ie50560a029}{https://doi.org/10.1021/ie50560a029}
+\bibitem{ref2} Russo, D. (2026). Kinetic modeling of mixed-acid nitration: From measurable rate constants to transferable parameters. \textit{Chemical Engineering Journal}. \href{https://doi.org/10.1016/j.cej.2026.182511}{https://doi.org/10.1016/j.cej.2026.182511}
+\bibitem{ref3} Clayden, J.; Greeves, N.; Warren, S. (2012). Regioselectivity. \textit{Organic Chemistry}. \href{https://doi.org/10.1093/hesc/9780199270293.003.0024}{https://doi.org/10.1093/hesc/9780199270293.003.0024}
+\bibitem{ref4} Olah, G.; Lin, H.; Olah, J.; Narang, S. (1978). Variation of isomer distribution in electrophilic nitration of toluene, anisole, and
+                    <i>o</i>
+                    -xylene: Independence of high regioselectivity from reactivity of reagent. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.75.2.545}{https://doi.org/10.1073/pnas.75.2.545}
+\bibitem{ref5} Lehnig, M. (1996). Nitration of dimethoxybenzenes, mesitylene and toluene with nitric acid and mixed acid studied by 15N-CIDNP. \textit{Journal of the Chemical Society, Perkin Transactions 2}. \href{https://doi.org/10.1039/p29960001943}{https://doi.org/10.1039/p29960001943}
+\bibitem{ref6} Liljenberg, M.; Stenlid, J.; Brinck, T. (2017). Mechanism and regioselectivity of electrophilic aromatic nitration in solution: the validity of the transition state approach. \textit{Journal of Molecular Modeling}. \href{https://doi.org/10.1007/s00894-017-3561-z}{https://doi.org/10.1007/s00894-017-3561-z}
 \bibitem{ref7} Carey, F. A.; Giuliano, R. M. (2016). Organic Chemistry. \textit{McGraw Hill}. \url{https://www.mheducation.com/}
 \bibitem{ref8} Smith, M. B. (2020). March Advanced Organic Chemistry. \textit{Wiley}. \url{https://onlinelibrary.wiley.com/}
-\bibitem{ref9} Atkins, P.; de Paula, J.; Keeler, J. (2018). Atkins Physical Chemistry. \textit{Oxford University Press}. \url{https://academic.oup.com/}
+\bibitem{ref9} Ward, E. (1976). Letter to the Editor Industrial Mixed Acid Nitration. \textit{Ambix}. \href{https://doi.org/10.1179/000269876790223694}{https://doi.org/10.1179/000269876790223694}
 \end{thebibliography}
 \end{document}
