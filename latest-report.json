@@ -1,137 +1,43 @@
 {
   "approved": [
     {
-      "slug": "bet-surface-area-monolayer-pressure-rouquerol-range-audit",
-      "title": "Monolayer pressure decides the window: a BET area audit by C value and consistency criteria",
+      "slug": "flory-huggins-critical-point-chain-length-miscibility-ledger",
+      "title": "Critical composition slides dilute: a Flory-Huggins ledger in chain length",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:48:00Z",
-      "published_long": "29 December 2026, 01:48 UTC (GMT)",
-      "abstract": "Objective: This study quantifies how BET monolayer pressure moves with the constant C, when the standard fitting window must fail, and what reporting makes a surface area reproducible. Method: Monolayer pressure 1/(sqrt(C)+1) was evaluated across the practical C range, consistency-criterion failures were mapped for microporous isotherms, and reporting items were audited against IUPAC guidance. Results: Monolayer pressure falls from 0.414 at C = 2 through 0.240 at C = 10 and 0.091 at C = 100 to 0.031 at C = 1000, so the fixed 0.05 to 0.30 window presupposes moderate C. Microporous materials fitted in that window violate the Rouquerol criteria wholesale, sometimes yielding negative C, and range choice changes areas by tens of percent. Conclusion: Ranges must be selected by consistency criteria and reported with C, monolayer pressure and criteria status for BET area to be a reproducible comparator. The novel contribution is a one-ledger audit connecting C, monolayer pressure and valid range.",
+      "published_at": "2026-12-29T01:54:00Z",
+      "published_long": "29 December 2026, 01:54 UTC (GMT)",
+      "abstract": "Objective: This study presents the Flory-Huggins critical point as a design ledger in chain length for polymer solution and blend miscibility. Method: Critical volume fraction and critical chi were evaluated from monomer to very long chains, spinodal stability was tested against mixing-free-energy sign, the ledger was extended to symmetric blends, and chi estimation routes were audited. Results: Critical volume fraction falls from 0.5 at N = 1 to 0.091 at N = 100 and about 0.01 at N = 10000, while critical chi saturates from 2.0 toward the theta value 0.5. Symmetric blends of N = 1000 tolerate chi only to 0.002, and negative mixing free energy does not guarantee stability because convexity decides. Conclusion: Formulations should be located on the ledger, with chain length, composition and chi provenance reported, before miscibility is claimed. The novel contribution is a compact decision ledger extending textbook theory into formulation practice. Chain length is a solubility variable.",
       "keywords": [
-        "BET surface area",
-        "Rouquerol criteria",
-        "monolayer capacity",
-        "physisorption",
-        "microporous materials"
+        "Flory-Huggins theory",
+        "critical point",
+        "interaction parameter chi",
+        "polymer miscibility",
+        "spinodal"
       ],
-      "code": "vT2kOkhJeOQn"
-    },
-    {
-      "slug": "butler-volmer-tafel-slope-exchange-current-reporting-audit",
-      "title": "59.16 divided by alpha: a Butler-Volmer and Tafel reporting audit",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:00:00Z",
-      "published_long": "29 December 2026, 02:00 UTC (GMT)",
-      "abstract": "Objective: This study presents Butler-Volmer and Tafel analysis as a numerical ledger with audit rules for electrode kinetics. Method: Current ratios were evaluated across overpotential for stated transfer coefficients, Tafel slopes were converted between millivolts per decade and alpha, and distortion from uncompensated resistance, area normalisation and fitting-window choice was computed. Results: Net current reaches about 1.0 j0 at 25 millivolts and 6.86 j0 at 100 millivolts for alpha 0.5, Tafel slope equals 59.16/alpha millivolts per decade, and resistance or area-basis choices can reverse catalyst rankings. Slope alone does not identify mechanism. Conclusion: Corrections, area basis, steady-state evidence and fitting ranges must travel with every reported slope and exchange current. The novel contribution is a compact audit ledger extending textbook kinetics into reporting practice. Reference calibration, steady-state evidence and transport limits complete the audit, because overpotential, current and area are each measured quantities whose procedures decide whether kinetic parameters can be reproduced by other laboratories.",
-      "keywords": [
-        "Butler-Volmer equation",
-        "Tafel slope",
-        "exchange current density",
-        "overpotential",
-        "charge-transfer coefficient"
-      ],
-      "code": "i4r3vccBgQJ8"
-    },
-    {
-      "slug": "dlvo-barrier-debye-length-schulze-hardy-valence-audit",
-      "title": "Salt collapses the barrier: a DLVO ledger in screening length and valence",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T02:12:00Z",
-      "published_long": "29 December 2026, 02:12 UTC (GMT)",
-      "abstract": "Objective: This study presents DLVO colloidal stability as a design ledger in ionic strength and counterion valence. Method: Debye screening lengths were computed across ionic strength, critical coagulation scaling was compared under inverse-square and inverse-sixth limits, and threshold measurement, charge regulation and ion specificity were audited. Results: Screening length falls from 9.6 nanometres at ionic strength 0.001 to 0.96 nanometres at 0.1 and 0.30 nanometres at 1 molar, so electrostatic stabilisation fails alone in physiological and seawater matrices. Valence scaling lies between the classical limits rather than obeying a universal sixth-power rule, and matrix specificity decides real thresholds. Conclusion: Thresholds should be measured in application matrices and reported with electrolyte, pH, zeta conditions, method and timescale. The novel contribution is a compact stability ledger extending textbook DLVO theory into formulation practice. Steric protection, depletion and charge regulation complete the mechanism inventory for real formulations in saline and biological matrices. Quantitatively.",
-      "keywords": [
-        "DLVO theory",
-        "critical coagulation concentration",
-        "Schulze-Hardy rule",
-        "Debye length",
-        "zeta potential"
-      ],
-      "code": "nOKCcEhuXmD0"
-    },
-    {
-      "slug": "hydrogen-peroxide-wound-foam-oxygen-volume-concentration-decay-audit-chemistry",
-      "title": "Foam Is Not a Verdict: Oxygen Volume, Residual Peroxide and Concentration Decay in Hydrogen Peroxide Wound Contact",
-      "discipline": "Chemistry",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:43:57Z",
-      "published_long": "29 December 2026, 01:43 UTC (GMT)",
-      "abstract": "Foam on a wound is often read as visible proof that hydrogen peroxide is working. The objective of this article is to audit that reading with stoichiometry, gas volume and concentration decay. The method uses a declared invented composite scenario and no patient, wound or bottle was measured. A 10.00 mL dose of a nominal 3 percent weight per volume solution is followed through complete decomposition, partial contact decomposition, dilution by wound fluid, temperature change and storage loss. The results show that the fresh dose contains 8.82 mmol of hydrogen peroxide. Complete decomposition can release 4.41 mmol of oxygen, equal to 107.9 mL at 25 degrees Celsius and one atmosphere. A bottle weakened to 2.4 percent lowers that ceiling to 86.3 mL, while a 60 second contact half-time releases only 31.6 mL in 30 seconds. Visible foam therefore mixes dose, assay, catalase contact, gas retention and escape. The conclusion is that foam volume cannot certify disinfection, residual concentration or wound safety. The contribution is a checkable audit separating oxygen produced, oxygen retained as foam and peroxide remaining in solution.",
-      "keywords": [
-        "hydrogen peroxide",
-        "wound foam",
-        "oxygen volume",
-        "catalase decomposition",
-        "concentration decay",
-        "residual peroxide"
-      ],
-      "code": "soAdta9LBF1m"
+      "code": "vYLrQBbWmNYZ"
     }
   ],
   "rejected": [
     {
-      "file": "catalytic-converter-nitrogen-oxide-reduction-three-way-catalysis-on-platinum-group-metals.json",
+      "file": "hammett-rho-sigma-substituent-span-mechanism-diagnosis.json",
       "reasons": [
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "theme already published or too similar to published 'hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger' title 'The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis' (title word overlap 50%/33%, must be under 40%; shared words: ['diagnosis', 'hammett', 'mechanism', 'rho', 'sigma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: catalytic-converter-nitrogen-oxide-reduction-three-way-catalysis-on-platinum-group-metals | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-electrochemistry-bonding-university-classrooms-ethics-and-responsibility-973.json",
-      "reasons": [
-        "theme already published or too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' title 'Gases and Electrochemistry in Distance Learning: Ethics And Responsibility' (title word overlap 50%/33%, must be under 40%; shared words: ['electrochemistry', 'ethics', 'responsibility']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-electrochemistry-bonding-university-classrooms-ethics-and-responsibility-973 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' title 'Gases and Electrochemistry in Distance Learning: Ethics And Responsibility' (title word overlap 50%/33%, must be under 40%; shared words: ['electrochemistry', 'ethics', 'responsibility']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-polymers-bonding-university-classrooms-ethics-and-responsibility-974.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-polymers-bonding-university-classrooms-ethics-and-responsibility-974 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "chemistry-titration-bonding-university-classrooms-ethics-and-responsibility-972.json",
-      "reasons": [
-        "abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: chemistry-titration-bonding-university-classrooms-ethics-and-responsibility-972 | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'chemistry-gases-electrochemistry-distance-learning-ethics-and-responsibility-183' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "collagen-gelatin-melting-triple-helix-unwinding-in-warm-water.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: collagen-gelatin-melting-triple-helix-unwinding-in-warm-water | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hammett-rho-sigma-substituent-span-mechanism-diagnosis | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger' title 'The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis' (title word overlap 50%/33%, must be under 40%; shared words: ['diagnosis', 'hammett', 'mechanism', 'rho', 'sigma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 424818,
+  "batch_inbox_bytes": 87080,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vT2kOkhJeOQn",
-    "Dragonfly-i4r3vccBgQJ8",
-    "Dragonfly-nOKCcEhuXmD0",
-    "Dragonfly-soAdta9LBF1m"
+    "Dragonfly-vYLrQBbWmNYZ"
   ]
 }
