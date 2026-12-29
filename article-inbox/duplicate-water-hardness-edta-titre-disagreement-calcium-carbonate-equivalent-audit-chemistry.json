@@ -1,0 +1,258 @@
+{
+  "abstract": "Two hardness titrations of the same water can disagree without either analyst being careless. The objective of this article is to audit that disagreement quantitatively. The method uses a declared invented composite scenario. A 50.00 mL sample is titrated with 0.01000 mol per litre EDTA at pH 10. Duplicate titres are 12.40 and 13.10 mL. A third titre is 12.55 mL. Each titre is converted to milligrams per litre as calcium carbonate. The results are then compared with burette, pipette, titrant and endpoint uncertainty. The results show hardness values of 248.2 and 262.2 mg per litre. Their relative percent difference is 5.49 percent. One ordinary 0.05 mL drop explains only about 1.0 mg per litre. The observed gap therefore equals roughly fourteen drops. A simple volumetric uncertainty budget gives about 0.8 mg per litre as standard uncertainty. Dixon testing of the three values does not justify deleting the high result. Both duplicates remain very hard on the usual classification scale. Yet they fall on opposite sides of a hypothetical 250 mg per litre decision line. The conclusion is that duplicate disagreement should trigger investigation and a third titration. It should not be hidden inside an unqualified mean.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all sample, titre, uncertainty and decision values are invented declared composite teaching constructions, and no water was collected or titrated.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Complexation: Ca2+ + Y4- -> CaY2- and Mg2+ + Y4- -> MgY2-, with one EDTA unit per hardness ion",
+    "Hardness factor: 0.01000 mmol per mL x 100.09 mg per mmol / 0.05000 L = 20.018 mg per litre as CaCO3 per mL of titre",
+    "Duplicate conversion: 12.40 mL x 20.018 = 248.2 mg per litre; 13.10 mL x 20.018 = 262.2 mg per litre",
+    "Relative percent difference: 100 x |262.2 - 248.2| / 255.2 = 5.49 percent",
+    "Dixon Q: (262.2 - 251.2) / (262.2 - 248.2) = 11.0 / 14.0 = 0.786, below the n = 3 critical value near 0.970",
+    "Magnesium by difference: 248.2 - 166.1 = 82.1 and 262.2 - 166.1 = 96.1 mg per litre as CaCO3"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "water hardness",
+    "EDTA titration",
+    "duplicate disagreement",
+    "calcium carbonate equivalent",
+    "measurement uncertainty",
+    "Dixon Q test"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:38:34Z",
+  "references": [
+    {
+      "authors": "Betz, J. D.; Noll, C. A.",
+      "database": "wiley",
+      "source": "Journal AWWA, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Total-Hardness Determination by Direct Colorimetric Titration",
+      "url": "https://doi.org/10.1002/j.1551-8833.1950.tb18800.x",
+      "year": 1950
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "source_site": "https://www.iso.org/",
+      "title": "ISO 6059:1984 Water quality - Determination of the sum of calcium and magnesium - EDTA titrimetric method",
+      "url": "https://www.iso.org/standard/12258.html",
+      "year": 1984
+    },
+    {
+      "authors": "Christian, G. D.; Dasgupta, P. K.; Schug, K. A.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "source_site": "https://www.wiley.com/",
+      "title": "Analytical Chemistry, 7th edition",
+      "url": "https://www.wiley.com/en-gb/Analytical+Chemistry,+7th+Edition-p-x000267641",
+      "year": 2014
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Hardness in Drinking-water: Background document for development of WHO Guidelines for Drinking-water Quality",
+      "url": "https://www.who.int/docs/default-source/wash-documents/wash-chemicals/hardness-chemical-fact-sheet.pdf",
+      "year": 2011
+    },
+    {
+      "authors": "Ellison, S. L. R.; Williams, A. (eds.)",
+      "database": "eurachem",
+      "source": "Eurachem/CITAC",
+      "source_site": "https://www.eurachem.org/",
+      "title": "Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition",
+      "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+      "year": 2012
+    },
+    {
+      "authors": "Rorabacher, D. B.",
+      "database": "crossref",
+      "source": "Analytical Chemistry",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Statistical treatment for rejection of deviant values: critical values of Dixon's Q parameter and related subrange ratios at the 95% confidence level",
+      "url": "https://doi.org/10.1021/ac00002a010",
+      "year": 1991
+    },
+    {
+      "authors": "Smith, R. M.; Martell, A. E.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Critical Stability Constants: Inorganic Complexes",
+      "url": "https://doi.org/10.1007/978-1-4757-5506-0",
+      "year": 1976
+    },
+    {
+      "authors": "American Public Health Association; American Water Works Association; Water Environment Federation",
+      "database": "standard methods",
+      "source": "APHA Press",
+      "source_site": "https://www.standardmethods.org/",
+      "title": "Standard Methods for the Examination of Water and Wastewater, 24th edition, Method 2340 Hardness",
+      "url": "https://www.standardmethods.org/",
+      "year": 2023
+    },
+    {
+      "authors": "U.S. Geological Survey",
+      "database": "usgs",
+      "source": "USGS Water Science School",
+      "source_site": "https://www.usgs.gov/",
+      "title": "Hardness of Water",
+      "url": "https://www.usgs.gov/water-science-school/science/hardness-water",
+      "year": 2026
+    },
+    {
+      "authors": "Sengupta, P.",
+      "database": "pubmed",
+      "source": "International Journal of Preventive Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/24049611/",
+      "title": "Potential health impacts of hard water",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24049611/",
+      "year": 2013
+    },
+    {
+      "authors": "Thomas, M. Pugh",
+      "database": "taylor francis",
+      "source": "International Journal of Environmental Studies, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Calcium and Magnesium in Drinking-water: Public Health Significance",
+      "url": "https://doi.org/10.1080/00207230903208415",
+      "year": 2010
+    },
+    {
+      "authors": "Diehl, H.; Ellingboe, J. L.",
+      "database": "crossref",
+      "source": "Analytical Chemistry",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Indicator for Titration of Calcium in Presence of Magnesium Using Disodium Dihydrogen Ethylenediamine Tetraacetate",
+      "url": "https://doi.org/10.1021/ac60113a030",
+      "year": 1956
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A school laboratory repeats a water hardness test and obtains two different answers. The first flask turns blue after 12.40 mL of EDTA. The second needs 13.10 mL before the wine red colour disappears. Students often ask which number is the true hardness. That question sounds simple, but it hides several different questions. Were both portions really the same water? Did both endpoints mean the same chemical event? Was the difference larger than ordinary volumetric noise? Would any practical decision change if one value replaced the other? This article separates those questions and answers each one with arithmetic [1][2].\n\nHardness is not the mass of a single substance dissolved in the sample. It is mainly the combined amount of calcium and magnesium ions. Other polyvalent cations can contribute in some waters. Reporting the sum as calcium carbonate is a convention, not a claim about solid particles. The convention lets different waters be compared on one scale [3][4]. It also creates a trap for beginners. A result of 255 mg per litre as calcium carbonate does not mean 255 mg of calcium. Nor does it mean that calcium carbonate was present as a powder. The number is an equivalent amount expressed through a familiar molar mass.\n\nThe catalogue theme for this audit is uncertainty in chemical experiments. Its concrete scene is a repeated hardness test with different results. That scene is ideal for teaching because the chemistry is visible. A colour change marks the endpoint in front of the whole class. The burette scale also gives a public record of volume. Disagreement therefore cannot be dismissed as invisible instrument behaviour. It must be traced through sampling, pH control, indicator response, interfering ions and reading practice. Each possible cause has a different size. Size is what turns a list of excuses into an audit [3][5].\n\nThe scenario studied here is invented and declared as such. No tap, well, school or laboratory supplied the numbers. A composite sample volume of 50.00 mL is assumed throughout. The EDTA concentration is exactly 0.01000 mol per litre in the scenario. Duplicate total hardness titres are 12.40 and 13.10 mL. A third titre of 12.55 mL is added later in the analysis. A separate calcium titre of 8.30 mL is used to test the calcium magnesium split. These values were chosen because their conversions are easy to check by hand. Their purpose is methodological, not environmental reporting.\n\nThe central claim is deliberately narrow. A 0.70 mL duplicate gap is too large for normal drop size and reading error. It is nevertheless too small, by itself, to identify one unique cause. It also does not license deleting the higher value as an outlier. The correct response is a controlled third titration and a review of sample handling. That response differs from simply averaging and moving on. Averaging is arithmetic, not investigation. When the mean crosses a decision threshold, silent averaging can even change the reported category. The audit therefore treats disagreement as information rather than embarrassment [5][6].\n\nThree audiences can use the argument. Students learn why equivalents and uncertainty belong together. Teachers gain a numerical example that fits one lesson and one whiteboard. Household readers learn why two hardness reports may differ without fraud or incompetence. The same logic applies to test strips, drop count kits and laboratory reports. Only the size of each error source changes between those settings. A strip may differ by a whole colour block. A burette should do much better. Judging both by one vague idea of closeness wastes the precision that titration offers [1][2].\n\nOlder hardness tests explain why the modern endpoint deserves respect. The soap test estimated how much soap solution a water consumed before lather persisted. That response depended on shaking style, temperature and the observer. It measured a household nuisance more directly than a chemical amount. EDTA titration replaced that judgement with a stoichiometric reaction [1]. Yet the colour endpoint still contains a human decision. The analyst chooses the first persistent blue rather than an instrument threshold. Precision improved enormously, but observation did not disappear. Duplicate disagreement shows where observation and chemistry still meet.\n\nA useful audit must also resist two opposite temptations. The first temptation is to trust the mean because it looks calm. The second is to trust the newest value because it arrived last. Neither habit examines the process that produced the numbers. A mean of two incompatible portions describes no actual flask. A third value can support one side without proving the other wrong. Evidence grows when repeats are designed to isolate a cause. Fresh buffer tests one hypothesis, while a filtered portion tests another. Random repetition alone only measures confusion more often [5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "EDTA is a chelating agent with six donor sites in its fully deprotonated form. One EDTA unit binds one calcium ion or one magnesium ion. The resulting complexes are soluble and effectively colourless in this test. The one to one stoichiometry is the foundation of the calculation. It holds regardless of the two positive charges on each metal ion. Charge balance is handled by the surrounding solution and released protons. Textbooks therefore express EDTA titrations in moles of metal, not equivalents of charge alone [3][7]. Formation constants for calcium and magnesium complexes are large. Calcium is bound more strongly than magnesium under comparable conditions.\n\nThe indicator makes the invisible competition visible. Eriochrome Black T, also called Mordant Black 11, forms a wine red complex with hardness ions. Free indicator at pH 10 is blue. During titration EDTA first removes free calcium and magnesium from solution. Near the endpoint it also strips metal from the indicator complex. The liberated indicator then shows its blue colour. ISO 6059 describes exactly this sequence for ground, surface and drinking waters [2]. Betz and Noll had earlier shown that direct colorimetric titration could determine total hardness [1]. Their work helped move hardness testing away from soap consumption methods.\n\npH is not a decorative detail in this procedure. EDTA protonation competes with metal binding at lower pH. The conditional formation constant therefore falls as acidity increases. At pH 10 the complexing power is strong enough for a sharp endpoint. The indicator also has the right colour forms in that region. Much higher pH creates a different problem. Magnesium hydroxide can precipitate, and calcium carbonate may also separate. Standard methods consequently buffer the sample near pH 10.1 [2][8]. Ammonia buffer is common, so ventilation and small volumes matter in teaching laboratories.\n\nMagnesium plays a special role in endpoint quality. The magnesium indicator complex gives a clearer colour change than calcium alone. Very soft or calcium rich waters may show a sluggish endpoint. Some buffers therefore contain a small amount of magnesium EDTA salt. That addition supplies magnesium without changing the net EDTA demand. Calcium displaces magnesium from its EDTA complex, and the magnesium is then titrated. The bookkeeping cancels when the reagent is prepared correctly [2][3]. Ignoring this detail can make a correct procedure look mysterious. It can also explain why one flask changes colour crisply and another drags through purple shades.\n\nInterferences can imitate extra hardness or block the indicator. Iron, aluminium, copper and manganese may bind EDTA or the indicator. Some metals form indicator complexes that EDTA removes only slowly. The endpoint then returns to red after seeming complete. Chlorine can bleach the indicator and weaken the colour contrast. Turbidity and natural colour make the final shade harder to judge. Standard methods include masking and pretreatment options for such waters [8]. A school audit should not add hazardous masking agents casually. Dilution, filtration decisions and a fresh sample are safer first checks. Each pretreatment must be recorded because it can change the measurand.\n\nThe calcium carbonate equivalent follows from molar mass, not from geology. One millimole of divalent hardness ions corresponds to 100.09 mg as calcium carbonate. Thus 1.00 mmol per litre equals 100.09 mg per litre on that scale. The same amount equals two milliequivalents per litre of charge. German degrees, French degrees and grains per gallon are alternative labels. They do not add chemical information. Converting between them can nevertheless reveal rounding mistakes in reports. A value near a boundary may change class after a careless conversion. The audit keeps milligrams per litre as the primary unit and treats other units as translations [4][9].\n\nHardness classes are operational descriptions, not health limits. The United States Geological Survey calls water above 180 mg per litre very hard. Water from 121 to 180 mg per litre is classed as hard [9]. The World Health Organization proposes no health based guideline value for hardness itself. Calcium and magnesium are essential nutrients, and drinking water can contribute to intake [4][10]. Scale formation, soap use and appliance operation remain practical concerns. Those concerns depend on alkalinity, temperature and plumbing as well as hardness. A single class word should therefore never replace the measured number and its uncertainty [11].\n\nConditional constants make the pH argument quantitative. The formation constant for calcium EDTA has a logarithm near 10.7. For magnesium EDTA the logarithm is near 8.7 under common reference conditions [3][7]. At pH 10 only a fraction of unbound EDTA is fully deprotonated. That fraction is roughly one third, depending on the constants and ionic strength used. Effective constants therefore fall by about half a logarithmic unit. They remain large enough for essentially complete complexation. At pH 8 the penalty becomes much more serious. Endpoint sharpness then deteriorates, especially for magnesium.\n\nTemporary and permanent hardness add another layer of interpretation. Bicarbonate associated hardness can precipitate as carbonate when water is heated. Sulfate and chloride associated hardness does not disappear on boiling. Total hardness titration alone does not distinguish those forms. Alkalinity measurement is needed before predicting scale in a kettle or boiler. Two waters with equal total hardness can behave differently when heated. One may deposit abundant scale, while another remains comparatively clear. The duplicate audit therefore concerns amount concentration first. Behaviour in appliances requires additional chemical information [4][8].\n\nActivity and ionic strength quietly influence every equilibrium in the flask. Formation constants tabulated for one ionic strength are not universal constants. Salty water changes ion activities and indicator behaviour. That is one reason ISO 6059 excludes seawater and high salt effluents [2]. Dilution can bring a sample into the method range. Dilution also multiplies any volumetric error in the aliquot. The declared scenario avoids that complication by using drinking water like conditions. Its conclusions should not be transferred unchanged to brine or industrial waste. Method scope is part of the result, not fine print.\n\nIndicator concentration itself can shift the apparent endpoint. Too little indicator gives a pale colour that fades into ambiguity. Too much indicator consumes a measurable amount of metal and EDTA. The blank then grows, and the colour transition stretches across several drops. Consistent indicator addition is therefore part of volumetric discipline. A dropper that delivers variable drops undermines that consistency. Solid indicator diluted with an inert salt is used in some procedures. The aim is a visible signal with negligible chemical demand [3][8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit begins by fixing the measurand in words. It is total hardness, meaning calcium plus magnesium amount concentration. The sample is a declared invented composite, not a collected specimen. Its volume is 50.00 mL in every titration. EDTA concentration is 0.01000 mol per litre. Buffer holds the mixture at pH 10 during the total hardness titration. Eriochrome Black T supplies the endpoint colour. The first duplicate titre is 12.40 mL. The second is 13.10 mL. A third check titre is 12.55 mL. No result is deleted before the statistical and chemical checks are complete [2][5].\n\nConversion uses one EDTA unit per hardness ion. Multiplying titre in millilitres by 0.01000 gives millimoles of EDTA. The same number is millimoles of calcium plus magnesium in the flask. Dividing by 0.05000 litres gives millimoles per litre. Multiplying by 100.09 converts that amount to milligrams per litre as calcium carbonate. The combined factor is 20.018 mg per litre for each millilitre of titre. Rounding that factor to 20 is acceptable for a rough classroom estimate. It is not acceptable when auditing a five percent disagreement. The full factor is retained until final reporting [3].\n\nDuplicate agreement is measured with relative percent difference. The absolute difference is divided by the duplicate mean and multiplied by 100. This statistic is common in analytical quality control because it scales with concentration. It does not require pretending that two values estimate a population well. A separate uncertainty budget estimates ordinary volumetric noise. Burette reading, pipette volume, titrant concentration and endpoint drop size enter that budget. Components are combined in quadrature when they are independent. The Eurachem guide gives the general framework for such treatment [5]. Sampling variation is handled separately because it changes the material itself.\n\nThe third titre allows a Dixon Q check, but only as a weak screen. The suspect high value is compared with its nearest neighbour. That gap is divided by the full range of the three values. Rorabacher tabulated critical Q values for small samples [6]. With three observations the critical value at 95 percent confidence is about 0.970. Almost any third value lying between the duplicates will prevent rejection. This mathematical fact is pedagogically important. A test that cannot reject is not evidence that all values are equally good. It merely says that three numbers are too few for confident deletion.\n\nA calcium only titration tests whether the split between metals is stable. At about pH 12 magnesium precipitates as magnesium hydroxide. Calcium remains available for EDTA titration with a suitable indicator. Diehl and Ellingboe described an indicator approach for calcium in the presence of magnesium [12]. The invented calcium titre here is 8.30 mL. Magnesium hardness is then obtained by subtracting calcium hardness from total hardness. That subtraction magnifies the effect of total hardness disagreement. Every milligram of error in total hardness lands entirely in magnesium by difference. The audit therefore reports magnesium as a range across duplicates.\n\nDecision sensitivity is tested against two boundaries. The first is the descriptive boundary at 180 mg per litre. The second is a hypothetical action line at 250 mg per litre. That line might represent a softener setting, a contract limit or a classroom category. It is not presented as a health standard. Each duplicate, their mean and the three value median are placed against both lines. A result is robust only when reasonable summaries stay on the same side. This step prevents a common reporting error. Analysts often discuss precision without asking whether precision matters for the decision at hand [4][5].\n\nTitrant standardisation is treated as a declared input rather than a hidden assumption. In real work EDTA solution is standardised against a calcium reference. Pure calcium carbonate can be dissolved in acid and diluted to known concentration. The standardisation titre then fixes the EDTA concentration used later. A shared standardisation error shifts sample and duplicate together. It cannot create the 0.70 mL separation studied here. Checking the standard still belongs in the repeat session. It separates accuracy problems from portion to portion variation [2][3].\n\nThe audit uses significant figures as a reporting discipline. Titres are given to hundredths of a millilitre. Hardness values are reported to one decimal place during calculation. Final communication could reasonably round them to whole milligrams per litre. The relative difference keeps three significant figures because it drives the decision. Extra decimals in intermediate arithmetic prevent rounding from masquerading as chemistry. They do not imply that the water is known to a tenth of a milligram. Uncertainty, not calculator display, sets the honest precision [5].\n\nThe repeat design is ordered from cheapest information to strongest intervention. First inspect the bottle, buffer age and endpoint notes. Then titrate a standard and a blank under identical lighting. Next repeat the sample with fresh buffer and consistent indicator. Only after those checks should filtration or dilution be introduced. Each step changes one suspected factor at a time. Changing everything at once may produce agreement without knowledge. Agreement without knowledge fails again on the next sample [5].\n\nThe protocol criteria are stated before any repeat begins. Selection of the third portion follows the same sample handling as the duplicates. Exclusion of a value requires a documented procedural fault, never mere distance from its partner. This procedure keeps the analysis auditable from first flask to final report [5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first titre gives 0.1240 millimoles of EDTA. That amount corresponds to 248.2 mg per litre as calcium carbonate. The second titre gives 0.1310 millimoles. Its hardness is 262.2 mg per litre. The difference is 14.0 mg per litre. The duplicate mean is 255.2 mg per litre. Relative percent difference is 14.0 divided by 255.2, or 5.49 percent. A laboratory using a two percent duplicate limit would reject the pair for investigation. Even a five percent limit would fail, although only narrowly. The numbers are close enough to look reassuring and far enough apart to matter [5].\n\nDrop size gives the disagreement a physical scale. A typical burette drop is about 0.05 mL in this declared scenario. One drop contains 0.00050 millimoles of EDTA. In a 50.00 mL sample that equals almost exactly 1.0 mg per litre. The duplicate gap of 0.70 mL therefore equals about fourteen drops. No honest endpoint judgement should wander by fourteen drops in clear solution. A purple intermediate colour might explain one or two drops. It cannot explain the whole gap without another contributing cause. This simple count is the fastest classroom check in the entire audit [3].\n\nReading error is also too small to carry the blame. Suppose each burette reading has a standard uncertainty of 0.02 mL. A titre uses two readings, so its reading component is about 0.028 mL. That equals roughly 0.6 mg per litre of hardness. A 50 mL pipette tolerance contributes about 0.1 percent. Titrant standardisation might contribute about 0.2 percent. Combined in quadrature, these terms give about 0.31 percent. At 255 mg per litre the standard uncertainty is near 0.8 mg per litre. Even doubling it for expanded uncertainty gives only about 1.6 mg per litre [5].\n\nA blank correction does not rescue the duplicate pair. Imagine that reagents and indicator consume 0.10 mL of EDTA. Subtracting that blank lowers each result by 2.0 mg per litre. The corrected values become 246.2 and 260.2 mg per litre. Their difference remains exactly 14.0 mg per litre. Shared biases move both values together. They matter for accuracy against a reference value. They do not explain why two portions from one bottle diverged. This distinction between shared bias and between portion variation is essential. Quality control charts often fail when the two ideas are merged [5][8].\n\nThe third titre changes the story without settling it. At 12.55 mL it gives 251.2 mg per litre. It lies much closer to the first duplicate than to the second. The median of the three values is therefore 251.2 mg per litre. Their mean is 253.9 mg per litre. Dixon Q for the high value is 11.0 divided by 14.0, or 0.786. That is below the approximate 0.970 critical value for three observations [6]. The high titre cannot be deleted on statistical grounds alone. It can be flagged, investigated and reported with the range.\n\nSampling heterogeneity is a plausible chemical explanation. Hard water can deposit calcium carbonate particles on standing. Warming, shaking or carbon dioxide loss can shift that equilibrium. One portion may carry suspended scale while another does not. EDTA can dissolve or complex material from fine particles during titration. The endpoint may then drift as more calcium becomes available. A first draw sample may also differ from a flushed sample. Pipe deposits and water heater sediment add further local variation. These mechanisms change the portion, not merely its measurement. They predict exactly the kind of gap seen here [4][8].\n\nEndpoint blocking is another plausible explanation. Trace iron or aluminium can hold the indicator in its red form. The analyst adds EDTA beyond the true equivalence point. Colour then changes late or returns after a short wait. Chlorinated water can fade the indicator and make blue hard to recognise. A coloured or turbid portion produces a similar delay. These effects usually bias one titration high rather than low. That pattern matches the second duplicate in the scenario. It does not prove interference, because sampling variation can produce the same pattern. A masked or diluted repeat would help separate the explanations [2][8].\n\npH control failure can bias results in either direction. Too little buffer lets pH fall as EDTA releases protons. Conditional formation constants then weaken during the titration. The endpoint becomes drawn out and may be overshot. Excess alkali can precipitate magnesium hydroxide before titration begins. Some magnesium may then react slowly or escape the endpoint. Calcium carbonate precipitation creates a similar slow reservoir. Checking pH in a sacrificed portion is better than inserting an electrode into the titration flask. Buffer age and ammonia loss also deserve inspection. Old buffer is a quiet cause of irreproducible school results [2][3].\n\nThe calcium split shows how disagreement propagates. The calcium titre of 8.30 mL equals 166.1 mg per litre as calcium carbonate. That corresponds to about 66.5 mg per litre of calcium ion. Subtracting from the first total gives magnesium hardness of 82.1 mg per litre. Subtracting from the second total gives 96.1 mg per litre. Converted to magnesium ion, those values are about 19.9 and 23.3 mg per litre. The magnesium estimate moves by roughly seventeen percent. Nothing about magnesium was measured directly in that subtraction. Reporting one magnesium value without the total hardness range would be false precision [12].\n\nUnit translation does not remove the problem. The duplicate mean of 255.2 mg per litre equals 2.55 mmol per litre. It also equals 5.10 milliequivalents per litre. In German degrees it is about 14.3 degrees. In French degrees it is about 25.5 degrees. In grains per gallon it is about 14.9 grains. Each translation preserves the same 5.49 percent relative gap. A report that switches units between duplicates can hide that gap from casual readers. It cannot change the underlying amount of calcium and magnesium. Auditors should convert every report back to one unit before judging agreement [9].\n\nClassification is robust at one boundary and fragile at another. Both duplicates exceed 180 mg per litre by a wide margin. Both are therefore very hard on the Geological Survey scale [9]. Neither duplicate uncertainty nor the observed range threatens that label. The hypothetical 250 mg per litre line is different. The first duplicate falls below it, while the second rises above it. The duplicate mean and three value median also sit above it. A decision based only on the first flask would differ from one based on the pair. Precision requirements should be set from such decision distances, not from habit [5].\n\nA better repeat protocol follows from the diagnosis. Mix the sample bottle gently and inspect it for particles. Take portions promptly with the same pipette technique. Use fresh buffer and confirm pH on a separate portion. Add the same indicator amount to every flask. Titrate against a white background under steady lighting. Approach the endpoint dropwise and wait briefly after each addition near the change. Record whether red colour returns within thirty seconds. Run a blank and a known calcium standard in the same session. Report all titres, the median and the range rather than a lone mean [2][8].\n\nA known standard would sharpen the next experiment considerably. Suppose a calcium standard equivalent to 250.0 mg per litre is titrated twice. Results near 249 and 251 would validate titrant, buffer and endpoint practice. The sample gap would then point toward heterogeneity or matrix interference. Results near 238 and 252 would indict the titration process itself. That contrast is more informative than a fourth unplanned sample portion. Quality control samples earn their keep by narrowing the list of causes. They should be interspersed with samples rather than run as ceremony [5][8].\n\nFiltration is a diagnostic choice, not an automatic improvement. Filtering removes suspended carbonate particles before titration. The result then represents dissolved hardness more closely. Leaving particles in represents acid or EDTA accessible hardness in the portion. Neither definition is universally correct. A drinking water report usually cares about the water as supplied. A geochemistry study may separate dissolved and particulate fractions deliberately. The report must state which material entered the flask. Changing filtration between duplicates would create disagreement by design.\n\nTest strips put the duplicate gap in household perspective. Many strips report broad bands rather than continuous values. A strip might call both duplicates simply very hard. That answer is adequate for choosing a detergent dose. It is inadequate for setting a softener regeneration cycle. Ion exchange capacity consumption scales with hardness load and water volume. A five percent hardness error becomes roughly a five percent load error. Salt use and regeneration timing inherit that error. The required precision follows the equipment decision, not the price of the test kit [9].\n\nTemperature deserves a brief numerical dismissal. Volumetric glassware is calibrated at a stated reference temperature. Water expansion between cool and warm laboratory conditions is near a tenth of a percent. That effect is far below the observed 5.49 percent gap. Warm samples can still matter chemically through carbonate precipitation. The distinction is between volume expansion and changing composition. One is a small correction, while the other can remove calcium from solution. Audits should quantify both before blaming the room thermometer. Size again prevents a plausible story from becoming an explanation [3].\n\nThe scenario also exposes a weakness in duplicate only quality control. Two values can reveal disagreement but cannot locate its source. Their range is an alarm bell, not a diagnosis. A third value helps only when conditions are recorded and controlled. Planned replicates across fresh buffer, filtered portions and standards form a small factorial design. Each changed factor tests a named hypothesis. That design uses more flasks but far less speculation. In teaching, it converts a spoiled practical into an investigation. In professional work, it protects reports from confident nonsense [5].\n\nAnalyst expectation can also move an endpoint by a few drops. Someone who knows the first titre may stop early at a familiar volume. Someone expecting very hard water may continue through the first blue shade. Blind duplicate portions reduce that subtle pressure. In a class, partners can exchange coded flasks and record independently. The exercise teaches that objectivity needs procedure, not good intentions. Fourteen drops still exceed ordinary expectation bias in clear solution. Combined with turbidity or weak indicator, however, bias becomes more plausible.\n\nReporting language should preserve the disagreement instead of smoothing it away. A defensible sentence gives the median, the range and the number of titrations. It also states that duplicate agreement exceeded the acceptance limit. Readers can then judge whether the result supports their decision. A lone mean of 255 mg per litre conceals the failed duplicate check. A lone high value exaggerates certainty in the opposite direction. Transparency is not an admission of incompetence. It is the difference between a measurement and a slogan [5]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The duplicate gap in this invented scenario is chemically meaningful. Values of 248.2 and 262.2 mg per litre differ by 5.49 percent. That difference equals about fourteen ordinary burette drops. It dwarfs a realistic volumetric uncertainty budget of roughly 0.8 mg per litre. Reading the meniscus more carefully cannot explain it. A shared blank correction cannot explain it either. Something differed between portions, endpoints or reaction conditions. Naming that fact is the first step toward a trustworthy repeat [1][5].\n\nStatistics should restrain deletion rather than decorate it. The third value gives a median of 251.2 mg per litre. Dixon Q is 0.786, below the small sample critical value. The high duplicate therefore stays in the record. It may be flagged as suspect while causes are investigated. Removing it merely because it spoils agreement would manufacture precision. Keeping it without comment would hide a quality problem. The honest report contains all three titres and explains the follow up. That practice protects both the reader and the analyst [6].\n\nPractical interpretation depends on the decision boundary. Both duplicates are very hard by the usual descriptive scale. For that limited purpose, the disagreement changes nothing. Near a 250 mg per litre action line, it changes everything. The first value says below, the second says above, and summaries sit above. Hardness has no health based guideline value from the World Health Organization [4]. Operational limits still require defensible measurement. A number without its duplicate range cannot show whether a limit was truly crossed.\n\nThe calcium magnesium split inherits the same warning. Calcium hardness is 166.1 mg per litre in the scenario. Magnesium by difference ranges from 82.1 to 96.1 mg per litre as calcium carbonate. That spread is larger in relative terms than the total hardness spread. Subtraction concentrates uncertainty into the smaller component. Students should see that effect before they report magnesium to three significant figures. Analytical chemistry rewards restraint in the final digits. Extra digits cannot repair an unstable endpoint or a heterogeneous sample [3][12].\n\nRepeated hardness tests will sometimes disagree. That event is not a failure of chemistry. It is a measurement system asking for attention. Convert titres to equivalents, count the drops, budget the uncertainty and inspect the sample. Then repeat under controlled conditions and report the full record. Those habits turn a confusing colour change into evidence. They also teach the central lesson of experimental uncertainty. A result is not just a number from a burette. It is a number with a history, a scale and a defensible margin [2][5].\n\nThe audit leaves one deliberate limitation in plain sight. Its titres are invented, so they cannot describe any real supply. Their value lies in the reusable arithmetic and decision logic. Real samples would require documented collection, preservation and matrix checks. They would also require the actual standardisation record for the EDTA. None of those omissions weakens the central comparison. Fourteen drops remain fourteen drops in any laboratory using this geometry. The method travels even though the water does not [2][5].\n\nFor the classroom, the final report can fit on one board. Write both titres before converting either one. Show the factor of 20.018 mg per litre per millilitre. Count the drop equivalent of the gap. Place the values against the decision line that matters. Only then discuss outliers, means and medians. That order keeps chemistry ahead of statistical ritual. It also shows students that uncertainty is a tool for action. The next titration becomes a designed test rather than a hopeful repeat.\n\nThe original contribution of this audit is a compact new framework for duplicate disagreement. It links drop counting, uncertainty budgeting, outlier restraint and decision distance in one sequence. Teachers can apply that sequence without specialised software or a research laboratory. The framework also gives household readers a fair way to question conflicting reports."
+    }
+  ],
+  "slug": "duplicate-water-hardness-edta-titre-disagreement-calcium-carbonate-equivalent-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented EDTA titres converted to total hardness as calcium carbonate.",
+      "rows": [
+        [
+          "Titration",
+          "EDTA titre (mL)",
+          "Hardness (mg per litre as CaCO3)",
+          "Reading of the result"
+        ],
+        [
+          "Duplicate A",
+          "12.40",
+          "248.2",
+          "Below the hypothetical 250 line"
+        ],
+        [
+          "Duplicate B",
+          "13.10",
+          "262.2",
+          "Above the hypothetical 250 line"
+        ],
+        [
+          "Third check",
+          "12.55",
+          "251.2",
+          "Median of the three values"
+        ],
+        [
+          "Duplicate mean",
+          "12.75",
+          "255.2",
+          "Relative percent difference 5.49 percent"
+        ],
+        [
+          "Calcium only at pH 12",
+          "8.30",
+          "166.1",
+          "Magnesium obtained by difference"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no water sample was collected or titrated."
+    },
+    {
+      "caption": "Uncertainty and decision audit for the duplicate hardness disagreement.",
+      "rows": [
+        [
+          "Check",
+          "Declared size",
+          "Hardness equivalent",
+          "Audit meaning"
+        ],
+        [
+          "One burette drop",
+          "0.05 mL",
+          "about 1.0 mg per litre",
+          "Gap equals about fourteen drops"
+        ],
+        [
+          "Burette reading component",
+          "0.028 mL",
+          "about 0.6 mg per litre",
+          "Too small to explain the gap"
+        ],
+        [
+          "Combined volumetric budget",
+          "0.31 percent",
+          "about 0.8 mg per litre",
+          "Standard uncertainty estimate"
+        ],
+        [
+          "Blank correction probe",
+          "0.10 mL",
+          "2.0 mg per litre",
+          "Moves both values, gap unchanged"
+        ],
+        [
+          "Dixon Q for high value",
+          "11.0 / 14.0 = 0.786",
+          "critical value about 0.970",
+          "Deletion not justified with n = 3"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and the uncertainty framework of reference [5]."
+    }
+  ],
+  "title": "Fourteen Drops Apart: A Duplicate EDTA Titre and Calcium Carbonate Equivalent Audit for Repeated Water Hardness Testing"
+}
