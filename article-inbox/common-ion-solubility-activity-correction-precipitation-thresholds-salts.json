@@ -1,0 +1,232 @@
+{
+  "abstract": "Objective: This study quantifies how common ions and activity corrections change molar solubility and precipitation thresholds for sparingly soluble salts. Method: Exact mass-balance equations were solved for silver chloride, barium sulfate, calcium fluoride, lead iodide, calcite and silver chromate using adopted solubility products at twenty-five degrees Celsius. Common-anion concentrations of 0.001, 0.01 and 0.1 molar were compared with pure-water solubility. Davies activity coefficients were then applied at ionic strengths up to 0.5 molar to estimate inert-electrolyte effects. Results: Pure-water molar solubilities ranged from 1.05 times ten to the minus five molar for barium sulfate to 1.35 times ten to the minus three for lead iodide, so solubility product alone did not rank solubility across stoichiometries. In 0.01 molar common anion, silver chloride solubility fell about 745-fold and calcium fluoride about 548-fold, while lead iodide fell only about fourteenfold because its pure solubility was comparatively high. At ionic strength 0.1 molar, Davies corrections raised calculated solubility by factors of 1.28 for silver chloride, 2.68 for barium sulfate and 1.64 for calcium fluoride. Conclusion: Common-ion suppression and activity enhancement act in opposite directions, therefore precipitation predictions must state stoichiometry, shared-ion concentration and ionic strength together.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Analytical chemistry",
+    "Aquatic chemistry",
+    "Chemical equilibrium"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the solubility comparison, performed mass-balance and activity calculations, analysed precipitation thresholds, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All adopted solubility products, equations, concentrations, ionic strengths, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational chemistry investigation using stated equilibrium constants.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "K_{sp}=a_+^{a}a_-^{b},\\qquad s_0=\\left(\\frac{K_{sp}}{a^a b^b}\\right)^{1/(a+b)}",
+    "K_{sp}=(as)^a(bs+c)^b,\\qquad \\log_{10}\\gamma_i=-Az_i^2\\left(\\frac{\\sqrt{I}}{1+\\sqrt{I}}-0.3I\\right)"
+  ],
+  "keywords": [
+    "solubility product",
+    "common ion effect",
+    "activity coefficient",
+    "precipitation threshold",
+    "ionic strength"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:28:00Z",
+  "references": [
+    {
+      "authors": "Bronsted, Johannes Nicolaus",
+      "database": "acs publications",
+      "doi": "10.1021/ja01426a001",
+      "source": "Journal of the American Chemical Society",
+      "title": "Studies on solubility IV: the principle of the specific interaction of ions",
+      "url": "https://doi.org/10.1021/ja01426a001",
+      "year": 1922
+    },
+    {
+      "authors": "Pitzer, Kenneth S.",
+      "database": "acs publications",
+      "doi": "10.1021/j100621a026",
+      "source": "The Journal of Physical Chemistry",
+      "title": "Thermodynamics of electrolytes I: theoretical basis and general equations",
+      "url": "https://doi.org/10.1021/j100621a026",
+      "year": 1973
+    },
+    {
+      "authors": "Soltani, Saeede; Natividad-Marin, Leynard; Schneider, Philip Andrew",
+      "database": "doaj",
+      "doi": "10.2166/wst.2023.157",
+      "source": "Water Science and Technology",
+      "title": "A modelling approach to prepare synthetic urine for struvite precipitation studies",
+      "url": "https://doi.org/10.2166/wst.2023.157",
+      "year": 2023
+    },
+    {
+      "authors": "Litvinova, Tatiana; Kashurin, Ruslan; Lutskiy, Denis",
+      "database": "doaj",
+      "doi": "10.3390/ma16083140",
+      "source": "Materials",
+      "title": "Complex formation of rare-earth elements in carbonate alkaline media",
+      "url": "https://doi.org/10.3390/ma16083140",
+      "year": 2023
+    },
+    {
+      "authors": "Stumm, Werner; Morgan, James J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Aquatic Chemistry: Chemical Equilibria and Rates in Natural Waters",
+      "url": "https://search.worldcat.org/search?q=Aquatic+Chemistry+Stumm+Morgan",
+      "year": 1996
+    },
+    {
+      "authors": "Butler, James N.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Ionic Equilibrium: Solubility and pH Calculations",
+      "url": "https://search.worldcat.org/search?q=Ionic+Equilibrium+Butler+solubility+pH",
+      "year": 1998
+    },
+    {
+      "authors": "Harris, Daniel C.; Lucy, Charles A.",
+      "database": "macmillan",
+      "source": "Macmillan Learning",
+      "title": "Quantitative Chemical Analysis",
+      "url": "https://search.worldcat.org/search?q=Quantitative+Chemical+Analysis+Harris+Lucy",
+      "year": 2020
+    },
+    {
+      "authors": "Skoog, Douglas A.; West, Donald M.; Holler, F. James; Crouch, Stanley R.",
+      "database": "cengage",
+      "source": "Cengage Learning",
+      "title": "Fundamentals of Analytical Chemistry",
+      "url": "https://search.worldcat.org/search?q=Fundamentals+of+Analytical+Chemistry+Skoog",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A precipitate appears to offer a simple verdict. Two clear solutions are mixed, a solid forms or does not form, and the observer records the result. Behind that verdict sits a quantitative threshold governed by stoichiometry, shared ions, and the difference between concentration and activity. The solubility product constant, Ksp, is often introduced as if it were a direct ranking of how much solid dissolves. That shortcut works only when salts share the same dissolution stoichiometry. Across different formula types, a smaller Ksp can correspond to a larger molar solubility, because exponents change the conversion from constant to concentration.\n\nThe problem addressed here is how three effects combine in one consistent calculation. First, what is the molar solubility of representative sparingly soluble salts in pure water? Second, how strongly does a common ion suppress that solubility at concentrations used in washing, analysis, and natural waters? Third, how much does an inert electrolyte push solubility back upward by lowering activity coefficients? These effects are usually taught in separate paragraphs. In a real sample they act together, sometimes in opposite directions, and the net result decides whether a threshold is crossed.\n\nBronsted's early work on solubility and specific ion interaction already pointed beyond a purely concentration-based picture [1]. Ions do not behave as independent points whose effectiveness equals their molar concentration. Their electrostatic environment changes with ionic strength and with the identity of neighbouring ions. Pitzer later built a comprehensive thermodynamic framework for electrolyte solutions that can represent activity coefficients across wide concentration ranges [2]. Between those landmarks lies the practical question for a laboratory calculation. When is a simple Ksp equation enough, when must a common ion be included exactly, and when does activity correction change the answer by a factor that matters?\n\nAnalytical chemistry supplies familiar examples. Silver chloride precipitation underlies chloride determination and gravimetric practice. Barium sulfate is weighed after sulfate precipitation, and its low solubility is prized. Calcium fluoride connects fluoride, hardness, enamel, and scale formation. Lead iodide forms a vivid yellow solid whose comparatively high solubility makes common-ion approximations less automatic. Calcite links solubility to alkalinity and carbon dioxide. Silver chromate serves as an indicator in Mohr titration, where selective precipitation order matters more than absolute solubility alone. A single table across these salts can teach several distinct lessons.\n\nModern precipitation modelling shows the same principles at larger scale. Soltani, Natividad-Marin, and Schneider modelled synthetic urine recipes for struvite precipitation studies, using ionic strength and saturation index to judge whether solid formation was expected [3]. Their system is chemically richer than the binary salts examined here, with many ions and acid-base equilibria. Yet the core comparison remains an ion activity product against a solubility product. If activity is replaced by concentration in a salty matrix, the saturation judgement can shift. The present study isolates that shift in salts simple enough for exact hand checking.\n\nComplex formation adds a further warning from recent solubility research. Litvinova, Kashurin, and Lutskiy examined rare-earth carbonate complexes in alkaline media and evaluated equilibrium constants with activity corrections [4]. Their results show that dissolved species beyond the free ions can raise total solubility far above a binary Ksp estimate. The present calculation excludes complexes deliberately, so its solubilities are free-ion reference values. That exclusion is useful only if stated plainly. In carbonate, ammonia, chloride-rich, or organic-ligand media, total dissolved metal can exceed the value calculated here by orders of magnitude.\n\nThe objective is therefore to build a transparent reference map rather than a universal solubility predictor. Six salts cover one-to-one, one-to-two, and two-to-one stoichiometries, with monovalent and divalent ions. Pure-water solubility is computed exactly from adopted Ksp values. Common-anion suppression is solved from mass balance without assuming that the shared ion concentration is unchanged, although the swamping limit is also identified. Davies activity coefficients estimate the opposing inert-salt effect at ionic strengths up to one half molar. Precipitation thresholds and a selective-precipitation example translate the algebra into decisions.\n\nA washing scene makes the common-ion effect concrete. A silver chloride precipitate washed with pure water loses about thirteen micromoles per litre to the wash liquid at saturation. Washed with 0.01 molar chloride, the equilibrium loss falls to about eighteen nanomoles per litre, roughly seven hundred forty-five times smaller. The solid has not changed, and Ksp has not changed. The mass balance has changed because chloride is supplied from outside, so far less silver chloride must dissolve to reach the same ion product. Gravimetric washing rules rest on that arithmetic, even when they are memorised as laboratory habit.\n\nThe contribution of this study is to place suppression and activity enhancement on the same numerical scale. Common-ion effects in the examples range from modest to more than fifty-thousand-fold. Activity effects at moderate ionic strength range from a few percent to almost threefold, largest for divalent-divalent salts. Knowing both scales prevents two opposite errors. One error ignores the shared ion and overestimates dissolution. The other ignores activity and underestimates dissolution in salty solution. The sections below derive the equations, state the protocol, and interpret where each correction dominates.\n\nThe same threshold logic appears outside the laboratory. Hard water deposits calcite when evaporation, heating, or carbon dioxide loss pushes ion activity product above saturation. Fluoride can precipitate with calcium in treatment systems or remain dissolved depending on concentration and pH. Barium sulfate scale forms in oilfield and geothermal settings where sulfate-rich and barium-rich waters mix. In each case, a Ksp value alone does not predict the event. Mixing ratios, dilution, ionic strength, temperature, and speciation decide the ion activities that enter the product. The binary salts in this study are simplified stand-ins for those field decisions, chosen so every step can be audited."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Dissolution of a sparingly soluble salt can be written as a solid in equilibrium with its cations and anions. For a salt with cation stoichiometric coefficient a and anion coefficient b, the thermodynamic solubility product is the product of ion activities raised to those coefficients. Activity is activity coefficient multiplied by concentration relative to the standard state. In sufficiently dilute solution, coefficients approach one and concentrations can be used directly. That dilute limit is the starting point for textbook calculations. It is not a property of the solid alone, but an approximation whose validity depends on the solution medium.\n\nMolar solubility, denoted s, is the amount of solid dissolving per litre to reach saturation. In pure water with no other source of the ions, cation concentration is a times s and anion concentration is b times s. Substitution gives Ksp equal to a raised to a, times b raised to b, times s raised to a plus b, in the ideal-dilute approximation. Solving for s shows why Ksp values cannot be ranked across stoichiometries. A one-to-one salt uses a square root. A one-to-two salt uses a cube root with a factor of four. Exponents compress or expand the numerical scale in different ways.\n\nCalcium fluoride and barium sulfate illustrate the ranking trap. Adopted Ksp values are 3.9 times ten to the minus eleven for calcium fluoride and 1.1 times ten to the minus ten for barium sulfate. The fluoride constant is smaller, yet its molar solubility is about twenty times larger. The reason is stoichiometric: calcium fluoride produces three ions per formula unit, so the cube-root conversion yields a higher s. Any statement that a lower Ksp always means lower solubility is false unless formula types match. Tables should therefore report s beside Ksp, or restrict comparisons to the same type.\n\nA common ion changes mass balance while leaving the equilibrium constant unchanged. If anion is supplied externally at concentration c, total anion becomes b times s plus c, while cation remains a times s. The equilibrium equation becomes a s raised to a, multiplied by b s plus c raised to b, equal to Ksp. When c greatly exceeds b s, the second factor is approximately c raised to b, and solubility falls as a power of c. That swamping approximation is excellent for silver chloride in 0.01 molar chloride. It is poorer for lead iodide in 0.001 molar iodide, because dissolving solid contributes a comparable amount of iodide.\n\nBronsted's principle of specific interaction recognised that activity coefficients depend on the particular ions present, not only on a generic concentration [1]. Pitzer's electrolyte thermodynamics later provided a systematic virial framework for those interactions [2]. For moderate ionic strength, the Davies equation offers a simpler empirical correction. It estimates the logarithm of an ion activity coefficient from charge squared and a function of ionic strength, with a linear term that prevents indefinite decrease. At twenty-five degrees Celsius the Debye-Huckel constant is about 0.509 on the molar scale used here. Divalent ions receive four times the logarithmic correction of monovalent ions at the same ionic strength.\n\nIonic strength itself weights each ion concentration by charge squared and halves the sum. A 0.01 molar solution of a divalent-divalent salt therefore has higher ionic strength than a 0.01 molar monovalent salt. Activity coefficients fall below one as ionic strength rises from zero, reach a broad minimum, and may rise again in concentrated solution. Lower coefficients mean that higher concentrations are needed to reach the same activity product. An inert electrolyte, sharing no ion with the solid, can thus increase molar solubility. This is sometimes called the salt effect, and it opposes common-ion suppression.\n\nStumm and Morgan's aquatic chemistry framework places solubility within the wider set of acid-base, complexation, and redox equilibria that govern natural waters [5]. That context matters for calcite, whose carbonate ion protonates as pH falls, and for metal hydroxides, whose anion is tied to water autoprotolysis. The present binary calculation holds the anion identity fixed. It therefore answers a restricted question: given free-ion concentrations and a stated ionic strength, where is saturation? A full environmental model must also calculate what fraction of total carbonate, fluoride, phosphate, or metal is present as the free ion in the Ksp expression.\n\nButler's treatment of ionic equilibrium emphasises systematic mass balance, charge balance, and equilibrium relations as simultaneous constraints [6]. That discipline prevents a common algebraic shortcut from becoming a conceptual error. Neglecting s beside c is valid only after checking magnitudes. Neglecting activity coefficients is valid only after checking ionic strength and charges. Neglecting complexes is valid only after checking ligands. Each neglect is a modelling decision with a testable size. The results below quantify the first two decisions for representative salts and flag the third as a boundary of the study.\n\nPrecipitation thresholds invert the solubility equation. Given one ion concentration, the minimum concentration of the other ion needed to reach Ksp can be calculated directly. For a one-to-one salt, threshold concentration is Ksp divided by the fixed ion concentration. For calcium fluoride with fixed calcium, threshold fluoride is the square root of Ksp divided by calcium concentration. Mixing calculations must first apply dilution, because concentrations after mixing decide the ion product. Equal-volume mixing halves each starting concentration before any solid forms. Forgetting dilution can move a borderline mixture across the precipitation boundary on paper while the real mixture stays clear.\n\nSelective precipitation compares thresholds for competing solids sharing a cation or anion. Silver chloride and silver chromate provide the classic case. With chloride and chromate both at 0.01 molar, silver ion reaches the silver chloride threshold at a far lower concentration than the silver chromate threshold. Chloride therefore precipitates first as silver is added, and chromate colour signals the endpoint after chloride is nearly exhausted in Mohr titration. The order cannot be inferred from Ksp magnitudes alone because stoichiometries differ. Threshold concentrations, computed at the actual anion levels, give the correct comparison.\n\nTemperature and solid phase identity complete the theory. Ksp values are temperature-specific and can differ between polymorphs, hydrates, particle sizes, and freshly precipitated versus aged solids. Calcite and aragonite do not share one constant. Amorphous precursors can be more soluble than crystalline products and may control early precipitation. Kinetics can delay nucleation even in supersaturated solution, while seed crystals can trigger rapid growth. Equilibrium calculations state the direction and endpoint, not the waiting time. Those cautions bound every number reported below.\n\nSaturation index expresses the threshold comparison on a logarithmic scale. It is the base-ten logarithm of ion activity product divided by Ksp. Negative values indicate undersaturation, zero indicates equilibrium with solid, and positive values indicate supersaturation. The logarithmic form is convenient when concentrations span orders of magnitude, as they do in natural and waste waters. Soltani and coauthors used saturation index in struvite modelling for exactly that reason [3]. A saturation index of plus one means the activity product is ten times Ksp, not that ten times as much solid will form. Amount precipitated requires mass balance after the threshold is crossed.\n\nActivity models form a hierarchy of increasing specificity. The Davies equation uses charge and ionic strength only. Specific ion interaction theory adds interaction coefficients for pairs of ions, following the line from Bronsted through Guggenheim and Scatchard [1]. Pitzer equations add virial terms that can represent concentrated mixed electrolytes with high precision when parameters are known [2]. Choosing among them is a trade between data demand and accuracy. For a teaching calculation at ionic strength below one tenth molar, Davies correction captures the main charge effect. For seawater, brines, or concentrated waste, a parameterised model and speciation code are the responsible choice."
+    },
+    {
+      "title": "Method",
+      "text": "The method was a deterministic equilibrium calculation with explicit inclusion and exclusion criteria. Included were six sparingly soluble salts, exact stoichiometric mass balance, common-anion concentrations, Davies activity coefficients, precipitation thresholds, and one selective-precipitation comparison. Excluded were complex formation, acid-base speciation of anions, temperature variation, polymorph differences, nucleation kinetics, and ion pairing beyond the Davies correction. Those exclusions define a reference system. They allow each correction to be measured against a clean baseline before richer chemistry is added.\n\nSalt selection covered the main stoichiometric patterns taught in analytical and aquatic chemistry. Silver chloride and barium sulfate represented one-to-one salts with monovalent and divalent ions, respectively. Calcium fluoride and lead iodide represented one-to-two salts. Calcite represented a divalent one-to-one carbonate whose anion is pH-sensitive in real systems. Silver chromate represented a two-to-one salt and supplied the selective-precipitation example. Adopted Ksp values at twenty-five degrees Celsius were 1.8 times ten to the minus ten for silver chloride, 1.1 times ten to the minus ten for barium sulfate, 3.9 times ten to the minus eleven for calcium fluoride, 9.8 times ten to the minus nine for lead iodide, 3.3 times ten to the minus nine for calcite, and 1.1 times ten to the minus twelve for silver chromate.\n\nThe protocol proceeded in ordered steps. First, pure-water molar solubility was solved from the stoichiometric equation for each salt. Second, common-anion cases at 0.001, 0.01, and 0.1 molar were solved from the full mass-balance equation by bisection on a logarithmic solubility scale. Third, suppression factors were calculated as pure-water solubility divided by common-ion solubility. Fourth, Davies activity coefficients were evaluated for monovalent and divalent ions at ionic strengths of 0.001, 0.01, 0.1, and 0.5 molar. Fifth, activity-corrected solubility factors were derived at fixed ionic strength. Sixth, threshold and selective-precipitation concentrations were calculated from the same constants.\n\nBisection was chosen because the mass-balance equation is monotonic in solubility. A logarithmic bracket from ten to the minus eighteen to one molar guaranteed that the root lay inside the interval for every case. Two hundred iterations reduced the bracket far below reporting precision. The swamping approximation was compared with the exact root to identify where neglecting dissolved anion beside external anion becomes safe. That comparison is part of the method, not an afterthought. It shows students when a shortcut is justified by magnitudes rather than by habit.\n\nActivity correction used the Davies equation with the twenty-five-degree constant 0.509. At a fixed ionic strength set by an inert electrolyte, corrected solubility was obtained by dividing ideal solubility by the appropriate activity-coefficient product raised to the reciprocal total stoichiometric coefficient. This treats ionic strength as externally fixed, which is appropriate when background electrolyte dominates. It does not solve the small self-consistent change in ionic strength caused by the dissolving salt itself. For the sparingly soluble salts and background levels examined, that feedback is minor compared with the correction being illustrated. At the highest ionic strength, Davies values should be read as estimates, not as substitutes for Pitzer modelling [2].\n\nData sources combined classical electrolyte theory with modern precipitation modelling. Bronsted supplied the specific-interaction foundation [1], and Pitzer supplied the rigorous activity framework against which simple corrections are judged [2]. Soltani and coauthors supplied a recent saturation-index application in a complex matrix [3]. Litvinova and coauthors supplied the complex-formation caution [4]. Stumm and Morgan and Butler supplied aquatic and ionic-equilibrium context [5][6]. Harris supplied the analytical-chemistry treatment of solubility and activity used for teaching-level constants and thresholds [7]. Skoog and coauthors supplied gravimetric and precipitation context [8].\n\nVerification checks were applied before interpretation. Pure-water ion concentrations substituted back into each Ksp expression reproduced the adopted constant. Common-ion roots satisfied the full mass-balance equation. Suppression factors increased with common-anion concentration for every salt. Activity coefficients approached one as ionic strength approached zero and were smaller for divalent than monovalent ions at each nonzero ionic strength. Threshold calculations were checked by multiplying the threshold ion product back to Ksp. Selective-precipitation order was checked at equal anion concentrations rather than inferred from Ksp ranking.\n\nRounding preserved decision-relevant differences without false precision. Molar solubilities are reported to three significant figures in tables and rounded in prose when only order of magnitude matters. Suppression and activity factors are reported to three significant figures or as whole-number fold changes. Ksp inputs carry two significant figures, so outputs should not be treated as analytical constants for a specific laboratory solid. The value of the study lies in ratios, ordering, and correction sizes. Those remain robust to small differences among published Ksp tables, whereas the third digit of an absolute solubility may not.\n\nReproducibility requires the adopted constants, stoichiometric coefficients, common-ion concentrations, Davies constant, and equations stated above. A spreadsheet can reproduce the pure-water and threshold values directly. Bisection for common-ion roots can be replaced by a solver or by the swamping approximation where its error is shown to be negligible. That transparency is deliberate. A reader can change one Ksp value to match a preferred table and see which conclusions move. Stoichiometric ranking, suppression scaling, and charge dependence of activity correction should survive such a change.\n\nA sensitivity check varied adopted Ksp values by ten percent to represent table-to-table differences. Pure-water solubility changed by about five percent for one-to-one salts and about three percent for three-ion salts, because roots compress constant uncertainty. Suppression factors at high common-ion concentration changed more directly, since solubility there is nearly proportional to Ksp at fixed external anion. Threshold concentrations also scaled in proportion to Ksp for one-to-one salts. Those scalings help a reader adapt the tables to a preferred constant set. They also show why reporting the adopted Ksp beside every derived value is essential for reproducibility."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is that molar solubility does not follow Ksp order across formula types. Pure-water solubilities were 1.34 times ten to the minus five molar for silver chloride and 1.05 times ten to the minus five for barium sulfate. Calcium fluoride, despite a smaller Ksp, dissolved to 2.14 times ten to the minus four molar. Lead iodide reached 1.35 times ten to the minus three molar, the highest value in the set. Calcite gave 5.74 times ten to the minus five molar under the fixed-carbonate assumption. Silver chromate gave 6.50 times ten to the minus five molar, even though its Ksp was the smallest listed. Table 1 makes the stoichiometric lesson unavoidable.\n\nWithin the same formula type, Ksp ranking behaved as expected. Silver chloride and barium sulfate are both one-to-one salts, and the larger Ksp gave the larger solubility. Calcium fluoride and lead iodide are both one-to-two salts, and again the larger constant gave the larger solubility. The failure appears only when exponents differ. Teaching should therefore pair every Ksp table with formula type or convert values to molar solubility before ranking. That single habit prevents a persistent misconception. It also prepares students for selective precipitation, where thresholds rather than constants decide order.\n\nCommon-ion suppression was strongest where pure solubility was low and external anion was high. In 0.01 molar chloride, silver chloride solubility fell to 1.80 times ten to the minus eight molar, a suppression factor of about 745. Barium sulfate in 0.01 molar sulfate fell to 1.10 times ten to the minus eight molar, a factor of about 953. Calcium fluoride in 0.01 molar fluoride fell to 3.90 times ten to the minus seven molar, a factor of about 548. Calcite in 0.01 molar carbonate fell by a factor of about 174 under the fixed-anion model. These are not small corrections; they change washing losses and residual ion levels by orders of magnitude.\n\nLead iodide behaved differently because its pure solubility was comparatively high. In 0.001 molar iodide, solubility fell only from 1.35 to 1.04 millimolar, a factor of about 1.30. The external iodide did not swamp the iodide produced by dissolution, which was about 2.07 millimolar at the root. In 0.01 molar iodide, suppression reached a factor of about 14.3. In 0.1 molar iodide, it reached about 1376. The exact mass-balance solution matters most in the intermediate region, where external and dissolved common ion are comparable. A swamping approximation applied blindly at 0.001 molar would materially misstate the root.\n\nSilver chromate showed the opposite stoichiometric sensitivity because the common anion appears to the first power while silver appears squared. In 0.001 molar chromate, solubility fell by a factor of about 3.95. In 0.01 molar chromate, the factor was about 12.4, and in 0.1 molar chromate about 39.2. Those factors are far smaller than the silver chloride suppression at the same anion concentrations. The difference is not a mystery of chromate chemistry alone. It follows from exponents and from the higher pure-water solubility of silver chromate. Stoichiometry controls both the starting point and the response to a shared ion.\n\nActivity correction pushed solubility upward, with size governed mainly by ion charge. At ionic strength 0.01 molar, Davies coefficients were about 0.902 for monovalent ions and 0.662 for divalent ions. Calculated solubility rose by a factor of 1.11 for silver chloride, 1.51 for barium sulfate and calcite, and 1.23 for calcium fluoride, lead iodide, and silver chromate. At ionic strength 0.1 molar, coefficients were about 0.782 and 0.373. Solubility factors became 1.28 for silver chloride, 2.68 for barium sulfate and calcite, and 1.64 for the mixed-charge salts. Divalent-divalent salts are therefore the most sensitive to inert electrolyte.\n\nAt ionic strength 0.5 molar, the Davies estimate gave factors of 1.36 for silver chloride, 3.45 for barium sulfate and calcite, and 1.86 for mixed-charge salts. Those values should be treated as indicative because specific interactions grow important in concentrated solution. Bronsted's specific-interaction idea and Pitzer's framework both warn that charge and ionic strength alone cannot capture every medium [1][2]. Nevertheless, the direction and charge ordering are robust. A salty matrix generally requires higher free-ion concentrations to reach the same activity product, unless complexation or common ions dominate in the opposite direction.\n\nCombining corrections shows why net predictions need both terms. Silver chloride in 0.01 molar chloride has ideal common-ion solubility near eighteen nanomolar. If background ionic strength is also 0.01 molar, Davies coefficients raise the estimate to about twenty-two nanomolar. At ionic strength 0.1 molar with the same chloride level, the estimate rises to about twenty-nine nanomolar. Activity correction does not undo common-ion suppression, which remains hundreds-fold. It does change the residual silver level by tens of percent. For trace analysis or discharge limits, that percentage can matter even when the fold suppression dominates the headline.\n\nPrecipitation thresholds gave a complementary view. With chloride after mixing at 0.005 molar, silver ion needed only 3.6 times ten to the minus eight molar to reach silver chloride saturation in the ideal model. If equal volumes were mixed, the silver solution before mixing would need twice that concentration, 7.2 times ten to the minus eight molar, neglecting activity. With sulfate at 0.0001 molar, barium threshold was 1.1 times ten to the minus six molar. With calcium at 0.01 molar, fluoride threshold for calcium fluoride was 6.24 times ten to the minus five molar. Dilution and fixed-ion level are therefore as important as Ksp in deciding whether a solid appears.\n\nSelective precipitation confirmed the threshold logic. With chloride and chromate each at 0.01 molar, silver chloride saturation required silver near 1.8 times ten to the minus eight molar. Silver chromate saturation required silver near 1.05 times ten to the minus five molar, about five hundred eighty times higher. Silver chloride precipitates first, as Mohr titration requires. The Ksp of silver chromate is smaller, yet its threshold silver concentration is higher at these anion levels. This example should be taught beside the solubility ranking trap. Both errors come from comparing constants without converting them through stoichiometry and actual concentrations.\n\nComparison with complex-matrix modelling sets the boundary of the reference map. Soltani and coauthors needed ionic strength and saturation index to design synthetic urine for struvite studies [3]. Their matrix contains ammonium, magnesium, phosphate species, and pH-dependent speciation, so a binary Ksp calculation would be only one component. Litvinova and coauthors showed that carbonate complexes can dominate rare-earth solubility in alkaline media [4]. Harris and Skoog and coauthors likewise treat activity, complexation, and precipitation as connected analytical topics rather than isolated formulas [7][8]. The present numbers are therefore baseline free-ion values, ready to be embedded in a fuller model.\n\nLimitations follow from the exclusions. Calcite solubility in real water depends on pH and carbon dioxide because carbonate protonates to bicarbonate. Calcium fluoride solubility can rise in acid as fluoride forms hydrofluoric acid. Silver chloride solubility rises in ammonia or concentrated chloride through complex formation, reversing the simple common-ion trend at high ligand levels. Lead iodide can form iodo complexes. Barium sulfate is comparatively well behaved, which is one reason gravimetry favours it. A model that ignores those reactions should not be applied to total dissolved element without a speciation step.\n\nA practical workflow emerges. First, write the dissolution stoichiometry and convert Ksp to molar solubility before ranking salts. Second, list every source of shared ions and solve mass balance exactly when concentrations are comparable. Third, estimate ionic strength and apply at least a Davies correction when divalent ions or salty matrices are present. Fourth, check pH speciation and ligands before equating free-ion solubility with total dissolved element. Fifth, for precipitation on mixing, apply dilution before comparing ion product with Ksp. Those steps convert a memorised constant into a defensible prediction.\n\nThe evidence also clarifies the phrase sparingly soluble. Lead iodide at millimolar solubility and barium sulfate at ten micromolar solubility differ by more than one hundredfold, yet both are called sparingly soluble in teaching. Silver chromate and calcite lie between them. The label hides the quantitative range that decides washing loss, residual concentration, and threshold order. Reporting molar solubility, common-ion condition, and ionic strength replaces the label with usable information. That reporting habit is the main practical outcome of the calculation.\n\nSaturation-index language makes the common-ion results easier to compare across salts. Silver chloride in 0.01 molar chloride at its pure-water solubility would have an ion product about 745 times Ksp, corresponding to a saturation index near plus 2.87 before precipitation or dissolution adjustment. Lead iodide in 0.001 molar iodide at pure-water solubility would exceed Ksp by a much smaller factor, because external iodide adds only modestly to dissolved iodide. The logarithmic scale therefore mirrors suppression factors while compressing their range. It is useful for screening many waters, provided activities rather than raw concentrations are used in salty samples.\n\nThe activity results also explain a counterintuitive washing observation. Adding an inert electrolyte to wash water can increase precipitate loss, even though adding a common-ion electrolyte decreases it. Both are salts, but their ions play opposite roles. One supplies a product ion and drives equilibrium toward solid. The other screens charges, lowers activity coefficients, and allows more solid to dissolve before activities reach Ksp. Laboratory instructions that simply say wash with electrolyte are incomplete. They should name the electrolyte, its concentration, and whether its purpose is common-ion suppression, coagulation, or ionic-strength control.\n\nGravimetric practice balances those effects against peptisation and impurity adsorption. Pure water may dissolve more precipitate and can also disperse colloidal particles through the filter. A dilute common-ion wash suppresses dissolution and helps keep particles coagulated. Too concentrated a wash can contaminate the solid or form complexes, as concentrated chloride does with silver. The optimum is therefore a compromise, not the highest common-ion concentration available. Quantitative solubility factors give one term in that compromise. Particle behaviour, washing volume, temperature, and drying chemistry supply the others."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study quantified how common ions and activity corrections change molar solubility and precipitation thresholds for sparingly soluble salts. The method solved exact mass-balance equations for six salts, applied Davies activity coefficients, and calculated thresholds from adopted solubility products. The results show that solubility product alone does not rank solubility across stoichiometries. Calcium fluoride and silver chromate dissolved more than barium sulfate despite smaller constants. Common anions suppressed solubility by factors from modest values to many thousands, depending on external concentration and pure-water solubility. Therefore stoichiometry, shared-ion concentration, and ionic strength must be stated together.\n\nActivity correction acted in the opposite direction to common-ion suppression. At ionic strength 0.1 molar, calculated solubility rose by a factor of 1.28 for silver chloride, 2.68 for barium sulfate, and 1.64 for calcium fluoride. Divalent-divalent salts showed the largest salt effect because activity coefficients depend on charge squared. Combined examples showed that activity correction does not erase hundreds-fold common-ion suppression, but it can change residual ion levels by tens of percent. Selective precipitation likewise followed threshold concentrations, not Ksp ranking, with silver chloride forming far before silver chromate at equal anion levels.\n\nFuture work should add pH speciation, complex formation, temperature dependence, and Pitzer activity modelling for concentrated matrices. It should also compare free-ion predictions with total dissolved element measurements. Even before those extensions, the reference map gives a clear rule for practice. Convert Ksp through stoichiometry, solve common-ion mass balance, estimate ionic strength, apply dilution on mixing, and check ligands before predicting precipitation. A solid may look like a simple verdict, but its threshold is quantitative. Reporting the conditions behind that threshold turns observation into chemistry.\n\nA novel feature of this reference map is the direct comparison of suppression factors with activity factors for the same salts. That comparison extends separate textbook treatments into one decision scale. It shows where a shared ion dominates by orders of magnitude and where ionic strength merely adjusts the residual level. It also identifies the intermediate region, illustrated by lead iodide, where exact mass balance cannot be replaced by a swamping shortcut. Those distinctions are the difference between a formula recalled and a prediction defended.\n\nFor teaching, the six salts form a compact laboratory of ideas. Barium sulfate shows strong suppression and strong activity sensitivity. Silver chloride shows washing logic and selective precipitation. Calcium fluoride exposes the Ksp ranking trap. Lead iodide exposes approximation failure when dissolved and external ions are comparable. Calcite connects solubility to carbonate speciation, and silver chromate shows threshold order in an indicator system. Together they cover stoichiometry, mass balance, activity, dilution, and selectivity without requiring a complex speciation code. Students who can reproduce the tables can audit larger models rather than merely operate them.\n\nThe numerical anchors are worth retaining. In 0.01 molar common anion, suppression reached about 745-fold for silver chloride, 953-fold for barium sulfate, and 548-fold for calcium fluoride, but only about fourteenfold for lead iodide. At ionic strength 0.1 molar, activity correction raised solubility by factors between 1.28 and 2.68 depending on charge type. Those anchors let a practitioner judge quickly whether a proposed correction is negligible, material, or dominant. They also prevent a salty matrix from being treated as dilute water and a shared ion from being treated as inert background. Precision begins with naming the effect that controls the threshold."
+    }
+  ],
+  "slug": "common-ion-solubility-activity-correction-precipitation-thresholds-salts",
+  "tables": [
+    {
+      "caption": "Table 1. Pure-water and common-anion molar solubilities of six sparingly soluble salts",
+      "rows": [
+        [
+          "Salt",
+          "Ksp",
+          "Pure s mol/L",
+          "s in 0.001 M anion",
+          "s in 0.01 M anion",
+          "s in 0.1 M anion",
+          "Suppression at 0.01 M"
+        ],
+        [
+          "AgCl",
+          "1.8e-10",
+          "1.34e-5",
+          "1.80e-7",
+          "1.80e-8",
+          "1.80e-9",
+          "745"
+        ],
+        [
+          "BaSO4",
+          "1.1e-10",
+          "1.05e-5",
+          "1.10e-7",
+          "1.10e-8",
+          "1.10e-9",
+          "953"
+        ],
+        [
+          "CaF2",
+          "3.9e-11",
+          "2.14e-4",
+          "3.42e-5",
+          "3.90e-7",
+          "3.90e-9",
+          "548"
+        ],
+        [
+          "PbI2",
+          "9.8e-9",
+          "1.35e-3",
+          "1.04e-3",
+          "9.44e-5",
+          "9.80e-7",
+          "14.3"
+        ],
+        [
+          "CaCO3 calcite",
+          "3.3e-9",
+          "5.74e-5",
+          "3.29e-6",
+          "3.30e-7",
+          "3.30e-8",
+          "174"
+        ],
+        [
+          "Ag2CrO4",
+          "1.1e-12",
+          "6.50e-5",
+          "1.64e-5",
+          "5.24e-6",
+          "1.66e-6",
+          "12.4"
+        ]
+      ],
+      "source": "Author exact mass-balance calculation from adopted Ksp values at 25 degrees Celsius"
+    },
+    {
+      "caption": "Table 2. Davies activity-corrected solubility factors at fixed ionic strength",
+      "rows": [
+        [
+          "Salt type",
+          "I = 0.001 M",
+          "I = 0.01 M",
+          "I = 0.1 M",
+          "I = 0.5 M"
+        ],
+        [
+          "AgCl monovalent-monovalent",
+          "1.036",
+          "1.109",
+          "1.279",
+          "1.363"
+        ],
+        [
+          "BaSO4 and CaCO3 divalent-divalent",
+          "1.153",
+          "1.510",
+          "2.680",
+          "3.451"
+        ],
+        [
+          "CaF2, PbI2 and Ag2CrO4 mixed charge",
+          "1.074",
+          "1.229",
+          "1.637",
+          "1.858"
+        ]
+      ],
+      "source": "Author Davies calculation, A = 0.509 at 25 degrees Celsius"
+    }
+  ],
+  "title": "Common-ion suppression versus activity correction: solubility and precipitation thresholds of salts"
+}
