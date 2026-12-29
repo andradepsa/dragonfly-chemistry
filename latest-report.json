@@ -1,6 +1,36 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "nitrate-well-blending-dilution-ratio-uncertainty-margin-baby-formula-audit-chemistry",
+      "title": "Blending Two Wells Below the Nitrate Line: A Dilution Ratio, Uncertainty Margin and Refusal Audit for Infant Formula Water",
+      "discipline": "Chemistry",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-29T12:39:58Z",
+      "published_long": "29 December 2026, 12:39 UTC (GMT)",
+      "abstract": "A household with one nitrate-rich well and one cleaner source often asks a deceptively simple question. How much of each water may enter the bucket used for infant formula? The objective of this article is to audit that blending decision as chemistry, arithmetic and risk control. The method uses a declared invented composite scenario with two wells, seasonal concentration ranges and measurable volume errors. Well A contains 84 milligrams per litre as nitrate ion. Well B contains 12 milligrams per litre on the same reporting basis. A nominal recipe for a 40 milligram per litre target uses 38.89 percent of well A. In a 20 litre batch, that recipe means 7.78 litres from A and 12.22 litres from B. The results show that the nominal recipe is not the safe recipe. Upper seasonal values raise the same mixture to 45.56 milligrams per litre. A recipe designed from upper bounds uses only 31.58 percent of well A. Nitrite can also consume the whole safety margin through a combined ratio rule. The conclusion is that blending is defensible only with current tests, a margin below the guideline, microbiological clearance and a written refusal rule. The contribution is a transferable ledger that separates dilution arithmetic from permission to drink.",
+      "keywords": [
+        "nitrate in well water",
+        "blending ratio",
+        "infant formula",
+        "uncertainty margin",
+        "combined nitrate nitrite ratio",
+        "refusal rule"
+      ],
+      "code": "xNSP7dRAHFbU"
+    }
+  ],
   "rejected": [
+    {
+      "file": "benzene-to-bromobenzene-bromine-with-iron-iii-bromide-catalyst-route-selectivity-and-yield.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published '1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate' (abstract similarity 0.67, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: benzene-to-bromobenzene-bromine-with-iron-iii-bromide-catalyst-route-selectivity-and-yield | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published '1-pentanol-conversion-to-pentanal-using-pyridinium-chlorochromate' (abstract similarity 0.67, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
     {
       "file": "oyster-depuration-forty-four-hour-microplastic-fast-slow-compartment-audit-chemistry.json",
       "reasons": [
@@ -12,14 +42,23 @@
       "reasons": [
         "already published as Dragonfly-J0wFCHJQbV3Y; redundant inbox copy removed"
       ]
+    },
+    {
+      "file": "starch-based-biodegradable-packaging-films-examined-through-plasticiser-glycerol-moisture-sensitivit.json",
+      "reasons": [
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: starch-based-biodegradable-packaging-films-examined-through-plasticiser-glycerol-moisture-sensitivit | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95033,
+  "batch_inbox_bytes": 238357,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-xNSP7dRAHFbU"
+  ]
 }

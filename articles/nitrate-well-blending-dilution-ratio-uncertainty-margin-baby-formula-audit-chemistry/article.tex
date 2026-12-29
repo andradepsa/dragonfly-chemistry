@@ -1,0 +1,259 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-xNSP7dRAHFbU
+% Published: 29 December 2026, 12:39 UTC (GMT) (2026-12-29T12:39:58Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Blending Two Wells Below the Nitrate Line: A Dilution Ratio, Uncertainty Margin and Refusal Audit for Infant Formula Water},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={nitrate in well water, blending ratio, infant formula, uncertainty margin, combined nitrate nitrite ratio, refusal rule}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Blending Two Wells Below the Nitrate Line: A Dilution Ratio, Uncertainty Margin and Refusal Audit for Infant Formula Water\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 12:39 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A household with one nitrate-rich well and one cleaner source often asks a deceptively simple question. How much of each water may enter the bucket used for infant formula? The objective of this article is to audit that blending decision as chemistry, arithmetic and risk control. The method uses a declared invented composite scenario with two wells, seasonal concentration ranges and measurable volume errors. Well A contains 84 milligrams per litre as nitrate ion. Well B contains 12 milligrams per litre on the same reporting basis. A nominal recipe for a 40 milligram per litre target uses 38.89 percent of well A. In a 20 litre batch, that recipe means 7.78 litres from A and 12.22 litres from B. The results show that the nominal recipe is not the safe recipe. Upper seasonal values raise the same mixture to 45.56 milligrams per litre. A recipe designed from upper bounds uses only 31.58 percent of well A. Nitrite can also consume the whole safety margin through a combined ratio rule. The conclusion is that blending is defensible only with current tests, a margin below the guideline, microbiological clearance and a written refusal rule. The contribution is a transferable ledger that separates dilution arithmetic from permission to drink.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} nitrate in well water, blending ratio, infant formula, uncertainty margin, combined nitrate nitrite ratio, refusal rule}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-xNSP7dRAHFbU} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/nitrate-well-blending-dilution-ratio-uncertainty-margin-baby-formula-audit-chemistry/})\\[3pt]
+\textbf{Published:} 29 December 2026, 12:39 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Blending Two Wells Below the Nitrate Line: A Dilution Ratio, Uncertainty Margin and Refusal Audit for Infant Formula Water. Dragonfly Journal of Chemistry. Published 29 December 2026, 12:39 UTC (GMT). \texttt{Dragonfly-xNSP7dRAHFbU}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A bucket can hide a chemical decision. One well stands near a corral and tests high for nitrate. Another source, farther from animals and fertiliser, tests much lower. Mixing the two waters looks like common sense. The mixture certainly contains less nitrate than the stronger well alone. Yet a lower concentration is not automatically a safe concentration. Somebody must state the target, the proportions and the margin for error. Somebody must also decide when blending should stop altogether. This article examines that decision for water used to prepare infant formula \cite{ref1}\cite{ref2}.
+
+The health reason for caution is specific rather than vague. Nitrate itself is converted in the body partly to nitrite. Nitrite can oxidise the iron centre of haemoglobin. The resulting methaemoglobin carries oxygen poorly. Young bottle-fed infants are the sensitive group behind the guideline value \cite{ref1}. Reviews describe the same pathway and the historical basis of the limit \cite{ref2}\cite{ref3}. That history matters because a household recipe is not a toxicology experiment. The recipe must respect a protective line drawn for the most vulnerable drinker \cite{ref1}\cite{ref3}.
+
+The World Health Organization guideline is 50 milligrams per litre as nitrate ion \cite{ref1}. The same concentration equals about 11.3 milligrams per litre as nitrogen. Confusing those two reporting bases changes the apparent answer by a factor near 4.43. A laboratory report therefore has to be read before any jug is filled. A value of 19 as nitrogen is not lower than a value of 50 as nitrate. Converted properly, 19 as nitrogen corresponds to roughly 84 as nitrate ion \cite{ref1}\cite{ref2}. Unit discipline is the first safety device in the whole procedure.
+
+A second caution comes from the clinical literature itself. Infant methaemoglobinaemia is not explained by nitrate alone in every reported case. Infection, inflammation and endogenous nitric oxide production may act as cofactors \cite{ref4}. That complexity does not license exceeding the guideline. It instead warns against treating one number as a complete diagnosis. A blending ledger can control exposure concentration. It cannot certify that a particular infant faces no risk. The distinction keeps the chemistry honest and the advice bounded \cite{ref4}.
+
+A third caution concerns what travels with nitrate in rural groundwater. Wells affected by manure or wastewater may also carry faecal microbes. Field studies have found nitrate and microbial contamination sharing agricultural and hydrogeological risk factors \cite{ref5}. Diluting nitrate does not disinfect water. A blend that passes a nitrate calculation can still fail microbiologically. Boiling, meanwhile, does not remove nitrate and can concentrate it as water evaporates. Each contaminant therefore needs its own control and its own evidence \cite{ref5}\cite{ref6}.
+
+The new approach proposed here is a refusal-aware blending ledger. Ordinary dilution arithmetic asks which fraction reaches a chosen target. The ledger asks four harder questions before granting permission. What happens at the upper end of the seasonal range? What happens when the measuring jug is filled carelessly? What happens when nitrite is present beside nitrate? What happens when the cleaner source cannot supply the required volume? A recipe that survives those questions earns a narrow, conditional approval. A recipe that fails any one of them is refused or redesigned.
+
+The declared invented composite scenario is deliberately plain. Well A has a nominal nitrate concentration of 84 milligrams per litre as nitrate ion. Its declared seasonal range runs from 76 to 92, with a stress value of 110. Well B has a nominal concentration of 12 milligrams per litre. Its declared range runs from 8 to 16, with a stress value of 20. No real well was sampled for this article. No infant drank any mixture described here. Every input is stated so that each calculation can be checked by hand.
+
+The household demand in the scenario also has two tiers. Drinking and formula preparation need 20 litres per day. A wider potable demand reaches 120 litres per day. The cleaner source can reliably provide 60 litres per day. Those three numbers create a genuine allocation problem. A recipe that works for one bucket may fail for the whole house. Prioritising formula water then becomes a chemical and ethical choice. The ledger makes that priority explicit instead of hiding it inside an average.
+
+Three targets organise the analysis. The first target is the guideline value of 50 milligrams per litre \cite{ref1}. The second target is 44.3, equivalent to 10 milligrams per litre as nitrogen. The third target is an internal operating value of 40. The internal value is not presented as a new health standard. It is a margin chosen to absorb variation, measurement error and nitrite. Whether 40 is enough margin is exactly what the audit tests.
+
+The contribution of this article is methodological rather than clinical. It converts a folk practice, mixing strong and weak water, into an auditable procedure. The procedure has inputs, equations, stress cases and stopping rules. It also identifies claims that blending can never support. Blending does not remove nitrate mass from the property. Blending does not repair a contaminated aquifer. Blending does not replace source protection, treatment or a safer supply. Those limits are part of the result, not an apology after it \cite{ref2}\cite{ref6}.
+
+A neighbouring family might copy the recipe without copying the evidence. That social copying is a predictable hazard of simple instructions. Two wells on adjacent properties can differ sharply in depth and construction. Their nitrate concentrations can therefore follow different seasonal patterns \cite{ref6}\cite{ref7}. A shared recipe card must carry the names of the tested sources. It must also carry an expiry condition tied to retesting. Otherwise a locally valid calculation becomes regional folklore within one season. The ledger format resists that drift by binding numbers to dated evidence \cite{ref6}.
+
+\section{Theoretical Background}
+Nitrate is a small, soluble and persistent anion in many groundwaters. It moves readily with infiltrating water because soils retain it weakly. Fertiliser, manure, septic effluent and mineralised soil nitrogen can all supply it. Once below the root zone, nitrate may travel for years before reaching a well screen. Reviews link rising groundwater nitrate mainly to agricultural nitrogen inputs \cite{ref2}. The ion therefore records land use as much as it records present weather \cite{ref2}\cite{ref5}.
+
+The nitrogen cycle explains why a corral matters chemically. Urea and organic nitrogen in manure are transformed by microbes. Ammonium forms first under many soil conditions. Nitrifying bacteria then oxidise ammonium through nitrite to nitrate. Rain can carry that nitrate downward before plants recover it. A well near the source may intercept the resulting plume. Distance, depth, fractures and pumping rate decide how strong the signal becomes \cite{ref5}\cite{ref6}.
+
+Seasonality complicates any single laboratory result. Recharge can dilute an aquifer or flush stored nitrate into it. High-frequency monitoring has shown rapid concentration changes during recharge events \cite{ref7}. The direction of change depends on the contrast between recharge water and resident groundwater. A rural well may rise while a neighbouring urban well falls. One annual sample can therefore miss the week that matters. A blending recipe built on one value inherits that blind spot \cite{ref7}.
+
+Long residence times add a second temporal problem. Nitrate entering an unconfined aquifer may persist while nitrogen inputs continue. Brazilian modelling of an urban aquifer estimated restoration times of several years \cite{ref8}. A household cannot wait for aquifer recovery before feeding an infant today. Short-term exposure control and long-term source control must run together. Blending belongs only to the first of those two tasks. Source protection belongs to the second and remains indispensable \cite{ref8}.
+
+The toxicological background begins with reduction of nitrate to nitrite. Bacteria in the mouth and gut perform part of that conversion. Nitrite then reacts with haemoglobin to form methaemoglobin. Infants under six months have immature reducing systems and higher gastric pH. Those features increase susceptibility during the formula-feeding period \cite{ref1}\cite{ref3}. The guideline value was set to protect that sensitive subgroup \cite{ref1}. Protecting the subgroup also protects the wider population in ordinary circumstances \cite{ref1}.
+
+Epidemiology beyond methaemoglobinaemia is more contested. Reviews report associations with colorectal cancer, thyroid disease and neural tube defects. The strength and causality of those associations remain under study \cite{ref2}. A household audit should not exaggerate that evidence. Neither should it use uncertainty as a reason for careless exposure. The prudent response is a margin below the established guideline. That margin costs cleaner water, which is why its size must be justified \cite{ref2}.
+
+The combined nitrate and nitrite rule deserves separate attention. The guideline approach adds each concentration divided by its own guideline value. The sum should not exceed one \cite{ref1}. Nitrite has a guideline of 3 milligrams per litre as nitrite ion. A seemingly small nitrite concentration can therefore consume much margin. At 40 nitrate and 0.6 nitrite, the ratios are 0.80 and 0.20. Their sum is exactly 1.00, leaving no room for variation \cite{ref1}. A nitrate-only recipe would call that water comfortable. The combined ledger calls it borderline.
+
+Treatment alternatives clarify what blending is and is not. Ion exchange can remove nitrate by exchanging it for another anion. Reverse osmosis can reject nitrate across a membrane under pressure. Biological denitrification converts nitrate toward nitrogen gas. Electrodialysis moves ions through selective membranes in an electric field \cite{ref9}. Each technology creates costs, maintenance duties or residual streams. Blending creates none of those, but it also destroys no nitrate. It merely redistributes concentration between uses and containers \cite{ref9}.
+
+Utility practice shows that blending itself is not exotic. Treatment plants sometimes blend treated and untreated streams to meet a target. A reviewed case combined reverse osmosis with blending for nitrate control \cite{ref9}. The household version lacks continuous analysers, alarms and trained operators. That absence changes the required safety margin. A plant can correct a drifting blend within hours. A family may repeat a wrong recipe for weeks. Simplicity at home must therefore be paired with conservatism \cite{ref9}.
+
+Measurement quality sets the floor for every later calculation. Standard spectrometric methods determine nitrate through a coloured reaction product \cite{ref10}. Interferences, calibration and sample handling still affect the reported value. A colour-strip estimate near a decision line is weaker evidence than a laboratory result. The audit consequently treats concentrations as ranges, not sacred points. That treatment follows ordinary uncertainty practice in analytical chemistry \cite{ref11}. A result without an uncertainty statement is incomplete for decision-making \cite{ref11}.
+
+Uncertainty has at least three distinct layers here. Analytical uncertainty comes from the laboratory method itself. Temporal uncertainty comes from seasonal and recharge-driven change \cite{ref7}. Operational uncertainty comes from jugs, buckets, memory and haste. Adding those layers into one vague safety factor hides their remedies. Better sampling reduces the first layer. Seasonal testing reduces the second. Marked containers and written recipes reduce the third. The ledger keeps the layers separate so each can be attacked directly \cite{ref11}.
+
+A final theoretical point concerns mass conservation. Mixing 7.78 litres at 84 with 12.22 litres at 12 gives 20 litres at 40. The nitrate mass in the bucket is 800 milligrams. The strong portion contributed about 653 milligrams of that total. The weak portion contributed about 147 milligrams. Nothing vanished during mixing. Calling the result purified water would be chemically false. Calling it diluted water with a stated concentration is exact \cite{ref10}\cite{ref11}.
+
+Population burden discussions add one more restraint. Linking illness counts directly to nitrate concentrations has proved difficult \cite{ref12}. Exposure assessment and cofactors complicate attribution at population scale. That difficulty does not weaken the case for meeting the guideline. It weakens only exaggerated claims about cases prevented by one bucket. The present audit therefore promises concentration control, not disease accounting. Its success criterion is a defensible mixture under stated conditions \cite{ref12}.
+
+Well construction mediates between land surface and drinking glass. A shallow dug well can receive rapid infiltration after storms. A deeper drilled well may draw older water from a confined layer. Casing depth and grouting decide which pathways dominate during pumping \cite{ref5}\cite{ref6}. Two sources with identical nitrate today may diverge after the next recharge. Their construction records therefore belong in the blending file. Chemistry measured at the tap is the outcome of that hidden plumbing. Ignoring construction treats a dynamic system as a pair of fixed bottles \cite{ref6}\cite{ref7}.
+
+\section{Approach}
+The approach begins by fixing the reporting basis. Every concentration in the scenario is expressed as nitrate ion. The conversion factor to nitrogen basis is 0.226 milligrams as nitrogen per milligram as nitrate \cite{ref1}. Well A at 84 as nitrate equals 18.98 as nitrogen. Well B at 12 as nitrate equals 2.71 as nitrogen. The internal target of 40 equals 9.04 as nitrogen. Those conversions are reported once and then set aside. Mixing bases midway through a recipe is treated as a fatal error \cite{ref1}\cite{ref2}.
+
+The core equation is a two-source mass balance. Let f be the volume fraction taken from well A. Let the remaining fraction, one minus f, come from well B. The blended concentration equals f multiplied by the A concentration. It then adds the B fraction multiplied by the B concentration. Solving that equation gives f from the target and the two source values. The algebra is elementary, which is precisely its value. A caregiver, teacher or health agent can verify it without software \cite{ref11}.
+
+For the nominal values and a target of 40, the calculation is transparent. The numerator is 40 minus 12, giving 28. The denominator is 84 minus 12, giving 72. The fraction from A is therefore 28 divided by 72, or 0.3889. A 20 litre batch needs 7.78 litres from A. The same batch needs 12.22 litres from B. Rounding those volumes to 7.8 and 12.2 changes the result negligibly. Rounding to 8 and 12 raises the concentration to 40.8 \cite{ref11}.
+
+The audit then repeats the calculation for other targets. A target of 50 allows 52.78 percent from well A. A target of 44.3 allows 44.86 percent from well A. A target of 35 allows 31.94 percent from well A. A target of 30 allows exactly 25 percent from well A. Each stricter target consumes more of the cleaner source. That consumption is the real price of margin. Table 1 records the corresponding volumes for a 20 litre batch.
+
+Nominal recipes are next exposed to seasonal stress. The recipe fraction stays fixed at 0.3889. Source concentrations move to their declared upper values. Well A rises to 92 while well B rises to 16. The blended concentration becomes 45.56 milligrams per litre. That value remains below the guideline of 50 \cite{ref1}. It exceeds the internal target by 5.56, however. It also exceeds the 44.3 line equivalent to 10 as nitrogen \cite{ref2}. A nominal success has become a marginal pass.
+
+A harsher stress case tests failure rather than comfort. Well A reaches 110 during a recharge flush. Well B stays at its nominal 12. The fixed recipe then produces 50.11 milligrams per litre. The guideline is crossed by a small but decisive amount \cite{ref1}. If B also rises to 20, the mixture reaches 55.00. Those cases are declared stress constructions, not predictions. Their role is to reveal how little headroom the nominal recipe owns \cite{ref7}.
+
+The safer design method reverses the calculation. Instead of inserting nominal source values, it inserts upper bounds. The design question becomes which fraction keeps the worst declared case at target. For an internal target of 40, the numerator is 40 minus 16. The denominator is 92 minus 16, giving 76. The fraction from A falls to 24 divided by 76, or 0.3158. A 20 litre batch then uses 6.32 litres from A. It uses 13.68 litres from B, about 1.46 litres more than before.
+
+That extra cleaner water buys measurable protection. At nominal source values, the safer recipe produces 34.74 milligrams per litre. At upper seasonal values, it produces exactly 40.00 by construction. At the stress pair of 110 and 20, it produces 48.42. Even that harsh pair remains below the guideline value \cite{ref1}. The safer recipe is therefore robust across the declared envelope. Its weakness is supply, not arithmetic. It needs more of the scarce clean source every day.
+
+Volume error receives its own sensitivity test. The derivative of concentration with respect to f equals the source contrast. Here that contrast is 72 milligrams per litre per unit fraction. Each extra percentage point from A adds 0.72 milligrams per litre. Pouring 8.5 litres of A and 11.5 litres of B gives 42.6. Pouring 7.0 litres of A and 13.0 litres of B gives 37.2. A marked jug is thus a chemical instrument, not kitchen decoration \cite{ref11}.
+
+Nitrite enters the approach as a separate gate. The combined ratio adds nitrate over 50 and nitrite over 3 \cite{ref1}. Suppose the blend reaches 40 nitrate with 0.6 nitrite. The combined ratio equals 1.00 exactly. Suppose seasonal drift lifts nitrate to 44 with the same nitrite. The ratio becomes 1.08 and the gate fails. The recipe must then use less of A or stop entirely. Nitrite testing is therefore mandatory before blending begins \cite{ref1}\cite{ref3}.
+
+Microbiology forms another independent gate. Both sources need current faecal indicator testing before household blending. Studies of private wells show nitrate and microbes can share contamination pathways \cite{ref5}. Rainfall can change microbial risk faster than nitrate concentration \cite{ref6}. A clear appearance and pleasant taste prove nothing about bacteria. Disinfection, where advised by health authorities, must follow its own protocol. The nitrate ledger never overrides a microbial failure \cite{ref5}\cite{ref6}.
+
+Supply feasibility completes the approach. The safer recipe needs 68.42 percent of its volume from B. For 20 litres of formula and drinking water, B must supply 13.68 litres. That demand fits inside the reliable 60 litres per day. For 120 litres of wider potable demand, B must supply 82.11 litres. That demand exceeds the reliable supply by 22.11 litres. The ledger therefore approves priority use and refuses whole-house blending. Scarcity is allocated openly rather than discovered at the tap.
+
+Four refusal rules summarise the method. Refuse blending when either source lacks a current nitrate result. Refuse blending when nitrite pushes the combined ratio above one \cite{ref1}. Refuse blending when microbial testing fails or is absent. Refuse blending when the clean source cannot meet the priority demand. A fifth rule governs change over time. Any new test outside the declared range voids the recipe until recalculation \cite{ref7}\cite{ref11}.
+
+A worked daily routine makes the method concrete. The caregiver fills the marked container with 6.3 litres from well A. Clean water from well B then brings the total to 20 litres. The small rounding from 6.32 to 6.3 slightly favours safety. The container is labelled with the date and recipe version. Any leftover mixture is discarded rather than topped up blindly. Topping up would mix batches of unknown age and proportion. A fresh batch preserves the connection between recipe and result \cite{ref11}.
+
+\section{Development and Discussion}
+The first result is a ranking of recipes by honesty. A recipe aimed exactly at 50 has no margin at all. It uses 10.56 litres of A in every 20 litre batch. Any upward drift in either source crosses the guideline immediately \cite{ref1}. Such a recipe should never be written on a kitchen wall. A recipe aimed at 44.3 keeps a modest buffer. It uses 8.97 litres of A and 11.03 litres of B. Seasonal upper values would still push that mixture to about 50.09. Even the nitrogen-basis line is therefore fragile under drift \cite{ref2}\cite{ref7}.
+
+The nominal 40 recipe performs better but remains conditional. It survives the declared seasonal upper pair at 45.56. That outcome stays below the guideline yet breaks the internal target. A family told to expect 40 would actually serve about 46. The discrepancy is not a rounding issue. It is the predictable consequence of designing from average inputs. Designing from averages guarantees frequent exceedance of the design value. Water safety deserves a design point near the bad end of the range \cite{ref11}.
+
+The upper-bound recipe changes the meaning of the target. Its 40 is a ceiling across the declared seasonal envelope. Ordinary days then produce roughly 35 milligrams per litre. That lower ordinary exposure is a benefit, not wasted effort. It also leaves room for jug error and modest nitrite. The price is 1.46 extra litres of clean water per batch. Across a month of daily batches, the extra demand reaches about 44 litres. Margin can thus be budgeted like any other household resource.
+
+Dose arithmetic shows why the margin matters for a small infant. Consider a declared intake of 0.8 litres of formula water per day. Consider a body mass of 5 kilograms for illustration only. At 84 milligrams per litre, intake equals 13.44 milligrams per kilogram daily. At 50, the same calculation gives 8.00. At 40, it gives 6.40, and at 35 it gives 5.60. Those figures are exposure illustrations, not toxicity thresholds. They show the proportional benefit of each recipe step \cite{ref1}\cite{ref3}.
+
+The same proportionality exposes a common misunderstanding. Halving the volume of strong water does not halve the final concentration. The clean source still contributes its own nitrate load. Moving from 52.78 percent A to 38.89 percent A cuts concentration from 50 to 40. That is a reduction of one fifth, not one quarter. Moving further to 31.58 percent A gives about 34.74 at nominal inputs. Each additional litre of clean water buys a smaller absolute improvement. Diminishing returns are built into the mass balance \cite{ref11}.
+
+Table 2 gathers the stress outcomes in one place. Its central lesson is asymmetry between the two recipes. The nominal recipe fails the guideline under the harsh stress pair. The upper-bound recipe survives that same pair at 48.42. Neither recipe survives every imaginable contamination event. A spill, a broken well seal or a flooded corral changes the problem class. At that point the correct response is suspension and retesting. No fraction printed in advance can absorb an unbounded source term \cite{ref5}\cite{ref6}.
+
+Nitrite can overturn an otherwise satisfactory table. A blend at 40 nitrate looks safe against the single guideline \cite{ref1}. Adding 0.6 nitrite brings the combined ratio to exactly one. Seasonal drift to 44 nitrate then breaks the combined rule. The upper-bound recipe at nominal inputs gives about 34.74 nitrate. With 0.6 nitrite, its combined ratio is about 0.89. That remaining margin is precisely what the extra clean water purchased. Nitrite measurement therefore belongs on the same report as nitrate \cite{ref1}\cite{ref3}.
+
+Microbial findings can overturn the table even faster. A well influenced by manure may deliver pathogens during recharge \cite{ref5}. Rainfall has been identified as a key contamination risk factor in private wells \cite{ref6}. Blending two waters can spread microbes from one source into every bottle. Dilution reduces concentration but does not guarantee an infectious dose is avoided. For an infant, that uncertainty is unacceptable without testing. The ledger consequently treats microbial clearance as a precondition, not a bonus \cite{ref5}\cite{ref6}.
+
+Supply allocation produces the sharpest practical decision. Priority demand of 20 litres needs 13.68 litres from B. That leaves 46.32 litres of reliable clean supply for other uses. Whole-house potable demand of 120 litres needs 82.11 litres from B. The shortfall is 22.11 litres every day. Stretching the recipe to cover the shortfall would raise the A fraction. Raising the A fraction would surrender the margin that justified blending. The honest answer is priority allocation plus a search for treatment or supply \cite{ref9}.
+
+Treatment comparison then becomes a planning question rather than a slogan. Ion exchange could treat the strong well directly, with regeneration duties \cite{ref9}. Reverse osmosis could treat a smaller drinking-water stream, with reject water to manage \cite{ref9}. A new protected source could remove the dilemma at its root. Each option needs local costing, maintenance capacity and waste disposal. Blending buys time while those options are assessed. Blending should carry an expiry date so that temporary dilution does not become permanent neglect \cite{ref8}\cite{ref9}.
+
+Communication design is part of the chemistry in a household setting. The recipe should be written as volumes, not only as percentages. Percentages invite mental arithmetic under time pressure. Marked lines on a dedicated container remove that burden. Colour coding can separate formula water from general household water. The written card should state the test dates and the refusal rules. A recipe without dates silently claims that groundwater never changes \cite{ref7}\cite{ref11}.
+
+Retesting frequency follows from the observed variability, not from habit. A first characterisation should cover wet and dry seasons. Recharge events deserve targeted sampling after heavy rain \cite{ref7}. Any change in animal numbers, fertiliser use or septic condition triggers review. A rising trend in either source shrinks the allowed A fraction. The ledger should be recalculated whenever a new result arrives. Yesterday permission expires when today evidence contradicts it \cite{ref7}\cite{ref11}.
+
+Several claims must be refused even when the arithmetic passes. The blend must not be called purified, treated or nitrate-free. The strong well must not be called safe because its water is diluted. The clean source must not be assumed clean forever. The infant must not be promised freedom from methaemoglobinaemia \cite{ref4}. Population benefits must not be invented from one household calculation \cite{ref12}. Precise language is a safety feature because families act on words. Overclaiming converts a bounded control measure into false assurance \cite{ref4}\cite{ref12}.
+
+The approach also transfers beyond this single scenario. Any two-source dilution problem has the same structure. Examples include blending for hardness, salinity or fluoride where guidelines apply. The transferable elements are upper-bound design and explicit refusal gates. The non-transferable elements are the health values and contaminant behaviour. Each new contaminant needs its own guideline, chemistry and co-contaminant checks. Copying the fraction without copying the reasoning would repeat the original error \cite{ref9}\cite{ref11}.
+
+Limitations of the present audit are clear. The scenario is invented and declared, so its numbers prove method rather than field performance. Real wells need sampling design, chain of custody and accredited analysis \cite{ref10}. Real households need medical and public-health advice beyond a chemistry ledger. Hydrogeology may connect the two sources in ways the scenario excludes. Pumping the clean source harder could draw the plume toward it. That feedback would erode the very contrast blending depends upon \cite{ref5}\cite{ref8}.
+
+A field version of the ledger would add three records. The first record is a dated table of source concentrations with methods \cite{ref10}. The second record is a daily volume log for the priority container. The third record is a decision log showing recalculations and refusals. Those records turn memory into evidence. They also let a health agent audit the practice in minutes. Without records, even a correct recipe becomes unverifiable folklore \cite{ref11}.
+
+The strongest argument for the ledger is its treatment of failure. Ordinary advice often says to mix the waters and hope for the best. The ledger states in advance which evidence ends the practice. Failure is therefore a planned branch, not a surprise. That planning protects the infant and the caregiver alike. It also protects trust in scientific advice when conditions change. A method that knows when to refuse deserves more confidence than one that always approves \cite{ref1}\cite{ref11}.
+
+Equity deserves explicit treatment inside the allocation decision. Reserving clean water for formula preparation can burden other household members. Adults may then drink stronger water or carry water from farther away. That burden should be acknowledged rather than romanticised as sacrifice. Public-health support, treatment subsidies or a communal safe source can reduce it. A ledger that only optimises concentration misses the social cost. Recording who receives the clean fraction makes the tradeoff visible. Visibility is the first step toward a fairer long-term supply \cite{ref2}\cite{ref9}.
+
+\section{Conclusion}
+Blending a nitrate-rich well with a cleaner source is simple arithmetic with serious conditions. The nominal recipe for 40 milligrams per litre uses 38.89 percent strong water. Seasonal upper values push that mixture to 45.56. A harsher stress case crosses the guideline value of 50 \cite{ref1}. Designing from upper bounds lowers the strong fraction to 31.58 percent. That recipe holds the declared seasonal ceiling at 40. It also survives the harsh stress pair at 48.42.
+
+The extra clean water required is modest for priority use. A 20 litre batch needs 13.68 litres from the cleaner source. Whole-house blending at 120 litres would need 82.11 litres. The reliable clean supply of 60 litres cannot support that demand. Priority allocation for drinking and formula water is therefore the defensible scope. Wider use requires treatment, another source or source protection \cite{ref8}\cite{ref9}.
+
+Nitrite and microbes stand outside the dilution fraction. Nitrite can consume the entire combined-ratio margin at modest concentrations \cite{ref1}. Faecal contamination can accompany nitrate in agricultural groundwater \cite{ref5}\cite{ref6}. Either finding can veto a mixture that passes nitrate arithmetic alone. Current testing of both sources is consequently non-negotiable. Retesting after recharge and land-use change keeps permission honest \cite{ref7}.
+
+The contribution of this article is a refusal-aware ledger for a common household practice. Its new approach replaces average-based recipes with upper-bound design. It prices safety margin in litres of clean water. It separates analytical, seasonal and operational uncertainty \cite{ref11}. It states stopping rules before the first bucket is mixed. Those features convert folk dilution into an auditable chemical decision.
+
+No blend should be described as purified water. Nitrate mass is conserved during mixing, and the aquifer remains contaminated. Blending is a temporary exposure control with an expiry condition. Treatment, protected sources and manure management address the underlying problem \cite{ref2}\cite{ref9}. Used within those limits, the ledger offers families a clear and checkable procedure. Used beyond them, the same arithmetic becomes a false promise. The difference lies in evidence, margin and the willingness to refuse.
+
+Three numbers summarise the audit for a busy reader. Thirty-eight point eight nine percent is the nominal strong-water fraction. Thirty-one point five eight percent is the upper-bound design fraction. Thirteen point six eight litres is the clean-water cost per priority batch. Those numbers travel together or not at all. Quoting the fraction without its seasonal envelope invites misuse. Quoting the cost without the priority scope invites false economy. The complete sentence is the smallest safe unit of advice \cite{ref11}.
+
+Future field work could test the ledger under real sampling conditions. Paired seasonal samples would replace the declared ranges used here. Microbial and nitrite results would exercise the refusal gates directly \cite{ref1}\cite{ref5}. Volume logs would reveal whether marked containers survive daily routine. Such a study would measure practice, not only concentration. Until then, the present contribution remains a theoretical audit with checkable arithmetic. Its value lies in making assumptions visible before water reaches an infant.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented blending recipes for a 20 litre batch, well A at 84 and well B at 12 milligrams per litre as nitrate ion. Source: Declared invented composite scenario computed in this article; no well was sampled.}\begin{tabularx}{\linewidth}{>{\hsize=1.298\hsize\raggedright\arraybackslash}X>{\hsize=0.934\hsize\raggedright\arraybackslash}X>{\hsize=0.917\hsize\raggedright\arraybackslash}X>{\hsize=0.917\hsize\raggedright\arraybackslash}X>{\hsize=0.934\hsize\raggedright\arraybackslash}X}\toprule Target (mg per litre as nitrate) & Fraction from well A & Well A volume (L) & Well B volume (L) & Reading \\ 50.0 guideline & 0.5278 & 10.56 & 9.44 & No margin at all \\ 44.3 nitrogen-basis line & 0.4486 & 8.97 & 11.03 & Fragile under drift \\ 40.0 internal target & 0.3889 & 7.78 & 12.22 & Nominal recipe \\ 35.0 stricter target & 0.3194 & 6.39 & 13.61 & More clean water \\ 30.0 strictest shown & 0.2500 & 5.00 & 15.00 & Quarter strong water \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Stress audit comparing the nominal recipe with the upper-bound recipe under declared seasonal and stress concentrations. Source: Declared invented composite scenario computed in this article; stress values are constructions, not measurements.}\begin{tabularx}{\linewidth}{>{\hsize=0.935\hsize\raggedright\arraybackslash}X>{\hsize=0.984\hsize\raggedright\arraybackslash}X>{\hsize=0.984\hsize\raggedright\arraybackslash}X>{\hsize=0.984\hsize\raggedright\arraybackslash}X>{\hsize=1.112\hsize\raggedright\arraybackslash}X}\toprule Case & Well A (mg per litre) & Well B (mg per litre) & Nominal recipe result & Upper-bound recipe result \\ Nominal inputs & 84 & 12 & 40.00 & 34.74 \\ Seasonal upper pair & 92 & 16 & 45.56 & 40.00 \\ Recharge stress & 110 & 12 & 50.11 & 42.95 \\ Harsh stress pair & 110 & 20 & 55.00 & 48.42 \\ Seasonal lower pair & 76 & 8 & 34.44 & 29.47 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Mass balance: C_blend = f x C_A + (1 - f) x C_B, where f is the volume fraction from well A\end{equation}
+\begin{equation}Recipe fraction: f = (C_target - C_B) / (C_A - C_B) = (40 - 12) / (84 - 12) = 0.3889\end{equation}
+\begin{equation}Upper-bound design: f_safe = (40 - 16) / (92 - 16) = 24 / 76 = 0.3158\end{equation}
+\begin{equation}Reporting conversion: mg per litre as nitrogen = 0.226 x mg per litre as nitrate ion, so 84 as nitrate = 18.98 as nitrogen\end{equation}
+\begin{equation}Combined ratio: C_nitrate / 50 + C_nitrite / 3 must not exceed 1; at 40 and 0.6 the sum is 0.80 + 0.20 = 1.00\end{equation}
+\begin{equation}Sensitivity: dC_blend / df = C_A - C_B = 72 mg per litre per unit fraction, so one extra percentage point from A adds 0.72 mg per litre\end{equation}
+\begin{equation}Illustrative intake: dose = C x V / m = 40 x 0.8 / 5 = 6.40 mg per kilogram per day as nitrate\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; all well concentrations, demands and stress values are invented declared composite teaching constructions, and no water was sampled or consumed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} World Health Organization (2022). Nitrate and nitrite: chemical fact sheet, Guidelines for Drinking-water Quality. \textit{World Health Organization}. \url{https://cdn.who.int/media/docs/default-source/wash-documents/water-safety-and-quality/chemical-fact-sheets-2022/nitrate-and-nitrite-fact-sheet-2022.pdf}
+\bibitem{ref2} Ward, M. H.; Jones, R. R.; Brender, J. D.; de Kok, T. M.; Weyer, P. J.; Nolan, B. T.; Villanueva, C. M.; van Breda, S. G. (2018). Drinking Water Nitrate and Human Health: An Updated Review. \textit{International Journal of Environmental Research and Public Health, MDPI}. \url{https://doi.org/10.3390/ijerph15071557}
+\bibitem{ref3} Fan, A. M.; Steinberg, V. E. (1996). Health implications of nitrate and nitrite in drinking water: an update on methemoglobinemia occurrence and reproductive and developmental toxicity. \textit{Regulatory Toxicology and Pharmacology, Elsevier}. \url{https://doi.org/10.1006/rtph.1996.0006}
+\bibitem{ref4} Avery, A. A. (1999). Infantile methemoglobinemia: reexamining the role of drinking water nitrates. \textit{Environmental Health Perspectives}. \url{https://doi.org/10.1289/ehp.99107583}
+\bibitem{ref5} Borchardt, M. A.; Stokdyk, J. P.; Kieke, B. A.; Muldoon, M. A.; Spencer, S. K.; Firnstahl, A. D.; Bonness, D.; Hunt, R. J.; Burch, T. R. (2021). Sources and Risk Factors for Nitrate and Microbial Contamination of Private Household Wells in the Fractured Dolomite Aquifer of Northeastern Wisconsin. \textit{Environmental Health Perspectives}. \url{https://doi.org/10.1289/EHP7813}
+\bibitem{ref6} Stokdyk, J. P.; Firnstahl, A. D.; Bradbury, K. R.; Muldoon, M. A.; Kieke, B. A.; Borchardt, M. A. (2025). Sources and risk factors for nitrate, pathogens, and fecal contamination of private wells in rural southwestern Wisconsin, USA. \textit{Water Research, Elsevier}. \url{https://doi.org/10.1016/j.watres.2025.123202}
+\bibitem{ref7} Opsahl, S. P.; Musgrove, M.; Slattery, R. N. (2017). New insights into nitrate dynamics in a karst groundwater system gained from in situ high-frequency optical sensor measurements. \textit{Journal of Hydrology, Elsevier}. \url{https://doi.org/10.1016/j.jhydrol.2016.12.038}
+\bibitem{ref8} Campos, B. C. S.; Lucena, L. R. F.; Alves, R. S. (2024). The occurrence of nitrate and its depuration perspective in the scenario of an urban unconfined aquifer with variable recharge, northeastern Brazil. \textit{Northeast Geosciences Journal}. \url{https://doi.org/10.21680/2447-3359.2024v10n2ID36699}
+\bibitem{ref9} Matei, A.; Racoviteanu, G. (2021). Review of the technologies for nitrates removal from water intended for human consumption. \textit{IOP Conference Series: Earth and Environmental Science, IOP Publishing}. \url{https://doi.org/10.1088/1755-1315/664/1/012024}
+\bibitem{ref10} International Organization for Standardization (1988). ISO 7890-3:1988 Water quality - Determination of nitrate - Part 3: Spectrometric method using sulfosalicylic acid. \textit{International Organization for Standardization}. \url{https://www.iso.org/standard/14842.html}
+\bibitem{ref11} Ellison, S. L. R.; Williams, A. (eds.) (2012). Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition. \textit{Eurachem/CITAC}. \url{https://www.eurachem.org/index.php/publications/guides/quam}
+\bibitem{ref12} Fewtrell, L. (2004). Drinking-water nitrate, methemoglobinemia, and global burden of disease: a discussion. \textit{Environmental Health Perspectives}. \url{https://doi.org/10.1289/ehp.7216}
+\end{thebibliography}
+\end{document}
