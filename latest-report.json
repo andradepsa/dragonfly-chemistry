@@ -1,51 +1,43 @@
 {
   "approved": [
     {
-      "slug": "burette-drainage-wait-film-retention-titre-bias-audit-chemistry",
-      "title": "Thirty Seconds on the Wall: A Burette Drainage Wait and Film Retention Titre Bias Audit",
+      "slug": "hydrogel-swelling-behaviour-of-polyacrylamide-networks-across-salt-concentration-gradients",
+      "title": "Hydrogel swelling behaviour of polyacrylamide networks across salt concentration gradients",
       "discipline": "Chemistry",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T16:24:29Z",
-      "published_long": "29 December 2026, 16:24 UTC (GMT)",
-      "abstract": "A burette titre is read from two meniscus positions, but wall film can make that difference overstate the volume delivered. The objective of this article is to audit the drainage waiting time effect quantitatively. The method uses a declared invented composite scenario and Jeffreys draining film scaling. A fifty millilitre burette delivers twenty five millilitres of water like titrant. Effective film age combines waiting time with half the delivery duration. Excess film is measured against a thirty second waiting reference. The results show strong dependence on delivery history. Fast ten second delivery with five second waiting gives zero point one three nine millilitres excess. Slow one hundred eighty second delivery gives only zero point zero one one millilitres. Longer titres increase relative film bias despite larger volume. The conclusion is that waiting rules must match burette class and delivery pace. Consistent procedure removes most bias, while repetition alone cannot remove a shared systematic procedural bias.",
+      "published_at": "2026-12-23T18:44:00Z",
+      "published_long": "23 December 2026, 18:44 UTC (GMT)",
+      "abstract": "The objective is to examine hydrogel swelling behaviour of polyacrylamide networks across salt concentration gradients, treating Flory Rehner network elasticity balance and ion osmotic pressure driving water uptake as one connected chemical system rather than isolated steps. The method compares gel permeation chromatography sizing, rheological viscosity profiling and operating records against polymerisation temperature across 20 to 280 degrees Celsius, with hydrogel swelling and polyacrylamide network tracked throughout. Result patterns show crosslink density limiting swelling ratios governs how far osmotic pressure can advance before salt screening of charged gel groups limits progress in routine practice. Evidence from resin manufacturing plants indicates that disciplined control of initiator or catalyst loading protects crosslink density better than late corrective campaigns. The conclusion is that mechanism, measurement and operating margins must be managed together, because hydrogel swelling responds to polymerisation temperature while polyacrylamide network sets the practical limit. A novel contribution is a priority order linking hydrogel swelling, polyacrylamide network, osmotic pressure and crosslink density to measurable checkpoints for routine practice. Attention also falls on Flory Rehner network elasticity balance, crosslink density limiting swelling ratios and initiator or catalyst loading, whose behaviour explains much variation between otherwise similar installations and batches.",
       "keywords": [
-        "burette drainage",
-        "waiting time",
-        "film retention",
-        "titre bias",
-        "volumetric calibration",
-        "measurement uncertainty"
+        "hydrogel swelling",
+        "polyacrylamide network",
+        "osmotic pressure",
+        "crosslink density"
       ],
-      "code": "AuwctL46SCPD"
+      "code": "hWiVBsx9BX7p",
+      "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "starch-blend-compostable-bag-glycerol-leaching-mass-loss-mineralization-audit-chemistry.json",
+      "file": "honey-crystallising-in-the-jar-as-glucose-separates-from-fructose-syrup.json",
       "reasons": [
-        "theme already published or too similar to published 'biodegradable-polymer-compostable-bag-landfill-review' title 'Biodegradable Polymer Compostable Bag in an Ordinary Landfill: A Review' (title word overlap 43%/16%, must be under 40%; shared words: ['bag', 'compostable', 'landfill']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'honey-crystallising-in-the-jar-glucose-supersaturation-nucleation' title 'Why Honey Crystallises in the Jar: Glucose Supersaturation, Nucleation, Sugar Ratios, Temperature and Controlled Setting' (title word overlap 43%/19%, must be under 40%; shared words: ['glucose', 'honey', 'jar']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: starch-blend-compostable-bag-glycerol-leaching-mass-loss-mineralization-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'biodegradable-polymer-compostable-bag-landfill-review' title 'Biodegradable Polymer Compostable Bag in an Ordinary Landfill: A Review' (title word overlap 43%/16%, must be under 40%; shared words: ['bag', 'compostable', 'landfill']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sugar-crystal-stick-jar-wall-competing-nucleation-mass-partition-audit-chemistry.json",
-      "reasons": [
-        "theme already published or too similar to published 'sugar-crystals-stick-saturated-syrup-nucleation-growth-chemistry-review' title 'Sugar crystals on a stick: saturated syrup, nucleation, growth and crystal quality' (title word overlap 67%/35%, must be under 40%; shared words: ['crystals', 'nucleation', 'saturated', 'stick', 'sugar', 'syrup']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sugar-crystal-stick-jar-wall-competing-nucleation-mass-partition-audit-chemistry | discipline: Chemistry | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'sugar-crystals-stick-saturated-syrup-nucleation-growth-chemistry-review' title 'Sugar crystals on a stick: saturated syrup, nucleation, growth and crystal quality' (title word overlap 67%/35%, must be under 40%; shared words: ['crystals', 'nucleation', 'saturated', 'stick', 'sugar', 'syrup']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: honey-crystallising-in-the-jar-as-glucose-separates-from-fructose-syrup | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'honey-crystallising-in-the-jar-glucose-supersaturation-nucleation' title 'Why Honey Crystallises in the Jar: Glucose Supersaturation, Nucleation, Sugar Ratios, Temperature and Controlled Setting' (title word overlap 43%/19%, must be under 40%; shared words: ['glucose', 'honey', 'jar']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 143082,
+  "batch_inbox_bytes": 102589,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AuwctL46SCPD"
+    "Dragonfly-hWiVBsx9BX7p"
   ]
 }
