@@ -1,0 +1,236 @@
+{
+  "abstract": "Objective: This study examines how Raoult's law predicts vapour-pressure lowering in aqueous solutions and where that prediction must be replaced by water activity and osmotic coefficients. Method: Ideal mole-fraction calculations were compared with the practical osmotic-coefficient definition for non-electrolyte and one-to-one electrolyte scenarios from 0.1 to 6 mol per kilogram at 25 degrees Celsius, using a pure-water vapour pressure of 3.169 kilopascals. Results: For an ideal non-electrolyte, water mole fraction falls to 0.9823 at 1 molal and 0.9025 at 6 molal, lowering vapour pressure to 3.113 and 2.860 kilopascals respectively. The same mole-fraction model implies an osmotic coefficient below one that drifts downward with molality, showing that two common definitions of ideality do not coincide at high concentration. Electrolyte dissociation and ion interactions change water activity far more strongly than solute mole fraction alone suggests. Conclusion: Raoult's law remains the correct dilute reference and the conceptual root of colligative properties, but concentrated solutions require activity-based quantities measured or modelled for the specific solute. The contribution is a numerical bridge between textbook mole fractions, measurable vapour pressure, and the osmotic coefficients used in food, brine, and environmental chemistry.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physical chemistry",
+    "Solution thermodynamics",
+    "Aquatic chemistry"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the comparison, performed the thermodynamic calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All equations, molalities, scenarios, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational thermodynamics investigation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "p_w=a_w p_w^{*},\\qquad a_w=\\gamma_w x_w,\\qquad x_w=\\frac{55.508}{55.508+\\nu m}",
+    "\\ln a_w=-\\phi\\,\\nu m M_w,\\qquad \\phi=-\\frac{55.508\\ln a_w}{\\nu m},\\qquad \\mu_w=\\mu_w^{*}+RT\\ln a_w"
+  ],
+  "keywords": [
+    "Raoult's law",
+    "water activity",
+    "vapour pressure lowering",
+    "osmotic coefficient",
+    "colligative properties"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:50:00Z",
+  "references": [
+    {
+      "authors": "Blandamer, Mike J.; Engberts, Jan B. F. N.; Gleeson, Peter T.; Reis, Joao Carlos R.",
+      "database": "royal society of chemistry",
+      "doi": "10.1039/b400473f",
+      "source": "Chemical Society Reviews",
+      "title": "Activity of water in aqueous systems; a frequently neglected property",
+      "url": "https://doi.org/10.1039/b400473f",
+      "year": 2005
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Maneffa, Andrew J.; Stenner, Richard; Matharu, Avtar S.; Clark, James H.; Matubayasi, Nobuyuki; Shimizu, Seishi",
+      "database": "elsevier",
+      "doi": "10.1016/j.foodchem.2017.06.046",
+      "source": "Food Chemistry",
+      "title": "Water activity in liquid food systems: a molecular scale interpretation",
+      "url": "https://doi.org/10.1016/j.foodchem.2017.06.046",
+      "year": 2017
+    },
+    {
+      "authors": "Pitzer, Kenneth S.",
+      "database": "acs publications",
+      "doi": "10.1021/j100621a026",
+      "source": "Journal of Physical Chemistry",
+      "title": "Thermodynamics of electrolytes I: theoretical basis and general equations",
+      "url": "https://doi.org/10.1021/j100621a026",
+      "year": 1973
+    },
+    {
+      "authors": "Sahu, Jyoti",
+      "database": "elsevier",
+      "doi": "10.1016/j.dib.2018.05.037",
+      "source": "Data in Brief",
+      "title": "Data on primary hydration characteristics of aqueous electrolytes",
+      "url": "https://doi.org/10.1016/j.dib.2018.05.037",
+      "year": 2018
+    },
+    {
+      "authors": "Millero, Frank J.",
+      "database": "springer",
+      "doi": "10.1007/s10498-008-9053-0",
+      "source": "Aquatic Geochemistry",
+      "title": "Thermodynamic and kinetic properties of natural brines",
+      "url": "https://doi.org/10.1007/s10498-008-9053-0",
+      "year": 2009
+    },
+    {
+      "authors": "Zuorro, Antonio",
+      "database": "doaj",
+      "doi": "10.3390/ijms222011044",
+      "source": "International Journal of Molecular Sciences",
+      "title": "Water activity prediction in sugar and polyol systems using theoretical molecular descriptors",
+      "url": "https://doi.org/10.3390/ijms222011044",
+      "year": 2021
+    },
+    {
+      "authors": "Silva, Ruberlan Gomes da; Seckler, Marcelo; Rocha, Sonia Denise Ferreira",
+      "database": "elsevier",
+      "doi": "10.1016/j.jmrt.2016.05.006",
+      "source": "Journal of Materials Research and Technology",
+      "title": "Thermodynamic modeling of phases equilibrium in aqueous systems to recover potassium chloride from natural brines",
+      "url": "https://doi.org/10.1016/j.jmrt.2016.05.006",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Dissolve sugar in water and the solution becomes reluctant to evaporate. Dissolve salt and the reluctance grows stronger still, strong enough that a saturated salt solution can hold the humidity of a closed container at a fixed value and that salted food resists microbial growth. Behind these familiar observations sits one of the oldest quantitative laws of solution chemistry. Raoult's law states that the vapour pressure of a solvent above an ideal solution equals its mole fraction multiplied by the vapour pressure of the pure solvent. The law is simple, but the question of when it stops being sufficient is not, and that question is the problem addressed here [1][2].\n\nThe difficulty is that two different languages describe the same phenomenon. Textbook treatments speak of mole fractions and ideal solutions. Food science, brine engineering, and electrolyte thermodynamics speak of water activity and osmotic coefficients, quantities defined so that deviations from a chosen reference state can be measured, tabulated, and modelled [1][3][4]. Students who meet both languages often assume they are interchangeable. They are not, except in the dilute limit. At high molality, an ideal mole-fraction solution does not have an osmotic coefficient of exactly one, and a solution with osmotic coefficient one does not have water activity exactly equal to its mole fraction. Confusing the two references produces errors that grow precisely where concentrated solutions matter most [1][2].\n\nThis study therefore asks three connected questions. First, how large is the vapour-pressure lowering that Raoult's law predicts across a realistic molality range for a non-electrolyte in water? Second, how does that prediction translate into the osmotic-coefficient language used for electrolytes and concentrated systems? Third, what changes when the solute dissociates, as sodium chloride does, so that one mole of formula units produces roughly two moles of particles while ion interactions simultaneously pull the system away from ideality [4][5][6]? Answering these questions numerically, on a single consistent basis, is the objective of the paper.\n\nThe practical stakes are broad. Water activity governs whether bacteria and fungi can grow in food, how quickly a product dries or absorbs moisture, and how texture changes during storage [3][7]. In natural brines and evaporite systems, activity models decide which salts crystallise, in what order, and at what composition, with direct consequences for potassium recovery and desalination [8][6]. In the atmosphere, the vapour pressure above a salt droplet controls whether it grows or shrinks as humidity changes. In each setting, a few percent error in water activity is not a rounding issue; it can move a system across a growth threshold, a crystallisation boundary, or a deliquescence point [1][8].\n\nThe contribution of this work is a transparent numerical bridge between the textbook and specialist descriptions. Rather than presenting Raoult's law as either universally true or obsolete, the analysis shows exactly where the mole-fraction picture and the osmotic-coefficient picture diverge, and by how much. That divergence is a novel emphasis for a teaching-level treatment, because it is usually hidden by restricting examples to dilute solutions where every definition agrees. Extending the calculation to 6 molal, near the saturation molality of sodium chloride, exposes the definitional gap and motivates the activity models that electrolyte thermodynamics developed to close it [4][6].\n\nA further aim is to connect vapour-pressure lowering to the other colligative properties without treating them as separate memorised formulas. Boiling-point elevation, freezing-point depression, and osmotic pressure all follow from the lowering of the solvent chemical potential that vapour-pressure measurements detect directly [2]. When water activity is known, each property can be estimated from the same quantity. When only mole fraction is known, each estimate inherits the ideal-solution assumption. Seeing the four properties as four readings of one thermodynamic change is the conceptual advance that the numerical tables are meant to support.\n\nA historical note sharpens the problem. Raoult's nineteenth-century measurements were made at concentrations that modern textbooks would call concentrated, several moles of solute per hundred moles of water, because dilute effects were too small to measure with the apparatus available. The law that emerged was therefore tested where deviations are already visible, and its approximate character was understood early. Later teaching simplified the story into a dilute-limit rule, which is correct but incomplete. Returning to concentrated solutions with modern activity concepts recovers the original experimental situation and shows why the specialist literature never abandoned the corrections [1][2].\n\nConsider also the humble humidity-control chamber. A saturated salt solution with excess solid maintains a nearly constant relative humidity because evaporation or condensation changes the amount of solid, not the composition of the saturated liquid. The fixed humidity is the water activity of that saturated solution, a number that must be measured or modelled for each salt and temperature. No mole-fraction calculation predicts it reliably, because saturation molalities are high and interactions are strong. The chamber works precisely because nature enforces the activity, whether or not the user can calculate it from first principles [1][6].\n\nThe same reasoning applies to drying. A wet material loses water to air whose relative humidity is below the material's water activity, gains water when the inequality reverses, and rests at equality. Process design therefore needs activity as a function of moisture content and temperature, the sorption isotherm, rather than a single Raoult estimate. Sugars, salts, and polymers each produce characteristic isotherms, and molecular descriptor models now help predict them for food ingredients [3][7]. The ideal law supplies the reference frame; the isotherm supplies the engineering truth.\n\nOne more motivation deserves mention: sustainability. Concentrating, drying, crystallising, and desalinating all move water against its activity gradient, and the energy cost of each operation is set by how far activity has fallen. Better activity prediction therefore translates into lower energy demand in food processing, mineral recovery, and water treatment. A clear account of Raoult's law, its limits, and its modern replacements is not only a thermodynamic exercise; it is part of the quantitative literacy that efficient separation processes require [3][6][8]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Raoult's law follows from equality of chemical potential between liquid solvent and its vapour. For an ideal solution, the chemical potential of water is lowered by RT ln x_w, where x_w is the water mole fraction, and the equilibrium vapour pressure falls in the same proportion [2]. The derivation assumes that mixing is random, that solute and solvent molecules interact equivalently, and that the vapour behaves ideally. Real solutions violate these assumptions to varying degrees, so the mole fraction is replaced by activity: vapour pressure equals water activity multiplied by the pure-water vapour pressure, and activity equals mole fraction multiplied by an activity coefficient that absorbs the nonideality [1][2].\n\nWater activity, usually written a_w, is therefore both a thermodynamic quantity and a directly measurable humidity ratio. A solution with a_w equal to 0.90 is in equilibrium with air at ninety percent relative humidity at the same temperature. That operational meaning explains its dominance in food science, where the relevant question is often whether water can leave or enter a product and whether microorganisms can use it [3][7]. Molecular interpretations have moved beyond the older picture of bound and free water, emphasising solute-solute interactions and the statistical mechanics of mixtures, but the measured activity remains the quantity that predicts exchange with the surroundings [3].\n\nThe practical osmotic coefficient, phi, connects activity to molality. It is defined so that ln a_w equals minus phi times nu times molality times the molar mass of water in kilograms per mole, where nu is the number of ions per formula unit. For a sufficiently dilute solution, phi approaches one. For concentrated electrolytes, phi departs from one in solute-specific ways that reflect electrostatic interactions, hydration, and short-range forces [4][5]. Pitzer's equations represent those departures with virial-like interaction parameters fitted to osmotic and activity data, allowing prediction across concentration and, with temperature-dependent parameters, across temperature as well [4][6].\n\nA subtle point follows from the definitions. If a non-electrolyte solution obeyed Raoult's law exactly at all molalities, so that a_w equalled x_w, then substituting the mole fraction into the osmotic-coefficient definition would not give phi equal to one except in the dilute limit. The reason is algebraic: mole fraction is a ratio involving 55.508 moles of water per kilogram, while the osmotic definition is built on the logarithm of activity divided by molality. The two references coincide to first order in molality and drift apart at higher order. Neither definition is wrong; they encode different choices of what counts as ideal. Recognising the drift prevents the mistaken conclusion that a measured phi below one necessarily proves attractive solute interactions of a particular size [1][2].\n\nElectrolytes add dissociation to the picture. Sodium chloride at 1 molal supplies approximately two moles of ions per kilogram of water, so a naive particle-counting mole fraction already predicts a much larger lowering than a non-electrolyte at the same formula-unit molality. Ion interactions then modify the result further, and the osmotic coefficient captures the net effect in a single measured or modelled number [4][5]. Hydration, ion pairing, and the dielectric response of water all contribute, which is why osmotic coefficients differ among salts of the same charge type and why databases of electrolyte properties remain essential for brine calculations [8][5][6].\n\nColligative properties inherit these distinctions. Freezing-point depression and boiling-point elevation are proportional to solute particle molality only in the dilute ideal limit, with proportionality constants set by the solvent. Osmotic pressure likewise follows the van't Hoff relation only when activity can be replaced by concentration. In concentrated solutions, each property is better computed from water activity or from a model, such as the Pitzer equations, that reproduces activity consistently [2][4][6]. The vapour-pressure route is conceptually primary because it measures activity almost directly, through the humidity above the solution, without requiring a membrane, a freezing curve, or a boiling measurement [1].\n\nTemperature complicates every quantity in the discussion. Pure-water vapour pressure rises steeply with temperature, activity coefficients shift, and osmotic coefficients carry their own temperature dependence through enthalpies of dilution [6]. A water activity quoted without temperature is therefore incomplete, and a humidity-control salt that performs well at room temperature may drift in a hot warehouse or a cold store. The present calculations fix temperature at 25 degrees Celsius to isolate the concentration effect, but the framework extends naturally: replace the pure-water vapour pressure, use phi at the temperature of interest, and the same equations apply [1][8].\n\nThe Gibbs-Duhem relation ties solvent and solute activities together, so a model cannot adjust one without constraining the other. This constraint is what makes osmotic data so valuable: measuring water activity across molality determines, by integration, the solute activity coefficient on a consistent basis. Electrolyte thermodynamics exploits that link systematically, fitting interaction parameters to osmotic coefficients and then predicting mean activity coefficients, solubilities, and phase boundaries from the same parameter set [4][8][6]. A model that fits vapour pressure but violates Gibbs-Duhem consistency would fail elsewhere, which is why parameter databases are curated as thermodynamic systems rather than collections of curves.\n\nHydration language requires care in this context. Ions and polar solutes organise nearby water, and hydration numbers extracted from osmotic data can summarise that organisation usefully [5]. But water activity itself does not count bound molecules; it measures the chemical potential of water in the whole solution. Two solutions with similar hydration numbers can show different activities if solute-solute interactions differ, and molecular interpretations of food systems emphasise exactly those interactions [3]. Treating activity as a free-water fraction is therefore a metaphor that can mislead when used quantitatively.\n\nThe choice of concentration scale also matters more than is usually admitted. Molality counts solute per kilogram of solvent and suits osmotic definitions. Mole fraction counts particles among all particles and suits Raoult's law. Molarity counts per litre of solution and shifts with temperature and density. Converting among them at high concentration requires density data and careful bookkeeping of dissociation. Many apparent disagreements between reported activities trace back to scale confusion rather than measurement error, especially when electrolyte formula units and ions are interchanged. Stating the basis, as the method section does, is part of the result [1][4].\n\nIsopiestic measurement illustrates how activity data are earned experimentally. Solutions of unknown and reference solutes share a vapour space until their water activities equalise, and the compositions at equilibrium reveal the unknown activity from the reference value. The method is slow and exacting, which is why reliable osmotic coefficients represent decades of accumulated laboratory work. Modern dew-point and vapour-pressure instruments are faster, but they still measure the same equilibrium humidity that Raoult's law first connected to composition. Every database entry behind a Pitzer parameter set ultimately rests on such equilibration, however indirect the fitting path becomes [1][5].\n\nMembrane osmometry approaches from the opposite side, measuring the pressure needed to stop solvent flow into the solution. That pressure is related to the logarithm of water activity, so osmotic and vapour-pressure routes must agree when both are done well. Their agreement is a strong consistency test for activity models. Disagreement usually signals membrane leakage of solute, temperature gradients, or composition drift rather than a failure of thermodynamics. Seeing the two routes as one quantity measured twice reinforces why colligative properties belong in a single chapter rather than four separate ones [2][8]."
+    },
+    {
+      "title": "Method",
+      "text": "The method was a deterministic thermodynamic calculation on a stated basis, designed so that every number could be checked by hand. The solvent was water at 25 degrees Celsius, with pure-water vapour pressure taken as 3.169 kilopascals and 55.508 moles of water per kilogram. Molality, rather than molarity, was the concentration variable because it is temperature-independent and because osmotic coefficients are tabulated on that basis [1][4]. Molalities of 0.1, 0.5, 1, 2, 4, and 6 mol per kilogram spanned the range from dilute solution to near saturation for sodium chloride, while remaining attainable for very soluble non-electrolytes such as sugars and polyols [3][7].\n\nFor the ideal non-electrolyte case, water mole fraction was computed as 55.508 divided by the sum of 55.508 and molality. Raoult's law then gave vapour pressure as mole fraction multiplied by 3.169 kilopascals, and vapour-pressure lowering as the difference from the pure value. The implied osmotic coefficient was calculated by inserting the ideal activity, equal to mole fraction, into the practical definition with nu equal to one. This last step is the diagnostic heart of the study: it reveals what phi would have to be if the mole-fraction model were exact, exposing the definitional drift discussed in the theoretical background [1][2].\n\nTwo osmotic-coefficient scenarios were then computed directly from the activity definition. The first represented a non-electrolyte with phi fixed at 1.00 and nu equal to one, the reference case in which activity falls exponentially with molality. The second represented a one-to-one electrolyte with phi fixed at 0.93 and nu equal to two, a value chosen to illustrate the magnitude typical of sodium chloride near moderate molality without claiming to reproduce its full concentration dependence [4][5][6]. Holding phi constant is a deliberate simplification. Real osmotic coefficients vary with molality, and the study states that variation explicitly rather than fitting a specific salt and implying generality the data would not support [8][5].\n\nChecks were applied at each stage. At zero molality, mole fraction, activity, and vapour pressure ratio all returned exactly one. In the dilute limit, the implied osmotic coefficient approached one from below, as the algebra requires. The electrolyte scenario always produced lower water activity than the non-electrolyte scenario at the same formula-unit molality, reflecting dissociation. Magnitudes were compared with the known behaviour of saturated sodium chloride, whose water activity near room temperature is about 0.75, confirming that the 6 molal electrolyte scenario value of 0.818 sits plausibly above the saturated limit once the real rise of phi at high molality is remembered [6].\n\nThe analysis excluded volatile solutes, for which total vapour pressure includes a solute contribution and Raoult's law must be applied component by component. It also excluded mixed electrolytes, where Pitzer mixing terms become necessary, and temperature variation, which would require temperature-dependent parameters [4][8]. These exclusions keep the comparison legible. They also define the boundary of the conclusions: the tables quantify the ideal reference and the definitional translation, while prediction for a specific concentrated brine, food, or atmospheric droplet still requires measured activities or a fitted model for that system [3][8][6].\n\nRounding followed the precision of the inputs. Mole fractions and activities are reported to four or five significant figures, vapour pressures to three decimal places in kilopascals, and osmotic coefficients to three decimal places. Underlying arithmetic retained full precision. No parameter was fitted to data, and no experimental claim is made. The procedure is best understood as an audit of definitions with numbers attached, which is the appropriate method when the research question concerns how two established descriptions of the same phenomenon relate to each other [1][2].\n\nAn additional comparison converted the activity scenarios into equilibrium relative humidity, which is simply one hundred times water activity. This translation was included because humidity is the form in which food, storage, and atmospheric applications usually encounter the quantity. A water activity of 0.8746, for example, is reported in the discussion as equilibrium with air near eighty-seven percent relative humidity. The conversion adds no new physics, but it prevents a common misreading in which small numerical differences in activity are dismissed although they correspond to several percentage points of humidity [3][7].\n\nUncertainty was treated by sensitivity rather than by formal propagation, because the inputs are definitions and stated scenarios rather than measurements. Changing the pure-water vapour pressure within its accepted uncertainty scales all vapour pressures proportionally and leaves activities unchanged. Changing phi by 0.01 at 6 molal for a one-to-one electrolyte changes ln a_w by about 0.0022, or activity by roughly two tenths of one percent, showing that high-molality predictions are sensitive to parameter quality. That sensitivity justifies the extensive experimental programmes behind electrolyte databases and the care taken in fitting them [4][5][6].\n\nA final methodological safeguard was dimensional and limiting-case auditing of every equation before numbers were generated. Mole fraction is dimensionless and bounded between zero and one, activity inherits those bounds for the systems considered, and the osmotic coefficient is dimensionless with a dilute limit of one. Vapour pressure carries pressure units throughout, and lowering is reported as a difference in the same units rather than as a percentage alone. These checks sound elementary, yet scale and unit confusion is a documented source of error when molality, molarity, and mole fraction are interchanged in concentrated-solution work. Auditing definitions before arithmetic is the cheapest error control available in a computational study [1][2].\n\nReproducibility was prioritised over sophistication throughout. Every table entry follows from the printed equations and the stated constants, with no hidden fitting, interpolation, or proprietary database. A reader who obtains a different value has either used a different temperature, a different concentration basis, or a different definition of ideality, and the text identifies each of those choices explicitly so the discrepancy can be located rather than debated."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 shows that vapour-pressure lowering by an ideal non-electrolyte is small until molality becomes substantial. At 0.1 molal, water mole fraction is 0.99820 and vapour pressure falls by only 0.006 kilopascals, a change of about two tenths of one percent. At 1 molal, mole fraction is 0.98230 and the lowering reaches 0.056 kilopascals. At 6 molal, mole fraction falls to 0.90245 and vapour pressure to 2.860 kilopascals, a lowering of 0.309 kilopascals or nearly ten percent. The progression explains why colligative measurements demand concentrated solutions or sensitive instruments: the effect that governs humidity exchange is barely visible in dilute solution and decisive in concentrated solution [1][2].\n\nThe implied osmotic coefficient column carries the conceptual result. If Raoult's law held exactly for the non-electrolyte, phi would fall from 0.999 at 0.1 molal to 0.991 at 1 molal and 0.950 at 6 molal. An analyst who assumed that phi equal to one defines ideality would misread this drift as evidence of specific interactions. Conversely, a solution engineered to have phi exactly one at 6 molal would have water activity 0.8975 from Table 2, slightly below the mole-fraction value of 0.9025. The difference is small in absolute terms but systematic, and it grows with molality in a predictable direction. Definitional clarity is therefore not pedantry; it determines what a measured deviation means [1][4].\n\nTable 2 shows the much larger effect of dissociation. At 1 molal, the non-electrolyte scenario gives water activity 0.9822, while the electrolyte scenario with phi 0.93 and nu 2 gives 0.9671. At 4 molal, the values are 0.9305 and 0.8746 respectively. At 6 molal, they are 0.8975 and 0.8179. A salt solution thus equilibrates with substantially drier air than a sugar solution of the same formula-unit molality, which is why salts are effective preservatives and humidity buffers at concentrations where sugars must be used far more heavily. The comparison also shows why particle counting alone is insufficient: phi below one partly offsets dissociation, and its real variation with molality reshapes the curve for each salt [4][5][6].\n\nFor food systems, these numbers map onto microbial and textural thresholds. Many bacteria require water activity above roughly 0.90, while yeasts and moulds tolerate lower values, so moving a product from 0.95 toward 0.85 changes its spoilage ecology fundamentally [3][7]. Table 2 indicates that a non-electrolyte must reach several molal to achieve such values, consistent with the high sugar content of jams and syrups, whereas electrolytes achieve them at lower formula-unit molality, consistent with salted and cured products. Molecular models that predict water activity from solute descriptors extend this reasoning to mixtures, where several solutes contribute jointly and simple addition of mole fractions fails [7].\n\nFor brines, the same activity values control evaporation and crystallisation. As a brine concentrates, water activity falls, evaporation slows, and eventually a salt reaches saturation and precipitates, changing the composition path of the remaining liquid [8][6]. Potassium recovery from natural brines depends on modelling these equilibria across mixed salts, which is why Pitzer-type models with fitted interaction parameters are used rather than Raoult's law [8]. The present ideal calculations cannot replace those models, but they explain what the models are correcting: dissociation, interactions, and the definitional gap between mole fraction and osmotic coefficient, all growing with concentration [4][6].\n\nThe results also clarify a common laboratory observation. A solution prepared at exactly 1 molal does not generally show the textbook freezing-point depression or osmotic pressure computed from particle counting, and the discrepancy is not experimental error. It is the expected consequence of activity coefficients and osmotic coefficients departing from their dilute limits [2][5]. Reporting the measured colligative property together with the activity or phi that reproduces it is more informative than reporting a van't Hoff factor as if it were a fixed property of the solute. The factor varies with concentration because the underlying interactions do [4][5].\n\nLimitations must be stated plainly. Holding phi constant in Table 2 is an illustration, not a prediction for sodium chloride across the full range, since its real osmotic coefficient dips and then rises above one at high molality [6]. Sugars and polyols likewise show solute-specific activities that molecular descriptors help predict [7]. Volatile solutes, mixed electrolytes, and temperature changes all require extensions beyond the present basis [8]. None of these limitations weakens the central finding, because the definitional drift in Table 1 is algebraic and the dissociation effect in Table 2 is structural. They do mean that design calculations for a real product or brine must insert measured or modelled activities for that system.\n\nA practical workflow follows. Use Raoult's law for dilute estimates, teaching, and order-of-magnitude checks. Switch to water activity as soon as humidity exchange, microbial stability, or crystallisation is the question. Obtain phi or activity from data or a fitted model for concentrated electrolytes, stating temperature and molality basis. When comparing literature values, confirm whether ideality means mole fraction or unit osmotic coefficient before interpreting a deviation. Those four habits prevent most of the confusion that the tables expose, and they connect the oldest law of solutions to the modern thermodynamics built upon it [1][4][6].\n\nThe humidity translation makes the electrolyte advantage vivid. At 2 molal, the non-electrolyte scenario equilibrates near ninety-six percent relative humidity, a value at which many microorganisms thrive, while the electrolyte scenario sits near ninety-four percent. At 4 molal the values separate to about ninety-three and eighty-seven percent. A formulator choosing between sugar and salt for water-activity control is therefore choosing between very different mass fractions, flavours, and nutritional profiles to reach the same thermodynamic target. Models that predict activity from molecular descriptors help screen such choices before pilot trials, especially for sugar and polyol mixtures [7].\n\nAtmospheric droplets illustrate the same physics at microscopic scale. A dry salt particle exposed to rising humidity remains solid until the deliquescence point, then takes up water and becomes a droplet whose activity matches the ambient humidity. As humidity rises further, the droplet dilutes along its activity curve. Cloud condensation nuclei activate through a related balance between solute lowering of vapour pressure and curvature raising it. In each case the controlling quantity is the activity of the droplet solution at its actual, often high, molality, which is why electrolyte activity models matter far beyond the laboratory bench [1][6].\n\nThe definitional drift also warns against overinterpreting van't Hoff factors. If an electrolyte shows an apparent factor below two at moderate molality, part of the shortfall is interaction physics captured by phi, and part is the algebraic difference between mole-fraction and osmotic references. Separating those parts requires stating the reference explicitly. Textbooks that present the factor as a simple measure of dissociation invite the inference that undissociated pairs must explain every shortfall. Ion pairing does occur in some systems, but the activity framework shows that a shortfall is expected even without invoking a specific paired species [2][4][5].\n\nFor teaching, the tables suggest a two-step presentation. First, compute the Raoult prediction and admire its simplicity. Second, ask what osmotic coefficient that prediction implies, and watch ideality split into two definitions as molality rises. Students then meet water activity not as an extra formula but as the measurable quantity that resolves the split. That sequence preserves the historical law, motivates the modern correction, and prepares learners for food, brine, and environmental applications where activity is the working variable [1][3][8].\n\nA numerical example ties the properties together. For the electrolyte scenario at 1 molal, water activity 0.9671 corresponds to an osmotic pressure of roughly forty-five bar at room temperature when the standard logarithmic relation is applied, a pressure no ordinary membrane device treats casually. The same activity implies a freezing-point depression near three and a half degrees and a boiling-point elevation near one degree, using the familiar solvent constants as approximations. These are large, easily measured effects, yet the vapour-pressure lowering behind them is only about three percent. Logarithms and solvent constants amplify a modest activity change into dramatic colligative readings, which is why each property needs its own calibration care [2].\n\nThe example also shows why reverse osmosis is energy-intensive. Desalination must apply pressure exceeding the osmotic pressure of seawater, whose water activity is near 0.98, and the required pressure rises as recovery concentrates the remaining brine and lowers its activity further. Activity models for mixed brines therefore sit inside the design calculations of desalination plants, salt works, and mineral recovery circuits. Raoult's law gives the intuition that dissolved salt holds water back; Pitzer-type models give the numbers that size pumps and predict scaling [6][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Raoult's law predicts that an ideal non-electrolyte lowers the vapour pressure of water from 3.169 kilopascals to 3.113 at 1 molal and 2.860 at 6 molal, with water mole fraction falling to 0.9823 and 0.9025 respectively. Translating that ideal behaviour into osmotic-coefficient language yields phi values drifting from 0.999 to 0.950, proving that mole-fraction ideality and unit osmotic coefficient are different references that agree only when dilute. Dissociation amplifies the effect: an electrolyte scenario at 6 molal reaches water activity 0.818, far below the non-electrolyte value.\n\nThe conclusion is therefore twofold. Raoult's law remains the correct conceptual root of vapour-pressure lowering and the other colligative properties, and it should be taught as such. Concentrated real solutions, however, must be described by water activity and osmotic coefficients specific to the solute, temperature, and composition, whether measured directly or supplied by models such as the Pitzer equations. Keeping the two languages distinct, and translating between them with the equations given here, turns a textbook law into a reliable tool for food, brine, and environmental chemistry.\n\nThree habits follow for practice. Report water activity with temperature and composition basis, never as a bare number. Use Raoult's law as the dilute reference and as a check on magnitude, not as a design equation for concentrated systems. Obtain osmotic coefficients or activities from measurement or fitted models when dissociation, high molality, or mixed solutes are involved, and state which definition of ideality a claimed deviation uses.\n\nFuture work could extend the audit to mixed sugar-salt systems, where food products actually live, and compare descriptor-based predictions with measured activities across temperature. It could also tabulate the definitional drift for other solvents, where fewer moles per kilogram make mole fraction and osmotic references diverge faster. Such extensions would strengthen the bridge built here between a nineteenth-century law and the activity-based thermodynamics that modern concentrated-solution chemistry requires.\n\nIn short, vapour-pressure lowering is small in percentage terms and large in consequence. It sets the humidity above every solution, limits microbial growth in foods, drives evaporation and crystallisation in brines, and underlies osmotic pressure, freezing-point depression, and boiling-point elevation through one lowered chemical potential. The tables in this study let a reader move among mole fraction, activity, and osmotic coefficient without confusing their reference states.\n\nThat translation skill is the lasting contribution. A chemist who can state which ideality a deviation is measured against, convert activity to equilibrium humidity, and recognise when dissociation or interactions demand a fitted model will not be misled by the apparent simplicity of Raoult's law. The law remains the doorway; activity thermodynamics is the building beyond it, and concentrated solutions require entering the building rather than admiring the door.\n\nThe study also leaves a clear criterion for choosing a description in new problems. If the solution is dilute, the solute is a non-electrolyte, and only an estimate is needed, Raoult's law is sufficient and elegant. If the solution is concentrated, dissociating, mixed, or tied to a humidity, growth, crystallisation, or membrane threshold, water activity and osmotic coefficients are required, with parameters appropriate to the system. Applying that criterion honestly, rather than forcing one law onto every concentration regime, is the practical message that the numerical audit supports.\n\nReaders who retain only one equation should retain the activity form, vapour pressure equals water activity times pure vapour pressure, with Raoult's mole fraction understood as its ideal special case. That single hierarchy organises every table and recommendation in this paper."
+    }
+  ],
+  "slug": "raoult-law-vapour-pressure-lowering-water-activity-osmotic-coefficient",
+  "tables": [
+    {
+      "caption": "Table 1. Ideal Raoult prediction for a non-electrolyte in water at 25 degrees Celsius",
+      "rows": [
+        [
+          "Molality mol/kg",
+          "Water mole fraction",
+          "Vapour pressure kPa",
+          "Lowering kPa",
+          "Implied osmotic coefficient"
+        ],
+        [
+          "0.1",
+          "0.99820",
+          "3.163",
+          "0.006",
+          "0.999"
+        ],
+        [
+          "0.5",
+          "0.99107",
+          "3.141",
+          "0.028",
+          "0.996"
+        ],
+        [
+          "1",
+          "0.98230",
+          "3.113",
+          "0.056",
+          "0.991"
+        ],
+        [
+          "2",
+          "0.96522",
+          "3.059",
+          "0.110",
+          "0.982"
+        ],
+        [
+          "4",
+          "0.93278",
+          "2.956",
+          "0.213",
+          "0.966"
+        ],
+        [
+          "6",
+          "0.90245",
+          "2.860",
+          "0.309",
+          "0.950"
+        ]
+      ],
+      "source": "Author calculation, pure-water vapour pressure 3.169 kPa and 55.508 mol water per kilogram"
+    },
+    {
+      "caption": "Table 2. Water activity from the osmotic-coefficient definition in two scenarios",
+      "rows": [
+        [
+          "Molality mol/kg",
+          "Non-electrolyte phi 1.00, nu 1",
+          "Electrolyte phi 0.93, nu 2",
+          "Interpretation"
+        ],
+        [
+          "0.1",
+          "0.9982",
+          "0.9967",
+          "Both close to pure water"
+        ],
+        [
+          "0.5",
+          "0.9910",
+          "0.9834",
+          "Dissociation doubles the effect"
+        ],
+        [
+          "1",
+          "0.9822",
+          "0.9671",
+          "Salt solution dries air more strongly"
+        ],
+        [
+          "2",
+          "0.9646",
+          "0.9352",
+          "Humidity control becomes practical"
+        ],
+        [
+          "4",
+          "0.9305",
+          "0.8746",
+          "Food and brine range"
+        ],
+        [
+          "6",
+          "0.8975",
+          "0.8179",
+          "Near saturated salt behaviour"
+        ]
+      ],
+      "source": "Author calculation from ln aw equals minus phi nu m divided by 55.508"
+    }
+  ],
+  "title": "Raoult's law beyond the dilute limit: vapour-pressure lowering, water activity and osmotic coefficients"
+}
