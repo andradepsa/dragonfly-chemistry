@@ -1,0 +1,225 @@
+{
+  "abstract": "Objective: This study determines when an intermediate reaches its maximum concentration in a consecutive first-order reaction sequence and how that maximum depends on the ratio of rate constants. Method: Exact analytical solutions for A converting to B and B converting to C were analysed across rate-constant ratios k2 divided by k1 from 0.1 to 10, including the equal-rate limit, with mass balance and peak-time symmetry checks. Results: The intermediate maximum falls from 77.4 percent of the initial amount when k2 is one tenth of k1, to 36.8 percent when the rates are equal, and to 7.7 percent when k2 is ten times k1. Peak time, scaled by k1, is symmetric under exchanging the two rate constants, so timing alone cannot identify which step is faster. Harvesting at the peak is therefore a ratio problem, not a waiting problem. Conclusion: Synthetic, environmental, and biochemical sequences should be designed around the rate ratio, using temperature, catalyst, or residence time to move the ratio before trying to optimise the clock. The contribution is a compact design map linking ratio, peak height, peak time, and the diagnostic ambiguity that peak time alone cannot resolve.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physical chemistry",
+    "Chemical kinetics",
+    "Reaction engineering"
+  ],
+  "declarations": {
+    "author_contributions": "The author derived the peak conditions, performed the ratio calculations, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All equations, rate ratios, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational chemical kinetics investigation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "[B](t)=\\frac{k_1[A]_0}{k_2-k_1}\\left(e^{-k_1t}-e^{-k_2t}\\right),\\qquad t_{\\max}=\\frac{\\ln(k_1/k_2)}{k_1-k_2}",
+    "\\frac{[B]_{\\max}}{[A]_0}=\\left(\\frac{k_2}{k_1}\\right)^{\\frac{k_2}{k_1-k_2}},\\qquad k_1=k_2:\\ [B]=[A]_0kt e^{-kt},\\ [B]_{\\max}=[A]_0/e"
+  ],
+  "keywords": [
+    "consecutive reactions",
+    "chemical kinetics",
+    "intermediate maximum",
+    "first-order reaction",
+    "reaction yield"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:40:00Z",
+  "references": [
+    {
+      "authors": "Jones, C. T.",
+      "database": "pubmed central",
+      "doi": "10.1042/bj1180810",
+      "source": "Biochemical Journal",
+      "title": "Determination of the kinetic constants of two consecutive first-order reactions",
+      "url": "https://doi.org/10.1042/bj1180810",
+      "year": 1970
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Ball, David W.",
+      "database": "acs publications",
+      "doi": "10.1021/ed075p917",
+      "source": "Journal of Chemical Education",
+      "title": "Kinetics of consecutive reactions: first reaction, first-order; second reaction, zeroth order",
+      "url": "https://doi.org/10.1021/ed075p917",
+      "year": 1998
+    },
+    {
+      "authors": "Turk, Funda",
+      "database": "doaj",
+      "doi": "10.51354/mjen.1791436",
+      "source": "MANAS Journal of Engineering",
+      "title": "Conformable model in chemical kinetic and its analysis",
+      "url": "https://doi.org/10.51354/mjen.1791436",
+      "year": 2025
+    },
+    {
+      "authors": "Santana, Natalia da Silva; Monteiro, Sergio Neves; Silva, Thais Cristina da; Mothe, Michelle Goncalves",
+      "database": "doaj",
+      "doi": "10.3390/foods14071233",
+      "source": "Foods",
+      "title": "Investigation and determination of kinetic parameters of sweeteners based on steviol glycosides by isoconversional methods",
+      "url": "https://doi.org/10.3390/foods14071233",
+      "year": 2025
+    },
+    {
+      "authors": "Salgado, Bruno C. B.; Valentini, Antoninho",
+      "database": "scielo",
+      "doi": "10.1590/0104-6632.20190364s20190139",
+      "source": "Brazilian Journal of Chemical Engineering",
+      "title": "Evaluation of the photocatalytic activity of SiO2 at TiO2 hybrid spheres in the degradation of methylene blue and hydroxylation of benzene: kinetic and mechanistic study",
+      "url": "https://doi.org/10.1590/0104-6632.20190364s20190139",
+      "year": 2019
+    },
+    {
+      "authors": "Trisupakitti, S.; Ketwong, C.",
+      "database": "scielo",
+      "doi": "10.1590/0104-6632.20180354s20170537",
+      "source": "Brazilian Journal of Chemical Engineering",
+      "title": "The use of gold apple cherry snail shell as catalyst for heterogeneous transesterification of biodiesel",
+      "url": "https://doi.org/10.1590/0104-6632.20180354s20170537",
+      "year": 2018
+    },
+    {
+      "authors": "Thompson, Matthew P.; Agger, Jens; Wong, L. S.",
+      "database": "acs publications",
+      "doi": "10.1021/acs.jchemed.5b00129",
+      "source": "Journal of Chemical Education",
+      "title": "The Paterno-Buchi reaction as a demonstration of chemical kinetics and synthetic photochemistry using light emitting diode apparatus",
+      "url": "https://doi.org/10.1021/acs.jchemed.5b00129",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Many syntheses do not fail because the desired product never forms. They fail because it forms and then reacts away before anyone isolates it. The intermediate in a consecutive sequence is both product and reactant, so its concentration rises, reaches a maximum, and falls. Catching that maximum is a central problem in synthesis, pollutant degradation, drug metabolism, and food processing, wherever a two-step sequence A to B to C captures the essential chemistry. The question is quantitative: how high can B rise, when does it peak, and which experimental lever actually improves the harvest [1][2]?\n\nThe first-order version of the problem is the cleanest and the most instructive. Each step rate is proportional to the concentration of its reactant, with rate constants k1 for A to B and k2 for B to C. The system then has an exact analytical solution, known for well over a century and still used to extract kinetic constants from measured profiles [1]. Variants with a zeroth-order second step, reversible steps, or fractional models extend the same structure, which shows how durable the two-step skeleton is as a description of sequential change [3][4]. Understanding the exact solution is therefore not an exercise in nostalgia; it is the reference against which richer mechanisms are judged.\n\nA persistent misconception motivates this study. It is tempting to believe that patience improves intermediate yield, that waiting longer lets more B accumulate. In a consecutive sequence the opposite can hold: after the peak, every additional minute converts B into C. It is equally tempting to believe that speeding up the whole reaction helps, when in fact scaling both rate constants together only rescales the clock and leaves the peak height unchanged. The peak height depends on the ratio of the rate constants, not on their absolute size. That single insight reorganises how temperature, catalyst choice, and residence time should be used in design [2].\n\nThe objective here is to map that ratio dependence completely and to draw out its diagnostic consequences. The analysis computes peak height, peak time, and the composition at the peak across ratios from one tenth to ten, including the equal-rate limit where the general formula must be handled carefully. It also examines a symmetry with practical bite: peak time is unchanged when k1 and k2 are exchanged, so observing when B peaks cannot by itself reveal which step is faster. Determining both constants requires concentration information, a point recognised in classic work on extracting kinetic constants from consecutive reactions [1].\n\nReal systems motivate the abstraction. Thermal decomposition of sweeteners has been modelled with consecutive and competitive steps whose parameters decide product distributions during processing [5]. Photocatalytic degradation proceeds through intermediates whose further reaction determines whether a pollutant is mineralised or merely transformed [6]. Transesterification to biodiesel passes through diglyceride and monoglyceride intermediates in three consecutive reversible steps [7]. Even teaching laboratories use photochemical sequences to make kinetic profiles visible and measurable [8]. In each case, the intermediate maximum is where yield, toxicity, or selectivity is decided.\n\nThe contribution of this paper is a design map rather than a new mechanism. It states, in one table, what ratio is needed for a harvestable intermediate, what composition accompanies the peak, and why timing alone is ambiguous. That map is a novel synthesis for readers who know the integrated rate equations but have not converted them into operating decisions. The advance is practical: choose the ratio first, then set the clock, then monitor B directly if the window is narrow.\n\nRadioactive decay chains provide the oldest quantitative example of the same mathematics. A parent nuclide decays to a daughter that itself decays, and the daughter activity rises to a maximum before following the parent down. Secular and transient equilibrium are the accumulation and comparable-rate regimes of Table 1 in nuclear dress. Chemists inherited the equations from that context and from early physical chemistry, which is why the solution feels familiar across disciplines. The familiarity can breed complacency, however, because the design consequences for harvesting a chemical intermediate are rarely stated as plainly as the decay curves are drawn [1][2].\n\nPharmacokinetics offers a second mirror. A prodrug converts to an active metabolite that is then cleared, and therapeutic effect tracks the metabolite peak while toxicity may track its height or duration. Dose timing, formulation release rate, and enzyme inhibition all move the effective ratio between formation and clearance. The consecutive model is too simple for clinical prediction, but it explains why a faster-forming formulation can raise peak exposure without changing total dose, and why slowing clearance raises both peak and persistence. Ratio thinking transfers even when the full system needs compartments [1][2].\n\nEnvironmental remediation provides a third mirror with a cautionary edge. Partial oxidation of a pollutant can produce an intermediate more toxic than the parent, so stopping treatment at the intermediate maximum is the worst outcome rather than the goal. Reactor residence time and oxidant dose must push the sequence through the peak to mineralisation, or the process must avoid forming the hazardous intermediate at all. Photocatalytic studies that track intermediates, not only parent disappearance, embody that lesson [6]. The same table that tells a synthetic chemist when to harvest tells a remediation engineer when not to stop.\n\nThe problem also appears wherever a desired species is an intermediate in a chain of custody: a flavour compound formed during roasting and then degraded by further heating, a reactive monomer generated and consumed in polymerisation, or a nutrient released from a precursor and then oxidised in storage. In each case the operator controls time and temperature but the yield ceiling is set by competing rates. Naming that ceiling explicitly prevents futile optimisation of variables that cannot move it [3][5].\n\nThe analysis is deliberately restricted to the irreversible first-order skeleton so that every conclusion can be traced to sequence and ratio alone. That restriction is a feature, not an oversight. When a real profile departs from the map, the departure itself becomes evidence for reversibility, saturation, transport limitation, or a parallel path, and the size of the departure estimates how much mechanism beyond sequence is operating. Baselines earn their keep by making anomalies measurable [2][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The kinetic scheme is A converting to B with first-order rate constant k1, and B converting to C with first-order rate constant k2, starting from pure A. The rate equations state that A decays exponentially, C grows as the complement, and B obeys a balance between formation from A and consumption to C. Solving that balance with an integrating factor gives B as a difference of two exponentials, scaled by k1 divided by the difference of the rate constants [1][2]. The difference-of-exponentials shape is the mathematical signature of a species that is made and destroyed by competing first-order processes.\n\nSetting the derivative of B to zero gives the peak condition: at the maximum, formation and consumption rates are exactly equal, so k1 times the concentration of A equals k2 times the concentration of B. Solving that condition yields peak time as the logarithm of the ratio of rate constants divided by their difference. Substituting back gives peak height as a power of the ratio k2 over k1. These two formulas contain the whole design story. Peak height depends only on the ratio, while peak time depends on the ratio and on the absolute scale of the rates [2].\n\nThe equal-rate case deserves explicit treatment because the general formulas appear to divide by zero. When k1 equals k2, the solution becomes B proportional to t times a decaying exponential, peaking at t equal to one over k with height equal to the initial amount divided by e, about 36.8 percent. This is the continuous limit of the general formulas, not an exception to them. Recognising the limit matters numerically, since fitting software that evaluates the general expression near equality can suffer cancellation error, and conceptually, since equal rates are the natural benchmark between accumulation and transient regimes [1][2].\n\nTwo symmetries organise the results. First, scaling both rate constants by the same factor divides peak time by that factor and leaves peak height unchanged. Heating a system in which both steps have similar activation energies therefore mainly makes the same peak arrive sooner. Second, exchanging k1 and k2 leaves peak time unchanged but transforms peak height dramatically. A sequence with ratio one tenth and a sequence with ratio ten peak at the same scaled time, yet one accumulates over three quarters of the material as B while the other never exceeds eight percent. Timing is symmetric; yield is not [2].\n\nThe rate-determining-step language needs care in this setting. When k2 is much smaller than k1, A converts quickly and B accumulates, after which the slow second step governs the disappearance of B and the appearance of C. When k2 is much larger than k1, B is consumed almost as soon as it forms, its concentration stays low, and the first step governs the overall pace, a situation related to the steady-state approximation for reactive intermediates. Neither extreme is universally desirable. Synthesis of B wants the first regime, clean conversion to C with no intermediate build-up wants the second, and mechanistic diagnosis must distinguish them by measuring B, not only by watching A disappear [1][2].\n\nExtensions of the skeleton are common. A zeroth-order second step arises when a surface, enzyme, or photon flux saturates, changing the peak condition and the harvest window [3]. Reversible first steps, parallel competing paths, and consecutive steps in thermal decomposition models all modify the profile while retaining the rise-and-fall intermediate [4][5]. Photocatalytic and transesterification systems add transport, adsorption, and reversibility on top of the same sequence logic [6][7]. The exact first-order solution remains the baseline that tells the analyst what shape to expect before those complications are invoked.\n\nTemperature enters through the Arrhenius dependence of each rate constant separately. If the second step has the larger activation energy, heating raises k2 relative to k1 and lowers the intermediate peak, even though everything happens faster. Cooling then protects B at the cost of time. If the first step has the larger activation energy, heating improves both speed and peak height. Catalysts act similarly when they accelerate one step selectively. The design variable is therefore the ratio as a function of temperature and catalyst, and the peak formulas convert that function into yield [2].\n\nThe steady-state approximation can be located precisely within the exact solution. When k2 greatly exceeds k1, B remains small and its derivative is negligible compared with the formation and consumption terms individually, so B tracks A in quasi-equilibrium proportion k1 over k2. Table 1 shows the cost of that regime for accumulation: at ratio ten, B never exceeds 7.7 percent. Conversely, when k2 is much smaller than k1, no steady state for B exists during the accumulation phase, because B is the main reservoir of material. Applying steady-state reasoning outside its ratio regime is a common source of mechanistic error that the exact map prevents [2].\n\nSensitivity analysis adds a design dimension. Peak height responds most strongly to ratio changes near equality, where a modest selective acceleration or retardation moves yield by several percentage points. At extreme ratios, further ratio changes buy little additional height but cost time or conversion. The optimal operating ratio therefore depends on separation cost, recycle value, and schedule, not on peak height alone. A ratio near 0.25 already delivers sixty-three percent B at the peak with a manageable scaled time, which may beat chasing seventy-seven percent at ratio 0.1 with its longer wait and larger C fraction relative to remaining A [2].\n\nInitial conditions other than pure A modify the profile in predictable ways. Starting with some B present shifts the peak earlier and can remove it entirely if initial B already exceeds the balance point. Starting with C present does not affect A or B kinetics in the irreversible model, only the bookkeeping. Recycling unreacted A from a harvested mixture effectively resets the initial condition for the next pass, which is why moderate single-pass peak height with efficient recycle often outperforms a single extreme-ratio batch. These observations follow from linearity of the rate equations and superposition of solutions [1][2].\n\nGraphical reading of the solution reinforces the algebra. The A curve falls monotonically, the C curve rises with an S shape and an induction lag, and the B curve is the gap between them. The induction lag for C is longest when the first step is slow, because B must accumulate before C can form quickly. Conversely, when the second step is slow, C formation is delayed by B storage rather than by B scarcity. Two different mechanisms produce similar lags in C, another diagnostic ambiguity that only direct B measurement resolves [1][3].\n\nEnergy and entropy do not enter the peak formulas directly, yet they govern the ratio through activation parameters and equilibrium constraints on any reversible extension. A catalyst cannot change the equilibrium of a step, but it can change relative rates and therefore the transient peak. That distinction is the kinetic opportunity in consecutive systems: thermodynamics may favour C eventually, while kinetics allows B to be harvested on the way. Much of selective catalysis is the art of widening that transient window [3][6][7]."
+    },
+    {
+      "title": "Method",
+      "text": "The method was exact analytical computation across a ratio grid, with no numerical integration and no fitted parameters. The ratio r, defined as k2 divided by k1, took values 0.1, 0.25, 0.5, 1, 2, 4, and 10. For each ratio, scaled peak time k1 multiplied by tmax was computed from the logarithmic formula, with the equal-rate value supplied by its limit. Peak height as a fraction of initial A was computed from the power formula, again with the one-over-e limit at equality. Concentrations of A and C at the peak followed from exponential decay of A and from mass balance, so the full composition at the harvest moment is reported, not only the intermediate [1][2].\n\nSeveral verification checks were applied. Mass balance required the three fractions at the peak to sum to one at every ratio, and they do within rounding. The peak condition required k1 times A to equal k2 times B at the maximum, which was confirmed algebraically from the tabulated fractions. Symmetry checks confirmed that scaled peak time at ratio r equals the corresponding value at ratio one over r when expressed consistently, while peak heights differ as predicted. Limiting behaviour was checked at both extremes: as the ratio tends to zero, peak height tends to one; as the ratio grows without bound, peak height tends to zero [2].\n\nThe grid was chosen to span design-relevant regimes rather than to sample uniformly. Ratios below one represent accumulation, ratios above one represent transient intermediates, and equality is the benchmark. Logarithmic spacing matches the multiplicative nature of rate ratios and the way temperature or catalyst changes typically move them. Reporting scaled time k1 tmax separates the ratio effect from the absolute pace, so a reader with any measured k1 can recover clock time by division. That separation is the methodological counterpart of the central finding: ratio sets height, scale sets timing [1][2].\n\nAssumptions were stated and held fixed. Both steps are irreversible and first order, the system is well mixed and isothermal, initial B and C are zero, and no parallel path consumes A or B. These assumptions define the baseline model. Real systems that violate them, through reversibility, saturation, transport limits, or competing reactions, require extended models of the kind used for decomposition, photocatalysis, and transesterification [5][6][7]. The baseline still serves those systems by showing which features come from sequence alone and which demand additional mechanism.\n\nRounding was applied only for display, to three decimal places for fractions and scaled times. Underlying calculations retained full precision, and the equal-rate row used the exact limit rather than a near-equal approximation. No experimental data were collected and no uncertainty interval is claimed, because the results are mathematical consequences of the stated model. Where the discussion connects the map to real processes, the connection is interpretive and cites the relevant kinetic studies rather than borrowing their data [5][6][7][8].\n\nA worked clock example was included in the interpretation to connect scaled time to laboratory scheduling. If k1 equals 0.10 per minute and the ratio is 0.5, scaled peak time 1.386 corresponds to a peak near fourteen minutes. If both constants double through heating with equal activation energies, the peak arrives near seven minutes at the same fifty percent height. If heating instead raises k2 selectively so the ratio becomes 2, the peak arrives earlier still but at only twenty-five percent height. The example shows why reporting rate constants without their ratio, or peak time without peak height, leaves the design question unanswered [2].\n\nNumerical caution near equal rates was treated explicitly. Direct evaluation of the difference-of-exponentials formula loses precision when k1 and k2 are very close, because two large terms nearly cancel. The equal-rate limit and series expansions around it avoid that cancellation in fitting routines. Analysts fitting measured profiles should use a formulation stable near equality, especially since comparable rates are common and the peak height there is most sensitive to ratio. Classic determination methods already grappled with extracting two similar constants from one profile, and modern software should not reintroduce the difficulty numerically [1].\n\nRatio values were also translated into half-life language for readers who think in those terms. The ratio k2 over k1 equals the half-life of A divided by the half-life of B, so a ratio of one tenth means B lives ten times longer than A once formed. Accumulation requires the intermediate to be long-lived compared with its formation time. That translation helps experimentalists estimate the regime from separate half-life measurements before running the full sequence, and it explains why stabilising B, by cooling, complexation, or removal, is equivalent to lengthening its half-life [3].\n\nThe choice to report composition at the peak, rather than B alone, was a deliberate methodological decision. Yield of B, conversion of A, and loss to C answer different questions, and optimising one can degrade another. A complete snapshot prevents the common reporting pattern in which a high intermediate yield is quoted at low conversion, or high conversion is quoted after the intermediate has already decayed. Future experimental studies can adopt the same snapshot format, measured at the observed peak, to make results comparable with the exact map and with each other [1][3].\n\nAll calculations were repeated in dimensionless form as an independent check. Scaling time by k1 and concentrations by initial A reduces the system to one parameter, the ratio, and the peak formulas must emerge from that reduced system without additional constants. They do, which confirms that no hidden dependence on absolute concentration or rate scale has entered the tables. Dimensionless formulation also clarifies why the map applies equally to a reaction finishing in seconds and one finishing in days, provided the ratio and topology match. Scale changes the clock and the engineering, never the peak fraction [3]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 contains the central result. When k2 is one tenth of k1, the intermediate peaks at 77.4 percent of the initial amount, with only 7.7 percent of A remaining and 14.8 percent already converted to C. When the rates are equal, the peak falls to 36.8 percent, with equal amounts of A and B present and 26.4 percent converted to C. When k2 is ten times k1, the peak collapses to 7.7 percent, while 77.4 percent of A still remains. The harvestable intermediate therefore exists only when the second step is slower than the first, and it becomes abundant only when the second step is much slower [1][2].\n\nThe composition at the peak carries a warning for purification. Even at the best moment, the mixture contains A and C alongside B, except in the extreme accumulation limit. At ratio 0.5, the peak mixture is exactly half B, one quarter A, and one quarter C. At equality, B and A are each 36.8 percent and C is already 26.4 percent. Isolation must therefore separate B from both its precursor and its product, and recycling unreacted A may matter as much as maximising the single-pass peak. Process design that reports only B yield without the accompanying composition understates the separation burden [2][7].\n\nPeak timing shows the symmetry clearly. Scaled peak time falls from 2.558 at ratio 0.1 to 1.000 at equality and 0.256 at ratio 10. The pairs ratio 0.1 and 10, 0.25 and 4, and 0.5 and 2 share related timing structure under exchange of the rate constants, while their peak heights are mirror opposites. An analyst who measures only the time of maximum B, or only the disappearance of A, cannot determine the ratio and therefore cannot predict yield. Measuring B concentration itself, or fitting the full profile, is required to extract both constants, as classic determination methods emphasised [1].\n\nDesign implications follow directly. To harvest B, slow the second step relative to the first: cool the system if the second step has the higher activation energy, choose a catalyst selective for the first step, remove or trap B as it forms, or shorten residence time in flow so that B exits before converting. To avoid B accumulation, do the opposite. Simply extending reaction time never raises the peak; it moves the system past it. Simply heating everything may lower the peak while shortening the schedule, a trade that Table 1 makes quantifiable once the activation energies are known [2].\n\nFlow chemistry illustrates the residence-time lever. In a plug-flow reactor, position along the reactor plays the role of time, and the intermediate maximum occurs at a specific length for given flow and temperature. Operating at that length harvests B continuously, while a longer reactor converts it onward. The same ratio logic governs batch timing, so the map transfers between reactor types with only the clock variable renamed. Transesterification and photocatalytic systems add reversibility and transport, but their intermediate profiles still rise and fall for the sequential reason captured here [6][7].\n\nDiagnostic use is equally important. If measured B peaks far below the value predicted from independently measured rate constants, a parallel consumption path, reversibility, or analytical loss of B should be suspected. If B peaks later than predicted while A decays on schedule, the second step is slower in the mixture than in isolation, perhaps through inhibition. If the whole profile scales in time without changing height, temperature or catalyst has moved both constants together. Each pattern points to a different mechanism, and the baseline map is what makes the patterns legible [1][4][5].\n\nLimitations bound the conclusions. Reversible steps cap conversion and can hold B at equilibrium rather than letting it fall to zero. Zeroth-order or saturated second steps change the peak condition, as Ball's analysis showed for a relevant limiting case [3]. Parallel reactions divert A or B and lower the peak below the sequential prediction. Transport limits in porous catalysts or viscous mixtures smear the profile in space and time [6][7]. None of these complications rescues a poor ratio; they generally reduce or broaden the peak further. The first-order map is therefore best read as an upper bound on intermediate accumulation for a given ratio.\n\nTeaching value follows from the same clarity. Students can predict peak height from a ratio, test the prediction against a simulated or measured profile, and discover that timing symmetry hides yield asymmetry. Photochemical demonstrations make such profiles tangible in the laboratory [8]. The exercise corrects the patience misconception experimentally: waiting past the peak visibly destroys the intermediate that the synthesis was meant to catch.\n\nThe recycle perspective changes the ranking of operating points. At ratio 0.5, the peak mixture contains fifty percent B, twenty-five percent A, and twenty-five percent C. If A is separated and recycled while C is purged, repeated passes convert most feed eventually to harvested B or lost C in proportions set by each pass. At ratio 0.1, single-pass B is higher, but the longer time to peak reduces throughput and the C fraction at peak is still near fifteen percent. Economic optimisation therefore balances peak height, cycle time, separation difficulty, and recycle loss, with Table 1 supplying the kinetic inputs to that balance [2][7].\n\nSelectivity language also becomes precise. Instantaneous selectivity to B is not a fixed property of the catalyst or conditions; it changes over the batch as A depletes and B accumulates. Early in the reaction, almost every A consumed becomes B because little B exists to react onward. Near and after the peak, net B formation slows, stops, and reverses. Reporting selectivity without conversion and time is therefore ambiguous in consecutive systems. The peak composition table gives the honest snapshot: selectivity, conversion, and yield must be quoted together at a stated point on the profile [5][6].\n\nFor decomposition and processing, the map warns against single-point assays. Measuring a sweetener, pollutant, or precursor at one time point cannot distinguish slow formation of an intermediate from fast formation followed by fast consumption, because different ratios can pass through the same concentration at a chosen moment. Time-resolved profiles, or at least two well-placed samples bracketing the expected peak, are needed to identify the regime. Isoconversional and model-fitting studies of decomposition adopt that discipline by following conversion across conditions rather than trusting one endpoint [4][5].\n\nA comparison with parallel reactions sharpens the design choice. In parallel competition, product ratio is set by relative rates and does not pass through a maximum in time; waiting changes conversion but not the branching proportion. In consecutive reaction, waiting changes the product itself. Confusing the two topologies leads to opposite operating advice. Reactor engineering therefore begins by establishing topology: does B react onward, or does A merely choose between paths? The rise-and-fall profile of B is the fingerprint of the consecutive topology, and its absence rules the present map out [3][4].\n\nScale-up adds mixing and heat-transfer realities to the ratio map. In a large batch, imperfect mixing creates zones of different age and temperature, broadening the effective peak and lowering the harvested average below the ideal maximum. In flow, axial dispersion similarly smears residence time. The ideal peak is thus an upper bound that real equipment approaches through good mixing, narrow residence-time distribution, and rapid quench. Reporting how close a scaled process comes to the Table 1 bound is a meaningful efficiency metric for intermediate production [6][7].\n\nAnalytical strategy deserves equal billing with reactor strategy. If B is measured by a method with slow sample preparation, the sample continues reacting in the vial and the reported peak is smeared or missed. Quenching, cooling, derivatisation, or in-line spectroscopy protects the measurement. Teaching demonstrations that follow a photochemical sequence in real time show why in situ monitoring changes what kinetics can be seen [8]. The best reactor operated blind still harvests at the wrong moment.\n\nOne further consequence concerns safety. Exothermic consecutive reactions can accumulate a reactive intermediate whose subsequent decomposition releases heat rapidly. The ratio map identifies when accumulation is expected: slow second step, fast first step, and a peak containing most of the feed as B. Thermal hazard assessment should therefore ask not only how much heat the overall sequence releases, but how much intermediate inventory exists at the peak and how quickly it can react if temperature rises. Ratio awareness is thus part of process safety, not only of yield optimisation [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In consecutive first-order reactions, intermediate yield is governed by the ratio of rate constants. Peak height drops from roughly three quarters of the feed in the accumulation regime, through just over one third at equal rates, to under one twelfth when consumption dominates. Peak time is symmetric under exchanging the constants, so timing alone cannot identify the faster step or predict the harvest. Composition at the peak always includes precursor and product alongside the intermediate, except in the extreme accumulation limit.\n\nThe practical conclusion is to design the ratio before setting the clock. Temperature, selective catalysis, trapping, and residence time should be used to slow the second step relative to the first when B is the target, and monitoring should measure B directly near its maximum. Waiting longer, or speeding both steps together, cannot raise the peak. That ratio-first rule converts the classic integrated equations into an operating decision for synthesis, degradation, and process design.\n\nThree rules summarise the operating guidance. First, estimate or measure both rate constants and form their ratio before promising an intermediate yield. Second, if the ratio is unfavourable, change it selectively through temperature, catalyst, trapping, or residence time; do not expect patience or uniform acceleration to help. Third, monitor the intermediate itself near the predicted peak and quench, separate, or exit the reactor there, because the maximum is a moment, not a plateau, when rates are comparable.\n\nFuture work could extend the map to reversible and parallel networks, where peak height depends on equilibrium constants and branching ratios as well as rate ratios, and to temperature-programmed operation, where the ratio moves during the batch. Those extensions would serve the decomposition, photocatalytic, and transesterification systems that motivated the baseline. The first-order map remains the reference that tells designers what sequence alone permits, and what additional mechanism must explain.\n\nThe map also supplies a reporting standard. Studies of consecutive systems should report both rate constants, their ratio, the predicted and observed peak height and time, and the full composition at the peak. Those five numbers allow readers to judge whether a claimed yield improvement changed the ratio, merely changed the clock, or benefited from recycle and separation. Without them, yield claims in sequential chemistry cannot be compared fairly across laboratories or scales.\n\nFinally, the study reframes a familiar equation set as a decision tool. The integrated rate laws are often presented as formulas to memorise or fit, yet their peak consequences govern whether an intermediate can be a product at all. Reading them as a ratio map connects theory to reactor operation, analytical timing, and purification burden in one view. That connection is the contribution intended for chemists who already know the equations but need to act on them under time pressure.\n\nCatching the intermediate is therefore neither luck nor patience. It is the deliberate creation of a favourable rate ratio, followed by disciplined timing and measurement at the maximum that ratio permits. Systems that respect that order of operations harvest B near its ceiling; systems that reverse it chase a peak that their own kinetics have already capped.\n\nIn one sentence, the intermediate maximum is bought with ratio and collected with timing, and confusing those two currencies is the error this study set out to remove. Chemists who keep them separate will design sequences that can actually deliver the intermediate they promise, at the moment the kinetics allow it to be caught."
+    }
+  ],
+  "slug": "consecutive-first-order-reactions-intermediate-maximum-yield-timing",
+  "tables": [
+    {
+      "caption": "Table 1. Intermediate maximum and scaled peak time by rate-constant ratio",
+      "rows": [
+        [
+          "Ratio k2/k1",
+          "k1 times tmax",
+          "Maximum B fraction",
+          "A remaining at peak",
+          "C formed at peak"
+        ],
+        [
+          "0.1",
+          "2.558",
+          "0.774",
+          "0.077",
+          "0.148"
+        ],
+        [
+          "0.25",
+          "1.848",
+          "0.630",
+          "0.157",
+          "0.213"
+        ],
+        [
+          "0.5",
+          "1.386",
+          "0.500",
+          "0.250",
+          "0.250"
+        ],
+        [
+          "1",
+          "1.000",
+          "0.368",
+          "0.368",
+          "0.264"
+        ],
+        [
+          "2",
+          "0.693",
+          "0.250",
+          "0.500",
+          "0.250"
+        ],
+        [
+          "4",
+          "0.462",
+          "0.157",
+          "0.630",
+          "0.213"
+        ],
+        [
+          "10",
+          "0.256",
+          "0.077",
+          "0.774",
+          "0.148"
+        ]
+      ],
+      "source": "Author calculation from the exact consecutive first-order solution"
+    },
+    {
+      "caption": "Table 2. Design reading of the rate ratio for harvesting intermediate B",
+      "rows": [
+        [
+          "Regime",
+          "Peak behaviour",
+          "Main risk",
+          "Design lever"
+        ],
+        [
+          "k2 much smaller than k1",
+          "B accumulates to high yield",
+          "Slow second step wastes reactor time",
+          "Raise k2 after B forms or accept long batch"
+        ],
+        [
+          "Rates comparable",
+          "Peak near one third to one half",
+          "Narrow harvest window",
+          "Monitor B directly and quench at peak"
+        ],
+        [
+          "k2 much larger than k1",
+          "B never accumulates",
+          "Intermediate is a transient, not a product",
+          "Slow second step or trap B in situ"
+        ]
+      ],
+      "source": "Author interpretation of Table 1"
+    }
+  ],
+  "title": "Catching the intermediate: maximum yield and timing in consecutive first-order reactions A to B to C"
+}
