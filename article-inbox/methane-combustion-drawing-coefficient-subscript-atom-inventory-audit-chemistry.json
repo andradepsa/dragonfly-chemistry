@@ -1,0 +1,271 @@
+{
+  "abstract": "A balanced chemical equation can sit above a particle drawing that describes a different reaction. The objective of this article is to audit that mismatch for methane combustion, CH4 + 2O2 -> CO2 + 2H2O. The method applies five gates to a declared invented composite set of 48 drawings. Identity, inventory, charge, ratio, and leftover status are each checked separately. Eighteen drawings are standard and correct, three are doubled and correct, and twenty-seven contain one planted fault each. Results show that atom counting alone passes 39 drawings, or 81.25 percent. It also passes 18 of the 27 faulty drawings, a false-pass rate of 66.7 percent. Adding identity checking rejects seven H4O2 drawings and five O4 drawings. Applying all five gates leaves exactly the 21 correct drawings. Mass balance detects only the missing oxygen atom in nine drawings, worth 15.999 g per mole of reaction. The conclusion is that identity must be checked before totals. Gate-specific feedback also tells pupils precisely what to repair.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all drawing counts are invented declared composite teaching constructions, and no pupil work was collected.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Balanced reaction: CH4 + 2O2 -> CO2 + 2H2O, with C 1, H 4 and O 4 on each side",
+    "Reactant mass: 16.043 + 2 x 31.998 = 80.039 g per mole of reaction as written",
+    "Product mass: 44.009 + 2 x 18.015 = 80.039 g per mole of reaction as written",
+    "Category D deficit: 80.039 - (44.009 + 20.031) = 15.999 g, which is 19.99 percent of 80.039 g",
+    "Atom-only false passes: 18 / 27 = 0.667, or 66.7 percent of faulty drawings",
+    "Five-gate pass rate: 21 / 48 = 0.4375, or 43.75 percent of all drawings",
+    "Molar probe: 0.250 mol CH4 + 0.500 mol O2 -> 0.250 mol CO2 + 0.500 mol H2O, with 20.010 g on each side"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "chemical equations",
+    "coefficients and subscripts",
+    "particulate drawings",
+    "methane combustion",
+    "atom inventory",
+    "representational competence"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:59:52Z",
+  "references": [
+    {
+      "authors": "Yarroch, W. L.",
+      "database": "wiley",
+      "source": "Journal of Research in Science Teaching, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Student understanding of chemical equation balancing",
+      "url": "https://doi.org/10.1002/tea.3660220507",
+      "year": 1985
+    },
+    {
+      "authors": "Sanger, M. J.",
+      "database": "acs publications",
+      "source": "Journal of Chemical Education, ACS Publications",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Evaluating students' conceptual understanding of balanced equations and stoichiometric ratios using a particulate drawing",
+      "url": "https://doi.org/10.1021/ed082p131",
+      "year": 2005
+    },
+    {
+      "authors": "Taskin, V.; Bernholt, S.",
+      "database": "taylor francis",
+      "source": "International Journal of Science Education, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Students' understanding of chemical formulae: A review of empirical research",
+      "url": "https://doi.org/10.1080/09500693.2012.744492",
+      "year": 2014
+    },
+    {
+      "authors": "Naah, B. M.; Sanger, M. J.",
+      "database": "royal society of chemistry",
+      "source": "Chemistry Education Research and Practice, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Student misconceptions in writing balanced equations for dissolving ionic compounds in water",
+      "url": "https://doi.org/10.1039/c2rp00015f",
+      "year": 2012
+    },
+    {
+      "authors": "Taber, K. S.",
+      "database": "royal society of chemistry",
+      "source": "Chemistry Education Research and Practice, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Revisiting the chemistry triplet: drawing upon the nature of chemical knowledge and the psychology of learning to inform chemistry education",
+      "url": "https://doi.org/10.1039/c3rp00012e",
+      "year": 2013
+    },
+    {
+      "authors": "Talanquer, V.",
+      "database": "taylor francis",
+      "source": "International Journal of Science Education, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Macro, submicro, and symbolic: The many faces of the chemistry triplet",
+      "url": "https://doi.org/10.1080/09500690903386435",
+      "year": 2011
+    },
+    {
+      "authors": "Johnstone, A. H.",
+      "database": "royal society of chemistry",
+      "source": "Chemistry Education Research and Practice, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Teaching of chemistry - logical or psychological?",
+      "url": "https://doi.org/10.1039/a9rp90001b",
+      "year": 2000
+    },
+    {
+      "authors": "Flowers, P.; Theopold, K.; Langley, R.; Robinson, W. R.",
+      "database": "openstax",
+      "source": "OpenStax, Rice University",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "year": 2019
+    },
+    {
+      "authors": "International Union of Pure and Applied Chemistry",
+      "database": "iupac",
+      "source": "IUPAC Gold Book",
+      "source_site": "https://goldbook.iupac.org/",
+      "title": "Compendium of Chemical Terminology: stoichiometry",
+      "url": "https://doi.org/10.1351/goldbook.s06026",
+      "year": 2014
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "PubChem Compound Summary for CID 297, Methane",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/297",
+      "year": 2026
+    },
+    {
+      "authors": "National Institute of Standards and Technology",
+      "database": "nist",
+      "source": "NIST Chemistry WebBook",
+      "source_site": "https://webbook.nist.gov/",
+      "title": "Methane, NIST Chemistry WebBook, SRD 69",
+      "url": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74828&Units=SI&Mask=89",
+      "year": 2023
+    },
+    {
+      "authors": "Gilbert, J. K.; Treagust, D. F. (eds.)",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Multiple Representations in Chemical Education",
+      "url": "https://doi.org/10.1007/978-1-4020-8872-8",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pupil can balance methane combustion on paper and still draw a different reaction underneath it. The symbolic line reads CH4 + 2O2 -> CO2 + 2H2O. The drawing below it may show one large oxygen cluster, one invented water-like particle, or an extra oxygen molecule left floating beside the products. Each version looks tidy at a glance. Only one version preserves the substances, the atom inventory, and the mole ratio at the same time. This article audits that gap between a balanced line and a faithful particle drawing [1][2].\n\nThe distinction matters because the two kinds of number in an equation do different jobs. A subscript belongs inside a formula and states how many atoms of an element one particle contains. A coefficient stands before a formula and states how many whole particles, or how many moles, take part. Changing the first number changes the substance itself. Changing the second number changes only the amount represented. Reviews of research on chemical formulae repeatedly locate learner difficulty at exactly this boundary [3].\n\nMethane combustion is a useful test case because its arithmetic is small enough to check by hand. One carbon atom enters and one carbon atom leaves. Four hydrogen atoms enter and four hydrogen atoms leave. Four oxygen atoms enter and four oxygen atoms leave. Nothing in that inventory requires advanced mathematics. Yet the same inventory can be satisfied by drawings that are chemically wrong. That fact exposes a weakness in marking schemes that count atoms and stop there [1][2].\n\nConsider a product particle drawn with four hydrogen atoms and two oxygen atoms joined as one unit. Its atom count matches two separate water molecules. Its mass also matches two water molecules. A marker who checks only totals will pass it. A chemist should not pass it, because H4O2 as a single drawn unit is not the water named in the equation. The drawing has quietly replaced two familiar molecules with one unfamiliar entity [2][3].\n\nA second drawing can join the four reactant oxygen atoms into one O4 cluster. Again the oxygen total is four. Again the mass total is unchanged. The reactant, however, is no longer two molecules of oxygen gas. The coefficient 2 has been absorbed into a subscript, which is precisely the confusion reported in classroom studies of equation writing [1][4]. Atom conservation is necessary here, but it is plainly not sufficient.\n\nA third kind of error runs in the opposite direction. A pupil may apply the coefficient in 2H2O to hydrogen alone and draw H4O beside CO2. Hydrogen still totals four on the product side. Oxygen falls from four atoms to three atoms. One oxygen atom, worth 15.999 g per mole of reaction as written, has vanished from the account. That error is easier to catch, because the inventory itself protests [3].\n\nLeftover particles create a subtler problem. A box may show CH4 + 3O2 on the left and CO2 + 2H2O + O2 on the right. Every element balances. The extra oxygen molecule cancels when the net reaction is extracted. If the drawing does not label that molecule as unreacted excess, a reader may report an oxygen-to-methane ratio of 3 to 1. The true reacting ratio remains 2 to 1. Inclusion of unreacted species in an equation is another documented error pattern [2].\n\nScaling creates the mirror-image trap. Doubling every coefficient gives 2CH4 + 4O2 -> 2CO2 + 4H2O. The particle count doubles on both sides. The mass doubles on both sides. The chemical ratio does not change at all. A rubric that demands exactly three reactant particles would mark a correct drawing wrong. A rubric that checks ratios would accept it. Fair assessment therefore needs more than a single counting rule [2][3].\n\nThis article builds a five-gate audit for such drawings. Five checks cover identity, inventory, charge, ratio, and leftover status. A declared invented composite set of 48 drawings supplies the test material. No pupil was observed and no classroom record was used. Every count in the set is stated openly, so each percentage can be recomputed from the numbers given. The contribution is a novel marking instrument, offered as a new framework for classroom use. The aim is a marking instrument that a teacher can apply in under a minute per drawing [1].\n\nTwo further features make methane a fair opening case for younger pupils. Its formulas contain no brackets, charges, or state symbols that could distract from the number roles. Its products, carbon dioxide and water, are familiar from everyday talk about burning gas. Familiarity helps a pupil notice when a drawn particle stops matching a known substance. An unfamiliar reaction would let an invented particle hide behind unfamiliar names. Here the invented H4O2 unit stands out once anyone asks what it is called [3].\n\nThe question behind the audit is therefore practical rather than philosophical. Which checks must a marker perform before calling a drawing correct? Which checks merely repeat information that another check already supplied? Which omissions let a specific, documented error slip through? Answering those questions turns research findings into a usable routine. It also prevents the opposite waste of marking time on checks that add nothing [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Chemical knowledge is commonly described through macroscopic, submicroscopic, and symbolic representations. The macroscopic level concerns observable behaviour, such as a flame heating a pan. The submicroscopic level concerns particles that cannot be seen directly. The symbolic level concerns formulas, equations, and other written signs. Learning chemistry requires moving among these levels without confusing what each one claims [5][6].\n\nThat movement is not automatic. A formula is a compressed statement about composition. A particle drawing is a spatial statement about separate entities. An equation is a ratio statement about change. When a learner translates one statement into another, each compression must be unpacked correctly. Errors often appear during translation rather than during recall of the original line [6][7].\n\nJohnstone argued that the order and load of these representational demands affect whether novices can cope with a topic. Presenting observable change, invisible particles, and dense symbols all at once can overload a beginner. A staged translation task reduces that load by isolating one move at a time. The audit proposed here follows that logic, because each gate isolates one representational demand [7].\n\nResearch on formula understanding supports the same caution. Taskin and Bernholt reviewed empirical studies and grouped difficulties around language, concepts, and the selection or interpretation of formulas. A subscript is therefore not a decorative small digit. It carries compositional meaning that a learner may not yet attach to it. Teaching that treats it as mere notation invites the errors examined here [3].\n\nYarroch interviewed fourteen high school students about balancing simple equations. All of them balanced the four equations presented. Seven nevertheless produced diagrams that did not match the notation they had written. Those seven also showed weak understanding of subscripts and were willing to alter them. Successful balancing, in that study, did not guarantee a consistent particle picture [1].\n\nSanger asked 156 students to write balanced equations for a particulate drawing question. Confusion between subscripts and coefficients was among the most common errors. Including unreacted species in the equation was another frequent error. Students who confused the two kinds of number also performed worse on later stoichiometric calculations. The drawing and the calculation are therefore linked, not separate skills [2].\n\nNaah and Sanger found a similar pattern in equations for dissolving ionic compounds. Confusion over subscripts and coefficients appeared alongside other misconceptions about the dissolving process. Their context differed from combustion, since ions and water were involved. The underlying notational issue was the same. A number placed in the wrong role changes the chemical claim being made [4].\n\nThese findings justify separating identity from inventory. Identity asks whether each drawn particle is the substance named by its formula. Inventory asks whether the total number of atoms of each element is conserved. A drawing can pass the second question while failing the first, as the H4O2 example shows. Collapsing both questions into one mark hides that difference from the learner [1][4].\n\nConservation itself rests on a simple accounting principle. In an ordinary chemical reaction, atoms are rearranged rather than created or destroyed. Each element therefore needs the same total on both sides of a complete equation. Charge needs the same treatment when ions appear. Methane combustion involves neutral molecules only, so its charge total is zero on both sides [8][9].\n\nStoichiometric coefficients express relative amounts, not masses and not speeds. The coefficient ratio 1 to 2 to 1 to 2 can describe molecules or moles with equal validity. Multiplying every coefficient by the same positive factor leaves the ratio untouched. That invariance is why a doubled drawing can be fully correct. It is also why an unlabelled leftover molecule is dangerous, because it distorts the apparent ratio [8][9].\n\nMass provides a second accounting channel, but it has a blind spot. Regrouping the same atoms into different particles does not change total mass. Two water molecules and one H4O2 unit weigh the same. Two oxygen molecules and one O4 cluster weigh the same. Mass balance can detect a missing atom, yet it cannot detect a regrouping error. Identity checking must therefore come before mass checking [8].\n\nRepresentational competence also includes knowing what a drawing does not claim. A particle box does not show bond angles accurately unless that is its stated purpose. It does not show reaction rate, temperature, or the path taken by individual atoms. Judging a drawing for features it never promised would be unfair. The five gates in this article judge only identity, inventory, charge, ratio, and leftover status [5][6].\n\nThe theoretical claim can now be stated compactly. A faithful drawing must preserve substances first and totals second. Totals without identity can certify invented particles. Identity without totals can certify an unbalanced reaction. Ratio without leftover labelling can certify excess reagent as consumed reagent. Each gate blocks a distinct route to a false pass [2][3].\n\nBracketed formulas show why identity checking must understand grouping, not just totals. In Ca(OH)2, the subscript 2 after the bracket multiplies both oxygen and hydrogen. One formula unit therefore holds one calcium, two oxygen, and two hydrogen atoms. A drawing with one CaOH unit beside a loose oxygen atom would keep some totals while breaking the substance. Methane has no brackets, yet the same grouping principle governs its molecules. Particles are units first and atom collections second [3][8].\n\nState symbols add a related layer of meaning. Writing H2O(l) claims liquid water, while H2O(g) claims water vapour. A particle drawing usually cannot show that distinction without labels or spacing conventions. The audit therefore treats state as outside its five gates for this reaction. That restraint is deliberate, because a gate should only judge what the task asked pupils to show. Adding unstated demands during marking would undermine trust in the rubric [5][6].\n\nThe difference between amount and composition also explains a common verbal slip. Pupils may say that 2H2O contains two hydrogen atoms, reading the coefficient as the hydrogen count. Others may say it contains two oxygen atoms and stop there, forgetting hydrogen entirely. Both readings attach a number to the wrong scope. Naming the particle first, then counting inside it, then counting copies, fixes the scope order. The gate sequence enforces exactly that order of operations [2][3].\n\nConservation of atoms should not be confused with conservation of molecules. Methane combustion begins with three molecules and ends with three molecules, but that equality is accidental. Hydrogen combustion, 2H2 + O2 -> 2H2O, begins with three molecules and ends with two. A pupil who expects molecule counts to match will struggle with that second reaction. The audit never requires equal molecule totals, only equal atom totals and a correct ratio. That choice protects transfer to reactions where molecule numbers genuinely change [8][9].\n\nEnergy language needs similar restraint. A balanced equation does not state how fast methane burns or how much heat a particular burner delivers. Coefficients describe proportions in the reaction as written, not performance in a kitchen. Drawings likewise show proportions, not flames, temperatures, or time. Keeping those boundaries clear prevents pupils from reading claims into a representation that it never made. Representational competence includes respecting such boundaries [5][6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses a declared invented composite scenario with 48 particle drawings. The drawings are teaching constructions, not records from any school. Six categories exhaust the set, and their counts sum to 48. Eighteen drawings show the standard correct reaction. Three show the doubled correct reaction. The remaining twenty-seven drawings contain one planted fault each. Every percentage reported later follows from these stated counts [1][2].\n\nCategory A contains the eighteen standard drawings. Each shows one CH4 molecule and two O2 molecules before the arrow. Each shows one CO2 molecule and two H2O molecules after the arrow. Category F contains three doubled drawings with coefficients 2, 4, 2, and 4. Both categories should pass every gate. Together they form the twenty-one genuinely correct drawings in the set [8].\n\nCategory B contains seven drawings with a subscript substitution on the product side. The two water molecules are merged into one H4O2 unit. Carbon dioxide remains correct, and the reactant side remains correct. Atom totals still read one carbon, four hydrogen, and four oxygen on each side. Only the identity gate can catch this fault. That design tests whether a rubric looks beyond totals [1][3].\n\nCategory C contains five drawings with a coefficient absorbed into a subscript. The two oxygen molecules are merged into one O4 cluster on the reactant side. Methane, carbon dioxide, and water are all drawn correctly. Oxygen still totals four atoms on each side. The fault again survives atom counting and mass counting. It fails only when particle identity is inspected [4].\n\nCategory D contains nine drawings where the water coefficient is applied to hydrogen alone. The product side shows CO2 beside a single H4O unit. Hydrogen totals four, carbon totals one, and oxygen totals three. The reactant side holds four oxygen atoms, so one oxygen atom is missing. This category tests the inventory gate in its simplest form. It also produces a measurable mass deficit [8].\n\nCategory E contains six drawings with an unlabelled leftover oxygen molecule. Three O2 molecules appear before the arrow. Carbon dioxide, two water molecules, and one O2 molecule appear after it. The net reaction is correct once the leftover cancels. Without a label, however, the apparent oxygen ratio is inflated. This category tests whether excess reagent is distinguished from consumed reagent [2].\n\nFive gates were applied to every category in a fixed order. Gate 1 checks that each drawn particle matches a named substance. Gate 2 counts carbon, hydrogen, and oxygen atoms on both sides. Gate 3 checks that total charge is equal, which here means zero against zero. Gate 4 extracts the reacting ratio after cancelling any labelled leftover. Gate 5 requires every leftover particle to be marked as unreacted [5][9].\n\nAtomic weights used for mass checks are 12.011 for carbon, 1.008 for hydrogen, and 15.999 for oxygen. These values give CH4 a molar mass of 16.043 g per mole. They give O2 a molar mass of 31.998 g per mole. They give CO2 a molar mass of 44.009 g per mole. They give H2O a molar mass of 18.015 g per mole. PubChem lists methane at 16.043 g per mole, which matches the computed value [10].\n\nThe standard reaction mass is then 16.043 plus twice 31.998, equalling 80.039 g. The product mass is 44.009 plus twice 18.015, also equalling 80.039 g. The doubled reaction mass is 160.078 g on each side. Category D products weigh 44.009 plus 20.031, equalling 64.040 g. The deficit is 15.999 g, exactly one mole of oxygen atoms. Relative to 80.039 g, that deficit is 19.99 percent, effectively one fifth [8][10].\n\nThree marking policies were compared on the same composite set. Policy 1 passes any drawing whose atom totals balance. Policy 2 adds the identity gate to atom counting. Policy 3 applies all five gates, including ratio extraction and leftover labelling. Comparing policies on identical material isolates the effect of the rubric itself. No claim is made about how often real pupils produce each category [1][2].\n\nA molar-scale probe checks that the audit survives a change of amount. Burning 0.250 mol of methane requires 0.500 mol of oxygen. That oxygen amount weighs 15.999 g, and the methane weighs 4.011 g. Products are 0.250 mol of carbon dioxide at 11.002 g and 0.500 mol of water at 9.008 g. Reactants total 20.010 g and products total 20.010 g after rounding. The ratio, not the batch size, carries the chemistry [8][9].\n\nThe selection criteria for categories were fixed before any policy was scored. Each category had to isolate one documented error type or one correct variant. Inclusion required a fault that a teacher could plausibly meet in a particle-drawing task. Exclusion removed faults that need specialist knowledge beyond the equation itself. This protocol keeps the sample focused on number-role confusion and its close relatives. The procedure then applied identical gates to every category, with no category-specific exceptions [1][2].\n\nA step-by-step analysis sheet recorded five verdicts for each category. The sheet listed identity, inventory, charge, ratio, and leftover status as separate columns. Data entered in one column could not overwrite a failure in another column. That separation matters because a single total score would hide which check failed. Comparing column totals across categories shows where each policy gains or loses power. The review of those columns, rather than a single pass rate, drives the conclusions [5].\n\nSensitivity checks varied the category counts to test whether conclusions depend on the chosen mix. If category B held fourteen drawings instead of seven, identity checking would remove fourteen false passes rather than twelve. If category E vanished, Policy 2 and Policy 3 would agree exactly. The ranking of policies never reverses under such changes, because each added gate only removes false passes. Magnitudes shift with the mix, while the direction of each gate effect stays fixed. That stability supports the recommendation even though the counts are invented [2].\n\nPartial credit was also examined as a secondary scoring option. Awarding one point per gate gives correct drawings five points out of five. Category B and C drawings earn four points, losing only identity. Category E drawings earn four points if ratio extraction is credited after cancellation, losing leftover labelling. Category D drawings earn two points, for charge and leftover status alone. Such scores describe progress without calling a faulty drawing correct [3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Policy 1, atom counting alone, passes thirty-nine of the forty-eight drawings. That figure is 81.25 percent of the set. Only the nine category D drawings fail, because only they break the inventory. The seven H4O2 drawings pass. The five O4 drawings pass. The six unlabelled leftover drawings also pass. A teacher using this policy would report a healthy class average while missing most of the planted faults [1].\n\nThe false-pass rate is more revealing than the headline pass rate. Twenty-seven drawings contain a genuine fault. Eighteen of those twenty-seven pass under Policy 1. The false-pass rate among faulty drawings is therefore 66.7 percent. Two thirds of the errors are invisible to the instrument. That result mirrors the interview evidence that correct balancing can coexist with inconsistent diagrams [1][2].\n\nPolicy 2 adds the identity gate and immediately removes twelve false passes. The seven category B drawings fail because H4O2 is not water. The five category C drawings fail because O4 is not oxygen gas. Passes fall from thirty-nine to twenty-seven, or 56.25 percent of the set. The six leftover drawings still pass at this stage. Their particles are genuine substances, so identity alone cannot fault them [3][4].\n\nPolicy 3 applies ratio extraction and leftover labelling as well. The six category E drawings now fail as drawn, because the excess oxygen is unmarked. Passes fall to twenty-one, which is exactly the eighteen standard drawings plus the three doubled ones. The pass rate becomes 43.75 percent. Every genuinely correct drawing passes, and every faulty drawing fails. On this constructed set, the five-gate audit has no false passes and no false failures [2].\n\nThat perfect separation should not be oversold. The categories were designed around the gates, so separation is partly built into the test. The value lies in showing which gate does which work. Identity removes twelve false passes. Leftover labelling removes six more. Inventory removes the nine drawings with a missing oxygen atom. No single gate achieves the full result alone [5][6].\n\nThe doubled drawings deserve separate attention. Under a rigid particle-count rubric, category F would fail for showing four oxygen molecules. Under the ratio gate, it passes because 2 to 4 to 2 to 4 reduces to 1 to 2 to 1 to 2. Its mass account also closes at 160.078 g on each side. Rejecting it would punish a correct generalisation about scaling. Accepting it teaches that coefficients state proportions rather than a fixed batch [8][9].\n\nMass checking, often treated as the strongest test, proves weaker than identity checking here. Categories B and C both close their mass accounts at 80.039 g. Their atoms are merely regrouped, so no mass is gained or lost. Category E also closes, at 112.037 g on each side, because the leftover oxygen appears twice. Only category D fails on mass, with its 15.999 g deficit. Mass is a useful alarm for missing atoms and a silent witness for regrouping [10][11].\n\nNIST lists the molecular weight of methane as 16.0425, close to the 16.043 value used here. The small difference reflects rounding conventions in atomic weights. It does not affect any gate outcome in this audit. Even a one percent shift in molar masses would leave every category verdict unchanged. The audit depends on particle identity and integer atom counts, not on precise atomic weights. That robustness suits classroom use, where periodic table values vary by edition [11].\n\nCharge checking looks trivial for methane combustion, since every particle is neutral. Including it still matters for transfer to other reactions. A pupil who learns to ask about charge here will ask about it for ionic equations later. Naah and Sanger showed that charge and subscript issues travel together in dissolving equations. A gate that costs two seconds on neutral molecules can prevent larger errors elsewhere. Habits formed on simple material carry into harder material [4].\n\nThe audit also clarifies feedback language. Telling a pupil that an answer is wrong gives no route to repair. Naming the failed gate gives a specific repair instruction. A category B pupil needs to split one invented particle into two water molecules. A category C pupil needs to split one cluster into two oxygen molecules. A category E pupil needs only to label the leftover, not redraw the reaction [3][6].\n\nThose different repairs carry different teaching implications. Splitting H4O2 addresses the meaning of a subscript inside a formula. Splitting O4 addresses the meaning of a coefficient before a formula. Labelling leftover oxygen addresses the difference between present and consumed. One generic correction, such as recount the atoms, fits none of these faults well. Gate-specific feedback is therefore more instructive than a single score [1][2].\n\nA one-minute marking routine follows from the gate order. First, name every drawn particle aloud and reject any invented substance. Second, tally carbon, hydrogen, and oxygen on both sides. Third, confirm that charge matches. Fourth, cancel any labelled leftover and reduce the ratio. Fifth, check that nothing unreacted sits unmarked in either box. Each step is a yes-or-no question, which keeps marking consistent between teachers [5][12].\n\nMultiple representations research supports making those steps explicit. Gilbert and Treagust assembled work showing that macro, submicro, and symbolic forms must be linked deliberately. Links that experts make silently often remain invisible to novices. Naming each particle aloud forces the symbolic-to-submicro link into the open. The tally then forces the submicro-to-symbolic link in the opposite direction [12].\n\nSeveral limits bound the conclusions. The composite set contains invented counts, so its percentages describe the instrument, not any real class. Real drawings may combine two faults in one box, which this set excludes. Hand-drawn particles can also be ambiguous, with bonds that are hard to read. The audit assumes each particle can be identified before gates are applied. Ambiguous artwork needs a clarification question before any verdict [6][12].\n\nThe reaction chosen is also unusually clean. Methane combustion has four substances, no ions, no precipitate, and no fractional coefficients. Reactions with polyatomic ions add bracket subscripts that multiply whole groups. Reactions with state symbols add another layer of notation. The five gates should extend to those cases, but that extension is not tested here. Claiming more than the test supports would repeat the overclaiming this article criticises [4][8].\n\nA further limit concerns what counts as an invented particle. H4O2 fails because the equation names water, not because such a grouping is unimaginable in all chemistry. Hydrogen peroxide is H2O2, a real substance with a different formula. If an equation genuinely named hydrogen peroxide, drawing H2O2 would pass the identity gate. Identity is therefore relative to the stated reaction. The gate checks fidelity to the claim, not conformity to a fixed list [8][10].\n\nExcess reagent handling needs the same care. In a real burner, extra oxygen is normal and often desirable. The fault in category E is not the presence of excess oxygen. The fault is presenting it without distinguishing consumed from unconsumed amounts. A labelled leftover would pass all five gates. That distinction protects correct practical reasoning from being marked as an error [2][9].\n\nThe molar probe reinforces the ratio point at a different scale. Halving the standard batch to 0.250 mol of methane halves every mass. It does not halve any subscript, because formulas do not scale with batch size. Pupils who merge particles when amounts change are confusing batch with composition. The audit catches that confusion at the identity gate regardless of scale. Scale invariance is thus a feature of the instrument, not an extra test [8].\n\nTaken together, the results support a modest but firm recommendation. Mark particle drawings with identity first, inventory second, and ratio with leftover labelling third. Report which gate failed rather than only a total mark. Accept scaled drawings that preserve the ratio. Treat mass balance as a supporting check, never as the sole criterion. These habits cost little time and block the most common false passes [1][2][3].\n\nPartial credit changes the story in a useful way without weakening the pass standard. Across forty-eight drawings, the maximum gate score is 240 points. Correct drawings contribute 105 points, since twenty-one drawings earn five each. Categories B and C contribute 48 points from twelve drawings at four each. Category E contributes 24 points, and category D contributes 18 points. The total is 195 of 240, or 81.25 percent of available gate points. That figure coincidentally matches the Policy 1 pass rate, yet it means something different. It measures how much of the required reasoning is present, not how many drawings are fully right [1][3].\n\nReporting both numbers would give a teacher a richer picture. A class could show high gate points alongside few fully correct drawings. That pattern signals near-miss reasoning that targeted feedback can repair quickly. A class with low gate points and few correct drawings needs reteaching, not just feedback. The distinction guides the next lesson far better than one percentage. Assessment information should point toward an action, and gate profiles do that [6][12].\n\nInter-marker agreement should also improve under the five-gate routine. Vague impressions of neatness or effort have no column on the analysis sheet. Each verdict rests on a countable or nameable feature of the drawing. Two markers may still disagree about ambiguous artwork, but they will disagree at a named gate. That localisation makes moderation discussions short and concrete. It also shows pupils that marks follow public criteria rather than marker mood [5].\n\nTransfer to ethane combustion offers a quick test of whether pupils learned the principle. The balanced equation is 2C2H6 + 7O2 -> 4CO2 + 6H2O. Carbon totals four, hydrogen totals twelve, and oxygen totals fourteen on each side. A merged-particle error could hide inside those larger numbers just as easily. Pupils who name particles before counting should catch it without new instruction. Pupils who only memorised the methane answer will not, which itself is diagnostic [8].\n\nThe same transfer logic applies to ionic equations, with charge promoted from formality to necessity. Dissolving calcium chloride gives CaCl2(s) -> Ca2+(aq) + 2Cl-(aq). Charge totals zero on the left and zero on the right, since +2 balances two lots of -1. Drawing one Cl2 particle instead of two chloride ions would break identity and charge together. The gates catch that error from two directions at once. Redundancy of that kind is welcome when the chemistry grows harder [4][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A balanced equation and a faithful drawing are related claims, but they are not the same claim. The equation states a ratio among named substances. The drawing states which particles exist before and after the change. Methane combustion shows how easily those claims can drift apart. Atom totals alone cannot detect the drift, because regrouped atoms keep the same totals [1][2].\n\nThe composite audit makes the cost of weak marking concrete. Counting atoms alone passed 81.25 percent of forty-eight drawings. It also passed 66.7 percent of the drawings that contained a planted fault. Adding identity checking cut passes to 56.25 percent. Applying all five gates left exactly the twenty-one correct drawings standing. Each gate earned its place by removing a distinct class of false pass [3][4].\n\nIdentity checking did the heaviest work in this set. It rejected seven drawings built around an invented H4O2 particle. It rejected five drawings built around an O4 cluster. Neither fault disturbed atom totals or mass totals. Both faults changed the substance being claimed. That is why subscripts must be taught as composition, not as small print [3].\n\nLeftover labelling did quieter but still important work. Six drawings hid an unreacted oxygen molecule inside an apparently balanced box. Their net chemistry was right and their apparent ratio was wrong. A single word, excess, written beside the leftover would repair each one. Assessment should reward that distinction instead of flattening it into a pass [2].\n\nThe three doubled drawings guard against the opposite injustice. Correct chemistry can be written at any scale that preserves the ratio. Marking schemes should test proportion, not memorised particle counts. A pupil who doubles every coefficient understands something real about equations. The ratio gate recognises that understanding instead of penalising it [8][9].\n\nFor classroom use, the routine fits on an index card. Name each particle and reject invented substances. Tally every element on both sides. Check charge, even when it is zero. Cancel labelled leftovers and reduce the ratio. Confirm that nothing unreacted remains unmarked. Feedback then names the failed gate, which tells the pupil exactly what to repair [5][12].\n\nThe limits of this study remain clear. Its drawings and counts are declared inventions, built to test an instrument. They estimate no real error frequency in any school. Messier reactions, ambiguous artwork, and combined faults still need field testing. Those cautions narrow the claim without weakening the central finding. A rubric that never checks identity will certify invented particles [6][7].\n\nThe final recommendation is therefore practical rather than grand. Teach the subscript as the recipe inside one particle. Teach the coefficient as the count of whole particles. Mark drawings gate by gate, in that order. Pupils then learn that balancing is not a numbers game played on a line of symbols. It is an account of substances, atoms, and proportions that must agree in every representation [1][3].\n\nThis contribution extends earlier findings in one specific direction. Prior studies established that balancing skill and diagram consistency can come apart. The present audit converts that warning into a sequence of marker actions. It also quantifies, on declared composite material, how much each added check changes verdicts. A novel framework is only useful if a busy teacher can run it, so brevity shaped every gate. Five yes-or-no questions proved sufficient for the faults tested here [1][2].\n\nFuture work should test the routine on real pupil drawings across several reactions. Such a study could measure error frequencies that this article deliberately does not claim. It could also check whether gate-specific feedback repairs faults faster than a total mark. Until then, the safe claim stays narrow and practical. Check identity before totals, label leftovers, and accept correct scaling. Those three habits would have caught every planted fault in this set [3][12]."
+    }
+  ],
+  "slug": "methane-combustion-drawing-coefficient-subscript-atom-inventory-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite drawings of methane combustion audited by category.",
+      "rows": [
+        [
+          "Category",
+          "Drawings",
+          "Atom totals",
+          "Identity",
+          "Verdict under five gates"
+        ],
+        [
+          "A standard correct",
+          "18",
+          "C1 H4 O4 both sides",
+          "All substances genuine",
+          "Pass"
+        ],
+        [
+          "F doubled correct",
+          "3",
+          "C2 H8 O8 both sides",
+          "All substances genuine",
+          "Pass"
+        ],
+        [
+          "B merged H4O2 product",
+          "7",
+          "C1 H4 O4 both sides",
+          "H4O2 is not water",
+          "Fail identity"
+        ],
+        [
+          "C merged O4 reactant",
+          "5",
+          "C1 H4 O4 both sides",
+          "O4 is not oxygen gas",
+          "Fail identity"
+        ],
+        [
+          "D H4O product",
+          "9",
+          "Oxygen 4 against 3",
+          "H4O is not water",
+          "Fail inventory"
+        ],
+        [
+          "E unlabelled leftover O2",
+          "6",
+          "C1 H4 O6 both sides",
+          "All substances genuine",
+          "Fail leftover labelling"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no pupil drawings were collected."
+    },
+    {
+      "caption": "Pass outcomes under three marking policies on the same 48 declared invented drawings.",
+      "rows": [
+        [
+          "Marking policy",
+          "Passes",
+          "Pass rate",
+          "Faulty drawings passed",
+          "False-pass rate"
+        ],
+        [
+          "Policy 1 atom totals only",
+          "39 of 48",
+          "81.25 percent",
+          "18 of 27",
+          "66.7 percent"
+        ],
+        [
+          "Policy 2 totals plus identity",
+          "27 of 48",
+          "56.25 percent",
+          "6 of 27",
+          "22.2 percent"
+        ],
+        [
+          "Policy 3 all five gates",
+          "21 of 48",
+          "43.75 percent",
+          "0 of 27",
+          "0 percent"
+        ],
+        [
+          "Mass balance alone",
+          "39 of 48",
+          "81.25 percent",
+          "18 of 27",
+          "66.7 percent"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article from the category counts stated in the Approach."
+    }
+  ],
+  "title": "One Invented Particle: A Coefficient, Subscript and Atom Inventory Audit of Methane Combustion Drawings"
+}
