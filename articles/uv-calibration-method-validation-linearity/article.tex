@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -162,7 +162,7 @@ Dilution experiments separate robustness by deliberate variation effects from sp
 
 The ferromagnetic by-product, often ignored, etches later stages of verifying system suitability before runs in environmental monitoring.
 
-\begin{table}[htbp]\centering\caption{Central contrasts in validation of quantitative analytical methods and what each choice signals. Source: Analysis proposed in this article from the compared evidence.}\begin{tabular}{llll}\toprule Aspect & Key feature & Observable & Implication \\ linearity assessment by residuals & preparing calibration series & recovery percentages near 100 & pharmaceutical quality control \\ accuracy through recovery studies & spiking samples for recovery & relative standard deviations below 2 percent & clinical assay validation \\ repeatability and intermediate precision & replicating across days and analysts & correlation coefficients approaching unity & food contaminant methods \\ specificity against placebo & varying parameters for robustness & residual patterns & environmental monitoring \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Central contrasts in validation of quantitative analytical methods and what each choice signals. Source: Analysis proposed in this article from the compared evidence.}\begin{tabularx}{\linewidth}{>{\hsize=1.048\hsize\raggedright\arraybackslash}X>{\hsize=0.974\hsize\raggedright\arraybackslash}X>{\hsize=1.121\hsize\raggedright\arraybackslash}X>{\hsize=0.857\hsize\raggedright\arraybackslash}X}\toprule Aspect & Key feature & Observable & Implication \\ linearity assessment by residuals & preparing calibration series & recovery percentages near 100 & pharmaceutical quality control \\ accuracy through recovery studies & spiking samples for recovery & relative standard deviations below 2 percent & clinical assay validation \\ repeatability and intermediate precision & replicating across days and analysts & correlation coefficients approaching unity & food contaminant methods \\ specificity against placebo & varying parameters for robustness & residual patterns & environmental monitoring \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}recovery = measured concentration / spiked concentration times 100\end{equation}
 \begin{equation}observed response = f(linearity assessment by residuals, accuracy through recovery studies, conditions)\end{equation}
 
@@ -179,13 +179,13 @@ The ferromagnetic by-product, often ignored, etches later stages of verifying sy
 \renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
-\bibitem{ref1} Skoog, D. A.; Holler, F. J.; Crouch, S. R. (2018). Principles of Instrumental Analysis. \textit{Cengage}. \url{https://search.crossref.org/search/works?q=Principles+of+Instrumental+Analysis&from_ui=yes}
-\bibitem{ref2} Gross, J. H. (2017). Mass Spectrometry: A Textbook. \textit{Springer}. \href{https://doi.org/10.1007/978-3-319-54398-7}{https://doi.org/10.1007/978-3-319-54398-7}
-\bibitem{ref3} Thomas, R. (2013). Practical Guide to ICP-MS. \textit{CRC Press}. \url{https://search.crossref.org/search/works?q=Practical+Guide+to+ICP-MS&from_ui=yes}
-\bibitem{ref4} McMaster, M. C. (2008). GC/MS: A Practical User's Guide. \textit{Wiley}. \url{https://search.crossref.org/search/works?q=GC%2FMS%3A+A+Practical+User%27s+Guide&from_ui=yes}
-\bibitem{ref5} Currie, L. A. (1968). Limits for qualitative detection and quantitative determination. \textit{Analytical Chemistry}. \href{https://doi.org/10.1021/ac60263a007}{https://doi.org/10.1021/ac60263a007}
-\bibitem{ref6} Kellner, R.; Mermet, J.-M.; Otto, M.; Valcárcel, M.; Widmer, H. M. (2004). Analytical Chemistry. \textit{Wiley-VCH}. \url{https://search.crossref.org/search/works?q=Analytical+Chemistry&from_ui=yes}
-\bibitem{ref7} Magnusson, B.; Örnemark, U. (2014). Eurachem Guide: The Fitness for Purpose of Analytical Methods. \textit{Eurachem}. \url{https://search.crossref.org/search/works?q=Eurachem+Guide%3A+The+Fitness+for+Purpose+of+Analytical+Methods&from_ui=yes}
-\bibitem{ref8} Harvey, D. (2000). Modern Analytical Chemistry. \textit{McGraw-Hill}. \url{https://search.crossref.org/search/works?q=Modern+Analytical+Chemistry&from_ui=yes}
+\bibitem{ref1} Ji, D.; Palm, M.; Sun, X.; Notholt, J. (2025). Expanding the Langley Calibration Method to Infrared Wavelengths: Modeling, Validation, and Applications. \textit{Copernicus GmbH}. \href{https://doi.org/10.5194/egusphere-egu25-9716}{https://doi.org/10.5194/egusphere-egu25-9716}
+\bibitem{ref2} Mark, H.; Workman, J. (2018). Linearity in Calibration, Act III Scene I: Importance of (Non)linearity. \textit{Chemometrics in Spectroscopy}. \href{https://doi.org/10.1016/b978-0-12-805309-6.00064-7}{https://doi.org/10.1016/b978-0-12-805309-6.00064-7}
+\bibitem{ref3} Na, W.; Chung, H. (2025). Linearity Calibration Method for Stochastic Time-to-Digital Converters. \textit{IEEE Access}. \href{https://doi.org/10.1109/access.2025.3572122}{https://doi.org/10.1109/access.2025.3572122}
+\bibitem{ref4} Brown, P. (1994). Non-linearity and selection. \textit{Measurement, Regression, and Calibration}. \href{https://doi.org/10.1093/oso/9780198522454.003.0007}{https://doi.org/10.1093/oso/9780198522454.003.0007}
+\bibitem{ref5} Drennen, J. (2003). Calibration Transfer: A Critical Component of Analytical Method Validation. \textit{NIR news}. \href{https://doi.org/10.1255/nirn.736}{https://doi.org/10.1255/nirn.736}
+\bibitem{ref6} Gelnar, D.; Zegzulka, J. (2019). Process Validation and Calibration. \textit{Discrete Element Method in the Design of Transport Systems}. \href{https://doi.org/10.1007/978-3-030-05713-8\_9}{https://doi.org/10.1007/978-3-030-05713-8\_9}
+\bibitem{ref7} Garofolo, F. (2004). LC‐MS Instrument Calibration. \textit{Analytical Method Validation and Instrument Performance Verification}. \href{https://doi.org/10.1002/0471463728.ch13}{https://doi.org/10.1002/0471463728.ch13}
+\bibitem{ref8} Moosavi, S.; Ghassabian, S. (2018). Linearity of Calibration Curves for Analytical Methods: A Review of Criteria for Assessment of Method Reliability. \textit{Calibration and Validation of Analytical Methods - A Sampling of Current Approaches}. \href{https://doi.org/10.5772/intechopen.72932}{https://doi.org/10.5772/intechopen.72932}
 \end{thebibliography}
 \end{document}
