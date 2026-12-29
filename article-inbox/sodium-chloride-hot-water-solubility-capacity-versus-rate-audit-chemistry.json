@@ -1,0 +1,257 @@
+{
+  "abstract": "Hot water makes sodium chloride disappear quickly, and that speed is often misread as a large gain in solubility capacity. The objective of this article is to audit that confusion for sodium chloride in hot and cold water. The method is a declared invented composite scenario with checkable arithmetic. It compares saturation capacity at 20 and 80 degrees Celsius with dissolution time for a smaller, fully soluble dose. The results show a capacity rise from 36.0 to 38.0 grams per 100 grams of water. That gain is only 5.6 percent, while the declared dissolution time falls fourfold. A diffusion estimate from temperature and water viscosity predicts a 3.40-fold transport gain. The remaining factor is 1.18, plausibly assigned to convection and boundary layer thinning. Cooling a saturated hot solution therefore returns only 2.0 grams of crystals per 100 grams of water. The conclusion is that heat mainly buys dissolution rate, not much extra sodium chloride capacity. This contribution separates endpoint capacity from approach speed in one auditable ratio. The new approach gives teachers and laboratory writers a compact test for exaggerated hot water claims.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all masses, times, capacities and uncertainty values are invented declared composite teaching constructions, and no salt was weighed or dissolved.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Dissolution: NaCl(s) -> Na+(aq) + Cl-(aq)",
+    "Capacity ratio: 38.0 / 36.0 = 1.056, a gain of 5.6 percent",
+    "Saturated mass fraction: 36.0 / 136.0 = 26.5 percent cold; 38.0 / 138.0 = 27.5 percent hot",
+    "Saturated molality: (36.0 / 58.44) / 0.1000 = 6.16 mol per kg cold; (38.0 / 58.44) / 0.1000 = 6.50 mol per kg hot",
+    "Noyes Whitney form: dm/dt = D x A x (Cs - C) / h",
+    "Speed ratio: 240 s / 60 s = 4.00; confusion index: 4.00 / 1.056 = 3.79",
+    "Diffusion ratio estimate: (353.15 / 293.15) x (1.002 / 0.355) = 3.40",
+    "Cooling yield: 2.0 / 38.0 x 100 = 5.3 percent of dissolved sodium chloride"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "sodium chloride solubility",
+    "dissolution rate",
+    "hot water capacity",
+    "saturation limit",
+    "temperature effect",
+    "chemistry education audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:52:12Z",
+  "references": [
+    {
+      "authors": "International Union of Pure and Applied Chemistry",
+      "source": "Compendium of Chemical Terminology, the Gold Book, IUPAC",
+      "source_site": "https://goldbook.iupac.org/",
+      "title": "Solubility",
+      "url": "https://doi.org/10.1351/goldbook.S05740",
+      "year": 2025
+    },
+    {
+      "authors": "Archer, D. G.",
+      "database": "aip publishing",
+      "source": "Journal of Physical and Chemical Reference Data, AIP Publishing",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Thermodynamic Properties of the NaCl + H2O System. II. Thermodynamic Properties of NaCl(aq), NaCl.2H2O(cr), and Phase Equilibria",
+      "url": "https://doi.org/10.1063/1.555915",
+      "year": 1992
+    },
+    {
+      "authors": "Hixson, A. W.; Crowell, J. H.",
+      "database": "acs publications",
+      "source": "Industrial and Engineering Chemistry, American Chemical Society",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Dependence of Reaction Velocity upon Surface and Agitation",
+      "url": "https://pubs.acs.org/iechad/article-abstract/23/8/923/1085901/Dependence-of-Reaction-Velocity-upon-surface-and?redirectedFrom=fulltext",
+      "year": 1931
+    },
+    {
+      "authors": "Holmberg, N.; Chen, J.-C.; Foster, A. S.; Laasonen, K.",
+      "database": "royal society of chemistry",
+      "source": "Physical Chemistry Chemical Physics, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Dissolution of NaCl Nanocrystals: An Ab Initio Molecular Dynamics Study",
+      "url": "https://doi.org/10.1039/c4cp00635f",
+      "year": 2014
+    },
+    {
+      "authors": "Chen, J.-C.; Reischl, B.; Spijker, P.; Holmberg, N.; Laasonen, K.; Foster, A. S.",
+      "database": "royal society of chemistry",
+      "source": "Physical Chemistry Chemical Physics, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Ab Initio Kinetic Monte Carlo Simulations of Dissolution at the NaCl-Water Interface",
+      "url": "https://doi.org/10.1039/c4cp02375g",
+      "year": 2014
+    },
+    {
+      "authors": "Lanaro, G.; Patey, G. N.",
+      "database": "acs publications",
+      "source": "Journal of Physical Chemistry B, American Chemical Society",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Molecular Dynamics Simulation of NaCl Dissolution",
+      "url": "https://doi.org/10.1021/jp512358s",
+      "year": 2015
+    },
+    {
+      "authors": "Joswiak, M. N.; Doherty, M. F.; Peters, B.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "Ion Dissolution Mechanism and Kinetics at Kink Sites on NaCl Surfaces",
+      "url": "https://doi.org/10.1073/pnas.1713452115",
+      "year": 2018
+    },
+    {
+      "authors": "Dahlgren, D.; Sjogren, E.; Lennernas, H.",
+      "database": "pubmed central",
+      "source": "ADMET and DMPK",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Intestinal Absorption of BCS Class II Drugs Administered as Nanoparticles: A Review Based on In Vivo Data from Intestinal Perfusion Models",
+      "url": "https://doi.org/10.5599/admet.881",
+      "year": 2020
+    },
+    {
+      "authors": "Huber, M. L.; Perkins, R. A.; Laesecke, A.; Friend, D. G.; Sengers, J. V.; Assael, M. J.; Metaxa, I. N.; Vogel, E.; Mares, R.; Miyagawa, K.",
+      "database": "aip publishing",
+      "source": "Journal of Physical and Chemical Reference Data, AIP Publishing",
+      "source_site": "https://pubs.aip.org/",
+      "title": "New International Formulation for the Viscosity of H2O",
+      "url": "https://doi.org/10.1063/1.3088050",
+      "year": 2009
+    },
+    {
+      "authors": "Gao, Y.; Glennon, B.; He, Y.; Donnellan, P.",
+      "database": "acs publications",
+      "source": "ACS Omega, American Chemical Society",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Dissolution Kinetics of a BCS Class II Active Pharmaceutical Ingredient: Diffusion-Based Model Validation and Prediction",
+      "url": "https://doi.org/10.1021/acsomega.0c05558",
+      "year": 2021
+    },
+    {
+      "authors": "O'Neill, N.; Schran, C.; Cox, S. J.; Michaelides, A.",
+      "database": "royal society of chemistry",
+      "source": "Physical Chemistry Chemical Physics, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Crumbling Crystals: On the Dissolution Mechanism of NaCl in Water",
+      "url": "https://doi.org/10.1039/d4cp03115f",
+      "year": 2024
+    },
+    {
+      "authors": "Chen, C.; Wang, X.; Binder, K.; Poschl, U.; Su, H.; Cheng, Y.",
+      "database": "royal society of chemistry",
+      "source": "Faraday Discussions, Royal Society of Chemistry",
+      "source_site": "https://pubs.rsc.org/",
+      "title": "Convergence of Dissolving and Melting at the Nanoscale",
+      "url": "https://doi.org/10.1039/d3fd00095h",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A spoon of salt vanishes in hot water with satisfying speed. The same spoon lingers in cold water and invites stirring. From that contrast, many explanations leap to a stronger claim. They say that hot water dissolves much more salt. The sentence sounds harmless in a kitchen. In a chemistry lesson, however, it mixes two different quantities. One quantity is capacity, meaning how much solid a saturated solution can hold. The other quantity is rate, meaning how fast the solid approaches that limit. Solubility names the saturation composition under stated conditions, not the waiting time before crystals disappear [1]. That distinction is the problem examined here.\n\nSodium chloride is an unusually clear test case. Its solubility curve in water is famously flat beside many other salts. Phase equilibrium compilations for the sodium chloride and water system treat saturation as a thermodynamic boundary [2]. A boundary can move slightly while transport toward it changes a great deal. Heating lowers water viscosity and speeds molecular motion. It also strengthens convection in an unstirred or lightly stirred vessel. Those kinetic effects can make a modest capacity change look dramatic. The eye sees disappearance time, while the equilibrium ledger changes only a little.\n\nThe research question is therefore quantitative rather than rhetorical. How large is the capacity gain between cold and hot water? How large is the speed gain for a dose that both temperatures can dissolve? What ratio exposes the confusion when the two gains are compared? A vague answer such as somewhat more cannot settle classroom wording. Numbers can separate a true statement from an inflated one. They also show where a practical decision actually changes. Adding 37 grams of salt to 100 grams of water is one such decision. Cold water leaves part of that dose undissolved at equilibrium. Hot water can hold the whole dose, although with a small margin.\n\nSurface and agitation have long been recognised as rate variables in heterogeneous reactions [3]. That old insight matters because a disappearing crystal is not a pure thermometer. Grain size changes exposed area. Stirring changes the liquid layer beside each grain. Vessel shape changes convection paths and dead zones. Even the endpoint judgement can differ between observers. A solution may look clear while fine crystals still rest on glass. Conversely, bubbles in hot water can imitate undissolved grains. Any audit that ignores those variables will credit temperature with work done by geometry and motion.\n\nThis article makes a contribution by turning the familiar demonstration into an auditable ledger. The contribution is not a new solubility measurement. No salt was weighed and no solution was prepared for this study. Instead, declared rounded inputs are combined in transparent equations. Every result can be recomputed from the stated masses, times and viscosities. The new approach is a capacity versus rate confusion index. It divides the speed ratio by the capacity ratio. A value near one would mean that both effects grow together. A value far above one warns that speed is being mistaken for capacity.\n\nThe audit also asks what heating cannot do. It cannot turn sodium chloride into a salt with a steep solubility curve. It cannot make cooling a saturated brine an efficient crystallisation method. It cannot rescue a recipe that needs far more dissolved salt than saturation allows. Those negative results are useful because they prevent wasted energy. Heating a litre of water has a real cost. If the goal is only a few percent more dissolved salt, that cost may be hard to justify. If the goal is faster preparation, heating may still be worthwhile. The same action can be sensible for rate and wasteful for capacity.\n\nThree cautions frame the whole analysis. First, the scenario is invented and declared, so its times are teaching constructions rather than observations. Second, rounded solubility inputs are used deliberately to keep arithmetic visible. Third, microscopic dissolution mechanisms do not replace macroscopic mass balance. Atomistic studies explain how ions leave a crystal surface. They do not repeal the saturation limit for a macroscopic dose. Keeping those levels separate is part of the audit discipline. The sections below build the theory, state the method, test the numbers and examine failure modes.\n\nEveryday language contributes to the confusion because one verb covers both processes. To dissolve can mean to disappear from view. It can also mean to reach a stable saturated composition. A student who watches grains vanish naturally uses the first meaning. A solubility table uses the second meaning with strict conditions attached. Bridging those meanings requires explicit vocabulary during the demonstration. The teacher can ask two separate questions before any water is heated. How long will disappearance take, and how much can the water hold? Recording both predictions prevents the faster vessel from answering both questions by spectacle alone. That small procedural change costs nothing and changes the epistemic quality of the activity.\n\nThe stakes extend beyond one salt and one lesson. Similar confusion appears with sugar in tea, fertiliser in irrigation tanks and deicing brine preparation. In each setting, operators may heat liquid expecting a large capacity reward. Sometimes heating is justified by pumping, reaction or hygiene requirements. Sometimes it merely compensates for poor stirring or coarse particles. An audit habit that separates rate from capacity travels across those settings. Sodium chloride is the training case because its flat curve makes the separation unmistakable. Once the distinction is visible here, subtler salts become easier to discuss honestly."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Dissolution begins at an interface, not throughout the whole crystal at once. Water molecules approach exposed sodium and chloride ions. Hydration competes with the ionic lattice that holds those ions in place. Corner and edge ions have fewer neighbours than ions in a flat terrace. They therefore tend to leave earlier during crystal breakup. Ab initio simulations of sodium chloride nanocrystals found dissolution initiated at corner sites [4]. The same work reported different behaviour for sodium and chloride during solvation [4]. Such detail explains why a crystal does not shrink as a perfect geometric solid. Its surface roughens, rounds and develops active sites.\n\nKinetic Monte Carlo modelling built from atomistic barriers gives a complementary picture. Barriers fall from terrace sites through steps to corner and kink sites [5]. That ordering makes surface structure a kinetic variable. A freshly ground powder presents many defects and a large area. A large single crystal presents fewer easy detachment points per gram. Equal masses can therefore dissolve at unequal rates. Temperature comparisons must hold grain size and surface history fixed. Otherwise, the audit confuses thermal acceleration with surface preparation. The declared scenario assumes the same salt portion geometry at both temperatures.\n\nClassical molecular dynamics of larger sodium chloride nanocrystals adds another stage picture. Dissolution showed an initial removal of exposed ions, a long intermediate stage and a rapid finish [6]. The intermediate stage followed a rate law tied to active surface area [6]. That result supports the macroscopic habit of writing rate with an area term. It also warns against treating the final disappearance as representative of the whole process. The last small residue can vanish quickly because its area to volume ratio is high. Endpoint timing therefore compresses several regimes into one number. A careful audit states that compression instead of hiding it.\n\nKink site studies sharpen the microscopic bottleneck further. Chloride detachment can limit sodium chloride dissolution because the larger ion restricts water access [7]. Sodium and chloride do not simply float away as a matched pair. Their pathways, barriers and hydration shells differ. Macroscopic electroneutrality still constrains the overall solution composition. Equal numbers of sodium and chloride ions accumulate in bulk solution over time. Local rates can differ while the global stoichiometry remains intact. This distinction prevents a common overreading of simulation snapshots. A faster ion in one elementary step does not create a salt rich solution.\n\nTransport away from the surface is the second half of dissolution. Ions released into a thin neighbouring layer raise its concentration. If that layer approaches saturation, further detachment slows. Stirring replaces concentrated liquid near the crystal with fresher solvent. Convection from heating can perform part of the same replacement. Reviews of dissolution describe a saturated stagnant layer followed by diffusion into bulk liquid [8]. The boundary layer idea links microscopic release to visible waiting time. It also explains why a saturated solution can coexist with solid indefinitely. Release and return continue, but their net rates balance at equilibrium.\n\nWater viscosity is central to the temperature effect on transport. The international formulation for water viscosity provides a reference correlation across wide conditions [9]. Near ordinary laboratory temperatures, viscosity falls steeply as water warms. Diffusion coefficients generally rise when viscosity falls. The Stokes Einstein relation captures that inverse link in simplified form. It also includes absolute temperature in the numerator. Heating therefore helps diffusion through two cooperating factors. Molecular thermal motion increases while viscous resistance decreases. For sodium chloride capacity, by contrast, the enthalpy of solution is small. A small enthalpy implies weak temperature dependence of the equilibrium constant. Kinetics and thermodynamics thus pull in different magnitudes.\n\nThe Noyes Whitney tradition expresses dissolution rate through area and undersaturation. In compact form, rate grows with diffusion coefficient and surface area. Rate also grows with the gap between saturation concentration and bulk concentration. Rate falls as diffusion layer thickness increases. Each factor has a distinct experimental handle. Grinding changes area, stirring changes layer thickness and dose changes bulk concentration. Heating changes diffusion coefficient and, slightly, saturation concentration. A claim that heat alone did everything ignores the other handles. The audit separates the saturation term from the transport terms. That separation is the theoretical basis for the confusion index.\n\nSaturation capacity itself can be expressed in several equivalent units. Grams per 100 grams of water suit kitchen and school demonstrations. Mass fraction suits mixture calculations and evaporation balances. Molality suits thermodynamic models because it uses solvent mass. Molarity is less stable here because solution volume changes with temperature. Choosing solvent mass as the denominator avoids a hidden thermal expansion effect. It also matches the declared scenario, where water mass is fixed. A hot solution may occupy more volume without holding proportionally more salt. Reporting grams per litre without temperature care can manufacture an apparent gain. Unit discipline is therefore not cosmetic; it protects the conclusion.\n\nActivity effects complete the theoretical background. Saturated sodium chloride solution is far from an ideal dilute mixture. Ion interactions, hydration and water activity all matter at molalities near six. Simple van t Hoff arithmetic can only illustrate the small enthalpy scale. It must not be presented as a precise thermodynamic determination. Archer phase equilibrium work shows why serious modelling needs activity data [2]. The present audit uses rounded capacities as inputs rather than deriving them from theory. That choice keeps the teaching claim honest. The question is how to interpret a flat curve, not how to replace the reference compilation.\n\nTemperature also changes the solvent itself in ways that matter for observation. Hot water holds less dissolved gas and releases bubbles on vessel walls. Those bubbles can scatter light and imitate suspended solid. Thermal gradients drive convection currents that move grains across the base. A grain resting in a warm rising stream experiences different local conditions from a grain in a cool corner. Bulk temperature readings therefore summarise a field rather than a uniform state. Careful experiments stir and equilibrate before judging saturation. Casual demonstrations rarely do either. The gap between those practices explains many contradictory kitchen reports.\n\nCrystal size distribution adds a further theoretical complication. Fine grains dissolve early and raise bulk concentration quickly. Coarse grains remain after the solution is already near saturation. Their late dissolution is slow because the undersaturation gap has narrowed. Endpoint time is thus dominated by the coarsest fraction, not the average grain. Sieving or using a single crystal size would tighten comparisons. Reporting only total mass hides that distribution effect. The declared scenario assumes identical distributions at both temperatures. Real replications should state grain source and approximate size range."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses a declared invented composite scenario, not laboratory measurement. Step one fixes the solvent mass at 100.0 grams of water. Step two assigns rounded saturation capacities at two temperatures. Capacity at 20 degrees Celsius is 36.0 grams of sodium chloride. Capacity at 80 degrees Celsius is 38.0 grams. These inputs reflect the well known flat solubility curve in rounded form. They are audit inputs, not newly measured values. Step three compares three salt doses against those capacities. The doses are 10.0, 37.0 and 40.0 grams. Each dose tests a different logical region of the claim.\n\nThe 10.0 gram dose lies below saturation at both temperatures. It isolates rate because complete dissolution is allowed in both vessels. Declared dissolution times are 240 seconds in cold water and 60 seconds in hot water. Stirring, grain size, vessel and endpoint rule are held equal by construction. Those equalities are assumptions, and the article labels them as such. The 37.0 gram dose lies between the two capacities. It tests the narrow window where heating changes the equilibrium verdict. The 40.0 gram dose exceeds both capacities. It tests the exaggerated claim that hot water can absorb an arbitrary extra amount. Together, the doses prevent a single demonstration from carrying the whole argument.\n\nSelection criteria were chosen before calculation. A useful scenario needed one dose for rate, one for threshold crossing and one for failure. It also needed arithmetic simple enough for independent checking. Inclusion of exotic salts was excluded because the claim concerns sodium chloride. Inclusion of pressure variation was excluded because ordinary vessels operate near atmospheric pressure. Inclusion of evaporation during heating was excluded from the base case. Evaporation is examined later as a disturbance, not silently folded into capacity. This protocol mirrors good audit practice in miniature. Variables are named, held fixed or varied one at a time.\n\nThe analysis compares ratios rather than only differences. Capacity ratio divides hot capacity by cold capacity. Speed ratio divides cold dissolution time by hot dissolution time. The inversion matters because shorter time means faster dissolution. Confusion index then divides speed ratio by capacity ratio. A diffusion estimate provides an independent transport check. It uses absolute temperatures and declared water viscosities at both conditions. Viscosity inputs are 1.002 millipascal seconds at 20 degrees. The hot input is 0.355 millipascal seconds at 80 degrees. Those values are standard rounded magnitudes for liquid water. The estimate asks how much of the fourfold speed gain transport theory can explain.\n\nUncertainty probes accompany every headline ratio. Capacity inputs are perturbed by 0.2 grams in opposing directions. Timing endpoints are perturbed by five seconds in opposing directions. These probes are not confidence intervals from repeated experiments. They are sensitivity checks showing whether conclusions survive small reading errors. A claim that collapses under tiny perturbations would be fragile. A claim that survives them can still be wrong for other reasons. The audit therefore separates numerical robustness from physical completeness. Missing variables are discussed as limitations rather than absorbed into error bars.\n\nComparison with diffusion based dissolution modelling guides the rate interpretation. Gao and co workers validated a diffusion theory model against dissolution kinetics data [10]. Their setting involved a poorly soluble pharmaceutical ingredient, not table salt. The transferable lesson is structural rather than numerical. Surface area, boundary layer thickness and undersaturation must appear explicitly. A model that omits them can fit a curve while teaching the wrong mechanism. The present scenario is far simpler than a validated process model. Its virtue is transparency for claim checking. It should not be used to design crystallisers or predict industrial brine behaviour.\n\nData sources are therefore of three kinds. Literature sources supply mechanisms, definitions and reference behaviour. Declared inputs supply the scenario masses, times and rounded capacities. Equations supply every derived number in the results. No external dataset was generated, downloaded or fitted. That boundary matters for reproducibility. A reader with a calculator can retrace the full chain. A reader who prefers different solubility inputs can substitute them. The confusion index will move slightly, but its interpretation remains available. Robustness to input substitution is part of the method, not an afterthought.\n\nThe decision rule is stated in advance. Heating is judged effective for capacity only if the dose lies between cold and hot saturation. Heating is judged effective for rate if the dose is below both capacities and time falls materially. Heating is judged ineffective for complete dissolution if the dose exceeds hot capacity. These rules prevent post hoc storytelling. They also translate chemistry into practical advice. A cook who needs speed may heat the water. A formulator who needs much more dissolved salt must add water or remove solid. Temperature is not a substitute for solvent mass.\n\nA replication protocol can be derived from the audit without changing its logic. Use matched vessels, equal water masses and the same salt batch. Record grain size range, stirring speed and endpoint criterion in advance. Weigh each vessel before and after heating to quantify evaporation. Photograph residues against a dark background at fixed times. Report dissolved mass by difference only after drying recovered solid carefully. Those steps convert a spectacle into evidence. They also reveal whether the declared fourfold speed ratio resembles any particular classroom setup.\n\nThe audit deliberately avoids statistical machinery that the scenario cannot support. No p value can be computed from invented times. No confidence interval can be drawn from rounded textbook capacities. Sensitivity ranges are labelled as probes for exactly that reason. This restraint is a methodological feature rather than a weakness. It models how to reason when inputs are approximate but decisions still need guidance. Stronger claims would require repeated measurements and calibrated instruments. The article claims only that the interpretation framework is sound and the arithmetic is checkable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the smallness of the capacity gain. Hot capacity exceeds cold capacity by 2.0 grams per 100 grams of water. The capacity ratio is 38.0 divided by 36.0, which equals 1.056. Expressed as a percentage, heating adds 5.6 percent more holding room. That is a real gain, and the audit does not deny it. It is simply not a large gain. A claim using words such as much more needs a larger ratio than 1.056. A claim using words such as slightly more fits the numbers. Language calibration is one practical output of the audit. Teachers can keep the demonstration while repairing the sentence that accompanies it.\n\nUnit conversion confirms that the small gain is not an artefact. Saturated mass fraction rises from 26.5 percent to 27.5 percent. The difference is about 1.1 percentage points. Molality rises from 6.16 to 6.50 moles per kilogram of water. The difference is 0.34 moles per kilogram. Each unit tells the same story in different clothing. No honest conversion turns 5.6 percent into a doubling. Only a denominator trick could do that. Examples include comparing hot solution volume with cold solvent mass. Another trick compares dissolved amount after unequal waiting times. The audit blocks both tricks by fixing solvent mass and separating endpoint from rate.\n\nThe threshold dose shows where heating genuinely changes the verdict. With 37.0 grams added, cold water dissolves 36.0 grams at equilibrium. One gram remains as solid, however long the vessel waits. Hot water can dissolve all 37.0 grams because capacity is 38.0 grams. The safety margin is still only 1.0 gram. Slight evaporation, cooling or weighing error can erase that margin. Practical advice should therefore avoid operating exactly at a saturation edge. A formulator who needs 37 grams dissolved reliably should add more water. Heating alone leaves the system fragile. The narrow window is real, but it is narrow.\n\nThe excess dose shows the opposite failure. With 40.0 grams added, cold water leaves 4.0 grams undissolved. Hot water still leaves 2.0 grams undissolved at equilibrium. Heating halves the residue in this particular construction. That halving could look impressive in a photograph. Yet complete dissolution remains impossible at both temperatures. Reporting only residue reduction would mislead a reader who needs a clear solution. Reporting only dissolved mass would show 36 against 38 grams. Both reports are arithmetically true and rhetorically different. The audit insists on stating the decision threshold beside any percentage. Percentages without thresholds invite exaggeration.\n\nThe rate result is much larger than the capacity result. The declared 10.0 gram dose dissolves in 240 seconds when cold. It dissolves in 60 seconds when hot. Speed ratio is therefore 240 divided by 60, or 4.00. Average dissolution rate rises from 0.0417 to 0.1667 grams per second. Those averages hide changing area and concentration during the process. They remain useful as endpoint summaries for the declared scenario. The confusion index divides 4.00 by 1.056 and gives 3.79. Speed grows almost four times as strongly as capacity in ratio terms. That single number captures why the demonstration misleads intuition.\n\nTransport theory explains most of the speed gain without invoking extra capacity. The Stokes Einstein ratio uses absolute temperature and inverse viscosity. Hot absolute temperature is 353.15 kelvin and cold is 293.15 kelvin. Their ratio is 1.205. Viscosity ratio, cold over hot, is 1.002 divided by 0.355, or 2.823. Multiplying the factors gives a diffusion ratio of 3.40. The declared speed ratio is 4.00, leaving a residual factor of 1.18. Convection, thinner boundary layers and endpoint judgement can plausibly supply that remainder. No large capacity change is needed in the explanation. The mechanism is mainly faster transport through less viscous water.\n\nUndersaturation contributes only a minor part of the rate contrast. At the start, bulk concentration is zero in both vessels. The driving gap is therefore proportional to saturation capacity itself. Hot water begins with a driving gap only 5.6 percent larger. As salt dissolves, bulk concentration rises toward the same 10 gram endpoint. The hot vessel keeps a slightly larger gap throughout the run. That advantage remains small beside the diffusion ratio of 3.40. Boundary layer thinning can add a further kinetic advantage. Surface detachment barriers also become easier to cross when thermal energy rises. The audit does not need to apportion the residual precisely. It needs to show that capacity is the wrong place to assign the effect.\n\nCooling crystallisation exposes the same flat curve from the reverse direction. A saturated hot solution holds 38.0 grams per 100 grams of water. Cooling to 20 degrees lowers capacity to 36.0 grams. Only 2.0 grams can crystallise from that basis. Crystal yield is 5.3 percent of the dissolved salt. The remaining 94.7 percent stays in the mother liquor. Evaporation, not cooling, is the effective recovery route for sodium chloride. Solar salt production follows that logic at large scale. A school activity expecting a large crystal crop from cooling brine will disappoint. The disappointment itself can teach the flat curve, if the prediction is made first.\n\nA van t Hoff illustration reinforces the thermodynamic reading. The logarithm of the capacity ratio is about 0.0541. The reciprocal temperature difference is about 0.000579 per kelvin. Combining them with the gas constant gives an apparent enthalpy near 0.78 kilojoules per mole. That value is small beside typical lattice and hydration energies. It should be read as an order of magnitude illustration only. Activity coefficients and heat capacity effects are omitted. Even with those omissions, the sign and scale are instructive. Near zero enthalpy means temperature has little leverage on equilibrium. The same temperature change has strong leverage on viscosity and diffusion.\n\nSensitivity probes do not overturn the conclusion. Perturbing capacities by 0.2 grams in opposing directions moves the gain. The smallest gain becomes 1.6 grams and the largest becomes 2.4 grams. Capacity ratio then ranges roughly from 1.044 to 1.067. Timing perturbations of five seconds move speed ratio from 3.62 to 4.45. Combining extremes still leaves the confusion index well above three. The qualitative verdict is therefore robust within the declared construction. Robustness does not prove that real vessels will show exactly these times. It proves that small reading errors cannot rescue the exaggerated claim. Larger disturbances, such as different grain size, would need separate control.\n\nEvaporation is the most important disturbance in a real hot vessel. Suppose 3.0 grams of water escape while the solution is held hot. Solvent mass falls from 100.0 to 97.0 grams. Hot capacity falls proportionally from 38.0 to about 36.9 grams. The apparent benefit of heating nearly vanishes for the threshold dose. A lid, shorter heating time or mass correction becomes essential. Many casual demonstrations ignore this loss. They then attribute residue changes to solubility alone. The audit shows why weighing the vessel before and after matters. Mass balance discipline protects both capacity and rate claims.\n\nRecent atomistic work adds nuance without changing the macroscopic verdict. Machine learned potentials reveal steady ion wise unwrapping before rapid crystal crumbling [11]. Surface to volume ratio rises sharply near the end of dissolution [11]. That helps explain why final disappearance can feel sudden. Nanoscale studies also show size dependent solubility for very small sodium chloride particles [12]. Those effects belong to nanometre crystals and droplets, not spoon sized salt portions. Importing nanoscale solubility into a kitchen claim would be a category error. The audit uses microscopic literature for mechanism, not for inflating capacity. Scale discipline is as important as unit discipline.\n\nAlternative explanations were considered and set aside for stated reasons. Impurities in table salt could alter wetting or add anticaking behaviour. They cannot plausibly create a several fold capacity gain. Dissolved gases leaving hot water might change bubble patterns. They do not materially change sodium chloride saturation. Thermal expansion changes volume based concentration readings. It does not change grams held per fixed solvent mass. Supersaturation could temporarily hold extra salt after careful cooling. It is metastable and collapses when nucleation occurs. None of these alternatives rescues the simple exaggerated sentence. Each one instead identifies a control that a better demonstration should include.\n\nThe findings support a revised classroom script. First, predict capacity and rate separately before touching the vessels. Second, use a dose below saturation to compare disappearance times. Third, use a dose above hot saturation to test the capacity claim. Fourth, weigh water and salt rather than trusting spoon volumes. Fifth, report ratios with their thresholds and units. That script turns a misleading spectacle into an investigation. Students learn that faster is not the same as more. They also learn that a small effect can still matter near a threshold. Both lessons generalise beyond sodium chloride.\n\nEnergy cost gives the capacity claim a final practical test. Heating 100 grams of water from 20 to 80 degrees requires about 25 kilojoules before losses. That energy buys room for 2.0 additional grams of dissolved salt on the stated basis. Adding about 5.6 grams of extra cold water would hold roughly the same extra salt. The comparison is approximate because heat capacity varies slightly with temperature and composition. Its message is nevertheless clear. When capacity is the goal, solvent is usually cheaper than heat. When speed is the goal, the same energy may be well spent. Purpose determines whether heating is efficient or theatrical."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Hot water mainly buys speed for sodium chloride, not much extra capacity. In the declared audit, capacity rises from 36.0 to 38.0 grams per 100 grams of water. That is a 5.6 percent gain between 20 and 80 degrees Celsius. Dissolution time for a fully soluble dose falls fourfold in the same construction. The confusion index of 3.79 quantifies the mismatch between those effects. A diffusion estimate of 3.40 shows that transport through less viscous water explains most of the acceleration. Capacity, rate and threshold must therefore be reported together.\n\nThe contribution of this article is a compact audit rather than a new measurement. Its new approach separates endpoint capacity from approach speed in one ratio. The method uses declared invented inputs and checkable arithmetic throughout. Literature mechanisms explain surface detachment, boundary layers and viscosity effects. Mass balance sets the limit that mechanisms cannot exceed. Cooling a saturated hot solution returns only 2.0 grams of crystals on the stated basis. Evaporation can erase even the small hot capacity advantage. Those results give teachers a precise replacement for exaggerated wording.\n\nPractical guidance follows directly from the numbers. Heat water when preparation time matters and energy cost is acceptable. Add water when substantially more dissolved sodium chloride is required. Avoid doses that sit exactly at a saturation edge. Stir and control grain size when comparing temperatures. Weigh solvent before and after heating to catch evaporation. State whether a percentage refers to capacity, residue or speed. With those habits, the familiar salt demonstration becomes honest. Sodium chloride in hot water dissolves faster, and only slightly more.\n\nSeveral limitations bound the reach of these conclusions. The scenario is invented, so its times illustrate reasoning rather than report behaviour. Rounded capacities simplify a curve that reference compilations treat with activity models [2]. Grain size, stirring and vessel geometry were fixed by declaration, not by experiment. Nanoscale solubility effects were excluded because the claim concerns ordinary salt portions [12]. Those limits do not weaken the central distinction. They define where the distinction has been demonstrated and where new evidence would be needed.\n\nFuture work could replace declared inputs with measured classroom data. Students could time matched doses, recover residues and weigh evaporation losses. Their results would vary, and that variation would become part of the lesson. Comparing class ratios with the confusion index would show which variables dominate locally. A parallel audit for potassium nitrate would contrast a steep solubility curve. That comparison would prevent overgeneralising from sodium chloride to every salt. The general rule is not that heating never increases capacity. The rule is to measure capacity and rate separately before using comparative language.\n\nThe final sentence for the demonstration can now be written precisely. Hot water makes sodium chloride dissolve much faster. It also lets the same mass of water hold slightly more salt at saturation. Between 20 and 80 degrees, that extra holding room is about one eighteenth of the cold capacity. A dose between the two limits changes verdict, while a dose beyond the hot limit still leaves residue. Those statements preserve the wonder of the disappearing crystals. They remove only the exaggeration that the spectacle invites."
+    }
+  ],
+  "slug": "sodium-chloride-hot-water-solubility-capacity-versus-rate-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared saturation capacity audit for sodium chloride in 100.0 grams of water.",
+      "rows": [
+        [
+          "Condition",
+          "Capacity (g NaCl)",
+          "Mass fraction (percent)",
+          "Molality (mol per kg water)",
+          "Reading"
+        ],
+        [
+          "Cold water, 20 degrees Celsius",
+          "36.0",
+          "26.5",
+          "6.16",
+          "Baseline saturation limit"
+        ],
+        [
+          "Hot water, 80 degrees Celsius",
+          "38.0",
+          "27.5",
+          "6.50",
+          "Only 2.0 g more held"
+        ],
+        [
+          "Capacity gain from heating",
+          "2.0",
+          "1.1 percentage points",
+          "0.34",
+          "Ratio 1.056, or 5.6 percent"
+        ],
+        [
+          "Cooling saturated hot solution",
+          "2.0 g crystallises",
+          "Yield 5.3 percent",
+          "Mother liquor keeps 36.0 g",
+          "Cooling recovery is weak"
+        ]
+      ],
+      "source": "Declared invented composite inputs computed in this article; no salt was weighed or dissolved."
+    },
+    {
+      "caption": "Declared rate versus capacity audit for a 10.0 gram sodium chloride dose.",
+      "rows": [
+        [
+          "Quantity",
+          "Cold water",
+          "Hot water",
+          "Ratio or result",
+          "Audit meaning"
+        ],
+        [
+          "Dissolution time (seconds)",
+          "240",
+          "60",
+          "Speed ratio 4.00",
+          "Heat mainly buys speed"
+        ],
+        [
+          "Average rate (g per second)",
+          "0.0417",
+          "0.1667",
+          "Fourfold average rate",
+          "Endpoint summary only"
+        ],
+        [
+          "Diffusion estimate ratio",
+          "1.00",
+          "3.40",
+          "Residual factor 1.18",
+          "Viscosity explains most gain"
+        ],
+        [
+          "Capacity ratio",
+          "1.00",
+          "1.056",
+          "Confusion index 3.79",
+          "Speed mistaken for capacity"
+        ]
+      ],
+      "source": "Declared invented composite times and standard rounded viscosity inputs computed in this article."
+    }
+  ],
+  "title": "Hot Water, Barely More Salt: A Sodium Chloride Solubility Capacity versus Dissolution Rate Audit"
+}
