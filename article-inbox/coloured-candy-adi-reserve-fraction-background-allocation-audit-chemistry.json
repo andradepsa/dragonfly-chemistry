@@ -1,0 +1,317 @@
+{
+  "abstract": "A coloured candy can look small beside a daily intake limit while still using the wrong share of that limit. The objective of this article is to audit a reserve-fraction rule for coloured candy, in which candy receives only one quarter of the acceptable daily intake, other foods keep one half, and one quarter stays unallocated. The method uses a declared invented composite scenario with a 20 kilogram child, 5 gram candies, four synthetic colours, stated concentrations, background intakes, and sensitivity cases. The results show that a ten-candy pack uses 2.67 percent of the tartrazine budget, 3.13 percent for Sunset Yellow, 2.14 percent for Allura Red, and 17.86 percent for Ponceau 4R. A second Ponceau 4R pack breaches the candy allocation while reaching only 35.71 percent of the full daily budget. Doubling concentration, doubling candy mass, or reducing body mass to 15 kilograms makes one Ponceau 4R pack nearly exhaust its allocation. The conclusion is that allocation arithmetic separates three different questions that a single percentage hides. Those questions concern the full toxicological budget, the share assigned to one food, and the behavioural evidence that no budget fraction can settle.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all child, candy, concentration, background and reserve values are invented declared composite teaching constructions, and no food was bought, eaten or analysed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Dose per candy: concentration (mg per kg) x candy mass (kg); Ponceau 4R case 50 x 0.005 = 0.25 mg per candy",
+    "Daily budget: ADI (mg per kg per day) x body mass (kg); Ponceau 4R case 0.7 x 20 = 14 mg per day",
+    "Pack share of budget: 100 x pack dose / daily budget; Ponceau 4R case 100 x 2.5 / 14 = 17.86 percent",
+    "Candy allocation: 0.25 x daily budget; Ponceau 4R case 0.25 x 14 = 3.5 mg, with 7.0 mg reserved for background and 3.5 mg unallocated",
+    "Pack share of allocation: 100 x 2.5 / 3.5 = 71.43 percent; two packs give 100 x 5.0 / 3.5 = 142.86 percent",
+    "Day total with high background: 8.4 + 2 x 2.5 = 13.4 mg, and 100 x 13.4 / 14 = 95.71 percent of the budget",
+    "Weekly average check: (120 + 6 x 50) / 7 = 420 / 7 = 60 percent of the ADI as a seven-day mean",
+    "Authority sensitivity: older Ponceau 4R ADI 4 x 20 = 80 mg budget and 0.25 x 80 = 20 mg candy allocation, against 14 mg and 3.5 mg in the European case"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "food colouring",
+    "acceptable daily intake",
+    "Ponceau 4R",
+    "coloured candy",
+    "background exposure",
+    "reserve fraction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:50:23Z",
+  "references": [
+    {
+      "authors": "Pôrto, L. B. G.; Bragotto, A. P. A.",
+      "database": "pubmed",
+      "source": "Foods",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/39766949/",
+      "title": "Food Colors' Dietary Exposure in the Brazilian Population Using the 2008-2009 and 2017-2018 POF Food Consumption Databases",
+      "url": "https://doi.org/10.3390/foods13244006",
+      "year": 2024
+    },
+    {
+      "authors": "McCann, D.; Barrett, A.; Cooper, A.; Crumpler, D.; Dalen, L.; Grimshaw, K.; Kitchin, E.; Lok, K.; Porteous, L.; Prince, E.; Sonuga-Barke, E.; Warner, J. O.; Stevenson, J.",
+      "database": "lancet",
+      "source": "The Lancet",
+      "source_site": "https://www.thelancet.com/",
+      "title": "Food additives and hyperactive behaviour in 3-year-old and 8/9-year-old children in the community: a randomised, double-blinded, placebo-controlled trial",
+      "url": "https://doi.org/10.1016/S0140-6736(07)61306-3",
+      "year": 2007
+    },
+    {
+      "authors": "European Parliament and Council",
+      "database": "eur-lex",
+      "source": "Official Journal of the European Union, EUR-Lex",
+      "source_site": "https://eur-lex.europa.eu/",
+      "title": "Regulation (EC) No 1333/2008 on food additives",
+      "url": "https://eur-lex.europa.eu/eli/reg/2008/1333/oj",
+      "year": 2008
+    },
+    {
+      "authors": "EFSA Panel on Food Additives and Nutrient Sources Added to Food",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Scientific Opinion on the re-evaluation of Ponceau 4R (E 124) as a food additive",
+      "url": "https://doi.org/10.2903/j.efsa.2009.1328",
+      "year": 2009
+    },
+    {
+      "authors": "EFSA Panel on Food Additives and Nutrient Sources Added to Food",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Reconsideration of the temporary ADI and refined exposure assessment for Sunset Yellow FCF (E 110)",
+      "url": "https://doi.org/10.2903/j.efsa.2014.3765",
+      "year": 2014
+    },
+    {
+      "authors": "EFSA Panel on Food Additives and Nutrient Sources Added to Food",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Scientific Opinion on the re-evaluation of Allura Red AC (E 129) as a food additive",
+      "url": "https://doi.org/10.2903/j.efsa.2009.1327",
+      "year": 2009
+    },
+    {
+      "authors": "EFSA Panel on Food Additives and Nutrient Sources Added to Food",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Scientific Opinion on the re-evaluation of Tartrazine (E 102) as a food additive",
+      "url": "https://doi.org/10.2903/j.efsa.2009.1331",
+      "year": 2009
+    },
+    {
+      "authors": "Joint FAO/WHO Expert Committee on Food Additives",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Evaluation of Certain Food Additives: Eighty-second Report of the Joint FAO/WHO Expert Committee on Food Additives",
+      "url": "https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/3885",
+      "year": 2016
+    },
+    {
+      "authors": "Bateman, B.; Warner, J. O.; Hutchinson, E.; Dean, T.; Rowlandson, P.; Gant, C.; Grundy, J.; Fitzgerald, C.; Stevenson, J.",
+      "database": "bmj",
+      "source": "Archives of Disease in Childhood, BMJ",
+      "source_site": "https://adc.bmj.com/",
+      "title": "The effects of a double blind, placebo controlled, artificial food colourings and benzoate preservative challenge on hyperactivity in a general population sample of preschool children",
+      "url": "https://doi.org/10.1136/adc.2003.031435",
+      "year": 2004
+    },
+    {
+      "authors": "Miller, M. D.; Steinmaus, C.; Golub, M. S.; Castorina, R.; Thilakartne, R.; Bradman, A.; Marty, M. A.",
+      "database": "pubmed",
+      "source": "Environmental Health",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/35484553/",
+      "title": "Potential impacts of synthetic food dyes on activity and attention in children: a review of the human and animal evidence",
+      "url": "https://doi.org/10.1186/s12940-022-00849-9",
+      "year": 2022
+    },
+    {
+      "authors": "Agência Nacional de Vigilância Sanitária",
+      "database": "anvisa",
+      "source": "ANVISA",
+      "source_site": "https://www.gov.br/anvisa/",
+      "title": "Instrução Normativa IN No 211, de 1 de março de 2023: funções tecnológicas, limites máximos e condições de uso para aditivos alimentares",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=INM&numeroAto=00000211&seqAto=000&valorAno=2023&orgao=DC/ANVISA/MS&cod_modulo=310&cod_menu=8542",
+      "year": 2023
+    },
+    {
+      "authors": "European Food Safety Authority",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Refined exposure assessment for Ponceau 4R (E 124)",
+      "url": "https://doi.org/10.2903/j.efsa.2015.4073",
+      "year": 2015
+    },
+    {
+      "authors": "European Food Safety Authority",
+      "database": "wiley",
+      "source": "EFSA Journal, Wiley",
+      "source_site": "https://efsa.onlinelibrary.wiley.com/",
+      "title": "Refined exposure assessment for Allura Red AC (E 129)",
+      "url": "https://doi.org/10.2903/j.efsa.2015.4007",
+      "year": 2015
+    },
+    {
+      "authors": "U.S. Food and Drug Administration",
+      "database": "fda",
+      "source": "Code of Federal Regulations, govinfo",
+      "source_site": "https://www.fda.gov/",
+      "title": "21 CFR 74.705 FD&C Yellow No. 5: identity, specifications, uses and labeling",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/xhtml/CFR-2025-title21-vol1-sec74-1705.html",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A parent reads a candy label and finds a colour name, an INS number, or an E number. The label rarely states how many milligrams of that colour sit in each piece. A daily limit, by contrast, is published in milligrams per kilogram of body mass. Between those two statements lies a chain of conversions that public discussion often skips. The missing chain includes concentration in the food, mass of one piece, number of pieces, body mass of the child, and every other coloured food eaten that day. Brazilian exposure screening illustrates why the last item cannot be treated as decoration. Pôrto and Bragotto combined national consumption databases with maximum permitted levels for 33 food colours [1]. Their conservative screening found some colours needing refined assessment because estimated exposure could approach or pass safety parameters [1]. A candy-only percentage therefore answers a narrower question than parents usually ask.\n\nThe narrower question still matters, because candy is visible, countable, and easy to share at a party. A drink may contribute more colour than a sweet, yet the sweet is the object handed over, photographed, and blamed. Chemistry teaching can use that visibility without pretending that one food owns the whole day. The acceptable daily intake, or ADI, belongs to the person and the substance, not to a single product category. It is a lifetime daily average judged without appreciable risk, built from toxicological evidence and uncertainty factors. Spending the entire ADI on candy would leave nothing for drinks, desserts, yoghurts, cereals, medicines, or a second helping. That observation motivates the reserve-fraction idea examined here. Candy is assigned only part of the budget before any counting begins, so background exposure has a named place in the arithmetic.\n\nBehavioural evidence adds a second reason for caution, and it must not be folded into the same percentage. McCann and colleagues tested colour mixtures with sodium benzoate in 3-year-old and 8/9-year-old children [2]. Their randomised crossover trial reported increased hyperactive behaviour for some mixture and age combinations [2]. The trial did not isolate one dye, one candy, or one child who would certainly react. European law nevertheless requires an activity and attention warning for six colours, including tartrazine, Sunset Yellow, Ponceau 4R, and Allura Red [3]. A warning label and an ADI are different instruments answering different questions. One communicates a population-level concern at the point of choice. The other quantifies a chronic intake budget derived mainly from toxicological endpoints. Confusing them produces two opposite errors. The first error treats staying below the ADI as proof that behaviour cannot change. The second treats a warning sentence as proof that one candy exceeded a toxic dose.\n\nThis article therefore audits a deliberately modest rule rather than issuing a verdict on a real product. The rule reserves one half of the ADI for background foods, assigns one quarter to candy, and leaves one quarter unallocated. The fractions are declared policy choices for a teaching scenario, not newly discovered toxicological thresholds. Their value lies in forcing three statements to be made separately. A pack can remain far below the full ADI, breach its candy allocation, and still leave the behavioural question open. Those outcomes sound contradictory only when one percentage is asked to carry every meaning. Separating them gives teachers, parents, and students a cleaner object to argue about. It also exposes which input would have to change before the conclusion changes.\n\nFour colours carry the numerical work because their ADI values differ enough to change the story. Tartrazine, Sunset Yellow FCF, and Allura Red AC have ADI values of several milligrams per kilogram. Ponceau 4R sits below one milligram per kilogram in the European assessment. The same 5 gram candy can therefore be a rounding item for one colour and a material claim on the budget for another. Colour identity is not a decorative detail in the calculation. Neither is the authority chosen, because European and international values do not always coincide. The audit keeps those choices visible instead of hiding them inside a traffic-light badge.\n\nThe contribution is a new framework: a reproducible accounting frame with declared invented inputs and checkable arithmetic. No brand was bought, no child was observed, and no concentration was measured in a laboratory. Every scenario number is labelled as invented where it enters, while ADI values and study findings come from cited sources. Readers can replace the body mass, candy mass, concentration, or reserve fraction and repeat the same divisions. That replaceability is the point of the exercise. A claim that cannot survive having its inputs named is not yet a chemical claim. It is only a mood attached to a bright colour.\nA reserve fraction also changes the social meaning of saying no. Refusing a second pack because a named allocation is full differs from refusing it because the colour looks alarming. The first refusal can be checked and revised when better concentration data arrive. A stated fraction gives negotiation a shared object: dye, budget, candy share, background reserve, and pieces counted so far.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Synthetic food colours used in candy are commonly water-soluble dyes chosen for intense hue at low mass fraction. Several belong to the azo family, whose nitrogen-nitrogen double bond forms part of the chromophore. Sulfonate groups increase water solubility and help the dye disperse through syrups, gels, and coatings. Those structural facts explain why milligrams, rather than grams, are the natural unit in exposure arithmetic. A strongly absorbing molecule can colour a large mass of sugar while contributing little mass itself. The same property makes label silence consequential, because a vivid colour does not reveal its own dose. Two equally red candies may carry different dyes, different concentrations, or different masses. Visual intensity is therefore a poor substitute for analytical chemistry.\n\nThe ADI begins with a no observed adverse effect level, or NOAEL, from the most relevant toxicological evidence available. Assessors divide that level by uncertainty factors, conventionally including a factor of 100 for differences between animals and humans and variation among humans. The quotient is expressed per kilogram of body mass per day. Multiplying by a child's body mass converts the published rate into a personal daily budget in milligrams. That multiplication is where small body mass becomes chemically important. A 20 kilogram child receives less than one third of the milligram budget assigned to a 70 kilogram adult at the same ADI. The candy, however, does not shrink in proportion to the child. Portion geometry and body geometry scale differently, and the audit must respect both.\n\nPonceau 4R shows how a re-evaluation can move the denominator of every household calculation. EFSA derived an ADI of 0.7 milligrams per kilogram of body weight per day for Ponceau 4R, based on the lowest NOAEL from a long-term mouse study [4]. Earlier European and international figures had allowed several milligrams per kilogram. A parent using an old table could therefore overstate a child's Ponceau 4R budget several-fold without making an arithmetic mistake. The error would be bibliographic before it became numerical. Dating the ADI is part of using it correctly, just as dating a reagent bottle is part of bench work. The present audit uses the European value as its primary case and treats the older international value as a sensitivity check.\n\nSunset Yellow FCF illustrates the opposite direction of travel. EFSA first set a temporary ADI of 1 milligram per kilogram per day, then reconsidered the evidence in 2014 [5]. The panel based a new ADI of 4 milligrams per kilogram per day on a NOAEL of 375 milligrams per kilogram per day and an uncertainty factor of 100 [5]. Dividing 375 by 100 gives 3.75, which the assessment rounded to the published value of 4. Exposure estimates in that opinion were well below the new ADI for all population groups [5]. A reserve rule built during the temporary period would have been four times stricter for this dye. Updating the fraction without updating the ADI would preserve an obsolete caution while claiming current authority.\n\nAllura Red AC provides a steadier comparison case. EFSA concluded in 2009 that the available database gave no reason to revise its ADI of 7 milligrams per kilogram per day [6]. Tartrazine received a similar European conclusion, retaining 7.5 milligrams per kilogram per day [7]. The international committee later moved tartrazine to an ADI of 0 to 10 milligrams per kilogram, based on a NOAEL of 984 and a 100-fold uncertainty factor [8]. For a 20 kilogram child, that choice changes the tartrazine budget from 150 to 200 milligrams. Neither number makes a single invented candy important in isolation. The difference matters when a rule is audited for honesty, because a 33 percent larger budget should be attributed to the authority selected, not to the candy becoming safer overnight.\n\nExposure assessment adds consumption patterns to toxicology. A maximum permitted level is a legal ceiling for a food category, not a recipe measurement. Assuming every food sits at its ceiling creates a deliberately conservative screen. Refined assessments replace some ceilings with reported use levels, analytical results, and individual consumption records. That refinement can move a population estimate from above the ADI to below it without any child changing behaviour. The change lies in the quality of the inputs. Household arithmetic faces the same ladder in miniature. A label name alone supports only identity, a category maximum supports a worst case, and a measured concentration supports an estimate. Calling all three by the single word exposure hides the rung being used.\n\nBehavioural studies occupy a different evidentiary shelf. Bateman and colleagues challenged preschool children with artificial colourings and benzoate preservative in a double-blind design [9]. Parental reports detected changes that a simple clinic assessment did not [9]. Miller and colleagues later reviewed 27 clinical trials and the animal literature for the California assessment [10]. They concluded that synthetic food dyes can affect activity and attention in some children, while sensitivity varies between individuals [10]. They also argued that older ADI studies were not designed to detect the neurobehavioural outcomes measured in later work [10]. That argument does not invalidate ADI arithmetic for the endpoints it covers. It does limit what a passing percentage may claim. A reserve fraction can reduce exposure, but it cannot convert an unmeasured endpoint into a measured one.\n\nBrazilian rules add a local frame for identity and permitted use. ANVISA Instruction 211 of 2023 establishes technological functions, maximum limits, and conditions of use for food additives authorised in Brazil [11]. A maximum limit in milligrams per kilogram of food still does not tell a parent the milligrams in one piece. The piece mass must enter before the limit becomes a dose. Conversely, a dose in milligrams means little until body mass and the ADI enter. The full chain has four links, and dropping any one of them breaks the claim. Much public argument consists of holding one link very tightly while ignoring the other three.\n\nThe reserve-fraction frame sits between toxicology and household decision-making. It does not derive a new safe level, and it must never be quoted as one. Instead, it allocates an existing budget among competing sources before emotion attaches to a particular sweet. Allocation is familiar in analytical chemistry, where a total error budget is divided among sampling, preparation, calibration, and measurement. Exceeding one sub-budget does not automatically ruin the result, but it demands an explanation. The same discipline applies here. Breaching the candy allocation is a signal to inspect background intake and frequency, not a diagnosis. Staying inside the allocation is a statement about the declared scenario, not a guarantee for every child.\n\nOne further distinction protects the frame from misuse in marketing. A manufacturer could advertise that a pack uses only a small percentage of an ADI, choosing the largest available budget and the heaviest plausible child. The audit answer is not to ban percentages, but to demand their inputs in the same sentence. Percentage, body mass, authority, year, and background assumption belong together or not at all.\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite scenario, constructed for arithmetic transparency rather than realism about any brand. The primary child weighs 20 kilograms, with 15 and 30 kilograms used as sensitivity cases. One reference candy weighs 5.0 grams, and one pack contains ten candies of the same colour. Four parallel reference candies are examined, each carrying a single colour at a stated invented concentration. Tartrazine is set at 80 milligrams per kilogram of candy, Sunset Yellow at 50, Allura Red at 60, and Ponceau 4R at 50. Those concentrations are teaching assumptions, chosen to produce clean per-piece doses and to sit in a plausible regulatory neighbourhood. They are not measurements, label transcriptions, or claims about products on a shelf.\n\nThe first calculation converts concentration and piece mass into dose per candy. Multiplying milligrams per kilogram by kilograms per candy gives milligrams per candy. A 5 gram piece is 0.005 kilograms, so the tartrazine dose is 80 times 0.005, or 0.40 milligrams. Sunset Yellow and Ponceau 4R each give 0.25 milligrams per piece. Allura Red gives 0.30 milligrams per piece. Ten pieces multiply those values by ten, yielding pack doses of 4.0, 2.5, 3.0, and 2.5 milligrams respectively. The equality of the Sunset Yellow and Ponceau 4R pack doses is intentional. It isolates the effect of the ADI, because identical milligrams meet very different budgets.\n\nThe second calculation converts each ADI into a daily milligram budget for the 20 kilogram child. Tartrazine at 7.5 milligrams per kilogram gives 150 milligrams per day. Sunset Yellow at 4 gives 80 milligrams, Allura Red at 7 gives 140 milligrams, and Ponceau 4R at 0.7 gives 14 milligrams. Dividing pack dose by budget and multiplying by 100 gives the familiar percentage of ADI. That percentage is reported, but it is not allowed to decide the audit alone. A small percentage can still consume most of a deliberately small allocation. A large percentage can also arise from an authority choice rather than from a change in the food.\n\nThe reserve rule then divides each budget into three named parts. Background foods receive 50 percent, candy receives 25 percent, and 25 percent remains unallocated as a buffer for unknown sources and input error. For Ponceau 4R, the 14 milligram budget becomes 7.0 milligrams for background, 3.5 milligrams for candy, and 3.5 milligrams unallocated. For tartrazine, the corresponding parts are 75, 37.5, and 37.5 milligrams. The fractions are round because their purpose is auditability, not false precision. A family or school could choose a stricter candy share, but the chosen share must be stated before counting pieces. Changing the share after seeing the result would turn the rule into a rubber stamp.\n\nThree verdicts are recorded separately for every case. The first asks whether total intake exceeds the full ADI budget. The second asks whether candy alone exceeds its 25 percent allocation. The third asks whether the scenario can say anything about behavioural sensitivity, which it cannot. Keeping the third verdict explicitly empty prevents the first two from expanding beyond their evidence. Refined European exposure work supports that separation at population level. EFSA found that refined Ponceau 4R estimates did not exceed the ADI in any population when new use and analytical data replaced older assumptions [12]. A similar refined assessment for Allura Red found no population estimate above its ADI [13]. Population reassurance and individual allocation remain different statements, even when both use the same ADI.\n\nBackground cases are built only for Ponceau 4R, because it is the limiting colour in the scenario. A moderate invented background contributes 4.2 milligrams during the day, equal to 30 percent of the child's budget. A high invented background contributes 8.4 milligrams, equal to 60 percent. Those values represent the combined effect of drinks, desserts, and other coloured foods, without assigning them to named products. One pack adds 2.5 milligrams, a second pack adds another 2.5, and a third pack is used to locate the crossing point. The background is held fixed while packs accumulate, which makes the marginal effect of each pack easy to see. Real days vary both terms at once, so the fixed background is a controlled comparison, not a diary.\n\nSensitivity cases vary one input at a time from the Ponceau 4R base case. Concentration doubles from 50 to 100 milligrams per kilogram. Candy mass doubles from 5 to 10 grams while concentration stays fixed. Body mass falls to 15 kilograms and rises to 30 kilograms. Concentration also moves by plus or minus 30 percent to represent analytical and manufacturing uncertainty in the invented input. Finally, the older international Ponceau 4R ADI of 4 milligrams per kilogram replaces the European 0.7 value. Each variation is judged against the same three verdicts. That discipline shows which uncertainties merely move a percentage and which ones flip a decision.\n\nA weekly averaging case checks a common misunderstanding about daily limits. One day is set at 120 percent of the ADI and six days at 50 percent each. The seven-day mean is 420 divided by 7, or 60 percent of the ADI. The calculation shows why a single day above the ADI is not automatically a toxic event. It also shows why averaging cannot rescue a pattern that repeats the high day. The ADI is a chronic average, so frequency belongs inside the claim. A party pack eaten monthly and the same pack eaten daily are different exposures wearing identical wrappers.\n\nRounding is kept visible throughout the audit. Percentages are reported to two decimal places where the division is exact enough to justify them. Candy counts inside an allocation may be fractional, because the quotient is a capacity measure rather than advice to cut a sweet. Whole-piece language is used only when a pack crosses a stated line. That distinction prevents a capacity of 14 candies from being misread as a recommendation to eat 14 candies. Capacity arithmetic describes a budget boundary. It does not describe nutrition, dental health, sugar intake, or a child's actual desire for another piece.\n\nThe protocol follows five explicit steps so another reader can repeat the analysis from the same data. Step one fixes colour identity and the ADI source for each dye. Step two applies the selection criteria for the invented concentrations, namely clean per-piece doses inside a plausible regulatory neighbourhood. Step three converts sample portion mass and pack count into dose. Step four compares each dose with the full budget and with the candy allocation. Step five records which verdict changes under each sensitivity case. No search of product labels was performed, because inclusion of a real brand would require measured concentration data that this theoretical audit deliberately does not claim.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case produces a result that looks calm until the allocation column is read. One ten-candy pack uses 2.67 percent of the tartrazine budget for the 20 kilogram child. The Sunset Yellow pack uses 3.13 percent, and the Allura Red pack uses 2.14 percent. Those three packs also use only about one tenth of their candy allocations. Tartrazine consumes 4.0 of its 37.5 milligram allocation, or 10.67 percent. Sunset Yellow consumes 2.5 of 20 milligrams, or 12.50 percent. Allura Red consumes 3.0 of 35 milligrams, or 8.57 percent. For those colours, the reserve rule adds little drama, because the pack is small against both the full budget and its assigned share. The rule earns its keep on the fourth colour, where the same 2.5 milligram pack meets a 14 milligram budget.\n\nPonceau 4R changes the meaning of an identical pack dose. The pack supplies 17.86 percent of the full daily budget, a figure many readers would still call modest. Against the candy allocation of 3.5 milligrams, however, the pack uses 71.43 percent. One pack therefore passes the allocation test while leaving little room for a second helping. A second pack raises candy intake to 5.0 milligrams. That total is 35.71 percent of the full ADI, comfortably below the toxicological budget. It is also 142.86 percent of the candy allocation, so the reserve rule is breached. Both statements are true at once, and neither cancels the other. The first speaks about the chronic budget derived by assessors. The second speaks about a household allocation chosen to protect room for other sources. Reporting only the first would hide the planning failure. Reporting only the second would exaggerate the toxicological meaning.\n\nCapacity counts make the contrast easier to teach. The tartrazine allocation could hold 93.75 reference candies before reaching its 37.5 milligram boundary. Sunset Yellow capacity is 80 candies, and Allura Red capacity is 116.67 candies. Ponceau 4R capacity is exactly 14 candies. Those numbers must not be read as serving suggestions, because sugar, acidity, and simple satiety intervene long before the dye budget does. Their pedagogical value lies in showing that colour identity can change capacity by almost an order of magnitude. A rule phrased only as pieces per day, without naming the dye, silently assumes the most generous case. Such a rule would be roughly right for three colours in this scenario and badly wrong for the fourth.\n\nBackground intake decides whether the allocation breach remains a planning issue or approaches the full budget. With the moderate invented background of 4.2 milligrams, one Ponceau 4R pack brings the day to 6.7 milligrams. That total is 47.86 percent of the 14 milligram budget. A second pack brings the day to 9.2 milligrams, or 65.71 percent. Even a third pack reaches 11.7 milligrams, or 83.57 percent, still below the full ADI. The reserve rule nevertheless objects from the second pack onward, because candy has taken space assigned to other foods and to the buffer. That objection is useful precisely because it arrives early. Waiting for the full budget to be threatened would discard the information that the day's structure has changed.\n\nThe high background case shows where early warning becomes budget protection. An invented background of 8.4 milligrams already uses 60 percent of the Ponceau 4R budget before candy appears. One pack raises the total to 10.9 milligrams, or 77.86 percent. Two packs raise it to 13.4 milligrams, or 95.71 percent, leaving only 0.6 milligrams of headroom. A third pack reaches 15.9 milligrams and exceeds the budget by 1.9 milligrams. In that setting, the second pack is the last one compatible with the full ADI, even though it already breaches the candy allocation. The allocation rule and the budget rule therefore trigger at different pack counts. That gap is the reserve doing its intended work. It creates a decision point while options still exist, rather than announcing failure after the budget is spent.\n\nSensitivity analysis shows which inputs can move a single pack across the allocation line. Doubling Ponceau 4R concentration to 100 milligrams per kilogram raises each candy to 0.50 milligrams. The pack then supplies 5.0 milligrams, equal to 35.71 percent of the full budget and 142.86 percent of the allocation. Doubling candy mass to 10 grams produces the same pack dose through a different physical route. Concentration and portion mass are interchangeable in the dose equation, but they are not interchangeable on a label. A manufacturer can reformulate concentration without changing piece size, or shrink the piece while keeping concentration constant. Auditing only one of those variables invites the other to carry the change unnoticed.\n\nBody mass moves the boundary from the other side of the equation. A 15 kilogram child has a Ponceau 4R budget of 10.5 milligrams and a candy allocation of 2.625 milligrams. The base pack of 2.5 milligrams uses 95.24 percent of that allocation. Almost any upward error in concentration would push one pack across the line. A 30 kilogram child has a budget of 21 milligrams and an allocation of 5.25 milligrams. The same pack uses 47.62 percent of the allocation, and two packs would still fit inside it. Age-based rules that ignore body mass therefore smuggle in an assumed child. Naming the assumed mass is more honest than naming an age, because children of one age vary widely in size.\n\nUncertainty in concentration produces a range rather than a point verdict. A 30 percent decrease lowers the Ponceau 4R pack to 1.75 milligrams, or 12.50 percent of the budget. A 30 percent increase raises it to 3.25 milligrams, or 23.21 percent. Against the 3.5 milligram allocation, the pack uses between 50.00 and 92.86 percent. The allocation verdict survives that uncertainty band for one pack, but the margin nearly vanishes at the top. For the 15 kilogram child, the upper end of the band would exceed the 2.625 milligram allocation. Combined uncertainties therefore matter more than any single sensitivity case suggests. A robust household rule should state whether it was tested at the centre of the band or at its edge.\n\nAuthority choice can overwhelm every physical input in the scenario. Replacing the European Ponceau 4R ADI of 0.7 with the older international value of 4 milligrams per kilogram raises the 20 kilogram budget from 14 to 80 milligrams. The candy allocation rises from 3.5 to 20 milligrams. Capacity inside the allocation jumps from 14 candies to 80 candies. Nothing about the candy, the child, or the day has changed. Only the toxicological judgement and its date have changed. That sensitivity is not a defect in arithmetic. It is a reminder that an ADI is an assessed value with a history, not a physical constant like molar mass. Quoting a percentage without naming the authority and year leaves the most powerful input invisible.\n\nThe tartrazine comparison shows a milder version of the same effect. The European budget for the child is 150 milligrams, while the international value gives 200 milligrams. The pack percentage falls from 2.67 to 2.00 percent when the larger budget is used. No decision flips, because the pack is far from every boundary. Authority choice matters most near a boundary, which is exactly where public argument tends to concentrate. A careful audit should therefore report the distance to the boundary, not only the side of it. Distance tells the reader how much input error the verdict can absorb. A verdict with a wide margin and a verdict balanced on a rounding choice should not be announced in the same tone.\n\nLabelling rules support identity checks but rarely complete the dose chain. United States rules require FD&C Yellow No. 5 to be declared by name in foods, reflecting tartrazine sensitivity concerns [14]. European rules add the activity and attention warning for the six Southampton colours [3]. Brazilian rules set authorised functions and maximum limits by category [11]. None of those instruments, by itself, prints milligrams per piece on the wrapper. A parent can learn that a colour is present and still lack the concentration needed for the first multiplication. Category maxima can bound the calculation, but a bound is not an estimate. Treating a maximum as the actual concentration overstates dose, while treating silence as zero understates it. The reserve fraction helps under that ignorance by refusing to assign the whole budget to the visible item.\n\nThe behavioural evidence limits the language available at the end of the audit. McCann and colleagues found effects for mixtures, not for an isolated dye at a stated candy dose [2]. Miller and colleagues found support across trials and animal studies, with individual sensitivity varying [10]. Those findings justify exposure reduction as a precaution for some children, especially where substitution is easy. They do not supply a behavioural ADI that could replace the toxicological one in the equations. Inventing such a number from mixture studies would be a category error dressed as precision. The honest statement is narrower. The allocation rule can keep candy from dominating the toxicological budget, and it can reduce total dye exposure. It cannot certify that a particular child's afternoon will be unchanged.\n\nSeveral limitations bound the scenario. The concentrations are invented, so the pack percentages describe the constructed case rather than the market. Real candies may contain several colours at once, each with its own budget, and the audit would need parallel ledgers rather than a summed milligram total. Adding milligrams across dyes with different ADI values would be chemically meaningless. The background values are also invented and fixed, while real background intake varies by day, season, and household. The reserve fractions are round policy choices, not optimised values derived from consumption distributions. A data-driven allocation would use percentile exposure estimates for each colour and age group. That refinement would improve realism while making the teaching arithmetic harder to inspect.\n\nThe frame nevertheless transfers to other chemical decisions where a total budget meets competing sources. A school canteen, a sports drink, or a vitamin gummy can each be assigned a share before portions are debated. The essential moves remain constant. Name the substance, date the limit, state the body mass, convert concentration and portion into dose, reserve space for background, and report distance to each boundary. Those moves convert an argument about bright colours into an argument about stated quantities. Disagreement can then locate itself in a specific input, where evidence might actually settle it. That is the chemical habit the exercise is meant to teach."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The reserve-fraction audit separates a calm toxicological percentage from a stricter planning boundary. In the declared invented scenario, one pack uses under 3.13 percent of the budget for tartrazine, Sunset Yellow, and Allura Red. The same pack structure uses 17.86 percent for Ponceau 4R and consumes 71.43 percent of its candy allocation. A second Ponceau 4R pack breaches the allocation at only 35.71 percent of the full ADI. That pair of statements is the central result, because it shows why one percentage cannot carry the whole decision [4][5].\n\nBackground intake determines how much protection the reserve actually buys. With a high invented background, two Ponceau 4R packs reach 95.71 percent of the child's budget. With a moderate background, even three packs remain below the full budget while still breaking the allocation rule. Sensitivity cases show that doubled concentration, doubled piece mass, or a 15 kilogram body mass can make one pack nearly exhaust its share. Authority choice can move capacity from 14 to 80 candies without changing the food at all [4][8].\n\nThe conclusion is therefore procedural rather than permissive. State the dye, the ADI authority and year, the body mass, the concentration basis, and the fraction assigned to candy before counting pieces. Report the full-budget percentage, the allocation percentage, and the distance to each boundary. Keep behavioural evidence in its own column, where mixture trials and reviews support caution without supplying a substitute ADI [2][10]. Used that way, coloured candy becomes a compact lesson in chemical accounting. The colour attracts attention, but the denominator decides the claim.\nThree practical readings follow for anyone reusing the frame. First, never quote a pack percentage without the body mass that produced its denominator. A percentage calculated for a 30 kilogram child understates the same pack for a 15 kilogram child by a factor of two. Second, never sum milligrams across different dyes into one exposure total. Each dye carries its own ADI, its own assessment history, and therefore its own ledger page. Third, treat a breached allocation as a prompt to inspect the rest of the day, not as an emergency. The prompt may reveal a coloured drink that contributed more than the candy, or it may reveal that the background reserve was unrealistic for that household. Either discovery improves the next decision more than a louder warning would.\n\nThe frame also clarifies what better data would actually buy. A measured concentration would narrow the uncertainty band around pack dose. A label declaring milligrams per piece would remove the concentration guess entirely. A short food diary would replace invented background values with observed ones for a particular child. None of those improvements requires a new toxicological theory. They improve the numerator and the background term while the ADI denominator stays where assessors placed it. Conversely, a future re-evaluation could move the denominator again, as happened for Ponceau 4R and Sunset Yellow in opposite directions. Keeping numerator data and denominator authority in separate columns lets each improvement land in the right place.\n\nFor teaching, the exercise connects stoichiometry-style unit conversion to a decision students already recognise. Milligrams per kilogram of food, kilograms per piece, pieces per pack, and milligrams per kilogram of body mass form a dimensional chain with a human at the end. Students can check every link with a calculator and argue about the one link that is a policy choice rather than a measurement. That argument is the scientific core of the lesson. Data constrain the dose, toxicology constrains the budget, and values choose the reserve. Confusing those three kinds of constraint is how bright colours produce dark arguments. Separating them is how a small candy can carry a large amount of chemistry without carrying more certainty than the evidence allows.\n"
+    }
+  ],
+  "slug": "coloured-candy-adi-reserve-fraction-background-allocation-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented reference candies against the daily budget of a 20 kilogram child.",
+      "rows": [
+        [
+          "Colour",
+          "ADI (mg per kg per day)",
+          "Daily budget (mg)",
+          "Invented concentration (mg per kg candy)",
+          "Dose per 5 g candy (mg)",
+          "Ten-candy pack (mg)",
+          "Pack share of budget (percent)",
+          "Candy allocation at 25 percent (mg)",
+          "Pack share of allocation (percent)"
+        ],
+        [
+          "Tartrazine E102",
+          "7.5",
+          "150",
+          "80",
+          "0.40",
+          "4.0",
+          "2.67",
+          "37.5",
+          "10.67"
+        ],
+        [
+          "Sunset Yellow E110",
+          "4",
+          "80",
+          "50",
+          "0.25",
+          "2.5",
+          "3.13",
+          "20",
+          "12.50"
+        ],
+        [
+          "Allura Red E129",
+          "7",
+          "140",
+          "60",
+          "0.30",
+          "3.0",
+          "2.14",
+          "35",
+          "8.57"
+        ],
+        [
+          "Ponceau 4R E124",
+          "0.7",
+          "14",
+          "50",
+          "0.25",
+          "2.5",
+          "17.86",
+          "3.5",
+          "71.43"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; ADI values from references [4], [5], [6] and [7]; no candy was bought or analysed."
+    },
+    {
+      "caption": "Ponceau 4R background and sensitivity audit for the declared invented scenario.",
+      "rows": [
+        [
+          "Case",
+          "Candy dose (mg)",
+          "Background dose (mg)",
+          "Day total (mg)",
+          "Day total as multiple of 14 mg budget",
+          "Allocation verdict"
+        ],
+        [
+          "One pack, moderate background",
+          "2.5",
+          "4.2",
+          "6.7",
+          "0.48",
+          "Inside candy allocation"
+        ],
+        [
+          "Two packs, moderate background",
+          "5.0",
+          "4.2",
+          "9.2",
+          "0.66",
+          "Allocation breached, budget intact"
+        ],
+        [
+          "Two packs, high background",
+          "5.0",
+          "8.4",
+          "13.4",
+          "0.96",
+          "Allocation breached, 0.6 mg headroom"
+        ],
+        [
+          "Three packs, high background",
+          "7.5",
+          "8.4",
+          "15.9",
+          "1.14",
+          "Budget exceeded by 1.9 mg"
+        ],
+        [
+          "One pack, doubled concentration",
+          "5.0",
+          "0",
+          "5.0",
+          "0.36",
+          "Allocation breached by one pack"
+        ],
+        [
+          "One pack, 15 kilogram child",
+          "2.5",
+          "0",
+          "2.5",
+          "0.24 of a 10.5 mg budget",
+          "95.24 percent of allocation used"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario; background values are teaching assumptions, not dietary measurements."
+    }
+  ],
+  "title": "Keeping a Quarter of the Day in Reserve: A Background-Allocation Audit for Coloured Candy and the Acceptable Daily Intake"
+}
