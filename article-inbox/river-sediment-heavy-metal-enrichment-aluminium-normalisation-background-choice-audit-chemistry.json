@@ -1,0 +1,289 @@
+{
+  "abstract": "River sediment below an industrial outfall can look moderately enriched or severely enriched without any change in the measured metal concentrations. The objective of this article is to audit how aluminium normalisation and background choice move that verdict for lead, zinc, copper and cadmium in river sediment. The method uses a declared invented composite scenario, with no field sample, and recomputes contamination factors, aluminium-normalised enrichment factors, geoaccumulation values and a pollution load index against a local upstream background and a shale-like reference background. The results show lead enrichment rising from 5.00 against the local background to 8.00 against the shale-like reference, while cadmium rises from 5.00 to 11.43 and copper falls from 4.72 to 2.88. A digestion recovery mismatch can inflate lead enrichment by a further factor of 1.73, whereas the aggregate pollution load index barely moves, from 2.96 to 3.03. The conclusion is that an enrichment category is not a property of the sediment alone. It is a property of the sediment, the normaliser, the background and the digestion, so the contribution of this new approach is a three-lever audit that reports all four before any category is named.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all sediment, background, recovery and uncertainty values are invented declared composite teaching constructions, and no river sediment was sampled or digested.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Contamination factor: CF = C_sample / C_background, with lead locally 84 / 28 = 3.00",
+    "Enrichment factor: EF = (C_sample / Al_sample) / (C_background / Al_background), with lead locally (84 / 4.20) / (28 / 7.00) = 5.00",
+    "Reference lead enrichment: (84 / 4.20) / (20 / 8.00) = 20.00 / 2.50 = 8.00",
+    "Geoaccumulation value: Igeo = log2(C_sample / (1.5 x C_background)), with cadmium against the reference log2(1.80 / 0.45) = 2.00",
+    "Pollution load index: PLI = (CF_Pb x CF_Zn x CF_Cu x CF_Cd)^(1/4), locally (3.00 x 3.00 x 2.83 x 3.00)^(1/4) = 2.96",
+    "Digestion bias factor: 0.95 / 0.55 = 1.73, raising local lead enrichment from 5.00 to 8.64 under mismatched digestion",
+    "Relative uncertainty: sqrt(0.05^2 + 0.04^2 + 0.05^2 + 0.04^2) = 0.091, so lead enrichment 5.00 carries about 0.45 standard uncertainty"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "river sediment",
+    "heavy metal enrichment",
+    "aluminium normalisation",
+    "geochemical background",
+    "enrichment factor",
+    "digestion recovery"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T11:16:02Z",
+  "references": [
+    {
+      "authors": "Birch, G. F.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Determination of sediment metal background concentrations and enrichment in marine environments - A critical review",
+      "url": "https://doi.org/10.1016/j.scitotenv.2016.12.028",
+      "year": 2017
+    },
+    {
+      "authors": "Kowalska, J. B.; Mazurek, R.; Gasiorek, M.; Zaleski, T.",
+      "database": "springer",
+      "source": "Environmental Geochemistry and Health, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Pollution indices as useful tools for the comprehensive evaluation of the degree of soil contamination - A review",
+      "url": "https://doi.org/10.1007/s10653-018-0106-z",
+      "year": 2018
+    },
+    {
+      "authors": "Campaner, V.; Luiz-Silva, W.; Machado, W.",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciencias, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Geochemistry of acid mine drainage from a coal mining area and processes controlling metal attenuation in stream waters, southern Brazil",
+      "url": "https://doi.org/10.1590/0001-37652014113712",
+      "year": 2014
+    },
+    {
+      "authors": "Loring, D. H.",
+      "database": "oxford academic",
+      "source": "ICES Journal of Marine Science, Oxford Academic",
+      "source_site": "https://academic.oup.com/",
+      "title": "Normalization of heavy-metal data from estuarine and coastal sediments",
+      "url": "https://doi.org/10.1093/icesjms/48.1.101",
+      "year": 1991
+    },
+    {
+      "authors": "Sutherland, R.",
+      "database": "springer",
+      "source": "Environmental Geology, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Bed sediment-associated trace metals in an urban stream, Oahu, Hawaii",
+      "url": "https://doi.org/10.1007/s002540050473",
+      "year": 2000
+    },
+    {
+      "authors": "Hakanson, L.",
+      "database": "elsevier",
+      "source": "Water Research, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "An ecological risk index for aquatic pollution control. A sedimentological approach",
+      "url": "https://doi.org/10.1016/0043-1354(80)90143-8",
+      "year": 1980
+    },
+    {
+      "authors": "Tomlinson, D. L.; Wilson, J. G.; Harris, C. R.; Jeffrey, D. W.",
+      "database": "springer",
+      "source": "Helgolander Meeresuntersuchungen, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Problems in the assessment of heavy-metal levels in estuaries and the formation of a pollution index",
+      "url": "https://doi.org/10.1007/BF02414780",
+      "year": 1980
+    },
+    {
+      "authors": "Turekian, K. K.; Wedepohl, K. H.",
+      "database": "crossref",
+      "source": "Geological Society of America Bulletin",
+      "source_site": "https://pubs.geoscienceworld.org/",
+      "title": "Distribution of the elements in some major units of the earth crust",
+      "url": "https://doi.org/10.1130/0016-7606(1961)72[175:DOTEIS]2.0.CO;2",
+      "year": 1961
+    },
+    {
+      "authors": "MacDonald, D. D.; Ingersoll, C. G.; Berger, T. A.",
+      "database": "pubmed",
+      "source": "Archives of Environmental Contamination and Toxicology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/10790498/",
+      "title": "Development and evaluation of consensus-based sediment quality guidelines for freshwater ecosystems",
+      "url": "https://doi.org/10.1007/s002440010075",
+      "year": 2000
+    },
+    {
+      "authors": "Xu, G.; Hannah, J. L.; Bingen, B.; Georgiev, S.; Stein, H. J.",
+      "database": "elsevier",
+      "source": "Chemical Geology, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Digestion methods for trace element measurements in shales: Paleoredox proxies examined",
+      "url": "https://doi.org/10.1016/j.chemgeo.2012.01.029",
+      "year": 2012
+    },
+    {
+      "authors": "Monteiro, S. M.; Sa, F.; Rodrigues Neto, R.",
+      "database": "scielo",
+      "source": "Quimica Nova, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Geochemistry of suspended particulate matter in a tropical estuarine system, southeastern Brazil",
+      "url": "https://doi.org/10.21577/0100-4042.20170085",
+      "year": 2017
+    },
+    {
+      "authors": "Vilhena, J. C. E.; Amorim, A.; Ribeiro, L.; Duarte, B.; Pombo, M.",
+      "database": "frontiers",
+      "source": "Frontiers in Marine Science",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Baseline study of trace element concentrations in sediments of the intertidal zone of Amazonian oceanic beaches",
+      "url": "https://doi.org/10.3389/fmars.2021.671390",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A jar of river sediment can receive two different verdicts from the same laboratory numbers. In one report the sediment below an industrial outfall is moderately enriched in lead. In another report the same lead concentration becomes a stronger enrichment signal. Nothing in the jar changed between the two reports. What changed was the arithmetic around the jar. One analyst divided by a local upstream background. Another analyst divided by a shale-like reference background. One analyst normalised the metal to aluminium. Another analyst reported the raw concentration only. Each choice is defensible in isolation. Together they decide the headline category before any reader reaches the chemistry.\n\nThis is the problem examined here. Enrichment language sounds like a direct description of nature. In practice it is a ratio built from at least four ingredients. The first ingredient is the measured concentration in the downstream sediment. The second ingredient is the background concentration chosen for comparison. The third ingredient is the normalising element, often aluminium, used to correct for grain size and mineral dilution. The fourth ingredient is the digestion that released both the metal and the normaliser from the solid. If any ingredient changes, the enrichment factor changes. A category boundary can then be crossed without a single new atom entering the river.\n\nThe question is therefore not whether enrichment factors are useful. They are useful, and reviews of sediment metal backgrounds show why a pre-industrial or regional reference is needed before human influence can be separated from geology [1]. Pollution indices also remain useful when their different constructions are compared openly rather than treated as interchangeable labels [2]. Brazilian stream studies have used aluminium-normalised enrichment factors against regional background stations to reveal mining influence that raw concentrations understated [3]. The gap addressed here is narrower and more practical. Many reports name a category first and disclose the levers later, if at all. A reader then cannot tell whether the category describes the sediment or the spreadsheet.\n\nThe objective of this article is to make those levers visible with one fully declared numerical audit. All sediment values in the scenario are invented composite teaching values. No river was sampled, no sediment was digested and no outfall was visited. That declaration matters because the arithmetic is exact while the setting is illustrative. Lead, zinc, copper and cadmium are carried through the same calculations. Each metal is compared with a local upstream background and with a shale-like reference background. Aluminium normalisation is applied in both comparisons. The resulting categories are then stress-tested against digestion recovery, analytical uncertainty, fine-fraction content and an iron normaliser.\n\nThe contribution is a new approach called here the three-lever audit. Lever one is the background, because a local upstream sediment and a global shale average answer different questions. Lever two is the normaliser, because aluminium corrects one kind of dilution while creating sensitivity to clay mineralogy. Lever three is the digestion, because a partial extraction can release lead efficiently while leaving much aluminium locked in silicate minerals. The audit asks a simple question before any verdict is printed. Does the category survive when each lever is moved within a declared plausible range? If it does not survive, the honest result is an interval with named conditions, not a single adjective.\n\nThis framing also protects the opposite error. A sceptical reader might conclude that enrichment factors are arbitrary and should be abandoned. That conclusion would waste a good diagnostic tool. Normalisation exists because fine clay-rich sediment naturally carries more metal than coarse quartz sand [1]. Ignoring that fact can hide real contamination in a sandy downstream sample. The audit therefore does not argue against normalisation. It argues against silent normalisation. The raw concentration, the contamination factor and the enrichment factor should travel together. Each one answers a different question, and none should impersonate the others.\n\nThree distinctions organise the whole article. Concentration asks how much metal is present per kilogram of dry sediment. Enrichment asks how unusual that amount is after geology and grain size are taken into account. Toxicity screening asks whether the amount sits in a range where biological effects become more likely. These questions are related, but they are not synonyms. A sediment can be enriched relative to a clean local background yet remain below a probable-effect level. Another sediment can show modest enrichment over a naturally metal-rich background yet still exceed an effect threshold. Keeping the questions separate is the first act of chemical honesty.\n\nThe scenario is deliberately set near category boundaries. Lead sits exactly at an enrichment factor of 5.00 against the local background. That value is a common boundary between moderate and stronger enrichment classes. Cadmium sits at the same local value but jumps far higher against the shale-like reference. Copper moves in the opposite direction. Zinc barely changes its story. This mixture prevents a lazy conclusion that one background is always stricter. The background choice redistributes blame among metals. It can promote cadmium, demote copper and leave an aggregate index almost untouched.\n\nThe article proceeds from theory to a reproducible calculation protocol. The theoretical background explains normalisation, index families and effect screening. The approach states every invented input and every decision rule before results are discussed. The development section then moves each lever and records which verdicts flip. The conclusion returns to reporting practice. Its central claim is modest but consequential. An enrichment category should be published only with the background, normaliser and digestion that produced it, plus the range obtained when those choices vary."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sediment is not a uniform powder. It is a mixture of quartz sand, clay minerals, iron and manganese oxides, carbonate fragments, organic matter and, near industry, slag or ash particles. Trace metals do not distribute evenly across that mixture. Lead, zinc, copper and cadmium tend to associate with fine particles, oxide coatings and organic matter. Coarse quartz grains carry little metal and mainly dilute the bulk concentration. Two sediments with identical contamination history can therefore report different bulk concentrations. The sandier sample looks cleaner simply because each kilogram contains more inert diluent.\n\nNormalisation tries to remove that dilution effect. Aluminium is a common normaliser because it sits mainly in aluminosilicate clay minerals. A metal-to-aluminium ratio asks whether the metal is high relative to the clay fraction that normally hosts it. Loring reviewed granulometric and geochemical normalisation and treated the choice of reference element as a substantive geochemical decision, not a clerical step [4]. Lithium, iron, titanium and grain-size fractions can play similar roles. Each normaliser carries its own mineralogical assumptions. Aluminium assumes that clay abundance is the main natural control on the metal. That assumption is often reasonable in river sediment. It weakens when metal arrives on coarse industrial particles rather than on clay.\n\nThe enrichment factor formalises the ratio of ratios. The metal-to-aluminium ratio in the sample is divided by the same ratio in the background. A value near one means the sample resembles the background after clay correction. Values above one indicate enrichment relative to that background. Sutherland used bed sediment trace metals in an urban stream and illustrated how enrichment classes organise interpretation [5]. Class boundaries such as 2, 5, 20 and 40 are conventions, however. They are not phase transitions in the sediment. Crossing from 4.9 to 5.1 does not change the chemistry of lead. It changes only the adjective attached to lead.\n\nThe contamination factor is simpler. It divides the sample concentration by the background concentration with no normaliser. Hakanson built an ecological risk framework around such background ratios and weighted metals by toxic response [6]. The contamination factor preserves the raw concentration story. Its weakness is grain-size blindness. A sandy contaminated sample can show a modest contamination factor because quartz dilutes both metal and clay. A muddy natural sample can show a higher factor because fine particles concentrate metals naturally. Neither result is wrong. Each answers the narrower question of how the bulk concentration compares with the chosen background bulk concentration.\n\nGeoaccumulation values compress the same ratio onto a logarithmic scale. The conventional form divides the concentration by one and a half times the background, then takes the base-two logarithm. The factor of one and a half is an allowance for natural background variation. Because the scale is logarithmic, each unit represents a doubling beyond that allowance. This makes large contrasts readable. It also makes boundary sensitivity easy to miss. A value of exactly 1.00 and a value of 1.49 can fall in different verbal classes while representing less than a one-and-a-half-fold difference in the underlying ratio.\n\nAggregate indices combine several metals into one number. Tomlinson and co-workers proposed a pollution load index as the geometric mean of contamination factors [7]. The geometric mean rewards consistency across the metal panel. One extreme metal cannot dominate as strongly as it would in an arithmetic mean. That property is useful for ranking sites. It is dangerous for naming the responsible metal. An aggregate can stay almost constant while individual metals swap ranks, exactly as the present scenario demonstrates. Aggregation should therefore follow the per-metal table, never replace it.\n\nBackground selection is the deepest theoretical choice. A local upstream background represents the same catchment geology before the suspected source. It controls for regional rock type, soil and climate. Its weakness is that upstream may already receive diffuse contamination from roads, farms or older industry. A shale-like reference represents an average fine-grained sedimentary rock composition compiled from crustal units [8]. Turekian and Wedepohl assembled such averages as a geochemical frame of reference [8]. That frame is portable across studies. Its weakness is local blindness. A catchment draining naturally metal-rich rock can look enriched against shale even without industry. A catchment with unusually clean geology can hide real additions below the shale average.\n\nBirch emphasised that background determination is a critical step because enrichment is defined relative to the background estimate [1]. Direct methods use pre-industrial core layers or pristine reference sites. Indirect methods estimate background from statistical distributions. Each route embeds judgement about what counts as natural. Kowalska and co-workers likewise compared many pollution indices and argued for combining local and reference geochemical backgrounds [2]. That recommendation is adopted here in a stricter form. Both backgrounds are carried through every calculation. Neither is allowed to win silently.\n\nEffect screening asks a different question from enrichment. Consensus sediment quality guidelines define a threshold effect concentration and a probable effect concentration for freshwater sediment [9]. MacDonald and co-workers derived those values from agreement among published guidelines and tested their predictive performance [9]. Below the threshold, adverse effects are unlikely. Above the probable-effect level, effects are more likely. Between the two values lies a zone of uncertainty. This screen uses raw concentration because organisms encounter the sediment as it is, not as a ratio to shale. Enrichment can therefore rise while effect screening stays in the middle zone. Both statements can be true at once.\n\nDigestion chemistry links the laboratory bench to the index. Aqua regia dissolves sulfides, carbonates, organic matter and many oxide phases. It attacks silicate clay lattices only partially. Lead held on surfaces or in sulfide can be recovered efficiently. Aluminium held inside clay crystal structures can be recovered poorly. Xu and co-workers showed that digestion choice changes trace element results in shales because partial and total methods sample different mineral reservoirs [10]. If sample aluminium comes from a partial digestion while background aluminium comes from a total digestion, the normaliser ratio is biased. The enrichment factor then measures laboratory mismatch as well as river enrichment.\n\nMineralogy can bias the normaliser even with matched digestion. Aluminium-rich kaolinite and aluminium-poor chlorite do not host metals identically. Iron oxide coatings can scavenge lead without adding aluminium. Organic matter can bind copper strongly while contributing no aluminium. Carbonate dilution lowers both metal and aluminium, which normalisation handles well. Quartz dilution does the same. Slag particles break the pattern because they may carry zinc and lead with little aluminium. Normalisation then inflates enrichment, perhaps correctly for source detection but misleadingly for clay-hosted risk.\n\nUncertainty propagation is often omitted from index reporting. An enrichment factor contains four measured quantities. Sample metal, sample aluminium, background metal and background aluminium each carry analytical and sampling uncertainty. Relative uncertainties add in quadrature for a ratio of ratios when errors are independent. A five percent metal uncertainty and a four percent aluminium uncertainty on each side already produce about nine percent relative uncertainty in the enrichment factor. Near a class boundary, that uncertainty alone can move the adjective. Sampling heterogeneity usually exceeds analytical precision, so nine percent is a floor rather than a ceiling.\n\nThe theory therefore predicts three failure modes. First, background substitution can flip categories and reorder metals. Second, normaliser behaviour can inflate or deflate enrichment when mineralogy departs from the clay-host assumption. Third, digestion mismatch can manufacture enrichment in the laboratory. A robust report should test all three. The approach section turns that prediction into a declared protocol with fixed inputs, fixed formulas and explicit flip criteria."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit. Every concentration, background, recovery and uncertainty value was constructed for teaching arithmetic. No field sample, laboratory digest or industrial discharge stands behind the numbers. This declaration follows the logic of the article. The aim is to test how index construction behaves, not to accuse a real river or a real factory. Invented values also allow exact boundary cases to be inspected without rounding fog.\n\nThe downstream composite sediment contains lead at 84 milligrams per kilogram of dry sediment. Zinc is set at 210, copper at 68 and cadmium at 1.80 in the same units. Aluminium is 4.20 percent by mass and iron is 2.10 percent. The fine fraction below 63 micrometres makes up 35 percent of the sediment. These values describe a sandy downstream deposit carrying a clear metal load. The metal levels sit in a range where enrichment debate is realistic. None is so extreme that every index agrees, and none is so low that the discussion is trivial.\n\nThe local upstream background contains lead at 28, zinc at 70, copper at 24 and cadmium at 0.60 milligrams per kilogram. Aluminium there is 7.00 percent, iron is 3.50 percent and the fine fraction is 68 percent. This background represents a muddier reach of the same catchment above the suspected source. Its metal-to-aluminium ratios define the local expectation. Brazilian studies using regional background stations and aluminium normalisation provide the practical precedent for this design [3]. Suspended particulate work in a Brazilian estuary likewise used aluminium to normalise metals because aluminosilicate fines host the metal load [11].\n\nThe shale-like reference background contains lead at 20, zinc at 95, copper at 45 and cadmium at 0.30 milligrams per kilogram. Aluminium is 8.00 percent and iron is 4.70 percent. These are declared composite reference values in the spirit of average shale compilations, not a claim to reproduce any single published table exactly [8]. Baseline studies of trace elements in Amazonian beach sediment show why a regional baseline can differ from a global reference [12]. The contrast between the two backgrounds is the point. Local geology is cleaner than shale for lead and cadmium, but richer than shale for nothing except proximity to the sample.\n\nFour indices are computed for each metal and each background. The contamination factor is the sample concentration divided by the background concentration. The enrichment factor is the sample metal-to-aluminium ratio divided by the background metal-to-aluminium ratio. The geoaccumulation value is the base-two logarithm of the concentration divided by one and a half times the background. The pollution load index is the geometric mean of the four contamination factors, following the aggregate logic of Tomlinson and co-workers [7]. Formulas are stated as equations after the tables so any reader can recompute every entry.\n\nCategory language is treated as a convention under audit, not as a natural law. Enrichment below 2 is called minimal, from 2 to 5 moderate, and above 5 stronger enrichment in the wording of this article. The exact boundary at 5 is flagged rather than rounded away. Contamination factors near 3 are read as considerable relative to background in the Hakanson tradition [6]. Geoaccumulation values near 1 and 2 are treated as boundary-sensitive. These verbal bands are declared here so flips can be recognised. A different journal could choose different bands and would need to declare them just as openly.\n\nEffect screening is reported separately from enrichment. Threshold and probable effect concentrations from consensus freshwater guidelines are used as a raw-concentration screen [9]. Lead is compared with 35.8 and 128 milligrams per kilogram. Zinc is compared with 121 and 459, copper with 31.6 and 149, and cadmium with 0.99 and 4.98. The screen does not enter the enrichment calculation. Its role is to stop an enrichment adjective from being read as a biological prediction.\n\nThree sensitivity levers are then moved one at a time. Lever one substitutes the shale-like background for the local background while holding every sample value fixed. Lever two changes the normaliser, first from aluminium to iron and then to the fine-fraction proportion. Lever three changes digestion recovery, comparing matched total digestion with a partial extraction that recovers lead efficiently but aluminium poorly. Each lever is moved within a declared plausible range. A verdict is called robust only if its category survives all three movements.\n\nDigestion scenarios use explicit recovery fractions. In the matched case, sample and background are both measured by total digestion and recovery cancels in the ratio. In the mismatched case, the sample is extracted by aqua regia with 95 percent lead recovery and 55 percent aluminium recovery, while background values come from total digestion. In the partly matched case, both sides use aqua regia but background aluminium recovery is 70 percent because its clay mineralogy differs. These recoveries are declared audit probes, informed by evidence that partial digestion leaves detrital silicate reservoirs behind [10]. They are not presented as universal recovery constants.\n\nUncertainty is propagated with a simple independent-error model. Metal concentrations carry five percent relative standard uncertainty. Aluminium carries four percent. Background values carry the same relative uncertainties as sample values. The enrichment factor relative uncertainty is the square root of the sum of the four squared relative terms. Sampling heterogeneity is discussed qualitatively because inventing a spatial variance would add false precision. The analytical interval alone is enough to test boundary robustness.\n\nBackground variability is probed with a declared upstream lead range from 22 to 34 milligrams per kilogram. Aluminium is held at 7.00 percent during that probe so the background metal effect is isolated. This mimics a small set of upstream stations whose lead values scatter around the adopted background of 28. The probe asks whether ordinary upstream scatter already crosses the enrichment boundary. If it does, a single background point estimate cannot support a firm category.\n\nThe protocol ends with reporting rules rather than a single verdict. Rule one requires raw concentration, contamination factor and enrichment factor in the same table. Rule two requires both local and reference backgrounds when either could plausibly be chosen by another analyst. Rule three requires the digestion and normaliser to be named beside every enrichment value. Rule four forbids a category adjective when the uncertainty interval crosses its boundary. Rule five keeps effect screening in a separate column with separate language. These rules are the operational form of the three-lever audit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that aluminium normalisation multiplies every local contamination factor by the same factor. The upstream background contains 7.00 percent aluminium and the downstream sample contains 4.20 percent. Their ratio is 1.667. Lead therefore moves from a contamination factor of 3.00 to an enrichment factor of 5.00. Zinc moves from 3.00 to 5.00 as well. Copper moves from 2.83 to 4.72, and cadmium from 3.00 to 5.00. Normalisation does not create the metal load. It corrects the bulk values for the sandier downstream texture. Whether that correction is welcome depends on where the metals physically sit.\n\nAgainst the shale-like reference, the aluminium multiplier is larger. Eight percent divided by 4.20 percent gives 1.905. Yet the enrichment outcomes do not all rise, because the shale background metal values differ by element. Lead enrichment climbs to 8.00 because shale lead is lower than local lead. Cadmium climbs to 11.43 because shale cadmium is half the local value. Zinc falls to 4.21 because shale zinc is richer than local zinc. Copper falls to 2.88 because shale copper is almost double the local copper. Background substitution therefore redistributes the verdict among metals. It is not a uniform strictness dial.\n\nThis rank reversal is the clearest finding of the audit. Under the local background, lead, zinc and cadmium tie at the boundary value of 5.00, with copper just below. Under the shale-like reference, cadmium dominates, lead follows, and copper becomes the least enriched metal. A manager reading only the shale table would prioritise cadmium and lead. A manager reading only the local table would treat three metals as equal concerns. Both managers would be reasoning correctly from incomplete disclosure. The sediment did not change. The reference frame changed the priority list.\n\nGeoaccumulation values tell a related but compressed story. Lead scores 1.00 against the local background and 1.49 against the shale-like reference. Cadmium scores 1.00 locally and 2.00 against shale. Zinc scores 1.00 locally but only 0.56 against shale. Copper scores 0.92 locally and almost zero against shale. The logarithmic scale softens the cadmium jump that dominates the enrichment table. It also places several values exactly on integer boundaries. That exactness is an artefact of the declared composite design, chosen to expose boundary fragility. Real data would scatter around the boundaries rather than sit on them, which makes interval reporting even more necessary.\n\nThe aggregate pollution load index hides almost all of this movement. Against the local background the four contamination factors give a geometric mean of 2.96. Against the shale-like reference the geometric mean is 3.03. A reader shown only the aggregate would conclude that background choice hardly matters. That conclusion is true for the aggregate and false for every management question that names a metal. The geometric mean balances cadmium promotion against copper demotion. Aggregation is doing exactly what Tomlinson designed it to do, summarising overall load [7]. The error lies in asking a summary index to answer a per-metal question.\n\nEffect screening adds a calmer and separate message. Lead at 84 sits above the threshold effect concentration of 35.8 and below the probable effect concentration of 128. Zinc at 210 sits between 121 and 459. Copper at 68 sits between 31.6 and 149. Cadmium at 1.80 sits between 0.99 and 4.98. Every metal therefore falls in the uncertain middle zone of the consensus guidelines [9]. Enrichment language can call cadmium strongly enriched against shale while effect screening still refuses a probable-effect verdict. Both statements are coherent because they answer different questions.\n\nThe digestion lever is large enough to manufacture a category. Suppose the downstream sample is extracted with aqua regia recovering 95 percent of lead but only 55 percent of aluminium. Suppose the background values come from total digestion. The measured lead-to-aluminium ratio is then inflated by 0.95 divided by 0.55, a factor of 1.73. Local lead enrichment rises from 5.00 to 8.64 with no change in the river. The laboratory has created the appearance of stronger enrichment by under-recovering the normaliser. This is the most dangerous lever because it can enter through routine method mismatch between studies.\n\nMatching the digestion on both sides mostly cancels the bias, but mineralogy can reopen it. If both sample and background use aqua regia, yet background aluminium recovery is 70 percent while sample aluminium recovery is 55 percent, the residual inflation factor is about 1.27. Lead enrichment then reads 6.36 instead of 5.00. The category still flips. Xu and co-workers showed that partial digestion samples different mineral reservoirs from total digestion in shale [10]. The audit extends that lesson to index reporting. A normaliser measured by a different extraction is not the same normaliser.\n\nAnalytical uncertainty alone also crosses the boundary. Five percent metal uncertainty and four percent aluminium uncertainty on sample and background combine to about 9.1 percent relative standard uncertainty in the enrichment factor. Lead at 5.00 therefore carries a one-standard-deviation interval from about 4.55 to 5.45. An approximate 95 percent interval runs from 4.11 to 5.89. The moderate-versus-stronger adjective cannot be assigned honestly at that precision. Sampling heterogeneity across a river bed would widen the interval further. Reporting 5.00 without an interval implies a certainty the measurement chain does not possess.\n\nUpstream background scatter produces the same fragility. If upstream lead varies from 22 to 34 milligrams per kilogram across stations, the local lead enrichment factor varies from 6.36 down to 4.12. The adopted background of 28 sits in the middle of that range. A single upstream station could therefore support either adjective. Birch warned that background estimation method drives enrichment interpretation [1]. The present numbers show the mechanism in miniature. Background is a distribution, and compressing it to one point hides category risk.\n\nChanging the normaliser changes the answer again. Iron normalisation against the local background gives lead enrichment of exactly 5.00, because iron and aluminium scale together in the declared scenario. Against the shale-like reference, iron gives 9.40 rather than the aluminium value of 8.00. If iron oxide coatings raise downstream iron from 2.10 to 2.80 percent, local lead enrichment by iron falls to 3.75. Iron is not a neutral substitute. It tracks oxide scavenging and redox history as well as grain size. Loring treated normaliser choice as geochemistry rather than arithmetic convenience [4], and the audit confirms why.\n\nFine-fraction normalisation gives yet another reading. If all lead sits in the fine fraction, downstream fine sediment carries 84 divided by 0.35, or 240 milligrams per kilogram of fines. Upstream fines carry 28 divided by 0.68, or about 41.2. Their ratio is 5.83, higher than the aluminium enrichment factor. If half the downstream lead instead sits on coarse slag particles, the fine-fraction lead falls to 120 and the ratio drops to 2.91. The same bulk concentration supports both values depending on particle hosting. Grain-size data without mineralogical hosting information cannot settle the question.\n\nCopper deserves separate attention because it moves against the headline. Local copper enrichment of 4.72 is close to the boundary. Shale copper enrichment of 2.88 is comfortably moderate. The difference comes from the rich shale copper background of 45 against the local value of 24. A report choosing shale could reasonably deprioritise copper. A report choosing the local background could reasonably watch copper closely. Kowalska and co-workers recommended combining local and reference backgrounds precisely because index verdicts depend on that choice [2]. The audit turns that recommendation into a table requirement.\n\nCadmium shows the opposite risk. Its concentration of 1.80 milligrams per kilogram looks small beside zinc at 210. Against shale cadmium of 0.30, however, the contamination factor is 6.00 and enrichment reaches 11.43. Hakanson weighted cadmium heavily in ecological risk because toxic response differs among metals [6]. A small concentration can therefore carry a large index. Readers must be told whether alarm comes from concentration, enrichment or toxicity weighting. Each source of alarm implies a different response.\n\nThe Brazilian precedents help interpret the local-background choice. Campaner and co-workers found that aluminium-normalised enrichment against regional background revealed mining influence in southern Brazilian streams [3]. Monteiro and co-workers used aluminium normalisation for suspended particulate matter in a tropical estuary because fines host the metals [11]. Vilhena and co-workers established trace element baselines for Amazonian beach sediment, underlining regional specificity [12]. None of those studies licenses silent background substitution. Each ties enrichment to a named regional reference. The present audit generalises that discipline to any river report.\n\nA practical reporting format follows from the results. The main table should list raw concentration, local contamination factor, local enrichment factor, reference contamination factor and reference enrichment factor for every metal. A second table should list sensitivity probes for digestion, uncertainty, background scatter and alternative normalisers. Effect screening should appear as its own column with threshold language. The abstract should name the background behind any adjective. If the abstract says strongly enriched, it must say relative to what.\n\nDecision rules can then be stated without pretending to legal authority. If enrichment exceeds the boundary under both backgrounds and survives digestion matching, source investigation is well supported. If enrichment exceeds the boundary under only one background, the report should present both readings and justify the preferred background geologically. If the uncertainty interval crosses the boundary, the category should be reported as indeterminate. If raw concentration exceeds a probable effect level, biological assessment should proceed regardless of enrichment debate. These rules separate evidence strength from rhetorical strength.\n\nLimitations of the audit must be plain. The scenario is invented and cannot estimate real contamination anywhere. Recovery fractions are probes, not measured constants. Category bands are conventions and other authors draw them differently. Bioavailability, speciation and ecological exposure are outside the calculation. The audit also treats metals independently, while real effluents carry correlated mixtures. None of these limits weakens the central demonstration. Index arithmetic behaves exactly as shown whenever similar inputs occur."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how aluminium normalisation and background choice move heavy metal enrichment verdicts for river sediment. The method used a declared invented composite scenario and carried lead, zinc, copper and cadmium through contamination factors, enrichment factors, geoaccumulation values and a pollution load index. Two backgrounds were applied throughout. Digestion recovery, analytical uncertainty, background scatter and alternative normalisers were then moved as sensitivity levers.\n\nThe results show that the verdict is conditional. Lead enrichment is 5.00 against the local upstream background and 8.00 against the shale-like reference. Cadmium rises from 5.00 to 11.43, while copper falls from 4.72 to 2.88 and zinc softens from 5.00 to 4.21. The pollution load index barely moves, from 2.96 to 3.03, hiding the per-metal rank reversal. A digestion mismatch can inflate lead enrichment by a factor of 1.73. Analytical uncertainty of about nine percent already crosses the category boundary at 5.00.\n\nEffect screening remains a separate judgement. All four raw concentrations sit between threshold and probable effect concentrations. Enrichment therefore signals unusual metal loading relative to a named background. It does not by itself prove probable biological harm. Keeping concentration, enrichment and effect language apart prevents both alarmism and complacency.\n\nThe contribution of this new approach is the three-lever audit. Background, normaliser and digestion must be reported beside every enrichment category. Both local and reference backgrounds should appear when either could be defended. A category whose interval crosses its boundary should be called indeterminate. These rules extend the background caution of Birch [1] and the combined-background recommendation of Kowalska and co-workers [2] into a verifiable reporting protocol.\n\nThe conclusion is therefore practical rather than sceptical. Enrichment factors remain valuable for detecting industrial influence on river sediment. Their value rises when the arithmetic is shown. A sediment verdict should read as a conditional sentence, naming the background, the normaliser and the digestion. Anything shorter is not a chemical conclusion. It is an adjective in search of its evidence.\n\nFor teaching, the audit offers a compact lesson in chemical ratios. Students can recompute every enrichment factor by hand from the declared inputs. They can then move one lever at a time and watch the adjective change. That exercise teaches more than index memorisation. It shows why a ratio needs a denominator with a geological address. It also shows why aluminium normalisation, used carefully in Brazilian stream and estuary studies [3][11], must be matched to the digestion that released the aluminium [10]. A number produced by a mismatched method is not evidence about a river. It is evidence about a laboratory protocol.\n\nFor monitoring programmes, the lesson is archival. Raw concentrations, aluminium values, grain-size data, digestion method and background station identity should be stored with every index. Future analysts can then recompute enrichment when better backgrounds become available. Without those fields, an old category cannot be audited and should not be quoted as fact. Baseline work in Amazonian sediment illustrates the value of preserving regional reference data before disturbance expands [12]. The same archival discipline protects industry from unfair blame and communities from false reassurance. Both protections depend on the same transparent arithmetic.\n\nThe final recommendation is a sentence template for reports. State the metal, the raw concentration, the enrichment factor, the background, the normaliser and the digestion in one breath. Add the interval when a boundary is near. Add effect screening only in its own clause. A verdict written that way can be checked, challenged and improved. A verdict written as a lone adjective can only be believed or rejected. River sediment chemistry deserves the checkable form."
+    }
+  ],
+  "slug": "river-sediment-heavy-metal-enrichment-aluminium-normalisation-background-choice-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite sediment concentrations and index values under local upstream and shale-like reference backgrounds. Aluminium is 4.20 percent downstream, 7.00 percent upstream and 8.00 percent in the reference.",
+      "rows": [
+        [
+          "Metal",
+          "Sample (mg per kg)",
+          "Local background",
+          "Reference background",
+          "Local EF",
+          "Reference EF",
+          "Local CF",
+          "Reference CF"
+        ],
+        [
+          "Lead",
+          "84",
+          "28",
+          "20",
+          "5.00",
+          "8.00",
+          "3.00",
+          "4.20"
+        ],
+        [
+          "Zinc",
+          "210",
+          "70",
+          "95",
+          "5.00",
+          "4.21",
+          "3.00",
+          "2.21"
+        ],
+        [
+          "Copper",
+          "68",
+          "24",
+          "45",
+          "4.72",
+          "2.88",
+          "2.83",
+          "1.51"
+        ],
+        [
+          "Cadmium",
+          "1.80",
+          "0.60",
+          "0.30",
+          "5.00",
+          "11.43",
+          "3.00",
+          "6.00"
+        ],
+        [
+          "Pollution load index",
+          "not applicable",
+          "not applicable",
+          "not applicable",
+          "not applicable",
+          "not applicable",
+          "2.96",
+          "3.03"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no sediment was sampled or digested."
+    },
+    {
+      "caption": "Sensitivity audit for lead enrichment when background, digestion, uncertainty and normaliser choices move within declared ranges.",
+      "rows": [
+        [
+          "Lever moved",
+          "Declared change",
+          "Lead enrichment factor",
+          "Audit meaning"
+        ],
+        [
+          "Background",
+          "Local upstream to shale-like reference",
+          "5.00 to 8.00",
+          "Category strengthens with no new lead"
+        ],
+        [
+          "Digestion mismatch",
+          "Aqua regia sample, total background",
+          "8.64",
+          "Normaliser under-recovery inflates enrichment"
+        ],
+        [
+          "Partly matched digestion",
+          "Aluminium recovery 55 versus 70 percent",
+          "6.36",
+          "Mineralogy reopens the bias"
+        ],
+        [
+          "Analytical uncertainty",
+          "About 9.1 percent relative standard uncertainty",
+          "4.55 to 5.45",
+          "Boundary at 5.00 is crossed"
+        ],
+        [
+          "Upstream scatter",
+          "Background lead 22 to 34 mg per kg",
+          "6.36 to 4.12",
+          "Single background point is fragile"
+        ],
+        [
+          "Iron normaliser",
+          "Iron oxide coating raises sample iron",
+          "3.75",
+          "Normaliser choice can demote the verdict"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented composite scenario and the index framework of references [1], [4] and [10]."
+    }
+  ],
+  "title": "Five or Eight from the Same Sediment: An Aluminium Normalisation and Background Choice Audit for River Heavy Metal Enrichment"
+}
