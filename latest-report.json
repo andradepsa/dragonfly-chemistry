@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "iodine-value-wijs-unsaturation-back-titration-ledger",
-      "title": "Iodine value by Wijs back-titration: unsaturation, excess halogen and blank ledger",
+      "slug": "ligand-water-exchange-eigen-wilkins-lability-ledger",
+      "title": "Ligand water exchange and Eigen-Wilkins substitution: lability span and mechanism ledger",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
@@ -10,19 +10,19 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-28T23:40:00Z",
       "published_long": "28 December 2026, 23:40 UTC (GMT)",
-      "abstract": "Objective: this study audits the iodine value as a measure of carbon-carbon double bonds in fats and oils, separating true unsaturation from titration artefacts. Method: the Wijs back-titration was modelled stoichiometrically, pure fatty acids and triglycerides were converted into theoretical iodine values, and blank, sample mass, thiosulfate normality, and excess halogen scenarios were propagated through the standard formula. Results show that one double bond in oleic acid corresponds to an iodine value near 90, two in linoleic acid near 181, and three in linolenic acid near 274, while a ten millilitre titre difference for a quarter gram sample already implies about 51 units. Evidence indicates that insufficient excess Wijs reagent, light exposure, moisture, and slow addition to conjugated or sterically hindered bonds bias results low, whereas substitution side reactions bias them high. Conclusion: therefore the iodine value remains a powerful unsaturation ledger only when excess, reaction time, darkness, blank correction, and sample mass are reported together, and this contribution gives a transparent calculation framework for checking any reported value against composition.",
+      "abstract": "Objective: this study audits water exchange rates of metal aqua ions and the Eigen-Wilkins mechanism of ligand substitution. Method: published exchange rate constants spanning more than fifteen orders of magnitude were converted into residence half lives, outer sphere association and interchange steps were separated algebraically, and activation volume signs were used to classify associative and dissociative character. Results show that copper and manganese aqua ions exchange water in nanoseconds, nickel in tens of microseconds, aluminium in about half a second, and chromium(III) only over days. Evidence indicates that substitution rates for labile ions track water exchange because interchange, not encounter formation, is rate limiting. Conclusion: therefore lability is a kinetic property of the metal centre and its electronic configuration, not a synonym for thermodynamic stability, and this contribution provides a transparent ledger linking rate constants, half lives, and mechanism assignment. The contribution is a reproducible calculation ledger connecting water exchange, Eigen-Wilkins mechanism, and ligand substitution for laboratory teaching, quality control, and quantitative interpretation under explicitly stated assumptions, with every scenario input traceable to the equations and tables reported here.",
       "keywords": [
-        "iodine value",
-        "Wijs method",
-        "unsaturation",
-        "back-titration",
-        "fatty acids"
+        "water exchange",
+        "Eigen-Wilkins mechanism",
+        "ligand substitution",
+        "lability",
+        "aqua ions"
       ],
-      "code": "shwWYYDlEgTD"
+      "code": "ke8UwubqSf8f"
     },
     {
-      "slug": "kinetic-salt-effect-bronsted-bjerrum-charge-product-ledger",
-      "title": "Kinetic salt effect and the Bronsted-Bjerrum charge product: ionic strength rate ledger",
+      "slug": "nephelauxetic-effect-racah-parameter-covalency-ledger",
+      "title": "Nephelauxetic effect: Racah parameter reduction, cloud expansion and covalency ledger",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
@@ -30,27 +30,63 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-28T23:40:00Z",
       "published_long": "28 December 2026, 23:40 UTC (GMT)",
-      "abstract": "Objective: this study quantifies how inert electrolyte changes the rate of reactions between ions through the Bronsted-Bjerrum equation. Method: limiting law rate ratios were computed for charge products from minus four to plus four across ionic strengths from one millimolar to one tenth molar, and the derivation from activity coefficients of reactants and activated complex was audited step by step. Results show that like charged ions accelerate with added salt, oppositely charged ions decelerate, and neutral reactants show almost no primary effect. For a charge product of plus two, raising ionic strength to one hundredth molar multiplies the rate by about one point six, while a product of minus two divides it by the same factor. Evidence indicates that curvature at higher ionic strength, specific ion effects, and ion pairing limit the limiting law. Conclusion: therefore the slope of log rate against square root ionic strength is a diagnostic of activated complex charge, and this contribution provides a transparent ledger for designing and reading kinetic salt experiments. The contribution is a reproducible calculation ledger connecting kinetic salt effect, Bronsted-Bjerrum equation, and ionic strength for laboratory teaching, quality control, and quantitative interpretation under explicitly stated assumptions, with every scenario input traceable to the equations and tables reported here.",
+      "abstract": "Objective: this study audits the nephelauxetic effect, the reduction of interelectronic repulsion when a transition metal ion forms complexes. Method: Racah parameter B values were expressed through the nephelauxetic ratio beta, ligand and metal series were compared, and the product form relating beta to ligand and metal parameters was tested across scenario values. Results show that fluoride and water complexes retain beta near zero point eight to zero point nine, while iodide and cyanide environments push beta toward zero point six or below for covalent cases. Evidence indicates that reduced repulsion signals d electron cloud expansion onto ligands, contradicting a purely electrostatic crystal field picture. Conclusion: therefore beta is a spectroscopic measure of metal ligand covalency that must be reported with the free ion reference, band assignments, and fitting model, and this contribution provides a transparent ledger linking spectra, Racah parameters, and bonding interpretation. The contribution is a reproducible calculation ledger connecting nephelauxetic effect, Racah parameter, and beta ratio for laboratory teaching, quality control, and quantitative interpretation under explicitly stated assumptions, with every scenario input traceable to the equations and tables reported here.",
       "keywords": [
-        "kinetic salt effect",
-        "Bronsted-Bjerrum equation",
-        "ionic strength",
-        "activity coefficient",
-        "activated complex"
+        "nephelauxetic effect",
+        "Racah parameter",
+        "beta ratio",
+        "covalency",
+        "ligand field"
       ],
-      "code": "e1KlvdicUKP7"
+      "code": "nBsPByejk5Eg"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "controlling-alum-coagulation-turbidity-removal-by-charge-neutralisation-and-sweep-floc-formation.json",
+      "reasons": [
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: controlling-alum-coagulation-turbidity-removal-by-charge-neutralisation-and-sweep-floc-formation | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "environmental-chemistry-of-algal-bloom-toxin-monitoring-cyanotoxin-production-during-eutrophic-bloom.json",
+      "reasons": [
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: environmental-chemistry-of-algal-bloom-toxin-monitoring-cyanotoxin-production-during-eutrophic-bloom | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.56, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "kolbe-electrolysis-decarboxylative-coupling-charge-ledger.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: kolbe-electrolysis-decarboxylative-coupling-charge-ledger | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: duplicate row label (swapped/duplicated indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mohr-chloride-titration-chromate-endpoint-ledger.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mohr-chloride-titration-chromate-endpoint-ledger | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mulliken-electronegativity-ionization-affinity-hardness-ledger.json",
+      "reasons": [
+        "theme already published or too similar to published 'periodic-trends-ionisation-electron-affinity' title 'Periodic Trends in Ionisation Energy and Electron Affinity Explained' (title word overlap 43%/25%, must be under 40%; shared words: ['affinity', 'electron', 'energy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mulliken-electronegativity-ionization-affinity-hardness-ledger | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'periodic-trends-ionisation-electron-affinity' title 'Periodic Trends in Ionisation Energy and Electron Affinity Explained' (title word overlap 43%/25%, must be under 40%; shared words: ['affinity', 'electron', 'energy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94569,
+  "batch_inbox_bytes": 341199,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-shwWYYDlEgTD",
-    "Dragonfly-e1KlvdicUKP7"
+    "Dragonfly-ke8UwubqSf8f",
+    "Dragonfly-nBsPByejk5Eg"
   ]
 }
