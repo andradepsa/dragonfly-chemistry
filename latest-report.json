@@ -1,43 +1,50 @@
 {
   "approved": [
     {
-      "slug": "flory-huggins-critical-point-chain-length-miscibility-ledger",
-      "title": "Critical composition slides dilute: a Flory-Huggins ledger in chain length",
+      "slug": "job-plot-continuous-variation-binding-strength-peak-audit",
+      "title": "Flat peaks cannot assign stoichiometry: a Job-plot design ledger in binding strength",
       "discipline": "Chemistry",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T01:54:00Z",
-      "published_long": "29 December 2026, 01:54 UTC (GMT)",
-      "abstract": "Objective: This study presents the Flory-Huggins critical point as a design ledger in chain length for polymer solution and blend miscibility. Method: Critical volume fraction and critical chi were evaluated from monomer to very long chains, spinodal stability was tested against mixing-free-energy sign, the ledger was extended to symmetric blends, and chi estimation routes were audited. Results: Critical volume fraction falls from 0.5 at N = 1 to 0.091 at N = 100 and about 0.01 at N = 10000, while critical chi saturates from 2.0 toward the theta value 0.5. Symmetric blends of N = 1000 tolerate chi only to 0.002, and negative mixing free energy does not guarantee stability because convexity decides. Conclusion: Formulations should be located on the ledger, with chain length, composition and chi provenance reported, before miscibility is claimed. The novel contribution is a compact decision ledger extending textbook theory into formulation practice. Chain length is a solubility variable.",
+      "published_at": "2026-12-29T02:06:00Z",
+      "published_long": "29 December 2026, 02:06 UTC (GMT)",
+      "abstract": "Objective: This study presents Job-plot continuous-variation design as a numerical ledger in binding strength. Method: Complex concentration was computed across mole fraction for 1:1 binding at stated dimensionless binding strengths, peak sharpness and position precision were measured, and signal weighting and total-concentration choice were audited. Results: Peak complex fraction rises from 0.321 at K C-tot = 10 to 0.434 at 100 and 0.478 at 1000, while signal at mole fraction 0.4 retains about 98 percent of peak value under weak binding, so noise can move maxima across stoichiometry assignments. Correct weighting and concentration invariance decide validity, and Job plots give ratio rather than molecularity. Conclusion: Total concentration should exceed Kd tenfold to hundredfold, weighting must be stated, and orthogonal corroboration should support consequential stoichiometry claims. The novel contribution is a quantitative design ledger extending protocol guidance. Equilibration, stock matching and orthogonal corroboration complete the audit for consequential claims. Design decides validity.",
       "keywords": [
-        "Flory-Huggins theory",
-        "critical point",
-        "interaction parameter chi",
-        "polymer miscibility",
-        "spinodal"
+        "Job plot",
+        "continuous variation",
+        "binding stoichiometry",
+        "dissociation constant",
+        "host-guest complex"
       ],
-      "code": "vYLrQBbWmNYZ"
+      "code": "lZOC2kasQdIa"
     }
   ],
   "rejected": [
     {
-      "file": "hammett-rho-sigma-substituent-span-mechanism-diagnosis.json",
+      "file": "environmental-chemistry-of-indoor-formaldehyde-from-pressed-wood-resin-hydrolysis-emitting-formaldeh.json",
       "reasons": [
-        "theme already published or too similar to published 'hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger' title 'The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis' (title word overlap 50%/33%, must be under 40%; shared words: ['diagnosis', 'hammett', 'mechanism', 'rho', 'sigma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hammett-rho-sigma-substituent-span-mechanism-diagnosis | discipline: Chemistry | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'hammett-equation-sigma-rho-charge-development-resonance-demand-mechanism-ledger' title 'The Hammett equation: sigma, rho, charge development and resonance demand in mechanism diagnosis' (title word overlap 50%/33%, must be under 40%; shared words: ['diagnosis', 'hammett', 'mechanism', 'rho', 'sigma']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: environmental-chemistry-of-indoor-formaldehyde-from-pressed-wood-resin-hydrolysis-emitting-formaldeh | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "heterogeneous-catalysis-rate-measurement-applied-to-catalytic-decomposition-of-peroxide-on-manganese.json",
+      "reasons": [
+        "abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heterogeneous-catalysis-rate-measurement-applied-to-catalytic-decomposition-of-peroxide-on-manganese | discipline: Chemistry | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'hkust-1-copper-trimesate-framework-porosity-from-paddlewheel-nodes-and-carboxylate-linkers' (abstract similarity 0.54, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87080,
+  "batch_inbox_bytes": 145907,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vYLrQBbWmNYZ"
+    "Dragonfly-lZOC2kasQdIa"
   ]
 }
