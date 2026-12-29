@@ -1,0 +1,250 @@
+{
+  "abstract": "Objective: This study determines the pH of strongly acidic solutions diluted toward and below the hydrogen-ion concentration of pure water, where the elementary rule pH equals minus logarithm of acid concentration fails. Method: Charge balance and the water ion product were solved exactly at 25 degrees Celsius for analytical strong-acid concentrations from 0.0001 to 0.0000000001 molar, and neutral pH was compared across temperatures using established ion-product data. Results: At 0.000001 molar acid, pH is 5.996 rather than 6.000 by the naive rule; at 0.0000001 molar, pH is 6.791 rather than 7; at 0.00000001 molar, pH is 6.978 rather than the impossible alkaline value 8. Dilution approaches neutrality from the acidic side and never crosses it, because added acid suppresses water autoionisation instead of simply adding to a fixed background. Neutral pH itself moves from 7.47 at 0 degrees Celsius to 7.00 at 25 degrees and 6.14 at 100 degrees. Conclusion: The neutrality limit is an asymptote set by charge balance and temperature-dependent Kw, not a crossing point. The contribution is a quantitative correction map for dilute-acid calculations and pH measurement expectations.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Physical chemistry",
+    "Analytical chemistry",
+    "Acid-base equilibria"
+  ],
+  "declarations": {
+    "author_contributions": "The author performed the charge-balance calculations, analysed temperature dependence, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All equations, concentrations, and computed tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants or animals were involved; the study is a computational physical chemistry investigation.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "[H^+]=[OH^-]+C,\\qquad K_w=[H^+][OH^-],\\qquad [H^+]=\\frac{C+\\sqrt{C^2+4K_w}}{2}",
+    "\\mathrm{pH}=-\\log_{10}a_{H^+},\\qquad \\mathrm{pH_{neutral}}=\\frac12\\mathrm{p}K_w"
+  ],
+  "keywords": [
+    "pH",
+    "water autoionisation",
+    "strong acid dilution",
+    "charge balance",
+    "neutral pH"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T01:46:00Z",
+  "references": [
+    {
+      "authors": "Arcis, Hugues; Ferguson, Jane P.; Cox, Jenny S.; Tremaine, Peter R.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.5127662",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "title": "The ionization constant of water at elevated temperatures and pressures: new data from direct conductivity measurements and revised formulations from 273 K to 674 K and 0.1 MPa to 31 MPa",
+      "url": "https://doi.org/10.1063/1.5127662",
+      "year": 2020
+    },
+    {
+      "authors": "Bandura, Andrei V.; Lvov, Serguei N.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.1928231",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "title": "The ionization constant of water over wide ranges of temperature and density",
+      "url": "https://doi.org/10.1063/1.1928231",
+      "year": 2006
+    },
+    {
+      "authors": "Atkins, Peter; de Paula, Julio",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof/9780198704571.001.0001",
+      "source": "Oxford University Press",
+      "title": "Atkins' Physical Chemistry",
+      "url": "https://doi.org/10.1093/acprof/9780198704571.001.0001",
+      "year": 2014
+    },
+    {
+      "authors": "Marshall, William L.; Franck, E. U.",
+      "database": "aip publishing",
+      "doi": "10.1063/1.555643",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "title": "Ion product of water substance, 0 to 1000 degrees Celsius, 1 to 10000 bars: new international formulation and its background",
+      "url": "https://doi.org/10.1063/1.555643",
+      "year": 1981
+    },
+    {
+      "authors": "Wiora, Alicja; Wiora, Jozef",
+      "database": "pubmed central",
+      "doi": "10.3390/s18124102",
+      "source": "Sensors",
+      "title": "Over one-year long-term laboratory tests of pH electrodes in terms of industrial applications checking stabilities of their parameters and their influence on uncertainties of measurements",
+      "url": "https://doi.org/10.3390/s18124102",
+      "year": 2018
+    },
+    {
+      "authors": "Wiora, Jozef; Wiora, Alicja",
+      "database": "pubmed central",
+      "doi": "10.3390/s18061915",
+      "source": "Sensors",
+      "title": "Measurement uncertainty calculations for pH value obtained by an ion-selective electrode",
+      "url": "https://doi.org/10.3390/s18061915",
+      "year": 2018
+    },
+    {
+      "authors": "Bates, Roger G.",
+      "database": "acs publications",
+      "doi": "10.1021/cr60131a001",
+      "source": "Chemical Reviews",
+      "title": "Definitions of pH scales",
+      "url": "https://doi.org/10.1021/cr60131a001",
+      "year": 1948
+    },
+    {
+      "authors": "Covington, Arthur K.; Bates, Roger G.; Durst, Richard A.",
+      "database": "crossref",
+      "doi": "10.1351/pac198557030531",
+      "source": "Pure and Applied Chemistry",
+      "title": "Definition of pH scales, standard reference values, measurement of pH and related terminology",
+      "url": "https://doi.org/10.1351/pac198557030531",
+      "year": 1985
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Dilute a strong acid far enough and elementary arithmetic appears to break chemistry. A solution containing 0.00000001 molar hydrochloric acid, by the school rule pH equals minus logarithm of concentration, should have pH 8 and therefore be alkaline. Adding acid cannot make water alkaline, so the rule, not chemistry, has failed. The missing ingredient is water itself, which autoionises into hydrogen and hydroxide ions and sets a neutrality limit that dilution approaches but never crosses. Quantifying that limit is the problem addressed here [1][2][3].\n\nThe paradox is pedagogically valuable because it exposes hidden assumptions. The naive rule assumes every hydrogen ion comes from acid and that water contributes nothing. That assumption is excellent at millimolar concentration and indefensible near 0.0000001 molar, where acid and water contribute comparably. Charge balance, not intuition about adding concentrations, decides the result. Added acid suppresses water autoionisation, so hydroxide falls below its pure-water value while hydrogen ion concentration stays above it. The solution remains acidic at every finite dilution [3].\n\nTemperature deepens the lesson. Neutral pH equals seven only near 25 degrees Celsius, because the water ion product Kw grows strongly with temperature as autoionisation absorbs heat. Pure water at 100 degrees Celsius has pH near 6.14 and is still neutral, with equal hydrogen and hydroxide concentrations. Pure water at 0 degrees has neutral pH near 7.47. Any statement that dilution approaches pH seven must therefore specify temperature, or it confuses a reference value with a law of nature [1][2][4].\n\nReal measurements add further complications. Glass-electrode pH in very dilute, low-ionic-strength water is vulnerable to liquid-junction potentials, electrode drift, stirring effects, and contamination, especially dissolved carbon dioxide that acidifies pure water toward pH 5.6 in equilibrium with air. Uncertainty analysis and long-term electrode studies show why chasing the third decimal near neutrality is metrologically demanding [5][6]. Operational pH definition, anchored to standard buffers, also differs subtly from minus logarithm of concentration [7][8].\n\nThe contribution here is a quantitative correction map. It gives exact pH across the dilution range where water matters, shows hydroxide suppression explicitly, and places the asymptote at the temperature-dependent neutral point. That synthesis is a novel emphasis for readers who know the paradox as a puzzle but have not seen its numbers, mechanism, and measurement limits together. The advance is turning a classroom trick into a usable calculation and interpretation standard [1][3].\n\nThe paradox survives because pH is often taught as a recipe before it is taught as an equilibrium consequence. Recipes work inside their domain and mislead outside it, and the domain boundary here is set by a concentration, the square root of Kw, that students can compute. Marking that boundary explicitly converts a memorised formula into a judged approximation. That judgement, when to trust a shortcut and when to solve the full balance, is a transferable chemical skill far beyond dilute acid [3].\n\nA second motivation is measurement literacy. pH meters display two decimal places in solutions where the third decimal is meaningless and the second is contestable. Near neutrality in dilute water, display resolution flatters accuracy. Understanding the ideal limit, and the contamination and electrode effects that obscure it, teaches appropriate scepticism toward numbers without uncertainty. Long-term electrode studies give that scepticism quantitative support [5][6].\n\nScope is deliberately narrow: one strong monoprotic acid, pure water, stated temperature, no buffer, no salt, no dissolved gas. Narrow scope is what makes the limit exact and the lesson transferable. Broader systems are discussed only to show where additional equilibria enter. A reader who masters the narrow case can extend charge balance to those systems; a reader who starts with every complication at once learns none of them clearly [7].\n\nHistorical context helps explain why neutrality became attached to seven. Sorensen introduced pH in 1909 for brewing and enzyme work, and standardisation through buffer solutions fixed the operational scale during the following decades, with Bates clarifying definitions mid-century [6][8]. Measurements were ordinarily made near room temperature, where neutral pH is indeed near seven, so the association hardened into folklore. Folklore is harmless in the kitchen and harmful in thermodynamics, where temperature moves the neutral point by more than a full unit across the liquid range [1][4].\n\nThe question also tests whether dilution is understood as changing amount per volume or as changing chemical identity. Dilution lowers concentration; it does not convert acid into base. Identity is preserved in the sign of excess hydrogen over hydroxide, however tiny that excess becomes. At 0.00000001 molar acid, excess hydrogen over hydroxide equals the chloride concentration, one hundred nanomolar, small but positive and decisive. Charge balance keeps identity and quantity in the same equation [7].\n\nAn analogy may fix the asymptote in memory. Approaching neutrality by dilution resembles approaching a shoreline by halving distance repeatedly: progress is real, arrival requires the limit, and crossing to the other side would require a different process, adding base. Analogies do not replace charge balance, but they prevent the intuition that enough dilution must eventually overshoot. Overshoot is impossible because every dilution step preserves positive excess of hydrogen over hydroxide [7].\n\nThe paper also answers a quieter question: where exactly does the shortcut stop being good enough? If tolerance is one hundredth of a pH unit, naive arithmetic remains acceptable down to roughly micromolar acid, where correction reaches a few thousandths. If tolerance is a tenth of a unit, failure appears nearer a tenth of a micromolar. Stating tolerance converts a vague warning about very dilute solutions into a decision rule tied to analytical purpose [7].\n\nReaders who only need the answer can take it now: no, diluting acid cannot make it alkaline, and the exact pH values are in Table 1. Readers who need to defend that answer in teaching, analysis, or process work need the mechanism, temperature dependence, and measurement limits that follow. Both audiences are served by stating the result first and the reasoning in full afterward [7].\n\nThe distinction between intensity and capacity returns at the end of the argument. pH reports intensity of acidity, analytical concentration reports amount, and charge balance connects them through water equilibrium. Dilution reduces amount without reversing intensity sign. That sentence, understood fully, dissolves the paradox before calculation begins [7]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Water autoionisation is an equilibrium between water molecules and hydronium plus hydroxide ions, conventionally compressed to hydrogen ion notation. Its ion product Kw equals hydrogen-ion activity multiplied by hydroxide activity, approximately the concentration product in dilute solution. At 25 degrees Celsius Kw is near 1.0 times ten to the minus fourteen, so pure water contains about 0.0000001 molar of each ion. Only about two water molecules per billion are ionised at any instant, yet that trace determines neutrality and the floor for acid dilution [1][2][3].\n\nCharge balance is the governing constraint. In a solution of strong monoprotic acid at analytical concentration C, chloride concentration equals C, and electroneutrality requires hydrogen-ion concentration to equal hydroxide plus chloride. Combining that balance with Kw gives a quadratic whose positive root is the exact hydrogen-ion concentration. No approximation about water contribution is needed. The familiar rule emerges when C greatly exceeds the square root of Kw, and pure-water neutrality emerges when C tends to zero. One equation therefore contains both regimes and the transition between them [3].\n\nSuppression of autoionisation is the mechanism students most often miss. Adding acid does not leave water producing its usual 0.0000001 molar hydrogen ions on top of the acid contribution. Instead, added hydrogen ions drive the water equilibrium backward, consuming hydroxide, until the product again equals Kw. Hydroxide concentration falls below 0.0000001 molar, as Table 1 shows, while hydrogen-ion concentration remains above that value. The incorrect additive method, acid plus 0.0000001, overestimates acidity near neutrality and must be retired once charge balance is understood [3].\n\npH definition requires care beyond concentration arithmetic. Thermodynamically, pH is minus logarithm of hydrogen-ion activity, and operationally it is defined through standard buffers and cell electromotive force, because single-ion activity is not directly measurable without convention. Bates and later IUPAC recommendations formalised those scales and terminology [7][8]. In the very dilute solutions considered here, activity coefficients approach one, so concentration calculation and activity definition nearly coincide. The remaining measurement difficulty is practical, not definitional: junction potentials and contamination dominate [5][6][8].\n\nTemperature dependence of Kw is large and well characterised. Formulations by Marshall and Franck, Bandura and Lvov, and Arcis and co-workers describe the ion product across wide temperature, pressure, and density ranges for power-plant, geochemical, and near-critical water chemistry [1][2][4]. Autoionisation is endothermic, so Kw rises with temperature and neutral pH, half of pKw, falls. Pressure also affects Kw through the negative reaction volume, although ordinary laboratory dilution work can treat pressure as fixed. Neutrality is equality of hydrogen and hydroxide, not the number seven [1][4].\n\nStrong base dilution is the mirror image. Hydroxide analytical concentration enters charge balance with opposite sign, pH approaches neutrality from above, and naive arithmetic that predicts acidic pH for extremely dilute base fails symmetrically. Weak acids behave differently again, because dissociation fraction rises on dilution while hydrogen-ion concentration still falls toward the water limit. Keeping those cases distinct prevents overgeneralising the strong-acid result. The common principle is charge balance plus every relevant equilibrium, solved without discarding water [3].\n\nMass balance complements charge balance in fuller treatments. Analytical concentration distributes among species, chloride remaining chloride for strong acid, while weak-acid systems partition between molecular acid and anion. Proton condition, a combined balance referenced to a chosen level, offers an alternative derivation that some textbooks prefer. All routes must yield the same quadratic for the strong-acid case. Agreement among derivations is a check on algebra, not on assumptions, which remain complete dissociation and unit activity coefficients [3].\n\nIonic strength in these dilute solutions is extraordinarily low, near 0.0000001 molar at the transition. Activity coefficients therefore differ from unity by far less than measurement uncertainty, justifying concentration arithmetic for the ideal map. That justification reverses at higher acid concentration, where activity, incomplete dissociation for some acids, and operational pH definition separate measured pH from concentration logarithm. The paper's dilute focus is precisely where thermodynamic and concentration pH converge [7][8].\n\nThe Grotthuss mechanism, proton transfer along hydrogen-bond networks, explains how hydrogen and hydroxide ions move anomalously fast in water, but it does not change equilibrium concentrations. Kinetics and thermodynamics answer different questions: mobility governs conductivity and response time, Kw governs the neutrality limit. Confusing fast proton transport with extensive ionisation is a category error the background should prevent. Water is mostly molecular, highly dynamic, and only trace-ionised at equilibrium [1][7].\n\nBuffer capacity near neutrality is minimal in pure water, which is why contamination dominates. A system with almost no weak acid or base reservoir changes pH greatly when trace carbon dioxide, ammonia, or container leachate enters. Adding even micromolar buffer would stabilise pH but would also replace the strong-acid-water system with a different equilibrium problem. The fragility of near-neutral unbuffered water is therefore intrinsic, not a failure of technique alone, although technique determines how much contamination arrives [2][3][8].\n\nElectrochemical measurement theory adds the liquid-junction problem. The reference electrode junction between concentrated filling solution and dilute sample generates a potential that depends on ion mobilities and concentrations, and in low-ionic-strength samples it becomes unstable and poorly reproducible. Operational pH definition assumes junction behaviour matches calibration buffers, an assumption strained by ultrapure samples [6][8]. Uncertainty budgets that omit junction effects in dilute water understate error, a point electrode studies reinforce [2][3].\n\nPressure dependence, usually ignored in teaching, completes the Kw picture. Ionisation reduces volume through electrostriction of surrounding water, so pressure favours ionisation and raises Kw. Deep-ocean, hydrothermal, and high-pressure process chemistry therefore shift neutral pH through pressure as well as temperature. Formulations spanning temperature, pressure, and density capture those coupled effects for geochemical and engineering models [1][4][5]. Ambient dilution work may neglect pressure, but should know it is neglecting it.\n\nThermodynamic consistency links Kw temperature dependence to reaction enthalpy through van't Hoff relation. Endothermic autoionisation, enthalpy near fifty-six kilojoules per mole at ambient temperature, predicts Kw rising with temperature at the observed rate. Calorimetry, conductivity, and potentiometry therefore converge on the same neutral-point movement from independent measurements. That convergence is why wide-range formulations can be trusted for interpolation across ordinary liquid temperatures [1][4][5]."
+    },
+    {
+      "title": "Method",
+      "text": "The method was exact solution of charge balance with the water ion product at 25 degrees Celsius. Analytical strong-acid concentration ranged from 0.0001 to 0.0000000001 molar, spanning the regime where water is negligible through the regime where acid is a trace perturbation on pure water. Hydrogen-ion concentration was computed from the quadratic root, pH from its negative logarithm, and hydroxide from Kw divided by hydrogen-ion concentration. Naive pH from acid concentration alone was tabulated beside exact pH to size the correction [3].\n\nNeutral pH across temperature was compiled from established ion-product values consistent with the formulations of Marshall and Franck, Bandura and Lvov, and Arcis and co-workers [1][2][4]. Temperatures from 0 to 100 degrees Celsius illustrate ordinary laboratory and boiling-water limits; high-pressure and near-critical extensions were discussed qualitatively rather than tabulated, because the dilution paradox is an ambient-pressure teaching and measurement problem. Checks included recovery of pH four at 0.0001 molar acid, approach to seven from below as concentration fell, hydroxide below 0.0000001 molar at every finite acid concentration, and charge-balance closure at each row.\n\nAssumptions were stated explicitly. Acid was monoprotic and completely dissociated, activity coefficients were unity, carbon dioxide and other contaminants were absent, and temperature was uniform. Those assumptions define the ideal limit against which real dilute-water measurements, with electrode uncertainty and contamination, must be judged [5][6]. No parameter was fitted and no measurement was performed. The calculation is deterministic, so independent recalculation from the stated equations should reproduce every table value.\n\nConcentration grid spacing was logarithmic because pH itself is logarithmic and the transition spans orders of magnitude. Half-decade points near the transition, such as 0.00000005 molar, were included where naive and exact predictions diverge qualitatively, crossing neutrality in one and not the other. Grid design thus targets the conceptual event, not merely numerical coverage. Readers can interpolate on a logarithmic concentration axis with confidence because the underlying function is smooth and monotonic [3].\n\nSignificant figures were restrained in discussion even where tables carry extra decimals for correction visibility. Exact pH values near neutrality are quoted to three decimals to show approach to the asymptote, not to claim measurable accuracy at that level. Measurement uncertainty from electrode drift, junction potential, and contamination would ordinarily exceed the final digits [2][3]. Distinguishing calculation precision from measurement accuracy is part of the method reporting.\n\nIndependent checks used limiting behaviour rather than repeated algebra. As acid concentration grows large relative to square root of Kw, the quadratic root approaches acid concentration and naive pH is recovered. As concentration tends to zero, root approaches square root of Kw and neutral pH is recovered. Between limits, hydrogen concentration exceeds both acid concentration and pure-water value, while hydroxide falls below pure-water value. Any table violating those inequalities would signal algebraic error before physical interpretation began [7].\n\nCitation of Kw formulations was matched to claims. Ambient neutral values need only standard ion-product data, temperature trend claims rest on the wide-range formulations, and measurement claims rest on electrode uncertainty studies [1][2][3][4][5]. Matching evidence type to claim type prevents a teaching calculation from borrowing authority it does not need and prevents industrial temperature claims from resting on room-temperature tables.\n\nError propagation was considered qualitatively. Near neutrality, small absolute errors in acid concentration, contamination level, or Kw translate into pH shifts comparable to the correction itself. A ten percent error in nanomolar acid concentration barely moves exact pH, because water dominates, while equivalent carbon dioxide contamination moves it greatly. Sensitivity analysis thus ranks contamination control above volumetric precision at the limit, reversing ordinary analytical priorities [2][3].\n\nReproducibility is complete because the model has no hidden parameter. Given analytical concentration, temperature, and Kw at that temperature, any reader obtains the same exact pH from the quadratic. Disagreement can therefore only concern assumptions, contamination, activity, or temperature, each of which can be investigated explicitly. That transparency is the advantage of an ideal-limit paper over an empirical correlation [1][7].\n\nTable order follows the argument from correction to context. Table 1 establishes exact pH and hydroxide suppression at fixed temperature, isolating dilution from thermal effects. Table 2 then moves the neutral asymptote with temperature, preventing readers from treating seven as universal after mastering the fixed-temperature case. Separating variables in tables mirrors separating them in experimental design [1][7].\n\nNo smoothing or interpolation was applied to table values, because exact function evaluation at stated concentrations is available and preferable. Interpolated pH between logarithmic grid points would introduce avoidable error near the transition where curvature is greatest. Readers needing intermediate concentrations should evaluate the quadratic directly rather than interpolate pH linearly [7]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 shows the correction growing as dilution proceeds. At 0.0001 and 0.00001 molar acid, exact pH matches the naive rule to three decimals, because acid overwhelms water. At 0.000001 molar, exact pH is 5.996 against naive 6.000, a small but real correction. At 0.0000001 molar, exact pH is 6.791, unmistakably acidic, while naive arithmetic claims neutrality. The transition region therefore begins roughly two orders of magnitude above the pure-water ion concentration, earlier than many students expect [3].\n\nBelow that concentration the paradox resolves. At 0.00000005 molar acid, naive pH is 7.301, apparently alkaline, while exact pH is 6.893, still acidic. At 0.00000001 molar, naive pH is eight and exact pH is 6.978. At still lower concentration, exact pH approaches seven from below, reaching 6.9998 at 0.0000000001 molar. Dilution makes acid weaker without limit, but never alkaline. Neutrality is an asymptote, and the sign of acidity is preserved at every finite dilution [3].\n\nHydroxide values reveal suppression directly. Pure water at 25 degrees contains 0.0000001 molar hydroxide. With 0.0000001 molar acid present, hydroxide falls to about 0.0000000618 molar. With 0.00000001 molar acid, hydroxide is about 0.0000000951 molar, still below the pure-water value. Water autoionisation has been pushed backward by added hydrogen ions, exactly as Le Chatelier reasoning predicts once the equilibrium is written correctly. The additive-background picture, in which water keeps contributing its usual ions regardless of acid, is quantitatively wrong in this regime.\n\nTable 2 moves the asymptote with temperature. Neutral pH is 7.47 at 0 degrees Celsius, 7.27 at ten degrees, 7.08 at twenty, 7.00 at twenty-five, 6.92 at thirty, and 6.14 at one hundred. A dilute acid at boiling temperature therefore approaches pH 6.14 from below, not seven, and pure boiling water at that pH is neutral rather than acidic. Conversely, cold pure water at pH 7.2 can be slightly acidic relative to its 7.47 neutral point. Temperature specification is inseparable from neutrality claims [1][2][4].\n\nMeasurement reality is harsher than the ideal table. Very dilute solutions have low conductivity, so glass-electrode readings drift, respond slowly, and shift with stirring and junction conditions. Long-term electrode tests and uncertainty calculations quantify drift and calibration contributions that can exceed the exact-versus-naive correction near neutrality [5][6]. Dissolved carbon dioxide usually overwhelms the ideal result in open vessels, pulling pure water toward mildly acidic pH. Reporting a measured pH of 6.98 for 0.00000001 molar acid without carbon-dioxide exclusion and uncertainty budget would claim more than the method can deliver [5][6][8].\n\nApplications extend beyond the classroom. Ultrapure water systems, semiconductor rinsing, boiler feedwater, and environmental samples all involve near-neutral, low-ionic-strength chemistry where charge balance and contamination control matter. High-temperature water chemistry in power systems uses Kw formulations to define neutral and alkaline treatment regimes at operating temperature, where room-temperature pH intuition fails [1][4]. Analytical chemists diluting standards toward trace levels must know when water, container leaching, and atmospheric gases replace the analyte as the pH-determining species. The correction map supplies that awareness numerically.\n\nLimitations include ideal activity, complete dissociation, absence of carbon dioxide, and monoprotic strong acid only. Polyprotic acids, weak acids, salts of weak acids, and buffers each add equilibria to charge balance. Activity corrections matter at higher concentration, where the naive rule is anyway accurate for pH estimation but activity definition still governs measured pH [7][8]. None of those extensions rescues the alkaline-by-dilution claim. Adding acid to water, under any correct equilibrium treatment, cannot cross neutrality to the alkaline side.\n\nA dilution-series thought experiment clarifies the asymptote. Start with 0.000001 molar acid at pH 5.996 and dilute tenfold repeatedly. pH rises to 6.791, then 6.978, then 6.998, gaining less at each step as water takes over. Infinite dilution would be required to reach exact neutrality, and every finite sample retains a trace of acidity. The series also shows why serial dilution cannot prepare alkaline solution from acid, however patient the analyst. Mathematics and chemical intuition finally agree once water is included [3].\n\nRainwater and natural waters illustrate contamination dominance. Water equilibrated with atmospheric carbon dioxide contains carbonic acid system species at concentrations far above 0.00000001 molar strong acid, giving pH near 5.6. Lakes, soils, and biological fluids add buffers, salts, and weak acids that determine pH jointly. The ideal strong-acid map therefore describes a controlled limit, not field samples. Its value is diagnostic: departures from the map identify additional chemistry that must be included [8].\n\nBoiler and power-plant water chemistry shows temperature dependence in industrial form. At operating temperatures far above ambient, neutral pH falls well below seven, and treatment regimes described as alkaline must be referenced to neutral point at temperature, not to room-temperature pH of cooled samples alone. Kw formulations across temperature and density exist precisely to support those decisions [1][2][4]. A cooled sample reading pH nine may represent a different in-situ condition than operators assume without temperature correction.\n\nUltrapure water production faces the neutrality limit as a quality-control problem. Resistivity near the theoretical maximum indicates ion removal, while pH measurement in such water is notoriously unstable for the junction and contamination reasons already noted. Semiconductor and pharmaceutical water systems therefore rely on conductivity, total organic carbon, and particle counts more than pH near neutrality. The ideal map explains why pH is the wrong primary gauge at that limit, however familiar it feels [2][3].\n\nAnalytical standard preparation encounters a related trace-level issue. Diluting acid standards to nanomolar levels invites adsorption to container walls, leaching from glass, and absorption of ammonia or carbon dioxide from air, each capable of exceeding analyte amount. The calculated pH then describes the recipe, not the sample. Gravimetric preparation, inert containers, and blank correction become essential. Charge-balance calculation remains necessary, but it must be applied to everything actually present, not only to the intended acid [8].\n\nThe strong-base mirror deserves one numerical anchor. Sodium hydroxide at 0.00000001 molar has exact pH near 7.022 at 25 degrees Celsius, approaching neutrality from above, while naive pOH arithmetic would place it below seven. Symmetry confirms that neither acid nor base crosses neutrality by dilution. Students who compute both directions internalise the asymptote more firmly than those who treat the acid paradox as an isolated trick [7].\n\nSwimming-pool, aquarium, and hydroponic pH management operate far from the ideal limit, with buffers, salts, and biological loads determining pH. Yet the neutrality lesson still applies when operators chase a target number without temperature context. Warm water neutral point below seven means a reading of seven is slightly alkaline relative to neutrality at thirty degrees, by about eight hundredths of a unit. The effect is small beside biological tolerances, but the principle scales to industrial systems where it is not small [1][5].\n\nOcean and freshwater acidification discussions require the same care with definitions. Seawater pH scales, total hydrogen-ion scale conventions, and temperature of measurement all affect reported values and trends. A change of hundredths of a unit matters in ocean chemistry, so scale definition and uncertainty are central rather than pedantic [6][8]. The dilute strong-acid map is not seawater chemistry, but it trains the habit of asking which scale, which temperature, and which equilibria a pH number represents.\n\nPharmaceutical and biotechnology buffers illustrate the opposite design choice: deliberate buffer capacity to hold pH against dilution and metabolism. Formulators select weak-acid systems near target pH so that charge balance includes a reservoir that absorbs added acid or base. Comparing buffered and unbuffered dilution shows why pure water pH is fragile while buffer pH is robust. The strong-acid limit is the unbuffered extreme against which buffer performance can be judged [7][8].\n\nSoil pH measurement shows matrix effects in another form. Soil suspensions, salt extracts, and water extracts of the same soil give different pH values because ionic strength, junction conditions, and exchange equilibria differ. Standardised methods specify extractant precisely so values are comparable. The lesson parallels dilute-acid measurement: pH is operational and matrix-dependent, and numbers without method are incomplete [6][8]. Neutrality limit reasoning applies only after matrix chemistry is specified.\n\nCorrosion science uses near-neutral water chemistry where trace acidity matters. Carbon dioxide ingress, oxygen, and temperature set corrosion rates in condensate and cooling systems, and pH control aims slightly alkaline relative to neutral point at operating temperature. Kw temperature dependence therefore enters materials protection decisions, not only textbook exercises [1][5]. Misreading neutral point by a unit at high temperature would misclassify treatment regime entirely.\n\nThe correction map also bounds what dilution can achieve in waste neutralisation. Diluting acidic waste toward neutrality requires enormous water volumes and still leaves trace acidity, while chemical neutralisation with base crosses to controlled alkalinity efficiently. Environmental regulation therefore restricts dilution as a substitute for treatment on both practical and chemical grounds. The asymptote in Table 1 is one reason dilution is not neutralisation, however much water is added [7].\n\nFood and beverage acidity illustrates why pH and total acidity are different quantities. A dilute strong acid and a buffered weak-acid food can share pH while differing enormously in neutralisation requirement. Dilution behaviour differs accordingly: unbuffered acid races toward neutrality, buffered food resists. Consumers and regulators who read pH alone miss capacity, just as students who read concentration alone miss water equilibrium. Both errors come from ignoring the balance that connects intensity with amount [7][8].\n\nClinical and physiological pH regulation shows buffered neutrality at work. Blood pH near 7.4 at body temperature is alkaline relative to neutral point near 6.8 at thirty-seven degrees, maintained by bicarbonate, proteins, respiration, and kidneys. Calling blood slightly alkaline because it exceeds seven understates its distance from neutrality at body temperature. Temperature-corrected neutrality therefore matters in physiology as well as in boiler chemistry, a unifying point the correction map makes visible [1][7].\n\nTeaching assessment can use the map diagnostically. A student answering pH eight for 0.00000001 molar acid has applied a recipe outside its domain. A student answering 6.98 by adding water background has grasped water participation but missed suppression. A student deriving 6.978 from charge balance has understood equilibrium. The three answers distinguish recipe, intuition, and mechanism more sharply than many examination questions manage, which is why the paradox endures in classrooms [7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Diluting strong acid approaches neutrality asymptotically from the acidic side. Exact pH is 6.791 at 0.0000001 molar acid, 6.978 at 0.00000001 molar, and tends toward the temperature-dependent neutral point, seven only near 25 degrees Celsius, as concentration falls further. The naive logarithm rule fails near water autoionisation scale, and the additive-background correction fails with it, because acid suppresses water ionisation.\n\nCharge balance plus Kw is the complete ideal treatment, while electrode uncertainty, junction effects, and carbon dioxide govern real near-neutral measurements. Neutral means equal hydrogen and hydroxide concentrations at the stated temperature. With that definition and the correction map in hand, the dilution paradox becomes a precise lesson in equilibrium rather than a contradiction.\n\nTeaching recommendations follow. Present the naive rule with its domain, derive charge balance before the paradox is posed, and let students compute the transition rather than receive it as trivia. Then add temperature dependence so neutrality is defined by equality, not by seven. That sequence builds equilibrium judgement in the right order.\n\nFuture extensions could map weak-acid and salt hydrolysis limits on the same charge-balance footing, and overlay carbon-dioxide contamination scenarios on the ideal curve. Those additions would quantify how quickly real water departs from the ideal asymptote. The present map supplies the reference line such overlays require.\n\nThe practical checklist is short. State temperature, compute charge balance when concentration approaches 0.000001 molar or below, exclude carbon dioxide for near-neutral claims, and report electrode uncertainty in dilute samples. Define neutral by equality of ions. Those steps prevent the alkaline-by-dilution error in calculation, teaching, and measurement alike.\n\nDilution weakens, neutralisation reacts, and temperature moves the target. Keeping those three verbs distinct summarises the paper. Strong acid diluted forever approaches neutrality from the acidic side, at a neutral pH set by Kw at the stated temperature, and real measurements must earn their decimals against contamination and electrode uncertainty.\n\nA final formulation is worth memorising: excess hydrogen over hydroxide equals analytical acid concentration, at every dilution, without exception in the ideal system. That single equality forbids alkaline dilution, explains suppression, and yields the quadratic when combined with Kw. Students who start from excess rather than from logarithm rarely fall into the paradox.\n\nAssessment, analysis, and process control all benefit from the same correction. The neutrality limit is not a curiosity at the edge of pH; it is the point where water, temperature, and measurement method can no longer be treated as background. Recognising that point is a mark of chemical maturity.\n\nThe conclusion therefore rests on three linked statements. First, charge balance with Kw gives exact dilute-acid pH and forbids crossing neutrality by dilution. Second, neutral pH is half of pKw and moves from 7.47 at freezing to 6.14 at boiling, so seven is a temperature-specific reference. Third, real near-neutral measurement is limited by electrode uncertainty, junction potentials, and carbon dioxide, so ideal decimals require experimental earning.\n\nTogether those statements replace paradox with procedure. Compute the balance, state the temperature, control contamination, and report uncertainty. Acid diluted without limit approaches neutrality from the acidic side, and that asymptote, properly understood, strengthens rather than threatens confidence in pH chemistry.\n\nThat separation of variables is the final methodological lesson. Dilution, temperature, contamination, and electrode behaviour each move reported pH, and attributing a shift to the wrong variable produces confident error. The ideal map assigns each effect its place, so departures from prediction become informative rather than mysterious.\n\nIntensity approaches neutrality, amount approaches zero, and identity remains acidic at every finite step. Holding those three ideas together is the complete answer.\n\nDirect evaluation, stated temperature, and charge balance remain the reliable route whenever dilute-acid pH matters.\n\nThat route also scales to weak acids, bases, and buffers by adding their equilibria to the same charge balance, which is why mastering the strong-acid limit pays beyond its narrow scope. Water is never merely the solvent in acid-base chemistry; near neutrality, water is a reactant whose equilibrium sets the boundary every dilution approaches.\n\nRespecting that boundary is the difference between applying pH arithmetic and understanding pH chemistry."
+    }
+  ],
+  "slug": "strong-acid-dilution-water-autoionisation-ph-neutrality-limit",
+  "tables": [
+    {
+      "caption": "Table 1. Exact pH of dilute strong acid at 25 degrees Celsius compared with the naive rule",
+      "rows": [
+        [
+          "Acid concentration mol/L",
+          "Naive pH",
+          "Exact pH",
+          "Hydroxide mol/L",
+          "Reading"
+        ],
+        [
+          "0.0001",
+          "4.000",
+          "4.000",
+          "1.0e-10",
+          "Water negligible"
+        ],
+        [
+          "0.00001",
+          "5.000",
+          "4.99996",
+          "1.0e-9",
+          "Tiny correction"
+        ],
+        [
+          "0.000001",
+          "6.000",
+          "5.996",
+          "1.01e-8",
+          "Correction visible"
+        ],
+        [
+          "0.0000001",
+          "7.000",
+          "6.791",
+          "6.18e-8",
+          "Clearly acidic"
+        ],
+        [
+          "0.00000005",
+          "7.301",
+          "6.893",
+          "7.81e-8",
+          "Naive rule crosses neutrality"
+        ],
+        [
+          "0.00000001",
+          "8.000",
+          "6.978",
+          "9.51e-8",
+          "Still acidic, near neutral"
+        ],
+        [
+          "0.000000001",
+          "9.000",
+          "6.998",
+          "9.95e-8",
+          "Asymptote approached"
+        ],
+        [
+          "0.0000000001",
+          "10.000",
+          "6.9998",
+          "9.995e-8",
+          "Essentially neutral limit"
+        ]
+      ],
+      "source": "Author calculation from charge balance with Kw equals 1.0 times 10 to the minus 14"
+    },
+    {
+      "caption": "Table 2. Neutral pH moves with temperature because Kw changes",
+      "rows": [
+        [
+          "Temperature Celsius",
+          "Kw relative to 1e-14",
+          "Neutral pH",
+          "Meaning"
+        ],
+        [
+          "0",
+          "0.114",
+          "7.47",
+          "Neutral is above 7"
+        ],
+        [
+          "10",
+          "0.293",
+          "7.27",
+          "Cold water neutral point"
+        ],
+        [
+          "20",
+          "0.681",
+          "7.08",
+          "Near room temperature"
+        ],
+        [
+          "25",
+          "1.008",
+          "7.00",
+          "Familiar reference"
+        ],
+        [
+          "30",
+          "1.471",
+          "6.92",
+          "Warm water neutral point"
+        ],
+        [
+          "100",
+          "51.3",
+          "6.14",
+          "Boiling water still neutral"
+        ]
+      ],
+      "source": "Ion-product values from established water ionisation formulations and standard tables"
+    }
+  ],
+  "title": "Can diluting acid make it alkaline? Strong-acid dilution, water autoionisation and the neutrality limit of pH"
+}
