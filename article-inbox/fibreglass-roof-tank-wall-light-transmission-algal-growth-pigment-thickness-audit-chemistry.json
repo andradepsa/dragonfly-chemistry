@@ -1,0 +1,301 @@
+{
+  "abstract": "A closed fibreglass roof tank is often assumed to be dark inside, but a thin, pale glass fibre reinforced polyester wall can transmit visible light to the stored water. The objective of this article is to audit how wall light transmission, pigment, laminate thickness, lid gaps and ageing affect algal growth potential in a sun exposed tank. The method is theoretical, using a declared invented 850 litre tank, assumed incident photosynthetically active radiation of 1800 micromoles per square metre per second at noon and a daylight mean of 600, transmission cases from 0.2 to 10 percent, a Beer Lambert attenuation calculation and an illustrative saturating growth model. The result is that 0.2 percent transmission, the limit for GRP cold water cisterns, keeps mean internal light near 1.2 units and below modelled compensation, while 1 to 2 percent transmission supplies 6 to 12 units and doubling times near eight to four days. Pigment driven attenuation dominates thickness, and lid gaps matter mainly when the wall is already opaque. The conclusion is that opacity must be specified and measured as a transmission fraction, not inferred from colour, thickness or a closed lid.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the tank, incident light, transmission fractions, attenuation coefficients and growth parameters are invented declared composite teaching constructions, and no tank was opened, no water was sampled and no organism was cultured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Internal light = incident light x wall transmission fraction",
+    "At 1 percent transmission and noon incident light 1800: internal light = 1800 x 0.01 = 18 micromoles per square metre per second",
+    "Daily dose = mean internal light x 36000 seconds / 1000000; at mean 6: dose = 0.216 moles per square metre",
+    "Net growth rate = 0.8 x I / (30 + I) - 0.05 per day, with I the daylight mean internal light",
+    "At I = 12: net growth = 0.8 x 12 / 42 - 0.05 = 0.179 per day; doubling time = ln 2 / 0.179 = about 3.9 days",
+    "Beer Lambert transmission T = exp(-mu x), with mu the effective attenuation coefficient and x the thickness in millimetres",
+    "At mu = 1 per millimetre and x = 4 millimetres: T = exp(-4) = 0.018 = 1.8 percent",
+    "At mu = 2 per millimetre and x = 3 millimetres: T = exp(-6) = 0.0025 = 0.25 percent",
+    "Equivalent open area = structure area x transmission fraction = 4.06 x 0.002 = 0.00812 square metres = 81 square centimetres at the standard limit",
+    "Tank volume = pi x 0.55^2 x 0.90 = 0.855 cubic metres, about 850 litres"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "fibreglass water tank",
+    "light transmission",
+    "algal growth",
+    "glass fibre reinforced polyester",
+    "pigment",
+    "water storage"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:43:25Z",
+  "references": [
+    {
+      "authors": "Mohamed, Z. A.; Deyab, M. A.; Abou-Dobara, M. I.; El-Raghi, W. M.",
+      "database": "crossref",
+      "source": "Journal of Water Supply: Research and Technology-Aqua, IWA Publishing",
+      "source_site": "https://iwaponline.com/",
+      "title": "Occurrence of toxic cyanobacteria and microcystin toxin in domestic water storage reservoirs, Egypt",
+      "url": "https://doi.org/10.2166/aqua.2016.115",
+      "year": 2016
+    },
+    {
+      "authors": "Fosso-Kankeu, E.; Jagals, P.; du Preez, H.",
+      "database": "scielo",
+      "source": "Water SA, Water Research Commission",
+      "source_site": "https://www.scielo.org.za/",
+      "title": "Exposure of rural households to toxic cyanobacteria in container-stored water",
+      "url": "https://doi.org/10.4314/wsa.v34i5.180660",
+      "year": 2008
+    },
+    {
+      "authors": "Shokrieh, M. M.; Bayat, A.",
+      "database": "crossref",
+      "source": "Journal of Composite Materials, SAGE Publications",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Effects of Ultraviolet Radiation on Mechanical Properties of Glass/Polyester Composites",
+      "url": "https://doi.org/10.1177/0021998307075441",
+      "year": 2007
+    },
+    {
+      "authors": "Lukachevskaia, I. G.; Kychkin, A.; Kychkin, A. K.; Vasileva, E. D.; Markov, A. E.",
+      "database": "crossref",
+      "source": "Polymers, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Effect of 2000-Hour Ultraviolet Irradiation on Surface Degradation of Glass and Basalt Fiber-Reinforced Laminates",
+      "url": "https://doi.org/10.3390/polym17141980",
+      "year": 2025
+    },
+    {
+      "authors": "Bouchamma, E. O.; Derraz, M.",
+      "database": "crossref",
+      "source": "Algological Studies, Schweizerbart",
+      "source_site": "https://www.schweizerbart.de/",
+      "title": "Interaction of light and temperature effects on the growth rate of three Cyanobacteria species isolated from El kansera impoundment (Morocco)",
+      "url": "https://doi.org/10.1127/1864-1318/2004/0113-0129",
+      "year": 2004
+    },
+    {
+      "authors": "Kuram, E.; Ozcelik, B.; Kocoglu, H.; Ayas, H.; Dogan, M.",
+      "database": "crossref",
+      "source": "Journal of Thermoplastic Composite Materials, SAGE Publications",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "UV and outdoor weathering of glass fiber reinforced polycarbonate/acrylonitrile-butadiene-styrene composites and recycling of aged composites",
+      "url": "https://doi.org/10.1177/08927057241270890",
+      "year": 2024
+    },
+    {
+      "authors": "Landowski, M.; Budzik, M.; Imielinska, K.",
+      "database": "crossref",
+      "source": "Advances in Materials Sciences, De Gruyter",
+      "source_site": "https://www.degruyter.com/",
+      "title": "On degradation of glass/polyester laminate immersed in water",
+      "url": "https://doi.org/10.2478/v10077-011-0004-x",
+      "year": 2011
+    },
+    {
+      "authors": "Castaing, P.; Lemoine, L.",
+      "database": "crossref",
+      "source": "Polymer Composites, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Effects of water absorption and osmotic degradation on long-term behavior of glass fiber reinforced polyester",
+      "url": "https://doi.org/10.1002/pc.750160502",
+      "year": 1995
+    },
+    {
+      "authors": "European Committee for Standardization",
+      "database": "crossref",
+      "source": "BS EN 13280:2001, British Standards Institution",
+      "source_site": "https://standards.iteh.ai/",
+      "title": "GRP cisterns for above-ground cold water storage",
+      "url": "https://standards.iteh.ai/catalog/standards/sist/4b4413a8-7086-4af2-be9c-98067dd2ddc2/sist-en-13280-2002",
+      "year": 2001
+    },
+    {
+      "authors": "Sampers, J.",
+      "database": "crossref",
+      "source": "Polymer Degradation and Stability, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Importance of weathering factors other than UV radiation and temperature in outdoor exposure",
+      "url": "https://doi.org/10.1016/s0141-3910(02)00049-6",
+      "year": 2002
+    },
+    {
+      "authors": "Beman, R.",
+      "database": "crossref",
+      "source": "CORROSION 2005, NACE International",
+      "source_site": "https://onepetro.org/",
+      "title": "Design, Fabrication, and Erection of a 350,000 Gallon Fiberglass Potable Water Tank Meeting FDA Requirements",
+      "url": "https://doi.org/10.5006/c2005-05506",
+      "year": 2005
+    },
+    {
+      "authors": "Aramide, F. O.; Atanda, P. O.; Olorunniwo, O. O.",
+      "database": "crossref",
+      "source": "International Journal of Composite Materials, Scientific and Academic Publishing",
+      "source_site": "https://www.sapub.org/",
+      "title": "Mechanical Properties of a Polyester Fibre Glass Composite",
+      "url": "https://doi.org/10.5923/j.cmaterials.20120206.06",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A closed water tank on a roof looks dark from the outside, and that appearance is the first error this article audits. Glass fibre reinforced plastic, often called fibreglass or GRP, is a composite of glass fibres held in a cured polyester resin, and neither component is automatically opaque. A thin, pale, lightly pigmented laminate can pass a visible glow when the sun strikes it, even though the lid is shut and no opening can be seen from the ground. The water inside then receives the one ingredient that a storage tank is supposed to deny to photosynthetic organisms: light. Algae and cyanobacteria need that light, together with warmth, nutrients and time, and domestic storage has repeatedly been shown to supply the remaining conditions. Toxic cyanobacteria and microcystin toxin were found in domestic water storage reservoirs in Egypt, with the highest cell densities in warm months [1]. Cyanobacteria also survived, and possibly grew in wall biofilm, inside household storage containers in South Africa [2]. A tank that admits light is therefore not a sealed box with a cosmetic colour problem. It is a small, warm, slowly renewed photobioreactor whose wall is the light source.\n\nThe catalogue variant behind this article is the fibreglass water tank exposed to sun on a roof, a familiar object in Brazilian houses where intermittent supply makes rooftop storage routine. The new angle taken here is narrow and chemical: how much photosynthetically active radiation, the 400 to 700 nanometre band used in photosynthesis, passes through the tank wall, and how that fraction depends on pigment and laminate thickness. Ultraviolet damage to the outer surface, chlorine decay in the stored water and the structural strength of the laminate are related questions, but they are not the question asked here. Ultraviolet radiation matters in this article only because years of sun can change the surface and therefore change the transmission that was present when the tank was new [3][4]. The central claim to be tested is a common household assumption, namely that a closed fibreglass tank is dark inside because it is closed. Closure stops leaves, dust and animals. Closure does not stop photons that the wall itself transmits.\n\nThree distinctions organise the audit. The first is between ultraviolet protection and visible opacity. A resin can contain ultraviolet stabilisers that slow its own degradation while still transmitting visible light, and a dark pigment can block visible light without guaranteeing long ultraviolet life. The two properties are often sold under the single word protection, which hides the difference. The second distinction is between thickness and attenuation. Doubling the thickness of a weakly absorbing laminate reduces transmission by a factor that depends on the attenuation coefficient, so a thick pale wall can transmit more light than a thin well pigmented wall. The third distinction is between a wall problem and a gap problem. When the wall is already opaque, a small unsealed slot at the lid can dominate the light budget; when the wall transmits several percent of daylight, sealing the lid, although still necessary for hygiene, changes the internal light hardly at all. Each distinction leads to a different repair, and applying the wrong repair wastes money while the green film returns.\n\nThe objective of this article is to audit, with a declared invented scenario and transparent arithmetic, how wall light transmission in a sun exposed fibreglass roof tank translates into internal light levels and illustrative algal growth potential, and to separate the roles of pigment, thickness, lid gaps and ageing. The method is theoretical. No tank was opened, no water was sampled and no organism was cultured. Incident light, transmission fractions, attenuation coefficients and growth parameters are stated as assumptions, varied over ranges, and converted into internal photon flux, daily light dose and net specific growth rate. Real studies of cyanobacteria in stored water [1][2], of light and temperature effects on cyanobacterial growth [5], of ultraviolet effects on glass and polyester composites [3][4][6] and of water driven degradation of glass and polyester laminates [7][8] supply the mechanisms. A European standard for GRP cold water cisterns, which limits visible light transmission to 0.2 percent, supplies an external benchmark for what opaque means in practice [9]. The result, stated in advance, is that the difference between 0.2 percent and 2 percent transmission, which sounds small when spoken as a percentage, is the difference between internal light near or below a plausible compensation level and internal light that can support steady growth in the illustrative model. Percentages of full sunlight are deceptive because full sunlight is very bright. One percent of a bright day is still a lit room, and a lit room, held warm for weeks, is enough for phototrophs that evolved to harvest dim light [5].\n\nThe article also audits the language used to sell and describe tanks. Words such as translucent, semi opaque, sun resistant and algae proof are not measurements. A transmission fraction measured in the visible band, a pigment description, a laminate thickness and a lid condition are measurements, or at least checkable statements. Chemistry teaching benefits from the same discipline: the tank wall is a material whose composition, pigment loading and thickness determine an optical property, and that property has a biological consequence through photosynthesis. The chain from resin chemistry to green water is short enough to calculate on one page, which is precisely why it should be calculated rather than asserted."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Glass fibre reinforced polyester is a two phase material. The glass fibres carry most of the tensile load, while the cured unsaturated polyester resin binds the fibres, transfers stress between them and provides the water barrier. Optically, the composite is neither a clear glass nor a solid pigment. Glass fibres scatter light at every fibre and resin interface because the refractive indices of glass and resin differ, and the resin itself absorbs more strongly at short wavelengths than in the visible band. Scattering makes a laminate look milky and can hide objects behind it, but scattering is not absorption: a photon that is scattered many times may still leave through the inner surface. This is why a fibreglass sheet can be impossible to see through and yet glow brightly when backlit by the sun. Pigments change the balance. A well dispersed opaque pigment, such as titanium dioxide for white or carbon black for dark colours, absorbs or strongly scatters photons within a short path, raising the effective attenuation coefficient of the laminate. Gel coats, the resin rich surface layers applied in the mould, are the usual place where pigment and ultraviolet stabilisers are concentrated, so the optical behaviour of a tank wall depends heavily on a layer that may be only a fraction of a millimetre thick.\n\nThe simplest useful model for transmission through an absorbing and scattering slab is the Beer Lambert form, in which transmitted intensity falls exponentially with thickness for a fixed effective attenuation coefficient. The model is an approximation for a composite, because scattering lengthens photon paths and the coefficient itself varies with wavelength, fibre orientation and void content. It is nevertheless the right first audit tool, because it shows why thickness and pigment cannot be traded against each other by intuition. With a low attenuation coefficient, each added millimetre removes only a modest fraction of the remaining light, and a wall that is structurally generous can remain optically generous too. With a high coefficient, produced by adequate pigment, the same millimetres extinguish the light. Standards for GRP cold water storage recognise the endpoint rather than the recipe: the structure must not transmit more than 0.2 percent of incident visible light [9]. That form of requirement is chemically sensible, because it allows any combination of pigment, gel coat and thickness that achieves the measured opacity, and it refuses credit for a thick wall that still glows.\n\nPhotosynthesis converts the transmitted light into growth only within limits. At very low photon flux, a phototroph spends as much carbon in respiration as it gains in photosynthesis, and net growth is zero or negative at the compensation point. Above that point, growth rises with light and then saturates when enzymes, carbon supply or nutrients become limiting instead of photons. Light and temperature interact in cyanobacteria, so the same internal light level supports faster growth in warm roof water than in cool water [5]. Stored domestic water adds further complications. Disinfectant residual decays with time and temperature, nutrients enter with the supply or from sediment, and surfaces offer biofilm habitat where cells are held in the brightest layer near the wall instead of being mixed through the darker volume. Field studies show that these conditions are not hypothetical: domestic reservoirs in Egypt carried cyanobacteria, green algae and diatoms, with Microcystis aeruginosa reaching millions of cells per litre in warm months and microcystins detected in the water [1]. Household containers in South Africa likewise carried cyanobacteria transferred from source water, with survival and possible growth in container biofilm [2]. Those studies do not prove that any particular fibreglass tank is contaminated, and this article does not claim that they do. They prove that the receiving system, stored household water, can support phototrophs when light and time are available, which makes the wall transmission question worth asking precisely.\n\nAgeing changes the wall while the tank sits in the sun. Ultraviolet radiation drives photo oxidation of polyester and other polymer matrices, producing chain scission, yellowing, microcracking and a resin poor, fibre exposed surface over time [3][4]. Outdoor weathering combines ultraviolet exposure with heat, moisture, dust and pollutants, and the mechanical consequences for glass fibre reinforced plastics have been measured in several exposure regimes [10][6]. Water itself also attacks the laminate from the inner side: glass and polyester laminates immersed in water degrade through water absorption, hydrolysis and interfacial damage [7], and osmotic processes in glass fibre reinforced polyester have long been recognised as a long term degradation route [8]. For light transmission, the direction of ageing is not guaranteed. Surface roughening and fibre exposure can increase scattering and reduce direct transmission, while resin loss, microcracks and pigment or gel coat erosion can open brighter paths. A tank that was opaque when installed therefore cannot be certified forever by its purchase description, and a tank that glows today cannot be excused by the claim that all fibreglass glows. The audit position is that transmission is a present tense property of the installed wall, measurable in place, and that ageing is a reason to remeasure rather than a reason to assume either improvement or failure.\n\nThe chemistry of control follows from the mechanism. Removing light removes the energy source of photosynthesis, which is why opaque walls, tight lids and screened vents are the primary defence and why the 0.2 percent criterion exists [9]. Chlorination, cleaning and turnover act on organisms and nutrients, but they fight a continuous energy input when the wall admits light, and disinfectant residual is consumed by the very biomass and organic matter that light helps to produce. Painting the outside of a translucent tank, adding an opaque cover, shading the tank or replacing it with a certified opaque unit all attack the photon supply. Each option has material limits: coatings must adhere to aged polyester, dark colours raise water temperature, and covers must not trap heat or block ventilation and inspection. A fibreglass potable water tank can be designed and fabricated to meet demanding requirements when opacity and materials are specified [11], so the failure mode audited here is not fibreglass as a material. The failure mode is an unspecified wall, described by colour and thickness alone, installed in full sun and assumed to be dark."
+    },
+    {
+      "title": "Approach",
+      "text": "The scenario is invented and declared. A cylindrical fibreglass roof tank of radius 0.55 metres and height 0.90 metres holds about 850 litres and presents roughly 3.11 square metres of side wall and 0.95 square metres of lid, a total light receiving structure of about 4.06 square metres. It stands in full sun on a clear day. Incident photosynthetically active radiation at noon is assumed to be 1800 micromoles of photons per square metre per second, a bright tropical value used here as an assumption rather than a measurement, and the daylight mean over ten hours is assumed to be 600 in the same units. These two numbers convert any transmission fraction into an internal noon level and an internal daily dose. Six transmission cases are audited: 0.2 percent, the standard limit for GRP cisterns [9]; 0.5, 1 and 2 percent, representing pale or thin walls that a seller might still call opaque; and 5 and 10 percent, representing frankly translucent laminates. No claim is made that a named commercial tank has any of these values. The cases span the range over which the conclusion changes, which is the purpose of a theoretical audit.\n\nInternal light is converted into illustrative growth with a saturating light response. Net specific growth rate is modelled as a maximum rate of 0.8 per day multiplied by internal mean light divided by the sum of internal mean light and a half saturation constant of 30 micromoles per square metre per second, minus a respiration and loss term of 0.05 per day. The parameters are assumptions chosen to be biologically plausible for warm, nutrient sufficient conditions, informed by the established dependence of cyanobacterial growth on light and temperature [5], not fitted values for a species in a tank. The model deliberately ignores nutrient limitation, grazing, chlorine, mixing and self shading, so its output is a growth potential under the stated light, not a prediction of cell density. Doubling time is reported where net growth is positive, because a doubling time in days is easier to compare with household water turnover than a rate constant. A tank that is emptied and refilled every two days and a tank that stores water for two weeks are different habitats at the same transmission, and the audit keeps that distinction visible.\n\nPigment and thickness are audited separately with the Beer Lambert relation. Effective attenuation coefficients of 0.5, 1 and 2 per millimetre represent weakly, moderately and strongly attenuating laminates, and thicknesses of 3, 4 and 5 millimetres cover common small tank walls. The calculation shows what thickness alone can and cannot do at each pigment level. Lid gaps are audited by equivalent open area: the wall and lid area multiplied by its transmission fraction gives the area of a perfectly open hole that would admit the same light, against which slot areas of 10, 50 and 100 square centimetres are compared. This comparison prevents a common diagnostic error, in which every green tank is blamed on the lid and every repair is a new lid, regardless of the wall.\n\nThe audit applies four checks to its own arithmetic. First, every percentage is also stated as an internal photon flux, so that small percentages cannot hide bright interiors. Second, noon and daylight mean values are kept separate, because growth responds to the whole day while a household glow test is usually a noon observation. Third, the growth model is read as a threshold instrument: the exact rate matters less than the transmission at which net growth changes sign and the transmission at which doubling becomes faster than typical storage. Fourth, ageing and water side degradation [7][8][4] are treated as reasons why a single new tank specification cannot settle the installed condition. Limitations are stated with the results rather than after them: real transmission is spectral, directional and uneven over a curved, ribbed, partly shaded tank; real algae are mixed species with different light responses; and real stored water may be nutrient poor or well chlorinated. Those limitations widen the uncertainty around any single number. They do not remove the central separation between a wall at the 0.2 percent standard and a wall at several percent, because that separation is more than an order of magnitude in photon supply, larger than the plausible error in the incident light assumption.\nA worked sensitivity check accompanies the main cases. If incident noon light were 1400 rather than 1800 units, every internal noon value would fall by about a fifth, and the 1 percent wall would still deliver 14 units at noon and a mean near 4.7 units on the same daylight shape, keeping modelled growth positive.\n\nIf incident light were 2200 units, the standard limit wall would reach 4.4 units at noon and a mean near 1.5 units, still below the modelled compensation balance. The threshold conclusion is therefore not an artefact of one bright assumption. The same robustness holds for the growth parameters within reasonable ranges. Halving the maximum growth rate slows every doubling time but does not make a 2 percent wall dark, and doubling the half saturation constant reduces growth at low light while leaving the separation between the standard wall and the percent level walls intact. What the parameters cannot do is rescue a wall whose transmission is unknown. Uncertainty in biology widens the range of outcomes for a known wall; ignorance of the wall leaves the outcome range spanning from no net growth to doubling in days. That asymmetry is the practical reason to measure transmission before debating species, nutrients or disinfectant dose. It also explains why the article reports ranges and thresholds instead of a single predicted cell count, which would pretend to knowledge that a theoretical audit does not have and that a household decision does not need."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "At the standard limit of 0.2 percent transmission, the invented tank interior receives 3.6 micromoles of photons per square metre per second at noon and a daylight mean of 1.2, giving a daily dose of about 0.043 moles of photons per square metre over ten hours. In the illustrative growth model the mean light sits below the compensation balance, with net growth of about minus 0.019 per day. That is the optical meaning of the standard: not absolute darkness, which no polymer wall needs to achieve, but light low enough that phototrophs cannot pay their respiration costs from wall transmitted photons alone [9]. At 0.5 percent transmission the noon interior reaches 9 units and the mean reaches 3, and modelled net growth becomes slightly positive at about 0.023 per day, a doubling time near thirty days. A household that turns water over in a few days would probably never notice such slow potential, especially with chlorine residual and nutrient limits acting against it. A holiday house, a reserve tank or a little used upper tank that stores warm water for a month is a different case, and the audit flags 0.5 percent as borderline rather than safe. The word borderline matters, because it directs attention to storage time and cleaning instead of declaring either danger or safety from the percentage alone.\n\nAt 1 percent transmission the interior noon level is 18 units, the mean is 6, the daily dose is about 0.216 moles per square metre and modelled net growth is about 0.083 per day, doubling in roughly eight days. At 2 percent the mean reaches 12 units and net growth about 0.179 per day, doubling in roughly four days. These are the cases that expose the language problem. A seller or householder can honestly describe 98 or 99 percent of light as blocked, and the statement is arithmetically true and biologically misleading, because the remaining 1 or 2 percent of a tropical noon is a well lit interior by algal standards. Cyanobacteria adapted to low light, growing faster as temperature rises [5], do not need a bright tank; they need a tank that is not dark. Field evidence from domestic reservoirs and containers shows that stored water systems can indeed carry dense phototroph populations and, in the Egyptian reservoirs, microcystin concentrations of concern [1][2]. The audit does not transfer those densities to the invented tank. It uses them to reject the comforting assumption that household storage is too poor, too chlorinated or too brief for phototrophs as a matter of principle. Sometimes it is, and then a translucent wall may stay clean for years. The wall is still the uncontrolled variable, waiting for a warm season, a longer storage interval or a weaker disinfectant residual to complete the conditions.\n\nAt 5 and 10 percent transmission the model enters a different regime. Mean internal light reaches 30 and 60 units, net growth about 0.35 and 0.48 per day, and doubling times near two days and one and a half days. Saturation is visible: doubling the transmission from 5 to 10 percent raises modelled growth by only about two fifths, because the half saturation constant is already being approached. This saturation cuts both ways in practical reasoning. It means that a frankly translucent tank is not ten times greener than a 1 percent tank, and it also means that partial shading or a light coloured paint that merely halves transmission may disappoint, moving the interior from a saturated level to a still productive level. Effective repair must cross the threshold region, not merely improve the percentage. Bringing a 5 percent wall to the 0.2 percent standard is a twenty five fold reduction in photon supply and changes the sign of modelled growth; bringing it to 2 percent is a visible improvement in a brochure and leaves doubling near four days in the model. Repairs should therefore be specified by final measured transmission, in the same spirit as the standard [9], rather than by the number of paint coats or the darkness of a colour name.\n\nThe pigment and thickness calculation explains how such walls arise. With an effective attenuation coefficient of 0.5 per millimetre, transmission at 3, 4 and 5 millimetres is about 22, 14 and 8 percent: a structurally thick wall that is optically a window shade. At 1 per millimetre the same thicknesses transmit about 5.0, 1.8 and 0.67 percent, crossing the productive range within ordinary manufacturing variation. At 2 per millimetre they transmit about 0.25, 0.034 and 0.0045 percent, so even the thinnest case approaches the standard and the thicker cases pass it with margin. The lesson is that pigment loading and gel coat quality, which set the coefficient, dominate the outcome, while thickness is a multiplier on a coefficient that may be too small to save. A specification that states only wall thickness in millimetres, or only a colour, cannot distinguish the first row of that table from the third. A specification that states measured visible transmission can. This is also why two tanks of the same nominal model can behave differently after years outdoors: ultraviolet photo oxidation, microcracking and surface resin loss [3][4], combined with moisture driven degradation from the water side [7][8], can move the effective coefficient in either direction, and only a present measurement on the installed tank settles its current row in the table.\n\nThe lid gap calculation gives the complementary diagnostic. A 4.06 square metre structure at 0.2 percent transmission admits light equivalent to an open hole of about 81 square centimetres. A slot of 10 square centimetres at the lid therefore adds about an eighth to the light budget, a 50 square centimetre opening adds about three fifths, and a 100 square centimetre opening more than doubles it. On an opaque tank, lid fit, vent screening and overflow shading are optically important, quite apart from their hygiene role in excluding animals and debris. On a 5 percent wall, the equivalent open area is about 2030 square centimetres, and the same 100 square centimetre slot adds only about one twentieth. Sealing that lid is still correct practice, but presenting it as the cure for green water misdiagnoses the wall. The order of operations follows: measure or estimate wall transmission first, repair the dominant light path, then seal the minor paths. Household diagnosis can begin without instruments by closing the lid at noon, letting eyes adapt, and looking for a glowing wall or bright slots, but eyes adapt over orders of magnitude and cannot assign a percentage. A simple paired measurement with a photosynthetically active radiation sensor, or even a calibrated light meter used consistently inside and outside, converts the glow into a ratio. Measurements should be taken at several wall positions, away from ribs and fittings, with the lid closed as in service, and reported with the outside reading taken at the same moment, because a ratio measured against a remembered noon is not a ratio.\n\nTemperature, chlorine and nutrients decide how much of the light potential is realised, and the audit treats them as modifiers rather than excuses. Warm water accelerates cyanobacterial growth at a given light level [5] and accelerates disinfectant decay, so a roof tank in summer is doubly favoured for regrowth. Nutrient poor water can hold a translucent tank clean until a sediment layer, a supply change or a long stagnation supplies phosphorus and nitrogen. Biofilm holds cells at the bright wall and shelters them from bulk disinfectant, a pattern consistent with container studies in which cyanobacteria persisted in association with vessel surfaces [2]. None of these modifiers rescues a specification that ignores transmission, because none of them is controlled by the tank wall, while transmission is. Conversely, opacity does not sterilise water, remove toxins already present, or replace cleaning and safe supply; the Egyptian reservoir findings are a reminder that stored water quality needs monitoring in its own right [1]. The defensible claim is narrower and stronger: a wall at or below 0.2 percent visible transmission removes wall transmitted light as a growth engine in the model, a wall at 1 to 2 percent supplies enough light for steady growth potential, and the difference is decided by pigment and gel coat far more than by nominal thickness. Fibreglass itself is not condemned by that conclusion. Properly specified fibreglass tanks for potable water exist and are engineered as systems [11], and the underlying polyester and glass fibre composite is a characterised structural material rather than an unknown plastic [12], and weathering research shows which surface changes to watch over service life [10][6].\n\nThe condemned object is the unspecified glowing wall, sold by colour, installed in full sun and assumed dark because its lid is closed.\nA further audit point concerns colour names in commerce. White, cream, light blue and translucent natural finishes are often chosen because they look clean or reflect heat, and heat reflection is a genuine benefit for stored water temperature and for resin life. The optical cost is that light colours usually achieve their appearance with pigments that scatter strongly, and scattering, as the theory section noted, is not the same as absorption. A white wall can reflect most photons, scatter many of the remainder and still transmit a percent level fraction that matters to algae, while a darker wall can absorb photons, warm the water and transmit almost none. Neither colour is automatically correct. The correct specification pairs a transmission limit with a thermal strategy: an opaque light coloured gel coat with enough pigment to meet the limit, external shading that does not trap heat, insulation where the standard and structure allow it, or a cover that blocks light while permitting inspection and ventilation. Chemistry teaching can use the tank to separate reflection, scattering, absorption and transmission as four different fates for a photon, each with a different consequence for water temperature and for photosynthesis. A single word such as sunproof collapses all four fates into a promise, and promises are not measurements.\n\nThe same separation clarifies maintenance advice. Scrubbing removes biofilm and sediment, chlorination suppresses organisms, and turnover shortens the time available for growth, but none of these changes the photon flux through the wall. If a tank greens again within weeks of cleaning in summer, repeating the cleaning more aggressively treats the symptom while the wall continues to supply energy. If a tank stays clean despite a glowing wall, the explanation may be rapid turnover, nutrient poverty or effective residual disinfectant, and a change in any of those can reveal the latent light supply. Maintenance records therefore belong beside the transmission measurement: date of cleaning, typical storage interval, season, visible film location and whether growth concentrates on the sun facing wall. A film that maps the sunny side is optical evidence. A film uniform over all surfaces points more toward nutrients, sediment or contamination. Diagnosis by pattern, followed by a transmission ratio, is stronger than diagnosis by colour of water alone, because green water is the final common output of several different failures."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit conclusion is that a closed fibreglass roof tank is dark only if its wall is opaque, and opacity is a measured transmission fraction rather than a colour, a thickness or a closed lid. In the declared invented scenario, the 0.2 percent visible transmission limit used for GRP cold water cisterns [9] holds internal daylight near 1.2 micromoles of photons per square metre per second as a mean and below the compensation balance of the illustrative growth model. Transmission of 0.5 percent is borderline, with slow positive growth potential that matters mainly for long storage. Transmission of 1 to 2 percent, although describable as 98 to 99 percent blocked, supplies mean internal light of 6 to 12 units and modelled doubling times of about eight to four days. Transmission of 5 to 10 percent approaches light saturation for growth, so partial improvements that do not cross the threshold region should not be expected to cure green water. Pigment and gel coat, through the effective attenuation coefficient, decide which regime a wall occupies; thickness alone cannot rescue a weakly pigmented laminate. Lid gaps dominate only when the wall is already opaque, which fixes the order of diagnosis and repair.\n\nFor teaching and for household decisions, the practical rule is to ask for the number. What fraction of visible light does the wall transmit, measured how, and does the installed, aged tank still meet it after years of ultraviolet exposure and water contact [7][4]? If the answer is a colour name, the question has not been answered. Stored water can support algae and cyanobacteria, sometimes with toxins [1][2], and light with warmth drives their growth [5], so the wall that admits light is part of water quality chemistry and not merely part of the roof furniture. No tank was measured in this theoretical article, and no commercial product is judged. The contribution is the arithmetic that connects resin, pigment and thickness to photons, and photons to growth potential, so that the next claim about a dark tank can be checked instead of believed.\nThe broader lesson extends beyond one tank material. Any container that stores water in daylight, whether fibreglass, polyethylene, masonry with a translucent cover or a repurposed drum, should be judged by the light it admits to the water and by the time the water spends receiving that light. Materials differ in how they achieve opacity and in how they age, but photons do not respect brand names. A measured transmission fraction, a storage interval and a cleaning record together describe the habitat that phototrophs actually experience. That description is within reach of a school laboratory, a plumber with a light meter and a householder who has been told only that a tank is closed. Replacing assumption with that small set of numbers is the contribution this audit intends to leave behind."
+    }
+  ],
+  "slug": "fibreglass-roof-tank-wall-light-transmission-algal-growth-pigment-thickness-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: internal light and illustrative net growth by wall visible light transmission, incident noon 1800 and daylight mean 600 micromoles per square metre per second over ten hours.",
+      "rows": [
+        [
+          "Wall transmission",
+          "Noon internal light",
+          "Mean internal light",
+          "Daily dose",
+          "Net growth per day",
+          "Doubling time"
+        ],
+        [
+          "0.2 percent, standard limit",
+          "3.6",
+          "1.2",
+          "0.043 mol per square metre",
+          "-0.019",
+          "none, below compensation"
+        ],
+        [
+          "0.5 percent",
+          "9",
+          "3",
+          "0.108 mol per square metre",
+          "0.023",
+          "about 30 days"
+        ],
+        [
+          "1 percent",
+          "18",
+          "6",
+          "0.216 mol per square metre",
+          "0.083",
+          "about 8 days"
+        ],
+        [
+          "2 percent",
+          "36",
+          "12",
+          "0.432 mol per square metre",
+          "0.179",
+          "about 4 days"
+        ],
+        [
+          "5 percent",
+          "90",
+          "30",
+          "1.08 mol per square metre",
+          "0.35",
+          "about 2 days"
+        ],
+        [
+          "10 percent",
+          "180",
+          "60",
+          "2.16 mol per square metre",
+          "0.483",
+          "about 1.5 days"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no tank was measured and no algae were cultured."
+    },
+    {
+      "caption": "Declared invented scenario: Beer Lambert transmission by effective attenuation coefficient and laminate thickness.",
+      "rows": [
+        [
+          "Attenuation coefficient",
+          "3 millimetres",
+          "4 millimetres",
+          "5 millimetres"
+        ],
+        [
+          "0.5 per millimetre, weak pigment",
+          "22 percent",
+          "14 percent",
+          "8.2 percent"
+        ],
+        [
+          "1 per millimetre, moderate pigment",
+          "5.0 percent",
+          "1.8 percent",
+          "0.67 percent"
+        ],
+        [
+          "2 per millimetre, strong pigment",
+          "0.25 percent",
+          "0.034 percent",
+          "0.0045 percent"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; coefficients are assumptions and no laminate was measured."
+    },
+    {
+      "caption": "Declared invented scenario: lid gap area compared with equivalent open area of a 4.06 square metre tank structure.",
+      "rows": [
+        [
+          "Wall transmission",
+          "Equivalent open area",
+          "10 square centimetre slot adds",
+          "100 square centimetre slot adds"
+        ],
+        [
+          "0.2 percent",
+          "81 square centimetres",
+          "about 12 percent",
+          "about 123 percent"
+        ],
+        [
+          "1 percent",
+          "406 square centimetres",
+          "about 2.5 percent",
+          "about 25 percent"
+        ],
+        [
+          "5 percent",
+          "2030 square centimetres",
+          "about 0.5 percent",
+          "about 5 percent"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no lid was inspected."
+    }
+  ],
+  "title": "The Glowing Wall: Light Transmission, Pigment and Algal Growth in a Fibreglass Roof Tank"
+}
