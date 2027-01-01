@@ -1,0 +1,274 @@
+{
+  "abstract": "A fluorescent lamp broken on a kitchen floor is usually judged by the visible glass and powder removed in the first hour, yet a small residue lodged in a floor crack near a stove can keep emitting mercury vapour after the room looks clean. The objective of this article is to audit that residual source, separating residual mass, temperature driven emission, ventilation, peak concentration and source longevity. The method is a declared invented composite scenario for a 28 cubic metre kitchen, with a 5 milligram lamp inventory, residual releasable masses of 50, 500 and 2000 micrograms, first order emission constants, a three hour daily stove heating pulse and ventilation flows of 2.8, 14 and 56 cubic metres per hour. The result is that the central 500 microgram residue gives a daily average of about 0.049 micrograms per cubic metre at 14 cubic metres per hour, but about 0.25 under poor ventilation, while the heated evening peak reaches about 0.12 and 0.32 respectively; its emission half life is about 21 days. The conclusion is that cleanup completeness and ventilation govern the average, stove heat governs timing and peaks, and a single cool morning reading cannot close the audit.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT104",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the lamp, kitchen, floor crack, stove, flows, concentrations and routines are invented declared composite teaching constructions, not measurements of a real home or product.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Kitchen volume V = 28 cubic metres; lamp inventory = 5 milligrams = 5000 micrograms",
+    "Residual releasable mass M0 = 50, 500 or 2000 micrograms, equal to 1, 10 or 40 percent of the invented inventory",
+    "Emission rate E = k x M, with k = 0.001 per hour when cool and k = 0.004 per hour during stove heating",
+    "Daily fractional loss = 21 x 0.001 + 3 x 0.004 = 0.033 per day",
+    "Central average emission = 500 x 0.033 / 24 = about 0.69 micrograms per hour",
+    "Daily average concentration = average emission / ventilation flow Q; central case at Q = 14 gives about 0.049 micrograms per cubic metre",
+    "Room time constant = V / Q = 10, 2 or 0.5 hours for Q = 2.8, 14 or 56 cubic metres per hour",
+    "Heated peak after 3 hours = hot steady value minus (hot steady value minus cool steady value) x exp(-3Q/V)",
+    "Source half life = ln(2) / 0.033 = about 21 days; ninety percent depletion = ln(10) / 0.033 = about 70 days",
+    "Complete release concentration time integral = M0 / Q; central case = 500 / 14 = about 36 microgram hours per cubic metre",
+    "Saturation concentration at 25 degrees Celsius = P x molar mass / (R x T) = about 14 milligrams per cubic metre, a source surface scale rather than a room prediction"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "mercury",
+    "fluorescent lamp",
+    "kitchen floor crack",
+    "stove heat",
+    "source longevity",
+    "ventilation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:06:48Z",
+  "references": [
+    {
+      "authors": "Aucott, M.; McLinden, M.; Winka, M.",
+      "database": "europe pmc",
+      "source": "Journal of the Air & Waste Management Association",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Release of mercury from broken fluorescent bulbs",
+      "url": "https://doi.org/10.1080/10473289.2003.10466132",
+      "year": 2003
+    },
+    {
+      "authors": "Johnson, N. C.; Manchester, S.; Sarin, L.; Gao, Y.; Kulaots, I.; Hurt, R. H.",
+      "database": "europe pmc",
+      "source": "Environmental Science & Technology",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Mercury Vapor Release from Broken Compact Fluorescent Lamps and In Situ Capture by New Nanomaterial Sorbents",
+      "url": "https://doi.org/10.1021/es8004392",
+      "year": 2008
+    },
+    {
+      "authors": "Salthammer, T.; Uhde, E.; Omelan, A.; Lüdecke, A.; Moriske, H. J.",
+      "database": "europe pmc",
+      "source": "Indoor Air",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Estimating human indoor exposure to elemental mercury from broken compact fluorescent lamps (CFLs)",
+      "url": "https://doi.org/10.1111/j.1600-0668.2011.00764.x",
+      "year": 2012
+    },
+    {
+      "authors": "Nance, P.; Patterson, J.; Willis, A.; Foronda, N.; Dourson, M.",
+      "database": "europe pmc",
+      "source": "Regulatory Toxicology and Pharmacology",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Human health risks from mercury exposure from broken compact fluorescent lamps (CFLs)",
+      "url": "https://doi.org/10.1016/j.yrtph.2011.11.008",
+      "year": 2012
+    },
+    {
+      "authors": "Jang, M.; Hong, S. M.; Park, J. K.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Characterization and recovery of mercury from spent fluorescent lamps",
+      "url": "https://doi.org/10.1016/j.wasman.2004.09.008",
+      "year": 2005
+    },
+    {
+      "authors": "Raposo, C.; Windmöller, C. C.; Durão Júnior, W. A.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Mercury speciation in fluorescent lamps by thermal release analysis",
+      "url": "https://doi.org/10.1016/S0956-053X(03)00089-8",
+      "year": 2003
+    },
+    {
+      "authors": "Clarkson, T. W.; Magos, L.",
+      "database": "europe pmc",
+      "source": "Critical Reviews in Toxicology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The toxicology of mercury and its chemical compounds",
+      "url": "https://doi.org/10.1080/10408440600845619",
+      "year": 2006
+    },
+    {
+      "authors": "Choudhary, R.; Arnold, F. C.; Nguyen, N. T.",
+      "database": "europe pmc",
+      "source": "Journal of Occupational and Environmental Hygiene",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The evaporation of mercury droplets in indoor spaces",
+      "url": "https://doi.org/10.1080/15459624.2012.728925",
+      "year": 2012
+    },
+    {
+      "authors": "Baughman, T. A.",
+      "database": "europe pmc",
+      "source": "Environmental Health Perspectives",
+      "source_site": "https://ehp.niehs.nih.gov/",
+      "title": "Elemental mercury spills",
+      "url": "https://doi.org/10.1289/ehp.7048",
+      "year": 2006
+    },
+    {
+      "authors": "Sarigiannis, D. A.; Karakitsios, S. P.; Antonakopoulou, M. P.; Gotti, A.",
+      "database": "crossref",
+      "source": "Science of the Total Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Exposure analysis of accidental release of mercury from compact fluorescent lamps (CFLs)",
+      "url": "https://doi.org/10.1016/j.scitotenv.2012.07.026",
+      "year": 2012
+    },
+    {
+      "authors": "Clear, R.; Rubinstein, F.",
+      "database": "crossref",
+      "source": "Risk Analysis",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A Time-Dependent Risk Assessment for Broken Compact Fluorescent Lamps",
+      "url": "https://doi.org/10.1111/risa.12229",
+      "year": 2014
+    },
+    {
+      "authors": "Li, Y.; Jin, L.",
+      "database": "crossref",
+      "source": "Environmental Engineering Science",
+      "source_site": "https://www.liebertpub.com/",
+      "title": "Environmental Release of Mercury from Broken Compact Fluorescent Lamps",
+      "url": "https://doi.org/10.1089/ees.2011.0027",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The breakage of a fluorescent lamp on a kitchen floor creates two different problems that are easily confused. The first problem is immediate and visible: glass fragments, phosphor powder and the need to keep people, especially children and pets, away from the area while the debris is collected. The second problem is slower and largely invisible: a small part of the mercury inventory may remain in a floor crack, under a skirting board, beneath a stove foot or inside a porous grout line after the surface appears clean. That residue is not the whole lamp, and it should not be described as if the whole lamp were still present. Neither is it nothing. Elemental mercury has an appreciable vapour pressure at room temperature, so a residual source can continue to supply mercury vapour to indoor air long after the dramatic moment of breakage has passed. Studies of broken fluorescent bulbs have shown that release is extended in time rather than confined to the instant of fracture, with a substantial fraction emitted during the first hours and further release over days or weeks depending on temperature and the state of the debris [1]. Measurements with compact fluorescent lamps likewise found gradual vapour release reaching a significant fraction of the lamp inventory over several days, including release from substrates after glass fragments had been removed to simulate cleanup [2].\n\nA kitchen adds a feature that a generic room model often misses: repeated heating. A stove does not need to touch the residue directly in order to change its behaviour. Warm air, radiant heat and a heated floor zone can raise the temperature of a crack near the appliance for a few hours each day, then allow it to cool overnight. Because mercury vapour pressure rises steeply with temperature, the same residue can be a weak source in the cool morning and a stronger source during evening cooking. Indoor exposure estimates for broken compact fluorescent lamps have therefore treated ventilation, room volume, temperature and the time course of emission as central variables rather than as decorative details [3]. Risk assessments have also shown that conclusions depend strongly on whether the room is ventilated, whether debris is removed promptly and how long occupants remain in the space [4]. Those findings motivate a narrower question than the usual question of whether a broken lamp is dangerous in general. The narrower question is how a small, hidden, repeatedly heated residue behaves after an apparently successful cleanup, and which quantities a household or inspector should examine before declaring the episode finished.\n\nThis article answers that question with a transparent theoretical audit. The scenario is invented and declared as such: no kitchen, lamp, floor crack, stove or occupant was measured. A lamp containing 5 milligrams of mercury breaks in a kitchen of 28 cubic metres. Visible cleanup removes most of the inventory, but a releasable residual mass remains in a crack near the stove. Three residual masses are examined, namely 50, 500 and 2000 micrograms, corresponding to 1, 10 and 40 percent of the original inventory remaining in releasable form. Those percentages are not predictions for a real cleanup. They are audit brackets chosen to show how sensitive the result is to the one quantity that is hardest to see. Emission is represented by a first order constant that is larger during a three hour stove heating period than during the remaining twenty one hours. Ventilation is varied from poor to strong. The outputs are daily average concentration, heated period peak, concentration time integral and source half life.\n\nThe contribution is a separation of effects that are often compressed into a single reassuring or alarming number. Residual mass scales every concentration in direct proportion. Ventilation divides the room average concentration, but with a delay set by the room time constant. Stove heat changes the timing of emission, raising the evening peak while shortening the life of the source. The total concentration time integral, if all residual mercury eventually escapes into the same ventilated room, is fixed by residual mass divided by ventilation flow and does not depend on whether the release is fast or slow. That last result is the audit's main guard against two opposite errors. A low reading taken in a cool, ventilated morning does not prove that the source is gone, because the source may simply be emitting slowly at that moment. Conversely, a higher reading during cooking does not prove that new mercury has appeared, because heat may only be releasing the same finite residue faster. The chemistry is a finite inventory, a temperature dependent escape rate and a room that dilutes what escapes [1][2][3].\n\nThe article also keeps health benchmarks in a subordinate place. Chronic reference values for elemental mercury vapour, such as values around 0.2 to 0.3 micrograms per cubic metre used by public health agencies, are useful comparators for a daily or longer average. They are not a licence to convert a three hour modelled peak into a diagnosis, nor does a modelled average below a benchmark prove that a particular real kitchen is safe. The invented scenario can rank interventions and expose measurement traps. It cannot certify a home. Where the model approaches or exceeds a chronic comparator under poor ventilation and a large residue, the correct inference is that source removal and professional advice matter, not that a precise individual risk has been calculated. That restraint follows the exposure literature, which distinguishes screening calculations from measured exposure and from clinical assessment [3][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mercury in a fluorescent lamp is not present as a single uniform pool waiting to pour out. In an operating lamp, mercury vapour participates in the discharge, while much of the inventory in a spent lamp may be associated with phosphor powder, glass surfaces and other lamp components. Characterisation of spent fluorescent lamps has shown that mercury is distributed among vapour, phosphor and glass fractions, and that recovery depends on the form and location of the metal [5]. Thermal release analysis has likewise distinguished mercury species with different release temperatures, including elemental mercury and oxidised forms retained more strongly in lamp materials [6]. This speciation matters for a floor crack audit. A residue consisting of phosphor powder trapped in grout is not chemically identical to a bead of liquid elemental mercury, even if both contain the same total mass of mercury. The model in this article therefore uses the phrase releasable residual mass. It does not claim that every microgram left in the crack is elemental, exposed and ready to evaporate at the same rate. It asks what follows if a stated mass behaves as a slowly emitting source.\n\nElemental mercury is the form of principal concern for inhalation after a lamp break because it volatilises at ordinary temperatures and the vapour is efficiently absorbed through the lungs. The toxicology of mercury depends sharply on chemical form, with elemental vapour, inorganic salts and methylmercury following different routes of uptake, distribution and harm [7]. That distinction prevents a common exaggeration and a common dismissal. The exaggeration treats any mercury atom in a lamp as if it were immediately inhaled. The dismissal treats a milligram scale inventory as too small to matter, ignoring that indoor air volumes are also small and that chronic reference concentrations are expressed in fractions of a microgram per cubic metre. A mass balance keeps both facts in view. Five milligrams is a tiny mass on a kitchen scale, yet if 0.2 milligrams were instantaneously mixed into 28 cubic metres of air, the average concentration would be about 7.1 micrograms per cubic metre before ventilation removed any of it. The point of that calculation is not that such instant mixing occurs. The point is that milligram inventories and microgram per cubic metre concentrations belong to the same arithmetic.\n\nThe saturation concentration sets an upper physical scale for vapour near a pure elemental mercury surface. At about 25 degrees Celsius, mercury vapour pressure is roughly 0.17 pascals. Applying the ideal gas relation with a molar mass of about 200.6 grams per mole gives a saturation concentration near 14 milligrams per cubic metre, or 14000 micrograms per cubic metre. That number is sometimes quoted as if it were a predicted room concentration, which it is not. Saturation describes air in equilibrium with an exposed mercury surface under still conditions. A crack residue emits through a restricted opening, across a boundary layer and into a ventilated room, so the room average can be many orders of magnitude below saturation while the air immediately adjacent to the source is much richer. The useful role of saturation in this audit is to explain temperature sensitivity. When the residue warms from about 25 to about 40 degrees Celsius, vapour pressure and saturation concentration rise several fold. A stove heated crack therefore has a stronger thermodynamic drive to emit, even though the actual emission also depends on exposed area, diffusion path and air movement over the crack.\n\nEmission from a hidden residue can be represented in two complementary ways. A conductance model writes emission rate as a transfer conductance multiplied by the difference between saturation concentration at the source and concentration in the room. That form is physically intuitive for an exposed droplet or a crack opening. A first order model writes emission rate as a rate constant multiplied by the residual mass still present. That form is convenient for longevity, because the source depletes exponentially and a half life can be calculated. Real residues may follow neither form exactly. Powder bound mercury may release through desorption with several time scales, while a droplet may shrink in area as it evaporates. Experiments and modelling of mercury droplet evaporation indoors have used exponential decay descriptions and found substantial variability with conditions [8]. Broken lamp studies have also found time profiles that are front loaded but extended, rather than a single instantaneous pulse [1][2]. The first order model is therefore used here as an audit device with stated constants, not as a claim that a real crack obeys one exponential law.\n\nDispersal during cleanup is the other theoretical element. Sweeping, vacuuming or walking through debris can spread mercury bearing material, increase exposed area and contaminate equipment, which is why guidance for elemental mercury spills emphasises minimising dispersal and removing contaminated porous material when necessary [9]. In model language, poor cleanup can change both terms that matter: it can leave a larger residual mass, and it can raise the effective emission constant by spreading that mass over a larger area. Those changes have different signatures. A larger mass raises concentrations and the total concentration time integral. A larger emission constant raises early concentrations but depletes the source sooner. If a vacuum cleaner exhaust returns mercury to the same room, the integral may remain similar while the peak rises. If contaminated material is sealed and removed from the home, the mass term falls and every later concentration falls with it. This is why source removal is chemically different from merely waiting with the windows open. Ventilation dilutes and exports vapour that has already escaped. Removal prevents future escape.\n\nRoom dilution is governed by a simple balance. In a well mixed room of volume V, with ventilation flow Q and emission rate E, concentration changes according to the difference between emission into the room and removal by outgoing air. At steady state, concentration equals E divided by Q. The approach to that steady state has a time constant V divided by Q. A kitchen of 28 cubic metres ventilated at 14 cubic metres per hour has a time constant of two hours, so a three hour heating pulse is long enough for concentration to move most of the way toward the heated steady value, but not to reach it instantly. Under poor ventilation at 2.8 cubic metres per hour, the time constant is ten hours, so the room remembers the day's emission and the evening peak is built on an already elevated background. Under strong ventilation at 56 cubic metres per hour, the time constant is half an hour and concentration tracks emission closely at a low level. Exposure models for accidental lamp release have similarly found that the first hours, room temperature, occupant behaviour and ventilation order can change intake materially [10]. The well mixed assumption remains a simplification, because air near the floor crack can differ from air at breathing height and because cooking plumes mix some zones more than others. The audit therefore reports room average values and treats local gradients as a reason for careful measurement placement, not as a quantity the model pretends to resolve."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario computed from stated inputs. No lamp was broken, no floor was sampled and no air concentration was measured. The kitchen volume is 28 cubic metres, corresponding approximately to a room 3.6 metres by 3.0 metres with a ceiling height of about 2.6 metres. The lamp inventory is 5 milligrams of mercury, within the milligram range reported for compact fluorescent lamps in the release literature [2]. The initial breakage and visible cleanup are not modelled minute by minute. Instead, the audit begins after visible debris has been removed and asks what a hidden releasable residue would do. Residual masses of 50, 500 and 2000 micrograms represent good, central and poor source removal in the invented brackets. The central case is used for timing calculations, and the other two cases show linear scaling.\n\nEmission is first order in residual mass. During twenty one cool hours each day, the emission constant is 0.001 per hour. During three stove heated hours, it is 0.004 per hour, four times larger, reflecting the several fold rise in vapour pressure between a cool floor and a warmed crack zone. These constants are assumptions, not measurements. They were chosen so that the central residue emits at 0.5 micrograms per hour when cool and 2.0 micrograms per hour when heated at the start of the audit, rates that are small compared with the total inventory yet large enough to test against chronic comparators under poor ventilation. The daily fractional loss is twenty one times 0.001 plus three times 0.004, which equals 0.033 per day. The corresponding half life is the natural logarithm of two divided by 0.033, about 21 days. Ninety percent depletion takes the natural logarithm of ten divided by 0.033, about 70 days, if the same daily pattern continues and no mercury is removed by cleaning, adsorption or other pathways. Sensitivity cases multiply or divide the emission constants by ten to show the trade off between peak height and duration.\n\nVentilation flows are 2.8, 14 and 56 cubic metres per hour, corresponding to 0.1, 0.5 and 2.0 air changes per hour in the 28 cubic metre kitchen. The lowest value represents a closed kitchen with weak leakage. The middle value represents modest background ventilation. The highest represents an open window, an effective extractor or another strong air exchange condition sustained over the period considered. Outdoor mercury concentration is taken as zero for the incremental audit, so every concentration reported is the increment attributable to the invented residue. That choice is appropriate for ranking interventions. It also means the values should not be compared with a real instrument reading without allowing for background, instrument detection limit and other sources.\n\nThree calculations are performed. First, daily average emission is residual mass multiplied by the daily fractional loss and divided by twenty four hours. For the central residue, average emission at the start is 500 times 0.033 divided by 24, about 0.69 micrograms per hour. Daily average room concentration is approximated by average emission divided by ventilation flow. Second, the heated period peak is calculated with the transient room balance. The room begins the heating period near the cool steady concentration, emission rises to the heated value, and concentration moves toward the heated steady value for three hours with time constant V divided by Q. Third, the concentration time integral for complete eventual release is residual mass divided by ventilation flow. This integral has units of microgram hours per cubic metre and summarises the area under the concentration curve if all residual mercury escapes into the room and is removed only by the stated ventilation. It is not a dose, because dose would also require breathing rate, occupancy pattern, absorption and the position of the person. It is nevertheless the correct mass balance quantity for comparing fast and slow release of the same residue.\n\nThe approach deliberately excludes several processes and states the exclusion rather than hiding it. Adsorption to walls, cabinets and dust is omitted, although surfaces can act as temporary reservoirs and later re emit. Chemical transformation of elemental mercury on indoor surfaces is omitted. The residue is treated as one compartment, although a real crack may contain powder, glass and elemental droplets with different release rates. Cooking is represented only by floor zone heating, not by the additional mixing and exhaust that a range hood may provide. Occupancy is not converted into intake, because the audit question concerns source behaviour and measurement timing. Those exclusions are acceptable for a theoretical comparison of mass, heat and ventilation. They would not be acceptable for clearing a real room after a real breakage, where direct measurement and local guidance would govern.\n\nReference values are used only as comparators. A chronic comparator band of about 0.2 to 0.3 micrograms per cubic metre is mentioned because public health agencies have used values in that range for long term elemental mercury vapour exposure, and the broken lamp literature discusses the 0.2 value explicitly [2]. The model does not treat a three hour peak above that band as proof of harm, nor a daily average below it as proof of safety. Averaging time is part of the meaning of a benchmark. Time dependent risk assessment for broken compact fluorescent lamps has made the same point in a more formal way, showing that short excursions and long term averages answer different questions [11]. Long term release measurements from broken lamps, including release lasting many weeks under some conditions, also warn against assuming that the source term ends when the floor looks clean [12]. The audit therefore reports average, peak, integral and half life together. Any one of those numbers alone would invite a false conclusion."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central result is a contrast between average and timing. With a residual releasable mass of 500 micrograms and ventilation of 14 cubic metres per hour, the initial daily average concentration is about 0.049 micrograms per cubic metre. That value sits below the chronic comparator band of about 0.2 to 0.3. The cool steady concentration is about 0.036, the heated steady value would be about 0.143 if heating continued long enough, and the concentration after three heated hours reaches about 0.12. A person who measured only in the cool morning could therefore record a value roughly one third of the evening peak, even though the source had not changed in character. The difference is not an instrument error. It is the expected signature of a temperature driven source in a room whose time constant is two hours. Exposure modelling of accidental lamp release has likewise identified room temperature and the early hours after release as important determinants of intake, which supports treating timing as part of the exposure rather than as noise around a single true value [10].\n\nPoor ventilation changes the interpretation more than stove heat alone. At 2.8 cubic metres per hour, the same central residue gives a daily average of about 0.25 micrograms per cubic metre, inside the chronic comparator band, with a cool steady value near 0.18 and a three hour heated peak near 0.32. The peak is only about 1.8 times the cool value in this case, because the ten hour room time constant smooths the pulse, but the whole curve is lifted. Strong ventilation at 56 cubic metres per hour gives a daily average near 0.012 and a heated peak near 0.036. The comparison shows why advice that mentions only opening a window for a few minutes is incomplete for a residual source. A short purge can remove vapour already in the air, and that is valuable after breakage. If the crack continues to emit for weeks, however, the long term average is set by the sustained ventilation flow and the residual mass, not by the memory of one purge. Ventilation must either be maintained while the source persists or, preferably, the source must be removed so that sustained dilution is no longer carrying the whole burden.\n\nResidual mass is the most powerful term because it scales the entire curve. If cleanup leaves only 50 micrograms releasable, the daily average at modest ventilation is about 0.0049 micrograms per cubic metre and even poor ventilation gives about 0.025. If cleanup leaves 2000 micrograms, modest ventilation gives a daily average near 0.20 and poor ventilation gives about 0.98, with a heated peak under poor ventilation above one microgram per cubic metre by linear scaling of the central case. Those brackets explain why arguments about a broken lamp can sound contradictory when the hidden residue is not specified. One household may remove nearly all mercury bearing material from a smooth floor and face a negligible residual source. Another may sweep powder into grout, vacuum it into a warm machine and leave a larger fraction in cracks, creating a source that persists. Both households broke a similar lamp. They did not create the same residual inventory. Studies of lamp mercury distribution reinforce that the form and location of mercury after breakage matter, because powder and glass fractions do not behave like vapour already released [5][6].\n\nSource longevity follows from the emission constants. In the central daily pattern, the residue loses about 3.3 percent of its remaining mass per day, giving a half life near 21 days and ninety percent depletion near 70 days. That is slow enough for the episode to outlast the memory of the breakage, yet fast enough that concentrations decline materially over a season if no new source is added. If the floor stayed cool all day at the lower constant, daily loss would be 2.4 percent and the half life would be about 29 days. If the crack stayed heated continuously at the higher constant, daily loss would be 9.6 percent and the half life would fall to about 7.2 days. Heat therefore does two things at once: it raises concentration while the source lasts and it consumes the source faster. A summer kitchen, a crack beside an oven used daily and a residue spread thinly by sweeping could all move the system toward the faster case. A cold room, a deep crack and powder bound mercury could move it toward the slower case. Long duration emission from broken lamps under laboratory conditions shows that persistence over many weeks is physically plausible, although the exact rate depends on lamp type, debris state and environment [12].\n\nThe concentration time integral clarifies what heat can and cannot change. If the central 500 microgram residue eventually releases all of its mercury into the kitchen and ventilation is the only removal path, the integral is 500 divided by ventilation flow. At 14 cubic metres per hour it is about 36 microgram hours per cubic metre. At poor ventilation it is about 179, and at strong ventilation about 8.9. Multiplying the emission constants by ten would raise early concentrations roughly ten fold and shorten the half life to about 2.1 days, but it would not change that integral, because the same mass would still pass through the same ventilation flow. Dividing the constants by ten would lower concentrations and extend the half life to about 210 days, again with the same integral if release eventually completed indoors. This invariance is an ideal mass balance result, not a biological claim. A short high peak and a long low tail with the same area under the curve need not carry identical health meaning, and occupancy during the peak matters. The invariance nevertheless prevents a mistaken claim that heating the crack creates extra mercury or that keeping the room cool destroys it. Heat reschedules release. Removal and ventilation determine how much mercury passes through indoor air.\n\nThat distinction has practical consequences for cleanup. The best intervention is to reduce residual mass before it becomes a long term source: keep people away, ventilate to the outdoors, avoid vacuuming and dry sweeping that disperse material, collect fragments and powder with methods recommended by local authorities, seal waste and dispose of it through the appropriate hazardous waste route. The spill literature emphasises minimising dispersal because tracking and vacuuming can spread elemental mercury and raise airborne concentrations and cleanup costs [9]. In the language of the model, careful collection lowers M, the residual mass, and avoids raising k through spreading. Ventilation during and after cleanup lowers concentration and exports vapour, but it does not reach into a crack and remove powder. Sealing a crack without removing contamination is ambiguous: it may reduce emission conductance for a time, yet it can also hide a source that later reappears when sealant fails, flooring is replaced or heat drives vapour through another path. The audit does not recommend improvised sealing as a substitute for removal and advice.\n\nMeasurement strategy follows from the same equations. A single reading has a time, a height, a temperature and a ventilation state attached to it, whether or not those conditions are recorded. For a suspected crack residue near a stove, a cool morning reading with windows open is the condition most likely to flatter the source. A more informative audit would record conditions and, where a suitable mercury vapour instrument and trained operator are available, compare cool and heated periods, breathing height and near floor locations, and the effect of sustained ventilation. The model predicts that the heated to cool ratio at modest ventilation is about three for the room average peak, while poor ventilation compresses the ratio but raises the baseline. A measured pattern of that kind would support a temperature driven residual source. A flat pattern would suggest that the residue is not strongly heated, that emission is controlled by a different process, or that background and mixing dominate. Either way, the measurement would be interpreted against a mechanism rather than treated as a verdict detached from conditions. Risk assessments that compare scenarios with and without ventilation and cleanup make the same methodological demand: the scenario must be stated before the number is judged [4][11].\n\nChildren deserve specific mention because kitchens are not occupied by abstract average adults. A small child may spend time near the floor, put hands in the mouth and breathe more air per unit body mass than an adult. Exposure analysis of accidental lamp release has found higher potential intake for infants and children because of behaviour and physiology, and has treated hand to mouth transfer as a relevant pathway in some scenarios [10]. The present model does not calculate child dose, and its room average concentration should not be converted into a child risk estimate by simple multiplication. The implication is narrower and firmer: where a residue is suspected in a home with young children, the threshold for seeking local public health or hazardous materials advice should be lower, and keeping children away from the area until the source is addressed is a prudent source control measure. Toxicological reviews stress that mercury form and life stage matter, so a generic adult comparison cannot settle a child specific question [7].\n\nSeveral limitations could move a real case outside the invented brackets. The lamp might contain much less or much more than 5 milligrams, especially if it is a long fluorescent tube rather than a compact lamp. The residue might be mostly oxidised mercury in phosphor with a much smaller emission constant than assumed, or it might include elemental droplets with a much larger one. Droplet evaporation modelling shows variability even under controlled conditions, so a single constant should never be treated as a property of mercury alone [8]. Adsorption to cabinets, walls and dust could lower early air concentration while creating secondary sources. A range hood that exhausts outdoors could raise effective ventilation during cooking exactly when emission rises, partly cancelling the stove heat pulse; a recirculating hood would mix air without exporting mercury. Open plan housing could dilute vapour into a larger volume while spreading it to other rooms. Each limitation changes parameters, not the structure of the audit. Mass, emission timing, ventilation and averaging time remain the quantities to state.\n\nThe audit also rejects a software style refusal in which a calculator simply declares a room safe or unsafe from lamp wattage alone. Wattage does not specify mercury inventory, cleanup quality, crack geometry, floor temperature, ventilation or occupancy. A responsible output would ask for those inputs, show the calculation, report average and peak separately and refuse to certify safety from invented parameters. That refusal is not evasiveness. It is the chemically honest boundary between a screening model and a measurement. The literature supports screening calculations for comparing scenarios, while also showing that measured release depends on lamp type, substrate, temperature and cleanup [1][2][3]. A model that hides its residual mass assumption behind a green tick would be worse than no model, because it would convert the least visible quantity into false certainty.\n\nA further audit check concerns the difference between removing vapour and removing the source during the first day. Suppose the kitchen is purged strongly for one hour after visible cleanup, so that the air present at the start of the purge is largely replaced. That action can reduce the immediate inhalation burden from vapour already released, and it is consistent with the ventilation emphasis in broken lamp exposure studies [3][4]. It does not, by itself, change the 500 microgram central residue, the emission constants or the twenty one day half life. On the following evening, stove heat again raises emission from the crack, and the room concentration again moves toward the heated value determined by the then current ventilation. The purge is therefore best understood as clearing a stock of vapour, while source removal reduces a flow that would otherwise continue. Confusing stock with flow leads to the familiar pattern in which a room smells or measures better immediately after airing and is declared finished, only for the underlying source to rebuild concentration when windows close. The equations make the distinction unavoidable: purging acts on concentration, removal acts on mass, and ventilation acts continuously on the balance between emission and export.\n\nThe same stock and flow distinction helps interpret a declining series of measurements. In the central case, concentrations should fall by roughly half every twenty one days if temperature pattern, ventilation and measurement timing are held constant. A decline much faster than that could mean that the residue was smaller, more exposed or more completely removed than assumed, or that adsorption and other sinks are important. A decline much slower could mean that the residue is larger, deeper, more strongly bound or replenished from another contaminated material such as a vacuum cleaner, a mop, a rug or debris stored indoors. A rise during a warm spell need not contradict depletion, because higher temperature can raise the emission constant enough to offset a smaller remaining mass for a time. The audit therefore treats trend, temperature and ventilation as a joint record. Without that record, two honest measurements can appear to contradict each other when they are in fact sampling different states of the same finite source [1][12].\n\nTaken together, the results rank the levers. First, remove the source mass, because every concentration and the total integral scale with it. Second, sustain ventilation while any source may remain, because the average divides by flow. Third, recognise stove heat as a timing lever that can produce evening peaks and faster depletion, not as a source of new mercury. Fourth, measure under stated conditions if measurement is needed, including a heated period, rather than relying on one cool reading. Those rankings are robust across the parameter brackets even though the exact concentrations are invented. They also align with the broader broken lamp literature: prompt removal, ventilation and attention to the time course reduce exposure, while hidden residues and poor ventilation prolong it [3][4][9][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A fluorescent lamp broken on a kitchen floor should be audited as a finite mercury inventory divided among removed debris, immediate vapour and possible hidden residue. In the declared invented scenario, a 500 microgram releasable residue in a floor crack near a stove gives a daily average near 0.049 micrograms per cubic metre under modest ventilation, about 0.25 under poor ventilation and about 0.012 under strong ventilation. Stove heating raises the evening peak to about 0.12 in the modest case and about 0.32 in the poor case, while the source half life is about 21 days. Reducing residual mass to 50 micrograms lowers every value ten fold; leaving 2000 micrograms raises every value four fold. Heat reschedules release and can create peaks that a cool morning reading misses, but it does not change the total concentration time integral for a fixed mass and ventilation flow. The conclusion is that cleanup completeness governs the scale, sustained ventilation governs the average, temperature governs timing and measurement must state its conditions. A model of this kind can rank actions and expose false reassurance. It cannot certify a real kitchen, where source removal, local guidance and, when needed, properly conducted measurement remain decisive [3][4][9]."
+    }
+  ],
+  "slug": "mercury-floor-crack-stove-heat-reemission-source-longevity-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: initial daily average mercury concentration by residual releasable mass and sustained ventilation flow.",
+      "rows": [
+        [
+          "Residual mass",
+          "Poor ventilation 2.8 cubic metres per hour",
+          "Modest ventilation 14 cubic metres per hour",
+          "Strong ventilation 56 cubic metres per hour"
+        ],
+        [
+          "50 micrograms",
+          "about 0.025 micrograms per cubic metre",
+          "about 0.0049 micrograms per cubic metre",
+          "about 0.0012 micrograms per cubic metre"
+        ],
+        [
+          "500 micrograms",
+          "about 0.25 micrograms per cubic metre",
+          "about 0.049 micrograms per cubic metre",
+          "about 0.012 micrograms per cubic metre"
+        ],
+        [
+          "2000 micrograms",
+          "about 0.98 micrograms per cubic metre",
+          "about 0.20 micrograms per cubic metre",
+          "about 0.049 micrograms per cubic metre"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no lamp, kitchen, crack or air was measured."
+    },
+    {
+      "caption": "Declared invented scenario: cool steady value, heated steady value and three hour stove heating peak for the central 500 microgram residue.",
+      "rows": [
+        [
+          "Ventilation flow",
+          "Room time constant",
+          "Cool steady",
+          "Heated steady",
+          "Peak after 3 heated hours"
+        ],
+        [
+          "2.8 cubic metres per hour",
+          "10 hours",
+          "about 0.18 micrograms per cubic metre",
+          "about 0.71 micrograms per cubic metre",
+          "about 0.32 micrograms per cubic metre"
+        ],
+        [
+          "14 cubic metres per hour",
+          "2 hours",
+          "about 0.036 micrograms per cubic metre",
+          "about 0.14 micrograms per cubic metre",
+          "about 0.12 micrograms per cubic metre"
+        ],
+        [
+          "56 cubic metres per hour",
+          "0.5 hours",
+          "about 0.009 micrograms per cubic metre",
+          "about 0.036 micrograms per cubic metre",
+          "about 0.036 micrograms per cubic metre"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; emission constants and heating pattern are assumptions, not measurements."
+    },
+    {
+      "caption": "Declared invented scenario: emission speed, source longevity and complete release concentration time integral for the central residue at modest ventilation.",
+      "rows": [
+        [
+          "Emission constant case",
+          "Half life",
+          "Early concentration scale",
+          "Complete release integral at 14 cubic metres per hour"
+        ],
+        [
+          "Ten times slower",
+          "about 210 days",
+          "about one tenth of central",
+          "about 36 microgram hours per cubic metre"
+        ],
+        [
+          "Central case",
+          "about 21 days",
+          "central values in Table 2",
+          "about 36 microgram hours per cubic metre"
+        ],
+        [
+          "Ten times faster",
+          "about 2.1 days",
+          "about ten times central",
+          "about 36 microgram hours per cubic metre"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; the integral assumes eventual complete release into the same ventilated room."
+    }
+  ],
+  "title": "The Crack Beside the Stove: Mercury Residue, Heat Driven Re-emission and Source Longevity After a Broken Fluorescent Lamp"
+}
