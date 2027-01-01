@@ -1,0 +1,288 @@
+{
+  "abstract": "A stainless steel sink can stay bright where it is rinsed and dried, yet develop dull spots under a wet rubber mat left in the bowl overnight. The objective of this article is to audit that contrast as kitchen crevice corrosion, not as a simple failure of stainless steel. The method is a declared invented composite scenario for a type 304 sink, combining chloride inventory and evaporation concentration, oxygen depletion and edge diffusion, hydrolysis acidity bounds, alloy ranking, temperature sensitivity and Faraday penetration estimates. The result is that the covered patch can plausibly hold about ten times more chloride inventory and stay wet about ten times longer than the open rinsed patch, giving a screening exposure index near ninety five times higher. Oxygen stored in the trapped film can be consumed in hours, while diffusion from the mat edge to its centre needs weeks. The conclusion is that lifting, rinsing and drying the mat attacks the mechanism directly, because chloride concentration, oxygen depletion and delayed repassivation all depend on the same trapped film. This novel contribution reframes a familiar kitchen stain as a measurable crevice geometry problem.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the sink, rubber mat, trapped film, chloride input, removal fractions, wet times and current densities are invented declared composite teaching constructions, and no sink was inspected and no corrosion was measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Covered area = 0.20 m x 0.30 m = 0.060 square metres; trapped film volume = 0.060 x 0.00020 m = 12 millilitres",
+    "Daily chloride input = 0.012 litres x 2000 milligrams per litre = 24 milligrams per day",
+    "Steady chloride inventory = daily input / removal fraction; open 24 / 0.95 = about 25 milligrams; covered 24 / 0.10 = 240 milligrams",
+    "Chloride loading = inventory / area; open about 0.42 grams per square metre; covered 4.0 grams per square metre",
+    "Evaporation concentration = initial concentration / remaining water fraction; 2000 / 0.10 = 20000 milligrams per litre",
+    "Dissolved oxygen store = 0.012 litres x 8 milligrams per litre = about 0.096 milligrams",
+    "Oxygen consumption at 0.1 microampere per square centimetre over 600 square centimetres = about 0.018 milligrams per hour; store lasts about 5.4 hours",
+    "Oxygen diffusion time t = L squared / (2D); L = 0.10 m and D = 2e-9 gives about 29 days",
+    "Hydrolysis bound: 0.1 milligram iron in 1 millilitre can release up to about 0.0036 moles per litre hydrogen ions, pH about 2.4",
+    "PREN = Cr + 3.3 Mo + 16 N; 304 about 18.8; 316 about 24.7; Faraday penetration at 10 microamperes per square centimetre = about 0.12 millimetres per year"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "stainless steel sink",
+    "crevice corrosion",
+    "chloride concentration",
+    "oxygen depletion",
+    "repassivation",
+    "pitting corrosion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:57:18Z",
+  "references": [
+    {
+      "authors": "Yeh, C. P.; Tsai, K. C.; Huang, J. Y.",
+      "database": "europe pmc",
+      "source": "Materials, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Influence of Chloride Concentration on Stress Corrosion Cracking and Crevice Corrosion of Austenitic Stainless Steel in Saline Environments",
+      "url": "https://doi.org/10.3390/ma13245640",
+      "year": 2020
+    },
+    {
+      "authors": "Tsai, K. C.; Yeh, C. P.",
+      "database": "europe pmc",
+      "source": "Materials, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "The Corrosion Susceptibility of 304L Stainless Steel Exposed to Crevice Environments",
+      "url": "https://doi.org/10.3390/ma15093055",
+      "year": 2022
+    },
+    {
+      "authors": "Rossi, S.; Leso, S. M.; Calovi, M.",
+      "database": "europe pmc",
+      "source": "Materials, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Study of the Corrosion Behavior of Stainless Steel in Food Industry",
+      "url": "https://doi.org/10.3390/ma17071617",
+      "year": 2024
+    },
+    {
+      "authors": "Li, T.; Liu, L.; Zhang, B.; Li, Y.; Wang, F.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Crevice Corrosion Behavior of Nanocrystalline Stainless Steel Fabricated by Magnetron Sputtering in Chloride Containing Solution",
+      "url": "https://doi.org/10.1149/2.0791507jes",
+      "year": 2015
+    },
+    {
+      "authors": "Dawson, J. L.; Ferreira, M. G. S.",
+      "database": "crossref",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Crevice corrosion on 316 stainless steel in 3% sodium chloride solution",
+      "url": "https://doi.org/10.1016/0010-938X(86)90131-9",
+      "year": 1986
+    },
+    {
+      "authors": "Nose, K.; Miyamoto, K. I.; Yoshinobu, T.",
+      "database": "europe pmc",
+      "source": "Sensors, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Estimation of Potential Distribution during Crevice Corrosion through Analysis of I-V Curves Obtained by LAPS",
+      "url": "https://doi.org/10.3390/s20102873",
+      "year": 2020
+    },
+    {
+      "authors": "Calderón-Hernández, J. W.; Hincapié-Ladino, D.; Magnabosco, R.; Alonso-Falleiros, N.",
+      "database": "scielo",
+      "source": "REM - International Engineering Journal, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Effect of sulfate on the pitting potential of austenitic stainless steels 18Cr8Ni and 17Cr6Mn5Ni in chloride media",
+      "url": "https://doi.org/10.1590/0370-44672017720018",
+      "year": 2019
+    },
+    {
+      "authors": "Loto, R. T.",
+      "database": "crossref",
+      "source": "Austenitic Stainless Steels - New Aspects, IntechOpen",
+      "source_site": "https://www.intechopen.com/",
+      "title": "Pitting Corrosion Resistance and Inhibition of Lean Austenitic Stainless Steel Alloys",
+      "url": "https://doi.org/10.5772/intechopen.70579",
+      "year": 2017
+    },
+    {
+      "authors": "Nakhaie, D.; Asselin, E.",
+      "database": "iop publishing",
+      "source": "Journal of The Electrochemical Society, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Chloride-Induced Degradation of Zeron 100 Super Duplex Stainless Steel: Critical Temperatures and Potentials for Pit and Crevice Corrosion",
+      "url": "https://doi.org/10.1149/1945-7111/ae078b",
+      "year": 2025
+    },
+    {
+      "authors": "Nyby, C.; Guo, X.; Saal, J. E.; Chien, S. C.; Gerard, A. Y.; Ke, H.; Li, T.; Lu, P.; Oberdorfer, C.; Sahu, S.; Li, S.; Taylor, C. D.; Windl, W.; Scully, J. R.; Frankel, G. S.",
+      "database": "nature",
+      "source": "Scientific Data, Nature Portfolio",
+      "source_site": "https://www.nature.com/",
+      "title": "Electrochemical metrics for corrosion resistant alloys",
+      "url": "https://doi.org/10.1038/s41597-021-00840-y",
+      "year": 2021
+    },
+    {
+      "authors": "Paterlini, L.; Brenna, A.; Ceriani, F.; Gamba, M.; Ormellese, M.; Bolzoni, F.",
+      "database": "europe pmc",
+      "source": "Materials, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Atmospheric Corrosion of Different Steel Types in Urban and Marine Exposure",
+      "url": "https://doi.org/10.3390/ma17246211",
+      "year": 2024
+    },
+    {
+      "authors": "Liu, Y.; Li, X.",
+      "database": "crossref",
+      "source": "International Journal of Electrochemical Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Effect of Oxygen Differential Aeration on Iron Corrosion Mechanism",
+      "url": "https://doi.org/10.20964/2021.08.31",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A rubber dish mat looks harmless in a stainless steel sink. It cushions glasses, stops plates from sliding and keeps cutlery from scratching the bowl. Yet when the mat is lifted after weeks of use, the metal beneath it may look different from the surrounding surface. There may be a dull outline, faint brown freckles, or a rough patch that catches a fingernail. The open part of the sink, washed by the same tap water and touched by the same food, can remain bright. That contrast is the problem examined here. Why should one small covered region behave as if it lived in a harsher chemical environment than the rest of the sink?\n\nThe question matters because stainless steel is often described as if it simply did not rust. That everyday phrase hides a conditional mechanism. The alloy resists corrosion because a thin chromium rich passive film separates the metal from water and repairs itself when oxygen is available. Chloride ions, stagnant liquid and restricted geometry can defeat that repair locally, even while most of the surface stays passive. Studies of austenitic stainless steel in saline settings show that chloride concentration changes crevice corrosion and cracking behaviour in a systematic way [1]. Work with 304L specimens under a crevice former likewise found that humidity, salt deposit and exposure time enlarged the attacked area [2]. Those experiments used canister like conditions, not kitchens, but the geometry is recognisably similar: a narrow gap, a salt bearing film and slow exchange with the outside.\n\nA kitchen adds ingredients that a laboratory coupon may not meet. Pasta water carries sodium chloride, olives arrive in brine, cheese leaves salty whey, and some cleaning products contribute chloride or hypochlorite. Food industry research on stainless steel is a reminder that nominally clean wet environments still produce corrosion when deposits, temperature and cleaning chemistry combine badly [3]. The sink therefore receives repeated small doses rather than one dramatic spill. Each dose is easy to dismiss. The audit question is whether repetition, evaporation and cover can turn those small doses into a concentrated occluded solution. A mat does not need to be dirty in a visible sense to change the local chemistry. It only needs to slow rinsing, slow drying and slow oxygen renewal.\n\nThis article treats the mat outline as a crevice, not as a mysterious stain. The objective is to estimate, with transparent arithmetic, how large the covered to open contrast can become under declared assumptions. Four quantities carry the argument. First, chloride inventory depends on how much salt arrives each day and what fraction rinsing removes. Second, evaporation can raise the concentration of whatever remains in a shrinking film. Third, oxygen dissolved in that film is a tiny store, and diffusion from the edge to the centre is slow over centimetre distances. Fourth, once metal dissolves inside the occluded region, hydrolysis and chloride migration can make the local solution more acidic and more aggressive, delaying repassivation after the mat is finally lifted.\n\nThe contribution is a novel kitchen scale audit rather than a claim that every mat damages every sink. It separates three ideas that are often merged in household advice. A sink can be made of a suitable alloy and still suffer local attack. A cleaner can be used correctly on an open surface and still leave a harmful residue under a cover. A surface can look dry at the rim while the centre of a covered patch remains wet for many hours. By putting numbers on inventory, wet time, oxygen supply and penetration rate, the article shows which intervention should matter most. The prediction is testable in principle: attack should favour the centre and the suction cup rings, not the freely rinsed margin, and daily lifting plus drying should shrink the contrast far more than polishing alone.\n\nHousehold advice often points in the opposite direction. A mat is sold as protection, so removing it feels like exposing the sink to scratches from pans and cutlery. That trade off is real, but it compares a visible mechanical risk with an invisible electrochemical one. Scratches on an open, rinsed and oxygenated surface usually repassivate quickly, because chromium at the fresh metal surface oxidises in air and clean water. A covered scratch is different. It sits in a stagnant film, receives chloride by migration and waits longest for oxygen. The protective object can therefore create the very defect environment that the passive film handles worst. Protection against impact is not automatically protection against corrosion, and the two meanings of protection should not be confused when a routine is chosen.\n\nThe same confusion appears in the magnet test repeated in shops and videos. A magnet sticking weakly or strongly says something about crystal structure and grade family, yet it says almost nothing about whether a mat outline will stain. A non magnetic 304 bowl can pit under brine, while a magnetic 430 bowl that is rinsed and dried every night may stay presentable for years. Grade sets the threshold, routine decides how often that threshold is challenged, and geometry decides where the challenge concentrates. Keeping those three roles separate is the analytical gain of this article. It also explains why neighbours with identical sinks can report opposite experiences: their alloys match, but their mats, salt habits, water hardness, drying routines and cleaner choices do not."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Stainless steel owes its resistance to passivity, not to nobility. Iron is the main element in type 304, with roughly eighteen percent chromium and eight percent nickel in the common kitchen grade. Chromium oxidises preferentially at the surface, producing a film only a few nanometres thick that is rich in chromium oxide and hydroxide. That film lowers the dissolution current by orders of magnitude compared with bare iron. It is also dynamic. Scratches, inclusions and chloride adsorption create local defects, and the surrounding passive surface can either repair those defects or allow them to grow into pits. Pitting is therefore best read as a competition between breakdown events and repassivation, not as uniform thinning of the whole bowl.\n\nChloride is the usual antagonist because it adsorbs at film defects, forms soluble metal chloride complexes and migrates into anodic sites to preserve charge balance. Metastable pits may start and die many times before one survives. Li and colleagues described pitting as the pre-step of crevice corrosion in chloride solution, with crevice attack initiating from metastable pitting and with a more continuous passive film improving resistance [4]. That sequence fits a sink mat outline well. The first visible freckle need not mark the first electrochemical event. It may mark the first event that escaped repair because the local solution had already become occluded, acidic and chloride rich.\n\nA crevice changes transport more than it changes the alloy. Under a rubber mat, the gap may be a fraction of a millimetre thick in some places and almost sealed at suction cup rings. Liquid enters by splashing and capillary action, but it leaves slowly. Early crevice experiments on 316 stainless steel in three percent sodium chloride already treated the occluded geometry as the central variable rather than a minor detail [5]. Inside such a gap, oxygen is consumed by the cathodic reaction and is not quickly replaced. Metal dissolution continues at anodic sites, metal cations hydrolyse, hydrogen ions accumulate, and chloride moves inward. The outside surface, rich in oxygen, becomes an efficient cathode supporting the small anode hidden under the cover. This area ratio is unfavourable: a large bright cathode can feed a tiny corroding patch.\n\nPotential distribution inside a crevice is not uniform, which is why a single corrosion potential measured outside can mislead. Nose and colleagues estimated potential distribution during crevice corrosion by analysing current voltage curves obtained with a light addressable potentiometric sensor [6]. For a kitchen audit, the lesson is qualitative but important. The rim of the mat, the centre of the mat and the open bowl are not one electrochemical surface with one chemistry. They form a gradient. The rim exchanges with rinse water and air, so it may repassivate daily. The centre exchanges mainly by slow diffusion along a thin film, so yesterday's brine can still influence today's surface. A stain that maps the mat shape is therefore evidence of transport control, not merely of contact.\n\nSolution composition beyond chloride also matters. Sulfate can inhibit pitting in some chloride media by competing with chloride and raising the pitting potential, as Calderon-Hernandez and coauthors reported for 18Cr8Ni and a manganese bearing austenitic steel in sodium chloride solutions [7]. Kitchen films contain mixtures rather than pure salt: detergent surfactants, carbonate, phosphate in some products, food acids, proteins and fats. Those species can buffer, complex, wet or block the surface in opposing directions. The audit therefore does not claim that chloride concentration alone predicts a date of failure. It uses chloride inventory as a screening variable because chloride is the species most directly tied to passive film breakdown, while recognising that inhibitors and deposits can shift thresholds.\n\nAlloy choice shifts the threshold but does not abolish geometry. Loto compared 301, 304 and 316 austenitic steels and found that chloride concentration and alloy composition altered corrosion rate, pitting potential and surface morphology, with 316 generally more resistant than 304 [8]. Molybdenum in 316 improves resistance to localised attack, which is why the pitting resistance equivalent number rises from about nineteen for a typical 304 composition to about twenty five for a typical 316 composition in the calculation used later. A 316 sink under a permanently wet salty mat is better defended, not immune. Conversely, a ferritic 430 sink, common in cheaper products and magnetic to a fridge magnet, lacks nickel and molybdenum and deserves less optimism under the same cover.\n\nTemperature and repassivation potential complete the background. Warm dishwater, a sunlit counter and a mat that insulates the film can keep the occluded region warmer than the room for part of the day. Nakhaie and Asselin showed for a super duplex grade that critical pitting and crevice temperatures and the crevice repassivation potential fell as chloride concentration rose across a wide range [9]. A sink is far milder than their brines, yet the direction of travel is instructive. More chloride makes repair harder at a given temperature, and a surface that would repassivate in dilute rinse water may stay active in the concentrated film left by evaporation. Drying is thus not cosmetic. Removing the electrolyte stops the cell, and rewetting with clean oxygenated water gives the film a chance to reform before the next salt dose arrives.\n\nSurface finish and inclusions add local weak points to the general mechanism. Brushed sink steel carries fine grooves from manufacture, and those grooves hold liquid by capillarity after the flat areas have drained. Manganese sulfide inclusions, present in small amounts in many stainless grades, can dissolve preferentially and create a microscopic acidic pocket that nucleates a pit. A mat presses food soil into those grooves and keeps them wet, so initiation sites are neither rare nor randomly distributed. They cluster where brushing direction, suction cup pressure and residue coincide. This microgeometry explains why early attack often appears as freckles along lines rather than as a smooth uniform tarnish. Each freckle is a small occluded cell nested inside the larger occluded cell formed by the mat itself.\n\nBiofilm and food soil complicate the film further, in both directions. A greasy layer can temporarily block water and slow oxygen arrival, while proteins and starches hold moisture against the metal and feed microbes that produce organic acids. Detergent residue lowers surface tension, helping salty water creep under rubber edges that pure water might not enter. Hard water scale can shelter chloride beneath a mineral crust, creating another crevice on top of the first. None of these effects is required for the audit result, which already follows from inventory, evaporation and oxygen transport. They matter because they widen the uncertainty band around any threshold. A real sink may therefore stain sooner than the clean scenario suggests, or later if inhibitors and frequent drying dominate, without contradicting the underlying transport argument."
+    },
+    {
+      "title": "Approach",
+      "text": "The scenario is declared and invented. No sink was sampled, no mat was weighed and no pit was measured for this article. A type 304 stainless steel bowl holds a rubber mat measuring 0.20 metres by 0.30 metres, giving a covered area of 0.060 square metres. The trapped film under the mat is assigned a mean thickness of 0.20 millimetres, so its volume is 12 millilitres. That volume is small enough to hold in a tablespoon, which is precisely why its chemistry can drift. The comparison patch is an equal area of open sink that receives the same splash, the same rinse and the same kitchen air, but dries freely. Every input below is a stated assumption for sensitivity analysis, not a measurement disguised as a constant.\n\nThe method proceeds in five steps, with inclusion and exclusion criteria stated before any result is read. Step one builds a chloride inventory balance. Each day the patch receives 12 millilitres of diluted salty liquid containing 2000 milligrams of chloride per litre, representing pasta water, brine traces and cleaner residue mixed into rinse water. The daily input is therefore 24 milligrams of chloride. Rinsing removes a fraction f of the inventory already present. The open patch is assigned f equal to 0.95, because a direct rinse should remove almost all soluble salt. The covered patch is assigned f equal to 0.10, because rinse water mainly skirts the mat edge. Intermediate values are tabulated so that the conclusion does not rest on one chosen pair.\n\nStep two converts inventory into concentration during evaporation. If a film containing 2000 milligrams per litre loses half its water, the chloride concentration doubles to 4000 milligrams per litre, provided no salt precipitates or drains away. Losing ninety percent of the water raises the same film to 20000 milligrams per litre, close to the chloride level of seawater. This is an upper bound for a single drying episode, because some liquid escapes at the rim and some salt crystallises or sticks to rubber. The bound is still useful. It shows that evaporation is a concentrating device that needs no new salt from outside. A covered patch can be rewet by condensation or a fresh splash, redissolving yesterday's residue into a smaller, stronger film.\n\nStep three audits oxygen. Air saturated water near room temperature holds roughly 8 milligrams of dissolved oxygen per litre, so the 12 millilitre trapped film stores about 0.096 milligrams. Passive current densities of 0.01, 0.1 and 1 microampere per square centimetre are tested over the 600 square centimetres under the mat. Oxygen reduction consumes four electrons per molecule, so Faraday's law converts each current into an oxygen consumption rate. Replenishment is then estimated by diffusion from the mat edge, using a diffusion coefficient of 2 times ten to the minus nine square metres per second for oxygen in water. Distances of 5 millimetres, 1 centimetre, 3 centimetres and 10 centimetres represent a suction cup rim, a near edge zone, an intermediate zone and the mat centre. Electrochemical metrics of this kind, rather than appearance alone, are the standard language for comparing corrosion resistant alloys [10].\n\nStep four bounds acidity from hydrolysis. If 1 milligram of iron dissolves into 1 millilitre of occluded liquid and the resulting ferrous ions hydrolyse fully to iron hydroxide, up to 0.036 moles per litre of hydrogen ions could be released, corresponding to pH about 1.4 before buffering and transport are considered. One tenth of that dissolution gives pH about 2.4, and one hundredth gives pH about 3.4. These are deliberately extreme bounds for a microvolume, not predictions for the whole 12 millilitre film. Their purpose is to show why a pit or crevice can stay active after initiation: the chemistry inside the defect is manufactured by the corrosion reaction itself. Chloride migration then supplies the counter ions that keep that acidic solution electrically neutral.\n\nStep five combines wet time, alloy ranking and penetration rate. The open patch is assumed wet for 2 hours per day, while the covered patch stays wet for 20 hours. A screening exposure index multiplies relative chloride inventory by relative wet time. It is not a corrosion rate and must not be read as one; it is a comparison device for interventions. Alloy ranking uses the pitting resistance equivalent number, chromium plus 3.3 times molybdenum plus 16 times nitrogen, with declared typical compositions. Temperature sensitivity uses an Arrhenius ratio between 25 and 40 degrees Celsius at an assumed activation energy of 50 kilojoules per mole. Penetration uses Faraday's law for iron dissolving as ferrous ions into steel of density 7.9 grams per cubic centimetre. Atmospheric exposure studies, where chloride deposition and time of wetness jointly govern steel corrosion outdoors, support treating those two factors together rather than separately [11]. Differential aeration experiments on iron likewise confirm that oxygen contrast alone can organise anodic and cathodic regions [12].\n\nSensitivity ranges were chosen to test whether the conclusion survives unfavourable assumptions. Daily chloride input was considered from 6 to 48 milligrams, covering dilute rinse water through repeated brine splashes. Removal fraction under the mat was considered from 0.05 to 0.50, because some mats are perforated, some are lifted weekly and some seal tightly at suction cups. Film thickness was considered from 0.05 to 0.50 millimetres, changing trapped volume from 3 to 30 millilitres. Wet time under the mat was considered from 8 to 24 hours per day. The audit asks a narrow question of each range: does the covered patch still accumulate more chloride, stay wet longer and receive oxygen more slowly than the open patch? If the answer flips inside a plausible range, that variable is reported as decisive rather than hidden inside a single headline ratio.\n\nSeveral failure modes are explicitly excluded. Stress corrosion cracking is excluded because a pressed sink bowl carries residual stress, yet kitchen temperature and chloride levels rarely match the hot concentrated conditions associated with cracking of austenitic grades [1]. Galvanic corrosion from a dissimilar metal object is excluded because no copper pan, aluminium foil wad or carbon steel wool pad is placed in the scenario. Microbiologically influenced corrosion is excluded as a primary mechanism, although biofilm is discussed as a modifier. Abrasive wear from grit under the mat is also excluded, even though it can damage passive film in practice. These exclusions keep the audit honest: the mat effect claimed here needs no exotic partner, no crack and no microbe. It follows from a cover, salt, water and time, which are present in an ordinary kitchen every week."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The inventory balance produces the first sharp contrast. With a daily input of 24 milligrams of chloride, the open patch with removal fraction 0.95 reaches a steady inventory of about 25 milligrams. Spread over 0.060 square metres, that is a loading near 0.42 grams per square metre. The covered patch with removal fraction 0.10 reaches about 240 milligrams, or 4.0 grams per square metre. The ratio is 9.5, essentially the inverse ratio of the removal fractions. This result shows why arguing about the exact saltiness of pasta water can miss the point. Even if the daily input were halved, both inventories would halve and the covered to open ratio would remain. The controlling variable is not only how much chloride arrives. It is how much of yesterday's chloride is still present when today's arrives.\n\nThose loadings deserve a cautious comparison with laboratory salt deposits. Yeh and colleagues inferred a chloride threshold for stress corrosion cracking initiation in 304L at 45 degrees Celsius between 0.1 and 1 gram per square metre under their saline exposure conditions [1]. A kitchen sink is not a stressed canister at 45 degrees, and cracking is not the failure mode audited here. The comparison still indicates scale. The invented open patch sits inside that laboratory range, while the covered patch sits above it, mainly because rinsing is ineffective under rubber. Tsai and Yeh found that higher humidity enlarged corroded area under a crevice former at a fixed salt deposit [2]. In the sink, the mat supplies both halves of that recipe: it preserves the deposit and it preserves the humidity that keeps the deposit electrochemically alive.\n\nEvaporation then converts a modest inventory into a strong solution. A film starting at 2000 milligrams of chloride per litre reaches 10000 milligrams per litre after losing eighty percent of its water, and 20000 milligrams per litre after losing ninety percent. The second figure approaches seawater chloride, reached without seawater ever entering the kitchen. This finding indicates a ratchet mechanism. Splashing wets the mat and dissolves residue, slow drying concentrates it, and the next splash redistributes a stronger solution into scratches and suction cup rings. The open patch experiences the same evaporation physics, but it starts each cycle with far less inventory and it dries completely, interrupting the cell. Under the mat, incomplete drying can leave a damp concentrated film for most of the day, so concentration and duration rise together rather than trading off.\n\nOxygen arithmetic explains why repair lags behind breakdown at the centre. The trapped film stores only about 0.096 milligrams of dissolved oxygen. At a passive current density of 0.1 microampere per square centimetre over 600 square centimetres, oxygen consumption is about 0.018 milligrams per hour, exhausting the store in roughly 5.4 hours if nothing replenishes it. At 0.01 microampere per square centimetre the store lasts about 54 hours, while at 1 microampere per square centimetre it lasts about half an hour. The exact current is uncertain, but the store is so small that even gentle electrochemical activity matters overnight. Once oxygen inside falls, the covered region becomes anodic relative to the oxygen rich open bowl, exactly the differential aeration arrangement demonstrated for iron corrosion [12].\n\nDiffusion cannot rescue the centre on a kitchen timescale. With the declared diffusion coefficient, oxygen needs about 1.7 hours to diffuse 5 millimetres, about 6.9 hours for 1 centimetre, about 62 hours for 3 centimetres and about 29 days for 10 centimetres. Those times use the simple relation distance squared divided by twice the diffusion coefficient, so they are order of magnitude estimates rather than exact profiles. The gradient they imply is nevertheless decisive. A narrow rim near the mat edge can be reoxygenated between meals and may repassivate. The centre cannot. It depends on liquid exchange events, such as lifting the mat, rather than on molecular diffusion through a stagnant film. This spatial prediction matches the familiar outline stain: damage should be weakest where exchange is easiest and strongest where the path to air and rinse water is longest.\n\nHydrolysis bounds show why an initiated site can become self sustaining. Dissolving only 0.1 milligrams of iron into a 1 millilitre occluded pocket could, at the full hydrolysis bound, generate acidity near pH 2.4. Real pockets are buffered by detergent residues, food compounds and precipitation reactions, and hydrogen ions diffuse away, so the actual pH should be higher. Even a much weaker acidification matters because passive film stability falls as pH drops and chloride rises. Chloride ions migrate into the pocket to balance the positive charge of dissolved metal, so acidity and chloride enrichment reinforce each other. This is the occluded cell logic behind crevice corrosion in chloride media [5], translated to a volume smaller than a teaspoon. It also explains delayed recovery: lifting the mat once exposes the site to air, but a deep acidic pocket may need rinsing and drying time before repassivation wins.\n\nAlloy and temperature modify the margin, not the mechanism. The declared compositions give pitting resistance equivalent numbers of about 18.8 for 304, about 24.7 for 316 and about 17 for 430. That ranking agrees with comparative pitting studies where molybdenum bearing 316 outperformed 304 as chloride increased [8]. A household choosing between otherwise equal sinks for a salty, mat covered routine therefore gains real protection from 316. The gain should not be oversold. Critical temperatures and repassivation potentials fall as chloride rises even for highly alloyed grades [9], so a better alloy buys threshold margin while the mat keeps spending it. Warmth spends margin too: the Arrhenius estimate gives a rate factor near 2.6 between 25 and 40 degrees Celsius at the assumed activation energy. A mat over warm dishwater residue is thus worse than the same mat in a cold dry bowl.\n\nPenetration estimates keep the claim proportionate. Faraday's law gives about 0.012 millimetres per year at 1 microampere per square centimetre, about 0.12 millimetres per year at 10 microamperes per square centimetre and about 1.2 millimetres per year at 100 microamperes per square centimetre, if those currents flowed continuously and uniformly over the attacked area. A sink mat does not produce continuous uniform attack. If a local site were active at 10 microamperes per square centimetre for 20 hours per day on 30 days per year, the depth increment would be only about 8 micrometres. That is enough for visible freckling, roughness and a stain that resists wiping, but it is not a perforation forecast. The evidence therefore supports a cosmetic and surface integrity problem first, with deeper pitting requiring longer active periods, harsher chemistry or a less resistant grade.\n\nThe screening index summarises the intervention logic. Covered inventory is about 9.5 times the open value, and covered wet time is 10 times the open value, so the multiplicative index is about 95. Lifting the mat daily, rinsing beneath it and letting both surfaces dry attacks both factors at once. If removal fraction rises from 0.10 to 0.90 and wet time falls from 20 hours to 4 hours, the index relative to the open patch drops to roughly 2, using the same declared inputs. Polishing the stain without changing the routine resets appearance while preserving inventory, wetness and oxygen starvation, so recurrence should be expected. Switching to a perforated mat or a raised rack shortens diffusion paths and drying time, which the oxygen calculation identifies as the physical bottleneck. Food industry experience with stainless steel similarly points to deposit control and cleaning practice, not alloy faith alone [3], and atmospheric corrosion work shows deposition plus wetness governing attack outdoors [11]. The kitchen version is smaller, warmer and saltier, but it is not chemically exempt.\n\nSensitivity checks show which assumptions carry the conclusion and which merely decorate it. Halving daily chloride input to 12 milligrams halves both steady inventories, leaving the covered loading near 2.0 grams per square metre and the ratio unchanged at 9.5. Doubling input to 48 milligrams raises the covered loading to 8.0 grams per square metre, again without changing the ratio. The ratio only collapses when the removal fractions converge. If a perforated mat lets rinsing remove half the inventory daily, covered loading falls to 0.80 grams per square metre. If the mat is lifted and rinsed so that removal reaches 0.90, loading falls near 0.44 grams per square metre, close to the open patch. The decisive household variable is therefore exchange, not the precise saltiness of one meal. A routine that restores exchange defeats accumulation even in a kitchen that cooks with generous salt.\n\nCleaner choice can move the input term more than food does. Hypochlorite bleach left under a mat supplies both chloride and a strong oxidant, a combination that passive film literature treats with respect. The audit input of 2000 milligrams per litre is modest beside a diluted bleach film, so a weekly bleach soak sealed under rubber could dominate the monthly chloride budget in one evening. That possibility strengthens rather than weakens the practical advice. Bleach may be appropriate on an open surface for a stated contact time, followed by thorough rinsing. Sealing its residue under a mat converts a controlled cleaning step into an uncontrolled crevice exposure. The same logic applies to descalers and vinegar soaks: acid plus chloride plus cover is a harsher trio than any member alone, and contact time should be governed by the label, not by forgetting the mat until morning.\n\nSuction cup rings deserve separate attention because they are crevices within the crevice. Each ring seals a small annulus where film thickness approaches zero at the contact line and liquid is trapped just inside it. Diffusion distance to the ring centre is short, yet the seal blocks bulk exchange, so the relevant transport path may be longer than the visible radius suggests. Pressure from stacked plates also squeezes solution into and out of the ring as loads change, pumping fresh chloride into a zone that rinsing cannot reach. The predicted stain pattern is therefore not a uniform rectangle. It should show a broad dull field under the mat, sharper rings at suction cups and a cleaner margin near the edge where rinse water and air enter. Observing that pattern would support the transport model, while uniform attack across the whole bowl would point instead to water quality, cleaner misuse or a grade problem affecting every surface equally.\n\nA simple household test could challenge the audit without laboratory equipment. Photograph the bowl under fixed lighting, mark the mat outline with removable tape on the rim, then follow a daily lift, rinse and dry routine for eight weeks while keeping cooking and cleaning habits as steady as possible. Compare the covered patch with an equal open patch for new freckles, roughness and stain area. A stronger version uses two identical mats on opposite sides of a double bowl, lifting one daily and leaving the other in place, then swapping sides in a second period to control for bowl differences. Such a test cannot measure pitting potential or repassivation current, the metrics used in alloy research [10]. It can still falsify the central prediction. If daily exchange does not slow new staining relative to the undisturbed side, then inventory and wet time are not governing that particular sink, and another mechanism should be sought.\n\nCounterarguments clarify the boundary of the claim. Some households leave mats in place for years without visible damage, especially with soft water, low salt cooking, a perforated mat, a 316 bowl and a kitchen that dries quickly. The audit accommodates those cases through removal fraction, wet time and alloy margin rather than denying them. Other sinks stain everywhere, including vertical walls that no mat touches, which suggests aggressive cleaner, iron contamination from steel wool, or water chemistry acting on the whole surface. In that pattern the mat may be innocent. The audit claim is comparative and local: where a cover slows rinsing, drying and oxygen renewal, the covered patch should age faster than an otherwise identical open patch. That claim is strong enough to guide routine, yet narrow enough to be wrong in a specific kitchen for identifiable reasons."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The wet rubber mat audit reaches a clear conclusion. A stainless steel sink can remain bright on its open rinsed surface while the covered patch experiences a different chemical regime. In the declared invented scenario, chloride inventory under the mat reaches about ten times the open value, evaporation can concentrate a dilute salty film toward seawater chloride levels, and wet time stretches from hours to most of the day. Oxygen stored in the trapped film is consumed within hours at plausible passive currents, while diffusion from the mat edge to the centre needs weeks. Those results explain the mat outline stain as kitchen crevice corrosion driven by chloride concentration, oxygen depletion and delayed repassivation.\n\nThe method also sets honest limits. Inventory, film thickness, removal fractions, current densities and activation energy were declared assumptions, not measurements from a real sink. Hydrolysis pH values are bounds for a microvolume, and the screening exposure index is a comparison device rather than a corrosion rate. Detergent inhibitors, sulfate, fats, scratches, grade variation and real cleaning habits can move thresholds in either direction [7]. Electrochemical metrics from alloy research show how a follow up study could replace assumptions with pitting and repassivation potentials measured on sink grade coupons [10]. Until such data exist, the arithmetic should be read as a mechanism audit: it identifies which variables can plausibly create a ninety five fold exposure contrast and which cannot.\n\nPractical guidance follows directly from the mechanism. Lift the mat daily, rinse the covered patch, shake water from the rubber and let both surfaces dry before replacing it. Prefer a perforated mat or raised rack that shortens oxygen diffusion paths and drying time. Treat brine, pasta water and hypochlorite cleaner as chloride doses that should not be sealed under rubber overnight. Choose 316 over 304, and 304 over 430, when a sink will live under a mat in a salty kitchen, while remembering that alloy margin is spent by geometry. Polishing removes the visible record; drying removes the electrolyte, rinsing removes the inventory and air restores repassivation. That division of labour is the novel contribution of this audit: the familiar stain is a measurable crevice geometry problem, and the cheapest repair is to break the trapped film every day.\n\nFor teaching, the sink mat offers a compact lesson in materials chemistry. Students can weigh salt, measure a mat, estimate film volume, calculate chloride inventory and compare diffusion times across centimetres, all with kitchen scale numbers. The exercise connects passive film repair, chloride migration, hydrolysis acidity, differential aeration and Faraday penetration in one visible outline stain. It also teaches the difference between a screening index and a measured corrosion rate, and between an alloy threshold and a household routine. That distinction is the final conclusion: stainless steel resists corrosion by repairing a film, and a wet rubber mat can defeat that repair locally by trapping chloride, excluding oxygen and delaying repassivation. Lift the mat, rinse the patch and dry both surfaces, and the same sink returns to the mild regime its alloy was chosen for.\n\nThe result should also change how a stain is interpreted when a mat is first lifted. A dull rectangle with sharper suction cup rings is not automatically proof of a defective sink, a fake grade or a warranty failure. It is first a map of where rinse water, air and drying reached last. Reading the pattern that way directs the remedy toward exchange: lift, rinse, dry, and only then judge whether polishing or professional advice is needed. If new freckles keep forming after weeks of daily exchange, the pattern has changed its meaning and deserves a different investigation, including grade verification, cleaner review and water analysis. Until then, the cheapest experiment is also the treatment, because breaking the trapped film removes chloride inventory, restores oxygen and gives repassivation the conditions it needs every single day. That daily habit costs less than a minute, needs no special product, and protects both the bright open bowl and the hidden covered patch from the same slow chemistry."
+    }
+  ],
+  "slug": "stainless-sink-rubber-mat-crevice-chloride-evaporation-repassivation-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: steady chloride inventory and loading by daily removal fraction, with 24 milligrams chloride input per day over 0.060 square metres.",
+      "rows": [
+        [
+          "Case",
+          "Removal fraction per day",
+          "Steady inventory",
+          "Chloride loading"
+        ],
+        [
+          "Open rinsed patch",
+          "0.95",
+          "about 25 milligrams",
+          "about 0.42 grams per square metre"
+        ],
+        [
+          "Half rinsed patch",
+          "0.50",
+          "48 milligrams",
+          "0.80 grams per square metre"
+        ],
+        [
+          "Poorly exchanged patch",
+          "0.20",
+          "120 milligrams",
+          "2.0 grams per square metre"
+        ],
+        [
+          "Covered mat patch",
+          "0.10",
+          "240 milligrams",
+          "4.0 grams per square metre"
+        ],
+        [
+          "Almost sealed patch",
+          "0.05",
+          "480 milligrams",
+          "8.0 grams per square metre"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no sink, mat or film was measured."
+    },
+    {
+      "caption": "Declared invented scenario: oxygen diffusion time from the mat edge by distance, using diffusion coefficient 2e-9 square metres per second.",
+      "rows": [
+        [
+          "Distance from edge",
+          "Diffusion time",
+          "Reading"
+        ],
+        [
+          "5 millimetres",
+          "about 1.7 hours",
+          "suction cup rim, reoxygenated between meals"
+        ],
+        [
+          "1 centimetre",
+          "about 6.9 hours",
+          "near edge zone, overnight recovery possible"
+        ],
+        [
+          "3 centimetres",
+          "about 62 hours",
+          "intermediate zone, multi day isolation"
+        ],
+        [
+          "10 centimetres",
+          "about 29 days",
+          "mat centre, diffusion cannot rescue it"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; diffusion coefficient is an assumption and no film was measured."
+    },
+    {
+      "caption": "Declared invented scenario: screening exposure index and evaporation concentration for open, covered and daily lifted mat routines.",
+      "rows": [
+        [
+          "Routine",
+          "Relative chloride inventory",
+          "Wet hours per day",
+          "Screening index versus open"
+        ],
+        [
+          "Open rinsed patch",
+          "1",
+          "2",
+          "1"
+        ],
+        [
+          "Mat left in place",
+          "about 9.5",
+          "20",
+          "about 95"
+        ],
+        [
+          "Mat lifted, rinsed and dried daily",
+          "about 1.1",
+          "4",
+          "about 2"
+        ],
+        [
+          "Film evaporated to one tenth volume",
+          "concentration 20000 milligrams per litre",
+          "not applicable",
+          "approaches seawater chloride"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; the index is a comparison device, not a measured corrosion rate."
+    }
+  ],
+  "title": "The Wet Rubber Mat on a Stainless Steel Sink: Crevice Chloride Concentration, Oxygen Depletion and Repassivation in Kitchen Pitting Corrosion"
+}
