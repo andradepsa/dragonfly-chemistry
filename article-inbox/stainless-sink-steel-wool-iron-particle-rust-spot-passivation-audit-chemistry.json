@@ -1,0 +1,273 @@
+{
+  "abstract": "Brown spots on a stainless steel sink are often read as proof that the sink itself has rusted. The objective of this article is to audit that reading when ordinary steel wool has seeded the surface with free iron particles. The method is a declared invented composite scenario with a stated particle count, particle size, scratch geometry, passive film thickness and citric acid dose, checked against published work on scratch repassivation, passive films, galvanic coupling, chloride pitting and citric acid passivation. The result is a scale separation. Only 124 micrograms of seeded iron can make 197 micrograms of rust spread over 2.71 square centimetres of visible spots, while the chromium oxide passive film over the whole basin weighs about 4.57 milligrams and the chromium stored in the sink metal is 756 grams. The conclusion is therefore narrow. A brown spot proves that iron oxidised somewhere on the surface, and it does not by itself prove that the stainless substrate failed, that the grade is false, or that harder steel-wool scrubbing will help. Removing the seeded iron and letting the passive film reform is the chemically coherent response, while pits, craters and recurrence without reseeding point the other way.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all sink, particle, scratch, film, current and citric acid values are invented declared composite teaching constructions, and no sink was scrubbed or measured.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Particle mass: (4/3) x pi x (25 x 10^-6)^3 x 7870 = 0.515 micrograms per particle",
+    "Seeded iron: 240 x 0.515 = 124 micrograms of iron",
+    "Rust mass: 124 x 88.85 / 55.845 = 197 micrograms of FeOOH",
+    "Film mass: 0.35 x 2.5 x 10^-9 x 5220 = 4.57 milligrams of oxide equivalent",
+    "Scratch film regrowth: 2.4 x 80 x 10^-6 x 2.5 x 10^-9 x 5220 = 2.51 micrograms",
+    "Rust charge: 124 x 10^-6 / 55.845 x 3 x 96485 = 0.64 coulombs",
+    "Time at 10 microamperes: 0.64 / 10 x 10^-6 = 64000 seconds, about 17.8 hours",
+    "Citric capacity: 15 / 192.12 x 55.845 = 4.36 grams of iron equivalent"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "stainless steel sink",
+    "passive film",
+    "free iron",
+    "rust spots",
+    "steel wool",
+    "citric acid passivation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:05:43Z",
+  "references": [
+    {
+      "authors": "Charazinska, S.; Sikora, A.; Malczewska, B.; Lochynski, P.",
+      "database": "crossref",
+      "source": "Materials, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Reconstruction of the Passive Layer of AISI 304 and 316 Steel After Scratching",
+      "url": "https://doi.org/10.3390/ma17246238",
+      "year": 2024
+    },
+    {
+      "authors": "Wang, Z.; Di-Franco, F.; Seyeux, A.; Zanna, S.; Maurice, V.; Marcus, P.",
+      "database": "crossref",
+      "source": "Journal of The Electrochemical Society, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Passivation-Induced Physicochemical Alterations of the Native Surface Oxide Film on 316L Austenitic Stainless Steel",
+      "url": "https://doi.org/10.1149/2.0321911jes",
+      "year": 2019
+    },
+    {
+      "authors": "Sato, H.; Yamaji, T.; Sakai, J.",
+      "database": "crossref",
+      "source": "Corrosion Engineering, Japan Society of Corrosion Engineering",
+      "source_site": "https://www.jstage.jst.go.jp/",
+      "title": "Corrosion Behavior of Carbon Steels Coupled to Stainless Steels in Sea Water",
+      "url": "https://doi.org/10.3323/jcorr.64.183",
+      "year": 2015
+    },
+    {
+      "authors": "Hodgkiess, T.; Maciver, A.; Chong, P.",
+      "database": "crossref",
+      "source": "Desalination, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Galvanic studies related to the use in desalination plant of corrosion-resistant materials",
+      "url": "https://doi.org/10.1016/0011-9164(87)90202-5",
+      "year": 1987
+    },
+    {
+      "authors": "Trentin, A.; Mardoukhi, A.; Lambai, A.; Pohjanne, P.; Huttunen-Saarivirta, E.",
+      "database": "crossref",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Pitting corrosion of austenitic and duplex stainless steels in dilute acids at elevated temperature: Effect of electrolyte chemistry and material microstructure",
+      "url": "https://doi.org/10.1016/j.corsci.2025.112769",
+      "year": 2025
+    },
+    {
+      "authors": "Macdonald, D. D.; Sikora, E.; Balmas, M. W.; Alkire, R. C.",
+      "database": "crossref",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The photo-inhibition of localized corrosion on stainless steel in neutral chloride solution",
+      "url": "https://doi.org/10.1016/0010-938X(96)81388-6",
+      "year": 1996
+    },
+    {
+      "authors": "Cvijovic, Z.; Radenkovic, G.",
+      "database": "crossref",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Microstructure and pitting corrosion resistance of annealed duplex stainless steel",
+      "url": "https://doi.org/10.1016/j.corsci.2006.04.003",
+      "year": 2006
+    },
+    {
+      "authors": "Parsons, S.; Poyntz-Wright, O.; Kent, A.; McManus, M. C.",
+      "database": "crossref",
+      "source": "Materials Today Sustainability, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Green Chemistry for Stainless Steel Corrosion Resistance: Life Cycle Assessment (LCA) of Citric Acid versus Nitric Acid Passivation",
+      "url": "https://doi.org/10.1016/j.mtsust.2019.01.001",
+      "year": 2019
+    },
+    {
+      "authors": "Mazinanian, N.; Hedberg, Y. S.",
+      "database": "crossref",
+      "source": "Journal of The Electrochemical Society, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Metal Release Mechanisms for Passive Stainless Steel in Citric Acid at Weakly Acidic pH",
+      "url": "https://doi.org/10.1149/2.1041610jes",
+      "year": 2016
+    },
+    {
+      "authors": "Sugawara, Y.; Mohri, T.; Muto, I.; Hara, N.",
+      "database": "crossref",
+      "source": "ECS Meeting Abstracts, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Improvement of Corrosion Resistance of Stainless Steel by Chemical Passivation Treatment in Citric Acid Systems",
+      "url": "https://doi.org/10.1149/MA2011-02/22/1700",
+      "year": 2011
+    },
+    {
+      "authors": "Gaben, F.; Vuillemin, B.; Oltra, R.",
+      "database": "crossref",
+      "source": "Journal of The Electrochemical Society, IOP Publishing",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "Influence of the Chemical Composition and Electronic Structure of Passive Films Grown on 316L SS on Their Transient Electrochemical Behavior",
+      "url": "https://doi.org/10.1149/1.1803562",
+      "year": 2004
+    },
+    {
+      "authors": "Sun, L.; Zhao, T.; Qiu, J.; Sun, Y.; Li, W.; Zheng, H.; Lin, Z.; Chen, S.; Jiang, Y.; Li, J.; Macdonald, D. D.",
+      "database": "crossref",
+      "source": "Corrosion Science, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Mixed potential model for passivity characters of hyper-duplex stainless steel 2707 in ammonium carbonate solution containing chloride",
+      "url": "https://doi.org/10.1016/j.corsci.2022.110302",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A stainless steel sink is sold with a simple promise in the buyer's mind. The surface should stay bright, resist salt and cleaning products, and never show rust. Brown spots after a hard scrubbing session therefore feel like a broken promise. The spots look like rust, they sit on the sink, and the quick verdict is that the sink has rusted. That verdict may be right in some kitchens. The problem examined here is narrower and more common. What if the rusting iron did not come from the sink at all, but from the steel wool pad used to clean it?\n\nThe question matters because the remedy depends on the diagnosis. If the substrate is pitting under chloride deposits, the owner faces localised corrosion of the alloy itself. If foreign iron particles are sitting on an intact passive surface, the owner faces contamination that can be removed. Scrubbing harder with the same steel wool helps in neither case. In the contamination case it actively reseeds the surface with fresh iron. A photograph of brown spots cannot separate these two stories by colour alone.\n\nStainless steel resists corrosion through a passive film, not through an absence of iron. The alloy is mostly iron. Chromium in the alloy supports a chromium-rich oxide layer only nanometres thick. Scratching studies on 304 and 316 stainless steels show that this passive layer reconstructs after mechanical damage, on a timescale of about two hours in the reported test conditions [1]. Surface analysis of 316L likewise describes a native oxide film about two nanometres thick, mixed in composition and enriched in chromium in its inner layer [2]. The protective object is therefore extremely thin, chemically specific, and able to reform when oxygen and a clean surface are available.\n\nOrdinary steel wool is a different material. It is essentially carbon steel drawn into fine fibres, with no chromium reservoir to build a stainless passive film. When it is rubbed across a sink, fibres can break, smear and lodge in scratches and surface roughness. Each lodged fragment is a small piece of unprotected iron in electrical contact with a large passive surface. Left wet overnight, that fragment can oxidise to the familiar orange-brown products. The stain then spreads outward from the fragment, often wider than the fragment itself, because dissolved iron moves a short distance before precipitating as rust.\n\nThis article audits the claim that brown spots prove sink failure. It does so with a declared invented composite scenario, not with a measurement of any real sink. Every count, size and dose in the scenario is stated openly, so the arithmetic can be checked and challenged. The novel contribution is a scale ledger, offered as a new approach to a domestic claim. It compares the mass of seeded iron needed for conspicuous spots with the mass of the passive film and with the chromium stored in the sink. It also compares the charge and oxygen needed to rust the seeded particles with the amounts available in a wet kitchen overnight.\n\nThe audit reaches a deliberately limited conclusion. Visible rust is a very cheap signal in mass terms. Micrograms of foreign iron are enough. That cheapness is exactly why colour is weak evidence about the substrate. Stronger evidence comes from geometry and behaviour. Spots that follow scouring strokes, sit as raised deposits, clean away to bright metal and do not return without reseeding support the contamination story. Craters that remain after cleaning, pits under deposits and recurrence in the same place support substrate attack. The sections that follow build that distinction from electrochemistry, then test it against numbers.\n\nTwo cautions frame the whole argument. First, stainless steel is not rust-proof in an absolute sense. Chloride, crevices, deposits and damaged surfaces can produce real pitting. Second, contamination and pitting are not mutually exclusive. A rusting iron particle can hold moisture and chloride against the surface. It can therefore help create the local conditions in which the substrate also suffers. The audit separates the starting explanations. It does not grant any real sink a clean bill of health from a description alone.\n\nThe kitchen setting makes the confusion understandable. A sink is judged by eye, under time pressure, often by the person who just cleaned it. Shine reads as health and brown reads as decay. Materials chemistry does not map so neatly onto appearance. A bright surface can hide a pit under a deposit, and a spotted surface can be structurally sound under a dusting of foreign rust. The eye is an excellent detector of colour change. It is a poor spectrometer, a poor balance and a poor judge of which metal supplied the iron in a stain.\n\nThat distinction has a practical cost. Owners may replace a sound sink, dispute a warranty, or attack the surface with harsher abrasives and bleach. Each response follows from treating colour as diagnosis. The audit offers a cheaper first step. Ask where the iron could have come from, how much iron the stain actually needs, and what the surface looks like after the deposit is removed. Those three questions cost nothing and often settle the matter before money is spent."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The passive film is the starting point. Austenitic stainless steels such as grade 304 contain roughly eighteen percent chromium and eight percent nickel in the nominal composition used in this scenario. Chromium oxidises preferentially at the surface. The resulting film is often described as chromium oxide, although real films are mixed, hydroxylated and layered. The inner part is richer in chromium, and the outer part contains more iron. That structure explains both protection and fragility. A film only a few nanometres thick can block corrosion well, yet a scratch, inclusion or chloride attack can open a local path through it [1][2].\n\nRepassivation is the repair process. When a scratch exposes bare metal, chromium at the fresh surface reacts with oxygen and water. A new oxide grows and the surface returns toward the passive state. The scratching work cited in the introduction found reconstruction times of about two hours for the tested 304 and 316 samples, with dynamics depending on surface treatment [1]. A kitchen sink is not a laboratory coupon. Temperature, water chemistry, grease and drying all change the rate. The order of magnitude still matters. Repair is measured in hours under favourable conditions, not in geological time, and it needs no added coating.\n\nFree iron is chemically different from alloyed iron. Iron inside stainless steel is diluted by chromium and nickel and sits under the passive film. A carbon-steel fragment on top of the film has neither advantage. It behaves as a small anode. The surrounding passive stainless surface can support the matching cathodic reaction, mainly oxygen reduction in aerated water. Galvanic studies coupling carbon steel to stainless steel in seawater confirm that the stainless member promotes corrosion of the carbon steel, while also showing that the acceleration is smaller than a naive area-ratio estimate would suggest [3]. Older galvanic work in desalination contexts reached a compatible picture, with carbon steel corroding faster when coupled to corrosion-resistant alloys and with area ratio shaping the effect [4].\n\nArea ratio still deserves attention in the sink case. A lodged particle presents a tiny anodic area. The wetted passive surface around it is vastly larger. That geometry concentrates dissolution on the particle. It does not follow that current grows without limit as the cathode grows. Oxygen transport through a thin water film, electrical resistance in that film and polarisation of both surfaces all cap the current. The seawater result, acceleration below the simple area prediction, is a useful warning against turning geometry into a precise rate [3]. In this audit the galvanic argument is used for direction and plausibility. The mass and charge ledger then shows how little current the visible result actually needs.\n\nRust itself is a family of products, not a single compound. Iron first dissolves as ferrous ions. Those ions oxidise and hydrolyse, precipitating ferric oxyhydroxides such as goethite and lepidocrocite, often written compactly as FeOOH. The precipitate is porous, hydrated to varying degrees and strongly coloured. A small mass can therefore cover a surprisingly visible area when spread as a thin, rough deposit. Colour intensity is an optical property of a dispersed pigment. It is not a balance reading, and it is not a depth gauge for metal loss in the substrate.\n\nChloride changes the risk picture. Chloride ions can break down passive films locally and stabilise pits. Recent work on austenitic and duplex stainless steels in dilute acids shows how electrolyte chemistry, chloride concentration and microstructure jointly control pitting, and how a lacy cover over a pit can prevent repassivation [5]. Classic work on type 304 in neutral chloride solution likewise treated localised corrosion as a passive-film breakdown problem, sensitive to conditions at the film [6]. A sink sees milder chemistry than those tests. It also sees repeated wetting, drying, salt from food, detergent residues and sometimes bleach. Drying concentrates salts in exactly the places where water lingers.\n\nInclusions and surface heterogeneity add another path to real attack. Studies of duplex stainless steel show that microstructure and inclusions influence where metastable pits start and whether they become stable [7]. A commercial sink surface has scratches, brushed grooves, welds near the drain and stamped corners. Those features collect deposits and hold thin electrolyte films. They are also the places where steel-wool fragments lodge most easily. The same map of spots can therefore be consistent with two mechanisms. Location alone is suggestive, never decisive.\n\nCitric acid enters the story as a cleaning and passivation aid. Passivation treatments remove free iron from the surface and favour a chromium-enriched film. A life-cycle comparison of citric and nitric acid passivation treated the two routes as aiming at comparable corrosion resistance, with environmental preference depending on bath conditions [8]. Metal-release work on abraded 304 in citric acid solutions found chromium enrichment in the surface oxide under complexing conditions, alongside measurable metal release that depended on pH [9]. Earlier treatment studies in citric acid systems also reported improved corrosion resistance for stainless steel after chemical passivation [10]. None of that makes a kitchen citric wipe a certified industrial treatment. It does support the chemical logic. Dissolve and chelate the foreign iron, rinse it away, then let oxygen rebuild the film on a clean surface.\n\nThe theoretical picture can now be stated compactly. The sink is protected by a nanometre film backed by a large chromium reservoir in the metal. The steel-wool fragment is unprotected iron coupled to that surface. Rust colour reports iron oxidation, not the identity of the iron source. Chloride and deposits can convert a contamination episode into genuine local attack if they persist. Any honest audit must therefore quantify scale, then demand behavioural evidence before naming the culprit.\n\nWater films deserve a paragraph of their own, because they are the electrolyte that connects every part of the story. A sink rarely stays immersed. It cycles through splashing, draining, dampness and drying. During the damp phase, a film perhaps micrometres thick carries dissolved oxygen, salts and metal ions between particle and passive surface. During drying, that film shrinks into grooves and around deposits, concentrating whatever salts it carried. The next splash redissolves the residue and restarts the cell. Intermittent wetting can therefore be more aggressive than steady clean water, even when total wet time is shorter.\n\nDetergents and food residues complicate the film further. Surfactants help water spread into scratches that would otherwise stay dry. Organic residues hold moisture against the metal and feed microbial films in neglected corners. Acidic food juices can dissolve young rust and move its colour across a wider area, making a small source look like a broad failure. Alkaline cleaners can leave residues that change local pH during drying. None of these effects needs to be large. The ledger in this article works in micrograms, so small chemical nudges have visible consequences.\n\nTemperature plays a quieter role. Warm water speeds diffusion and reaction rates, while a cold basin condenses moisture from kitchen air overnight. A sink under a window can collect condensation even after being dried in the evening. That hidden wetting explains some morning-after spots that owners attribute to the metal itself. The particle was seeded during cleaning, the electrolyte arrived by condensation, and the colour appeared while nobody was watching. Sequence matters, and the sequence is easy to miss when only the final photograph is examined."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario, built step by step as an explicit procedure. The analysis compares each declared input against published data, with selection criteria stated before any verdict. No sink was scrubbed, no particle was counted and no spot was photographed for this article. The scenario is a teaching construction with explicit inputs. Its purpose is to test whether the contamination explanation is quantitatively plausible, and to show which observations would separate it from substrate pitting. Invented inputs are not hidden inside realistic prose. They are listed here so that a reader can change any of them and rerun the ledger.\n\nThe sink in the scenario is a grade 304 basin with a wetted area of 0.35 square metres and a metal mass of 4.2 kilograms. Its nominal chromium content is eighteen percent by mass. The passive film is represented as a chromium oxide equivalent layer 2.5 nanometres thick, with a density of 5220 kilograms per cubic metre. That representation is a simplification. Real films are mixed and hydroxylated, as the surface studies describe [2]. The simplification is adequate for a mass scale, because the conclusion depends on orders of magnitude rather than on the second decimal place.\n\nThe scrubbing event leaves 240 iron particles on the basin. Each particle is treated as a sphere of radius 25 micrometres, with the density of iron at 7870 kilograms per cubic metre. Real fragments are flakes and fibre pieces with varied sizes. A spherical equivalent keeps the arithmetic transparent. Sensitivity cases use radii of 10 and 50 micrometres, and counts ten times smaller and larger, so the reader can see how much the verdict moves. The particles are left wet overnight for twelve hours in a thin water film. A local wetted patch of 20 square centimetres around the spots is used for the area-ratio illustration, rather than pretending that the whole basin is one uniform electrode.\n\nScratching is represented separately. The scouring strokes total 2.4 metres in length, 80 micrometres in width and 3 micrometres in depth. The groove is treated as triangular in cross-section for the metal-removal estimate. Film regrowth over the scratched area uses the same 2.5 nanometre thickness and oxide density as the basin film. Comparing those two masses shows what scrubbing removes against what repassivation needs to rebuild. It also guards against a common intuition. A visible scratch feels like major damage, while the film that protects it is almost massless.\n\nThe rust product is represented as FeOOH. The mass conversion uses molar masses of 55.845 grams per mole for iron and 88.85 grams per mole for FeOOH. Charge accounting assumes iron oxidises to the ferric state, releasing three electrons per atom, with the Faraday constant at 96485 coulombs per mole. Oxygen accounting uses the compact reaction in which four iron atoms, three oxygen molecules and two water molecules form four FeOOH units. These are bookkeeping reactions, not claims that every atom follows one path. They give the scale of charge and oxygen that complete rusting of the seeded iron would require.\n\nThree current cases are tested for the overnight period. Total galvanic currents of 1, 5 and 10 microamperes are spread across all 240 particles. Those currents are declared assumptions, not measurements. Their role is to convert the charge ledger into time. If even the smallest assumed current rusts the particles within days, then an overnight appearance of spots needs no exotic electrochemistry. If the required current were milliamperes, the contamination story would be in trouble. The test is therefore falsifiable in structure, even though the scenario itself is invented.\n\nThe cleaning step uses 250 millilitres of a six percent citric acid solution, containing 15 grams of citric acid. Its amount of substance is computed from a molar mass of 192.12 grams per mole. A one-to-one chelation equivalent is used only as a capacity scale against the seeded iron mass. Real cleaning also depends on contact time, temperature, rinsing and whether particles are mechanically dislodged. The capacity calculation answers one question only. Is the acid dose anywhere near limiting for micrograms of iron? Published passivation work supplies the chemical context for that step [8][9][10].\n\nFinally, the audit defines claim tests before looking at outcomes. The disappearance claim asks whether spots can appear from foreign iron alone. The substrate claim asks whether spots prove that the sink alloy corroded. The grade claim asks whether spots prove a false or inferior grade. The remedy claim asks whether more steel-wool scrubbing is a rational cure. Each claim is judged against the ledger and against the behavioural evidence described in the theory section. Criteria are stated in advance, in the open, so the verdict cannot quietly move after the numbers arrive.\n\nA second sensitivity axis concerns the film itself. If the oxide-equivalent thickness is taken as 1.5 nanometres instead of 2.5, the basin film mass falls to about 2.74 milligrams. If it is taken as 4 nanometres, the mass rises to about 7.31 milligrams. Both values remain in the milligram range, and both remain far below the chromium reservoir. The scratch regrowth mass moves in the same proportion, from about 1.5 to about 4.0 micrograms. No plausible film thickness turns repassivation into a chromium-rationing problem for a single sink. That stability is why a simplified film model is acceptable here.\n\nThe behavioural criteria also have stated limits. Geometry can mislead when scouring strokes overlap a deposit ring. Relief can mislead when rust fills a shallow pit and looks raised. Recurrence can mislead when a pad, brush or nearby carbon-steel object keeps reseeding the same corner. The audit therefore treats the four observations as a panel, not as four independent proofs. Agreement among geometry, relief, recurrence and company raises confidence. Disagreement sends the case toward direct inspection, deposit removal and monitoring over several cleaning cycles. A single observation, however vivid, is not allowed to close the case."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the cheapness of visible rust. One spherical iron particle of radius 25 micrometres has a volume of about 6.54 times ten to the minus fourteen cubic metres. At iron density, its mass is 0.515 micrograms. The declared 240 particles together contain 124 micrograms of iron. Converted fully to FeOOH, that iron becomes 197 micrograms of rust. Spread as spots 1.2 millimetres across, the 240 spots cover 2.71 square centimetres. Against a basin area of 3500 square centimetres, the spotted fraction is under one tenth of one percent. The evidence shows a clear scale point. A stain pattern that dominates an owner's attention can rest on about one eighth of a milligram of foreign iron.\n\nSensitivity analysis keeps that result honest. If the particle radius is only 10 micrometres, mass falls with the cube of radius. The total seeded iron drops to about 7.9 micrograms, and the rust to about 13 micrograms. Spots would be fainter or fewer, but the mechanism does not change. If the radius is 50 micrometres, total iron rises eightfold to about 989 micrograms, still under one milligram. If the count is 2400 particles at the original size, iron reaches about 1.24 milligrams. Even that heavier seeding is trivial beside the mass of the sink. The finding is robust across the tested range. Conspicuous colour does not require conspicuous mass.\n\nThe passive film ledger gives the second scale. A 2.5 nanometre oxide-equivalent film over 0.35 square metres has a volume of 8.75 times ten to the minus ten cubic metres. At the declared oxide density, the film mass is 4.57 milligrams. Chromium makes up about sixty-eight percent of chromium oxide by mass, so the film holds about 3.13 milligrams of chromium. The sink metal, by contrast, contains 756 grams of chromium at the declared composition. The reservoir exceeds the film inventory by a factor of roughly 242000. That ratio explains why repassivation is not rationed by chromium supply. The alloy can rebuild its film many times over, provided the surface is clean and oxygen can reach it.\n\nScratching sharpens the same point. The declared strokes cover 1.92 square centimetres of surface. Regrowing a 2.5 nanometre film over that area needs about 2.51 micrograms of oxide. The triangular groove removed by scrubbing, at 3 micrometres depth, contains about 2.28 milligrams of metal. Mechanical removal is therefore about nine hundred times the mass of the regrown film. The result reframes what scrubbing does. It gouges metal and seeds debris at milligram scale, while the protective repair it interrupts is a microgram-scale film. Abrasion is a blunt instrument applied to a nanometre defence. That mismatch is the chemical core of the steel-wool problem.\n\nCharge accounting tests the overnight timing. The 124 micrograms of seeded iron amount to about 2.21 micromoles. Oxidising that iron to the ferric state releases about 0.64 coulombs of charge. At a total galvanic current of 5 microamperes, delivering 0.64 coulombs takes about 35.6 hours. At 10 microamperes it takes about 17.8 hours, close to a long wet night plus a damp morning. At 1 microampere it takes about 178 hours, or roughly a week of wet contact. Partial rusting needs proportionally less charge. A particle does not need to convert fully before its surface blooms orange. The timing evidence therefore supports plausibility without demanding extreme currents, especially because real fragments have rough, high-area surfaces rather than smooth spherical ones.\n\nOxygen demand is equally modest. Complete conversion of the seeded iron to FeOOH needs about 0.053 milligrams of oxygen, roughly 0.037 millilitres of oxygen gas at standard conditions. A thin water film in contact with kitchen air, refreshed by convection and by the large passive surface supporting oxygen reduction, is not starved at that scale. Galvanic coupling studies warn that acceleration falls below naive area predictions, and that warning is respected here [3][4]. The audit does not claim a precise corrosion rate. It claims that the required charge and oxygen are small enough that ordinary wet contact cannot be ruled out on supply grounds.\n\nArea ratio explains where the attack concentrates. The projected area of all 240 particles is about 4.71 times ten to the minus seven square metres. A local wetted patch of 20 square centimetres is 0.002 square metres, more than four thousand times larger. Dissolution is squeezed into the particles, while oxygen reduction spreads over the passive surface. That geometry also explains the halo shape of the spots. Ferrous ions leave the particle, migrate through the thin film, oxidise and precipitate around it. The visible spot can therefore be millimetres wide while its iron source is tens of micrometres across. Judging source size from stain size overstates the source by orders of magnitude.\n\nThe citric acid ledger addresses the remedy. Fifteen grams of citric acid is about 0.078 moles. At a one-to-one chelation equivalent, that amount corresponds to about 4.36 grams of iron. The seeded iron in the scenario is 124 micrograms. The acid capacity exceeds the contamination mass by a factor of roughly 35000. Dose is therefore not the limiting factor in the scenario. Contact, wetting, time and rinsing are the practical limits, together with mechanical removal of lodged fragments. That conclusion matches the direction of the passivation literature. Citric treatments work by removing free iron and favouring chromium enrichment, not by depositing a thick new coating [8][9][10].\n\nBehavioural evidence must carry the diagnosis that colour cannot. Four observations separate the stories. First, geometry. Spots strung along scouring strokes, especially where the pad changed direction, favour seeding. Spots concentrated under a wet pan ring, a salt pile or a bleach puddle favour deposit-driven attack. Second, relief. A raised, powdery deposit that wipes or dissolves away to bright metal favours foreign rust. A crater, undercut pit or rough cavity left behind favours substrate loss. Third, recurrence. Spots that vanish after cleaning and stay away until the next steel-wool session favour contamination. Spots that return in the same pits without reseeding favour active local corrosion. Fourth, company. Rust on nearby carbon-steel items, or a pad left wet in the basin, supplies a source. Its absence weakens, without eliminating, the seeding story.\n\nReal pitting remains the serious alternative, and the literature defines its conditions. Chloride concentration, acidity, temperature, microstructure and pit covers all influence whether a pit stabilises or repassivates [5]. Film breakdown in neutral chloride has long been treated as a local event governed by film properties and environment [6]. Inclusion-related initiation shows that even a sound alloy carries microscopic weak points [7]. A sink that pits under bleach or salt deposits is not exonerated by this audit. The claim tested here is only that spots alone prove that outcome. They do not, because the contamination path produces the same colour at microgram scale.\n\nFilm composition research adds a final refinement. Ageing and treatment change the chromium enrichment and electronic structure of passive films on 316L, altering how the film couples to an active surface during repassivation [11]. Modelling of passivity in chloride-bearing solution likewise ties film stability to defect behaviour inside the oxide [12]. Those results caution against treating the film as a uniform sheet of pure chromium oxide. The scenario's oxide-equivalent film is a mass model, not a structural claim. Its simplification is acceptable for scale, and unacceptable for predicting a pitting potential. Naming that boundary is part of the audit, not an apology appended to it.\n\nThe grade claim also fails on the ledger. A genuine 304 sink, a higher-molybdenum 316 sink and a lower-grade ferritic sink can all display rust from seeded carbon steel. The spots report the contaminant, which is grade-blind. Conversely, a sink can be exactly the grade promised and still pit if chloride deposits sit on it long enough. Grade and spot colour are therefore weakly coupled in both directions. A magnet test does not rescue the inference, since cold-worked austenitic steel can show some magnetic response. Composition claims need composition evidence. Colour evidence answers a different question.\n\nThe remedy claim is the one place where the audit is blunt. More steel-wool scrubbing adds more free iron, cuts more grooves and spreads existing rust pigment into fresh scratches. It can make the surface look brighter for an hour by removing loose deposit. It simultaneously prepares the next crop of spots. A non-metallic pad, thorough rinsing, drying and a citric acid treatment followed by rinsing address the actual inventory. They remove the seeded iron and leave the surface clean for film repair. If craters remain or spots recur without reseeding, the problem has left the contamination category. At that point, chloride exposure, deposits and grade suitability deserve direct investigation rather than another round of abrasion.\n\nUncertainty in the scenario is real and should be stated plainly. Particle count and size were invented. Real fragments are irregular, partly oxidised before lodging and unevenly distributed. Film thickness varies with finish, ageing and environment. Currents were assumed, not measured, and thin-film electrolyte resistance can throttle galvanic action. None of those uncertainties overturns the central scale separation. The gap between micrograms of stain iron, milligrams of film and hundreds of grams of chromium reservoir is far wider than the plausible error in any single input. What uncertainty does block is a diagnosis of any particular kitchen. That diagnosis needs the behavioural observations, made on the actual surface, in sequence.\n\nA worked comparison with a conventional carbon-steel object helps calibrate intuition. A rusty nail left wet in the basin can leave a dramatic orange print in one night. Nobody concludes that the basin turned into nail metal. The print is understood as transferred corrosion product from a known source. Steel-wool seeding is the same event at smaller scale and with the source fragmented beyond recognition. The fragments are too small to identify by eye, so the mind assigns their rust to the largest metal object present. Scale, not chemistry, creates the illusion. Once the source is fragmented, attribution must be argued from evidence rather than assumed from size.\n\nThe same calibration applies to cleaning products that promise instant rust removal. Dissolving a brown deposit proves that the deposit was soluble in that product. It does not prove that the substrate was healed, because there may have been no substrate damage to heal. It also does not prove that the surface is now passive, because strong acids and chloride-bearing cleaners can disturb the film while removing colour. Shine after treatment is another optical signal, subject to the same limits as the spots themselves. The meaningful endpoint is behavioural. Clean, rinse, dry, wait, and observe whether spots return without a new iron source.\n\nThere is also a lesson about standards language. Words such as stainless and rust-proof invite absolute readings that materials science never promised. Stainless names a family of alloys whose chromium content supports passivity under suitable conditions. It does not name immunity under all deposits, all chlorides and all abuse. Honest product communication would say that the surface resists corrosion when clean and oxygenated, that foreign iron can stain it, and that chloride deposits should not be left standing. That sentence is longer than a badge on a box. It would also prevent a large share of misdiagnosis, because it tells the owner which variables actually govern the surface."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to test whether brown spots on a stainless steel sink prove that the sink itself rusted. The method was a declared invented scenario, with stated particle, scratch, film and citric acid inputs, checked against published work on passive films, galvanic coupling, chloride pitting and passivation. The result is a separation of scales. About 124 micrograms of steel-wool iron can yield 197 micrograms of rust over 2.71 square centimetres of spots. The passive film over the basin weighs about 4.57 milligrams, and the chromium reservoir in the metal is 756 grams. Charge, oxygen and acid-capacity ledgers all sit comfortably within ordinary wet-kitchen conditions.\n\nThe conclusion follows from that ledger. A brown spot proves that iron oxidised on the surface. It does not prove that the stainless substrate failed, and it does not prove that the grade is false. Spots along scouring strokes that clean to bright metal and stay away without reseeding support the free-iron explanation. Craters, pits under deposits and recurrence in place support genuine localised corrosion and deserve a different response. The contribution of the article is that diagnostic boundary, stated in masses and behaviours rather than in colour. Remove the seeded iron, rinse, dry and let the passive film reform. Do not answer rust spots by scrubbing in more of the iron that made them.\n\nFor the owner facing spots tomorrow morning, the practical sequence is short. Stop using steel wool on the surface. Remove deposits with a non-metallic pad and a citric acid treatment, rinse thoroughly and dry the basin. Photograph the same area over the following week of normal use, noting any pad, pan or utensil left standing in it. If the surface stays bright, the contamination account has earned its keep. If pits remain visible or spots rebuild in the same places without reseeding, treat the case as possible localised corrosion and investigate chloride exposure and deposits directly. Either way, the decision will rest on observed behaviour and scale, which is where this audit has tried to put it from the start."
+    }
+  ],
+  "slug": "stainless-sink-steel-wool-iron-particle-rust-spot-passivation-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented mass, charge and capacity ledger for steel-wool iron seeded on a stainless steel sink.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared input",
+          "Ledger result",
+          "Audit meaning"
+        ],
+        [
+          "Seeded iron particles",
+          "240 spheres, radius 25 micrometres",
+          "124 micrograms of iron",
+          "Foreign iron inventory on the surface"
+        ],
+        [
+          "Rust product as FeOOH",
+          "Full conversion of seeded iron",
+          "197 micrograms of rust",
+          "Visible pigment from a sub-milligram source"
+        ],
+        [
+          "Spot coverage",
+          "240 spots, 1.2 millimetres across",
+          "2.71 square centimetres",
+          "Under 0.1 percent of the basin area"
+        ],
+        [
+          "Passive film on basin",
+          "0.35 square metres, 2.5 nanometres thick",
+          "4.57 milligrams of oxide equivalent",
+          "Protective film is almost massless"
+        ],
+        [
+          "Chromium in film",
+          "68 percent of film mass",
+          "3.13 milligrams of chromium",
+          "Film inventory, not the alloy reservoir"
+        ],
+        [
+          "Chromium in sink metal",
+          "4.2 kilograms at 18 percent chromium",
+          "756 grams of chromium",
+          "Reservoir for repeated repassivation"
+        ],
+        [
+          "Charge to rust seeded iron",
+          "3 electrons per iron atom",
+          "0.64 coulombs",
+          "About 17.8 hours at 10 microamperes"
+        ],
+        [
+          "Citric acid capacity",
+          "250 millilitres at 6 percent",
+          "4.36 grams iron equivalent",
+          "Dose exceeds contamination by about 35000 times"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no sink was scrubbed or measured."
+    },
+    {
+      "caption": "Four claim tests applied to the same invented stainless steel sink scenario.",
+      "rows": [
+        [
+          "Claim test",
+          "Evidence in scenario",
+          "Verdict",
+          "What it actually proves"
+        ],
+        [
+          "Spots from foreign iron",
+          "124 micrograms seeded iron, 197 micrograms rust",
+          "Plausible",
+          "Colour can come from contamination alone"
+        ],
+        [
+          "Spots prove substrate rust",
+          "Same spots with intact passive film",
+          "Not established",
+          "Colour does not identify the iron source"
+        ],
+        [
+          "Spots prove false grade",
+          "Contaminant is grade-blind carbon steel",
+          "Not established",
+          "Grade needs composition evidence"
+        ],
+        [
+          "Scrub harder with steel wool",
+          "Each session reseeds free iron and grooves",
+          "Counterproductive",
+          "Remedy adds the cause it removes"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no sink was scrubbed or measured."
+    }
+  ],
+  "title": "Brown Spots on a Stainless Steel Sink: Auditing Steel-Wool Iron, the Passive Film and Rust"
+}
