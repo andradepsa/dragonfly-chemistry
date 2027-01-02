@@ -1,0 +1,265 @@
+{
+  "abstract": "A bag of slaked lime is often treated as a simple answer to spilled acid. The objective of this article is to audit how much lime that answer really requires. The method uses a declared invented composite scenario, not a real spill. A 2.00 litre spill of 0.500 mol per litre hydrochloric acid contains 1.000 mol of hydrogen ions. Stoichiometry requires 0.500 mol, or 37.0 g, of pure calcium hydroxide. At 85 percent purity the bagged dose rises to 43.6 g before any safety excess. The results show a very sharp pH endpoint around that dose. A 90 percent dose still leaves pH 1.30 in the original volume. A 101 percent dose already gives about pH 11.70 if fully mixed. Excess lime therefore trades residual acidity for residual alkalinity. Carbonation, rinse removal and purity testing matter as much as the headline mass. The conclusion is that lime dosing should be audited in moles, purity and endpoint checks. A scoop, a colour change or a white crust alone proves very little.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all spill, dose, purity and endpoint values are invented declared composite teaching constructions, and no acid was spilled or neutralised.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Neutralisation: Ca(OH)2 + 2HCl -> CaCl2 + 2H2O, so one mole of lime consumes two moles of hydrogen ions",
+    "Acid amount: 2.00 L x 0.500 mol per L = 1.000 mol H+, requiring 0.500 mol Ca(OH)2",
+    "Pure dose: 0.500 mol x 74.09 g per mol = 37.0 g; at 85 percent purity, 37.0 / 0.85 = 43.6 g bagged",
+    "Endpoint probe: 99 percent dose leaves 0.0100 mol H+ in 2.00 L = 0.00500 mol per L, so pH = 2.30",
+    "Overshoot probe: 101 percent dose leaves 0.0100 mol OH- in 2.00 L, so pOH = 2.30 and pH = 11.70",
+    "Carbonation of excess: 0.250 mol Ca(OH)2 + 0.250 mol CO2 -> 25.0 g CaCO3, absorbing 11.0 g CO2",
+    "Heat and salt: 1.000 mol H+ releases about 57.3 kJ and forms 0.500 mol x 110.98 = 55.5 g CaCl2"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "slaked lime",
+    "acid neutralisation",
+    "calcium hydroxide purity",
+    "pH endpoint",
+    "spill response",
+    "carbonation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:17:29Z",
+  "references": [
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem, National Library of Medicine",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "PubChem Compound Summary for CID 14777, Calcium Hydroxide",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/14777",
+      "year": 2026
+    },
+    {
+      "authors": "National Institute for Occupational Safety and Health",
+      "database": "niosh",
+      "source": "Centers for Disease Control and Prevention",
+      "source_site": "https://www.cdc.gov/",
+      "title": "NIOSH Pocket Guide to Chemical Hazards: Calcium Hydroxide",
+      "url": "https://www.cdc.gov/NIOSH/npg/npgd0092.html",
+      "year": 2019
+    },
+    {
+      "authors": "Campo, F. P.; Tua, C.; Biganzoli, L.; Pantini, S.; Grosso, M.",
+      "database": "taylor francis",
+      "source": "Environmental Technology Reviews, Taylor and Francis",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Natural and enhanced carbonation of lime in its different applications: a review",
+      "url": "https://doi.org/10.1080/21622515.2021.1982023",
+      "year": 2021
+    },
+    {
+      "authors": "Macioski, G.; Soto, N. T. A.; Medeiros, M. H. F. de; Hoppe Filho, J.; Araujo, M. S. de; Cerri, J. A.",
+      "database": "scielo",
+      "source": "Ambiente Construido, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "Portlandite consumption by red ceramic waste due to alkali activation reaction",
+      "url": "https://doi.org/10.1590/s1678-86212021000100490",
+      "year": 2021
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM International",
+      "source_site": "https://store.astm.org/",
+      "title": "ASTM C25 Standard Test Methods for Chemical Analysis of Limestone, Quicklime, and Hydrated Lime",
+      "url": "https://store.astm.org/c0025-11.html",
+      "year": 2011
+    },
+    {
+      "authors": "Christian, G. D.; Dasgupta, P. K.; Schug, K. A.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "source_site": "https://www.wiley.com/",
+      "title": "Analytical Chemistry, 7th edition",
+      "url": "https://www.wiley.com/en-gb/Analytical+Chemistry%2C+7th+Edition-p-x000267641",
+      "year": 2014
+    },
+    {
+      "authors": "Atkins, P.; de Paula, J.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://global.oup.com/",
+      "title": "Atkins Physical Chemistry, 10th edition",
+      "url": "https://global.oup.com/academic/product/atkins-physical-chemistry-9780199697403",
+      "year": 2014
+    },
+    {
+      "authors": "Flowers, P.; Theopold, K.; Langley, R.; Robinson, W. R.",
+      "database": "openstax",
+      "source": "OpenStax, Rice University",
+      "source_site": "https://openstax.org/",
+      "title": "Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "year": 2019
+    },
+    {
+      "authors": "Occupational Safety and Health Administration",
+      "database": "osha",
+      "source": "United States Department of Labor",
+      "source_site": "https://www.osha.gov/",
+      "title": "Calcium Hydroxide: Chemical Data",
+      "url": "https://www.osha.gov/chemicaldata/202",
+      "year": 2024
+    },
+    {
+      "authors": "Ellison, S. L. R.; Williams, A. (eds.)",
+      "database": "eurachem",
+      "source": "Eurachem/CITAC",
+      "source_site": "https://www.eurachem.org/",
+      "title": "Eurachem/CITAC Guide: Quantifying Uncertainty in Analytical Measurement, 3rd edition",
+      "url": "https://www.eurachem.org/index.php/publications/guides/quam",
+      "year": 2012
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem, National Library of Medicine",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "PubChem Compound Summary for CID 313, Hydrochloric Acid",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/313",
+      "year": 2026
+    },
+    {
+      "authors": "Oates, J. A. H.",
+      "database": "wiley",
+      "source": "Wiley-VCH",
+      "source_site": "https://www.wiley.com/",
+      "title": "Lime and Limestone: Chemistry and Technology, Production and Uses",
+      "url": "https://www.wiley.com/en-us/Lime+and+Limestone%3A+Chemistry+and+Technology%2C+Production+and+Uses-p-9783527295276",
+      "year": 1998
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A cleaner finds acid spread across a storeroom floor. Someone brings a bag of white lime powder. The instinct is understandable and old. Cover the spill, watch it fizz or steam, then sweep and wash. Yet the apparently simple act hides three different questions. How many moles of acid are actually present? How much of the bagged powder is really calcium hydroxide? And what chemical state remains after the visible reaction stops? This article audits those questions with numbers rather than folklore.\n\nSlaked lime is calcium hydroxide, Ca(OH)2, a sparingly soluble alkaline solid [1]. Its saturated solution reaches about pH 12.4 at room temperature [1]. That single fact already warns against treating excess as harmless. A powder used to remove acidity can itself create a strongly alkaline residue. Occupational guidance likewise treats calcium hydroxide dust as an eye, skin and respiratory hazard [2]. Neutralisation is therefore a transfer between hazards, not a magical disappearance of hazard.\n\nThe catalogue theme behind this study is the neutralisation of spilled acid with lime before floor cleaning. The audit angle is new and deliberately narrow. It does not ask whether lime can neutralise acid, because basic stoichiometry settles that point. It asks how sensitive the required dose is to purity, excess factor and endpoint reading. It also asks what a pH check can and cannot prove in a heterogeneous slurry on a floor.\n\nAll spill values in this article are invented declared composite teaching values. No acid was spilled, no lime was weighed and no floor was cleaned. The scenario is a 2.00 litre spill of 0.500 mol per litre hydrochloric acid. Those round numbers are chosen so every reader can repeat the arithmetic. Real spills require local safety procedures, protective equipment and, often, professional response. Nothing here replaces a safety data sheet or an emergency plan.\n\nThe central result can be stated before the detail. One mole of hydrogen ions needs half a mole of calcium hydroxide. That is 37.0 g of pure material, using a molar mass of 74.09 g per mole [1]. A commercial bag at 85 percent effective purity needs 43.6 g for the same job. A cautious 1.5 excess factor raises the bagged dose to 65.4 g. Each step sounds modest, yet the pH consequences near the endpoint are dramatic.\n\nThat drama comes from the logarithmic pH scale. Leaving only one percent of the acid unneutralised still leaves a clearly acidic liquid. Adding only one percent excess base can leave a clearly alkaline liquid. The endpoint is therefore not a wide safe plateau. It is a narrow crossing between two failure modes. Floor geometry, incomplete mixing and undissolved solid widen the practical uncertainty further.\n\nThree audiences can use this audit. A chemistry student can see conservation of matter applied to a familiar cleaning scene. A laboratory manager can see why spill kits need specified neutraliser capacity, not just a bag. A safety trainer can show why pH paper, waiting time and residue removal belong in the procedure. The same arithmetic serves all three, provided its limits stay visible.\n\nThe article proceeds in four moves. First, it sets out the chemistry of lime, acid neutralisation, solubility and carbonation. Second, it defines the composite scenario and the audit checks. Third, it computes dose, purity, excess, heat, salt formation and rinse behaviour. Finally, it converts the numbers into a decision rule and states where that rule stops working.\n\nA useful way to frame the problem is as a budget with three currencies. The first currency is moles, because reactions count particles, not handfuls. The second currency is purity, because a bag is a mixture with a history. The third currency is residue, because everything applied must later be removed. Budgets fail when one currency is ignored. Lime dosing fails in exactly the same way, and for the same reason.\n\nHistorical practice explains why the folk method survived. Lime was cheap, available and visibly reactive long before pH paper existed. Effervescence, heat and a white crust gave immediate feedback. Those signals show that reaction occurred, not that it finished. Modern measurement adds the missing endpoint check without discarding the old material. The audit therefore respects the practice while refusing its unmeasured form."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Calcium hydroxide is produced by slaking quicklime with water. The reaction CaO + H2O -> Ca(OH)2 is strongly exothermic in industrial practice. In the opposite direction, hydrated lime slowly reacts with carbon dioxide from air. That carbonation reaction reforms calcium carbonate, CaCO3, and water [3]. Lime therefore sits in a cycle between carbonate rock, oxide, hydroxide and carbonate again. A bag stored open to air is not chemically frozen. Its surface layers gradually carbonate, and its available alkalinity falls.\n\nCarbonation is not a minor footnote for dose calculations. Reviews of lime applications treat carbonation as a real, measurable conversion during use and storage [3]. Brazilian research on hydrated lime mixtures likewise identifies calcite alongside portlandite in lime samples [4]. Portlandite is the mineral name for calcium hydroxide. Calcite is calcium carbonate. Finding both in one powder is direct evidence that 'lime' names a mixture, not a pure reagent. Any audit that ignores that mixture starts with a false premise.\n\nStandard methods exist precisely because lime composition varies. ASTM C25 covers chemical analysis of limestone, quicklime and hydrated lime [5]. Its procedures determine constituents rather than assuming them from a label. Available lime, carbonate content, moisture and insoluble matter can all shift the effective dose. A school or storeroom will rarely run such an analysis. That practical gap is exactly why a purity range, not a single purity, belongs in the audit.\n\nThe neutralisation reaction with hydrochloric acid is simple to write. Ca(OH)2 + 2HCl -> CaCl2 + 2H2O balances calcium, chlorine, oxygen and hydrogen. One formula unit of calcium hydroxide supplies two hydroxide ions. Each hydroxide ion consumes one hydrogen ion and forms water. Analytical chemistry texts treat this mole-ratio bookkeeping as the foundation of titrimetric calculation [6]. The floor spill is, in effect, a crude titration without a burette.\n\nThat comparison with titration is instructive. In a titration, base is added gradually to a stirred, homogeneous solution. The endpoint is observed with an indicator or electrode under controlled conditions [6]. On a floor, powder lands unevenly on a thin, spreading liquid. Some grains sit in dry piles while other patches remain acidic. Stirring is replaced by a brush, a squeegee or a boot. The chemistry is the same, but the mixing is far worse.\n\nSolubility controls how fast the solid can act. Calcium hydroxide dissolves only sparingly, about 1.73 g per litre at 20 degrees Celsius [1]. A saturated solution nevertheless has pH near 12.4 [1]. Low solubility and high pH coexist because each dissolved unit releases two hydroxide ions. Undissolved grains act as a reservoir. As acid consumes hydroxide, more solid can dissolve and replace it. The reservoir is useful during neutralisation and troublesome afterwards.\n\nPhysical chemistry explains the reservoir through solubility equilibrium. Solid calcium hydroxide coexists with dissolved calcium and hydroxide ions at saturation [7]. Removing hydroxide by reaction with acid shifts the equilibrium towards further dissolution. Adding excess hydroxide has the opposite effect and suppresses dissolution. This is the common-ion effect in a practical setting. It also means a clear liquid above white solid can still be strongly alkaline. Clarity is not neutrality.\n\nHydrochloric acid is a strong acid in dilute aqueous solution. Introductory chemistry treatments describe its dissociation as effectively complete [8]. A 0.500 mol per litre solution therefore contains about 0.500 mol per litre of hydrogen ions. Its pH is -log10(0.500), which equals 0.30. That is far below the pH of vinegar or lemon juice. The composite spill is a serious corrosive liquid, not a kitchen accident. Its scale is chosen for arithmetic clarity, not to minimise the hazard.\n\nHydrogen ion bookkeeping also clarifies what 'neutral' means. Neutral water at 25 degrees Celsius has pH 7.00. A calcium chloride solution from complete neutralisation is approximately neutral in this simplified model. Real residues contain excess lime, carbonate, dirt and floor material. Their measured pH can sit well above 7 even when every original acid molecule has reacted. Complete consumption of acid and a neutral final residue are different claims. Confusing them is the main conceptual error this audit targets.\n\nHeat is the second hidden variable. Strong acid and strong base neutralisation releases roughly 57 kJ per mole of water formed. That value is a standard thermochemical benchmark in general chemistry [8]. One mole of hydrogen ions therefore releases about 57 kJ in the composite scenario. Spread through two kilograms of water, that heat raises temperature by roughly seven degrees. Local hot spots can be larger where powder and acid meet in a thin film. Steam, spatter and accelerated spreading are physical consequences, not side details.\n\nThe product salt also deserves attention. Complete neutralisation forms 0.500 mol of calcium chloride. With a molar mass near 110.98 g per mole, that is 55.5 g of dissolved salt. Calcium chloride is hygroscopic and keeps residues damp. A floor that looks dry can retain a salty, slippery film. Rinsing must remove salt and excess lime, not merely chase a pH number. Mass conservation means the spill does not vanish; it changes form and location.\n\nOccupational exposure limits frame the powder-handling side. NIOSH recommends a time-weighted average limit of 5 mg per cubic metre for calcium hydroxide [2]. OSHA lists permissible limits of 15 mg per cubic metre total dust and 5 mg per cubic metre respirable fraction [9]. Throwing powder from height into a spill creates exactly the dust cloud those limits warn about. A dose calculation that ignores application method is incomplete. Low, controlled application near the surface is part of the chemistry in practice.\n\nMeasurement uncertainty completes the theoretical background. The Eurachem and CITAC guide treats uncertainty as a quantitative part of every analytical result [10]. Spill volume, acid concentration and lime purity each carry uncertainty here. Their effects multiply rather than politely cancel. A dose computed to three significant figures can still be wrong by twenty percent. Reporting the dose as a range with stated assumptions is more honest than false precision.\n\nHydrochloric acid hazard data reinforce the need for that honesty. PubChem summarises hydrochloric acid as corrosive to skin, eyes and airways [11]. Its vapour and mist can injure people who never touch the liquid. Neutralising the floor pool does not undo earlier exposure. Ventilation, evacuation and first aid come before dose arithmetic in any real event. The audit that follows assumes those steps are handled by proper procedures. It examines only the neutraliser quantity question."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared composite audit with checkable arithmetic. Every input is stated before it is used. Every output can be recomputed from the equations listed with the article. No hidden spreadsheet, simulation or external dataset is involved. This design follows the uncertainty-reporting spirit of analytical measurement guidance [10]. A reader who disagrees with an input can substitute another value and rerun the same logic.\n\nThe base scenario has four inputs. Spill volume is 2.00 litres. Hydrochloric acid concentration is 0.500 mol per litre. Calcium hydroxide molar mass is 74.09 g per mole [1]. Effective lime purity is tested at 70, 85 and 95 percent. Those purity values are declared audit probes, not claims about any named commercial product. They span old carbonated powder, ordinary bagged material and high-quality hydrated lime.\n\nStep one converts the spill into moles of hydrogen ions. Volume multiplied by concentration gives 2.00 x 0.500 = 1.000 mol. Step two applies the reaction ratio from the balanced equation. Half as many moles of calcium hydroxide are required, namely 0.500 mol. Step three converts moles to pure mass. Half a mole multiplied by 74.09 g per mole gives 37.0 g. That pure mass is the stoichiometric anchor for every later comparison.\n\nStep four corrects for purity. Bagged dose equals pure dose divided by the purity fraction. At 85 percent purity, 37.0 divided by 0.85 gives 43.6 g. At 70 percent, the dose rises to 52.9 g. At 95 percent, it falls to 39.0 g. The spread between old and fresh powder is almost fourteen grams. That spread exceeds many casual 'one scoop' adjustments. Purity is therefore a first-order variable, not a correction for specialists.\n\nStep five applies excess factors of 1.00, 1.25, 1.50 and 2.00. An excess factor multiplies the purity-corrected dose. It represents deliberate over-application to cover poor mixing and hidden acid. The audit does not assume excess is free. Each excess level is followed into residual alkalinity, carbonation mass and rinse behaviour. A safety margin in one direction becomes a residue burden in the other.\n\nStep six probes the endpoint from both sides. Doses of 90, 99, 99.9, 100, 101 and 110 percent of stoichiometric are compared. Residual hydrogen or hydroxide moles are divided by the original 2.00 litre volume. The resulting concentration is converted to pH or pOH by the logarithmic definition [8]. This is an idealised fully mixed model. Its purpose is to show endpoint sharpness, not to predict a real floor reading.\n\nStep seven follows the excess solid after neutralisation. Excess calcium hydroxide mass is computed for the 1.25 and 1.50 factors. Its dissolution in a declared 20 litre rinse is tested against the solubility limit [1]. Its carbonation to calcium carbonate is computed from the reaction in reference [3]. These checks separate three fates for excess lime. It can dissolve into rinse water, remain as solid residue, or carbonate slowly in air.\n\nStep eight checks heat and salt formation. Neutralisation heat uses 57.3 kJ per mole of hydrogen ions as a declared benchmark [8]. Temperature rise divides that heat by the heat capacity of 2.00 kg of water. Calcium chloride mass uses 0.500 mol multiplied by 110.98 g per mole. Chloride mass uses 1.000 mol multiplied by 35.45 g per mole. These are conservation checks. They show where the spill mass goes after the pH drama ends.\n\nStep nine tests input uncertainty. Spill volume is varied by plus or minus ten percent. Acid concentration is varied by plus or minus ten percent. Purity is varied across the declared 70 to 95 percent range. The audit asks which uncertainty dominates the dose. It also asks whether a fixed excess factor can cover the combined worst case. That question matters for spill-kit design, where one bag must serve unknown spills.\n\nSeveral simplifications are declared openly. Activity coefficients are ignored, so pH values are idealised. Floor material is treated as inert, although concrete and grout consume acid themselves. Evaporation, spreading and absorption into cracks are excluded. Temperature is held near 25 degrees Celsius except in the heat check. Carbonate already present in the powder is folded into the purity fraction. Each simplification is acceptable for a teaching audit and unacceptable for emergency response.\n\nThe decision rule emerging from the approach has four parts. Estimate acid moles before choosing a mass. Correct that mass for realistic purity. Apply a modest excess, then verify with pH checks at several points. Remove and rinse the residue instead of trusting dilution. The development section now tests each part against the numbers. Where the numbers contradict intuition, the numbers win.\n\nStep ten compares the result with a smaller spill and with alternative neutralisers. Scaling checks reveal whether conclusions depend on the chosen volume. Alternative reagents reveal whether lime-specific properties drive the findings. Bicarbonate, sodium hydroxide solution and calcium carbonate are compared qualitatively. Their mole requirements follow the same bookkeeping as lime. Their endpoint forgiveness and residue profiles differ sharply, which is the point of the comparison.\n\nQuality control in this audit is deliberately elementary. Each equation is checked for unit consistency before its number is used. Each table entry is recomputed from the stated inputs, not copied between tables. Rounding is applied only at presentation, never during the chain. Significant figures follow the least precise declared input. These habits mirror routine analytical checking [6][10] and keep the teaching scenario honest."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The stoichiometric anchor is smaller than many people expect. One mole of hydrogen ions needs only 37.0 g of pure calcium hydroxide. That is roughly two heaped tablespoons of powder. A whole bag is therefore grossly more than this spill requires. Yet the small anchor can mislead in the opposite direction. A casual sprinkle of a few grams neutralises only a fraction of the acid. Both errors, the dumped bag and the token sprinkle, come from skipping the mole calculation.\n\nPurity correction moves the anchor by a chemically meaningful amount. Fresh high-purity lime at 95 percent needs 39.0 g. Ordinary material at 85 percent needs 43.6 g. Old partly carbonated powder at 70 percent needs 52.9 g. The difference between the extremes is 13.9 g, or 36 percent of the smaller dose. Storage conditions thus enter the dose equation through carbonation [3][4]. A bag kept sealed and dry is a different reagent from a bag left open beside a damp wall.\n\nTable 1 gathers the dose ladder for the 85 percent purity case. The stoichiometric bagged dose is 43.6 g. A 1.25 excess factor gives 54.5 g. A 1.50 factor gives 65.4 g. Doubling gives 87.2 g. These masses are all plausible handfuls or scoops. Their chemical consequences differ far more than their appearance suggests. The table also lists excess pure lime remaining after complete reaction. That residue column is the one intuition usually forgets.\n\nEndpoint sharpness is the first major finding. At a 90 percent dose, 0.100 mol of hydrogen ions remains. In 2.00 litres that is 0.0500 mol per litre, giving pH 1.30. The liquid has lost ninety percent of its acid and remains fiercely acidic. At 99 percent, residual acid is 0.0100 mol, or 0.00500 mol per litre. The pH is 2.30, still comparable to a strong cleaning acid. Even 99.9 percent leaves pH 3.30 in the ideal model.\n\nThe alkaline side is equally unforgiving. At 101 percent dose, excess hydroxide is about 0.0100 mol. In 2.00 litres that gives 0.00500 mol per litre hydroxide. The pOH is 2.30 and the pH is 11.70. At 110 percent, excess hydroxide reaches 0.100 mol. The ideal pH rises to 12.70, near saturated limewater [1]. A one percent overshoot therefore crosses almost the whole practical pH range. There is no broad landing zone where careless dosing still looks neutral.\n\nThis symmetry explains a common field confusion. A pH strip may read strongly acidic in one patch and strongly alkaline in another. Both readings can be honest at the same time. Powder distribution and mixing, not strip failure, create the patchwork. Averaging the two readings would be chemically meaningless. The correct response is more mixing, waiting and retesting at several points. Analytical practice makes the same point about representative sampling [6][10].\n\nWaiting time matters because dissolution is rate-limited. Only about 1.73 g of calcium hydroxide dissolves per litre at 20 degrees [1]. The 2.00 litre spill can hold roughly 3.5 g in solution at saturation. The remaining dose reacts as solid surface, slurry and slowly dissolving reservoir. Brushing the slurry across the spill renews contact between phases. Dumping powder in one pile minimises that contact. Application geometry is thus a kinetic variable, not housekeeping detail.\n\nExcess residue is the second major finding. At a 1.25 factor with 85 percent purity, excess pure lime is 0.125 mol. That equals 9.3 g of calcium hydroxide left after neutralisation. At a 1.50 factor, excess pure lime doubles to 0.250 mol, or 18.5 g. These residues are white, alkaline and easily tracked on shoes. They can irritate skin and eyes long after the acid is gone [2][9]. The cure becomes the next cleaning problem.\n\nRinse dilution does not rescue a large excess. Suppose the 1.25 residue dissolves into 20 litres of rinse water. Its concentration is 9.3 g in 20 litres, below the solubility limit [1]. The hydroxide concentration is about 0.0125 mol per litre. That gives pOH 1.90 and pH 12.10. Twenty litres of rinse water still produce a strongly alkaline liquid. Dilution to pH 9 would require roughly 25,000 litres in the ideal model. Removal of solid before rinsing is the only sane strategy.\n\nThat dilution calculation deserves emphasis because it defeats a common intuition. People expect a bucket of water to wash alkalinity away to neutrality. The logarithm defeats them. Each tenfold dilution lowers pH by only one unit. Going from pH 12.10 to pH 9.10 needs a thousandfold dilution. The rinse water itself then becomes alkaline waste requiring proper disposal. Sweeping or vacuuming residue first, with suitable protection, prevents that waste multiplication.\n\nCarbonation slowly converts residue to a milder solid. Excess 0.250 mol of calcium hydroxide can absorb 0.250 mol of carbon dioxide [3]. That uptake is 11.0 g of CO2 and forms 25.0 g of calcium carbonate. The carbonate is far less alkaline than the hydroxide. But carbonation of a floor residue takes time and moisture. It is not a same-day cleaning plan. It also explains why old lime bags lose strength, closing the loop with the purity discussion.\n\nHeat release is the third finding. Neutralising 1.000 mol of hydrogen ions releases about 57.3 kJ [8]. If that heat stayed in 2.00 kg of water, temperature would rise by 6.9 degrees. A thin film on a cold floor loses heat quickly, so the bulk rise is smaller. Local contact points can still steam and spatter. Adding powder slowly to a contained spill limits that local violence. The dose total matters less for safety than the addition rate.\n\nSalt formation is the quiet fourth finding. Complete reaction produces 55.5 g of calcium chloride. That salt contains 35.5 g of chloride from the original acid. Rinsing spreads this chloride into wastewater or soil. On metal fixtures, chloride residues promote corrosion. On concrete, repeated salt loading damages surfaces over time. Neutralisation changes the pollutant; it does not annihilate it. Waste handling belongs in the procedure from the start.\n\nUncertainty analysis shows which input deserves the most care. Ten percent error in spill volume changes the dose by ten percent. Ten percent error in acid concentration does the same. Combined in quadrature, those two give about fourteen percent. Purity uncertainty from 70 to 95 percent changes dose by up to 36 percent. Purity is therefore the dominant declared uncertainty in this audit. A spill kit with unknown old powder carries a hidden dose error larger than its volume error.\n\nA fixed excess factor can cover some, but not all, combinations. A 1.50 factor covers a 14 percent input error plus moderate purity loss. It does so by guaranteeing alkaline residue when inputs were actually correct. That trade is acceptable only with residue removal and pH verification. Without verification, excess merely swaps an unknown acidic risk for a known alkaline one. The audit therefore pairs any excess factor with endpoint checks. Excess without checking is not caution; it is guessing in the other direction.\n\nFloor material complicates the ideal model in both directions. Concrete contains alkaline cement phases that consume acid. Grout and limestone tiles react visibly with hydrochloric acid. Those reactions reduce the lime requirement but damage the floor. Vinyl and sealed surfaces offer no such help and let acid spread further. Cracks hide acid that surface powder never reaches. A dose computed for an inert floor is a starting estimate, never a guarantee.\n\nIndicator choice also limits endpoint confidence. Universal indicator paper distinguishes broad bands, not exact pH values. Lime slurry coats the paper and biases its colour. Coloured floor dirt masks the reading further. A calibrated electrode in a sampled, stirred rinse aliquot reads more reliably [6]. Even then, the sample represents one patch, not the whole spill. Multiple sampling points are the minimum credible check.\n\nComparing neutralisers sharpens the lesson. Sodium bicarbonate reacts gently and releases carbon dioxide bubbles. Its endpoint is self-limiting because excess bicarbonate is only mildly alkaline. Calcium hydroxide is stronger, cheaper per mole of base and more hazardous in excess. Sodium hydroxide solution doses precisely but adds liquid and severe burn risk. The best spill neutraliser depends on scale, training and waste rules. Lime wins on cost and availability, not on forgiveness.\n\nThe audit also exposes a labelling gap. Bags of hydrated lime rarely state available alkalinity in moles per gram. Yet that is the unit a spill procedure needs. A label giving neutralising capacity against a reference acid would help. Standard analysis methods already measure the underlying constituents [5]. Translating them into a user-facing capacity is a communication task. Scientific communication of exactly this kind is a recognised chemistry skill.\n\nFor teaching, the scenario offers a compact quantitative story. Students can compute the anchor dose from the balanced equation. They can then test purity, excess and endpoint sensitivity in a table. The pH jump between 99 and 101 percent usually surprises them. That surprise is pedagogically valuable. It converts the logarithmic scale from a definition into a decision-relevant fact. It also motivates careful titration technique better than any warning poster.\n\nLimitations must stay attached to these findings. The model assumes hydrochloric acid, a strong monoprotic acid [8][11]. Sulfuric acid spills behave differently, with two protons and insoluble calcium sulfate formation. Weak acids buffer the endpoint and soften the pH jump. Concentrated acids add dilution heat and fuming hazards beyond this model. The numbers here transfer to other spills only through the method, not by copying the masses.\n\nA final sensitivity check tests a smaller, likelier spill. A 200 millilitre spill of 0.500 mol per litre acid contains 0.100 mol of hydrogen ions. Its pure lime requirement is 3.70 g, or 4.36 g at 85 percent purity. A teaspoon-scale dose suffices, and excess residue shrinks proportionally. Scaling is linear in mass but not in risk perception. Small spills tempt bare hands and rushed wiping. The audit method scales down cleanly; safety discipline must scale with it.\n\nA worked uncertainty example shows how errors stack in practice. Suppose the spill is really 2.20 litres, not 2.00 litres. Suppose its concentration is 0.550, not 0.500 mol per litre. The true acid amount is then 1.210 mol, twenty-one percent above the estimate. Suppose the lime purity is 75 percent, not 85 percent. The required bagged dose becomes 59.8 g, not 43.6 g. A worker applying the nominal dose delivers only seventy-three percent of the need. The residual liquid stays near pH 1.0 in the ideal model. Nothing in that failure requires carelessness; ordinary estimation error suffices.\n\nThe reverse stack is equally plausible. A smaller, weaker spill meets fresh high-purity lime. The nominal dose then overshoots by a wide margin. Residue mass grows while the worker believes the response was exact. This symmetry is why verification beats estimation. A pH check after mixing detects both failure directions. No refinement of the initial guess can do that, because the guess cannot observe itself.\n\nSampling strategy for verification deserves concrete detail. Test points should include the spill centre, its edges and any low spots. Liquid should be sampled after brushing and a short waiting period. Dry white patches should be wetted with a little clean water before testing. Each reading should be recorded with its location, not averaged away. A single neutral reading beside an untested corner is false assurance. Representative sampling is a core analytical principle, not bureaucratic decoration [6].\n\nWaste classification is another downstream consequence. Neutralised residue mixed with excess lime may count as alkaline waste. Rinse water at pH 12 cannot enter ordinary drains in many jurisdictions. The composite scenario produces 55.5 g of calcium chloride plus residue. Bagging that material for proper disposal is a small task when planned. It becomes a regulatory problem when discovered after hosing everything away. Planning the waste path is part of planning the dose.\n\nTraining value increases when learners predict before computing. Most predict that ninety percent neutralisation gives a mildly acidic liquid. The computed pH 1.30 contradicts that intuition productively. Most also predict that a bucket of rinse water reaches neutrality. The dilution calculation contradicts that intuition as well. Two failed predictions teach the logarithm better than two definitions. The scenario is therefore suitable for classroom use with safe substitutes.\n\nSafe classroom analogues can reproduce the endpoint without corrosive spills. Dilute vinegar and bicarbonate demonstrate gas-forming neutralisation. Limewater titration with dilute acid shows the sharp pH transition. Indicator colour changes make the crossing visible in real time. Students can compute doses first and test predictions second. That order, prediction before observation, is what turns a demonstration into an audit exercise. Lime technology references describe the same production and use cycle at industrial scale [12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit began with a bag of lime and a spilled acid. It ends with a dose ladder, an endpoint warning and a residue problem. The stoichiometric requirement for the composite spill is 37.0 g of pure calcium hydroxide. Realistic purity raises the bagged dose to about 43.6 g. A 1.50 excess factor raises it further to 65.4 g. Each number is correct under its stated assumption. The assumptions, not the arithmetic, carry the risk.\n\nEndpoint sharpness is the result most worth remembering. Ninety-nine percent of the dose still leaves pH 2.30 in the ideal model. One hundred and one percent already gives pH 11.70. Neutralisation on a floor is therefore a controlled crossing, not a covering exercise. Mixing, waiting and multi-point pH checks are integral parts of the dose. Without them, the applied mass proves almost nothing about the final state.\n\nExcess lime must be treated as a second spill. Grams of alkaline residue remain after generous dosing. Rinse dilution cannot practically bring that residue to neutrality. Solid removal before rinsing, followed by proper waste disposal, is essential. Carbonation will eventually milden what remains, but on a timescale of days to months [3]. A clean-looking white film is not evidence of a safe floor.\n\nThree practical recommendations follow. First, spill kits should state neutraliser capacity in moles of acid per bag or scoop. Second, lime for emergency use should be sealed, dated and replaced before carbonation erodes its strength [4][5]. Third, procedures should specify application rate, mixing, waiting time and pH verification points. Those details convert a folk remedy into an auditable chemical operation. They also protect the person applying the powder [2][9].\n\nThe broader lesson reaches beyond storerooms. Conservation of matter guarantees that neutralisation transforms hazards rather than deleting them. Salt, heat, residue and rinse waste all carry part of the original spill. Quantitative auditing makes those transfers visible before anyone acts. That visibility is the real contribution of a simple mole calculation. A scoop of lime is chemistry; it deserves to be dosed like chemistry.\n\nThe numbers also give spill-kit designers a concrete specification. Capacity should be printed as moles of hydrogen ion neutralised per unit. Purity or available alkalinity should carry a test date and storage instruction. Instructions should state mixing, waiting and multi-point pH verification. Residue removal and waste disposal should appear on the same card. A kit specified this way can be audited before an emergency. A plain bag of powder cannot.\n\nFuture work could replace declared probes with measured lime samples. Available alkalinity titration would anchor the purity range in real products. Floor-material coupons would quantify acid consumption by concrete and grout. Time-resolved pH mapping would show how patchiness decays with brushing. Those measurements would convert this teaching audit into an operational procedure. Until then, its declared composite numbers mark the boundary of what calculation alone can claim."
+    }
+  ],
+  "slug": "spilled-acid-slaked-lime-dose-purity-excess-ph-endpoint-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented lime dose ladder for 2.00 litres of 0.500 mol per litre hydrochloric acid at 85 percent purity.",
+      "rows": [
+        [
+          "Case",
+          "Bagged lime (g)",
+          "Pure Ca(OH)2 (g)",
+          "Excess pure lime (g)",
+          "Audit reading"
+        ],
+        [
+          "Stoichiometric",
+          "43.6",
+          "37.0",
+          "0.0",
+          "Exact mole balance, no margin"
+        ],
+        [
+          "1.25 excess",
+          "54.5",
+          "46.3",
+          "9.3",
+          "Covers mixing gaps, alkaline residue"
+        ],
+        [
+          "1.50 excess",
+          "65.4",
+          "55.6",
+          "18.5",
+          "Covers purity loss, removal required"
+        ],
+        [
+          "2.00 excess",
+          "87.2",
+          "74.1",
+          "37.0",
+          "Residue equals the whole useful dose"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no acid was spilled or neutralised."
+    },
+    {
+      "caption": "Ideal fully mixed endpoint probe around the stoichiometric dose in the original 2.00 litre volume.",
+      "rows": [
+        [
+          "Dose applied",
+          "Residual species",
+          "Concentration (mol per litre)",
+          "Ideal pH",
+          "Reading"
+        ],
+        [
+          "90 percent",
+          "0.100 mol H+",
+          "0.0500",
+          "1.30",
+          "Still fiercely acidic"
+        ],
+        [
+          "99 percent",
+          "0.0100 mol H+",
+          "0.00500",
+          "2.30",
+          "Still clearly acidic"
+        ],
+        [
+          "100 percent",
+          "none in ideal model",
+          "0",
+          "7.00",
+          "Neutral calcium chloride solution"
+        ],
+        [
+          "101 percent",
+          "0.0100 mol OH-",
+          "0.00500",
+          "11.70",
+          "Already strongly alkaline"
+        ],
+        [
+          "110 percent",
+          "0.100 mol OH-",
+          "0.0500",
+          "12.70",
+          "Near saturated limewater"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and the pH definition of reference [8]."
+    }
+  ],
+  "title": "Forty-Three Grams or Eighty-Seven: A Slaked-Lime Dose, Purity and pH-Endpoint Audit for a Spilled-Acid Floor"
+}
