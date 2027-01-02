@@ -1,0 +1,353 @@
+{
+  "abstract": "The objective of this article is to audit how an opened bottle of hydrogen peroxide can lose potency while hiss, fizz, and appearance give misleading evidence. The method is a declared invented composite scenario with 100 millilitres of 0.880 molar solution, five first-order decay coefficients, Arrhenius temperature multipliers, trapped-oxygen pressure calculations, permanganate titre conversion, and complete-decomposition fizz volumes. The result shows that a moderate coefficient of 0.020 per month leaves 88.7 percent potency after six months, while 0.050 per month leaves 74.1 percent. In a nearly full bottle, decomposition of only 0.1 percent between openings can raise trapped-gas pressure by about 9.8 kilopascals, although the potency change is negligible. A five-millilitre portion still yields about 26.9 millilitres of oxygen at fifty percent retention. Temperature history and contamination events can move a bottle between decay cases, so calendar age alone cannot assign a unique remaining concentration to an opened container. The conclusion is that opening date, storage history, container geometry, and assay should replace hiss or foam as evidence of remaining strength.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no peroxide bottle was opened, stored or assayed.",
+    "ethics": "No human participants, animals or identifiable personal data were involved; the opened peroxide bottle forms a declared invented composite scenario.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "2 H2O2(aq) -> 2 H2O(l) + O2(g)",
+    "Initial amount in 0.100 L = 0.880 mol/L x 0.100 L = 0.0880 mol H2O2",
+    "Complete oxygen yield = 0.440 mol O2 per litre of solution",
+    "Volume strength at 25 C = 0.440 x 24.465 = 10.76 volumes",
+    "Retention fraction R(t) = exp(-k t), with k per month and t in months",
+    "Remaining concentration C(t) = 0.880 exp(-k t) mol/L",
+    "Time to 90 percent retention t90 = -ln(0.90) / k",
+    "Arrhenius ratio k(T)/k(298.15) = exp[(Ea/R)(1/298.15 - 1/T)]",
+    "Oxygen generated n(O2) = 0.5 x f x C x Vliquid",
+    "Trapped-gas pressure rise delta P = n(O2) R T / Vheadspace",
+    "2 MnO4- + 5 H2O2 + 6 H+ -> 2 Mn2+ + 5 O2 + 8 H2O",
+    "Illustrative titre at retention R = 17.60 R mL of 0.00500 M KMnO4",
+    "Fizz oxygen from 5.00 mL at retention R = 53.8 R mL at 25 C and 1 atm"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "hydrogen peroxide",
+    "opened bottle storage",
+    "first-order decomposition",
+    "oxygen venting",
+    "potency assay",
+    "shelf life"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:12:27Z",
+  "references": [
+    {
+      "authors": "Pędziwiatr, P.; Mikołajczyk, F.; Zawadzki, D.; Mikołajczyk, K.; Bedka, A.",
+      "database": "crossref",
+      "source": "Acta Innovations",
+      "source_site": "https://doi.org/",
+      "title": "Decomposition of hydrogen peroxide - kinetics and review of chosen catalysts",
+      "url": "https://doi.org/10.32933/ActaInnovations.26.5",
+      "year": 2018
+    },
+    {
+      "authors": "Zun, M.; Dwornicka, D.; Wojciechowska, K.; Swiader, K.; Kasperek, R.; Rzadkowska, M.; Poleszak, E.",
+      "database": "crossref",
+      "source": "Current Issues in Pharmacy and Medical Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Kinetics of the decomposition and the estimation of the stability of 10% aqueous and non-aqueous hydrogen peroxide solutions",
+      "url": "https://doi.org/10.1515/cipms-2015-0017",
+      "year": 2014
+    },
+    {
+      "authors": "Salem, I. A.; El-Maazawi, M.; Zaki, A. B.",
+      "database": "crossref",
+      "source": "International Journal of Chemical Kinetics",
+      "source_site": "https://doi.org/",
+      "title": "Kinetics and mechanisms of decomposition reaction of hydrogen peroxide in presence of metal complexes",
+      "url": "https://doi.org/10.1002/1097-4601(2000)32:11%3C643::AID-KIN1%3E3.0.CO;2-C",
+      "year": 2000
+    },
+    {
+      "authors": "Lousada, C. M.; Yang, M.; Nilsson, K.; Jonsson, M.",
+      "database": "europe pmc",
+      "source": "Journal of Molecular Catalysis A: Chemical",
+      "source_site": "https://doi.org/",
+      "title": "Catalytic decomposition of hydrogen peroxide on transition metal and lanthanide oxides",
+      "url": "https://doi.org/10.1016/j.molcata.2013.08.017",
+      "year": 2013
+    },
+    {
+      "authors": "Galbács, Z. M.; Csányi, L. J.",
+      "database": "crossref",
+      "source": "Journal of the Chemical Society, Dalton Transactions",
+      "source_site": "https://doi.org/",
+      "title": "Alkali-induced decomposition of hydrogen peroxide",
+      "url": "https://doi.org/10.1039/DT9830002353",
+      "year": 1983
+    },
+    {
+      "authors": "Jacobi, H.-W.; Kwakye-Awuah, B.; Schrems, O.",
+      "database": "crossref",
+      "source": "Annals of Glaciology",
+      "source_site": "https://doi.org/",
+      "title": "Photochemical decomposition of hydrogen peroxide (H2O2) and formaldehyde (HCHO) in artificial snow",
+      "url": "https://doi.org/10.3189/172756404781814357",
+      "year": 2004
+    },
+    {
+      "authors": "Fidaleo, M.; Lavecchia, R.",
+      "database": "europe pmc",
+      "source": "Thermochimica Acta",
+      "source_site": "https://doi.org/",
+      "title": "Kinetic study of hydrogen peroxide decomposition by catalase in a flow-mix microcalorimetric system",
+      "url": "https://doi.org/10.1016/S0040-6031(02)00507-5",
+      "year": 2003
+    },
+    {
+      "authors": "Miłek, J.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Chemical Engineering",
+      "source_site": "https://doi.org/",
+      "title": "Estimation of the kinetic parameters for H2O2 enzymatic decomposition and for catalase deactivation",
+      "url": "https://doi.org/10.1590/0104-6632.20180353s20160617",
+      "year": 2018
+    },
+    {
+      "authors": "Kremer, M. L.",
+      "database": "crossref",
+      "source": "Journal of Catalysis",
+      "source_site": "https://doi.org/",
+      "title": "The promoting effect of cupric ions on the ferric ion catalyzed decomposition of hydrogen peroxide",
+      "url": "https://doi.org/10.1016/0021-9517(62)90063-5",
+      "year": 1962
+    },
+    {
+      "authors": "Elprince, A. M.; Mohamed, W. H.; El-Wakil, E. M.",
+      "database": "crossref",
+      "source": "Soil Science Society of America Journal",
+      "source_site": "https://doi.org/",
+      "title": "Kinetics of nonenzymatic decomposition of hydrogen peroxide by Torrifluvents",
+      "url": "https://doi.org/10.2136/sssaj2007.0064",
+      "year": 2008
+    },
+    {
+      "authors": "Richard, L. E.; Peake, B. M.; Rusak, S. A.; Cooper, W. J.; Burritt, D. J.",
+      "database": "crossref",
+      "source": "Environmental Chemistry",
+      "source_site": "https://doi.org/",
+      "title": "Production and decomposition dynamics of hydrogen peroxide in freshwater",
+      "url": "https://doi.org/10.1071/EN06068",
+      "year": 2007
+    },
+    {
+      "authors": "Boonpoempoon, T.; Wonsawat, W.; Kaneta, T.",
+      "database": "crossref",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/",
+      "title": "Long-term stabilization of hydrogen peroxide by poly(vinyl alcohol) on paper-based analytical devices",
+      "url": "https://doi.org/10.1038/s41598-019-49393-6",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A brown bottle of hydrogen peroxide can look unchanged while its contents quietly become weaker. The liquid stays clear, the label still announces the original strength, and a drop placed on a catalytic surface may still fizz. Yet the reaction that makes the product useful also removes it during storage. Two molecules of hydrogen peroxide form two molecules of water and one molecule of oxygen. That simple disproportionation means that potency, gas formation, and container pressure are not separate topics. They are three readings of the same molecular ledger.\n\nHousehold peroxide is commonly sold near three percent by mass, often described as ten-volume strength. The volume language refers to oxygen released when the solution decomposes completely. It does not promise that the same volume remains available after months in a warm cabinet. Reviews of peroxide decomposition emphasise that catalysts, surfaces, light, and reaction conditions can change the rate by orders of magnitude [1]. A bottle therefore carries a history, not only a concentration. Opening, contamination, temperature, illumination, and the shrinking liquid volume all belong to that history.\n\nThe audit question is how an opened bottle should be interpreted when no assay is available. A hiss on opening, a swollen wall, a weak fizz, or a date printed on the label is often treated as a verdict. Each sign is incomplete. A hiss proves that gas accumulated or that temperature changed, but it does not measure remaining peroxide. A lively fizz proves that some peroxide met an active catalyst, but the eye is poor at converting foam height into molarity. Conversely, a quiet bottle may be well stabilised, recently vented, cold, or nearly exhausted.\n\nStability studies of ten percent solutions found first-order decomposition and a clear storage-temperature effect [2]. That result supports a kinetic rather than calendar-only view of shelf life. First-order decay has a useful property for an audit. Equal time intervals remove equal fractions, not equal absolute amounts, when the rate coefficient stays constant. The practical difficulty is that opening a domestic bottle can change the coefficient itself. Dust, metal traces, alkaline residue, biological material, or a contaminated cap liner may introduce new catalytic pathways after manufacture.\n\nThe novel contribution of this article is a new framework that joins potency decay, oxygen venting, and diagnostic signs in one calculation. The framework treats the bottle as a small reactor with a liquid inventory, a headspace, a cap that may leak or vent, and a sequence of openings. It converts a fractional loss into remaining molarity, oxygen volume, pressure rise, permanganate titre, and expected fizz volume. Those conversions show why the same chemical loss can be negligible for concentration yet conspicuous as pressure in a small headspace.\n\nThe declared scenario is invented and composite. It uses 100 millilitres of solution at 0.880 moles per litre, approximately three percent hydrogen peroxide, in an opaque bottle. No bottle was purchased, opened, stored, sampled, or titrated for this article. Rate coefficients are sensitivity cases rather than measurements of a named product. The value of the scenario is that every assumption is visible and every diagnostic claim can be tested against stoichiometry. A reader can replace the coefficients with assay data when such data exist.\n\nThree distinctions organise the analysis. Potency is the remaining concentration available for a later reaction. Decomposition extent is the fraction already converted to water and oxygen. Gas evidence is the portion of generated oxygen still trapped when the cap is opened. These quantities can move in different directions. A nearly full bottle with a tiny headspace may hiss after a very small fractional loss. A half-empty bottle may lose more peroxide yet show less pressure because the larger headspace dilutes the gas and because each opening resets the pressure record.\n\nThe article first explains thermal, catalytic, alkaline, photochemical, and enzymatic routes to decomposition. It then defines the bottle, rate cases, Arrhenius comparisons, pressure calculation, and assay conversion step by step. The development compares retention after one to twelve months, time to ninety percent potency, temperature multipliers, headspace pressure, fizz volume, and titration response. It also identifies which observations discriminate among explanations and which merely decorate uncertainty. The conclusion is limited but practical: storage history and assay, not hiss or foam alone, decide whether an opened bottle still deserves its label.\n\nThe cabinet setting matters because it combines several small insults rather than one dramatic accident. A bathroom warms during showers and cools afterwards. A kitchen cabinet may sit near cooking heat, alkaline sprays, metal utensils, and bright task lighting. A laundry shelf adds dust, fibres, and the temptation to borrow a measuring cap from another product. None of these exposures needs to destroy the solution at once. Their audit significance is cumulative and sometimes stepwise, because each opening can change the catalytic environment for every later week of storage."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Hydrogen peroxide is thermodynamically unstable with respect to water and oxygen, but thermodynamic direction does not set the storage timescale. A clean, cool, stabilised solution can remain useful for a long period because decomposition is kinetically restrained. A contaminated solution can lose strength quickly because a catalyst opens a lower-barrier path. This distinction between possibility and rate is central to every shelf-life claim. The balanced equation gives the destination and the gas yield, while kinetics decide whether the journey takes years, months, or minutes.\n\nThe oxygen yield explains the traditional volume-strength language. One litre of the scenario solution contains 0.880 moles of hydrogen peroxide. Complete decomposition produces 0.440 moles of oxygen. At 25 degrees Celsius and one atmosphere, that amount occupies about 10.8 litres. At standard temperature and pressure it occupies about 9.86 litres. The familiar ten-volume description is therefore an approximate capacity statement tied to reference conditions. It is not a direct reading of what remains after storage, and small differences in temperature or pressure convention should not be mistaken for potency loss.\n\nMetal-centred pathways are especially important because trace contamination can have an effect far beyond its mass. A major review of decomposition in the presence of metal complexes distinguishes radical mechanisms from peroxide-complex mechanisms [3]. In radical routes, electron transfer generates highly reactive hydroxyl and hydroperoxyl species. In complex routes, a metal centre binds peroxide and changes oxidation state during oxygen release. The details differ, but the audit lesson is common. A catalyst is regenerated, so a tiny amount can process a much larger amount of peroxide over time.\n\nSolid surfaces add a second kind of trace effect. Catalytic decomposition on several transition-metal and lanthanide oxides showed large differences in rate constants and activation parameters among materials [4]. A rust fleck, mineral dust grain, or residue inside a cap is therefore not chemically equivalent to clean plastic. Surface area, oxidation state, and prior exposure matter. Two bottles with the same nominal contamination mass can age differently if one contains dispersed particles and the other contains a single compact fragment with little accessible surface.\n\nAlkalinity can also accelerate loss, although the mechanism is entangled with metal impurities. Alkali-induced decomposition studies showed that iron, copper, and manganese contaminants changed both rates and the pH at which the maximum rate appeared [5]. This matters in a cabinet because alkaline cleaners, soap residue, or hard-water deposits may contact the bottle mouth. A user who pours unused liquid back into the bottle can return dissolved or suspended material as well. The returned portion may look identical to the original solution while carrying a new catalytic inventory.\n\nLight provides another route, particularly when a clear secondary container replaces the original opaque bottle. Photochemical decomposition in artificial snow followed first-order kinetics under ultraviolet and visible irradiation [6]. Snow is not a bathroom cabinet, and its rate cannot be transferred to a bottle. The qualitative mechanism remains relevant because photons can cleave the oxygen-oxygen bond and generate hydroxyl radicals. An opaque wall, a closed cabinet, and short exposure during use reduce this pathway. Decanting into a clear spray bottle for storage removes that protection.\n\nEnzymes explain the familiar fizz on skin, food residues, or biological contamination. Catalase decomposition followed first-order expressions in both substrate and enzyme in a microcalorimetric study [7]. The same study reported a molar reaction enthalpy near minus 87.6 kilojoules per mole of peroxide. For a dilute household solution, ordinary storage loss releases heat too slowly to notice. Rapid catalase contact is different because the reaction is compressed into seconds and gas bubbles make the rate visible. Foam is therefore a rate display under a particular catalyst dose, not a calibrated concentration meter.\n\nTemperature affects both uncatalysed and catalysed paths, but not with one universal multiplier. Enzymatic decomposition and catalase deactivation have separate activation parameters, so warming can accelerate reaction while also damaging the catalyst [8]. In a stored bottle, the relevant catalyst may be a metal ion, an oxide surface, a stabiliser-depleted interface, or a mixture. Each route can have a different apparent activation energy. A rule that every ten-degree rise doubles the rate is only a rough mnemonic. The audit therefore compares several activation energies instead of pretending that one cabinet factor fits all bottles.\n\nInteractions among contaminants can defeat simple ranking. Cupric ions promoted ferric-ion-catalysed decomposition and altered the approach to steady-state first-order behaviour [9]. A mixture can consequently age faster than either contaminant alone would suggest. Chelating stabilisers complicate the picture further. Binding a metal ion may suppress one pathway, leave another active, or change the oxidation-state cycle. Commercial formulations may include stabilisers precisely because purity at filling is not the same as immunity after repeated opening.\n\nThe cap and headspace are part of the reactor. Oxygen generated in the liquid can dissolve, form bubbles, enter the headspace, permeate through plastic, leak past threads, or escape through a venting closure. Pressure rises only from the gas retained in a nearly fixed volume. Temperature change also changes pressure without any new decomposition. A bottle carried from a cold room to a warm bathroom can hiss or bulge for physical reasons. A bottle opened yesterday may be silent today even if its concentration fell during the previous month.\n\nEvaporation and use create additional bookkeeping problems. Removing liquid does not by itself change concentration if the solution is uniform. It does increase headspace, reduce total peroxide inventory, and change the pressure produced by a later fractional loss. Water evaporation through a poor seal can concentrate the remaining peroxide while decomposition lowers it. The net concentration then reflects competing processes. Mass loss of the whole bottle is likewise ambiguous because oxygen escape, water vapour loss, spills, and deliberate use all reduce mass through different routes.\n\nFirst-order kinetics remain a useful audit approximation when the catalytic environment is approximately constant. The fraction remaining is the exponential of minus the rate coefficient multiplied by time. The time to ninety percent retention is a practical stability marker because a ten percent loss may matter for quantitative work while remaining hard to see. However, a step change after contamination requires a piecewise model. One coefficient before the event and another after it describe the bottle better than a single average fitted through both periods.\n\nContainer material belongs in the same mechanistic account. Glass is chemically resistant but can leach alkali from some surfaces and can break under pressure or impact. High-density polyethylene is light and tough, yet gases permeate polymers slowly and closures may be designed to vent. A venting cap protects the container by sacrificing the pressure signal. A tight non-venting cap preserves the signal while transferring stress to threads and walls. Comparing hiss across container designs without naming the closure therefore confuses packaging engineering with solution chemistry.\n\nStabilisers also explain why initial purity is not the whole story. A formulation may contain substances that bind metal ions, buffer acidity, or interrupt radical chains. Those defences have finite capacity and can be consumed or overwhelmed. Dilution, transfer, alkaline contamination, or repeated introduction of particles can change the balance. The solution may consequently show a quiet induction period followed by faster loss. Such behaviour violates a single-coefficient model even though each short interval can still be approximated by first-order decay with a locally fitted coefficient."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario, built for calculation rather than observation. The bottle initially contains 100 millilitres of hydrogen peroxide solution at 0.880 moles per litre. That concentration corresponds to about 29.9 grams per litre and is treated as the label value for arithmetic. The bottle is opaque, the cap is replaced after use, and the reference temperature is 25 degrees Celsius. No product, manufacturer, stabiliser package, or real storage room is represented. Every numerical case can be rescaled when measured inputs become available.\n\nThe first step defines five first-order rate coefficients per month. Values of 0.001 and 0.005 represent slow loss in a clean, cool, dark, well-sealed bottle. A value of 0.020 represents a moderate opened-bottle case. A value of 0.050 represents warm, bright, or mildly contaminated storage. A value of 0.150 is a severe sensitivity case for strong contamination or poor storage. These are audit cases, not claimed population percentiles. Selection criteria were chosen to span outcomes from almost unchanged to clearly exhausted within one year.\n\nRetention is calculated as one hundred times the exponential of minus k multiplied by time in months. Remaining concentration is 0.880 multiplied by the same exponential factor. Times of one, three, six, and twelve months are compared. The time to ninety percent potency, written t90, equals minus the natural logarithm of 0.90 divided by k. This marker is borrowed as a transparent audit threshold. It does not imply that a product becomes unsafe or useless at exactly ninety percent, because acceptable loss depends on the intended application.\n\nThe second step examines temperature through the Arrhenius ratio. Rate at a chosen temperature is divided by rate at 25 degrees Celsius using apparent activation energies of 30, 50, 75, and 100 kilojoules per mole. Storage temperatures of 5, 15, 35, and 40 degrees Celsius are compared. The calculation assumes that the same mechanism and catalyst inventory persist across the interval. That assumption is declared because a mechanism change, stabiliser failure, freezing, or enzyme deactivation would break a single Arrhenius line. The output is a multiplier, not a new absolute rate.\n\nThe third step converts decomposition into trapped oxygen. A nearly full bottle is represented by 90 millilitres of liquid and 10 millilitres of headspace. Fractional decomposition between openings ranges from 0.01 percent to 1 percent of the peroxide present. Oxygen moles equal one half of decomposed peroxide moles. Pressure rise is calculated with the ideal-gas law at 298 kelvin, assuming no venting, leakage, dissolution, wall expansion, or temperature change. Those exclusions make the result an upper-bound pressure for the stated interval rather than a prediction for a real cap.\n\nA half-empty comparison uses 50 millilitres of liquid and 50 millilitres of headspace. The same fractional decomposition then generates less oxygen from a smaller liquid inventory and distributes it through a larger gas volume. This comparison tests whether silence after opening can be explained by geometry alone. It also shows why the date of the last opening matters. Pressure accumulates only since the last venting event, whereas potency loss accumulates since manufacture or since the chosen starting assay. The two clocks start at different moments.\n\nThe fourth step translates concentration into an assay signal. In acid solution, two moles of permanganate react with five moles of hydrogen peroxide. The illustrative titration uses an aliquot containing the equivalent of 0.250 millilitres of original solution and 0.00500 molar potassium permanganate. At full strength the calculated titre is 17.60 millilitres. Retention fractions of 100, 95, 90, 80, 70, and 50 percent are compared. The protocol is arithmetic only and is not a recommendation to titrate household chemicals without suitable training and controls.\n\nThe fifth step estimates fizz capacity. A five-millilitre portion at full strength contains 4.40 millimoles of hydrogen peroxide. Complete catalase-driven decomposition produces 2.20 millimoles of oxygen, about 53.8 millilitres of gas at 25 degrees Celsius and one atmosphere. Portions retaining 90, 70, 50, and 25 percent are compared. The calculation assumes complete reaction and free gas escape. It deliberately excludes foam stability, bubble size, catalyst amount, viscosity, and the fraction of gas retained in froth. Those excluded factors are exactly why visual fizz is difficult to calibrate.\n\nLiterature selection favoured studies that identify a mechanism or a kinetic form rather than a universal shelf-life number. Manganese-oxide-bearing soils showed pseudo-first-order decomposition and identified birnessite as an active catalyst [10]. Freshwater measurements likewise found rapid biologically mediated first-order decay, although at environmental concentrations far below a household bottle [11]. Stabilisation on a paper analytical device showed that formulation and refrigerated storage can extend peroxide persistence in a very different matrix [12]. These sources bound mechanisms; they do not supply the scenario coefficients.\n\nThe analysis also compares discriminating checks. A dated opening log separates time since manufacture from time since last venting. A storage-temperature record tests whether warm periods can explain accelerated loss. Inspection for rust, dust, alkaline residue, or returned liquid tests contamination routes. A quantitative assay tests potency directly. A controlled gas-volume measurement with excess catalyst can estimate remaining peroxide if temperature, pressure, and completeness are controlled. Each check answers a different question, so the protocol must state whether potency, pressure, or contamination is being diagnosed.\n\nNo statistical uncertainty interval is claimed for a real product. The data source is the declared scenario, and the procedure is deterministic arithmetic with stated constants. Sensitivity cases replace a false confidence interval. If the true coefficient lies between two cases, retention lies between their outputs only while first-order behaviour and a constant environment hold. A contamination event, cap failure, or transfer to a clear bottle can move the bottle outside the original family. That restraint is part of the method, because an audit should reveal what must be measured next.\n\nThe comparison criteria were set before interpreting the cases. A retention loss below two percent is treated as analytically small for the scenario. A loss near ten percent is treated as material because it changes a nominal three percent solution to about two point seven percent. A loss above twenty-five percent is treated as severe for quantitative use. These thresholds are audit conventions, not regulatory limits. A disinfectant, a bleaching task, and a kinetics exercise may each tolerate a different departure from label strength."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the separation between slow and moderate decay. At k equal to 0.001 per month, retention after twelve months is 98.8 percent. At k equal to 0.005 per month, retention after twelve months is 94.2 percent. Both bottles would probably appear unchanged, and neither loss would be obvious from fizz. Yet the second has lost almost six percent of its label strength. For casual cleaning that difference may be immaterial. For a quantitative school investigation, treating both as exactly 0.880 molar would introduce a systematic error larger than many volumetric errors.\n\nThe moderate case changes the practical picture. At k equal to 0.020 per month, retention is 98.0 percent after one month, 94.2 percent after three months, and 88.7 percent after six months. Concentration falls from 0.880 to about 0.780 moles per litre in six months. The t90 value is 5.27 months. This finding shows that a bottle can cross a ten percent loss threshold while still containing most of its peroxide. A user may notice no dramatic change because the solution remains reactive and the liquid volume may have fallen through normal use.\n\nWarm or mildly contaminated storage at k equal to 0.050 per month reaches ninety percent retention in 2.11 months. After six months only 74.1 percent remains, giving about 0.652 moles per litre. After twelve months retention is 54.9 percent. The evidence from the exponential calculation demonstrates why a single expiry date cannot describe every opened bottle. Two bottles filled on the same day can diverge if one stays cool and clean while the other is repeatedly opened near alkaline cleaner, dust, or metal residue.\n\nThe severe case is intentionally stark. At k equal to 0.150 per month, t90 is 0.70 months, retention after three months is 63.8 percent, and retention after six months is 40.7 percent. Such a bottle may still fizz because 0.358 moles per litre remains after six months. That residual concentration is far from water. The result exposes a common diagnostic error: visible activity does not imply near-label potency. A solution can be chemically lively and analytically disappointing at the same time, especially when the test catalyst is abundant.\n\nTemperature multipliers explain how storage location can move a bottle between cases. With an apparent activation energy of 50 kilojoules per mole, the rate at 35 degrees Celsius is 1.92 times the rate at 25 degrees. At 40 degrees the multiplier is 2.63. With 75 kilojoules per mole, the corresponding multipliers are 2.67 and 4.26. A warm cabinet above a heater or in sunlight can therefore compress several months of reference ageing into a shorter period. The exact compression depends on mechanism, which is why the audit reports a family rather than one factor.\n\nCool storage has the opposite effect in the same model. For an activation energy of 50 kilojoules per mole, the rate at 15 degrees is about half the rate at 25 degrees. At 5 degrees it is about 0.234 times the reference rate. For 75 kilojoules per mole, the 5-degree multiplier falls to 0.114. Refrigeration can thus be powerful when the product label permits it and when contamination and condensation are controlled. It does not reverse decomposition already completed, and repeated warming for use creates a temperature history that a single storage label cannot capture.\n\nThe pressure calculation gives the most counterintuitive result. In the nearly full bottle, decomposition of only 0.01 percent of the peroxide between openings generates enough oxygen for a pressure rise near 0.98 kilopascals if all gas is trapped. Decomposition of 0.1 percent gives about 9.8 kilopascals. Decomposition of 1 percent gives about 98 kilopascals, close to one additional atmosphere. Real caps may vent, leak, deform, or release gas during opening, so the largest value is an upper bound. Still, the scale shows that a hiss can arise from a potency loss too small to matter analytically.\n\nGeometry can silence the same chemistry. In a half-empty bottle with equal liquid and headspace volumes, decomposition of 1 percent of the remaining peroxide produces a pressure rise near 10.9 kilopascals under the same trapped-gas assumptions. That is about one ninth of the nearly full case. The difference comes from both less liquid and more headspace. A quiet half-empty bottle is therefore weak evidence about concentration. It may have vented yesterday, leaked slowly, expanded, or simply diluted its oxygen into a larger gas space.\n\nOpening frequency resets the pressure clock while accelerating other risks. Frequent opening releases accumulated oxygen, so each opening samples only the interval since the previous one. The same habit admits dust, fibres, droplets, and microorganisms, and it exposes the mouth to hands and utensils. A bottle opened daily may rarely hiss because pressure never accumulates. A bottle left sealed for months may hiss strongly after a tiny fractional loss. Comparing hiss between those bottles without opening dates reverses the intended inference and rewards the more contaminated handling pattern.\n\nFizz volume has a similar calibration problem. Complete decomposition of five millilitres at full strength yields about 53.8 millilitres of oxygen gas. At ninety percent retention the yield is 48.4 millilitres. At seventy percent it is 37.7 millilitres, and at fifty percent it is 26.9 millilitres. Those differences are measurable with a gas syringe or inverted cylinder under controlled conditions. They are much harder to judge from foam height in a sink, where catalyst dose, spreading area, surfactants, temperature, and bubble coalescence dominate appearance.\n\nThe rate of fizz can even move opposite to potency. A weaker solution poured onto abundant catalase or manganese dioxide may foam rapidly because catalyst is not limiting. A stronger solution placed on a clean, weakly catalytic surface may bubble slowly. Enzyme kinetics depend on both substrate and enzyme, so changing either one changes the display [7]. Metal oxide identity and surface area likewise change rate independently of bulk concentration [4]. A fizz test without a fixed catalyst, fixed volume, fixed temperature, and timed gas collection is a demonstration, not an assay.\n\nPermanganate titre gives a cleaner scale. The illustrative full-strength titre is 17.60 millilitres. Ninety percent retention gives 15.84 millilitres, eighty percent gives 14.08 millilitres, and fifty percent gives 8.80 millilitres. A burette reading precision of a few hundredths of a millilitre is small beside these differences. The limiting factors become sampling, dilution, endpoint recognition, interfering reducing agents, and safety controls. For a school or laboratory audit, assay converts an argument about appearance into a concentration with an uncertainty budget.\n\nContamination events require a piecewise interpretation. Suppose a bottle ages at k equal to 0.005 per month for four months, retaining 98.0 percent. A contaminated cap then raises k to 0.050 per month for the next two months. Retention becomes 98.0 percent multiplied by 90.5 percent, or about 88.7 percent. The final value matches six months in the moderate case, but the history is different. Corrective action also differs. Replacing a contaminated closure or stopping the practice of returning unused liquid may restore slow ageing, whereas a uniformly warm cabinet requires relocation.\n\nStabiliser depletion can create a delayed acceleration that a single exponential hides. While stabiliser capacity remains, trace metals may be bound and loss stays slow. After repeated contamination or long storage, the protective system may be overwhelmed. The bottle then appears to age suddenly even though the cause accumulated gradually. Formulation studies in other matrices show that stabilisation is a designed chemical environment, not a permanent property of peroxide itself [12]. An audit should therefore avoid extrapolating an early slow interval across a later change in handling or appearance.\n\nAlkaline contamination deserves special attention because it can be invisible. A clear droplet of cleaner returned to the bottle may raise local pH and introduce metal traces at the same time. Alkali-induced decomposition is sensitive to such impurities, and chelation can alter the observed rate [5]. The user may remember only that the liquid looked clean. A better record notes whether unused peroxide was poured back, whether the bottle mouth touched a surface, and whether a funnel or spoon was shared with another product. Those details identify a plausible step change in k.\n\nLight exposure has a different signature. Transfer to a clear spray bottle increases illuminated area and often adds a pump mechanism with metal or contaminated parts. Photolysis follows first-order behaviour under controlled irradiation, but household light intensity varies by window, season, and bottle position [6]. The resulting coefficient may vary daily rather than remain constant. Returning the liquid to the original opaque bottle stops further light exposure but does not restore lost peroxide. It may also return contaminants collected in the sprayer, so the transfer itself becomes part of the history.\n\nBiological contamination links storage decay to the familiar wound-fizz demonstration. Catalase is efficient, and a small residue can decompose peroxide rapidly in a local region. In a bottle, however, enzyme may denature, dilute, or remain near the mouth rather than mix uniformly. The result can be intermittent bubbling after shaking rather than smooth exponential loss. Freshwater studies show that biological communities can dominate peroxide decay at low concentration [11]. They do not prove that a household bottle is biologically active, but they warn against assuming that only inorganic catalysts matter.\n\nMineral dust provides the opposite pattern: a persistent surface that remains active after mixing. Manganese oxides are potent catalysts, and pseudo-first-order behaviour can emerge when active surface is effectively constant [10]. A grain introduced once may therefore raise k for the remaining life of the bottle. Filtering might remove particles but introduces new surfaces and contamination risks. For a low-cost household product, replacement is usually more rational than purification. For an analytical reagent, assay and documented storage matter more than rescue attempts.\n\nThe practical protocol follows from the ledger. Keep peroxide in its original opaque container, close it promptly, store it cool and dark within label directions, and never return unused liquid. Record the opening date on the bottle. Avoid shared funnels, metal implements, alkaline residue, and storage beside cleaners that might splash into the mouth. If the bottle bulges, leaks, or has an unknown history, follow the product safety guidance rather than improvising a pressure test. A hiss should trigger a history review, not a potency verdict.\n\nQuality control should include a check that can fail for the right reason. For quantitative work, assay a fresh bottle and repeat after the intended storage interval. Record temperature range, opening count, remaining volume, and any transfer. Compare titre change with the exponential family instead of forcing one coefficient through every point. If loss accelerates after a known event, model the periods separately. If pressure appears without titre loss, examine headspace and temperature. If titre falls without pressure, examine venting, leakage, and opening frequency.\n\nThe main limitation is that the coefficients are invented sensitivity cases. Real products differ in stabiliser, purity, container polymer, closure venting, fill volume, and labelled concentration. Real cabinets differ in temperature cycles and light. The pressure model excludes dissolution, permeation, wall compliance, and cap leakage, so it bounds rather than predicts hiss intensity. The fizz model assumes complete decomposition. These limits do not weaken the central audit result, because the result is conditional and stoichiometric: fractional loss, gas generation, and diagnostic visibility scale differently, and confusing them produces false confidence.\n\nA numerical example shows how temperature history and contamination can compound. Begin with the moderate coefficient of 0.020 per month at 25 degrees Celsius. If an apparent activation energy of 50 kilojoules per mole applies, storage at 35 degrees raises the coefficient to about 0.038 per month. Six months then leaves about 79.4 percent rather than 88.7 percent. If the same bottle also suffers a contamination step halfway through, retention falls further. The calculation is conditional, but it demonstrates why asking only how old the bottle is discards the variables that set the exponent.\n\nThe reverse comparison protects against exaggerated alarm. A clean bottle kept at 15 degrees with the same activation energy has about half the reference rate. If its reference coefficient were 0.005 per month, six cool months would leave about 98.5 percent potency. Even twelve cool months would leave about 97.1 percent. Such a bottle may hiss after a warm journey because trapped gas expands and decomposition briefly accelerates. The hiss would not erase the favourable storage history. Evidence must be weighted by duration and mechanism, not by the drama of the opening sound.\n\nRemaining volume changes the meaning of total oxygen capacity as well. A half-used bottle at full concentration contains half the original moles, so its total oxygen capacity is about half a litre rather than about one litre. Users sometimes interpret weaker total fizz from the whole remaining contents as weaker concentration. The correct comparison fixes the portion volume. Five millilitres from a half-empty full-strength bottle should yield the same oxygen as five millilitres from a new bottle, apart from assay uncertainty. Inventory and concentration are different quantities, and the audit keeps them separate throughout."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An opened peroxide bottle ages as a small reactor, not as a sealed label. In the declared scenario, a moderate coefficient of 0.020 per month leaves 88.7 percent potency after six months. A warm or contaminated coefficient of 0.050 per month leaves 74.1 percent. A severe coefficient of 0.150 per month leaves 40.7 percent, yet the remaining solution can still fizz. Visible activity therefore cannot certify near-label strength, and a quiet bottle cannot certify exhaustion.\n\nThe gas ledger explains the opposite error. The trapped-gas calculation gives about 9.8 kilopascals for a 0.1 percent loss in the nearly full case. Such a hiss may accompany a negligible potency change. In a half-empty bottle, a larger fractional loss can produce less pressure because the headspace is larger and the liquid inventory is smaller. Pressure reports the interval since venting and the geometry of the container. Potency reports the cumulative chemical history since filling or assay.\n\nMechanism decides which history is plausible. Metal complexes and oxide surfaces can catalyse loss at trace levels [3][4]. Alkaline contamination and its metal impurities can accelerate decomposition [5]. Light adds a photochemical route when opaque packaging is abandoned [6]. Catalase makes fizz rapid without making foam a concentration scale [7]. Temperature multiplies rates by a factor that depends on the apparent activation energy, so cool dark storage protects potency but cannot restore it.\n\nFor routine use, write the opening date on the bottle and keep the original opaque container closed, cool, and dark. Do not return unused liquid, share implements with alkaline cleaners, or store the product in a clear sprayer. Note transfers, contamination events, bulging, leakage, and long warm periods. Replace a bottle whose history is unknown when the application depends on strength. Follow label and safety guidance for damaged or pressurised containers rather than testing them by squeezing or shaking.\n\nFor quantitative work, assay is the deciding measurement. A permanganate titre in the illustrative protocol falls from 17.60 millilitres at full strength to 15.84 millilitres at ninety percent retention and 8.80 millilitres at fifty percent. Controlled gas collection can also estimate remaining peroxide when catalyst, temperature, and pressure are fixed. Uncontrolled foam height cannot. The minimum useful record is opening date, storage temperature range, remaining volume, opening frequency, transfers, and assay result.\n\nThe audit does not justify assigning a universal opened-bottle expiry from these invented coefficients. It justifies refusing three shortcuts: hiss as potency, fizz as assay, and calendar age as kinetics. Once those shortcuts are removed, the bottle becomes legible. Concentration follows cumulative fractional loss, pressure follows trapped gas since the last opening, and foam follows catalyst contact. Keeping those ledgers separate is the contribution of the framework and the condition for trusting what an old brown bottle still contains.\n\nA final distinction concerns safety and usefulness. Loss of potency does not automatically make a dilute peroxide solution hazardous, and retained fizz does not prove that it remains fit for a demanding purpose. Bulging, leakage, contamination, or an unknown transfer history are container and handling warnings. Weak assay results are performance warnings. Treating each warning in its own category leads to calmer and better decisions: inspect or replace the container when integrity is in doubt, and assay or replace the solution when concentration matters.\n\nThe framework also gives a fair way to compare two bottles that seem to behave differently. Record the opening date, the remaining volume, the closure type, and the warmest storage location for each one. Note whether either solution was transferred, returned after use, or exposed to alkaline residue and dust. Then assay equal portions under the same conditions. Reviews and stability studies support this separation of mechanism, kinetics, and storage condition [1][2]. Without those fields, a stronger fizz may only mean a better catalyst in the test, and a louder hiss may only mean a smaller headspace.\n\nFor teaching, the bottle is a compact lesson in chemical bookkeeping. One balanced equation predicts oxygen capacity, one exponential describes fractional survival, one gas law bounds pressure, and one titration converts concentration into a burette reading. Each model answers a narrow question well. Trouble begins when a sign from one model is used as proof in another. Keeping the models apart, while showing how the same molecules pass through all of them, turns an everyday cabinet object into a rigorous exercise in evidence."
+    }
+  ],
+  "slug": "opened-peroxide-bottle-cabinet-decay-oxygen-venting-potency-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: first-order retention of opened hydrogen peroxide solution for five monthly rate coefficients.",
+      "rows": [
+        [
+          "k (per month)",
+          "t90 (months)",
+          "Retention 1 month (%)",
+          "Retention 3 months (%)",
+          "Retention 6 months (%)",
+          "Retention 12 months (%)",
+          "Concentration at 6 months (mol/L)"
+        ],
+        [
+          "0.001",
+          "105.4",
+          "99.9",
+          "99.7",
+          "99.4",
+          "98.8",
+          "0.875"
+        ],
+        [
+          "0.005",
+          "21.1",
+          "99.5",
+          "98.5",
+          "97.0",
+          "94.2",
+          "0.854"
+        ],
+        [
+          "0.020",
+          "5.27",
+          "98.0",
+          "94.2",
+          "88.7",
+          "78.7",
+          "0.780"
+        ],
+        [
+          "0.050",
+          "2.11",
+          "95.1",
+          "86.1",
+          "74.1",
+          "54.9",
+          "0.652"
+        ],
+        [
+          "0.150",
+          "0.70",
+          "86.1",
+          "63.8",
+          "40.7",
+          "16.5",
+          "0.358"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no bottle was stored or assayed."
+    },
+    {
+      "caption": "Declared invented scenario: Arrhenius rate multipliers relative to 25 degrees Celsius for four apparent activation energies.",
+      "rows": [
+        [
+          "Ea (kJ/mol)",
+          "Rate at 5 C",
+          "Rate at 15 C",
+          "Rate at 35 C",
+          "Rate at 40 C"
+        ],
+        [
+          "30",
+          "0.419",
+          "0.657",
+          "1.481",
+          "1.786"
+        ],
+        [
+          "50",
+          "0.234",
+          "0.497",
+          "1.924",
+          "2.628"
+        ],
+        [
+          "75",
+          "0.114",
+          "0.350",
+          "2.669",
+          "4.260"
+        ],
+        [
+          "100",
+          "0.055",
+          "0.247",
+          "3.703",
+          "6.906"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; multipliers assume one unchanged mechanism."
+    },
+    {
+      "caption": "Declared invented scenario: trapped-oxygen pressure rise and diagnostic signals after fractional decomposition or potency retention.",
+      "rows": [
+        [
+          "Case",
+          "Fraction decomposed or retention",
+          "Pressure rise, 90 mL liquid and 10 mL headspace (kPa)",
+          "Pressure rise, 50 mL liquid and 50 mL headspace (kPa)",
+          "Permanganate titre (mL)",
+          "Oxygen from 5 mL fizz portion (mL)"
+        ],
+        [
+          "Decomposition 0.01% between openings",
+          "0.01% decomposed",
+          "0.98",
+          "0.11",
+          "-",
+          "-"
+        ],
+        [
+          "Decomposition 0.1% between openings",
+          "0.1% decomposed",
+          "9.8",
+          "1.1",
+          "-",
+          "-"
+        ],
+        [
+          "Decomposition 1% between openings",
+          "1% decomposed",
+          "98.2",
+          "10.9",
+          "-",
+          "-"
+        ],
+        [
+          "Potency retention 100%",
+          "100%",
+          "-",
+          "-",
+          "17.60",
+          "53.8"
+        ],
+        [
+          "Potency retention 90%",
+          "90%",
+          "-",
+          "-",
+          "15.84",
+          "48.4"
+        ],
+        [
+          "Potency retention 70%",
+          "70%",
+          "-",
+          "-",
+          "12.32",
+          "37.7"
+        ],
+        [
+          "Potency retention 50%",
+          "50%",
+          "-",
+          "-",
+          "8.80",
+          "26.9"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; pressure assumes no venting, leakage, dissolution, or wall expansion."
+    }
+  ],
+  "title": "The Hiss Is Not the Assay: Opened Peroxide Bottle Decay and Oxygen Venting"
+}
