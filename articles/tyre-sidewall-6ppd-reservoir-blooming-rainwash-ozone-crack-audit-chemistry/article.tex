@@ -1,0 +1,301 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-2N2eafQXeMJ2
+% Published: 30 December 2026, 09:35 UTC (GMT) (2026-12-30T09:35:29Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Spent Shield: 6PPD Reservoir, Blooming, and Rain Loss in a Sun-Hardened Tyre Sidewall},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={tyre sidewall, 6PPD antiozonant, ozone cracking, additive blooming, rubber ageing, 6PPD-quinone}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Spent Shield: 6PPD Reservoir, Blooming, and Rain Loss in a Sun-Hardened Tyre Sidewall\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 30 December 2026, 09:35 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT307 · Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this article is to audit how a sun-exposed tyre sidewall spends its antiozonant protection. The method is a declared invented composite scenario: one 0.19 square metre sidewall with a 2 millimetre outer compound layer containing 1.0 percent 6PPD by mass, assessed by reservoir inventory, surface-film mass, ozone deposition flux, diffusion length, and rain removal. The result shows a reservoir of about 4.4 grams against a ready film of only about 19 milligrams. Central ozone exposure can consume about 2.2 milligrams per day, while diffusion can replenish the film from a millimetre-scale skin over days to weeks. The conclusion is that hardening and checking record a race among supply, ozone demand, heat, wax behaviour, and sudden washing loss, so appearance alone cannot report remaining protection. Shade, correct pressure, and gentle cleaning slow the spending of a finite chemical account. The framework separates what is stored, what can arrive, and what is lost, so that a brown bloom, a clean wash, or a hard surface is never mistaken for a complete measurement of the protection that remains inside the rubber.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} tyre sidewall, 6PPD antiozonant, ozone cracking, additive blooming, rubber ageing, 6PPD-quinone}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-2N2eafQXeMJ2} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/tyre-sidewall-6ppd-reservoir-blooming-rainwash-ozone-crack-audit-chemistry/})\\[3pt]
+\textbf{Published:} 30 December 2026, 09:35 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Spent Shield: 6PPD Reservoir, Blooming, and Rain Loss in a Sun-Hardened Tyre Sidewall. Dragonfly Journal of Chemistry. Published 30 December 2026, 09:35 UTC (GMT). \texttt{Dragonfly-2N2eafQXeMJ2}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A tyre sidewall that has hardened and cracked in strong sun is often read as a simple story about ultraviolet light. Sunlight does matter, because it heats the rubber, drives photo-oxidation, and accelerates every diffusion step in the compound. Yet the cracks that run around a parked tyre also record a quieter chemical budget. A protective additive was spent at the surface, molecule by molecule, while more of it travelled outward from inside the rubber.
+
+That additive is commonly 6PPD, a p-phenylenediamine antiozonant used because diene rubbers contain carbon-carbon double bonds. Ozone attacks those double bonds and cleaves polymer chains, especially where the sidewall is held under strain. Reviews of rubber degradation place 6PPD and related antidegradants at the centre of protection against oxygen, ozone, heat, and flex fatigue \cite{ref1}. Protection is therefore not a permanent property of the rubber. It is a consumable defence.
+
+Ozone ageing experiments show why the surface deserves separate attention from the bulk. Natural rubber compounds with and without antiozonants can differ sharply in visible cracking after controlled ozone exposure \cite{ref2}. The damaged layer may remain shallow while the article already looks old and feels hard. A durometer reading, a photograph, or a crack count samples that shallow layer. None of them directly reports how much protective chemical remains underneath.
+
+The chemistry of 6PPD explains both its value and its cost. Computational work shows that reaction with ozone is not an accidental side path for this molecule \cite{ref3}. Ozonation pathways lead through oxidised intermediates toward 6PPD-quinone, linking antiozonant function to transformation products. A molecule that saves a double bond by reacting first is necessarily transformed. The sidewall is protected by sacrifice, and sacrifice creates a ledger that must eventually be balanced.
+
+The novel contribution of this article is a new framework that audits sidewall ageing as three coupled accounts. The first account is the reservoir of 6PPD stored in a thin outer compound layer. The second account is transport, meaning diffusion and blooming that replenish the surface after reaction, washing, or abrasion. The third account is loss, meaning ozone consumption, rain removal, heat-driven oxidation, and conversion into products that no longer protect.
+
+The declared scenario is invented and composite. It represents one exposed outer sidewall of a passenger tyre parked outdoors in a hot, sunny climate. The exposed area is 0.19 square metres, and the chemically active outer layer is taken as 2 millimetres thick. No tyre was cut, extracted, aged, washed, or measured for this article. Every number follows from stated geometry, stated composition, and stated sensitivity ranges.
+
+Three questions organise the audit. How large is the 6PPD reservoir compared with the thin film that actually meets ozone? How quickly can diffusion replace surface molecules after a hot day or a rain event? And how much ozone must arrive before consumption becomes a material fraction of the reservoir? The answers separate a tyre that merely looks brown from a tyre whose protective account is nearly empty.
+
+The catalogue theme is tyre rubber hardening after years under strong sun. Earlier angles usually emphasise ozone crack depth or hardness change alone. This article follows the protective molecule instead of the crack. Hardening and cracking are treated as late entries in a budget that began at manufacture. The central claim is modest but consequential: appearance cannot be interpreted until reservoir, transport, and loss are placed on the same page.
+
+A parked car makes the budget visible in slow motion. The tyre that faces afternoon sun heats, cools, is rained on, and is washed, while its shaded partner follows a gentler schedule. Both tyres may share age, mileage, and manufacture date. Their sidewalls can still tell different stories because chemical exposure is directional. Reading age from the calendar alone ignores where the tyre stood and which face met the weather.
+
+The audit also refuses a false choice between safety and environment. A durable tyre delays replacement and the material burden that replacement carries. A tyre that sheds its protective chemistry quickly into runoff exports a different burden. Both outcomes pass through the same surface film. Understanding that film is therefore useful to owners, formulators, inspectors, and regulators at once, even though each group asks a different question of it.
+
+\section{Theoretical Background}
+Tyre sidewall compounds are built from unsaturated elastomers such as natural rubber, polybutadiene, and styrene-butadiene rubber. Their double bonds give elasticity and allow sulfur vulcanisation, but they also provide reactive sites for ozone. Ozone adds to a double bond, forms unstable ozonide intermediates, and leaves carbonyl products after chain cleavage. Reviews describe this sequence as the chemical root of ozone cracking in strained diene rubber \cite{ref1}. Each cleavage shortens a network strand at the surface.
+
+Strain converts surface chemistry into visible cracks. An unstressed rubber surface can form a thin ozonised layer that partly slows further attack. A stretched surface opens that layer and exposes fresh double bonds at the crack tip. Cracks then grow roughly perpendicular to the principal strain, which is why sidewall checking follows the flexing pattern. Experimental ozone ageing confirms that protection and strain history must be reported together \cite{ref2}.
+
+Hardening is related but not identical to cracking. Heat and oxygen can create additional crosslinks, consume mobile oils, and raise modulus near the surface. Chain scission can soften some regions while oxidative crosslinking hardens others. Carbon black, filler networking, and loss of processing oil further change the feel of the compound. A hard sidewall is therefore evidence of ageing, not a unique diagnosis. The same hardness can arise from different mixtures of scission, crosslinking, and additive loss.
+
+6PPD protects first by kinetic scavenging. It reacts with ozone faster than the rubber double bonds do, so ozone is intercepted before it cleaves the polymer. It can also form reaction-product films that hinder further ozone arrival. Computational studies support direct interaction between ozone and the aromatic system of 6PPD \cite{ref3}. That mechanism matters for the audit because scavenging is stoichiometric in spirit. Protection consumes protector, even when a film extends the benefit.
+
+The molecule must reach the surface to do that work. Chemical additives migrate in rubber by diffusion down concentration gradients and by blooming when solubility limits are exceeded \cite{ref4}. Migration is sometimes treated as a defect because it stains or changes appearance. For antiozonants and waxes, migration is the delivery system. A perfectly immobile antiozonant locked in the bulk would leave the outer nanometres undefended.
+
+Solubility sets the terms of delivery. Only dissolved 6PPD diffuses readily, while undissolved material can act as a reserve that dissolves as the dissolved fraction falls. Temperature raises both solubility and diffusivity, so a hot afternoon can move additive faster than a cool night. Seasonal migration studies in natural rubber show that antiozonant arrival at the surface depends on season and on wax \cite{ref5}. The sidewall therefore has weather-dependent plumbing, not a fixed leak rate.
+
+Wax provides a second, physical defence. Hydrocarbon wax blooms to the surface and crystallises as a film that slows ozone access to double bonds. Migration of wax to rubber surfaces has been studied as a function of compound and temperature \cite{ref6}. A continuous wax film is most useful when the tyre is parked and not flexing. Driving flexes and cracks the wax layer, after which chemical antiozonant becomes more important.
+
+Wax and 6PPD can cooperate or interfere. Wax can reduce ozone flux and spare 6PPD, extending the reservoir. Wax can also carry or redistribute staining antidegradants, changing how quickly they reach and leave the surface. Work on tyre sidewall formulations found that wax oil content correlated with antidegradant migration and degradation during ozone ageing \cite{ref7}. Formulation is thus a coupled transport problem. Adding more of one protector does not guarantee a longer-lived surface.
+
+Rain introduces a loss term that dry ozone tests can miss. A bloomed film sits exactly where water runs, splashes, and evaporates. Some surface material can dissolve, some can detach with wax crystals, and some reaction products are more water-mobile than the parent additive. Washing does not need to extract the bulk to matter. It only needs to remove the thin inventory that was ready to intercept the next ozone dose.
+
+Abrasion and cleaning act similarly. Kerb rubbing, brushes, detergents, and tyre dressings can strip or redistribute the protective film. A dressing may restore black appearance while removing brown oxidised products that signalled active protection. Conversely, a brown or grey bloom can look like damage while still containing useful antiozonant. Appearance and protection can move in opposite directions. That ambiguity is why a mass ledger is preferable to a colour judgement.
+
+Heat changes every rate in the ledger. Diffusion follows an Arrhenius-like temperature dependence over modest ranges. Ozone reaction, oxidation, and wax solubility also rise with temperature, though not by identical factors. A black sidewall in sun can be far hotter than the surrounding air. The same tyre parked in shade, or turned so the other sidewall faces the sun, ages under a different chemical schedule. Exposure history is part of the material state.
+
+Ultraviolet light adds a parallel surface reaction. Photons break bonds, generate radicals, and oxidise the outer layer, while ozone attacks double bonds without needing light. The two processes share products and can weaken the same skin. Attributing every crack to ultraviolet exposure therefore undercounts ozone, and attributing every crack to ozone undercounts heat and light. The audit isolates the 6PPD account without claiming that it is the only ageing account.
+
+Oxygen ageing reaches deeper than ozone ageing. Oxygen diffuses into rubber and supports radical oxidation through a thicker layer, especially at elevated temperature. Antioxidant functions of p-phenylenediamines help interrupt those radical chains \cite{ref1}. The same reservoir can thus be spent by bulk oxidation as well as surface ozonation. A tyre used hot and underinflated may consume protection internally before the sidewall shows dramatic checking.
+
+Flex fatigue opens and closes microscopic pathways. Each revolution strains the sidewall, moves cracks, and can pump air and water into surface defects. Fresh rubber exposed at a crack tip needs fresh antiozonant delivery. If diffusion is slower than crack opening, local protection fails even while the average reservoir remains large. Average composition is therefore a weak guarantee. The race is local, between crack-tip exposure and molecular arrival.
+
+Modern screening work treats kinetic scavenging as a measurable molecular property rather than a slogan. Laboratory and computational probes can rank antidegradants by how effectively they intercept ozone \cite{ref8}. Such ranking is necessary for finding replacements for 6PPD. It is not sufficient for predicting a parked tyre, because ranking omits reservoir size, wax, rain, strain, and years of temperature cycling. A faster scavenger that migrates poorly or washes away may protect less in service.
+
+The transformation products deserve the same ledger discipline as the parent molecule. Ozonation of 6PPD produces a family of products rather than a single clean endpoint \cite{ref3}. Some products remain in the film, some enter wear particles, and some can leach into water. Environmental concern does not change the sidewall arithmetic, but it changes the meaning of loss. Material that leaves the tyre has not vanished. It has moved to road, soil, or runoff.
+
+Carbon black complicates the surface picture in a useful way. It reinforces the compound, screens ultraviolet light, and adsorbs some additives and reaction products. Adsorption can slow migration by holding molecules that would otherwise diffuse freely. It can also create local reservoirs near filler aggregates. The effective diffusivity in a filled sidewall is thus lower and patchier than in gum rubber. Scenario diffusion coefficients must span a wide range for that reason \cite{ref4}.
+
+Processing oils play a double role as well. Oil plasticises the compound, aids mixing, and can carry soluble additives toward the surface. As oil migrates, evaporates, or is extracted, the surface can harden and additive transport can change. A compound that blooms generously when new may deliver more slowly after years of oil loss. Reservoir composition ages together with the polymer. Counting only the initial 6PPD loading misses that coupled drift.
+
+Cure state sets the network through which everything moves. Crosslink density affects swelling, diffusion, modulus, and crack growth. Overcure can consume antidegradant and embrittle the network before service begins. Undercure can leave a softer network that cracks and wears differently. Two tyres with identical nominal recipes can therefore age at different rates. Manufacturing history is written into transport coefficients that no label reports \cite{ref1}.
+
+The sidewall is also a layered article, not a homogeneous slab. Adjacent compounds in the shoulder, bead area, and inner liner have different recipes and additive levels. Molecules can migrate across those internal interfaces as well as to the outer surface. A neighbouring layer may donate protection or act as a sink. The 2 millimetre active layer in this scenario is an accounting boundary. Real boundaries are permeable, and that permeability can extend or shorten sidewall life.
+
+\section{Approach}
+The method is a declared invented composite scenario built for calculation rather than observation. One outer sidewall presents 0.19 square metres to sun, air, and rain. The active outer compound layer is 2 millimetres thick, with density 1,150 kilograms per cubic metre. Selection criteria were chosen to match a plausible passenger tyre while keeping the arithmetic transparent. The sample is a calculation unit, not a statistical sample of tyres in service.
+
+The first step is a reservoir inventory. The layer volume is area multiplied by thickness, giving 0.38 litre of compound. At the stated density, compound mass is about 0.44 kilogram. The central case sets 6PPD at 1.0 percent by mass, inside the broad formulation range reported for standard compounds \cite{ref3}. That gives about 4.4 grams of 6PPD, or about 16 millimoles using a molar mass of 268 grams per mole.
+
+The second step sizes the surface film that the reservoir must maintain. Equivalent pure-film thicknesses of 10 and 100 nanometres are evaluated over the same area. Those films contain about 1.9 and 19 milligrams of material at unit density. The protocol treats them as accounting equivalents, not as claims that the real film is pure or uniform. Wax, oxidised products, carbon black exposure, and roughness all make the real surface patchier.
+
+Literature selection favoured sources that identify a mechanism, a migration behaviour, or a transformation pathway. Degradation reviews and ozone-ageing experiments anchor cracking and protection \cite{ref1}\cite{ref2}. Molecular ozonation and scavenging studies anchor consumption chemistry \cite{ref3}\cite{ref8}. Migration and wax studies anchor delivery to the surface \cite{ref4}\cite{ref5}\cite{ref6}\cite{ref7}. No source supplies the invented tyre, and none is treated as a measurement of it.
+
+The third step estimates ozone arrival. Ozone concentrations of 20, 40, and 80 parts per billion span clean to polluted warm-day conditions. A deposition velocity converts air concentration into surface flux. Values from 0.01 to 0.10 centimetres per second are used as scenario bounds, with 0.03 as the central case. The analysis assumes, as an upper-bound accounting device, that arriving ozone can consume 6PPD in a one-to-one molar ratio.
+
+The fourth step estimates replenishment by diffusion. Diffusion coefficients of ten to the minus thirteen, minus twelve, and minus eleven square metres per second span slow to fast additive movement. A diffusion length, the square root of diffusivity multiplied by time, is evaluated for one day, thirty days, and one year. This step does not solve the full concentration profile. It tests whether molecules from the 2 millimetre layer can plausibly reach the surface on service timescales.
+
+Rain loss is modelled as removal of surface inventory rather than bulk extraction. Events that remove 10, 50, or 90 percent of a 19 milligram equivalent film are compared with the reservoir. A separate check asks how much product could dissolve in one litre of runoff. That check uses reported aqueous behaviour of 6PPD-quinone only as a scale, introduced later in the discussion. The source term for the sidewall remains the stated film mass.
+
+Decision criteria were set before interpreting the cases. Annual ozone consumption above 5 percent of the reservoir is treated as material. A diffusion length above 0.5 millimetre in thirty days is treated as useful replenishment. A single rain loss above 1 percent of the reservoir is treated as more than cosmetic. These thresholds are conventions of this scenario, not regulatory limits or tyre retirement rules.
+
+A sensitivity grid completes the method. Reservoir loading varies from 0.5 to 1.5 percent by mass. Layer thickness varies from 1 to 4 millimetres, and exposed area from 0.10 to 0.30 square metres. Ozone, deposition velocity, diffusivity, and film thickness vary as stated above. If the central conclusion required one exact tyre in one exact climate, it would be fragile. A robust conclusion should survive the grid while its timing changes.
+
+Discriminating checks are also specified, because a useful audit should say what evidence would change it. Solvent extraction with chromatography can measure remaining 6PPD and products by depth. Surface spectroscopy can separate wax bloom from oxidised antidegradant. Controlled ozone exposure can measure crack initiation at known strain. Rain simulation can collect what washing removes. Each check constrains a different account, so the protocol states which term it measures before any verdict is proposed.
+
+Exposure time is treated as a variable rather than assumed to be continuous. Central ozone consumption is also evaluated at one quarter and one half of continuous exposure. Those fractions represent garaging, shade, seasonal variation, and time spent rolling rather than parked. The comparison prevents an upper-bound flux from being read as a typical fate. It also shows how much behaviour change would be needed to make the loss term small.
+
+Uncertainty is reported as ranges because several inputs are known only to an order of magnitude. Deposition velocity and diffusivity dominate that uncertainty. Reservoir mass is comparatively secure once geometry and loading are stated. The protocol therefore ranks conclusions by robustness. Scale separation between grams and milligrams is robust. Exact year of reservoir exhaustion is not, and the article does not claim it.
+
+\section{Development and Discussion}
+The first result is the separation of scales between reservoir and film. The central reservoir holds about 4.4 grams of 6PPD in the outer 2 millimetres of one sidewall. A 100 nanometre equivalent surface film holds only about 19 milligrams. The reservoir is therefore roughly 230 times the film inventory. A tyre can lose its visible bloom many times without exhausting the bulk, provided diffusion keeps delivering replacement molecules.
+
+That ratio cuts both ways. It explains why a sidewall can recover protection after washing or a hot spell. It also explains why surface appearance is a poor gauge of remaining life. A fresh-looking film may sit over a depleted layer if the last molecules have just bloomed. A dull, brown surface may sit over a healthy reservoir that is still supplying the front. The evidence shows that inventory and appearance must be measured separately.
+
+Loading sensitivity changes the reservoir linearly. At 0.5 percent by mass, the same layer holds about 2.2 grams of 6PPD. At 1.5 percent, it holds about 6.6 grams. Doubling layer thickness to 4 millimetres doubles those values again, if composition is uniform. Real sidewalls are not uniform, and adjacent compounds can donate or absorb additive. The scenario result is therefore a scale, not a promise for any branded tyre.
+
+Ozone arrival is the second result, and it is large enough to matter. At 40 parts per billion, air contains about 1.6 micromoles of ozone per cubic metre. With the central deposition velocity, flux to the sidewall is about 8 micromoles per day. One-to-one consumption would spend about 2.2 milligrams of 6PPD per day. Over a year of continuous exposure, that is about 0.79 gram, or 18 percent of the central reservoir.
+
+The sensitivity range is wide, which is itself a finding. At 20 parts per billion and slow deposition, annual consumption falls to about 0.13 gram. At 80 parts per billion and fast deposition, it rises to about 5.3 grams, exceeding the central reservoir. Real tyres move between shade, garage, road, and sun, so continuous exposure overstates many cases. The calculation demonstrates that environment can change the answer from negligible to decisive.
+
+Not every ozone molecule that reaches the sidewall necessarily reacts with 6PPD. Wax can block arrival, rubber double bonds can react first at defects, and reaction-product films can slow transport. The one-to-one assumption is an upper-bound ledger for antiozonant demand. Its value lies in showing the size of the threat. If even a fraction of arriving ozone is intercepted by 6PPD, annual consumption remains a visible percentage of a gram-scale reservoir.
+
+Diffusion can plausibly keep pace in the central case. With diffusivity of ten to the minus twelve square metres per second, the thirty-day diffusion length is about 1.6 millimetres. That reaches through most of the stated active layer. The slow case gives about 0.51 millimetre in thirty days, still useful for surface repair. The fast case gives about 5.1 millimetres, beyond the layer, meaning neighbouring compound joins the reservoir.
+
+Daily replenishment is more constrained. The central diffusivity gives a one-day diffusion length near 0.29 millimetre. Molecules already within that skin can replace a film lost yesterday. Molecules 2 millimetres deep cannot arrive overnight. A sequence of hot, high-ozone days followed by rain can therefore create a temporary surface deficit. The reservoir is adequate on average while the surface is briefly undefended. Timing, not only totals, controls crack initiation.
+
+Temperature strengthens both sides of the race. Warm rubber diffuses additive faster and dissolves more of it. Warm air and sunlight also favour ozone formation, oxidation, and wax softening. Seasonal migration evidence warns against treating delivery as constant through the year \cite{ref5}. A summer month can spend and move more protection than a winter month. Calendar age alone is thus a crude exposure metric for a parked tyre.
+
+Rain loss looks small against the reservoir but large against the film. Removing half of a 19 milligram film takes about 9.5 milligrams. That is only about 0.22 percent of the central reservoir. Repeated weekly for a year, however, the same loss totals about 0.49 gram before any ozone consumption. Rain matters by repetition and by timing. It strips the ready inventory just before the next sunny, ozonised day.
+
+Washing with detergent or aggressive brushing can exceed rain loss. It can remove wax crystals and oxidised film that rain would leave behind. The sidewall may look cleaner and blacker immediately afterwards. Chemically, it may be closer to bare rubber than before the wash. Gentle cleaning preserves more of the protective skin. Cosmetic care and chemical protection are not always aligned, a finding with practical consequences for stored vehicles.
+
+Wax changes the loss terms rather than abolishing them. A continuous wax film can cut ozone arrival and spare 6PPD during parking. Flexing cracks that film, and heat can dissolve wax back into the compound. Wax composition also affects antidegradant migration, as sidewall formulation work shows \cite{ref7}. The best parked-tyre defence may therefore be wax-rich, while the best rolling defence needs rapid chemical scavenging. One formulation must serve both states.
+
+Hardening enters the ledger as a competing symptom. Oxidative crosslinking and oil loss can raise surface modulus while 6PPD still remains. Chain scission from ozonation can weaken the same skin and open cracks. A hard but uncracked sidewall may be heat-aged more than ozone-aged. A softer but checked sidewall may have suffered strain plus ozone. The audit result is that hardness should trigger investigation, not serve as the investigation.
+
+Parked orientation creates unequal ageing on one vehicle. The sun-facing sidewall receives more heat, ultraviolet light, and often higher ozone exposure. The shaded sidewall keeps a cooler reservoir and a more stable wax film. Rotating tyres or turning the vehicle can redistribute exposure, but it cannot refund spent 6PPD. Unequal checking between sides is therefore expected. It is evidence of exposure geometry, not proof that one tyre was defective.
+
+Underinflation and overload raise the strain term. Greater sidewall flex opens wax films and ozone cracks more often. Heat builds faster, diffusion and oxidation accelerate, and crack tips expose fresh rubber. The same reservoir then faces a larger daily demand. Pressure maintenance is chemical protection as well as mechanical safety. A ledger that ignores inflation misses one of the few variables an owner controls every week.
+
+Transformation products convert private protection into public release. Heterogeneous ozonation studies show that 6PPD in tyre material forms multiple products, including 6PPD-quinone at measurable molar yield \cite{ref9}. Longer ozonation work identifies further products and finds them in roadway-impacted samples \cite{ref10}. The sidewall film is thus a small chemical reactor. Its output leaves by rain, wear, and cleaning, even when the tyre itself remains in place.
+
+Leaching scale makes the rain term concrete. 6PPD-quinone has aqueous solubility near 38 milligrams per litre and can leach readily from tyre wear particles \cite{ref11}. One litre of runoff could therefore carry milligrams of product without approaching saturation. That does not prove that one sidewall releases that amount in one storm. It shows that solubility is not the bottleneck. Surface inventory and contact time are the bottlenecks.
+
+The ecological stakes were established by the identification of 6PPD-quinone as a toxicant in urban stormwater \cite{ref12}. That finding should not be used to frighten owners into premature tyre disposal. It should change how protection is valued. Every gram of antiozonant spent safely inside a long-lived tyre differs from a gram washed quickly from a neglected surface. Durability and release are linked through the same molecular budget.
+
+Replacement chemistry must pass more tests than scavenging speed. A candidate must dissolve enough, diffuse at the right rate, survive vulcanisation, avoid staining failures, and form benign products. Screening probes help rank ozone interception \cite{ref8}. The present ledger adds service criteria: reservoir lifetime, rain retention, wax compatibility, and crack-tip delivery. A replacement that wins in solution but blooms too fast could fail the sidewall. A slower molecule with a larger safe reservoir could win in service.
+
+Storage advice follows directly from the three accounts. Shade lowers temperature, ultraviolet dose, and ozone formation near the tyre. Covers can help if they do not trap heat or moisture against the sidewall. Correct pressure reduces strain and flex heating. Gentle washing preserves film, while harsh solvents should be avoided. None of these measures creates new 6PPD. They slow the rate at which the existing account is spent.
+
+Inspection should look for pattern, not only presence, of cracks. Fine checking confined to the outer skin differs from deep cracks reaching cord or exposing fabric. Cracks near the bead, shoulder, or a bulge carry different mechanical meaning. Age, pressure history, sun orientation, and remaining tread belong in the same record. The audit does not set a retirement threshold. It explains why a single photograph cannot set one responsibly.
+
+The main limitation is that deposition velocity, diffusivity, and film thickness are scenario inputs. Real compounds differ in polymer blend, filler, oil, wax, cure, and antidegradant package. Ozone concentration varies by hour, season, altitude, and nearby traffic. Rain contact on a vertical sidewall is uneven. Those limits affect timing and exact percentages, not the direction of the result. Gram-scale reservoirs and milligram-scale films are robust across the sensitivity grid.
+
+A numerical summary shows the hierarchy. One sidewall layer holds grams of protector, while its ready film holds milligrams. Central ozone exposure can spend a few milligrams per day. Diffusion can replace that film from a millimetre-scale skin over days to weeks. Rain can remove the film in minutes. Ageing is therefore a race among slow supply, steady chemical demand, and sudden surface loss.
+
+A common counterargument is that blooming proves the tyre is still protected. Bloom proves only that material reached the surface at some time. It does not prove how much remains below, whether the film is active 6PPD or spent products, or whether wax is continuous. The opposite counterargument, that brown bloom proves failure, is equally weak. Colour is a clue to chemistry, not a measurement of the account.
+
+Another counterargument treats ozone as too dilute to matter. Parts per billion sound negligible until flux is multiplied by area and years. The central case spends about a fifth of the reservoir in a year of continuous exposure. Even if real exposure is a quarter of that, the loss remains material over a tyre life. Dilute reactants dominate when time is long and the defender is finite. That is the chemical lesson of the hardened sidewall.
+
+Garaging changes the arithmetic more than any cosmetic product. At one quarter of continuous central exposure, annual ozone-driven use falls from 0.79 gram to about 0.20 gram. That is under 5 percent of the central reservoir per year. Shade outdoors gives part of the same benefit by lowering temperature and ultraviolet dose. The cheapest antiozonant is the ozone and heat that never reach the sidewall.
+
+Rolling service redistributes the problem. A moving tyre flexes its wax film and exposes fresh surface, but it also warms the compound and speeds diffusion. Tread wear removes material from the contact patch, while the sidewall mostly flexes without wearing away. Sidewall protection therefore depends on migration for years, with little renewal by abrasion. That distinguishes the sidewall from tread, where wear continually exposes new compound.
+
+Spare tyres deserve special suspicion in this ledger. A spare may have full tread and an old, spent sidewall after years in a hot boot or under a vehicle. Mileage records say almost nothing about its ozone, heat, and pressure history. The reservoir account can be depleted while the tyre looks unused. Age and storage conditions, not tread depth, are the relevant evidence for such a tyre.
+
+Tyre dressings sit at the boundary between protection and appearance. Some dressings add a barrier or ultraviolet screen. Others use solvents that extract wax and antidegradant from the surface. A glossy result immediately after application cannot distinguish those cases. The ledger asks what the dressing removes, what it deposits, and how long either effect lasts. Without those answers, shine is not evidence of chemical care.
+
+Fleet and rental vehicles show the value of records. Rotation history, parking orientation, pressure checks, and washing practice can explain why identical tyres age differently. Without records, every cracked sidewall becomes an anecdote about brand quality. With records, exposure can be separated from formulation. That separation is the practical form of the framework proposed here. It turns blame into variables that can be managed.
+
+Recycling and retreading inherit the same account. Ground rubber from aged tyres carries remaining additives and transformation products into new products. Casings considered for retreading need sidewall integrity that surface chemistry partly determines. A depleted, checked casing is a poorer candidate than its tread history suggests. End-of-life decisions therefore benefit from the same reservoir thinking. Protection spent during service shapes options after service.
+
+\section{Conclusion}
+A sun-hardened tyre sidewall records a spent and replenished protective budget. In the declared scenario, one outer layer holds about 4.4 grams of 6PPD. Its ready surface film holds only milligrams, yet that film intercepts ozone before double bonds are cleaved \cite{ref1}\cite{ref3}. Protection succeeds by sacrifice, so every successful day reduces the account.
+
+Transport decides whether the reservoir can defend the surface in time. Diffusion over thirty days can draw on a millimetre-scale skin in the central case. Wax can spare antiozonant while parked, but flexing, heat, washing, and rain can strip the film \cite{ref4}\cite{ref6}\cite{ref7}. A large average reservoir does not guarantee a defended crack tip.
+
+Loss decides how long the budget lasts. Central ozone exposure spends about 2.2 milligrams per day under the stated upper-bound assumption. Repeated rain removal of half a film can add a comparable annual loss. Shade, correct pressure, gentle cleaning, and reduced storage strain all slow the spending. None of them refunds molecules already transformed.
+
+For formulation, the target is balanced delivery rather than maximum bloom. Enough solubility and diffusivity must reach the surface, without wasting the reservoir to rain and abrasion. Replacement antiozonants should be judged by scavenging, migration, retention, and product safety together \cite{ref8}\cite{ref9}. A molecule that protects the tyre but creates a harmful wash-off product has moved the problem, not solved it.
+
+For owners and inspectors, appearance should start questions rather than end them. Brown bloom, grey wax, hardness, and fine checking each carry partial information. Depth of cracks, exposure history, pressure history, and age must be read together. Deep or structural damage belongs to qualified tyre inspection, not to a chemical audit. The ledger explains ageing; it does not certify roadworthiness.
+
+The practical rule can be stated in one sentence. Protect the film, slow the ozone and heat dose, and never mistake a clean black surface for a full reservoir. That rule costs shade, pressure checks, and gentler washing rather than new chemistry. It also respects the environmental lesson that spent protection can enter runoff \cite{ref11}\cite{ref12}. A sidewall kept chemically supplied remains flexible longer; a sidewall whose account is empty hardens, checks, and tells the story in cracks.
+
+Manufacturers can make the ledger easier to read. Reporting antiozonant type, wax system, and storage guidance in plain language would help owners protect the film they cannot see. Replacement chemistry should be announced with migration and wash-off evidence, not only with scavenging rankings \cite{ref8}. Transparency would let durability claims be tested against exposure, rather than against appearance on the day of sale.
+
+The sidewall finally teaches a general materials lesson. Many protective systems work because a finite additive travels to a surface and is consumed there. Paints, lubricants, and stabilised plastics share that structure. Judging them by initial composition alone misses transport and loss. The tyre is simply an honest example, because its spent shield eventually becomes visible as hardness and cracks \cite{ref2}.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented scenario: 6PPD reservoir, surface film, and diffusion replenishment for one tyre sidewall. Source: Declared invented composite scenario computed in this article; no tyre was measured.}\begin{tabularx}{\linewidth}{>{\hsize=1.222\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X>{\hsize=0.926\hsize\raggedright\arraybackslash}X}\toprule Quantity & Slow or low case & Central case & Fast or high case \\ Compound layer mass (kg) & 0.44 & 0.44 & 0.44 \\ 6PPD reservoir (g) & 2.2 at 0.5 percent & 4.4 at 1.0 percent & 6.6 at 1.5 percent \\ Equivalent film mass (mg) & 1.9 at 10 nm & 19 at 100 nm & 19 at 100 nm \\ 30-day diffusion length (mm) & 0.51 & 1.6 & 5.1 \\ One-day diffusion length (mm) & 0.093 & 0.29 & 0.93 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented scenario: ozone-driven 6PPD consumption and rain film loss for one sidewall. Source: Declared invented composite scenario computed in this article; one-to-one ozone consumption is an upper-bound accounting assumption.}\begin{tabularx}{\linewidth}{>{\hsize=1.146\hsize\raggedright\arraybackslash}X>{\hsize=0.913\hsize\raggedright\arraybackslash}X>{\hsize=1.116\hsize\raggedright\arraybackslash}X>{\hsize=0.913\hsize\raggedright\arraybackslash}X>{\hsize=0.913\hsize\raggedright\arraybackslash}X}\toprule Case & Ozone (ppb) & Deposition velocity (cm/s) & 6PPD use (mg/day) & Annual use (g) \\ Low & 20 & 0.01 & 0.36 & 0.13 \\ Central & 40 & 0.03 & 2.2 & 0.79 \\ High & 80 & 0.10 & 14 & 5.3 \\ Half-film rain loss, weekly & not applicable & not applicable & 1.4 average & 0.49 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Exposed sidewall area = 0.19 m2; active layer thickness = 0.002 m\end{equation}
+\begin{equation}Layer volume = 0.19 x 0.002 = 0.00038 m3 = 0.38 L\end{equation}
+\begin{equation}Compound mass = 0.00038 x 1150 = 0.437 kg\end{equation}
+\begin{equation}6PPD reservoir at 1.0 percent = 0.010 x 437 g = 4.37 g\end{equation}
+\begin{equation}6PPD amount = 4.37 / 268 = 0.0163 mol = 16.3 mmol\end{equation}
+\begin{equation}Film mass at 100 nm = 0.19 x 1e-7 x 1000 = 1.9e-5 kg = 19 mg\end{equation}
+\begin{equation}Film mass at 10 nm = 1.9 mg; reservoir to film ratio at 100 nm is about 230\end{equation}
+\begin{equation}Ozone at 40 ppb = 41 x 40e-9 = 1.64e-6 mol/m3\end{equation}
+\begin{equation}Central ozone flux = 1.64e-6 x 3e-4 x 0.19 x 86400 = 8.1e-6 mol/day\end{equation}
+\begin{equation}Central 6PPD use = 8.1 micromol/day x 268 g/mol = 2.2 mg/day\end{equation}
+\begin{equation}Central annual use = 2.2 x 365 = 0.79 g/year, about 18 percent of reservoir\end{equation}
+\begin{equation}Diffusion length = sqrt(D x t)\end{equation}
+\begin{equation}At D = 1e-12 m2/s, 30-day length = sqrt(1e-12 x 2.592e6) = 1.6 mm\end{equation}
+\begin{equation}At D = 1e-13 m2/s, 30-day length = 0.51 mm; at 1e-11 m2/s, 5.1 mm\end{equation}
+\begin{equation}Half-film rain loss = 9.5 mg; weekly for one year = 0.49 g\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or identifiable personal data were involved; the tyre sidewall forms a declared invented composite scenario.
+\paragraph{Funding} No external funding was received for this work.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no tyre was cut, extracted, aged, washed or measured.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Datta, R. N.; Huntink, N. M.; Datta, S.; Talma, A. G. (2007). Rubber vulcanizates degradation and stabilization. \textit{Rubber Chemistry and Technology}. \url{https://doi.org/10.5254/1.3548174}
+\bibitem{ref2} Treib, C.; Loos, K.; Johlitz, M.; Lion, A. (2022). Ozone ageing: experimental methods on pristine and protected natural rubber. \textit{Continuum Mechanics and Thermodynamics}. \url{https://doi.org/10.1007/s00161-022-01148-x}
+\bibitem{ref3} Rossomme, E.; Hart-Cooper, W. M.; Orts, W. J.; McMahan, C. M.; Head-Gordon, M. (2023). Computational Studies of Rubber Ozonation Explain the Effectiveness of 6PPD as an Antidegradant and the Mechanism of Its Quinone Formation. \textit{Environmental Science \& Technology}. \url{https://doi.org/10.1021/acs.est.2c08717}
+\bibitem{ref4} Ignatz-Hoover, F.; To, B. H.; Datta, R. N.; De Hoog, A. J.; Huntink, N. M.; Talma, A. G. (2003). Chemical additives migration in rubber. \textit{Rubber Chemistry and Technology}. \url{https://doi.org/10.5254/1.3547765}
+\bibitem{ref5} Choi, S.-S. (1999). Migration behaviors of antiozonants to the surface in NR vulcanizates, depending on the season: The effect of wax. \textit{Journal of Applied Polymer Science}. \url{https://doi.org/10.1002/(SICI)1097-4628(19990321)71:12%3C1987::AID-APP8%3E3.0.CO;2-B}
+\bibitem{ref6} Choi, S.-S. (1999). Migration behaviors of wax to surface in rubber vulcanizates. \textit{Journal of Applied Polymer Science}. \url{https://doi.org/10.1002/(SICI)1097-4628(19990923)73:13%3C2587::AID-APP5%3E3.0.CO;2-G}
+\bibitem{ref7} Sharj-Sharifi, M.; Taghvaei-Ganjali, S.; Motiee, F. (2020). The effect of protecting waxes on staining antidegradant performance in tyre sidewall formulation. \textit{Journal of Rubber Research}. \url{https://doi.org/10.1007/s42464-020-00042-y}
+\bibitem{ref8} Rossomme, E. C.; Dong, C.; McMahan, C. M. (2024). Efficient computational and experimental probes for kinetic scavenging in rubber antiozonants. \textit{ACS Applied Polymer Materials}. \url{https://doi.org/10.1021/acsapm.4c03060}
+\bibitem{ref9} Hu, X.; Zhao, H. N.; Tian, Z.; Peter, K. T.; Dodd, M. C.; Kolodziej, E. P. (2022). Transformation Product Formation upon Heterogeneous Ozonation of the Tire Rubber Antioxidant 6PPD (N-(1,3-dimethylbutyl)-N'-phenyl-p-phenylenediamine). \textit{Environmental Science \& Technology Letters}. \url{https://doi.org/10.1021/acs.estlett.2c00187}
+\bibitem{ref10} Zhao, H. N.; Hu, X.; Tian, Z.; Gonzalez, M.; Rideout, C. A.; Peter, K. T.; Dodd, M. C.; Kolodziej, E. P. (2023). Transformation Products of Tire Rubber Antioxidant 6PPD in Heterogeneous Gas-Phase Ozonation: Identification and Environmental Occurrence. \textit{Environmental Science \& Technology}. \url{https://doi.org/10.1021/acs.est.2c08690}
+\bibitem{ref11} Hu, X.; Zhao, H. N.; Tian, Z.; Peter, K. T.; Dodd, M. C.; Kolodziej, E. P. (2023). Chemical characteristics, leaching, and stability of the ubiquitous tire rubber-derived toxicant 6PPD-quinone. \textit{Environmental Science: Processes \& Impacts}. \url{https://doi.org/10.1039/D3EM00047H}
+\bibitem{ref12} Tian, Z.; Zhao, H.; Peter, K. T.; Gonzalez, M.; Wetzel, J.; Wu, C.; Hu, X.; Prat, J.; Mudrock, E.; Hettinger, R.; Cortina, A. E.; Biswas, R. G.; Kock, F. V. C.; Soong, R.; Jenne, A.; Du, B.; Hou, F.; He, H.; Lundeen, R.; Gilbreath, A.; Sutton, R.; Scholz, N. L.; Davis, J. W.; Dodd, M. C.; Simpson, A.; McIntyre, J. K.; Kolodziej, E. P. (2021). A ubiquitous tire rubber-derived chemical induces acute mortality in coho salmon. \textit{Science}. \url{https://doi.org/10.1126/science.abd6951}
+\end{thebibliography}
+\end{document}
