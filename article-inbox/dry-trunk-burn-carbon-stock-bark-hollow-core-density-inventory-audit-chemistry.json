@@ -1,0 +1,277 @@
+{
+  "abstract": "A dry trunk measured over its bark is not a solid cylinder of average wood. The objective of this article is to audit how bark, a hollow core, decayed density and carbon fraction change its pre-burn carbon stock. The method uses a declared invented composite trunk, 10 m long and 0.60 m in diameter over bark. A naive solid-cylinder inventory is compared with a partitioned wood, bark and hollow-core inventory. One-variable probes then test bark thickness, hollow size, density, carbon fraction, taper and moisture confusion. The results show 918.9 kg of carbon in the naive inventory and 600.8 kg after partitioning. The corrected stock is therefore 34.6 percent lower, before any combustion completeness is applied. Density and hollow diameter move the answer more than bark thickness alone. The contribution of this novel and original audit is a transparent correction ladder for one trunk. Its new approach separates stock estimation from emission estimation instead of merging both into one factor. The conclusion is therefore that a burn claim needs an inventory boundary, a density basis and a hollow check. Without those three records, a precise carbon dioxide figure can be precise only in appearance.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all trunk dimensions, densities, carbon fractions and probe values are invented declared composite teaching constructions, and no trunk was measured, cut or burned.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Naive volume: pi x 0.30^2 x 10 = 2.827 cubic metres; naive carbon = 2.827 x 650 x 0.50 = 918.9 kg",
+    "Bark shell volume: pi x (0.30^2 - 0.27^2) x 10 = 0.537 cubic metres; bark carbon = 0.537 x 350 x 0.44 = 82.7 kg",
+    "Hollow volume: pi x 0.10^2 x 6 = 0.189 cubic metres; solid wood volume = 2.290 - 0.189 = 2.102 cubic metres",
+    "Partitioned carbon: 2.102 x 520 x 0.474 + 82.7 = 518.0 + 82.7 = 600.8 kg",
+    "Stock reduction: 100 x (918.9 - 600.8) / 918.9 = 34.6 percent before any combustion completeness",
+    "Complete-oxidation potential: 600.8 x 44/12 = 2202.8 kg CO2, an upper bound rather than an emission estimate"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "dry trunk carbon stock",
+    "bark thickness",
+    "hollow core",
+    "wood density",
+    "carbon fraction",
+    "biomass burning inventory"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:56:09Z",
+  "references": [
+    {
+      "authors": "Kauffman, J. B.; Cummings, D. L.; Ward, D. E.; Babbitt, R.",
+      "database": "springer",
+      "source": "Oecologia, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Fire in the Brazilian Amazon: Biomass, nutrient pools, and losses in slashed primary forests",
+      "url": "https://link.springer.com/",
+      "year": 1995
+    },
+    {
+      "authors": "van der Werf, G. R.; Randerson, J. T.; Giglio, L.; van Leeuwen, T. T.; Chen, Y.; Rogers, B. M.; Mu, M.; van Marle, M. J. E.; Morton, D. C.; Collatz, G. J.; Yokelson, R. J.; Kasibhatla, P. S.",
+      "database": "copernicus",
+      "source": "Earth System Science Data, Copernicus",
+      "source_site": "https://essd.copernicus.org/",
+      "title": "Global fire emissions estimates during 1997-2016",
+      "url": "https://doi.org/10.5194/essd-9-697-2017",
+      "year": 2017
+    },
+    {
+      "authors": "Intergovernmental Panel on Climate Change",
+      "database": "ipcc",
+      "source": "IPCC National Greenhouse Gas Inventories Programme",
+      "source_site": "https://www.ipcc-nggip.iges.or.jp/",
+      "title": "2019 Refinement to the 2006 IPCC Guidelines for National Greenhouse Gas Inventories, Volume 4: Agriculture, Forestry and Other Land Use",
+      "url": "https://www.ipcc-nggip.iges.or.jp/public/2019rf/pdf/1_Volume1/19R_V1_Ch01_Introduction.pdf",
+      "year": 2019
+    },
+    {
+      "authors": "Chave, J.; Rejou-Mechain, M.; Burquez, A.; Chidumayo, E.; Colgan, M. S.; Delitti, W. B. C.; Duque, A.; Eid, T.; Fearnside, P. M.; Goodman, R. C.; Henry, M.; Martinez-Yrizar, A.; Mugasha, W. A.; Muller-Landau, H. C.; Mencuccini, M.; Nelson, B. W.; Ngomanda, A.; Nogueira, E. M.; Ortiz-Malavassi, E.; Pelissier, R.; Ploton, P.; Ryan, C. M.; Saldarriaga, J. G.; Vieilledent, G.",
+      "database": "wiley",
+      "source": "Global Change Biology, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Improved allometric models to estimate the aboveground biomass of tropical trees",
+      "url": "https://doi.org/10.1111/gcb.12629",
+      "year": 2014
+    },
+    {
+      "authors": "Nogueira, E. M.; Nelson, B. W.; Fearnside, P. M.",
+      "database": "elsevier",
+      "source": "Forest Ecology and Management, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Volume and biomass of trees in central Amazonia: Influence of irregularly shaped and hollow trunks",
+      "url": "https://doi.org/10.1016/j.foreco.2006.02.004",
+      "year": 2006
+    },
+    {
+      "authors": "Neumann, M.; Lawes, M. J.",
+      "database": "pmc",
+      "source": "Methods in Ecology and Evolution, Wiley",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Quantifying carbon in tree bark: The importance of bark morphology and tree size",
+      "url": "https://doi.org/10.1111/2041-210X.13546",
+      "year": 2021
+    },
+    {
+      "authors": "Martin, A. R.; Thomas, S. C.",
+      "database": "plos",
+      "source": "PLoS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "A reassessment of carbon content in tropical trees",
+      "url": "https://doi.org/10.1371/journal.pone.0023533",
+      "year": 2011
+    },
+    {
+      "authors": "Thomas, S. C.; Martin, A. R.",
+      "database": "mdpi",
+      "source": "Forests, MDPI",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Carbon content of tree tissues: A synthesis",
+      "url": "https://doi.org/10.3390/f3020332",
+      "year": 2012
+    },
+    {
+      "authors": "Moreira, A. B.; Gregoire, T. G.; do Couto, H. T. Z.",
+      "database": "springer-open",
+      "source": "Forest Ecosystems, Springer Nature",
+      "source_site": "https://link.springer.com/",
+      "title": "Wood density and carbon concentration of coarse woody debris in native forests, Brazil",
+      "url": "https://doi.org/10.1186/s40663-019-0177-z",
+      "year": 2019
+    },
+    {
+      "authors": "Chao, K.-J.; Chen, Y.-S.; Song, G.-Z. M.; Chang, Y.-M.; Sheue, C.-R.; Phillips, O. L.; Hsieh, C.-F.",
+      "database": "elsevier-foreco",
+      "source": "Forest Ecology and Management, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Carbon concentration declines with decay class in tropical forest woody debris",
+      "url": "https://doi.org/10.1016/j.foreco.2017.01.020",
+      "year": 2017
+    },
+    {
+      "authors": "Andreae, M. O.; Merlet, P.",
+      "database": "agu",
+      "source": "Global Biogeochemical Cycles, AGU",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/",
+      "title": "Emission of trace gases and aerosols from biomass burning",
+      "url": "https://doi.org/10.1029/2000GB001382",
+      "year": 2001
+    },
+    {
+      "authors": "Guild, L. S.; Kauffman, J. B.; Ellingson, L. J.; Cummings, D. L.; Castro, E. A.; Babbitt, R. E.; Ward, D. E.",
+      "database": "agu-jgr",
+      "source": "Journal of Geophysical Research: Atmospheres, AGU",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/",
+      "title": "Dynamics associated with total aboveground biomass, C, nutrient pools, and biomass burning of primary forest and pasture in Rondonia, Brazil during SCAR-B",
+      "url": "https://doi.org/10.1029/98JD00523",
+      "year": 1998
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fallen dry trunk looks deceptively easy to inventory. A tape gives one diameter, a second tape gives one length, and geometry appears to finish the job. The trunk then becomes a cylinder in a spreadsheet. A density converts that cylinder into dry mass. A carbon fraction converts dry mass into stored carbon. Finally, the ratio 44/12 converts carbon into a potential carbon dioxide mass. Each step is chemically reasonable when its input describes the same material. The audit problem begins when the inputs quietly describe different materials. Diameter over bark describes wood plus bark plus fissure air. A textbook density may describe sound wood of another species. A generic carbon fraction may describe living stem wood, not decayed dead wood. A hollow centre contains no wood at all, yet the cylinder formula fills it completely. Multiplying those mismatched terms produces a number with many digits and weak meaning.\n\nThe setting matters because coarse dry wood can dominate the fuel left before a burn. Kauffman and colleagues found coarse wood debris to be the dominant fuel component in slashed Amazonian primary forest, while less than half of that coarse fraction was consumed [1]. That single observation separates two questions that public claims often merge. How much carbon was present before ignition? How much of that carbon actually left during the fire? This article audits only the first question. It treats complete oxidation as an upper-bound conversion, never as a measured emission. Global fire inventories likewise multiply burned area, fuel consumption and emission factors as distinct terms rather than as one inseparable constant [2]. Keeping the terms distinct is not pedantry. It is the only way to locate which term carries the error when two estimates disagree.\n\nInventory guidance also separates carbon pools and asks for documented methods, consistent boundaries and quality checks [3]. A single trunk is far below the scale of a national inventory, but the same discipline scales down usefully. The boundary can be one named trunk segment. The pool can be its wood and attached bark. The excluded pools can be roots, branches, litter, soil and neighbouring trunks. Once those choices are declared, another analyst can reproduce the arithmetic. Without them, even correct arithmetic cannot be audited. A reader cannot tell whether bark was included, whether density was oven-dry, or whether a hollow was ignored. The disagreement then looks like a dispute about fire, when it is really a dispute about bookkeeping.\n\nThe contribution claimed here is deliberately narrow. This novel audit does not estimate a regional emission, a fire behaviour outcome or a climate benefit. Its original element is a correction ladder applied to one declared trunk, with every correction priced separately in kilograms of carbon. The new approach is to partition the cylinder before applying chemistry, so that bark, solid wood and void never share one density. That ordering matters. Chemistry cannot repair a volume that was assigned to the wrong material. A better carbon fraction applied to a fictitious solid core still counts carbon in empty space. Conversely, a perfect volume multiplied by a sound-wood density still overstates a decayed trunk. The ladder shows which repair buys the most accuracy first.\n\nThree habits make the naive estimate attractive. First, diameter over bark is the easiest field measurement to obtain. Second, one density and one carbon fraction are easy to copy from a table. Third, the cylinder formula rewards the analyst with an exact-looking volume. None of those habits is foolish in isolation. They become misleading only when their combined result is reported without the assumptions travelling beside it. A school demonstration, a community burn plan and a carbon-credit claim need different levels of proof. The same trunk number cannot serve all three purposes unchanged. This article therefore reports a central corrected value, one-variable probes and a deliberately wide low-to-high envelope. The envelope is not a confidence interval. It is a warning about how far declared choices can move the stock.\n\nThe trunk used here is invented, and that status is stated rather than hidden. No forest was visited, no trunk was cut and no burn was observed. The value of an invented composite is control. Every input can be changed one at a time while the others stay fixed. Real field data rarely allow such clean isolation, because species, decay, moisture and shape vary together. The audit can therefore rank sensitivities without pretending to describe a real stand. Readers who need a field estimate must replace each declared input with a measured one. The structure, however, transfers directly. Measure over bark, estimate bark thickness, probe for hollowness, assign decay-appropriate density, and only then apply a carbon fraction.\n\nThe argument proceeds in four moves. The theoretical background explains why bark, hollowness, decay and carbon fraction are separate chemical and physical terms. The approach defines the naive inventory, the partitioned inventory and the sensitivity probes. The development section prices each correction and tests common confusions, including taper and wet mass. The conclusion states the minimum record that should accompany any pre-burn stock claim for dry trunks. Throughout, carbon stock and carbon emission remain different quantities. That distinction is the thread holding the audit together.\nOne further distinction protects the whole argument from misreading. Correcting a stock downward does not make burning harmless, and it does not make a forest carbon-neutral. It makes the accounting honest about how much carbon a particular trunk held. Smoke, particulate matter, soil heating, seedling mortality and habitat loss remain real harms outside this inventory boundary. A smaller stock number must never be quoted as permission to burn. Equally, a larger naive number must never be quoted to frighten or to sell. Both misuses exploit the same weakness, which is a number detached from its record. The audit exists to keep number and record attached.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Biomass allometry begins with measurable dimensions, but diameter alone never determines mass. Chave and colleagues showed that trunk diameter, height and wood specific gravity together predict tropical tree biomass far better than diameter in isolation [4]. Their result carries a simple lesson for a fallen trunk. Geometry supplies volume, while wood density supplies the mass hidden inside that volume. Two trunks with identical outer dimensions can hold very different dry masses. A dense, sound trunk and a light, decayed trunk share a tape measurement but not a carbon stock. Any method that uses diameter without a defensible density has silently chosen a species and a decay state. The choice may be acceptable for a rough classroom estimate. It is not acceptable when the resulting carbon figure is quoted to the nearest kilogram.\n\nShape is the next hidden choice. Nogueira, Nelson and Fearnside quantified how irregular and hollow trunks in central Amazonia bias conventional basal-area and bole-volume estimates [5]. A tape around an irregular bole converts a non-circular cross-section into the area of a circle with the same perimeter. That conversion generally overstates area, because a circle encloses the maximum area for a given perimeter. Hollowness adds a second, independent overstatement. The outer tape cannot see the missing core, so the cylinder formula assigns wood to air. In their Amazonian analysis the hollow contribution to stand-level volume error was smaller than the irregular-shape contribution [5]. That stand-level average must not be misread as a per-trunk guarantee. One strongly hollow trunk can carry a large individual error even when a whole stand averages out.\n\nBark deserves its own compartment for both physical and chemical reasons. Neumann and Lawes emphasise that bark is a substantial share of above-ground biomass, yet diameter is usually measured over bark while density and carbon content are borrowed from wood [6]. Hardwood bark density can be far below wood density, and fissured bark includes vacant space inside the tape perimeter [6]. Treating the bark shell as sound wood therefore overstates its mass twice over. The shell volume is partly air in fissures, and the solid part is lighter than wood. Bark also differs chemically, with more extractives and mineral ash than stem wood. Its carbon fraction should not be assumed identical to the wood fraction without evidence. Partitioning bark is thus not a refinement for specialists. For a thick-barked dry trunk it is a first-order correction.\n\nCarbon fraction is a chemical measurement, not a universal constant of trees. Martin and Thomas measured stem wood from 59 Panamanian rainforest species and found a mean carbon content of 47.4 percent, significantly below the widely assumed 50 percent [7]. Species values ranged roughly from 41.9 to 51.6 percent in that study [7]. Using 50 percent for every trunk therefore builds a systematic upward bias into many tropical estimates. The bias is modest beside a large hollow or a wrong density, but it is not random noise. It pushes every trunk in the same direction. Systematic errors are the dangerous kind in an inventory, because averaging many trunks does not cancel them. A correction ladder must price this term separately so readers can see its true, smaller size.\n\nA broader synthesis confirms that tissue identity matters. Thomas and Martin reviewed carbon content across tree tissues and found wide variation among species and systematic differences between conifers and angiosperms [8]. Bark, branch and root carbon contents correlate with stem wood values, but they are not copies of them [8]. That finding supports the partitioned structure used here. Wood and bark each receive their own density and carbon fraction. The values remain declared assumptions in this invented scenario. Their separation, however, mirrors how the underlying chemistry is actually organised. A single blended fraction would hide which tissue drives the result.\n\nDead wood adds decay, and decay attacks density before it attacks carbon concentration. Moreira, Gregoire and do Couto measured coarse woody debris in Brazilian seasonal forest and Cerrado and found wood density falling as decay class increased [9]. Their mean carbon concentrations stayed near 49.8 and 49.6 percent in the two areas, close to the conventional 50 percent [9]. That pairing is instructive. A decayed trunk can lose much of its mass per unit volume while the remaining material keeps a similar carbon share. Analysts who correct only the carbon fraction therefore miss the larger decay effect. The mass term, not the chemistry term, carries most of the decay signal in that Brazilian evidence.\n\nOther tropical evidence warns against turning that pattern into a new universal rule. Chao and colleagues found both density and carbon concentration declining with decay class in two Taiwanese tropical forests [10]. In their most decayed class, mean carbon concentration fell to about one fifth of dry mass [10]. The contrast with the Brazilian result is scientifically useful rather than embarrassing. Decay pathways, species mixtures, soil contact and climate differ between sites. A responsible audit therefore treats carbon fraction as a probe with a range, not as a constant borrowed from one forest. The central scenario below uses a moderate wood fraction, and the probes show what a lower fraction would do.\n\nMoisture is a separate confounder that masquerades as mass. A trunk weighed wet, or assigned a green density, includes water that contains no carbon. Drying basis must match the density basis, or water is silently converted into carbon. This error is common when firewood weights, fresh biomass tables and oven-dry carbon fractions are mixed. The chemistry is unforgiving on this point. Only dry matter carries the carbon fraction, and only carbon converts to carbon dioxide by 44/12. Water contributes mass, heat demand during burning and steam, but no carbon atoms. An inventory that cannot state its moisture basis cannot state its carbon stock.\n\nTaper completes the geometric picture. Real trunks narrow along their length, so a cylinder built on the thick-end diameter overstates volume. A frustum using both end diameters is the minimum honest shape for a tapered segment. Elliptical cross-sections create a related bias when one diameter is treated as a circle. These shape corrections can rival the bark correction in size. They are tested here as probes rather than folded into the central value. That choice keeps the central comparison clean. The naive and partitioned inventories share the same outer cylinder, so their difference isolates material partitioning alone. Shape error is then priced separately, where a reader can judge it on its own."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared-scenario audit, and its protocol has five steps. First, the naive inventory is computed exactly as a hurried analyst might compute it. Second, the same trunk is partitioned into bark shell, solid wood and hollow void. Third, each partition receives its own density and carbon fraction. Fourth, a correction ladder prices every change in sequence. Fifth, one-variable sensitivity probes test how fragile the corrected value is. This procedure is an analysis protocol, not a field sampling design. No sample was collected, and no measurement was taken from a real trunk. The data are the declared inputs listed in this section, chosen to be plausible and arithmetically transparent.\n\nThe invented trunk segment is 10 m long. Its diameter over bark is 0.60 m, treated as constant in the central comparison. Bark thickness is declared as 0.03 m on each side, giving a wood diameter of 0.54 m. A hollow core of 0.20 m diameter runs through 6 m of the length. The remaining 4 m of core is solid. These dimensions describe a large, partly hollow dry trunk of the kind that dominates coarse fuel. They are not presented as averages for any forest. Their role is to make every correction visible at a readable scale.\n\nThe naive calculation uses one density and one carbon fraction for the whole cylinder. Density is set at 650 kg per cubic metre, representing sound wood. Carbon fraction is set at 0.50, the conventional generic value. Volume follows the cylinder formula with radius 0.30 m. Dry mass is volume multiplied by density. Carbon stock is dry mass multiplied by the carbon fraction. Potential carbon dioxide is carbon stock multiplied by 44/12, the molar-mass ratio for complete oxidation. That final conversion is an upper bound on release, not a prediction. Emission factors for actual burning belong to a different calculation, of the kind compiled by Andreae and Merlet for biomass-burning species [11].\n\nThe partitioned calculation changes the material assignment before changing any chemistry. Bark shell volume is the outer cylinder minus the wood cylinder. Hollow volume is subtracted from the wood cylinder over its declared 6 m length. Solid wood receives a decayed dry density of 520 kg per cubic metre. Bark receives a dry density of 350 kg per cubic metre, reflecting its lighter, fissured structure [6]. Wood carbon fraction is set at 0.474, matching the tropical mean reported by Martin and Thomas [7]. Bark carbon fraction is declared at 0.44, below the wood value. Each compartment then contributes mass and carbon separately, and the contributions are summed.\n\nThe correction ladder applies the changes in a fixed order so that each step has a price. Step one separates bark and assigns it bark density and bark carbon fraction. Step two removes the hollow core from the wood volume. Step three replaces sound-wood density with decayed density. Step four replaces the generic carbon fraction with the measured tropical mean. The order is declared because ladder prices depend slightly on sequence. A different order would redistribute a few kilograms among steps without changing the final total. Reporting the order is part of the method, since an undeclared order hides that redistribution.\n\nSensitivity analysis then probes one input at a time around the corrected value. Bark thickness varies from 0.02 to 0.04 m. Hollow diameter varies from 0.10 to 0.30 m at the same 6 m length. Wood density varies from 420 to 620 kg per cubic metre. Wood carbon fraction varies from 0.42 to 0.50. Two structural probes follow. A frustum with end diameters of 0.60 and 0.44 m tests taper against the cylinder. A wet-mass probe multiplies corrected carbon by 1.25, simulating water mistaken for dry matter. A fissure probe removes one quarter of bark volume as air. Finally, low and high envelopes combine several unfavourable or favourable inputs at once.\n\nUncertainty language is kept strict throughout the analysis. The probes are sensitivity calculations, not statistical confidence intervals. No probability is attached to any input value. The low-to-high envelope is a declared scenario range, useful for judging whether a claim survives hostile assumptions. Calculation checks include unit consistency, compartment volumes summing to the outer cylinder, and carbon never exceeding dry mass. The inventory boundary excludes branches, roots, litter, soil carbon and all other trunks. Combustion completeness, charcoal retention and non-carbon-dioxide gases are excluded by design. Those exclusions follow the pool-separation discipline of inventory guidance [3] and the allometric caution that dimensions need density to become mass [4]. A reader who needs emissions must add a combustion term afterwards, with its own evidence.\nReproducibility is checked by recomputing every compartment from the declared inputs alone. A second analyst given length, diameters, bark thickness, hollow size, densities and fractions should reach 600.8 kg without further information. Any input that cannot be written in one line is treated as missing rather than assumed. Rounding is applied only at reporting, never inside the compartment multiplication. Volumes are reported to three decimal places and masses to one decimal place. Percentages are computed from unrounded values. These conventions keep the audit trail stable when readers repeat the calculation with a hand calculator.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The naive inventory gives a volume of 2.827 cubic metres for the declared trunk. At 650 kg per cubic metre, dry mass becomes 1837.8 kg. At a carbon fraction of 0.50, carbon stock becomes 918.9 kg. Complete oxidation of that carbon would yield 3369.4 kg of carbon dioxide. Those four numbers form the claim that a hurried report might publish. They are arithmetically correct and materially wrong. The cylinder includes a bark shell priced as sound wood. It includes a hollow core priced as solid wood. It assigns sound density to decayed material. It applies a generic carbon fraction above the measured tropical mean. Each defect inflates the stock, and all four push in the same direction.\n\nPartitioning changes the picture compartment by compartment. The wood cylinder inside the bark holds 2.290 cubic metres. The bark shell therefore holds 0.537 cubic metres, about 19 percent of outer volume. The hollow core removes 0.189 cubic metres from the wood. Solid wood volume is thus 2.102 cubic metres. At the decayed density of 520 kg per cubic metre, solid wood mass is 1092.9 kg. Bark at 350 kg per cubic metre contributes 188.0 kg. Total dry mass is 1280.9 kg, which is 30.3 percent below the naive mass. Wood carbon at a fraction of 0.474 is 518.0 kg. Bark carbon at 0.44 is 82.7 kg. Total corrected carbon stock is 600.8 kg, fully 34.6 percent below the naive figure. Its complete-oxidation potential is 2202.8 kg of carbon dioxide, or 1166.6 kg less than the naive potential.\n\nThe correction ladder shows where the 318.2 kg of phantom carbon was hiding. Separating bark and pricing it as bark removes 91.9 kg of carbon. Removing the hollow core removes a further 61.3 kg. Replacing sound density with decayed density removes 136.6 kg, the largest single step. Replacing the generic carbon fraction with 0.474 removes the final 28.4 kg. The ranking carries a practical message for field effort. Checking decay state and density buys more accuracy than refining the carbon fraction. Probing for hollowness buys more than either bark refinement or fraction refinement alone. A team with one extra hour should spend it on density and hollowness, not on a third decimal place for carbon content.\n\nBark thickness probes confirm that bark matters but does not dominate. Thinning bark to 0.02 m raises corrected carbon to 616.7 kg. Thickening bark to 0.04 m lowers it to 585.4 kg. The full swing is about 31 kg, near 5 percent of the corrected stock. That is worth recording, especially for thick-barked species, but it cannot explain a one-third discrepancy. The fissure probe tells a similar story. Removing one quarter of bark volume as air lowers carbon to 580.1 kg. Fissured bark therefore deserves a void allowance, as Neumann and Lawes argue [6], yet even a generous allowance moves the total modestly. Bark errors are real, bounded and secondary in this scenario.\n\nHollow size is a stronger lever. A narrow 0.10 m core raises corrected carbon to 635.6 kg. A wide 0.30 m core lowers it to 542.7 kg. The swing approaches 93 kg, about 15 percent of the corrected stock. Unlike bark thickness, hollowness is hard to judge from outside the trunk. A sounding hammer, an increment core or a cut end can reveal it, but a tape measure cannot. This asymmetry between importance and visibility is exactly why hollowness belongs in the minimum record. An inventory that never checked for a hollow core has not measured its largest geometric risk. The Amazonian evidence that hollowness averages modestly across a stand [5] offers no protection for a single-trunk claim.\n\nDensity is the strongest single lever tested. At 420 kg per cubic metre, corrected carbon falls to 501.1 kg. At 620 kg per cubic metre, it rises to 700.4 kg. That swing of nearly 200 kg exceeds every other one-variable probe. It reflects the decay evidence directly, since density falls as coarse woody debris decays [9]. Species identity feeds the same lever, because sound densities differ widely among tropical trees [4]. A borrowed density is therefore the most consequential borrowed number in the whole calculation. Analysts should report its source, its moisture basis and the decay class it represents. A density without those three companions is an opinion wearing a unit.\n\nCarbon fraction probes are smaller but systematic. At 0.42, corrected carbon falls to 541.7 kg. At the generic 0.50, it rises to 629.2 kg. The swing is about 87 kg, driven mostly by the low end. The central value of 0.474 sits between those probes, anchored to measured tropical wood [7]. Tissue synthesis supports treating bark separately from wood [8], and decay studies disagree on how far the fraction falls [9][10]. That disagreement justifies the probe range rather than a false precision. What the fraction probe cannot do is rescue the naive inventory. Even at 0.50, the partitioned stock stays far below 918.9 kg. Geometry and density errors dominate chemistry errors here.\n\nStructural probes expose two further traps. If the trunk tapers from 0.60 m to 0.44 m, frustum volume is 2.140 cubic metres instead of 2.827. The cylinder overstates tapered volume by about 32 percent relative to the frustum. A naive carbon figure built on the thick end alone would still reach 695.7 kg before any material correction. Taper is therefore not a cosmetic detail. Measuring both ends costs one extra tape reading and removes a first-order bias. The wet-mass probe is equally blunt. Mistaking wet mass for dry mass at 25 percent added water inflates corrected carbon to 751.0 kg. That single basis error erases almost half of the partitioning correction. Moisture basis belongs in every trunk record, beside diameter and length.\n\nCombining hostile and favourable inputs widens the envelope dramatically. The low envelope, with thick bark, a wide long hollow, low density and low carbon fraction, gives 359.3 kg of carbon. The high envelope, with thin bark, a narrow short hollow, high density and generic fraction, gives 822.3 kg. Even the high envelope stays below the naive 918.9 kg. That result is the audit in miniature. The naive figure is not a central estimate with symmetric error. It sits above the entire declared plausible range, because every naive assumption errs upward. Reporting it as the stock would mislead even a reader who accepts wide uncertainty.\n\nScaling clarifies the stakes without changing the logic. One hundred identical declared trunks would carry 91.9 tonnes of carbon under the naive inventory. The partitioned inventory gives 60.1 tonnes for the same hundred trunks. The phantom difference is 31.8 tonnes of carbon, before combustion is even considered. Field programmes that inventory many trunks with naive assumptions accumulate that bias trunk by trunk. Averaging does not rescue them, because the errors share a sign. Only better compartment records break the accumulation.\n\nThe boundary between stock and emission must survive all of this arithmetic. Guild and colleagues measured Amazonian slash fires consuming roughly half of pre-fire above-ground biomass, with coarse wood burning incompletely [12]. A corrected stock of 600.8 kg therefore does not mean 600.8 kg of carbon reaches the atmosphere. Charcoal, unburned wood and ash retain part of it, while carbon monoxide and methane carry part of the released share. Emission-factor compilations exist precisely to handle that released share [11]. Folding combustion into the stock number, or stock into an emission factor, destroys the audit trail for both. The honest sequence is stock first, combustion fraction second, gas partition third.\n\nSeveral limitations bound these conclusions. The trunk is invented, so its dimensions prove nothing about any real forest. Bark thickness is treated as uniform, although real bark varies around and along a trunk. The hollow is a clean cylinder, although real cavities are irregular and may hold water, soil or animal nests. Density is uniform within each compartment, although decay often grades from surface to centre. Taper and ellipticity are probes, not part of the central value. None of these simplifications rescues the naive inventory. Most of them, if modelled realistically, would widen the gap or widen the envelope. The audit conclusion is therefore conservative in direction, even where its exact percentages are scenario-bound.\nA worked field record shows how little extra effort the partitioned inventory demands. The crew records length, both end diameters over bark, and bark thickness at the two cut faces. A sounding check or a probe at each end records whether a hollow core is present and how wide it appears. Decay class is noted from knife penetration, surface softness and fungal signs, following the spirit of coarse woody debris classification [9]. Density is then chosen for that decay class and species group, with its source written beside the value. Carbon fraction is chosen by tissue, with wood and bark kept apart [7][8]. None of those entries needs a laboratory. Together they convert a tape measurement into an auditable inventory. The record fits on one line of a field notebook, yet it carries every term that the naive cylinder hides.\n\nDecision thresholds make the correction tangible for non-specialists. Suppose a project claims a climate benefit only when avoided stock exceeds 700 kg of carbon per trunk. The naive inventory passes that threshold easily, at 918.9 kg. The partitioned inventory fails it, at 600.8 kg. The high sensitivity envelope passes again, while the low envelope fails by a wide margin. The honest report is therefore not a pass or a fail. It is a statement that the threshold verdict depends on density and hollowness records that must be collected. Thresholds applied to naive stocks manufacture false confidence. Thresholds applied to partitioned stocks with envelopes manufacture a shopping list for better data. The second outcome is the scientifically useful one.\n\nPer-metre figures help crews compare trunks of different lengths without hiding the audit. The naive inventory assigns 91.9 kg of carbon to each metre of this trunk. The partitioned inventory assigns 60.1 kg per metre. The phantom share is 31.8 kg per metre, roughly the carbon in a substantial branch. Quoting per-metre values also exposes diameter dependence, because bark share rises as trunks get thinner [6]. A thin dry stem is proportionally more bark and less wood than a thick one. Applying a thick-trunk correction factor to thin stems would therefore undercorrect them. Partitioning each diameter class separately avoids that transfer error. One universal correction percentage is just the naive habit returning in disguise.\n\nError-sign analysis explains why the naive figure cannot be defended as conservative. In emissions accounting, conservative usually means avoiding overstatement of a benefit or understatement of a release. The naive stock overstates stored carbon, so it overstates any benefit claimed from protecting or not burning the trunk. It also overstates the release attributed to burning it. Both directions of use inherit the same upward bias. A genuinely conservative stock claim would sit near the low end of the partitioned envelope. A genuinely conservative emission claim would need combustion evidence as well [11][12]. Calling the largest available number conservative confuses caution with inflation. The ladder prevents that confusion by showing every upward assumption by name.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The declared trunk carries 600.8 kg of carbon under a partitioned inventory, not the 918.9 kg promised by a solid cylinder. The difference is not a rounding dispute. It is phantom carbon assigned to bark priced as wood, to a hollow core priced as solid, to decayed material priced as sound, and to a generic carbon fraction priced above measurement. Each correction was priced separately, and density proved the largest lever, followed by bark separation, hollowness and carbon fraction. Sensitivity probes showed that no single plausible input restores the naive figure. Even a favourable combined envelope remains below it.\n\nThe contribution of this audit is a minimum record for any pre-burn dry-trunk stock claim. This novel record asks for diameter over bark, bark thickness, a hollow check, density with its decay and moisture basis, and a carbon fraction with its tissue source. The original element is the ordering: partition the material before applying the chemistry. The new approach refuses to let one cylinder, one density and one fraction speak for wood, bark and air at once. That refusal is cheap to implement. It needs a bark gauge or a cut face, a sounding check, both end diameters and honest source labels for borrowed constants [3][6].\n\nStock must also remain distinct from emission in every downstream use. A corrected stock is the carbon present before ignition, while combustion completeness and gas partitioning decide what reaches the atmosphere [1][11][12]. Reports that merge those steps cannot be corrected later, because nobody can tell which step failed. Reports that separate them can be improved term by term as better field data arrive. That separability is the real product of the audit, worth more than any single corrected number.\n\nTherefore, a precise carbon dioxide figure for a dry trunk should be trusted only when its inventory record travels with it. Without bark, hollow, density and fraction records, precision is decoration. With them, even an approximate stock becomes an auditable scientific claim. The tape measure starts the inventory, but it must never be allowed to finish it alone.\nTeachers can use the trunk as a classroom audit exercise without any fire at all. Students first compute the naive cylinder and defend it. They then receive bark, hollow and density records one at a time and revise the stock after each record. The exercise teaches that new evidence should move a number by a priced amount, not by a vague feeling. It also teaches that chemistry begins after material accounting, because a carbon fraction can only act on dry matter that actually exists. Those two lessons transfer to fertiliser bags, fuel tanks, soil cores and every other inventory where a container is mistaken for its contents.\n\nFuture field work could replace each declared input with a measured distribution. Bark thickness, hollow frequency, decay density and tissue carbon fraction all vary by species and site [4][6][9][10]. Measuring those distributions would turn this scenario audit into a stand-level estimator with defensible uncertainty. Until then, the scenario result stands as a directional warning with exact arithmetic. Dry trunks hold less carbon than their outer cylinders promise, and the shortfall is large enough to change decisions.\n"
+    }
+  ],
+  "slug": "dry-trunk-burn-carbon-stock-bark-hollow-core-density-inventory-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented dry-trunk inventories: naive solid cylinder versus partitioned wood, bark and hollow core.",
+      "rows": [
+        [
+          "Inventory",
+          "Volume basis (cubic metres)",
+          "Dry mass (kg)",
+          "Carbon stock (kg)",
+          "Complete-oxidation CO2 potential (kg)"
+        ],
+        [
+          "Naive solid cylinder",
+          "2.827",
+          "1837.8",
+          "918.9",
+          "3369.4"
+        ],
+        [
+          "Solid wood compartment",
+          "2.102",
+          "1092.9",
+          "518.0",
+          "1899.3"
+        ],
+        [
+          "Bark shell compartment",
+          "0.537",
+          "188.0",
+          "82.7",
+          "303.3"
+        ],
+        [
+          "Hollow core void",
+          "0.189",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Partitioned total",
+          "2.827 outer",
+          "1280.9",
+          "600.8",
+          "2202.8"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no trunk was measured or burned."
+    },
+    {
+      "caption": "Correction ladder and one-variable sensitivity probes around the partitioned carbon stock.",
+      "rows": [
+        [
+          "Check",
+          "Declared change",
+          "Carbon stock (kg)",
+          "Audit meaning"
+        ],
+        [
+          "Bark separated and repriced",
+          "Bark at 350 kg per cubic metre and 0.44 carbon",
+          "827.1 after step",
+          "Removes 91.9 kg of phantom carbon"
+        ],
+        [
+          "Hollow core removed",
+          "0.20 m core over 6 m",
+          "765.8 after step",
+          "Removes 61.3 kg of phantom carbon"
+        ],
+        [
+          "Decayed density applied",
+          "520 instead of 650 kg per cubic metre",
+          "629.2 after step",
+          "Largest single correction, 136.6 kg"
+        ],
+        [
+          "Measured carbon fraction",
+          "0.474 instead of 0.50 for wood",
+          "600.8 final",
+          "Removes 28.4 kg, systematic but smaller"
+        ],
+        [
+          "Density probe range",
+          "420 to 620 kg per cubic metre",
+          "501.1 to 700.4",
+          "Strongest one-variable lever"
+        ],
+        [
+          "Hollow probe range",
+          "0.10 to 0.30 m core diameter",
+          "635.6 to 542.7",
+          "Invisible to a tape measure"
+        ],
+        [
+          "Combined envelope",
+          "Hostile to favourable declared inputs",
+          "359.3 to 822.3",
+          "Still below the naive 918.9 kg"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario; ranges are scenario probes, not confidence intervals."
+    }
+  ],
+  "title": "The Hollow Cylinder: A Bark, Hollow-Core and Density Inventory Audit for Carbon Stored in a Dry Trunk Before Burning"
+}
