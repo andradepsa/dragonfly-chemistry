@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this article is to audit osmotic blistering inside a fibreglass roof water tank. The method is a declared invented composite scenario: a 1,000 litre tank with 4.2 square metres of wetted wall, 0.5 millimetre gelcoat, and 4.0 millimetre glass-polyester laminate, assessed by water uptake, diffusion lag, van't Hoff pressure, and hydrolysis solute inventory. The result shows about 269 grams of absorbed water at saturation and about five bar of osmotic pressure from a 0.2 molar pocket at 35 degrees Celsius. That pocket needs only about a milligram of soluble hydrolysis product in a small blister dome. The conclusion is that fresh warm water, ester hydrolysis, voids, and imperfect gelcoat can cooperate locally long before average resin degradation is measurable, so manufacture and repair must control water entry, solute generation, and debonded area together. The audit separates water inventory, solute inventory, and blister force so that a small average uptake is never mistaken for a small local pressure, and a visible dome is never treated as the whole chemical problem inside the laminate wall.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no tank was opened, sampled or measured.",
+    "ethics": "No human participants, animals or identifiable personal data were involved; the fibreglass tank forms a declared invented composite scenario.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Wetted wall area = 4.2 m2; gelcoat = 0.5 mm; laminate = 4.0 mm",
+    "Laminate mass = 4.2 x 0.004 x 1600 = 26.9 kg; gelcoat mass = 4.2 x 0.0005 x 1200 = 2.5 kg",
+    "Resin mass = 0.65 x 26.9 = 17.5 kg; glass mass = 0.35 x 26.9 = 9.4 kg",
+    "Saturation water uptake at 1.0 percent = 0.010 x 26.9 kg = 269 g",
+    "Diffusion lag time = L^2 / (6D)",
+    "Gelcoat lag at D = 5 x 10^-13 m2/s: (0.0005)^2 / (6 x 5 x 10^-13) = 0.96 day",
+    "Laminate lag at D = 5 x 10^-13 m2/s: (0.004)^2 / (6 x 5 x 10^-13) = 62 days",
+    "Osmotic pressure pi = cRT; at 35 C, pi = 25.6 x c bar with c in mol/L",
+    "Pocket 0.2 mol/L: pi = 25.6 x 0.2 = 5.12 bar = 0.512 MPa",
+    "Hydrostatic pressure of 1 m water = 1000 x 9.81 x 1 = 0.098 bar",
+    "Blister force F = pi x A; radius 5 mm and 0.512 MPa gives F = 40 N",
+    "Blister dome volume, radius 5 mm and height 1 mm, is about 0.04 mL",
+    "Solute in dome at 0.2 mol/L = 0.2 x 0.00004 = 8 x 10^-6 mol, about 0.5 mg as ethylene glycol",
+    "Ester inventory = 17.5 kg x 4 mol/kg = 70 mol of ester groups",
+    "Hydrolysis of 0.1 percent of ester groups = 0.070 mol in 0.269 L, about 0.26 mol/L if dispersed",
+    "Arrhenius ratio 40 C / 20 C at Ea = 70 kJ/mol is about 6.3"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "fibreglass water tank",
+    "osmotic blistering",
+    "gelcoat",
+    "polyester hydrolysis",
+    "water diffusion",
+    "glass fibre composite"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:30:39Z",
+  "references": [
+    {
+      "authors": "Funke, W.",
+      "database": "crossref",
+      "source": "Progress in Organic Coatings",
+      "source_site": "https://doi.org/",
+      "title": "Blistering of paint films and filiform corrosion",
+      "url": "https://doi.org/10.1016/0033-0655(81)80014-3",
+      "year": 1981
+    },
+    {
+      "authors": "Lee, S.-B.; Rockett, T. J.; Hoffman, R. D.",
+      "database": "crossref",
+      "source": "Polymer",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Water-induced nucleation of disc cracks in selected thermosets",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/0032386192905274",
+      "year": 1992
+    },
+    {
+      "authors": "Hassanpour, B.; Karbhari, V. M.",
+      "database": "europe pmc",
+      "source": "Polymers",
+      "source_site": "https://doi.org/",
+      "title": "Characteristics and Models of Moisture Uptake in Fiber-Reinforced Composites: A Topical Review",
+      "url": "https://doi.org/10.3390/polym16162265",
+      "year": 2024
+    },
+    {
+      "authors": "Grammatikos, S. A.; Zafari, B.; Evernden, M. C.; Mottram, J. T.; Mitchels, J. M.",
+      "database": "crossref",
+      "source": "Polymer Degradation and Stability",
+      "source_site": "https://doi.org/",
+      "title": "Moisture uptake characteristics of a pultruded fibre reinforced polymer flat sheet subjected to hot/wet aging",
+      "url": "https://doi.org/10.1016/j.polymdegradstab.2015.10.001",
+      "year": 2015
+    },
+    {
+      "authors": "Gu, H.",
+      "database": "crossref",
+      "source": "Materials & Design",
+      "source_site": "https://doi.org/",
+      "title": "Behaviours of glass fibre/unsaturated polyester composites under seawater environment",
+      "url": "https://doi.org/10.1016/j.matdes.2008.06.020",
+      "year": 2009
+    },
+    {
+      "authors": "Visco, A. M.; Brancato, V.; Campo, N.",
+      "database": "crossref",
+      "source": "Journal of Composite Materials",
+      "source_site": "https://doi.org/",
+      "title": "Degradation effects in polyester and vinyl ester resins induced by accelerated aging in seawater",
+      "url": "https://doi.org/10.1177/0021998311428533",
+      "year": 2012
+    },
+    {
+      "authors": "Thomason, J.; Xypolias, G.",
+      "database": "europe pmc",
+      "source": "Polymers",
+      "source_site": "https://doi.org/",
+      "title": "Hydrothermal Ageing of Glass Fibre Reinforced Vinyl Ester Composites: A Review",
+      "url": "https://doi.org/10.3390/polym15040835",
+      "year": 2023
+    },
+    {
+      "authors": "Pączkowski, P.; Puszka, A.; Gawdzik, B.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://doi.org/",
+      "title": "Investigation of Degradation of Composites Based on Unsaturated Polyester Resin and Vinyl Ester Resin",
+      "url": "https://doi.org/10.3390/ma15041286",
+      "year": 2022
+    },
+    {
+      "authors": "Krauklis, A. E.; Gagani, A. I.; Echtermeyer, A. T.",
+      "database": "europe pmc",
+      "source": "Coatings",
+      "source_site": "https://doi.org/",
+      "title": "Long-Term Hydrolytic Degradation of the Sizing-Rich Composite Interphase",
+      "url": "https://doi.org/10.3390/coatings9040263",
+      "year": 2019
+    },
+    {
+      "authors": "Jiang, X.; Kolstein, H.; Bijlaard, F.; Qiang, X.",
+      "database": "crossref",
+      "source": "Composites Part A: Applied Science and Manufacturing",
+      "source_site": "https://doi.org/",
+      "title": "Effects of hygrothermal aging on glass-fibre reinforced polymer laminates and adhesive of FRP composite bridge: Moisture diffusion characteristics",
+      "url": "https://doi.org/10.1016/j.compositesa.2013.11.002",
+      "year": 2014
+    },
+    {
+      "authors": "Yang, S.; Chu, M.; Chen, F.; Fu, M.; Lv, Y.; Xiao, Z.; Feng, N.; Song, Y.; Li, J.",
+      "database": "crossref",
+      "source": "Frontiers in Materials",
+      "source_site": "https://doi.org/",
+      "title": "Effect of Different Environmental Conditions on Durabilities of Polyester- and Vinylester-Based Glass-Fiber-Reinforced Polymer Pultruded Profiles",
+      "url": "https://doi.org/10.3389/fmats.2022.862872",
+      "year": 2022
+    },
+    {
+      "authors": "He, W.; Li, X.; Li, P.; Fang, S.; Ding, A.",
+      "database": "europe pmc",
+      "source": "Polymers",
+      "source_site": "https://doi.org/",
+      "title": "Experimental Investigation on Hygroscopic Aging of Glass Fiber Reinforced Vinylester Resin Composites",
+      "url": "https://doi.org/10.3390/polym14183828",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fibreglass roof tank looks chemically inert because glass itself resists household water. That appearance hides the actual construction. The wall is a composite of glass fibres embedded in a cured polyester resin, usually protected on the wet face by a resin-rich gelcoat. Water does not need to dissolve the tank in order to damage it. Water only needs to enter slowly, collect in a defect, dissolve soluble material there, and then draw in still more water.\n\nThat sequence is osmotic blistering, a mechanism first described systematically for paint films and later recognised in gelcoat-protected laminates. A coating can pass water molecules far more readily than it passes dissolved ions and larger soluble fragments [1]. It therefore behaves as an imperfect semipermeable membrane. If a concentrated solution forms beneath or inside that membrane, water moves toward the concentrated side. The resulting pressure can lift the gelcoat into a dome, crack it, or separate laminate plies.\n\nA roof tank is an instructive case because its water is fresh, warm, and stored for long periods. Marine laminates receive most research attention, yet seawater already has a high external osmotic pressure. Drinking water has very little dissolved salt by comparison. The concentration difference across a gelcoat can therefore be larger in a household tank than beside a boat hull. Sun heating adds a second disadvantage, because diffusion and hydrolysis both accelerate as the stored water and wall warm during the day.\n\nThe soluble material inside a blister need not be present as a visible contaminant on the day of manufacture. It can be generated later by chemistry. Unsaturated polyester contains ester bonds, and water can cleave those bonds into carboxylic acid and alcohol or glycol fragments. Work on polyester and vinyl ester resins exposed to water shows that disc cracks, acidic liquid, and further de-esterification can reinforce one another [2]. A defect that begins as a void can thus become a small chemical reactor that manufactures its own osmotic solute.\n\nThe novel contribution of this article is a new framework that audits blister risk as three coupled inventories. The first inventory is water, expressed as uptake mass and diffusion time through gelcoat and laminate. The second inventory is solute, expressed as the tiny mass of hydrolysis products needed to create a concentrated pocket. The third inventory is force, expressed as osmotic pressure acting over a blister area. Separating those inventories prevents two common errors: assuming that a small water uptake is harmless, and assuming that a large blister requires a large amount of degraded resin.\n\nThe declared scenario is invented and composite. It represents one 1,000 litre roof tank with 4.2 square metres of wetted wall, a 0.5 millimetre gelcoat, and a 4.0 millimetre glass-polyester laminate. The water is fresh, mildly chlorinated only in the ordinary household sense, and cycles between about 20 and 40 degrees Celsius. No tank was opened, sampled, weighed, or measured for this article. Every number follows from stated geometry, stated material fractions, and stated sensitivity ranges.\n\nThree questions organise the audit. How much water can the wall hold at saturation, and how quickly can that water cross the gelcoat and laminate? How little soluble hydrolysis product is required to generate pressures far above the hydrostatic pressure of the stored water? And which manufacturing or maintenance choices interrupt the mechanism before a cosmetic blister becomes delamination? The answers distinguish a sound tank, which may serve for decades, from a defective warm tank in which chemistry and osmosis cooperate.\n\nThe catalogue theme is a fibreglass water tank exposed to sun on a roof. Earlier angles usually emphasise ultraviolet chalking of the outer surface. This article turns the wall around and examines the wet inner face. Ultraviolet light can weaken the outside, but osmotic pressure is generated from inside the laminate. A tank can therefore look acceptable from the roof while blisters grow under water, hidden by the very liquid that drives them.\n\nA household owner usually meets this mechanism as a surprise during cleaning. The tank has held water without leaking, the outer surface may only be chalked, and then domes are found on the inner wall. Nothing dramatic happened on that day. The surprise is an artefact of incubation: diffusion, hydrolysis, and concentration built silently until pressure crossed the adhesion limit. Reading blistering as a sudden event therefore misdates its cause by years. The useful question is not what happened last week, but which defect and which chemistry were present from manufacture and were slowly supplied with warm fresh water."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Unsaturated polyester resin begins as short polyester chains dissolved in styrene. During curing, styrene copolymerises with carbon-carbon double bonds in the polyester, producing a crosslinked network. The cured material is not a bundle of independent plastic chains that can simply melt or dissolve. It is a three-dimensional thermoset. Nevertheless, the network still contains many ester linkages inherited from the original polyester. Those linkages are the chemically vulnerable points during long contact with water.\n\nHydrolysis of an ester bond consumes one water molecule and produces a carboxylic acid group and a hydroxyl group. In a network, the first cleavage may not release a soluble molecule. It may only create a dangling chain end and increase local polarity. Further cleavage near the same region can release glycols, diacid fragments, and short oligomers. Those products are more water soluble than the network from which they came. Hydrolysis therefore changes both mechanical connectivity and osmotic activity at the same time.\n\nAcid formation can make the process autocatalytic. Carboxylic acid groups lower the local pH inside a confined pocket, and acid catalyses further ester hydrolysis. The pocket is not flushed like the tank contents, because the gelcoat restricts exchange. A small volume can consequently become chemically different from the bulk water. Studies of thermosets in water identify hydrolysis at the water-polymer interface as a key step in disc crack and blister formation [2]. Confinement is what turns slow surface chemistry into concentrated internal chemistry.\n\nWater transport into composites is usually described first by Fickian diffusion. Uptake rises approximately with the square root of time, then approaches a saturation plateau. Real glass-fibre composites often depart from that simple pattern. Reviews of moisture uptake emphasise coupled diffusion, polymer relaxation, interfacial transport, microcracking, and chemical deterioration [3]. A single diffusion coefficient is therefore a scenario tool, not a permanent material constant. It is most useful for comparing thicknesses and temperatures, because time scales with the square of distance.\n\nThe gelcoat is the first barrier and also the first suspect. It is resin rich, pigmented, and normally more resistant than the structural laminate beneath it. Isophthalic and neopentyl glycol based gelcoats generally resist water better than simple orthophthalic formulations. Yet gelcoat is thin, can contain pinholes, and can be undercured or overcured. A thickness of 0.5 millimetre delays water; it does not make the laminate waterproof forever. Once water crosses it, the laminate offers fibre interfaces, voids, and resin-rich pockets where liquid can collect.\n\nGlass fibres themselves absorb little water into their bulk, but their interfaces matter greatly. Each fibre carries a sizing layer designed to bond glass to resin, commonly involving silane coupling chemistry. Water reaching that interphase can hydrolyse siloxane bonds and weaken adhesion. Capillary paths can then open along fibres, transporting water faster than diffusion through resin alone. The composite is therefore a network of barriers and shortcuts. Average uptake can remain modest while a local interface becomes wet enough to fail.\n\nVoids are the natural nuclei for blisters. Hand lay-up and spray-up manufacture can trap air bubbles, dry fibre bundles, and resin-rich or resin-poor regions. A void gives incoming water a place to condense as liquid rather than remain dispersed in polymer free volume. It also gives hydrolysis products a reservoir. Without a cavity, osmotic pressure is distributed as swelling stress. With a cavity, pressure acts on a defined circular area and can peel the gelcoat away from the laminate.\n\nDisc cracks provide a second nucleation route. When a water-saturated polyester cools, the polymer can become supersaturated with water, and a separate water phase can nucleate as disc-shaped cracks. Lee, Rockett, and Hoffman reported disc cracks in orthophthalic polyester and vinyl ester, but not in the isophthalic resin they tested [2]. A roof tank experiences daily temperature cycling rather than one laboratory cooling step. Repeated warming, cooling, filling, and partial emptying can repeatedly move the wall toward and away from saturation.\n\nTemperature affects every term in the mechanism. Diffusion coefficients rise with temperature, hydrolysis rates rise, polymer chains relax faster, and osmotic pressure itself rises in proportion to absolute temperature. The last effect is small across household ranges. The kinetic effects are not small. Hygrothermal studies of pultruded glass-fibre polyester show that hot and wet exposure changes uptake, diffusion direction, mass loss, and chemical signatures over hundreds of days [4]. A tank wall at 40 degrees is not merely a warmer version of the same wall at 20 degrees.\n\nFresh water deserves special attention because it maximises the osmotic gradient. Seawater contains roughly 35 grams of salts per litre and has an osmolarity near one osmole per litre. Household water with 300 milligrams per litre of dissolved solids, treated crudely as sodium chloride, is near 0.01 osmole per litre. A blister pocket at 0.2 mole per litre is therefore strongly concentrated relative to tank water. Against seawater, that same pocket would be dilute. Marine intuition can mislead when it is transferred to a freshwater tank without correcting the external concentration.\n\nResin choice changes the rate at which solute is manufactured. Orthophthalic polyester is economical and widely used, but its ester groups are comparatively accessible to water. Isophthalic polyester offers better water and chemical resistance. Vinyl ester has fewer ester groups along the backbone and places many of them near chain ends, which usually improves hydrolytic stability. Comparative ageing work consistently finds vinyl ester more resistant than polyester in seawater, while still showing water uptake and surface change [5][6]. Better resin buys time and lowers solute generation; it does not repeal osmosis.\n\nDegree of cure is as important as resin name. Undercured polyester retains more soluble oligomers, unreacted glycol, catalyst residues, and styrene-rich regions. Those species can supply osmotic solute before any long-term hydrolysis occurs. Excess catalyst, poor mixing, cold moulding conditions, and premature demoulding can all leave a laminate chemically unfinished. Post-curing can reduce extractables and raise glass transition temperature. A blister investigation that asks only which resin was used, without asking how completely it cured, misses half of the chemical story.\n\nFillers and pigments add further soluble or reactive sites. Calcium carbonate filler can react with acidic blister fluid and release calcium ions and carbon dioxide. Pigments and thixotropic additives may carry soluble salts if quality control is poor. Glass fibre sizing, binder in chopped strand mat, and release agents can also contribute extractable material. None of these needs to be present in large quantity. Osmosis is sensitive to concentration inside a microlitre pocket, not to the average composition of a whole tank wall.\n\nThe mechanical response converts chemistry into visible damage. Osmotic pressure acts normal to the gelcoat over the debonded area. Stress concentrates at the blister rim, where bending and peel forces are highest. As the radius grows, total force grows with area, while the rim circumference grows only linearly. A blister can therefore become easier to extend after it reaches a certain size, even if pressure stays constant. Cracking at the rim then admits more water and exposes fresh laminate, closing a positive feedback loop.\n\nPlasticisation complicates the mechanical picture. Absorbed water lowers the glass transition temperature and stiffness of polyester, making gelcoat more able to dome without immediate fracture. That flexibility can hide damage as a smooth blister rather than a crack. Drying can partly reverse plasticisation, but hydrolysis, interfacial debonding, and disc cracks do not reverse. A blister that shrinks when a tank is emptied has not healed. It has only lost the water pressure that made the separation visible.\n\nLong-term composite ageing is therefore best read as a sequence rather than a single event. Water enters, the matrix plasticises, interfaces weaken, hydrolysis creates soluble products, pockets concentrate, pressure rises, and delamination extends the wetted area. Reviews of hydrothermal ageing in glass-fibre composites place voids and the fibre-matrix interface at the centre of that sequence [7]. The sequence also explains why blistering often appears after years of apparently satisfactory service. The incubation period is the time needed to build the internal solution.\n\nChlorine and cleaning chemicals belong in the background rather than at the centre of this mechanism. Strong oxidants and alkaline cleaners can attack resin, sizing, and gelcoat, especially at elevated temperature. Ordinary disinfection levels are far less aggressive, yet repeated harsh cleaning of an already blistered surface can open cracks and expose laminate. Chemical exposure history therefore modifies the rate terms. It does not replace the osmotic explanation, because the pressure calculation needs only water outside and concentrated solute inside. A tank cleaned gently can still blister if its laminate contains active pockets."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario built for calculation rather than observation. One roof tank holds 1,000 litres and presents 4.2 square metres of wetted wall. The wall consists of a 0.5 millimetre gelcoat over a 4.0 millimetre glass-polyester laminate. Selection criteria were chosen to match a plausible household tank while keeping the arithmetic transparent. The sample is a calculation unit, not a statistical sample of tanks in service.\n\nThe first step is a mass inventory. Laminate density is set at 1,600 kilograms per cubic metre and gelcoat density at 1,200 kilograms per cubic metre. Those inputs give 26.9 kilograms of laminate and 2.5 kilograms of gelcoat in the wetted wall. The laminate is assumed to contain 65 percent resin and 35 percent glass by mass. Resin mass is therefore about 17.5 kilograms, and glass mass is about 9.4 kilograms. This inventory bounds how much water and hydrolysis product the wall can contain.\n\nThe second step estimates water uptake and diffusion time. Saturation uptake is varied from 0.5 to 1.5 percent of laminate mass, with 1.0 percent as the central case. Diffusion coefficients of 1, 5, and 20 times ten to the minus thirteen square metres per second span slow to fast warm-wall behaviour. A simple lag time, thickness squared divided by six times the diffusion coefficient, compares gelcoat and laminate. The protocol does not claim that lag time equals blister initiation time. It only shows how quickly water can reach internal defects.\n\nLiterature selection favoured sources that identify a mechanism, a measured uptake, or a resin comparison. Coating and disc-crack studies anchor the osmotic mechanism [1][2]. Moisture reviews and pultruded laminate studies anchor diffusion and hot-wet ageing [3][4]. Seawater and resin-degradation studies bound the difference between polyester and vinyl ester [5][6][8]. Interface and hygrothermal reviews bound the role of sizing, voids, and fibre-matrix debonding [7][9]. No source supplies the invented tank, and none is treated as a measurement of it.\n\nThe third step calculates osmotic pressure with the van't Hoff relation. Pocket solute concentrations of 0.01, 0.05, 0.2, and 1.0 mole per litre are evaluated at 35 degrees Celsius. External tank water is represented by 300 milligrams per litre of dissolved solids treated as sodium chloride. Hydrostatic pressure from one metre of water provides the comparison scale. The analysis then converts pressure to force over circular blisters of 5 and 10 millimetre radius. This step tests whether plausible pocket chemistry can mechanically matter.\n\nThe fourth step asks how much solute a blister actually needs. A shallow dome of 5 millimetre radius and 1 millimetre height has a volume near 0.04 millilitre. Solute mass is calculated for that volume at the same concentrations, using ethylene glycol and phthalic acid as illustrative small products. A separate inventory assumes four moles of ester groups per kilogram of resin. Hydrolysis of 0.01 and 0.1 percent of those groups is then compared with the absorbed water volume. This source term is the chemical heart of the audit.\n\nTemperature sensitivity is checked with an Arrhenius comparison between 20 and 40 degrees Celsius. Apparent activation energies of 50 and 70 kilojoules per mole represent diffusion-dominated and hydrolysis-dominated behaviour. The resulting rate ratios are used only for sensitivity, because mechanism, cure state, and water activity also change with temperature. Daily cycling is discussed qualitatively through supersaturation and disc-crack nucleation [2]. No attempt is made to predict a calendar date for the first blister in a real tank.\n\nDecision criteria were set before interpreting the cases. Osmotic pressure above ten times the one-metre hydrostatic head is treated as mechanically material. Solute requirements below a few milligrams per blister are treated as easily supplied by local defects. Diffusion lag below one season is treated as short compared with a tank service life measured in decades. These thresholds are conventions of this scenario, not regulatory limits. They prevent the discussion from drifting between visible damage and the invisible inventories that precede it.\n\nA sensitivity grid completes the method. Gelcoat thickness is varied from 0.3 to 0.8 millimetre, laminate thickness from 3 to 6 millimetres, and saturation uptake from 0.5 to 1.5 percent. Pocket concentration spans two orders of magnitude, and blister radius spans 2 to 20 millimetres. Resin type is treated as a rate modifier rather than a separate geometry. If the central conclusion required one exact wall in one exact climate, it would be fragile. A robust conclusion should survive the grid while its timing changes.\n\nDiscriminating checks are also specified, because a useful audit should say what evidence would change it. Blister fluid can be tested for pH, conductivity, glycol, and organic acids. Gelcoat thickness and cure can be checked by sectioning and hardness or thermal analysis. Water uptake can be measured gravimetrically on cut coupons. Microscopy can distinguish voids, dry fibres, and disc cracks. Each check constrains a different inventory, so the protocol states which term it measures before any repair is proposed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the wall can hold a chemically significant amount of water. At 1.0 percent saturation uptake, the 26.9 kilogram laminate contains about 269 grams of absorbed water. The sensitivity range gives 134 to 403 grams. Spread over 4.2 square metres, the central value is about 64 grams per square metre. That is not a flood, and it would barely change the mass of a full tank. It is nevertheless enough water to fill defects, plasticise resin, and dissolve hydrolysis products throughout the wall.\n\nDiffusion lag shows why gelcoat thickness alone cannot guarantee dryness. With the central diffusion coefficient, the lag across 0.5 millimetre of gelcoat is about one day. Across the full 4.0 millimetre laminate it is about 62 days. The slow case extends those values to about five days and 309 days. The fast warm case shortens them to about six hours and fifteen days. Even the slow laminate lag is short beside a service life of ten or twenty years. Gelcoat delays wetting; it does not prevent eventual saturation.\n\nThickness has a squared effect, which makes manufacturing control valuable. Increasing gelcoat from 0.3 to 0.8 millimetre multiplies lag time by about seven. Increasing laminate thickness from 3 to 6 millimetres multiplies lag by four. Those gains matter for incubation, especially in a tank that is periodically emptied and dried. They do not change the final saturation inventory very much. A thicker wall can even hold more total water once saturated. Barrier design must therefore combine thickness with resin quality, cure, and low void content.\n\nOsmotic pressure is the second result, and it is large at modest concentrations. At 35 degrees, a 0.01 molar pocket generates about 0.26 bar before subtracting the external water term. A 0.05 molar pocket generates about 1.28 bar, and a 0.2 molar pocket generates about 5.12 bar. A one molar pocket reaches about 25.6 bar, or 2.56 megapascals. One metre of stored water exerts only about 0.098 bar. Even the most dilute pocket in the grid exceeds the hydrostatic head by more than a factor of two.\n\nFresh water makes that contrast sharper. The external dissolved-solids term is only about 0.26 bar in the scenario, because 300 milligrams per litre is dilute. Subtracting it still leaves about 4.86 bar for a 0.2 molar pocket. In seawater, the external term would be roughly 25 bar, and the same pocket would not draw water inward at all. This finding demonstrates why a freshwater tank can blister under chemistry that a marine laminate might tolerate. The relevant variable is concentration difference, not concentration alone.\n\nForce converts pressure into a repair problem. A blister of 5 millimetre radius has an area near 79 square millimetres. At 0.512 megapascal, corresponding to the 0.2 molar pocket, total force is about 40 newtons. At one molar concentration it reaches about 201 newtons. A 10 millimetre radius blister multiplies those forces by four, to about 161 and 804 newtons. Those loads act on a thin, plasticised gelcoat and on its bond to the laminate. They are more than enough to explain doming, rim cracking, and progressive peeling.\n\nThe solute inventory is surprisingly small. The shallow 5 millimetre dome holds about 0.04 millilitre of liquid. At 0.2 mole per litre, that volume contains about eight micromoles of solute. As ethylene glycol, the mass is roughly 0.5 milligram. As phthalic acid, it is roughly 1.3 milligrams. A blister therefore does not require grams of degraded resin. It requires a milligram-scale local supply, trapped in the right cavity, behind a membrane that admits water faster than solute.\n\nHydrolysis of a minute fraction of the resin can supply that amount many times over. The scenario resin contains about 70 moles of ester groups. Hydrolysing 0.01 percent of them releases about 0.007 mole of new end groups and soluble fragments. If that material were dispersed through 269 millilitres of absorbed water, concentration would be about 0.026 molar. Hydrolysing 0.1 percent would give about 0.26 molar. The evidence shows that blistering is a localisation problem. Average degradation can be negligible while pocket concentration is mechanically decisive.\n\nThat localisation also explains acidic blister fluid. Carboxylic acid products accumulate where exchange with bulk water is slow. Acid then catalyses further ester cleavage at the pocket wall. Calcium carbonate filler, if present, can neutralise some acid while releasing calcium ions that remain osmotically active. Neutralisation therefore does not necessarily end osmosis. It can convert an acidic solute into a salt solute. A repair that only neutralises fluid without removing contaminated laminate leaves the osmotic engine in place.\n\nTemperature accelerates the approach to those concentrations. Raising wall temperature from 20 to 40 degrees multiplies a diffusion-dominated rate by about 3.7 in the sensitivity case. A hydrolysis-dominated rate rises by about 6.3. A roof tank that warms every afternoon therefore ages faster than a shaded ground tank with the same water. The effect compounds over years, because faster diffusion brings water to defects and faster hydrolysis manufactures solute there. Sun exposure matters chemically even when the outer surface shows no dramatic chalking.\n\nDaily cycling adds a nucleation mechanism that steady immersion tests can miss. Warm water enters the wall during the day, then the wall cools at night. Cooling a nearly saturated polyester can produce supersaturation and disc cracks [2]. Filling with cooler water after a hot empty period creates a similar transient. Each crack is a new cavity and a new interface for hydrolysis. The tank does not need to reach a single extreme temperature. Repeated modest cycles can manufacture defects incrementally.\n\nResin comparison changes timing rather than the final pressure law. Vinyl ester and isophthalic polyester generally absorb and degrade more slowly than orthophthalic polyester [5][6][8]. Slower hydrolysis means solute concentration rises later, and better interfacial stability means fewer cavities become active. Once a pocket reaches 0.2 molar concentration, however, van't Hoff pressure does not ask which resin produced the solute. Premium resin is therefore a prevention strategy, not a cure for an established blister. Repair must remove or isolate the pocket itself.\n\nCure quality can outweigh resin label in individual tanks. An undercured isophthalic laminate may contain more extractable oligomer than a well-cured orthophthalic laminate. Studies of polyester degradation show that network structure, ester accessibility, and ageing medium jointly control breakdown [8]. Hygrothermal work likewise links uptake to voids, interface quality, and matrix chemistry rather than to fibre content alone [7][9]. Procurement that specifies only thickness and colour leaves the decisive variables uncontrolled. Cure schedule, post-cure, gelcoat resin, and void limits belong in the specification.\n\nThe fibre interface is the hidden plumbing of the wall. Sizing-rich interphases can degrade hydrolytically over long periods, opening flaws that increase further uptake [9]. Once debonding begins, water no longer needs to diffuse through bulk resin to reach new regions. It can wick along fibres and through connected microcracks. That transition marks a change from Fickian patience to damage-assisted transport. Moisture models that ignore interface failure will underpredict late-life wetting [3][10].\n\nVoid content has a similar threshold effect. Isolated spherical voids may remain harmless for years if solute supply is low. Connected voids, dry fibre bundles, and interlaminar gaps create reservoirs that collect liquid and link pockets. Manufacturing defects such as thin gelcoat, excess catalyst, and poor compaction are known variables in gelcoat blistering experiments. The scenario force calculation shows why compaction matters mechanically as well as chemically. A larger initial debond gives pressure a larger area on which to act from the first day.\n\nEmptying the tank is a useful diagnostic but a poor cure. When water is removed, external supply stops and some blister liquid can diffuse or evaporate back through the gelcoat. Domes may flatten, and cracks may become easier to see. Hydrolysis products, debonded interfaces, and disc cracks remain. Refilling restores the freshwater gradient and repressurises the same pockets. Repeated emptying for inspection is valuable. Repeated emptying as a substitute for repair merely cycles the mechanism.\n\nCoating the inside of a blistered tank without preparation can make matters worse. A new barrier applied over contaminated, wet laminate traps solute beneath a fresh membrane. Water still permeates slowly, pressure rebuilds, and the new coating can blister over a larger area. Sound repair removes blistered gelcoat and affected laminate until dry, uncontaminated material is reached. The cavity is then rebuilt with compatible resin and reinforcement, cured fully, and only then recoated. Surface cosmetics applied over an osmotic pocket are decoration on a pressure vessel.\n\nWater chemistry in the tank plays a smaller role than many owners expect. Ordinary chlorine levels can attack some polymers and additives, but the scenario pressure arises even with pure water outside the pocket. Hard water deposits may add soluble salts at defects, yet soft water increases the osmotic gradient. Neither extreme is a simple safeguard. The decisive chemistry is inside the wall: ester hydrolysis, extractable residues, filler reaction, and interface degradation. Treating only the stored water leaves the internal solution untouched.\n\nComparison with a polyethylene tank clarifies the material trade-off. Polyethylene has no ester bonds in its backbone and does not form the same hydrolysis-fed osmotic pockets. It has other weaknesses, including creep, ultraviolet sensitivity without stabilisation, and limited stiffness. Fibreglass offers stiffness, repairability, and shape freedom. The audit does not declare one material universally superior. It shows that fibreglass durability depends on laminate chemistry and manufacture in ways that a simple strength rating does not capture.\n\nA practical specification follows from the three inventories. Limit water entry with adequate gelcoat thickness, suitable isophthalic or vinyl ester barrier resin, and full cure. Limit solute generation by controlling catalyst, mixing, post-cure, filler quality, and extractables. Limit force by minimising voids, dry fibres, and interlaminar gaps through compaction and inspection. Shade or insulate the tank where feasible to reduce thermal cycling. Each measure attacks a different term, and the ledger shows why no single measure is sufficient alone.\n\nMaintenance should look for early signs before delamination spreads. Small domes, white spots, star cracks, and a vinegar-like odour from opened blisters all warrant attention. Mapping blister number, diameter, and location over time is more informative than a single inspection. Growth in radius matters because force scales with area. A stable pinhead blister and an expanding 20 millimetre blister are different risks, even if both are called blistering in a maintenance report.\n\nThe main limitation is that diffusion coefficients, ester density, and pocket concentrations are scenario inputs. Real tanks vary in resin, gelcoat, cure, fibre architecture, filler, void content, water temperature, and cleaning history. Van't Hoff pressure is also an ideal-solution approximation, and concentrated blister fluid is not ideal. Those limits affect timing and exact pressure, not the direction of the result. Milligram solute supplies and bar-scale pressures are robust across the sensitivity grid.\n\nA numerical summary shows the hierarchy. The wall holds roughly a quarter of a litre of absorbed water at saturation. Water crosses gelcoat in days and laminate in weeks to months. A 0.2 molar pocket generates about five bar, fifty times the pressure from a metre of water. That pocket needs only about a milligram of solute. The tank fails locally long before its average resin degradation becomes measurable. That separation of scales is the audit result.\n\nScaling to many tanks clarifies the manufacturing implication. One defective tank is a household repair problem. A production batch with thin gelcoat, undercure, or poor compaction is a warranty problem that appears years after sale. Because incubation is long, early customer satisfaction does not prove laminate quality. Accelerated hot-water testing, extractables measurement, and section inspection are cheaper than field delamination. Quality control should test the inventories that cause blistering, not only initial strength and appearance [4][10][11][12].\n\nA common counterargument is that blisters are merely cosmetic. Small gelcoat blisters can indeed remain cosmetic for a long time. The mechanism, however, contains its own escalation path: pressure enlarges area, rim stress cracks gelcoat, cracks admit water, and hydrolysis supplies more solute. Cosmetic is a stage, not a permanent classification. Monitoring growth distinguishes a stable blemish from an active delamination. Ignoring every blister because the first one was harmless repeats the error of judging a process by its incubation period.\n\nAnother counterargument treats any blister as proof that fibreglass tanks are unsuitable for water storage. That reading is also too simple. Well-made laminates with resistant gelcoat, full cure, low voids, and moderate temperature can serve for decades. The failure lies in defect chemistry and thermal exposure, not in glass fibre itself. Context decides whether the wall is a durable composite or a set of osmotic cells. Manufacturing quality is therefore part of the material, even though it does not appear in the chemical name."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A fibreglass roof tank blisters when water, solute, and a cavity meet behind a semipermeable gelcoat. In the declared scenario, the wetted wall absorbs roughly a quarter of a litre of water at saturation. Diffusion crosses the gelcoat in days and the laminate in weeks to months. Those times are short compared with the intended life of the tank. Dryness cannot be the long-term defence; resistant chemistry and low defect content must be.\n\nMechanism explains the pressure. Polyester hydrolysis manufactures acidic, soluble fragments inside confined defects [2][8]. Fresh tank water provides a strong osmotic gradient because its external concentration is low [1]. A 0.2 molar pocket generates about five bar at warm temperature, far above the hydrostatic head. Only about a milligram of solute is needed in a small dome. Local chemistry therefore defeats average material quality.\n\nFor manufacture, specify the barrier system rather than thickness alone. Use water-resistant gelcoat resin, control thickness, cure and post-cure fully, compact the laminate, and limit voids and extractable residues. Vinyl ester or isophthalic systems slow solute generation compared with basic orthophthalic polyester [5][6]. Shade and thermal moderation reduce both diffusion and hydrolysis. Each measure delays a different step in the same sequence.\n\nFor maintenance, map blisters and watch radius growth, because force rises with area. Do not coat over wet, contaminated pockets and expect the pressure to disappear. Remove affected material to sound laminate, dry and rebuild it, cure fully, and then restore the barrier. Emptying the tank can reveal damage, but refilling an unrepaired pocket simply repressurises it. Repair must eliminate the solute reservoir, not only flatten its dome.\n\nThe audit does not condemn fibreglass water tanks. It condemns the assumption that a glass-like surface implies chemical inertness. A sound laminate keeps water dispersed, interfaces bonded, and hydrolysis products too dilute to matter. A defective warm laminate concentrates those products into pressurised cells. The difference is measured in milligrams, millimetres, and degrees, and those small quantities decide whether the wall remains a tank or becomes a field of blisters.\n\nThe practical rule can be stated in one sentence. Never judge a fibreglass tank by surface appearance alone, and never seal a blister before its pocket has been removed. That rule costs inspection, disciplined manufacture, and honest repair rather than new chemistry. It protects owners from hidden delamination, manufacturers from delayed warranty failure, and repairers from coating over pressure they cannot see. A laminate kept chemically dilute inside remains a water tank; a laminate allowed to concentrate its own degradation products becomes a set of small pressure cells [3][7]."
+    }
+  ],
+  "slug": "fibreglass-roof-tank-osmotic-blister-gelcoat-hydrolysis-pressure-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: wall inventory, water uptake, and diffusion lag for a fibreglass roof tank.",
+      "rows": [
+        [
+          "Quantity",
+          "Slow case",
+          "Central case",
+          "Fast or high case"
+        ],
+        [
+          "Laminate mass (kg)",
+          "26.9",
+          "26.9",
+          "26.9"
+        ],
+        [
+          "Saturation water uptake (g)",
+          "134 at 0.5 percent",
+          "269 at 1.0 percent",
+          "403 at 1.5 percent"
+        ],
+        [
+          "Gelcoat diffusion lag, 0.5 mm (days)",
+          "4.8",
+          "0.96",
+          "0.24"
+        ],
+        [
+          "Laminate diffusion lag, 4.0 mm (days)",
+          "309",
+          "62",
+          "15"
+        ],
+        [
+          "Resin mass (kg)",
+          "17.5",
+          "17.5",
+          "17.5"
+        ],
+        [
+          "Ester inventory (mol)",
+          "70",
+          "70",
+          "70"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no tank was measured."
+    },
+    {
+      "caption": "Declared invented scenario: osmotic pressure and blister force by pocket solute concentration at 35 degrees Celsius.",
+      "rows": [
+        [
+          "Pocket concentration (mol/L)",
+          "Osmotic pressure (bar)",
+          "Pressure (MPa)",
+          "Force, radius 5 mm (N)",
+          "Force, radius 10 mm (N)"
+        ],
+        [
+          "0.01",
+          "0.26",
+          "0.026",
+          "2.0",
+          "8.0"
+        ],
+        [
+          "0.05",
+          "1.28",
+          "0.128",
+          "10",
+          "40"
+        ],
+        [
+          "0.20",
+          "5.12",
+          "0.512",
+          "40",
+          "161"
+        ],
+        [
+          "1.00",
+          "25.6",
+          "2.56",
+          "201",
+          "804"
+        ],
+        [
+          "Stored water head, 1 m",
+          "0.098",
+          "0.0098",
+          "0.77",
+          "3.1"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; external freshwater term not subtracted in the table."
+    }
+  ],
+  "title": "Milligrams Behind the Gelcoat: Osmotic Pressure in a Fibreglass Roof Water Tank"
+}
