@@ -1,0 +1,257 @@
+{
+  "abstract": "A compostable bag buried in a common landfill enters an anaerobic chemical environment. That environment differs sharply from the aerobic industrial composting promised by its label. The objective of this article is to audit the carbon partition of such a bag. The method uses a declared invented composite bag of 12.0 grams dry mass. Its carbon content is fixed at 6.24 grams for every calculation. Mineralised carbon fractions of 10, 27, 71 and 90 percent are compared. Anaerobic gas is split with 55 percent of mineralised carbon entering methane. The remaining mineralised carbon enters carbon dioxide directly. Captured methane is then flared in separate capture scenarios. The results show 36.2 grams of carbon dioxide equivalent per bag at 27 percent mineralisation without capture. The same mineralisation under aerobic composting releases only 6.2 grams as carbon dioxide. Even 75 percent gas capture leaves 13.7 grams of carbon dioxide equivalent. The conclusion is therefore conditional rather than promotional. A compostable bag helps climate accounting only when collection delivers it to suitable treatment. Burial converts part of its carbon into a much stronger greenhouse gas. This novel contribution separates mineralisation extent from gas identity and capture performance.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the bag, carbon content, mineralisation fractions, gas split and capture values are invented declared composite teaching constructions, and no bag was sampled or buried.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Bag carbon: 12.0 g dry mass x 0.520 = 6.24 g carbon",
+    "Mineralised carbon: Cmin = 6.24 x f, where f is the mineralised fraction",
+    "Methane mass: 0.55 x Cmin x 16.04 / 12.01",
+    "Direct carbon dioxide mass: 0.45 x Cmin x 44.01 / 12.01",
+    "Aerobic carbon dioxide mass: Cmin x 44.01 / 12.01",
+    "Capture excess over aerobic: uncaptured methane x (27.0 - 44.01 / 16.04)"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "compostable bag",
+    "landfill methane",
+    "carbon partition",
+    "anaerobic mineralisation",
+    "PLA PBAT blend",
+    "gas capture"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:20:00Z",
+  "references": [
+    {
+      "authors": "Song, J. H.; Murphy, R. J.; Narayan, R.; Davies, G. B. H.",
+      "database": "crossref",
+      "source": "Philosophical Transactions of the Royal Society B",
+      "source_site": "https://royalsocietypublishing.org/",
+      "title": "Biodegradable and compostable alternatives to conventional plastics",
+      "url": "https://doi.org/10.1098/rstb.2008.0289",
+      "year": 2009
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM International",
+      "source_site": "https://store.astm.org/",
+      "title": "D6400-23 Standard Specification for Labeling of Plastics Designed to be Aerobically Composted in Municipal or Industrial Facilities",
+      "url": "https://store.astm.org/d6400-23.html",
+      "year": 2023
+    },
+    {
+      "authors": "European Committee for Standardization",
+      "database": "cen",
+      "source": "European Committee for Standardization",
+      "source_site": "https://www.bpf.co.uk/",
+      "title": "EN 13432 Packaging - Requirements for packaging recoverable through composting and biodegradation - Test scheme and evaluation criteria for the final acceptance of packaging",
+      "url": "https://www.bpf.co.uk/topics/Standards_for_compostability",
+      "year": 2000
+    },
+    {
+      "authors": "Dolci, G.; Venturelli, V.; Catenacci, A.; Ciapponi, R.; Malpei, F.; Romano Turri, S. E.; Grosso, M.",
+      "database": "elsevier",
+      "source": "Journal of Environmental Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Evaluation of the anaerobic degradation of food waste collection bags made of paper or bioplastic",
+      "url": "https://doi.org/10.1016/j.jenvman.2021.114331",
+      "year": 2022
+    },
+    {
+      "authors": "Karamanlioglu, M.; Preziosi, R.; Robson, G. D.",
+      "database": "elsevier",
+      "source": "Polymer Degradation and Stability",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Abiotic and biotic environmental degradation of the bioplastic polymer poly(lactic acid): A review",
+      "url": "https://doi.org/10.1016/j.polymdegradstab.2017.01.009",
+      "year": 2017
+    },
+    {
+      "authors": "Narancic, T.; Verstichel, S.; Chaganti, S. R.; Morales-Gamez, L.; Kenny, S. T.; De Wilde, B.; Padamati, R. B.; O'Connor, K. E.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Biodegradable Plastic Blends Create New Possibilities for End-of-Life Management of Plastics but They Are Not a Panacea for Plastic Pollution",
+      "url": "https://doi.org/10.1021/acs.est.8b02963",
+      "year": 2018
+    },
+    {
+      "authors": "Folino, A.; Karageorgiou, A.; Calabro, P. S.; Komilis, D.",
+      "database": "doaj",
+      "source": "Sustainability",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Biodegradation of Wasted Bioplastics in Natural and Industrial Environments: A Review",
+      "url": "https://doi.org/10.3390/su12156030",
+      "year": 2020
+    },
+    {
+      "authors": "Vardar, S.; Demirel, B.; Onay, T. T.",
+      "database": "springer",
+      "source": "Reviews in Environmental Science and Bio/Technology",
+      "source_site": "https://link.springer.com/",
+      "title": "Degradability of bioplastics in anaerobic digestion systems and their effects on biogas production: a review",
+      "url": "https://doi.org/10.1007/s11157-021-09610-z",
+      "year": 2022
+    },
+    {
+      "authors": "Alvarez-Mendez, S. J.; Ramos-Suarez, J. L.; Ritter, A.; Mata Gonzalez, J.; Camacho Perez, A.",
+      "database": "pubmed",
+      "source": "Heliyon",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Anaerobic digestion of commercial PLA and PBAT biodegradable plastic bags: Potential biogas production and 1H NMR and ATR-FTIR assessed biodegradation",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e16691",
+      "year": 2023
+    },
+    {
+      "authors": "Calabro, P. S.; Folino, A.; Fazzino, F.; Komilis, D.",
+      "database": "elsevier",
+      "source": "Journal of Hazardous Materials",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Preliminary evaluation of the anaerobic biodegradability of three biobased materials used for the production of disposable plastics",
+      "url": "https://doi.org/10.1016/j.jhazmat.2019.121653",
+      "year": 2020
+    },
+    {
+      "authors": "Holliger, C.; Alves, M.; Andrade, D.; Angelidaki, I.; Astals, S.; Baier, U.; Bougrier, C.; Buffiere, P.; Carballa, M.; de Wilde, V.",
+      "database": "pubmed",
+      "source": "Water Science and Technology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Towards a standardization of biomethane potential tests",
+      "url": "https://doi.org/10.2166/wst.2016.336",
+      "year": 2016
+    },
+    {
+      "authors": "Munoz, I.; Schmidt, J.; Weidema, B. P.",
+      "database": "iop publishing",
+      "source": "Environmental Research Letters",
+      "source_site": "https://iopscience.iop.org/",
+      "title": "The indirect global warming potential of methane oxidation in the IPCC's sixth assessment report",
+      "url": "https://doi.org/10.1088/1748-9326/ad8edd",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A shopper receives a bag printed with a leaf and the word compostable. The bag later travels with ordinary refuse to a common landfill. No industrial composting vessel receives it. No worker sorts it into an organics stream. The printed promise and the actual destination therefore describe different chemical worlds. Biodegradable and compostable alternatives were reviewed as materials whose fate depends on environment, not on intention alone [1]. That distinction is the problem examined here. A label can certify behaviour under specified conditions. It cannot transport the object to those conditions. Once buried, the bag meets compaction, darkness, limited oxygen and mixed waste. Its polymer chains then face anaerobic microorganisms rather than hot aerobic compost.\n\nThe word compostable has a narrower technical meaning than everyday speech suggests. ASTM D6400 covers plastics designed to be aerobically composted in municipal or industrial facilities [2]. The European packaging standard EN 13432 likewise sets requirements for recovery through composting and biodegradation under controlled conditions [3]. Neither document promises rapid disappearance inside a landfill. Their tests use managed temperature, moisture, oxygen and microbial activity. A common landfill supplies a different combination of those variables. The gap between certified environment and disposal environment is therefore measurable. It is also chemically consequential. Oxygen availability decides whether mineralised carbon leaves mainly as carbon dioxide or partly as methane. That single branch point changes the climate arithmetic by a large factor.\n\nFood waste collection bags illustrate why test design matters. Dolci and coauthors found high degradability in biochemical methane potential tests for bioplastic bags [4]. Their semi-continuous co-digestion tests with food waste gave much lower degradability. Undigested bag pieces remained visible in the more operational test. The contrast warns against reading a laboratory potential as a field outcome. A landfill is still less controlled than a semi-continuous digester. It has heterogeneous moisture, uneven temperature and long transport paths for gas. Some zones remain dry for years. Other zones become wet, acidic and biologically active. One bag can therefore experience several microenvironments along its folded surfaces. A single percentage for landfill degradation hides that spatial variation.\n\nThis article asks a narrower question than whether compostable bags are good or bad. How much climate forcing follows from each fraction of bag carbon that actually mineralises underground? The question separates three quantities often merged in public claims. The first quantity is extent, meaning the share of carbon converted to gas or biomass. The second quantity is identity, meaning the split between methane and carbon dioxide. The third quantity is capture, meaning the share of generated methane collected and oxidised. Extent alone cannot rank outcomes. A slowly degrading bag may emit little gas during a chosen period. A rapidly degrading bag may emit more methane if capture is poor. Conversely, efficient capture can convert collected methane into carbon dioxide through flaring. Each variable must enter the ledger explicitly.\n\nThe contribution of this audit is a transparent carbon partition for one declared invented composite bag. The bag is not presented as a sampled commercial product. Its mass and carbon content are teaching constructions chosen for clear arithmetic. Literature values anchor the mineralisation scenarios instead of pretending to predict one landfill. The novel element is the joint treatment of extent, gas identity and capture in one small ledger. That structure exposes a counterintuitive result. More biodegradation is not automatically better under anaerobic burial without capture. It can mean more methane released sooner. Less biodegradation is not automatically better either. Persistent fragments, additives and delayed emissions remain outside a simple gas total. The audit therefore refuses both promotional and dismissive shortcuts.\n\nThree boundaries govern the analysis from the outset. First, production emissions for resin, printing, transport and retail are excluded. Second, food waste carried inside the bag is excluded from bag carbon. Third, avoided conventional plastic production is not credited to the bag. These exclusions keep the object of study chemically legible. They also prevent a favourable upstream assumption from hiding the burial result. The comparison is between fates of the same mineralised carbon. Aerobic composting converts that carbon to carbon dioxide in the simplified ledger. Anaerobic burial converts part of it to methane. Capture and flaring then move collected methane back toward carbon dioxide. The remaining difference is the uncaptured methane penalty. That penalty can be calculated without claiming knowledge of a particular site.\n\nThe everyday scene is deliberately ordinary. A bag carries vegetables home, lines a small bin, then leaves with mixed refuse. Nothing in that journey resembles a certification laboratory. The ordinariness is precisely why the audit matters. Systems fail at handoffs between product design, household sorting, municipal collection and treatment capacity. Chemistry begins after those handoffs have already decided the reactor. A polymer cannot choose oxygen after burial. It can only react with water, enzymes, acids and microorganisms that reach its surface. The resulting gas mixture follows from that local environment. Public language should therefore travel with the object through the whole chain. Otherwise, a technically valid certificate becomes a misleading promise at the kerbside."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Compostable bags commonly combine polyesters and starch based components in blends. Polylactic acid, often shortened to PLA, is one frequent component in rigid items and some films. Polybutylene adipate terephthalate, shortened to PBAT, adds flexibility to many bag formulations. Thermoplastic starch can increase biobased content and change water uptake. Blend identity matters because each polymer has different chain chemistry, crystallinity and enzyme access. Karamanlioglu and coauthors reviewed PLA degradation as a coupled abiotic and biotic process [5]. Hydrolysis first shortens PLA chains into smaller fragments and oligomers. Microorganisms then assimilate suitable low molar mass products. Temperature strongly affects the first step. PLA chain mobility rises near its glass transition region, around the temperatures used in industrial composting. A cool buried film therefore hydrolyses far more slowly than a hot compost sample.\n\nNarancic and coauthors tested biodegradable plastics and blends across managed and unmanaged environments [6]. Their central lesson was conditional performance rather than universal disappearance. Some materials degraded completely only in particular settings. Blends created new end of life possibilities, but they also created new testing duties. A blend cannot inherit the best result of each ingredient in every environment. The starch fraction may swell and ferment while polyester fractions persist. PBAT contains aromatic terephthalate units that can slow microbial attack. PLA may need heat and moisture before rapid chain scission begins. The bag can lose strength before most carbon mineralises. Fragmentation then increases surface area, yet fragments are not yet carbon dioxide or methane. Visual disappearance and chemical mineralisation must remain separate endpoints.\n\nFolino and coauthors reviewed wasted bioplastics in natural and industrial environments [7]. They emphasised polymer structure, environmental conditions and microbial populations as joint controls. Aerobic compost, soil, aquatic systems, anaerobic digestion and landfill burial are not interchangeable reactors. Oxygen changes both microbial metabolism and terminal gas products. In aerobic mineralisation, carbon is oxidised mainly to carbon dioxide and biomass. In anaerobic mineralisation, consortia produce methane and carbon dioxide through fermentation and methanogenesis. The same carbon atom carries different climate weight in those two gases. Methane also has a shorter atmospheric lifetime than carbon dioxide. A hundred year global warming potential compresses that time profile into one comparison factor. The factor is useful for accounting, provided its horizon is declared.\n\nAnaerobic digestion research gives a useful warning about temperature and retention time. Vardar and coauthors reviewed bioplastic degradability in anaerobic digestion systems and biogas production [8]. Starch and some polyhydroxyalkanoates can degrade under anaerobic conditions. PLA often degrades slowly at mesophilic temperature and faster under thermophilic conditions. PBAT is frequently reported as poorly degraded during ordinary digestion periods. A landfill resembles neither a stirred mesophilic digester nor a thermophilic one. Its temperature can rise through biological activity and insulation. Yet a thin bag inside mixed refuse may sit in a cool or dry pocket. Long residence time partly compensates for slow kinetics. Decades underground can accomplish what a thirty day digester test cannot. That possibility makes extent scenarios more honest than one fixed landfill percentage.\n\nCommercial bag studies show wide variation even before landfill heterogeneity enters. Alvarez-Mendez and coauthors digested six commercial PLA and PBAT bags under mesophilic laboratory conditions [9]. The bags were hardly anaerobically biodegradable in that setting. Biogas yields varied strongly among products. Mass loss ranged from small values to roughly one quarter. None complied with the anaerobic biodegradation expectation associated with EN 13432 in their assessment. Composition alone did not explain the ranking neatly. Crystallinity, thickness, additives, surface area and inoculum history can all shift results. A bag certified for industrial composting may therefore contribute little methane during a short digestion. The same bag could still degrade partially over a much longer burial period. Time horizon becomes part of the chemical claim.\n\nCalabro and coauthors tested compostable Mater-Bi bags and other biobased disposable materials [10]. Their biochemical methane potential tests compared mesophilic and thermophilic conditions and several pretreatments. After fifteen days, dry mass reduction for the compostable bags was roughly one quarter. Alkaline pretreatment produced much larger mass reduction. Ordinary burial supplies no controlled alkaline pretreatment step. Leachate chemistry can be acidic during early waste decomposition. Later methanogenic zones approach nearer neutral conditions. Those swings can help one fraction and inhibit another. The study also shows why mass loss needs gas measurement beside it. Soluble oligomers can leave a film without becoming methane immediately. Carbon may enter leachate, biomass or residual fragments. A carbon partition must name those destinations instead of forcing every lost gram into gas.\n\nStoichiometry sets the ceiling for gas production from a known substrate. For a PLA repeat unit, complete anaerobic conversion can be written with water producing methane and carbon dioxide in equal molar amounts. For a starch repeat unit, complete conversion also gives equal molar amounts in the ideal equation. Real landfill gas often contains roughly comparable methane and carbon dioxide volumes, with variation by waste and stage. This audit uses a slightly methane rich split for mineralised carbon. Fifty five percent of mineralised carbon enters methane. Forty five percent enters carbon dioxide directly. That split is a declared scenario, not a universal constant. It is close enough to expose the accounting structure. Sensitivity analysis can move the split and watch the penalty change. The direction of the result survives across plausible splits, because methane carries the larger factor.\n\nCapture changes the identity of collected methane after generation. Wells draw landfill gas toward a flare, engine or upgrading unit. Flaring oxidises methane to carbon dioxide and water. The carbon atom remains in the atmosphere after flaring, unless a separate capture system stores it. Its climate weight nevertheless falls sharply. Uncaptured methane escapes through cover soil, cracks, side slopes and operational openings. Some methane is oxidised by methanotrophic bacteria in cover material. That biological oxidation is another capture like pathway, but it is variable and difficult to assign to one bag. The present ledger treats capture as an effective fraction already net of such losses. It does not claim that a site reports that fraction for bag carbon specifically. The fraction is a scenario dial for decision making.\n\nFilm geometry adds a physical control beside polymer chemistry. A thin bag has high surface area relative to its mass. Folding and compaction can hide much of that area inside wet waste. Soil like fines can coat the surface and slow exchange. Gas bubbles can lift fragments into leachate or trap them in pores. Cracks formed during embrittlement expose fresh edges. Those edges may hydrolyse faster than the original faces. Yet fragmentation also creates small pieces that are harder to recover. Surface area therefore cuts both ways. It can accelerate chemical attack while worsening physical dispersion. A complete fate study would track fragment size, molar mass, soluble carbon and gas together. Measuring only one endpoint invites a partial story.\n\nMicrobial succession inside buried waste further complicates timing. Early aerobic respiration consumes trapped oxygen and releases carbon dioxide. Fermenters then produce volatile fatty acids, hydrogen and carbon dioxide. Acid accumulation can inhibit methanogens until buffering and consumption restore balance. Methanogenic archaea finally convert acetate, hydrogen and carbon dioxide into methane. A compostable bag entering that sequence meets changing chemistry over months and years. Starch fractions may ferment during acidic stages. Polyester hydrolysis may continue quietly through several stages. Methane from bag carbon may appear long after disposal. Inventory methods often allocate emissions across years with decay models. The present ledger compresses time to compare endpoints. That compression is declared and should not be mistaken for an emission schedule."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit follows a fixed procedure with declared inputs and reproducible arithmetic. Step one defines the sample as one invented composite bag. Its dry mass is 12.0 grams. Its carbon mass is 6.24 grams, equal to 52.0 percent of dry mass. No commercial brand, resin supplier or measured elemental analysis is claimed. Step two selects mineralised carbon fractions from literature anchored scenarios. The fractions are 10, 27, 71 and 90 percent. Step three partitions mineralised carbon between methane and carbon dioxide. Step four applies capture fractions of zero, 50, 75 and 90 percent. Step five compares each anaerobic result with aerobic conversion of the same mineralised carbon. Every step can be repeated with a pocket calculator.\n\nSelection criteria for scenarios were deliberately conservative and traceable. The 27 percent case echoes the upper region reported for semi-continuous co-digestion of bioplastic bags [4]. The 71 percent case echoes the lower edge of good degradability reported in methane potential tests. The 90 percent case echoes the biodegradation threshold used in compostability standards [2] [3]. The 10 percent case represents slow partial conversion during a limited accounting period. These are not predictions for one landfill cell. They are brackets that span slow, operational, potential and certification like extents. Inclusion of all four prevents cherry picking a flattering extent. Exclusion of a zero case from the main table avoids a trivial row. Zero mineralisation would give zero gas in this narrow ledger. It would still leave a persistent object outside the gas boundary.\n\nThe data source for each scenario is stated beside its role. Dolci and coauthors supply the contrast between methane potential and semi-continuous operation [4]. Alvarez-Mendez and coauthors supply evidence that commercial PLA and PBAT bags can resist mesophilic anaerobic attack [9]. Calabro and coauthors supply a mass reduction scale for compostable bags under digestion and pretreatment [10]. Holliger and coauthors supply protocol discipline for biomethane potential tests [11]. Their consensus stresses replicates, blanks, positive controls and a defined stopping criterion. That discipline matters because methane from inoculum or food waste can be mistaken for bag methane. The present audit is theoretical, so it borrows scenario magnitudes rather than raw measurements. It does not reanalyse their reactors or claim their uncertainty intervals.\n\nThe calculation protocol uses carbon mass as the conserved quantity. Mineralised carbon equals 6.24 grams multiplied by the chosen fraction. Methane carbon equals 55 percent of mineralised carbon. Methane mass equals methane carbon multiplied by 16.04 and divided by 12.01. Direct carbon dioxide mass equals 45 percent of mineralised carbon multiplied by 44.01 and divided by 12.01. Aerobic carbon dioxide mass equals all mineralised carbon multiplied by the same carbon dioxide ratio. Captured methane is oxidised to carbon dioxide with a mass ratio of 44.01 to 16.04. Uncaptured methane is multiplied by a hundred year global warming potential of 27.0. That value corresponds to non fossil methane in the sixth assessment framework discussed by Munoz and coauthors [12]. Fossil carbon in PBAT would argue for a slightly higher factor, so the choice is not exaggerated.\n\nAnalysis compares three ledgers for every extent. The aerobic ledger counts mineralised carbon as carbon dioxide. The anaerobic uncaptured ledger counts direct carbon dioxide plus methane at its global warming factor. The capture ledger counts direct carbon dioxide, flared carbon dioxide and uncaptured methane. A useful identity emerges from those definitions. With complete capture and flaring, the anaerobic ledger equals the aerobic ledger for the same mineralised carbon. With incomplete capture, the excess equals uncaptured methane multiplied by 24.25 approximately. That coefficient is the methane factor minus the carbon dioxide mass produced by oxidising one gram of methane. The identity makes the audit easy to check. It also shows why capture percentage dominates the comparison once extent is fixed. Extent scales the penalty, while capture decides how much penalty remains.\n\nReview criteria were applied before interpreting any number. Each sentence had to keep extent, identity and capture separate. Each literature claim had to name its environment and time scale. Each invented input had to be labelled as invented or declared. Each table row had to conserve carbon within rounding. Each comparison had to use the same mineralised carbon on both sides. The method excludes production, transport, food residues, leachate toxicity and microplastic effects. Those exclusions are limitations, not hidden credits. A full life cycle assessment would need resin production, bag manufacture, collection logistics and counterfactual materials. It would also need site specific gas collection over decades. The narrower audit answers one chemical accounting question cleanly. That cleanliness is its value and its boundary.\n\nA second sensitivity check varies the methane share of mineralised carbon. The central split assigns 55 percent to methane. Alternative splits assign 45 and 65 percent. At 27 percent mineralisation, those alternatives give anaerobic uncaptured totals near 30.6 and 41.8 grams. The aerobic comparator remains 6.2 grams in both cases. The ratio therefore moves from about 4.9 to about 6.7. This range is wide enough to respect landfill variability. It is not wide enough to change the ordering. Capture sensitivity was checked in the same spirit. Every additional ten percentage points of effective capture removes about 3.0 grams at the 27 percent extent. That linear response follows directly from the excess identity. It gives operators a simple marginal value for improved collection."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a scale check. One invented bag contains 6.24 grams of carbon. Complete aerobic mineralisation of all that carbon would release 22.9 grams of carbon dioxide. Complete anaerobic mineralisation without capture would release 4.58 grams of methane plus 10.3 grams of direct carbon dioxide. At a methane factor of 27.0, that anaerobic total equals about 134 grams of carbon dioxide equivalent. The ratio to aerobic release is roughly 5.9 for the same carbon. This ceiling is not a forecast. Commercial bag evidence warns that complete anaerobic conversion is unlikely during ordinary digestion periods [9]. The ceiling nevertheless shows why gas identity cannot be treated as a footnote. A small bag carries enough carbon for the branch point to matter when bags are counted in millions.\n\nAt 10 percent mineralisation, the anaerobic uncaptured total is 13.4 grams of carbon dioxide equivalent. Aerobic conversion of the same carbon gives 2.3 grams. The excess is about 11.1 grams per bag. At 27 percent mineralisation, the anaerobic uncaptured total rises to 36.2 grams. Aerobic conversion gives 6.2 grams. The excess becomes about 30.0 grams per bag. These results show a simple proportionality. Doubling mineralised extent roughly doubles both ledgers and the excess. The ratio stays near 5.9 while the gas split and methane factor remain fixed. Extent uncertainty therefore changes absolute emissions strongly. It does not rescue the comparison between burial without capture and aerobic treatment. Only capture, oxidation in cover soil or a different gas split can narrow that ratio.\n\nThe 71 percent scenario represents a high methane potential outcome rather than routine burial. It gives 95.2 grams of carbon dioxide equivalent without capture. Aerobic conversion of the same carbon gives 16.2 grams. The 90 percent scenario gives 120.7 grams without capture. Aerobic conversion gives 20.6 grams. Those rows should not be read as expected landfill emissions. Dolci and coauthors found the high potential result under methane potential conditions, not under semi-continuous operation [4]. Standards use 90 percent conversion under controlled composting, not under burial [2] [3]. The rows serve as stress tests. They reveal the cost of assuming that a certified extent occurs underground while forgetting methane. A claim that combines high extent with aerobic gas identity mixes two incompatible environments.\n\nCapture reduces the penalty but does not erase it at ordinary efficiencies. For the 27 percent extent, 50 percent capture leaves 21.2 grams of carbon dioxide equivalent. That is still about 3.4 times the aerobic value. At 75 percent capture, the total falls to 13.7 grams. That remains about 2.2 times the aerobic value. At 90 percent capture, the total is 9.2 grams. That is still about 1.5 times the aerobic value. Only capture approaching completeness brings the ledgers together. This finding is arithmetic, not site criticism. Each uncaptured gram of methane carries a large excess over its oxidised form. A site can perform well for bulk landfill gas and still leave a meaningful penalty for degradable carbon. Bag specific attribution remains impossible, but the marginal logic is clear.\n\nScaling to one thousand bags makes the ledger tangible without changing its nature. One thousand invented bags weigh 12.0 kilograms dry. At 27 percent mineralisation and no capture, they represent 36.2 kilograms of carbon dioxide equivalent. Aerobic conversion of the same mineralised carbon represents 6.2 kilograms. With 75 percent capture, burial represents 13.7 kilograms. The difference between uncaptured burial and aerobic treatment is about 30.0 kilograms. That difference equals the mass of twenty five hundred empty invented bags, expressed as carbon dioxide equivalent. The comparison is rhetorical, yet the units remain honest. Municipal systems handle far more than one thousand bags. A small per bag excess can become a material inventory item when collection fails at scale. Conversely, a small per bag benefit can also scale when organics collection succeeds.\n\nTemperature explains part of the extent uncertainty. Industrial composting holds material near thermophilic temperatures with oxygen and moisture. PLA hydrolysis accelerates as chain mobility and water ingress increase [5]. A landfill interior can warm, but it is not a controlled composting vessel. Mesophilic digestion studies show limited attack on many PLA and PBAT bags [9]. Thermophilic digestion can increase mass loss, although methane may not rise in step [10]. That last point matters for interpretation. Mass loss can reflect soluble fragments entering liquid rather than terminal gas. A bag may weaken and fragment while much carbon remains in solids or leachate. Later conversion can still occur after the observation window closes. Short tests can therefore understate ultimate extent and overstate immediate disappearance at the same time. Both errors push public claims in opposite directions.\n\nBlend composition creates another layer of uncertainty. Starch rich fractions can ferment earlier than polyester fractions. PBAT rich fractions can remain after starch has gone. PLA fractions can wait for hydrolysis before microbial assimilation. Narancic and coauthors showed that blend performance depends on the receiving environment [6]. Folino and coauthors likewise tied biodegradation to structure, conditions and microbial populations [7]. Vardar and coauthors separated polymers by anaerobic behaviour and process conditions [8]. The invented bag uses one carbon content for the whole object. Real bags may contain fillers, inks, adhesives and fossil derived carbon. PBAT carbon is not automatically biogenic. Using the non fossil methane factor therefore gives a lower bound for some formulations. A fossil methane factor near 29.8 would raise every uncaptured penalty. The audit keeps 27.0 to avoid overstating the case.\n\nThe gas split also deserves sensitivity treatment. If only 45 percent of mineralised carbon entered methane, the uncaptured ratio would fall. If 65 percent entered methane, the ratio would rise. The qualitative ordering would remain unchanged across that range. Methane would still dominate the excess because its factor is much larger than one. Cover soil oxidation would act like additional capture. It could convert part of escaping methane before release. That pathway is real, but it depends on cover thickness, moisture, temperature and gas flux. High flux can overwhelm methanotrophic capacity. Cracks and preferential paths can bypass the oxidising layer. Assigning a generous oxidation credit to every bag would repeat the label error in another form. Site measurement should earn that credit, not marketing language.\n\nA common objection says that slow degradation makes the bag harmless in landfill. The ledger shows a narrower truth. Slow degradation delays and reduces gas formation during a fixed accounting window. It does not destroy the carbon. Residual polymer can fragment, migrate with leachate solids or remain for later conversion. Another objection says that fast degradation proves environmental superiority. The ledger rejects that shortcut under uncaptured anaerobic conditions. Faster mineralisation can produce methane sooner and in larger amount. The desirable outcome is controlled conversion in the intended system. Aerobic composting gives carbon dioxide, water, biomass and humus like residues when properly managed. Anaerobic digestion with captured biogas can recover energy while oxidising methane. Common landfill burial gives neither control nor reliable product recovery for the bag. Destination, not adjective, decides the result.\n\nPolicy and labelling implications follow from the partition. A compostable claim should name the required facility type in plain language. Collection instructions should separate industrial composting, home composting and anaerobic digestion. Procurement should ask where bags actually go after use in that municipality. A city without organics collection should not buy compostable bags for climate reasons alone. A city with food waste collection may benefit when bags increase participation and reach treatment. That benefit belongs to the collection system, not to polymer chemistry alone. Standards already define controlled conditions for compostability claims [2] [3]. Communication should not widen those conditions silently. The audit contribution is to attach numbers to that communication duty. Extent, identity and capture belong on the same page.\n\nLimitations remain substantial and should travel with every number. The bag is invented, so its carbon content is not a market average. The gas split is fixed, while real landfill gas evolves with waste age. The methane factor uses a hundred year horizon, while near term forcing is stronger. Biomass incorporation and dissolved inorganic carbon are folded into the non mineralised remainder. Leachate export of oligomers is not tracked. Additives, inks and fillers are not speciated. Capture is treated as effective and immediate, while real collection starts after cells are built and capped. Early emissions before gas collection can escape. Those limitations mostly argue for site specific modelling before policy use. They do not invalidate the partition identity. Any improved model still must separate extent, identity and capture.\n\nEvidence quality also limits how far scenario anchors can travel. Methane potential tests are designed to estimate ultimate conversion under favourable laboratory conditions [11]. Semi-continuous tests better imitate operation, yet they still use controlled feeding and mixing. Landfill burial adds compaction, dry zones, preferential flow and decades of changing chemistry. Commercial bag studies differ in thickness, blend ratio and inoculum [9] [10]. Reviews agree that environment and structure jointly control outcomes [6] [7] [8]. That agreement supports brackets rather than a point estimate. The present results should therefore be quoted with their scenario labels. Saying that a bag emits 36.2 grams without naming 27 percent mineralisation and zero capture would misuse the audit. The number is conditional by design. Conditional numbers are more useful than false precision.\n\nThe time profile deserves separate attention. Methane emitted early has strong near term forcing. Methane emitted after decades still matters, but its pulse enters a different atmosphere. A hundred year factor treats both pulses with the same weight. That convention aids comparison and hides timing. Slow bag degradation could therefore look better under a near term climate lens than the ledger suggests. Fast degradation with poor capture looks worse under that lens. Capture infrastructure also changes over time. Wells may be installed after a cell reaches final height. Early gas can escape before collection begins. Later capture may improve as cover and wells mature. A dynamic model would integrate extent rate, capture rate and methane factor over time. The static partition identifies which dynamic terms deserve measurement first.\n\nCounterfactual materials require equal discipline. A conventional polyethylene bag buried in landfill produces little methane from its own carbon. That fact does not make it environmentally preferable overall. It persists, fragments and carries fossil carbon from production. Paper bags can degrade anaerobically and also produce methane. Reusable bags spread production impacts across many trips when actually reused. The present audit does not rank those alternatives. It prevents one specific accounting error. Compostable carbon should not receive aerobic treatment credit after anaerobic burial. Any comparison with other bags must apply the same destination logic to every material. It must also count production, reuse, litter, recycling and food waste capture effects. Narrow clarity first makes broader comparison possible later.\n\nFood waste interaction is the strongest practical argument for compostable liners. A liner can make household organics collection cleaner and increase participation. Captured food waste diverted from landfill can avoid substantial methane. That system benefit may outweigh the liner penalty when collection reaches digestion or composting. The benefit disappears when the liner and food waste both enter mixed refuse. It can also shrink when treatment plants screen out bags before digestion. Some facilities accept certified bags, while others remove all film as contamination. Local operating rules therefore decide real fate. Procurement should verify acceptance at the receiving plant, not only certification on the bag. The audit numbers help weigh liner carbon against diverted food carbon. They do not replace a municipal mass balance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a compostable bag buried in a common landfill. The method partitioned declared invented bag carbon by mineralisation extent, gas identity and capture. The results show that anaerobic burial carries a large methane penalty without capture. At 27 percent mineralisation, uncaptured burial gives 36.2 grams of carbon dioxide equivalent per bag. Aerobic conversion of the same carbon gives 6.2 grams. Capture at 75 percent still leaves 13.7 grams. Therefore, the conclusion is that destination controls the climate meaning of compostability. A bag designed for aerobic industrial composting should reach that system. Burial in mixed refuse converts a managed material claim into an unmanaged anaerobic experiment.\n\nThis novel contribution is the joint ledger rather than any single emission factor. It separates how much carbon mineralises from which gas receives that carbon. It also separates generated methane from captured and flared methane. Those separations prevent two opposite errors. Slow degradation should not be mistaken for disappearance. Fast degradation should not be mistaken for climate benefit under uncaptured burial. The original advance is modest, transparent and reproducible with declared inputs. Future work should replace the invented bag with measured elemental composition. It should also model time dependent extent, cover oxidation and delayed gas collection. Until then, labels and procurement should state the required destination plainly. Compostable is a conditional chemical property, not a guarantee after burial.\n\nThe practical message is short enough for a label and a procurement form. Name the treatment system that the bag requires. Verify that local collection delivers bags to that system. Measure capture where anaerobic treatment or burial is expected. Report mineralisation extent with its environment and time horizon. Those four habits would align chemistry, logistics and public language. They would also protect genuinely useful compostable products from inflated claims. A bag that helps collect food waste into controlled treatment can earn its place. A bag buried with mixed refuse cannot borrow that credit. The methane ledger makes the difference visible in grams."
+    }
+  ],
+  "slug": "compostable-bag-common-landfill-anaerobic-methane-carbon-partition-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite bag carbon partition by mineralised fraction without gas capture.",
+      "rows": [
+        [
+          "Mineralised carbon",
+          "Methane formed (g)",
+          "Direct carbon dioxide (g)",
+          "Anaerobic total (g CO2e)",
+          "Aerobic total (g CO2)"
+        ],
+        [
+          "10 percent",
+          "0.46",
+          "1.03",
+          "13.4",
+          "2.3"
+        ],
+        [
+          "27 percent",
+          "1.24",
+          "2.78",
+          "36.2",
+          "6.2"
+        ],
+        [
+          "71 percent",
+          "3.26",
+          "7.31",
+          "95.2",
+          "16.2"
+        ],
+        [
+          "90 percent",
+          "4.13",
+          "9.26",
+          "120.7",
+          "20.6"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no bag was sampled, buried or measured."
+    },
+    {
+      "caption": "Capture and flaring sensitivity at 27 percent mineralisation of the invented bag carbon.",
+      "rows": [
+        [
+          "Effective capture",
+          "Uncaptured methane (g)",
+          "Flared carbon dioxide (g)",
+          "Total (g CO2e)",
+          "Ratio to aerobic"
+        ],
+        [
+          "0 percent",
+          "1.24",
+          "0.00",
+          "36.2",
+          "5.9"
+        ],
+        [
+          "50 percent",
+          "0.62",
+          "1.70",
+          "21.2",
+          "3.4"
+        ],
+        [
+          "75 percent",
+          "0.31",
+          "2.55",
+          "13.7",
+          "2.2"
+        ],
+        [
+          "90 percent",
+          "0.12",
+          "3.06",
+          "9.2",
+          "1.5"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and the methane factor discussed in reference [12]."
+    }
+  ],
+  "title": "Buried Leaf, Methane Ledger: A Carbon Partition Audit of a Compostable Bag in a Common Landfill"
+}
