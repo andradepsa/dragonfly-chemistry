@@ -1,0 +1,331 @@
+{
+  "abstract": "The objective of this article is to audit the claim that a new wardrobe with laminated faces and banded visible edges is effectively sealed against formaldehyde emission. The method is a declared invented composite scenario of a wardrobe in a 24.96 cubic metre bedroom, with separate areas and emission factors for laminated faces, thin back, unlaminated returns, banded edges, hidden unbanded edges and drilled holes. Source strength is partitioned, then converted to concentration at three ventilation rates, with sensitivity, decay and intervention cases. The result is that hidden and unfinished surfaces supply 57.4 percent of the 439.4 micrograms per hour source, while edges and holes supply 24.2 percent from 5.4 percent of the area. The conclusion is that visible finishing cannot settle the emission account; complete edge banding, back treatment and sustained ventilation must be judged together, with loading and air exchange stated. Sensitivity checks show that the hidden share remains large even when edge and back factors are halved, so the central grading does not depend on one favourable coefficient.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT104",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no wardrobe, board sample or bedroom air was measured.",
+    "ethics": "No human participants, animals or identifiable personal data were involved; the wardrobe and bedroom form a declared invented composite scenario.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Bedroom volume V = 3.2 x 3.0 x 2.6 = 24.96 m3",
+    "Edge area = 55 m x 0.018 m = 0.99 m2, reported as 1.0 m2",
+    "Total emitting area = 14.0 + 3.0 + 1.0 + 1.0 + 0.034 = 19.034 m2",
+    "Base source E = 14.0x12 + 3.0x40 + 1.0x45 + 0.55x35 + 0.45x180 + 0.034x180 = 439.4 ug/h",
+    "Hidden share = (120.0 + 45.0 + 81.0 + 6.1) / 439.4 = 57.4 percent",
+    "Edge and hole share = (19.3 + 81.0 + 6.1) / 439.4 = 24.2 percent from 5.4 percent of area",
+    "Fully banded source = 439.4 - 81.0 + 0.45x35 = 374.2 ug/h, a 14.9 percent reduction",
+    "Back sealed and fully banded source = 374.2 - (120.0 - 36.0) = 290.2 ug/h, a 34.0 percent reduction",
+    "Steady concentration C = 10 + E / (ACH x V); at 0.3 ACH, C = 10 + 439.4 / 7.49 = 68.7 ug/m3",
+    "Steady concentration at 0.7 ACH = 10 + 439.4 / 17.47 = 35.2 ug/m3; at 1.5 ACH = 21.7 ug/m3",
+    "One hour at 0.7 ACH from 68.7: C = 35.2 + (68.7 - 35.2) x exp(-0.7) = 51.8 ug/m3",
+    "Decay factor at 30 days = 0.65 exp(-30/14) + 0.35 exp(-30/180) = 0.372; source = 163.5 ug/h"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "formaldehyde emission",
+    "edge banding",
+    "wood-based panels",
+    "indoor air quality",
+    "loading ratio",
+    "bedroom ventilation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:38:21Z",
+  "references": [
+    {
+      "authors": "Kim, S.; Kim, J.-A.; Kim, H.-J.; Lee, H. H.; Yoon, D.-W.",
+      "database": "openalex",
+      "source": "Polymer Testing",
+      "source_site": "https://doi.org/",
+      "title": "The effects of edge sealing treatment applied to wood-based composites on formaldehyde emission by desiccator test method",
+      "url": "https://doi.org/10.1016/j.polymertesting.2006.05.010",
+      "year": 2006
+    },
+    {
+      "authors": "Medved, S.; Forštnarič, J.",
+      "database": "openalex",
+      "source": "Acta Silvae et Ligni",
+      "source_site": "https://doi.org/",
+      "title": "Formaldehyde barrier efficiency of melamine impregnated paper and melamine edge-banding tape surfaced particleboard and MDF",
+      "url": "https://doi.org/10.20315/asetl.116.4",
+      "year": 2018
+    },
+    {
+      "authors": "Park, B.-D.; Kang, E.-C.; Lee, S.-M.; Park, J. Y.",
+      "database": "openalex",
+      "source": "Journal of the Korean Wood Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Formaldehyde Emission of Wood-Based Composite Panels with Different Surface Lamination Materials Using Desiccator Method",
+      "url": "https://doi.org/10.5658/wood.2016.44.4.600",
+      "year": 2016
+    },
+    {
+      "authors": "Salem, M. Z. M.; Böhm, M.",
+      "database": "openalex",
+      "source": "BioResources",
+      "source_site": "https://doi.org/",
+      "title": "Understanding of Formaldehyde Emissions from Solid Wood: An Overview",
+      "url": "https://doi.org/10.15376/biores.8.3.4775-4790",
+      "year": 2013
+    },
+    {
+      "authors": "Molhave, L.; Dueholm, S.; Jensen, L.",
+      "database": "crossref",
+      "source": "Indoor Air",
+      "source_site": "https://doi.org/",
+      "title": "Assessment of Exposures and Health Risks Related to Formaldehyde Emissions from Furniture: a Case Study",
+      "url": "https://doi.org/10.1111/j.1600-0668.1995.t01-2-00002.x",
+      "year": 1995
+    },
+    {
+      "authors": "Brown, S.",
+      "database": "crossref",
+      "source": "Indoor Air",
+      "source_site": "https://doi.org/",
+      "title": "Chamber Assessment of Formaldehyde and VOC Emissions from Wood-Based Panels",
+      "url": "https://doi.org/10.1111/j.1600-0668.1999.t01-1-00008.x",
+      "year": 1999
+    },
+    {
+      "authors": "Xiong, J.; Liu, C.; Zhang, Y.",
+      "database": "crossref",
+      "source": "Atmospheric Environment",
+      "source_site": "https://doi.org/",
+      "title": "A general analytical model for formaldehyde and VOC emission/sorption in single-layer building materials and its application in determining the characteristic parameters",
+      "url": "https://doi.org/10.1016/j.atmosenv.2011.10.063",
+      "year": 2012
+    },
+    {
+      "authors": "Gunnarsen, L.",
+      "database": "crossref",
+      "source": "Indoor Air",
+      "source_site": "https://doi.org/",
+      "title": "The Influence of Area-Specific Ventilation Rate on the Emissions from Construction Products",
+      "url": "https://doi.org/10.1111/j.1600-0668.1997.t01-2-00005.x",
+      "year": 1997
+    },
+    {
+      "authors": "Sherman, M.; Hodgson, A.",
+      "database": "crossref",
+      "source": "Indoor Air",
+      "source_site": "https://doi.org/",
+      "title": "Formaldehyde as a basis for residential ventilation rates",
+      "url": "https://doi.org/10.1046/j.1600-0668.2003.00188.x",
+      "year": 2003
+    },
+    {
+      "authors": "Liang, W.; Yang, X.",
+      "database": "crossref",
+      "source": "Building and Environment",
+      "source_site": "https://doi.org/",
+      "title": "Indoor formaldehyde in real buildings: Emission source identification, overall emission rate estimation, concentration increase and decay patterns",
+      "url": "https://doi.org/10.1016/j.buildenv.2013.08.009",
+      "year": 2013
+    },
+    {
+      "authors": "Kim, H.; Tanabe, S.",
+      "database": "crossref",
+      "source": "Construction and Building Materials",
+      "source_site": "https://doi.org/",
+      "title": "Influence of sorption area ratio and test method on formaldehyde reduction performance for sorptive building materials",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2014.07.110",
+      "year": 2014
+    },
+    {
+      "authors": "Huang, S.; Xiong, J.; Zhang, Y.",
+      "database": "crossref",
+      "source": "Journal of Hazardous Materials",
+      "source_site": "https://doi.org/",
+      "title": "A rapid and accurate method, ventilated chamber C-history method, of measuring the emission characteristic parameters of formaldehyde/VOCs in building materials",
+      "url": "https://doi.org/10.1016/j.jhazmat.2013.08.001",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A new wardrobe is usually judged by what the eye can see. The doors are smooth, the visible edges carry a neat strip of banding, and the showroom description may call the surface sealed. That visual judgement hides a chemical accounting problem. A wardrobe is not one surface but many surfaces, and they do not all emit at the same rate. Laminated faces, thin backs, shelf undersides, cut edges, drilled holes and hidden returns can each contribute formaldehyde to a bedroom. The claim audited here is therefore precise: if the visible faces are laminated and the visible edges are banded, the remaining emission must be small. This article tests that claim by area, by flux and by room dilution, rather than by appearance [1][2].\n\nFormaldehyde in wood-based panels is associated mainly with resin chemistry and with the slow release of free or weakly bound formaldehyde from the board. Surface lamination can act as a barrier, but a barrier is a resistance, not a metaphysical wall. Edge sealing studies show that treating exposed composite edges changes measured emission, which means the edge is a real source path and not a decorative detail [1]. Work on melamine surfaces and melamine edge-banding likewise treats barrier efficiency as a quantity to be measured, not as a promise of zero release [2]. Studies of different lamination materials reach the same practical point from the face side: the covering matters because the uncovered board beneath it remains chemically active [3].\n\nThe hidden-face problem follows from geometry before it follows from toxicology. A thin edge has little area compared with a door face, so it is easily dismissed in a sales conversation. Yet emission is area multiplied by flux per unit area. A small area with a much larger flux can rival a large area with a small flux. Reviews of formaldehyde emission from wood products stress that source strength depends on material, surface condition and environment together [4]. A wardrobe multiplies those variables inside one object. Its back may be thinner and less finished than its doors. Its interior may be enclosed for most of the day. Its cut edges may face a wall, where nobody inspects the banding.\n\nFurniture has long been treated as an indoor source in its own right, not merely as a passive object in a room [5]. Chamber studies of wood-based panels also show why a single emission number needs a stated loading, air exchange and test duration before it can travel to a bedroom [6]. The present audit therefore refuses two opposite shortcuts. It does not declare every new wardrobe dangerous, and it does not declare a laminated wardrobe inert. It asks how the source is partitioned, which parts dominate under stated assumptions, and which interventions change the total enough to matter.\n\nThe contribution of this article is a new framework for that partition: a hidden-face loading ledger. The ledger separates visible laminated area, interior laminated area, thin back area, unlaminated returns, banded edges, unbanded hidden edges and drilled holes. Each class receives a declared emission factor in an invented composite scenario. The room is then treated as a ventilated box, so source strength becomes concentration only after air exchange is named. This novel separation matters because two wardrobes with the same outside dimensions can have different hidden areas, different edge treatment and different backs. A single product label cannot carry all of that information.\n\nThe scenario is invented and declared as such throughout. No wardrobe was bought, no bedroom was sampled and no formaldehyde concentration was measured. The numbers are chosen to expose the arithmetic of the claim, with sensitivity checks showing which conclusions survive wide changes in the assumed factors. That restraint is important. A theoretical audit can prove that a claim is badly formed, for example by showing that it ignores a dominant term, without pretending to certify a real product. The question is not whether one named wardrobe passes a standard. The question is whether visible sealing, by itself, logically settles the emission account. It does not, and the ledger shows why.\n\nA useful way to see the problem is to follow a single formaldehyde molecule in imagination. It begins in resin or in a weakly bound reservoir inside the board. It diffuses through a network of wood particles, adhesive and voids. It may leave through a laminated face, slowly, because the face layer resists transport. It may instead travel to a cut edge and leave through exposed core with far less resistance. It may enter the wardrobe interior, sorb onto clothing, and return to the bedroom days later on fabric. None of those paths is visible in a showroom. Yet each path has an area, a resistance and a receiving volume. Chemistry becomes practical when those three quantities are named together. The ledger in this article is simply that naming exercise carried through with consistent units. It also explains why two honest observers can disagree about a wardrobe. One observer inspects the finish and reports a sealed object. Another measures room air after a closed night and reports a source. Both may describe their own observation correctly. The disagreement arises because finish and source are different variables. A theoretical audit earns its keep by refusing to let one variable impersonate the other, and by showing exactly where the missing terms enter the account [5][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Formaldehyde emission from a board can be described at three levels. The first level is the reservoir inside the material: resin, wood constituents and moisture govern how much formaldehyde can be generated or released over time. The second level is transport through the board and across its surface layer. The third level is removal by room air. Confusing these levels produces most loose claims. A surface film may slow transport without removing the reservoir. Ventilation may lower concentration without changing the source. Ageing may deplete the most available fraction while a slower fraction persists. Each level needs its own term in the ledger [4][7].\n\nUrea-formaldehyde bonded products are the classic case because hydrolysis and residual free formaldehyde can sustain release, especially when temperature and humidity rise. Other resin systems generally emit less, but the audit logic does not depend on one resin. Even a low-emitting board has faces, edges and backs. If the face factor falls, the relative share of an untreated edge can rise. That is a general partition effect: improving the largest visible surface makes the neglected surfaces more important in percentage terms. Edge sealing experiments are valuable precisely because they isolate that neglected path [1]. Barrier studies of melamine paper and edge tape similarly compare paths instead of assuming that one finish closes the whole object [2].\n\nA chamber emission factor is not a property like density. It is measured under a loading ratio, an air exchange rate, a temperature, a humidity and a sampling schedule. Brown's chamber assessment of wood-based panels belongs to a tradition that makes those conditions explicit [6]. When a factor moves from chamber to bedroom, the loading ratio changes first. Loading is emitting area divided by room volume. A wardrobe in a small bedroom can present a loading that a larger room would dilute. Gunnarsen's work on area-specific ventilation makes the companion point: ventilation should be judged against source area, not only against floor area or occupant count [8]. A room can satisfy a generic air-change habit and still be weakly ventilated for its furniture load.\n\nThe simplest room model is a well-mixed box with a constant source. Concentration rises toward a steady value set by source strength divided by ventilation flow, plus the outdoor contribution. The approach to that value has a time constant equal to the inverse of the air-change rate. Sherman and Hodgson used formaldehyde to examine residential ventilation rates, which shows that source and ventilation must be discussed together [9]. The box model is deliberately plain. It ignores stratification, door opening, sorption and the breathing zone near the wardrobe. Its virtue is that it forces every claim to name a flow. Without a flow, a concentration claim has no denominator.\n\nReal buildings complicate the box in instructive ways. Liang and Yang identified emission sources in real buildings and followed concentration increase and decay patterns rather than assuming a fixed indoor level [10]. Their framing warns against treating a morning reading as the whole story. A bedroom closed overnight, opened in the morning and heated in the afternoon is a sequence of regimes. The wardrobe source also changes with temperature and humidity during that sequence. A ledger must therefore report conditions with each concentration. A number without air exchange, temperature and elapsed time is an anecdote wearing a unit.\n\nSorption adds a second reservoir outside the board. Walls, textiles, books and other furnishings can take up formaldehyde when room concentration is high and release it when concentration falls. Analytical models of emission and sorption in building materials formalise that exchange [7]. Sorptive materials can reduce a peak, but the reduction depends on sorption area, capacity and test method [11]. In a bedroom, sorption means that opening a window does not simply erase the previous night. It also means that a short measurement after ventilation can flatter the room. The source ledger and the room ledger are related, but they are not identical.\n\nMeasurement methods for emission characteristics try to separate material parameters from chamber artefacts. The ventilated chamber C-history method was developed to estimate formaldehyde and volatile organic compound emission parameters more rapidly and accurately [12]. That effort matters here because the present article uses declared factors, not fitted parameters. A fitted parameter set would describe a tested specimen. A declared factor set describes an argument. The argument can still be checked: areas must sum, fluxes must multiply correctly, room flows must divide correctly and sensitivity ranges must be honest. What it cannot do is impersonate a laboratory result.\n\nThe interior of a wardrobe deserves separate treatment. Behind closed doors, the air volume is small and exchange with the bedroom is slow. A linear source model extrapolated into that small volume predicts a very high internal concentration. In reality, emission is suppressed as the surrounding concentration approaches an equilibrium value for the material surface. The correct lesson is not the extrapolated number. The correct lesson is that the interior is a coupled compartment, not a free extension of the room. Opening the doors exchanges that compartment with the bedroom. Clothes inside can also sorb and later release formaldehyde. A one-box bedroom model is therefore a first ledger, not a complete exposure model.\n\nHealth interpretation requires similar restraint. Formaldehyde is an irritant and a recognised hazardous indoor pollutant, and guidance values exist in several jurisdictions. This article does not convert its invented concentrations into a medical verdict for a person. Sensitivity, exposure duration, co-pollutants and the difference between a room average and a breathing zone all matter. The audit instead grades claims about sources and controls. That grading is useful before any health discussion begins, because a control that removes only a minor source share should not be sold as a solution. Conversely, a modest percentage reduction in source strength may still be worthwhile if it is cheap, durable and combined with ventilation.\n\nThree claim types recur in furniture conversations. The first is an identity claim: laminated means sealed. The second is a completeness claim: banded visible edges mean the edges are done. The third is a remedy claim: airing the room briefly means the problem is cleared. Each claim fails in a different way. The identity claim confuses resistance with zero flux. The completeness claim ignores hidden geometry. The remedy claim confuses a transient concentration dip with source removal. The ledger below assigns each claim a grade based on arithmetic, not on tone. A claim can be partly useful and still be graded unsupported in its strong form.\n\nDiffusion language clarifies why a thin layer can matter without being absolute. Flux depends on a concentration difference divided by a resistance. Lamination raises resistance on the face path. Edge banding raises resistance on the edge path. An untreated back leaves a comparatively open path over a large area. Those resistances act in parallel, not in series, because formaldehyde can choose any exit. Parallel paths have a well known consequence: closing the easiest path helps, but the remaining paths then carry a larger share of the total. That is why partial sealing shows diminishing returns. It is also why a manufacturer can truthfully report an improved face while the whole-object improvement remains modest. The object total is the sum over paths, and the sum is dominated by whichever parallel routes remain open [1][2][3].\n\nA second theoretical distinction separates emission rate from emission potential. Rate is what leaves per hour under stated conditions. Potential is what could leave over the life of the product if conditions allowed. A wardrobe may have a large potential and a moderate rate because diffusion is slow. Ventilation acts on rate divided by flow, so it controls present concentration. Ageing acts on the accessible reservoir, so it changes future rate. Heat and humidity act on both generation and transport, so they can raise rate without any new furniture entering the room. Keeping those verbs separate prevents a common error in advice. Opening a window does not consume the reservoir. Waiting does not ventilate the room tonight. Sealing a back does not dilute air that is already loaded. Each remedy has a proper target, and the ledger assigns it to that target [10][12].\n\nA third distinction concerns averages. A room average is a bookkeeping quantity, not a promise about every point in the room. Air near a wardrobe door, air at pillow height and air beside an open window can differ during a transient. The well mixed box deliberately averages those differences away. That simplification is acceptable for grading source claims, because source partition does not depend on where a sensor hangs. It is not acceptable for certifying personal exposure. The article therefore uses concentration only to compare ventilation regimes for the same source. It does not convert a room average into a dose. That boundary protects the conclusion from overreach while preserving the arithmetic that makes the conclusion useful [9][7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario. The bedroom measures 3.2 metres by 3.0 metres, with a ceiling height of 2.6 metres. Its volume is therefore 24.96 cubic metres, reported as about 25 cubic metres. The wardrobe is a two-door unit with shelves, a hanging section, a thin back and laminated doors. No brand, board grade or resin type is imitated. Every area and emission factor is stated so that another reader can rebuild the ledger or replace the inputs. The protocol is an audit procedure, not a sampling campaign.\n\nThe first step is an area inventory. Laminated faces total 14.0 square metres when doors, sides, shelves and interior faces are counted on both sides where both sides face air. Thin back material contributes 3.0 square metres of emitting face. Unlaminated returns and unfinished undersides contribute 1.0 square metre. Panel edges total 1.0 square metre, from about 55 metres of 18-millimetre edge. Of that edge area, 0.55 square metres is banded and visible, while 0.45 square metres is hidden and unbanded. Drilled shelf and hinge holes add an estimated 0.034 square metres of internal cylindrical surface. The total emitting area is 19.034 square metres.\n\nThe second step assigns a declared emission factor to each class. Laminated faces are assigned 12 micrograms per square metre per hour. The thin back is assigned 40, unlaminated returns 45, banded edges 35, unbanded edges 180 and hole walls 180. These factors are scenario inputs, chosen to span the qualitative ordering reported in the literature: finished faces lower, exposed core higher, banding intermediate [1][2][3]. They are not copied from a single product test. The selection criteria are transparency and ordering, not false precision. Sensitivity analysis later varies the decisive ratios.\n\nThe third step multiplies area by factor to obtain source strength in micrograms per hour. The fourth step places that source in the bedroom box. Three ventilation cases are compared: 0.3, 0.7 and 1.5 air changes per hour. Outdoor formaldehyde is set at 10 micrograms per cubic metre in the invented scenario. Steady concentration is outdoor concentration plus source strength divided by ventilation flow. Transient cases use the exponential approach to steady state. This analysis follows the source-and-ventilation pairing emphasised in residential formaldehyde work [9][8].\n\nThe fifth step compares interventions. One case bands every edge. Another removes all banding to show the value of the existing visible banding. A third seals the thin back to the laminated-face factor as well as banding every edge. A fourth case raises temperature and humidity through a declared source multiplier of 1.6. A fifth case follows source decay over 180 days with two exponential fractions. Each comparison changes one ledger term at a time, except the combined back-and-edge case, which is labelled as combined. That discipline prevents a remedy bundle from hiding which term did the work.\n\nThe sixth step grades claims. A claim is graded forced by arithmetic when it follows from area and flow identities under any plausible factors. It is graded coefficient dependent when its size, but not its direction, changes with the declared factors. It is graded unsupported when the ledger contains a major term that the claim ignores. This grading borrows the caution of chamber science: conditions and loading must travel with the number [6][12]. It also respects real-building evidence that concentration patterns change with regime and time [10].\n\nNo human participants, animals or personal data are involved. No product is certified and no bedroom is declared safe or unsafe. The data source is the stated scenario, and the review standard is internal consistency plus qualitative agreement with published emission behaviour. Where the linear model would extrapolate absurdly, especially inside the closed wardrobe, the article says so and treats the result as a model boundary. That boundary is part of the method. An audit that hides its breaking point would repeat the fault it criticises in furniture claims.\n\nTwo further protocol choices deserve explicit statement. First, areas are counted where they face air, not where they appear in a catalogue drawing. A shelf has an upper face and a lower face, and both can emit into the wardrobe interior or the bedroom. A door has an outer face and an inner face with different receiving volumes. Counting both faces is not double counting; it is the physical surface available for transport. Second, the back is counted once, because one side faces the wardrobe interior and the other side faces the narrow gap toward the wall. Both sides can contribute, but the declared factor already represents the combined behaviour of that thin sheet in the scenario. Stating the convention matters more than defending it as universal. Another auditor may split the back into two faces with lower factors and reach a similar source term. The comparison standard is whether the total and the partition remain intelligible after the convention is declared [6][12].\n\nUncertainty is handled by ranges rather than by decorative decimal places. The base factors are round numbers because they are scenario inputs. Results are reported to one decimal place only so that additions can be checked. That precision is arithmetic, not metrological. Sensitivity cases halve decisive factors, double the quality of the laminated face, and apply a hot humid multiplier. If a conclusion changes direction inside those ranges, the article grades it coefficient dependent. If it survives, the article says so. This procedure is stricter than choosing one favourable set of inputs. It also mirrors the caution required when chamber parameters move into real rooms, where loading, sorption and regime changes widen every interval [10][11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base ledger gives a total source strength of 439.4 micrograms per hour. Laminated faces contribute 168.0, the thin back 120.0 and unlaminated returns 45.0. Banded visible edges contribute 19.3, hidden unbanded edges 81.0 and drilled holes 6.1. The result that matters first is the partition, not the total. Hidden or unfinished classes, namely the back, the returns, the hidden edges and the holes, contribute 252.1 micrograms per hour. That is 57.4 percent of the total source. The evidence shows that a majority source share can sit outside the surfaces a buyer normally inspects. A claim based on visible finish therefore fails before ventilation is even discussed.\n\nEdges and holes make the geometry point sharply. Together they occupy 1.034 square metres, only 5.4 percent of emitting area. Together they emit 106.4 micrograms per hour, or 24.2 percent of the total. This finding demonstrates why area alone is a bad proxy for source importance. The edge is thin, but it exposes board core directly. Edge sealing research exists because that exposure is measurable [1]. Edge-banding barrier research exists because a tape can reduce, without necessarily abolishing, that path [2]. In the ledger, banding is neither useless nor magical. It is a resistance applied to a high-flux class.\n\nBanding every edge lowers the source from 439.4 to 374.2 micrograms per hour. The reduction is 65.3 micrograms per hour, or 14.9 percent. Removing all banding raises the source to 519.2, an increase of 18.2 percent over the base case. Those two comparisons bound the edge intervention honestly. Complete banding is worthwhile, especially because hidden edges are cheap to treat during manufacture or assembly. Yet complete banding leaves the back and returns untouched. A seller who presents banding as the whole answer overstates a real but partial gain. The ledger separates a good measure from a sufficient measure.\n\nSealing the thin back changes the picture more than many buyers would expect. If the back factor falls from 40 to the laminated value of 12, its contribution drops from 120.0 to 36.0. Combined with complete edge banding, the total source becomes 290.2 micrograms per hour. That is 34.0 percent below the base case. The back is easy to ignore because it faces the wall and is often thinner than the carcass. In source terms, however, it is a large, weakly finished sheet placed inside the room envelope. The audit therefore ranks back treatment with edge treatment, not as an afterthought. Hidden does not mean outside the room.\n\nVentilation converts source strength into concentration, and the conversion is unforgiving in a small bedroom. At 0.3 air changes per hour, ventilation flow is 7.49 cubic metres per hour. The source increment is 58.7 micrograms per cubic metre, giving a steady total of 68.7 with the declared outdoor contribution. At 0.7 air changes, flow is 17.47 and the increment falls to 25.2, for a total of 35.2. At 1.5 air changes, the increment is 11.7 and the total is 21.7. The result shows that the same wardrobe can be associated with very different room averages. Any concentration claim that omits air exchange is incomplete by construction [9][8].\n\nLoading ratio explains why small rooms deserve special care. Total emitting area divided by bedroom volume is 19.034 divided by 24.96, or 0.76 square metres per cubic metre. That ratio is high because a wardrobe is a large piece of furniture in a modest room. Chamber results obtained at lower loading cannot be transferred by intuition. Area-specific ventilation is the right companion variable because it relates fresh air to source area [8]. In the base case at 0.3 air changes, fresh air per emitting area is only 0.39 cubic metres per square metre per hour. At 1.5 air changes it is 1.97. The wardrobe did not change; the denominator did.\n\nTransient behaviour weakens the brief-airing remedy. Suppose the room has reached the steady total of 68.7 at 0.3 air changes. Ventilation then rises to 0.7 for one hour, with the source held constant. Concentration moves toward the new steady total of 35.2, but after one hour it is still about 51.8. The exponential term explains the lag: one hour is shorter than the time needed to replace the room air several times. Sorption would slow the fall further by releasing stored formaldehyde as concentration drops [7][11]. Airing helps, and repeated airing helps more. A single short airing does not reset the room to outdoor conditions.\n\nTemperature and humidity can reverse a ventilation gain. The declared hot and humid multiplier of 1.6 raises source strength to 703.0 micrograms per hour. At 0.3 air changes, the steady total becomes 103.9 micrograms per cubic metre. At 0.7 air changes it becomes 50.2, and at 1.5 it becomes 28.8. These are scenario values, not forecasts for a named climate. Their function is to show interaction: a warm closed bedroom is not the same test as a cool ventilated one. Emission parameter studies treat temperature as a variable for this reason [12]. Advice that ignores season and humidity is missing a multiplier.\n\nSource decay helps over months, but it does not rescue the first weeks by itself. The declared decay model assigns 65 percent of the initial source to a fraction with a 14-day time constant. The remaining 35 percent has a 180-day time constant. After 30 days the source factor is 0.372, giving 163.5 micrograms per hour. After 90 days the factor is 0.213, giving 93.8. After 180 days it is 0.129, giving 56.6. The integrated emission over the first 30 days is about 187 milligrams. Ageing is real, yet the early period carries a large share of the emitted mass. Waiting is a strategy only when the room can be ventilated or left unused meanwhile.\n\nSensitivity analysis tests whether the hidden-majority conclusion is an artefact of chosen factors. If the unbanded edge factor is halved from 180 to 90, hidden edges contribute 40.5 instead of 81.0. The total falls to 398.9, and the hidden share falls to 53.1 percent. If the back factor is also halved, from 40 to 20, the total falls to 338.9 and the hidden share becomes 44.8 percent. The strong majority claim is therefore coefficient dependent. The weaker and more important claim survives: hidden classes remain a large minority even after generous reductions. A visible-finish claim still ignores roughly half the ledger.\n\nThe opposite sensitivity is equally instructive. If laminated faces perform twice as well as assumed, at 6 rather than 12, their contribution falls to 84.0. Total source becomes 355.4, and the hidden share rises to 70.9 percent. Better visible finishing makes the hidden partition more dominant, not less. This is the central paradox of partial sealing. Each improvement to the inspected surface raises the relative importance of the uninspected remainder. Product development that stops at the door face can therefore show diminishing returns. The next unit of effort belongs on backs, returns and hidden edges.\n\nThe closed wardrobe interior marks the boundary of the linear model. Interior faces and shelves might contribute roughly 180 micrograms per hour in the base partition. If that source were placed in a 1.2 cubic metre cabinet with very slow leakage, the box equation would predict an extreme internal concentration. That prediction should not be believed as a concentration. Emission slows as surface equilibrium is approached, and sorption by clothes and board buffers the air. The valid inference is directional: the interior is a distinct compartment whose air is exchanged in pulses when doors open. Real-building source identification also warns that compartments and regimes shape observed patterns [10]. A bedroom average can hide short, local exchanges near the wardrobe.\n\nComparison with chamber language prevents another misunderstanding. A board class or a chamber result describes a specimen under stated loading and exchange. It does not describe a furnished room. Brown's chamber work and later parameter methods are useful because they make test conditions visible [6][12]. The bedroom ledger uses that lesson in reverse: it states the room conditions that a chamber number would need before it could be applied. Furniture exposure assessment has always required that translation step [5]. Without it, a low chamber value and a high bedroom loading can coexist without contradiction. The contradiction appears only when marketing removes the conditions.\n\nPractical ranking follows from the partition. First, ventilate the bedroom during the early weeks, especially overnight and in hot humid weather. Second, treat hidden edges and the back during manufacture or assembly, when access is easy. Third, prefer lower-emitting board and finishes, while remembering that better faces raise the hidden share. Fourth, allow time and airing before a vulnerable occupant sleeps in the room, without treating a brief airing as proof of clearance. Fifth, judge any product claim by whether it states loading, air exchange, temperature, humidity and which surfaces were treated. Those criteria are cheap to demand and hard to fake.\n\nThe claim grades are now clear. Laminated means sealed is unsupported, because laminated faces still carry the largest single contribution in the base ledger. Banded visible edges mean edges are done is unsupported, because hidden edges and holes remain. Complete banding helps is supported but coefficient dependent in size. Back treatment matters is supported across the sensitivity range. Brief airing clears the room is unsupported as a strong claim, although airing lowers concentration. Ventilation rate decides the room average for a given source is forced by arithmetic. That mixture of grades is the honest output: some measures help, none should be described as total.\n\nA comparison between two imaginary wardrobes shows how the ledger should be used in purchasing. Wardrobe A has excellent laminated faces at a factor of 6, but untreated hidden edges and an untreated back. Its source is 355.4 micrograms per hour, as computed in the sensitivity case. Wardrobe B has ordinary faces at 12, complete edge banding and a sealed back. Its source is 290.2. Wardrobe B wins on total source despite losing on the visible finish. That result is not a paradox once parallel paths are understood. It is the expected outcome when hidden terms are large. A buyer who compares only face quality would choose the higher source. A buyer who asks about backs and hidden edges can choose better without any laboratory equipment. The evidence therefore supports a change in the questions asked at purchase, not merely a change in materials [2][3].\n\nThe same comparison warns manufacturers where the next improvement belongs. Once faces are good, further face improvement yields little whole-object gain. Treating the back and hidden edges yields more. That ordering may be commercially awkward because buyers cannot see the improvement. A label that reported whole-object source partition would make the invisible improvement visible. Until such labels are routine, an audit ledger is a substitute. It tells a manufacturer which term dominates and tells a buyer which claim to distrust. It also tells a regulator why specimen tests and room outcomes can diverge. Specimen quality is necessary information. It is not sufficient information for a furnished small bedroom with high loading [5][6].\n\nVentilation advice also becomes more precise when stated as a regime rather than as a gesture. Sustained moderate ventilation during sleep matters more than a dramatic airing before bed followed by a closed door all night. The exponential transient explains why. Concentration rebuilds toward the steady value set by the night regime. A pre-sleep airing lowers the starting point, which helps, but the room then climbs for hours. If the night air-change rate is low, much of the benefit is spent before morning. The practical recommendation is therefore boring and effective: keep some ventilation path open during occupancy in the early weeks, rather than relying on a single heroic opening of windows. That recommendation follows from the box model and from residential ventilation reasoning [9][8].\n\nThere is also a fairness point hidden in the arithmetic. Small bedrooms, rented rooms and rooms where windows cannot stay open carry higher loading and lower dilution. Advice that assumes a large, easily ventilated house quietly shifts the burden onto occupants with the least control. A source-side improvement, such as treating backs and edges during manufacture, helps every room. A ventilation-only remedy helps most where ventilation is already easy. The ledger thus supports product standards that address the whole object, because source reduction is the intervention that travels with the furniture. That is a policy inference, but it rests on the partition result rather than on a preference stated in advance [5][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The wardrobe in this invented scenario emits 439.4 micrograms of formaldehyde per hour in its base configuration. Hidden and unfinished surfaces supply 57.4 percent of that source. Edges and drilled holes supply 24.2 percent from only 5.4 percent of the area. Those two numbers answer the audited claim. Visible lamination and visible banding cannot settle the emission account, because the account contains major terms that visibility does not reach. Edge treatment research and barrier studies support that conclusion qualitatively [1][2]. The ledger adds the partition that a qualitative warning lacks.\n\nInterventions should be ranked by ledger share. Banding every edge cuts the source by 14.9 percent. Sealing the back as well cuts it by 34.0 percent. Ventilation changes concentration even more strongly, from a steady total of 68.7 micrograms per cubic metre at 0.3 air changes to 21.7 at 1.5. That spread follows the source-and-ventilation logic of residential formaldehyde assessment [9]. It also shows why a concentration quoted without air exchange should be returned to its sender. The denominator is part of the result.\n\nTime helps, but on a scale of weeks and months rather than minutes. The declared decay model still leaves 37.2 percent of the initial source after 30 days. A one-hour increase in ventilation leaves the room well above its new steady value. Sorption and the closed wardrobe compartment add further memory to the system [7][11]. Real-building patterns are regime dependent for the same reason [10]. Patience, repeated ventilation and source treatment belong together. Any one of them presented alone becomes a slogan.\n\nThe limits of this article are explicit. Areas and factors are declared scenario inputs, not measurements of a product. The room is well mixed, the source is linear except where the model boundary is flagged, and no health verdict is issued. Those limits do not weaken the claim grading. A claim that ignores hidden surfaces is badly formed under any plausible factor set tested here. Future work with a real wardrobe should measure each surface class, state loading and exchange, and follow the room through closed and ventilated regimes. Until then, the honest caption for a new wardrobe is not sealed and finished. It is laminated where seen, emitting where hidden, and diluted only as well as the bedroom is ventilated.\n\nFor a reader who wants one sentence, it is this: judge a wardrobe by its whole emitting surface and judge a bedroom by its ventilation flow, never by visible finish alone. That sentence contains the article in miniature. Whole surface includes backs, returns, hidden edges and holes. Ventilation flow includes the night regime, not only the moment when windows are opened for inspection. Loading connects the two sides of the sentence. A large source in a small, closed room is a different chemical situation from the same source in a large, ventilated room. Naming those quantities does not require fear, and it does not require trust in a slogan. It requires a ledger, stated conditions and the discipline to grade each claim by the terms it includes or omits [6][9]."
+    }
+  ],
+  "slug": "formaldehyde-wardrobe-edge-banding-hidden-face-loading-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: wardrobe surface inventory, declared emission factors and base source partition.",
+      "rows": [
+        [
+          "Surface class",
+          "Area (m2)",
+          "Factor (ug/m2/h)",
+          "Source (ug/h)"
+        ],
+        [
+          "Laminated faces",
+          "14.0",
+          "12",
+          "168.0"
+        ],
+        [
+          "Thin back",
+          "3.0",
+          "40",
+          "120.0"
+        ],
+        [
+          "Unlaminated returns",
+          "1.0",
+          "45",
+          "45.0"
+        ],
+        [
+          "Banded visible edges",
+          "0.55",
+          "35",
+          "19.3"
+        ],
+        [
+          "Hidden unbanded edges",
+          "0.45",
+          "180",
+          "81.0"
+        ],
+        [
+          "Drilled holes",
+          "0.034",
+          "180",
+          "6.1"
+        ],
+        [
+          "Total",
+          "19.034",
+          "-",
+          "439.4"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no wardrobe, board or bedroom air was measured."
+    },
+    {
+      "caption": "Declared invented scenario: intervention cases and source change from the base wardrobe.",
+      "rows": [
+        [
+          "Case",
+          "Source (ug/h)",
+          "Change",
+          "Interpretation"
+        ],
+        [
+          "Base wardrobe",
+          "439.4",
+          "-",
+          "Hidden share 57.4 percent"
+        ],
+        [
+          "All edges banded",
+          "374.2",
+          "-14.9 percent",
+          "Useful, not sufficient"
+        ],
+        [
+          "No edge banding",
+          "519.2",
+          "+18.2 percent",
+          "Value of existing banding"
+        ],
+        [
+          "Back sealed, edges banded",
+          "290.2",
+          "-34.0 percent",
+          "Hidden surfaces treated"
+        ],
+        [
+          "Hot and humid multiplier 1.6",
+          "703.0",
+          "+60.0 percent",
+          "Season and humidity matter"
+        ],
+        [
+          "After 30 days decay",
+          "163.5",
+          "-62.8 percent",
+          "Early weeks carry large mass"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; factors are stated assumptions, not measurements."
+    },
+    {
+      "caption": "Declared invented scenario: steady bedroom concentration by ventilation rate, with claim grading.",
+      "rows": [
+        [
+          "Ventilation",
+          "Flow (m3/h)",
+          "Steady total (ug/m3)",
+          "Claim grade"
+        ],
+        [
+          "0.3 air changes/h",
+          "7.49",
+          "68.7",
+          "Weak dilution for the load"
+        ],
+        [
+          "0.7 air changes/h",
+          "17.47",
+          "35.2",
+          "Moderate dilution"
+        ],
+        [
+          "1.5 air changes/h",
+          "37.44",
+          "21.7",
+          "Strong dilution"
+        ],
+        [
+          "Laminated means sealed",
+          "-",
+          "-",
+          "Unsupported"
+        ],
+        [
+          "Visible banding means edges done",
+          "-",
+          "-",
+          "Unsupported"
+        ],
+        [
+          "Brief airing clears the room",
+          "-",
+          "-",
+          "Unsupported in strong form"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; outdoor contribution declared as 10 ug/m3."
+    }
+  ],
+  "title": "Sealed Where Seen: Hidden Faces, Edge Banding and Formaldehyde Loading from a New Wardrobe"
+}
