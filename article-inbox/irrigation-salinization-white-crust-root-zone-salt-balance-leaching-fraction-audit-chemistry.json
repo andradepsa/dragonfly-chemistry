@@ -1,0 +1,253 @@
+{
+  "abstract": "A white salt crust on irrigated soil is visible evidence, but it is not a salt inventory. The objective of this article is to audit irrigation salinization through a root-zone salt balance and leaching fraction calculation. The method uses a declared invented composite hectare receiving water of electrical conductivity 1.8 dS per metre. Seasonal crop evapotranspiration is fixed at 600 mm, and tomato, bean, wheat and barley thresholds are compared. Salt input, drainage export, profile salinity, crust mass, sodium adsorption ratio and uncertainty are calculated separately. The results show that tomato needs a leaching fraction near 0.168 and about 721 mm of applied water. That programme imports roughly 8.31 tonnes of dissolved salt per hectare each season. A patchy one-millimetre crust holds only about 0.36 tonnes, so appearance understates the throughflow. The novel contribution is a new framework separating crust evidence, root-zone storage and drainage export. The conclusion is therefore that salinization control must audit water, soil profile and drainage together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT203",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all field, water, soil, crust and yield values are invented declared composite teaching constructions, and no farm was sampled or irrigated.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Leaching requirement: LR = ECw / (5 x target ECe - ECw) = 1.8 / (12.5 - 1.8) = 0.168 for tomato",
+    "Applied water: 600 mm / (1 - 0.168) = 721 mm; drainage = 721 - 600 = 121 mm",
+    "Salt input: 7,213 cubic metres x 1.152 kg per cubic metre = about 8,310 kg per hectare",
+    "Drainage conductivity at steady state: ECd = ECw / LR = 1.8 / 0.168 = about 10.7 dS per metre",
+    "Profile mean ECe: (15 x 6.8 + 15 x 4.9 + 30 x 3.4) / 60 = 4.625 dS per metre",
+    "Tomato relative yield: 100 - 9.9 x (4.625 - 2.5) = about 79 percent",
+    "Sodium adsorption ratio: SAR = 9 / sqrt((4 + 2) / 2) = about 5.2"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "irrigation salinization",
+    "white salt crust",
+    "root-zone salt balance",
+    "leaching fraction",
+    "water quality for agriculture",
+    "crop salt tolerance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:37:28Z",
+  "references": [
+    {
+      "authors": "Food and Agriculture Organization of the United Nations",
+      "database": "fao",
+      "source": "Food and Agriculture Organization of the United Nations",
+      "source_site": "https://www.fao.org/",
+      "title": "Global Status of Salt-Affected Soils",
+      "url": "https://www.fao.org/newsroom/detail/fao-launches-first-major-global-assessment-of-salt-affected-soils-in-50-years/en",
+      "year": 2024
+    },
+    {
+      "authors": "Ayers, R. S.; Westcot, D. W.",
+      "database": "fao",
+      "source": "FAO Irrigation and Drainage Paper 29 Rev. 1",
+      "source_site": "https://www.fao.org/",
+      "title": "Water Quality for Agriculture",
+      "url": "https://www.fao.org/4/T0667E/t0667e08.htm",
+      "year": 1985
+    },
+    {
+      "authors": "Rhoades, J. D.; Kandiah, A.; Mashali, A. M.",
+      "database": "fao",
+      "source": "FAO Irrigation and Drainage Paper 48",
+      "source_site": "https://www.fao.org/",
+      "title": "The Use of Saline Waters for Crop Production",
+      "url": "https://halophyteskh.biosaline.org/sites/default/files/content/BestPractices_MWManagement/FAO48.pdf",
+      "year": 1992
+    },
+    {
+      "authors": "Maas, E. V.; Hoffman, G. J.",
+      "database": "asce",
+      "source": "Journal of the Irrigation and Drainage Division, ASCE",
+      "source_site": "https://ascelibrary.org/",
+      "title": "Crop Salt Tolerance: Current Assessment",
+      "url": "https://doi.org/10.1061/JRCEA4.0001137",
+      "year": 1977
+    },
+    {
+      "authors": "Richards, L. A. (ed.); United States Salinity Laboratory Staff",
+      "database": "usda",
+      "source": "United States Department of Agriculture, Agriculture Handbook No. 60",
+      "source_site": "https://www.ars.usda.gov/",
+      "title": "Diagnosis and Improvement of Saline and Alkali Soils",
+      "url": "https://www.ars.usda.gov/pacific-west-area/riverside-ca/agricultural-water-efficiency-and-salinity-research-unit/docs/publications/handbook-no-60/",
+      "year": 1954
+    },
+    {
+      "authors": "Munns, R.; Tester, M.",
+      "database": "pubmed",
+      "source": "Annual Review of Plant Biology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/18444910/",
+      "title": "Mechanisms of Salinity Tolerance",
+      "url": "https://doi.org/10.1146/annurev.arplant.59.032607.092911",
+      "year": 2008
+    },
+    {
+      "authors": "Machado, R. M. A.; Serralheiro, R. P.",
+      "database": "doaj",
+      "source": "Horticulturae",
+      "source_site": "https://www.mdpi.com/2311-7524/3/2/30",
+      "title": "Soil Salinity: Effect on Vegetable Crop Growth. Management Practices to Prevent and Mitigate Soil Salinization",
+      "url": "https://doi.org/10.3390/horticulturae3020030",
+      "year": 2017
+    },
+    {
+      "authors": "Corwin, D. L.; Lesch, S. M.",
+      "database": "elsevier",
+      "source": "Computers and Electronics in Agriculture",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Apparent Soil Electrical Conductivity Measurements in Agriculture",
+      "url": "https://doi.org/10.1016/j.compag.2004.10.005",
+      "year": 2005
+    },
+    {
+      "authors": "Qadir, M.; Schubert, S.; Oster, J. D.; Sposito, G.; Minhas, P. S.; Cheraghi, S. A. M.; Murtaza, G.; Mirzabaev, A.; Saqib, M.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "High-Magnesium Waters and Soils: Emerging Environmental and Food Security Constraints",
+      "url": "https://doi.org/10.1016/j.scitotenv.2018.06.090",
+      "year": 2018
+    },
+    {
+      "authors": "Hassani, A.; Azapagic, A.; Shokri, N.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Global Predictions of Primary Soil Salinization under Changing Climate in the 21st Century",
+      "url": "https://doi.org/10.1038/s41467-021-26907-3",
+      "year": 2021
+    },
+    {
+      "authors": "Daliakopoulos, I. N.; Tsanis, I. K.; Koutroulis, A.; Kourgialas, N. N.; Varouchakis, A. E.; Karatzas, G. P.; Ritsema, C. J.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The Threat of Soil Salinity: A European Scale Review",
+      "url": "https://doi.org/10.1016/j.scitotenv.2016.08.177",
+      "year": 2016
+    },
+    {
+      "authors": "Shrivastava, P.; Kumar, R.",
+      "database": "elsevier",
+      "source": "Saudi Journal of Biological Sciences",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Soil Salinity: A Serious Environmental Issue and Plant Growth Promoting Bacteria as One of the Tools for Its Alleviation",
+      "url": "https://doi.org/10.1016/j.sjbs.2014.12.001",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A white crust spreading between irrigation furrows looks like a verdict. It tells the grower that salt has reached the surface and dried there. It does not tell how much salt entered with the water. It does not reveal how much remains around the roots. It also says nothing about how much left below the field. Those three quantities can differ by an order of magnitude. Confusing them leads to two opposite management errors. One error treats every pale patch as proof that the whole profile is ruined. The other scrapes or wets the surface and declares the problem solved. This article separates the visible crust, the stored profile salt and the seasonal salt throughflow [1][2].\n\nThe problem is not rare or merely cosmetic. FAO estimated 1,381 million hectares of salt-affected soils in its 2024 global assessment. That area equals 10.7 percent of global land. About ten percent of irrigated cropland was estimated to be affected. The same assessment links part of the damage to poor-quality irrigation water and inadequate drainage [1]. A field-scale audit therefore needs more than a photograph of white ground. It needs a water balance, a salt balance and a crop threshold. It also needs a sampling depth that matches where roots actually extract water. The central question is practical rather than rhetorical. How much extra water must drain below the roots to keep salinity near a chosen limit?\n\nChemistry enters through dissolved ions, not through the colour of the crust. Irrigation water carries sodium, calcium, magnesium, chloride, sulfate and bicarbonate in varying proportions. Evapotranspiration removes nearly pure water from that mixture. Most dissolved salt stays behind unless drainage carries it away. Capillary rise can add more salt from a shallow water table. Fertilizer and mineral weathering may add smaller or larger terms. Precipitation of calcite or gypsum can remove some ions from solution. Exchange reactions can store sodium on clay surfaces. A credible audit names these pathways instead of treating salt as one inert powder [2][3].\n\nElectrical conductivity is the working measure because it responds to total ionic concentration. The conductivity of irrigation water is written ECw. The conductivity of a saturated soil paste extract is written ECe. These symbols look similar, but they describe different samples. ECw describes water entering the field. ECe describes an extract prepared from soil at saturation. Soil solution around roots at field capacity is usually more concentrated than the saturation extract. Comparing ECw directly with a crop ECe threshold therefore mixes two reference states. FAO guidance handles that mismatch through leaching assumptions and crop tables [2]. Ignoring the distinction can make moderately saline water appear safer than it is.\n\nCrop choice changes the answer before any engineering begins. Bean begins losing yield near an ECe of 1.0 dS per metre. Tomato has a threshold near 2.5 dS per metre. Wheat tolerates about 6.0, and barley about 8.0 dS per metre. Those values come from the threshold and slope framework of Maas and Hoffman [4]. The same water can therefore be manageable for barley and unreasonable for bean. A single label such as saline water hides that dependence. The audit must state the crop, the accepted yield loss and the drainage outlet. Without those declarations, a leaching percentage is only a number looking for a decision.\n\nThe contribution of this article is a novel audit sequence for a common field observation. First, the crust is converted into an approximate mass per hectare. Second, seasonal irrigation is converted into tonnes of imported salt. Third, the leaching fraction is calculated for several crop thresholds. Fourth, an invented depth profile is weighted by layer thickness. Fifth, sodium hazard is separated from total salinity hazard. This new framework extends routine leaching arithmetic by forcing each visible sign to meet a mass balance. The scenario is invented and declared, so no farm is being diagnosed. Its value lies in showing which measurements would change the decision.\n\nThree cautions frame the whole analysis. A steady-state leaching equation does not describe one storm or one irrigation. A threshold does not guarantee identical performance for every cultivar or growth stage. Drainage that protects one field can export salt to a neighbour, a drain or an aquifer. Those limits do not make the arithmetic useless. They define where the arithmetic stops and where monitoring must begin. The aim is to prevent a white surface from substituting for evidence. The following sections build the chemical background, state the method, and then test the numbers against sensitivity cases [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Soil salinity has a long diagnostic tradition. Richards and the United States Salinity Laboratory staff standardized saturated paste extracts, conductivity classes and sodium terminology. Their handbook distinguished saline soils from alkali or sodic soils. A saline soil contains excess soluble salts in the root zone. A sodic soil contains excessive exchangeable sodium relative to calcium and magnesium. The two conditions can occur together, but they are not synonyms. Their remedies also differ in an important way. Soluble salt mainly requires leaching with drainage. Exchangeable sodium usually requires a calcium source before or during leaching [5].\n\nThat distinction explains why gypsum is not a universal cure for white ground. Gypsum supplies calcium that can replace sodium on exchange sites. The displaced sodium still has to leave in drainage water. If the main problem is chloride and sulfate accumulation, calcium addition does not make those anions disappear. If drainage is blocked, added water may raise the water table instead. If the crust is mostly calcite, its meaning differs from a sodium chloride crust. Mineral identity therefore matters before amendment is prescribed. A conductivity reading gives intensity, while ion analysis gives composition [5].\n\nPlants experience salinity first as an osmotic problem. Dissolved salt lowers the water potential of the soil solution. Roots must spend more energy to extract the same water. Growth of young leaves can slow before toxic ions accumulate. A second, slower phase follows when sodium or chloride reaches damaging levels in older tissue. Munns and Tester describe these osmotic and ionic phases as distinct mechanisms. They also separate exclusion, tissue tolerance and osmotic adjustment as adaptive strategies [6]. This physiology explains why yield can fall without dramatic leaf burn. It also explains why a short wet period may not erase a season of exposure.\n\nVegetable crops are often near the sensitive end of the tolerance range. Machado and Serralheiro report thresholds of roughly 1 to 2.5 dS per metre for most vegetables. They connect prevention with irrigation, drainage and fertilization management rather than with a single amendment. Their review also warns that water-saving irrigation can reduce the leaching fraction. Efficiency at the emitter can therefore coexist with salt accumulation in the profile. Saving applied water is not automatically saving the soil. The destination of every dissolved ion still has to be accounted for [7].\n\nThe leaching requirement equation compresses that account into one fraction. In FAO form, LR equals ECw divided by five times target ECe minus ECw. The factor five is empirical and tied to a conventional root water uptake pattern. It is not a universal constant of soil chemistry. The equation assumes steady state, adequate drainage and no uncontrolled shallow water table. It also assumes that rainfall leaching is not already doing the work. Ayers and Westcot present the equation as planning guidance, not as a substitute for field observation [2]. Rhoades, Kandiah and Mashali likewise place saline water use inside integrated water, soil and crop management [3].\n\nSteady state has a precise mass-balance meaning. Salt entering in irrigation equals salt leaving in drainage. Storage in the root zone is then constant on average. If drainage is smaller, storage rises or drainage becomes more concentrated. If drainage water has nowhere acceptable to go, the field balance is incomplete. Exporting concentrated drainage merely moves the receiving problem downstream. A basin audit must therefore follow the salt beyond the farm gate. Field success and catchment success are related but separate claims [3].\n\nRoot water uptake is not uniform with depth. A common conventional pattern assigns forty percent to the upper quarter. The next quarters contribute thirty, twenty and ten percent. Water remaining in the profile becomes progressively more concentrated with depth. Roots near the surface meet fresher water than roots near the drainage boundary. A simple average of layer conductivities can misrepresent plant exposure. Uptake weighting gives shallow layers more influence because they supply more water. Depth weighting answers a storage question, while uptake weighting answers an exposure question. The audit keeps those two averages separate [2][4].\n\nSurface crust formation follows evaporation and capillary movement. Water moves upward through small pores toward a drying surface. Dissolved ions travel with that water until evaporation leaves them behind. Crystals nucleate when local concentration exceeds mineral solubility. Sodium chloride is highly soluble and can redissolve quickly. Gypsum and calcite precipitate earlier and dissolve more slowly. A crust can thus be chemically selective rather than a miniature copy of irrigation water. Its colour also depends on soil particles mixed into the deposit. White appearance alone cannot identify the dominant salt [5][6].\n\nSodium hazard requires its own ratio. The sodium adsorption ratio, or SAR, compares sodium with calcium and magnesium. Concentrations are expressed in millimoles of charge per litre. SAR rises when sodium increases or when divalent cations fall. High SAR can disperse clay and reduce infiltration, especially after low-conductivity rain. Salinity itself can temporarily keep clay flocculated. Rain may therefore reveal a structural problem that saline irrigation had masked. Qadir and co-authors show that magnesium-rich waters add another structural complication. Calcium supply and drainage must be considered together in such systems [5].\n\nMeasurement scale creates another possible misunderstanding. A hand-held meter on a one-to-five soil extract is not ECe. Apparent soil electrical conductivity from electromagnetic induction is also not ECe. Corwin and Lesch explain that apparent conductivity responds to salinity, clay, water content and temperature. Such surveys are excellent for mapping spatial patterns. They still require calibration against sampled extracts before threshold decisions are made. A map can show where to sample without proving the root-zone value. Treating every conductivity number as interchangeable is a category error [8]. Ion-specific structural risks still require separate chemical evidence before amendment or blending is chosen [9].\n\nGlobal assessments reinforce the need for local precision. Hassani, Azapagic and Shokri modelled primary salinization in drylands under changing climate. Their work concerns naturally occurring salinity rather than one irrigation scheme. Daliakopoulos and co-authors reviewed salinity threats at European scale. Shrivastava and Kumar reviewed plant and environmental effects of soil salinity. These studies agree that drivers and consequences are context dependent. None of them can tell a grower whether one field needs eleven or twenty percent leaching. That decision still requires local water, crop, soil and drainage numbers [10][11][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit, not a field experiment. One hectare of tomato is the reference case. Seasonal crop evapotranspiration is set at 600 mm. Irrigation water conductivity ECw is set at 1.8 dS per metre. Total dissolved solids are estimated with 640 mg per litre for each dS per metre. That conversion gives about 1,152 mg per litre. The factor is approximate because ion composition changes conductivity per unit mass. Sensitivity analysis therefore varies both ECw and the conversion factor. No soil was sampled, and no crop was grown for this article [2][3].\n\nThe first step fixes selection criteria for the comparison crops. Bean, tomato, wheat and barley span sensitive to tolerant thresholds. Their threshold ECe values are 1.0, 2.5, 6.0 and 8.0 dS per metre. Tomato slope is taken as 9.9 percent yield loss per additional dS per metre. These are planning values from the Maas and Hoffman framework. Cultivar, climate, growth stage and specific ion toxicity can shift performance. The audit uses thresholds to compare decisions, not to promise yield. Inclusion of four crops prevents the water from receiving a crop-free verdict [4][7].\n\nThe second step calculates the leaching requirement for each crop. The protocol applies LR equals ECw divided by five times threshold ECe minus ECw. Applied water equals evapotranspiration divided by one minus LR. Drainage depth equals applied water minus evapotranspiration. This procedure assumes that all non-evapotranspired water drains below the roots. Runoff, deep storage change and rainfall are excluded from the reference case. Those exclusions are stated so that later sensitivity cases can relax them. The method compares steady seasonal programmes rather than daily scheduling [2].\n\nThe third step converts depths into salt mass. One millimetre over one hectare equals ten cubic metres of water. Salt input equals applied volume multiplied by dissolved solids concentration. Drainage export is checked with drainage conductivity ECw divided by leaching fraction. At steady state, input and export should agree within rounding. That closure test catches unit errors before interpretation begins. It also exposes the central fact that leaching does not destroy salt. Leaching transfers salt from the root zone to drainage. The receiving drain or aquifer becomes part of the audit boundary [3].\n\nThe fourth step estimates the visible crust inventory. The declared crust is one millimetre thick over ten percent of the hectare. Its bulk density is assumed to be 1,200 kg per cubic metre. Soluble salt is assumed to form thirty percent of crust mass. Multiplying area, thickness, density and salt fraction gives about 360 kg. A whole-field crust with the same properties would contain about 3,600 kg. These are order-of-magnitude probes, not mineralogical measurements. Their purpose is to compare appearance with seasonal throughflow. A photograph cannot supply thickness, coverage or salt fraction [5].\n\nThe fifth step uses an invented soil profile to test sampling bias. ECe is 6.8 dS per metre from zero to fifteen centimetres. It is 4.9 from fifteen to thirty centimetres. It falls to 3.4 from thirty to sixty centimetres. A deeper value of 2.6 is assigned from sixty to ninety centimetres. Depth weighting over zero to sixty centimetres gives the storage-oriented mean. The tomato threshold-slope equation then estimates relative yield. Separate calculations use only the surface layer and only the deeper layer. The contrast shows why sampling depth must be reported with every ECe claim [4][8].\n\nThe sixth step separates sodium hazard from total salt load. Declared water contains sodium at 9 millimoles of charge per litre. Calcium is 4 and magnesium is 2 in the same units. SAR equals sodium divided by the square root of half the calcium plus magnesium sum. The result is about 5.2. That value is interpreted together with ECw, not alone. A rain-dilution case lowers conductivity while leaving the cation ratio unfavourable. This comparison tests infiltration risk rather than osmotic stress. It also prevents gypsum from being prescribed from crust colour alone [5][9].\n\nThe final step is an uncertainty and exclusion review. ECw is varied from 1.6 to 2.0 dS per metre. Evapotranspiration is varied by ten percent in both directions. Capillary rise adds a declared groundwater salt term. Rainfall leaching is treated as a pore-volume displacement problem. Specific boron toxicity, chloride toxicity and nutrient imbalance are excluded. Those exclusions mean the result is a salinity audit, not a complete water-quality certificate. Analysis ends by asking which new measurement would most reduce decision uncertainty. That question keeps the invented scenario tied to real monitoring practice [8][11].\n\nA blending probe is included because source substitution is often proposed before drainage is discussed. Equal volumes of the declared water and a fresher source at ECw 0.6 would give ECw near 1.2 dS per metre. That mixture is a simple volume-weighted conductivity approximation. It ignores precipitation and ion exchange during mixing. The probe asks whether better water changes the leaching decision enough to justify conveyance or storage. It does not assume that fresher water is available in the dry season. Timing matters because salinity peaks often coincide with scarcity. A blending plan that fails in the hottest month is not a salinity plan [2][3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The tomato reference case gives a leaching requirement of 0.168. The calculation is 1.8 divided by 12.5 minus 1.8. About 16.8 percent of applied water must drain below the root zone. Applied water rises from 600 mm of evapotranspiration to about 721 mm. Drainage is therefore about 121 mm over the season. This is not a minor rounding allowance at the end of irrigation. It is roughly one fifth more water than the crop consumes. A system designed only to replace evapotranspiration has no steady-state salt outlet. Its profile must store the imported salt or concentrate the remaining solution [2][3].\n\nSalt mass makes the same point in tonnes. Applying 721 mm over one hectare delivers about 7,213 cubic metres of water. At 1.152 kg of dissolved solids per cubic metre, input is about 8,310 kg. The seasonal import is therefore near 8.31 tonnes per hectare. Even applying only 600 mm would import about 6.91 tonnes. The extra leaching water imports additional salt while exporting a larger amount. That apparent paradox is normal in a throughflow system. Cleanliness of the root zone depends on export concentration and drainage volume. It does not depend on pretending that leaching water is salt free [3].\n\nDrainage concentration closes the balance. Dividing ECw 1.8 by leaching fraction 0.168 gives about 10.7 dS per metre. The corresponding dissolved solids estimate is near 6,848 mg per litre. Multiplying by about 1,213 cubic metres of drainage gives roughly 8,310 kg. Input and export agree because the scenario was constructed at steady state. The agreement is a check on arithmetic, not evidence from a real drain. It also warns that drainage disposal is a concentrated stream. A ditch receiving this water is receiving the field salt load. Calling that stream waste does not remove it from the catchment [9][11].\n\nCrop threshold changes the required programme dramatically. Bean would need a leaching fraction of 0.563 with the same water. Applied water would reach about 1,371 mm for 600 mm of evapotranspiration. That requirement is usually a signal to change crop, blend water or find another source. Wheat would need a leaching fraction near 0.064 and about 641 mm applied. Barley would need about 0.047 and roughly 630 mm applied. The water has not changed in these four cases. The biological target has changed, so the engineering answer changes. Any report that calls the water simply suitable has omitted the decisive variable [4][7].\n\nReducing leaching below the tomato requirement concentrates drainage sharply. At a leaching fraction of 0.10, steady drainage conductivity would be 18 dS per metre. At 0.05, it would reach 36 dS per metre. At 0.03, the formal value is 60 dS per metre. Mineral precipitation and plant failure would intervene before such tidy steady states. The numbers still show the direction and steepness of the penalty. Halving drainage does not merely double a harmless storage term. It pushes the lower root zone toward concentrations roots cannot use. Water saving without salt export becomes deferred soil damage [2][6].\n\nThe uptake-weighted profile explains why target ECe can coexist with salty drainage. With leaching fraction 0.168, quarter-boundary solution conductivities rise from 2.7 to 10.7. Weighting those values by forty, thirty, twenty and ten percent uptake gives about 4.9. Halving that soil-solution value approximates a saturation extract near 2.4 dS per metre. The approximation sits close to the tomato threshold of 2.5. It should not be read as an exact conversion for every soil. It demonstrates the geometry behind the empirical factor five. Most uptake occurs where solution is fresher, while drainage leaves from the saltiest boundary [2][4].\n\nThe invented measured profile tells a less comfortable story. Depth weighting zero to sixty centimetres gives ECe 4.625 dS per metre. Tomato relative yield is estimated at 100 minus 9.9 times 2.125. The result is about 79 percent of potential yield. Using only the zero-to-fifteen centimetre layer gives ECe 6.8. That surface-only estimate predicts about 57 percent relative yield. Using only the thirty-to-sixty centimetre layer gives ECe 3.4. That deeper estimate predicts about 91 percent relative yield. Sampling depth alone swings the forecast by roughly thirty-four percentage points [4][8].\n\nThat swing does not mean one layer is lying. Each layer answers a different question about storage and exposure. Surface soil records evaporation, crust formation and seedling risk. Mid-profile soil records much of the active root environment. Deep soil records the approaching drainage boundary. A composite sample mixed without depth control destroys that information. A surface scrape exaggerates whole-profile damage after a dry spell. A deep sample can hide germination failure near the surface. The audit therefore reports layers before it reports any mean. Means are useful only after the profile shape is known [8].\n\nCrust mass is much smaller than seasonal throughflow in the declared case. Patchy crust over ten percent of the field contains about 0.36 tonnes of salt. Seasonal input under the tomato programme is about 8.31 tonnes. The visible patch inventory is near four percent of one season of import. Even a uniform one-millimetre crust would hold about 3.6 tonnes. That remains less than half the seasonal input. Scraping the crust could remove a real but limited store. It would not change next season import, drainage or root-zone concentration. Appearance is an alarm bell, not the ledger [5].\n\nThe reverse error is also possible. A field can look clean after rain while deeper salt remains high. Rain may dissolve surface crystals and move ions only a few centimetres. Wet dark soil hides pale deposits that reappear during drying. Drip irrigation can push salt to the edge of the wetted bulb. Roots later encounter that fringe when the wetting pattern changes. Furrow irrigation can concentrate salt on ridge tops where seeds are planted. Spatial pattern therefore matters as much as field average. Sampling should follow bed, furrow, emitter and low-spot geometry [7][8].\n\nSodium results add a structural warning rather than another salinity score. The declared SAR is about 5.2 at ECw 1.8 dS per metre. That combination is not automatically an infiltration emergency. Electrolyte concentration helps keep clay aggregates flocculated. Rain can dilute the surface solution toward 0.3 dS per metre. The same sodium proportion then becomes more dispersive. Infiltration may fall just when rainfall leaching is most needed. This interaction is why SAR tables are read against conductivity. A single SAR threshold without ECw would misclassify the risk [5][9].\n\nGypsum belongs in the discussion only after exchangeable sodium is established. If exchangeable sodium percentage is low, gypsum does not solve chloride storage. If it is high, calcium can improve exchange and infiltration. Displaced sodium still requires drainage for removal. Magnesium-rich water may need similar calcium and drainage reasoning. Qadir and co-authors emphasize that amendment without drainage leaves excess salts in place. The audit therefore orders diagnosis before amendment. Ion analysis, exchangeable cations and infiltration testing come first. Crust colour comes last as a reason to investigate [9].\n\nGroundwater can quietly defeat a correct irrigation calculation. Suppose capillary rise contributes 0.5 mm per day for one hundred days. That adds 50 mm of water from below. At groundwater conductivity 3.0 dS per metre, dissolved solids are about 1,920 mg per litre. The added salt load is roughly 960 kg per hectare. It equals about twelve percent of the tomato programme import. A shallow saline water table also reduces effective drainage. Leaching then pushes against upward flow instead of reaching an outlet. Water-table depth is therefore a chemical measurement in disguise [1][11].\n\nRainfall helps, but pore volume limits the celebration. A sixty-centimetre root zone at saturation water content 0.45 holds about 270 mm of water. The tomato drainage depth of 121 mm equals about 0.45 pore volumes. In a perfectly mixed reservoir, that displacement removes about thirty-six percent of stored salt. Piston flow would remove more from upper layers and less below. Preferential flow through cracks would remove less from the soil matrix. One wet season can reset part of the profile without erasing deeper storage. Rainfall credit should be based on drainage below roots, not rainfall totals [3][12].\n\nUncertainty in ECw changes the leaching requirement moderately. At ECw 1.6, tomato LR falls to about 0.147 and applied water to 703 mm. At ECw 2.0, LR rises to about 0.190 and applied water to 741 mm. A ten percent error in evapotranspiration shifts applied depth by roughly seventy-two millimetres. The dissolved-solids factor changes tonnes imported but not the conductivity-based LR. These sensitivities are smaller than the crop-choice effect. Switching from tomato to bean changes LR from 0.168 to 0.563. Measurement effort should therefore start with crop target and drainage reality. Refining the third decimal place comes later [2][4].\n\nSpecific ion toxicity remains outside the conductivity verdict. Boron can damage sensitive crops at concentrations that barely move ECw. Chloride can injure leaves under sprinkler application. Sodium can create nutritional imbalance even before exchangeable sodium becomes severe. Bicarbonate can precipitate calcium and raise effective sodium hazard. A complete water analysis is needed when symptoms or source history suggest these risks. The present audit deliberately isolates osmotic salinity and salt mass. That isolation is a strength for teaching and a limit for farm advice. No grower should convert this invented scenario into a prescription [2][6].\n\nThe evidence supports a monitoring design with four linked records. Water records should include volume, ECw and periodic full ion analysis. Soil records should report ECe by depth and landscape position. Drainage records should estimate volume and conductivity below the root zone. Crop records should state threshold, growth stage and observed yield response. Corwin and Lesch show how spatial conductivity surveys can guide where samples are taken. Laboratory extracts then anchor the map to threshold units. Together, those records turn crust observation into an auditable trend. Without them, each white patch restarts the same argument [8].\n\nClimate and source-water trends can move the target while management stands still. Hassani and co-authors project changing primary salinization across drylands. FAO links additional risk to aridity, freshwater scarcity and human mismanagement. Daliakopoulos and co-authors show that European salinity risk is also management dependent. Shrivastava and Kumar connect soil salinity with plant growth and environmental stress. These wider findings do not replace the hectare calculation. They warn that yesterday ECw may not describe tomorrow supply. A robust plan revisits water quality and drainage capacity as conditions change [1][10][11][12].\n\nBlending changes the tomato calculation materially but does not abolish drainage. At ECw 1.2 dS per metre, the leaching requirement falls to about 0.106. Applied water falls from about 721 mm to roughly 671 mm. Drainage falls from about 121 mm to about 71 mm. Salt import also falls because both volume and concentration decline. The improvement is real, yet one tenth of applied water must still leave below the roots. Blending is therefore a way to reduce leaching burden, not a licence to irrigate exactly to evapotranspiration. If the fresher source disappears during drought, the original fraction returns [2][3].\n\nSequential reuse of drainage deserves the same ledger discipline. Drainage at EC 10.7 dS per metre is far too saline for tomato. It might suit a tolerant crop only after blending and careful soil monitoring. Barley threshold ECe is 8.0, but drainage conductivity is not directly comparable with ECe. The leaching equation for barley with such water would demand a very large fraction. Reuse can delay disposal while concentrating the final residual stream. Evaporation ponds then inherit a smaller but much saltier volume. Each reuse step must name its crop, soil and final salt sink [3][9].\n\nEconomics should be calculated after the physical ledger, not before it. Extra leaching water has pumping, conveyance and drainage costs. Yield protection has a value that depends on crop price and quality penalties. Soil degradation has a delayed cost that annual budgets often hide. A cheap season achieved by skipping leaching can mortgage later seasons. Conversely, excessive leaching wastes water and can waterlog roots or export nutrients. The audit target is therefore a bounded fraction, not maximum flushing. Monitoring closes the loop between the calculated fraction and the observed profile [7][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The white crust is evidence of salt movement, not a measure of salt inventory. In the declared tomato case, patchy crust holds about 0.36 tonnes per hectare. The seasonal irrigation programme imports about 8.31 tonnes. Drainage must export a similar mass at steady state. That contrast is the central result of the root-zone salt balance. It explains why surface cleaning cannot substitute for leaching fraction control. It also explains why a clean surface after rain cannot prove recovery. The objective was to separate appearance, storage and throughflow, and the method achieved that separation.\n\nCrop threshold determines whether the same water is workable. Tomato needs a leaching fraction near 0.168 at ECw 1.8 dS per metre. Bean would need about 0.563, which signals a different crop or water source. Wheat and barley need far smaller fractions because their thresholds are higher. The results show that suitability is a relation among water, crop and drainage. It is not a permanent label attached to a well or canal. Therefore, every irrigation salinization claim should name its crop target. It should also state the yield loss that the target accepts [4][7].\n\nProfile sampling is equally decisive for interpretation. The invented zero-to-sixty centimetre mean ECe is 4.625 dS per metre. That value predicts about seventy-nine percent relative tomato yield. Surface-only and deeper-only samples predict far lower and higher yields. A mean without depth, position and date is therefore weak evidence. Future monitoring should preserve layers and repeat them at comparable moisture states. Spatial surveys can guide sampling, but laboratory ECe anchors the threshold comparison. This practice would prevent crust patches and deep samples from talking past each other [8].\n\nThe novel contribution is a new framework that orders the audit questions. How much salt entered, how much is stored, and how much drained away? Which crop threshold defines acceptable storage? Is sodium damaging structure separately from osmotic stress? Where does exported salt go after it leaves the field? Those questions extend leaching arithmetic into a complete salt ledger. They also expose missing measurements before money is spent on amendments. Gypsum, blending, crop change and drainage each answer a different ledger failure. Choosing among them without diagnosis is guesswork dressed as treatment [5][9].\n\nThe conclusion is therefore practical and limited. Manage irrigation salinization by auditing water conductivity, applied volume, profile ECe and drainage export together. Treat the white crust as a prompt to measure, never as the measurement itself. Revisit the calculation when crop, source water, rainfall or water table changes. Wider assessments show why that vigilance matters beyond one hectare [1][10][11][12]. The invented numbers cannot prescribe for a real farm. They can, however, show exactly which real numbers a farm must obtain. Salt that is not counted will still be counted by the crop.\n\nA final decision rule follows from the ledger. If drainage cannot leave the root zone, reduce salt import or change the crop before adding amendments. If drainage can leave but has no acceptable sink, the problem has moved rather than ended. If profile ECe is rising despite the calculated fraction, trust the profile and investigate water table, uniformity and source changes. If ECe is stable below threshold, avoid extra flushing that wastes water and nutrients. The calculation sets the starting fraction, while repeated measurement earns the right to adjust it. That discipline protects both yield and the receiving environment [2][3][8].\n\nTeaching the audit is as important as performing it once. Students can weigh a crust sample, read a water analysis and calculate tonnes per hectare. They then discover why a visible gram-scale deposit implies a tonne-scale flow. The exercise connects concentration, volume, area and crop threshold in one chain. It also shows why units and sampling depth are scientific decisions, not clerical details. A white field becomes a question about pathways rather than a picture of damage. That shift from appearance to accounting is the lasting lesson of irrigation salinization [1][7]."
+    }
+  ],
+  "slug": "irrigation-salinization-white-crust-root-zone-salt-balance-leaching-fraction-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented leaching programmes for water of ECw 1.8 dS per metre and evapotranspiration of 600 mm.",
+      "rows": [
+        [
+          "Crop",
+          "Threshold ECe (dS per metre)",
+          "Leaching fraction",
+          "Applied water (mm)",
+          "Drainage (mm)"
+        ],
+        [
+          "Bean",
+          "1.0",
+          "0.563",
+          "1371",
+          "771"
+        ],
+        [
+          "Tomato",
+          "2.5",
+          "0.168",
+          "721",
+          "121"
+        ],
+        [
+          "Wheat",
+          "6.0",
+          "0.064",
+          "641",
+          "41"
+        ],
+        [
+          "Barley",
+          "8.0",
+          "0.047",
+          "630",
+          "30"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article from the FAO leaching requirement equation; no field was irrigated or sampled."
+    },
+    {
+      "caption": "Salt ledger for the declared tomato reference hectare.",
+      "rows": [
+        [
+          "Ledger term",
+          "Declared value",
+          "Salt mass",
+          "Audit meaning"
+        ],
+        [
+          "Irrigation input",
+          "721 mm at 1,152 mg per litre",
+          "about 8.31 tonnes per hectare",
+          "Seasonal salt import"
+        ],
+        [
+          "Drainage export",
+          "121 mm at about 6,848 mg per litre",
+          "about 8.31 tonnes per hectare",
+          "Steady-state export"
+        ],
+        [
+          "Patchy white crust",
+          "1 mm over 10 percent of area",
+          "about 0.36 tonnes per hectare",
+          "Visible store, not inventory"
+        ],
+        [
+          "Capillary rise probe",
+          "50 mm at EC 3.0 dS per metre",
+          "about 0.96 tonnes per hectare",
+          "Groundwater can defeat the plan"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and references [2], [3] and [5]."
+    }
+  ],
+  "title": "The White Crust Is Not the Inventory: A Root-Zone Salt Balance and Leaching Fraction Audit of Irrigation Salinization"
+}
