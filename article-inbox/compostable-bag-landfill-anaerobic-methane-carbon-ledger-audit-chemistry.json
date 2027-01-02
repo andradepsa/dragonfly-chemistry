@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this article is to audit what happens when a compostable polymer bag enters a common landfill instead of managed composting. The method is a declared invented carbon-ledger scenario for one ten gram bag containing five grams of carbon, compared across industrial composting, home composting, anaerobic landfill disposal, and a polyethylene reference. The result is that industrial composting mineralises eighty-three point nine percent of carbon in ninety days, home composting mineralises twenty-nine point seven percent in one hundred eighty days, and the landfill benchmark mineralises forty percent in about three years while producing one point three three grams of methane before capture. The conclusion is that compostable names a route-conditional outcome, so credible claims must state environment, time, mineralised fraction, gas partition, capture, carbon origin, and residue together. Sensitivity cases show that mineralised fraction and methane capture control the landfill result, while persistence remains the central burden when degradation is negligible.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the bag, compost settings and landfill are a declared invented composite scenario and no real product or site was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Initial bag carbon = 10 g x 0.50 = 5.0 g carbon",
+    "Mineralised fraction F = D x (1 - exp(-k t)), where D is degradable pool and k is rate per day",
+    "Industrial compost at 90 days: F = 0.90 x (1 - exp(-0.03 x 90)) = 0.839",
+    "Home compost at 180 days: F = 0.50 x (1 - exp(-0.005 x 180)) = 0.297",
+    "Landfill time to F = 0.40: t = -ln(1 - 0.40/0.60) / 0.001 = 1099 days",
+    "Aerobic carbon dioxide mass = mineralised carbon x 44/12",
+    "Landfill benchmark methane mass = 2.0 g mineralised carbon x 0.50 x 16/12 = 1.33 g methane",
+    "Landfill benchmark direct carbon dioxide = 2.0 x 0.50 x 44/12 = 3.67 g",
+    "Emitted methane at 60 percent capture = 1.33 x 0.40 = 0.53 g; weighted value = 0.53 x 28 = 14.9 g carbon-dioxide equivalent",
+    "Polyethylene reference carbon = 6 g x 12/14 = 5.14 g carbon"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "compostable bag",
+    "biodegradable polymer",
+    "landfill methane",
+    "carbon ledger",
+    "industrial composting",
+    "anaerobic degradation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:55:38Z",
+  "references": [
+    {
+      "authors": "Filiciotto, L.; Rothenberg, G.",
+      "database": "europe pmc",
+      "source": "ChemSusChem",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Biodegradable Plastics: Standards, Policies, and Impacts",
+      "url": "https://doi.org/10.1002/cssc.202002044",
+      "year": 2021
+    },
+    {
+      "authors": "Narancic, T.; Verstichel, S.; Reddy Chaganti, S.; Morales-Gamez, L.; Kenny, S. T.; De Wilde, B.; Babu Padamati, R.; O'Connor, K. E.",
+      "database": "europe pmc",
+      "source": "Environmental Science & Technology",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Biodegradable Plastic Blends Create New Possibilities for End-of-Life Management of Plastics but They Are Not a Panacea for Plastic Pollution",
+      "url": "https://doi.org/10.1021/acs.est.8b02963",
+      "year": 2018
+    },
+    {
+      "authors": "Al Hosni, A. S.; Pittman, J. K.; Robson, G. D.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Microbial degradation of four biodegradable polymers in soil and compost demonstrating polycaprolactone as an ideal compostable plastic",
+      "url": "https://doi.org/10.1016/j.wasman.2019.07.042",
+      "year": 2019
+    },
+    {
+      "authors": "Yagi, H.; Ninomiya, F.; Funabashi, M.; Kunioka, M.",
+      "database": "europe pmc",
+      "source": "International Journal of Molecular Sciences",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Anaerobic biodegradation tests of poly(lactic acid) under mesophilic and thermophilic conditions using a new evaluation system for methane fermentation in anaerobic sludge",
+      "url": "https://doi.org/10.3390/ijms10093824",
+      "year": 2009
+    },
+    {
+      "authors": "Cristóbal, J.; Albizzati, P. F.; Giavini, M.; Caro, D.; Manfredi, S.; Tonini, D.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Management practices for compostable plastic packaging waste: Impacts, challenges and recommendations",
+      "url": "https://doi.org/10.1016/j.wasman.2023.08.010",
+      "year": 2023
+    },
+    {
+      "authors": "Bryson, E.; Bricknell, L.; Kift, R.; Anastasi, A.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Disintegration of certified compostable plastic bags in outdoor household composting conditions",
+      "url": "https://doi.org/10.1016/j.wasman.2024.10.028",
+      "year": 2024
+    },
+    {
+      "authors": "Atiwesh, G.; Mikhael, A.; Parrish, C. C.; Banoub, J.; Le, T. T.",
+      "database": "europe pmc",
+      "source": "Heliyon",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Environmental impact of bioplastic use: A review",
+      "url": "https://doi.org/10.1016/j.heliyon.2021.e07918",
+      "year": 2021
+    },
+    {
+      "authors": "Rosenboom, J. G.; Langer, R.; Traverso, G.",
+      "database": "europe pmc",
+      "source": "Nature Reviews Materials",
+      "source_site": "https://www.nature.com/",
+      "title": "Bioplastics for a circular economy",
+      "url": "https://doi.org/10.1038/s41578-021-00407-8",
+      "year": 2022
+    },
+    {
+      "authors": "Mu, L.; Ding, J.; Wang, Y.; Peng, H.; Tao, J.; Pulkkinen, E.; Si, H.; Zhang, L.; Li, A.; Li, J.",
+      "database": "europe pmc",
+      "source": "Environmental Technology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Anaerobic biodegradation of PLA at mesophilic and thermophilic temperatures: methanation potential and associated microbial community",
+      "url": "https://doi.org/10.1080/09593330.2024.2449267",
+      "year": 2025
+    },
+    {
+      "authors": "Falzarano, M.; Polettini, A.; Pomi, R.; Rossi, A.; Zonfa, T.; Bracciale, M. P.; Gabrielli, S.; Sarasini, F.; Tirillò, J.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Anaerobic Biodegradation of Polylactic Acid-Based Items: A Specific Focus on Disposable Tableware Products",
+      "url": "https://doi.org/10.3390/ma18051186",
+      "year": 2025
+    },
+    {
+      "authors": "Di Bartolo, A.; Infurna, G.; Dintcheva, N. T.",
+      "database": "europe pmc",
+      "source": "Polymers",
+      "source_site": "https://www.mdpi.com/",
+      "title": "A Review of Bioplastics and Their Adoption in the Circular Economy",
+      "url": "https://doi.org/10.3390/polym13081229",
+      "year": 2021
+    },
+    {
+      "authors": "Reichert, C. L.; Bugnicourt, E.; Coltelli, M. B.; Cinelli, P.; Lazzeri, A.; Canesi, I.; Braca, F.; Martínez, B. M.; Alonso, R.; Agostinis, L.; Verstichel, S.; Six, L.; Mets, S.; Gómez, E. C.; Ißbrücker, C.; Geerinck, R.; Nettleton, D. F.; Campos, I.; Sauter, E.; Pieczyk, P.; Schmid, M.",
+      "database": "europe pmc",
+      "source": "Polymers",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Bio-Based Packaging: Materials, Modifications, Industrial Applications and Sustainability",
+      "url": "https://doi.org/10.3390/polym12071558",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A compostable shopping bag carries its promise in an adjective, yet the adjective names a destination rather than a destiny. The bag is designed to be collected with organic waste and processed under managed composting conditions. Once a shopper places that same bag in ordinary residual waste, however, the receiving environment changes completely. Temperature, oxygen supply, moisture, microbial community, residence time, and gas collection all change with the route. The polymer does not know which promise was printed on its surface. It responds only to the chemistry and biology of the place where it actually rests. This simple distinction is central to reviews of biodegradable plastics, standards, and policy claims [1]. It also explains why end-of-life management cannot be inferred from a material label alone [2].\n\nThe catalogue variant behind this article is a biodegradable polymer bag described as compostable but sent to a common landfill. That mismatch is chemically instructive because it separates three questions that public discussion often merges. First, can the polymer chains be broken into smaller molecules under some specified conditions? Second, will that breakdown occur at a useful rate in the environment that receives the bag? Third, what gases and residues does the breakdown produce, and over what period are they released? A positive answer to the first question does not settle the second or third. Microbial degradation in soil and compost has been shown to depend strongly on polymer identity and receiving medium [3]. A bag that fragments quickly in a hot compost pile may therefore persist, transform slowly, or generate methane in a buried waste mass.\n\nThis article audits the mismatch through a declared invented scenario rather than through a measurement claim. No real bag, landfill, composting plant, household, or municipality was sampled for this study. The scenario follows one ten gram compostable bag containing five grams of carbon. That carbon is tracked through industrial composting, a cooler home compost setting, an anaerobic landfill, and a conventional polyethylene comparison. The purpose is not to predict the fate of a named commercial product. Commercial blends differ in starch content, polyester composition, additives, thickness, inks, and prior exposure. The purpose is to expose the accounting rules that any defensible claim must satisfy. Carbon must be conserved, gas identity must be distinguished, time must be stated, and residual material must remain visible in the ledger.\n\nThe contribution of this article is a route-conditional carbon ledger for a familiar object. The novel element is not a new polymer or a new degradation mechanism. It is a disciplined way to compare claims that use the same word, biodegradable, for unlike environments. The ledger separates degradable pool, rate constant, mineralised fraction, methane share, gas capture, carbon origin, and undegraded residue. Those quantities are often compressed into one reassuring percentage. Compression hides the exact points where a landfill route can reverse the intended benefit. It also hides the opposite error, namely treating a conventional bag as harmless merely because it releases little gas during a short accounting horizon. Persistence is itself a residue outcome, even when the gas ledger looks quiet.\n\nThree cautions frame the whole analysis. First, biodegradation is not synonymous with disappearance, because carbon atoms remain in gases, biomass, dissolved products, humus-like matter, or fragments. Second, methane formation is not automatic merely because a material is biodegradable, since hydrolysis may be slow and some polyesters resist anaerobic attack. Third, carbon dioxide release is not automatically equivalent in climate accounting when part of the carbon is recently biobased and part is fossil derived. Reviews of bioplastic impacts repeatedly warn that feedstock, processing, use, and disposal must be assessed together [1]. End-of-life studies likewise show that blends create possibilities without removing the need for correct collection [2].\n\nThe question is therefore narrower and more useful than asking whether compostable bags are good or bad. The question is what must be true, chemically and operationally, for the bag to deliver the outcome implied by its label. If the bag reaches industrial composting, oxygen and heat support comparatively rapid aerobic mineralisation. If it reaches a landfill, oxygen is scarce and any carbon that does mineralise can leave partly as methane. If it barely degrades in either place, the claim fails by persistence rather than by gas formation. Each outcome is possible for some material under some conditions. The audit shows which assumptions select each outcome and which conclusions survive across a broad sensitivity range.\n\nA school or municipality can use the same ledger without specialist software. The reader needs only the bag mass, an estimate of carbon fraction, and honest statements about route and time. Those inputs are easier to challenge than a slogan. A supplier who claims rapid disappearance should identify the test temperature and the endpoint measured. A waste manager who claims harmless landfill disposal should identify expected mineralisation and gas capture. A household that lacks organics collection should not be blamed for failing to use a route that does not exist. Responsibility therefore sits with product design, labelling, collection infrastructure, and disposal practice together. Chemistry explains the transformations, but institutions choose which reactor receives the bag."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Polymer biodegradation normally begins before microbes can assimilate the material as food. Long chains are too large to cross cell membranes, so extracellular enzymes, water, heat, oxidation, or mechanical stress must first reduce molecular size. Hydrolysis cleaves ester bonds in many compostable polyesters and produces oligomers, monomers, and eventually organic acids. Starch-rich phases can hydrate and be attacked more readily, opening pores and increasing surface area. Aromatic segments, crystallinity, hydrophobicity, and chain stiffness can slow the same process. The result is a coupled sequence of disintegration, depolymerisation, assimilation, and mineralisation. Visible fragmentation alone proves only the earliest stage. A bag can become small pieces while most of its carbon remains polymeric. Standards and reviews therefore distinguish biodegradation from mere fragmentation or oxo-degradation claims [1].\n\nAerobic composting supplies oxygen as the terminal electron acceptor for microbial metabolism. Under suitable moisture and temperature, carbon from a degradable polymer is converted mainly to carbon dioxide, water, heat, and microbial biomass. Industrial composting also maintains thermophilic temperatures for part of the cycle, which accelerates hydrolysis for polymers such as polylactic acid. That thermal assistance is not a minor detail. A polymer that needs sustained heat may perform poorly in a cool garden heap, in soil, or in water. Studies of anaerobic polylactic acid degradation show strong dependence on mesophilic or thermophilic conditions [4]. Management research on compostable packaging likewise treats collection and facility acceptance as part of the technology, not as an afterthought [5].\n\nAnaerobic decomposition follows a different electron economy. In a landfill interior, oxygen is consumed near the surface and much of the buried waste becomes anoxic. Fermentative organisms convert accessible substrates to volatile fatty acids, hydrogen, and carbon dioxide. Methanogenic archaea then produce methane from acetate or from hydrogen and carbon dioxide. If polymer carbon reaches those organisms in assimilable form, part of it can leave as methane. If hydrolysis is the bottleneck, little polymer carbon enters the food web during the chosen horizon. The same bag can thus be a methane source, a slow carbon store, or a persistent residue. Which description applies is an empirical and temporal question, not a semantic one.\n\nCertified compostable bags have also been tested outside ideal industrial settings, including outdoor household composting. Disintegration there can be incomplete or slower than a shopper might expect from the word compostable [6]. That finding matters because the public often reads compostable as a universal environmental property. In reality, certification refers to a defined test environment, a defined time, and defined pass criteria. A home compost heap, an industrial windrow, a landfill cell, and a riverbank are four different reactors. They differ in oxygen, temperature, water activity, nutrient supply, and mechanical turning. Transferring a result from one reactor to another requires evidence, not analogy. The ledger in this article makes that transfer explicit by assigning each route its own degradable pool and rate.\n\nCarbon origin adds a second layer to the gas accounting. A compostable bag may contain starch or polylactic acid derived from recent plant carbon. It may also contain fossil-derived biodegradable polyester, such as a butylene adipate terephthalate component, plus additives and printing inks. When biobased carbon returns as carbon dioxide, many accounting conventions treat that release differently from fossil carbon dioxide. The distinction is not a licence to ignore land use, fertiliser, processing energy, or transport. It is a reminder that one gram of carbon dioxide can carry different inventory meanings. Environmental reviews of bioplastics stress that feedstock and end-of-life choices can change the overall result [7]. A route audit should therefore report total gas mass and fossil share separately, rather than hiding both inside one score.\n\nMethane deserves separate treatment because its climate effect per unit mass is much stronger than carbon dioxide over common assessment horizons. It is also shorter lived in the atmosphere, so the chosen time horizon affects its weighting. Landfill gas collection can capture part of the methane and burn it for energy or flare it to carbon dioxide. Capture is never a property of the bag itself. It is a property of cell design, cover integrity, well spacing, operating practice, and the timing of gas generation relative to collection. Early gas released before a collection system is active may escape. Late gas generated after active management declines may also escape. A bag-level claim that silently assumes perfect capture therefore transfers credit from infrastructure to material. The present ledger avoids that transfer by varying capture from zero to ninety percent.\n\nThe conventional polyethylene bag provides the necessary counterpoint. Polyethylene has a carbon-carbon backbone with no readily hydrolysable links, and a thin bag contains a high carbon fraction. In a landfill it is expected to mineralise negligibly over ordinary accounting periods. Its gas ledger can consequently look better than that of a degradable bag that produces uncaptured methane. That comparison is incomplete if persistence, litter risk, recycling contamination, and long-term fragmentation are excluded. It is equally incomplete if a compostable bag is credited with compost benefits while actually entering residual waste. Fair comparison requires the same functional unit, the same route, the same horizon, and separate reporting of gas and residue. Circular-economy assessments of bioplastics make a similar demand for system boundaries that match real collection and treatment [8].\n\nKinetics supply the bridge between mechanism and accounting. A first-order model is deliberately simple, but it forces two distinct assumptions into the open. The degradable pool states how much carbon could mineralise under the route conditions. The rate constant states how quickly that pool is approached. A large pool with a tiny rate can release less gas in one year than a smaller pool with a fast rate. Conversely, a slow landfill process can matter over decades even when a one-year snapshot looks benign. Anaerobic studies of polylactic acid report methanation potential and microbial community effects under controlled temperatures [9]. Those studies support the structure of the model, namely conditional conversion, without supplying a universal rate for every bag. The numerical parameters below are therefore declared assumptions, tested by sensitivity analysis rather than presented as measurements.\n\nThickness and geometry also influence the observed rate. A thin film has a high surface area relative to its mass, which can speed wetting and enzyme access. Folding, knotting, and burial inside wet food waste can reduce exposed area. Shredding before composting increases area and mixes the film with active material. In a landfill, compaction can limit water movement while leachate channels create local hotspots of activity. Two bags with identical polymer composition may therefore follow different trajectories in the same cell. That heterogeneity argues for ranges rather than false precision. It also argues against treating a laboratory incubation as a direct forecast for a full waste mass.\n\nAdditives complicate the residue side of the ledger. Plasticisers, fillers, pigments, printing inks, and processing aids may not mineralise at the polymer rate. Calcium carbonate filler can react with acids and release carbon dioxide through inorganic chemistry. Metal-containing pigments raise separate questions about compost quality and soil accumulation. A carbon-only audit cannot settle those issues. It can nevertheless prevent a common substitution, where carbon disappearance is treated as proof that every component became harmless. Complete assessment needs ecotoxicity, heavy-metal limits, and compost quality criteria beside gas accounting. Standards for biodegradable plastics are valuable precisely because they combine several endpoints rather than rewarding fragmentation alone [1]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented scenario audit built around one functional unit, namely one compostable bag of ten grams. The bag is assumed to contain fifty percent carbon by mass, giving five grams of polymer carbon. Sixty percent of that carbon is treated as biobased and forty percent as fossil derived. Those values are plausible for a blended bag, but they are not attributed to any manufacturer. The conventional comparison bag weighs six grams and is treated as polyethylene with a carbon fraction of twelve fourteenths. Its carbon inventory is therefore about five point one four grams. Keeping carbon inventories similar prevents a lighter conventional bag from winning merely through an unstated mass difference. The comparison remains route specific and horizon specific.\n\nThe first step in the protocol is to define four receiving environments. Industrial composting is aerobic, moist, turned, and warm enough to sustain rapid hydrolysis. Home composting is aerobic but cooler, less uniform, and more dependent on household management. The landfill route is anaerobic after burial, with gas capture treated as a separate infrastructure variable. The polyethylene route uses the same landfill setting but assigns negligible mineralisation during the accounting horizon. Each environment receives a degradable carbon pool and a first-order rate constant. Industrial composting uses a pool of ninety percent and a rate of zero point zero three per day. Home composting uses a pool of fifty percent and a rate of zero point zero zero five per day. The landfill uses a pool of sixty percent and a rate of zero point zero zero one per day.\n\nThe second step is to calculate mineralised fraction at stated times. The equation multiplies the degradable pool by one minus the exponential decay term. This form prevents mineralisation from exceeding the pool assigned to the route. It also separates an ultimate possibility from a result at ninety days, one year, or five years. The benchmark landfill case is the time at which forty percent of total bag carbon has mineralised. With the chosen pool and rate, that point occurs after about one thousand ninety-nine days. The benchmark is therefore a three-year landfill state, not an instant emission. Sensitivity cases use mineralised fractions of ten, forty, and eighty percent to span slow, intermediate, and extensive conversion. The eighty percent case exceeds the benchmark pool and is used only as a stress test for a more degradable blend.\n\nThe third step is to partition mineralised carbon by gas identity. In aerobic routes, mineralised carbon is assigned to carbon dioxide. The conversion multiplies carbon mass by forty-four twelfths, reflecting the molar masses of carbon dioxide and carbon. In the anaerobic route, half of mineralised carbon is assigned to methane and half to carbon dioxide. That split is a transparent benchmark for carbohydrate-like substrates, not a universal stoichiometric law. Methane mass is obtained by multiplying methane carbon by sixteen twelfths. Captured methane is assumed to be burned completely, converting each gram of methane to two point seven five grams of carbon dioxide. Uncaptured methane is reported both as mass and as carbon-dioxide equivalent using a declared factor of twenty-eight. The factor is an accounting convention for sensitivity, while the methane mass remains the primary chemical result.\n\nThe selection criteria for references favoured peer-reviewed studies and reviews on biodegradable plastics, compostable packaging, anaerobic degradation, and end-of-life management. Sources were checked through Europe PMC and Crossref style bibliographic records, with digital object identifiers retained where available. The review evidence was used to constrain mechanisms and route dependence, not to borrow a single rate constant. That restraint is important because polymer blends and test reactors differ across studies. A source on standards supports the distinction between certified conditions and environmental fate [1]. A source on blends supports the need for collection systems matched to material design [2]. A source on soil and compost supports polymer-specific degradation behaviour [3]. Later sources address anaerobic conversion, compostable packaging management, and household composting performance [4][5][6].\n\nThe analysis compares routes through five outputs. The first output is mineralised carbon mass at a stated time. The second is residual carbon that remains in fragments, biomass, compost matrix, or buried waste. The third is direct carbon dioxide mass. The fourth is emitted methane mass after capture. The fifth is a climate-weighted subtotal that is reported separately from fossil carbon share. This separation prevents a single score from concealing whether a result is driven by methane, fossil carbon, or persistence. It also allows a reader who rejects the methane weighting factor to recalculate the conclusion from masses. Data tables state the invented status of every scenario input. No field sample, laboratory incubation, or gas measurement is claimed anywhere in the article.\n\nQuality control in this audit consists of mass balance, dimensional checks, and limiting-case review. Carbon in gases plus residual carbon must equal the initial five grams in every compostable-bag case. Methane carbon plus carbon dioxide carbon must equal mineralised carbon in the anaerobic partition. Capture can change gas identity and climate weighting, but it cannot change total carbon. A zero degradation case must produce zero gas and full residue. A complete aerobic case must convert five grams of carbon to about eighteen point three grams of carbon dioxide. A complete anaerobic case with an even carbon split must produce about three point three three grams of methane before capture. Those limiting cases were checked before interpreting intermediate values. The procedure is theoretical, but its arithmetic is fully reproducible from the stated inputs.\n\nThe route definitions were also checked against plausible failure modes. Industrial composting fails the scenario if the facility screens out bags before processing. Home composting fails if the heap remains cold, dry, or unturned for most of the season. Landfill capture fails if gas generation peaks before wells are installed. Polyethylene comparison fails if the conventional bag is reused many times or recycled into a durable product. Those alternatives are not hidden; they define the boundary of the claim. The audit compares single-use bags after disposal, not every possible consumer behaviour. A reusable carrier used hundreds of times belongs to a different functional comparison. Likewise, a compostable liner that prevents food waste from entering landfill creates a system effect beyond its own carbon.\n\nUncertainty is handled by scenario bands rather than by statistical confidence intervals. There is no sample from which a sampling error could be estimated. Inventing a confidence interval would give the scenario a false empirical status. Sensitivity ranges show which assumptions matter and which conclusions are robust. The ordering of industrial composting as faster than home composting is robust across plausible parameters. The possibility of methane after anaerobic mineralisation is robust whenever methanogenesis is active. The exact methane mass is not robust without product-specific degradation data. That hierarchy of confidence is itself a result of the method."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that route changes the clock before it changes the final carbon inventory. In the industrial compost scenario, eighty-three point nine percent of bag carbon mineralises within ninety days. That corresponds to about four point two zero grams of carbon converted to fifteen point four grams of carbon dioxide. The residual carbon is about zero point eight zero grams, held in biomass, compost matrix, or slowly degrading fragments. The result shows why a certified bag can perform its intended function when collection and facility conditions match the design. It also shows that even successful composting is not disappearance. Carbon leaves as gas or remains in the compost system, and the fossil-derived share still enters the atmosphere as fossil carbon dioxide. With forty percent fossil carbon, about six point one six grams of the carbon dioxide is fossil derived in this ninety-day case.\n\nHome composting gives a markedly slower outcome under the declared cooler conditions. After one hundred eighty days, only twenty-nine point seven percent of total carbon mineralises. That is about one point four eight grams of carbon, producing five point four four grams of carbon dioxide. More than three point five grams of carbon remains in the heap as fragments or partially transformed material. This finding aligns with evidence that certified compostable bags can disintegrate unevenly in outdoor household composting [6]. The practical implication is not that home composting is useless. Food scraps and garden material may still compost well around a persistent bag fragment. The implication is that a bag certified for industrial conditions should not be marketed or interpreted as if every garden heap were an industrial reactor. Temperature history and residence time are part of the product system.\n\nThe landfill benchmark tells a different story because oxygen scarcity changes both rate and gas identity. Forty percent mineralisation requires about three years in the model, compared with ninety days for a much larger fraction in industrial composting. At that point, two grams of carbon have mineralised and three grams remain buried. Half of the mineralised carbon forms methane, giving one point three three grams of methane before capture. The other half forms three point six seven grams of carbon dioxide directly. If sixty percent of methane is captured and burned, emitted methane falls to zero point five three grams. Captured methane becomes two point two zero grams of additional carbon dioxide. Using the declared weighting factor, emitted methane contributes about fourteen point nine grams of carbon-dioxide equivalent. The direct and combustion carbon dioxide add five point eight seven grams, giving a route subtotal near twenty point eight grams before any credit for energy recovery.\n\nThat subtotal must be read with care. It is not a full life-cycle assessment and it excludes bag production, transport, food-waste diversion, landfill operations, and energy substitution. Its value lies in showing the direction and size of a route error. A bag intended to mineralise aerobically can, after misdirection to landfill, produce a methane pulse that outweighs the direct carbon dioxide from the same carbon. Evidence on anaerobic biodegradation of polylactic-acid items supports the plausibility of methane formation under suitable conditions [10]. Evidence on bioplastic adoption likewise warns that material substitution without system design can disappoint [11]. The audit therefore demonstrates a conditional risk, not a universal condemnation. If the polymer barely hydrolyses in the landfill, methane formation will be small and persistence will dominate instead.\n\nSensitivity analysis identifies mineralised fraction as the strongest control on landfill gas. At ten percent mineralisation, only zero point five grams of carbon enters gas formation. Methane production is zero point three three grams before capture, and direct carbon dioxide is zero point nine two grams. Even with no capture, methane contributes about nine point three grams of carbon-dioxide equivalent under the declared factor. At eighty percent mineralisation, four grams of carbon mineralise and methane rises to two point six seven grams before capture. With no capture, the methane term alone reaches about seventy-four point seven grams of equivalent. That stress case would require a highly degradable blend, favourable moisture, active methanogenesis, and enough time. It should not be quoted as the expected fate of every compostable bag. It marks the upper edge of the accounting space when degradation succeeds in the wrong reactor.\n\nGas capture is the second major control, but it cannot repair a broken collection route by itself. In the forty percent benchmark, raising capture from zero to sixty percent cuts emitted methane from one point three three to zero point five three grams. Raising capture to ninety percent cuts emitted methane to zero point one three grams. The climate-weighted subtotal falls accordingly, while combustion carbon dioxide rises because captured methane is oxidised. This evidence shows that landfill infrastructure matters greatly to the consequence of misdirected bags. It does not convert landfill disposal into composting. Nutrients are not returned as compost, fragments remain buried, and gas generated before or after effective collection can escape. Management studies of compostable packaging emphasise prevention, sorting, and facility acceptance for exactly this reason [5]. Capture is mitigation after a route failure, not proof that the route was intended.\n\nCarbon origin changes interpretation without changing molecular masses. In the benchmark landfill case, forty percent of mineralised carbon is assumed fossil derived. The fossil share applies proportionally to methane carbon and carbon dioxide carbon in the simple ledger. If captured methane is burned, its fossil carbon becomes fossil carbon dioxide. If methane escapes, its climate weighting applies regardless of whether the carbon was biobased or fossil derived. That distinction is often missed in public claims. Biobased origin may soften the carbon dioxide inventory, but it does not make emitted methane benign. Conversely, fossil-derived biodegradable polyester should not receive the same carbon dioxide treatment as starch carbon. Reviews of bio-based packaging materials show wide variation in feedstock and processing burdens [12]. A credible label or policy should therefore disclose both degradability conditions and carbon origin where claims depend on them.\n\nThe polyethylene comparison exposes the opposite accounting trap. A six gram polyethylene bag contains about five point one four grams of carbon, slightly more than the compostable bag in this scenario. If mineralisation is negligible over five years, direct gas formation from the bag is near zero. On a narrow gas-only table, polyethylene appears superior to a compostable bag that mineralises anaerobically without capture. That result is arithmetically correct and environmentally incomplete. The polyethylene carbon remains as a persistent polymer residue, with risks if it escapes collection and fragments in soil or water. It also cannot carry food waste into composting as a certified liner might. The comparison demonstrates why residue must be a reported output beside gas. A route that emits little because nothing degrades is not equivalent to a route that safely returns carbon and nutrients through managed composting.\n\nFood-waste diversion is the benefit most often used to justify compostable liners, and it lies outside the single-bag ledger. A liner that helps households separate food scraps may enable composting or anaerobic digestion of a much larger organic mass. That system benefit can outweigh the liner burden when collection actually occurs. The same liner placed in residual waste provides no diversion benefit and may add methane risk. This asymmetry is the heart of the audit. The bag is best understood as an enabling component in an organics system, not as a standalone environmental virtue. Studies of biodegradable blends reach a similar conclusion, describing new end-of-life possibilities rather than a panacea [2]. Policy should therefore reward verified organics capture, not merely the purchase of bags with a compostable logo.\n\nSeveral limitations bound the conclusions. The first-order kinetic model omits lag phases, moisture pulses, temperature variation, shredding, and interactions with food waste. Real landfill cells are heterogeneous, and a bag near leachate may degrade differently from a bag in a dry pocket. Additives, inks, adhesives, and multilayer structures can alter hydrolysis and residue quality. The even split of anaerobic carbon between methane and carbon dioxide is a benchmark, not a measured gas ratio. Methane oxidation in landfill cover soil is folded into capture sensitivity rather than modelled separately. The climate weighting factor is declared, but readers may prefer a shorter horizon that weights methane more heavily. None of those limitations removes the central accounting requirement. Any claim must state route, time, mineralised fraction, gas partition, capture, carbon origin, and residue.\n\nThe practical decision rule follows directly from the ledger. A compostable bag should be used where a separate organics collection exists and the receiving facility accepts that exact material. It should not be placed in recycling, where it can contaminate conventional plastic streams. It should not be described as landfill friendly merely because it can biodegrade somewhere else. Where no organics route exists, reducing bag use and reusing durable carriers avoid both methane risk and persistent residue. Where landfill is unavoidable, gas capture and cover oxidation reduce harm but do not create compost value. Procurement specifications should ask for certification conditions, fossil carbon share, thickness, and facility acceptance in writing. Those questions are more informative than asking whether a bag is biodegradable in the abstract.\n\nThe broader chemical lesson is that degradation is a reaction network embedded in an environment. Ester bonds, starch phases, crystallinity, and additives set possibilities. Oxygen, heat, water, microbes, and time select among those possibilities. Gas collection and carbon origin then determine how the selected pathway is counted. This is why the same ten gram object can be a useful compost liner, a slow garden fragment, a methane precursor, or a buried residue. The material has not changed its identity between those outcomes. The reactor and the accounting boundary have changed. A new framework that keeps those variables separate gives citizens, schools, and municipalities a clearer basis for judgement. It also protects genuinely useful compostable applications from being discredited by claims that were never route specific.\n\nThe time profile of landfill gas deserves emphasis because capture systems have their own history. A bag buried in a new cell may begin hydrolysing before final cover and gas wells are complete. Methane generated during that early window can escape through interim cover or migrate laterally. A bag that degrades very slowly may release gas after active collection has been reduced. The best capture percentage achieved during peak operation may therefore overstate lifetime capture for that bag. This timing mismatch is another reason to separate material degradability from infrastructure performance. It also suggests that rapidly degradable organic waste should be diverted before burial where possible. Food waste diversion reduces both methane generation and the need for compostable liners to enter landfill at all.\n\nMoisture can move the landfill case in either direction. Dry waste may preserve a compostable bag for a long period, delaying gas formation. Wet waste and leachate recirculation can accelerate hydrolysis and microbial activity. Acceleration is beneficial only when gas is captured or when the material is in a controlled anaerobic digester. In an uncontrolled setting, faster degradation can mean faster methane release. This point overturns a simple intuition that faster biodegradation is always better. Speed is desirable in aerobic composting and in managed digestion with gas use. Speed can be harmful in a leaky anaerobic environment. The chemical virtue depends on the reactor, the electron acceptor, and the fate of gaseous products.\n\nManaged anaerobic digestion offers an instructive middle route. In a sealed digester, methane is the intended product and can be captured for energy. A compostable bag that degrades there may contribute a small amount of biogas. A bag that does not degrade can become a contaminant in digestate or require screening. Facility acceptance again decides whether the material is an input or a problem. The same logic applies to industrial composting, where screening can send bags to residual waste despite certification. Procurement should therefore begin with the receiving facility, not with the bag catalogue. Written acceptance, operating temperature, residence time, and screening practice are decisive evidence.\n\nResidue quality also differs by route. In successful composting, residual carbon is mixed with a biologically active matrix and further transformation remains possible. In landfill, residual fragments are buried with mixed waste and are difficult to recover. In home compost, visible fragments can undermine confidence and lead users to discard the whole heap output. That behavioural effect matters because trust supports participation in organics separation. A bag that leaves persistent visible pieces may reduce future food-waste diversion. Conversely, a liner that works reliably can make kitchen separation cleaner and more acceptable. System design should measure participation and contamination, not only polymer chemistry in isolation.\n\nThe audit also clarifies what evidence would change its conclusions. Product-specific anaerobic tests at landfill temperature would narrow the mineralised fraction. Elemental analysis would replace the assumed carbon fraction and fossil share. Facility records would show whether bags are accepted, screened out, or shredded. Landfill gas data would show capture timing, although attributing gas to one bag type would remain difficult. Compost trials would show disintegration and residue quality under local operating conditions. With those data, the ledger could move from invented scenario to site-specific assessment. Without them, broad claims in either direction exceed the evidence. The present contribution is to state exactly which measurements would matter and why."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that compostable describes a managed route, not a guaranteed fate in any disposal environment. In the declared scenario, industrial composting mineralises most bag carbon within ninety days and produces carbon dioxide rather than methane [1]. A cooler home heap mineralises much less over one hundred eighty days, leaving substantial residue [6]. A landfill can convert part of the same carbon to methane over years, with capture strongly affecting the emitted amount [5]. Those outcomes are compatible because each route is a different chemical reactor. The error lies in transferring a result from the intended reactor to an unintended one without new evidence.\n\nFor practice, the bag should follow food waste only where collection and facility acceptance are real. Where that system is absent, the honest options are reduction, reuse, or disposal with the route named plainly. Future work should measure specific commercial blends under landfill-relevant moisture and temperature, while reporting fossil carbon share and residual fragments. Until such data are available for a given product, route-conditional accounting is the minimum standard for a credible claim.\n\nThe same reasoning can guide teaching about materials and sustainability. Students can calculate carbon dioxide from complete aerobic mineralisation with simple molar masses. They can then partition anaerobic carbon between methane and carbon dioxide. Changing capture or mineralised fraction shows how a conclusion depends on assumptions. That exercise connects stoichiometry, redox chemistry, microbiology, and public policy in one object. It also teaches that a label is a claim about a system, not a magical property of matter. Such literacy is valuable wherever new materials are marketed with environmental promises [7][8]."
+    }
+  ],
+  "slug": "compostable-bag-landfill-anaerobic-methane-carbon-ledger-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: carbon fate of one ten gram compostable bag by receiving route and stated time.",
+      "rows": [
+        [
+          "Route and time",
+          "Mineralised carbon",
+          "Residual carbon",
+          "Main gas result"
+        ],
+        [
+          "Industrial compost, 90 days",
+          "4.20 g",
+          "0.80 g",
+          "15.4 g carbon dioxide"
+        ],
+        [
+          "Home compost, 180 days",
+          "1.48 g",
+          "3.52 g",
+          "5.44 g carbon dioxide"
+        ],
+        [
+          "Landfill benchmark, about 3 years",
+          "2.00 g",
+          "3.00 g",
+          "1.33 g methane before capture"
+        ],
+        [
+          "Polyethylene in landfill, 5 years",
+          "near 0 g",
+          "5.14 g",
+          "near zero bag gas, persistent residue"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no bag, compost heap, landfill or facility was measured."
+    },
+    {
+      "caption": "Declared invented scenario: landfill sensitivity to mineralised fraction for five grams of bag carbon.",
+      "rows": [
+        [
+          "Mineralised fraction",
+          "Mineralised carbon",
+          "Methane before capture",
+          "Direct carbon dioxide"
+        ],
+        [
+          "10 percent",
+          "0.50 g",
+          "0.33 g",
+          "0.92 g"
+        ],
+        [
+          "40 percent",
+          "2.00 g",
+          "1.33 g",
+          "3.67 g"
+        ],
+        [
+          "80 percent stress case",
+          "4.00 g",
+          "2.67 g",
+          "7.33 g"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; half of mineralised carbon is assigned to methane."
+    },
+    {
+      "caption": "Declared invented scenario: effect of landfill gas capture in the forty percent mineralisation benchmark.",
+      "rows": [
+        [
+          "Capture",
+          "Emitted methane",
+          "Methane weighted value",
+          "Carbon dioxide from captured methane"
+        ],
+        [
+          "0 percent",
+          "1.33 g",
+          "37.3 g equivalent",
+          "0 g"
+        ],
+        [
+          "60 percent",
+          "0.53 g",
+          "14.9 g equivalent",
+          "2.20 g"
+        ],
+        [
+          "90 percent",
+          "0.13 g",
+          "3.7 g equivalent",
+          "3.30 g"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; captured methane is burned completely and emitted methane uses a declared factor of 28."
+    }
+  ],
+  "title": "The Wrong Reactor: A Carbon Ledger for a Compostable Bag Sent to Landfill"
+}
