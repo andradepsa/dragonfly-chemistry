@@ -1,0 +1,261 @@
+{
+  "abstract": "Hot water can make salt disappear faster without making much more salt fit. The objective of this article is to audit that distinction for sodium chloride and potassium nitrate. The method is a declared invented composite calculation using rounded literature solubility inputs. Each salt is tested on paper in 200 grams of water at 20 and 60 degrees Celsius. An 80 gram load, saturated cooling, evaporation, particle size and temperature uncertainty are then compared. The results show a sharp contrast between the two salts. Sodium chloride capacity rises only from 71.8 to 74.0 grams, a gain of 3.1 percent. Potassium nitrate capacity rises from 63.2 to 220.0 grams, a gain of 248.1 percent. A diffusion estimate nevertheless makes the initial sodium chloride dissolution flux about 2.52 times faster when hot. Cooling a saturated hot solution yields 2.2 grams of sodium chloride crystals but 156.8 grams of potassium nitrate crystals. The conclusion is that dissolution rate, solubility capacity and cooling yield are three different quantities. A claim about hot water is incomplete until it states which quantity changed, for which salt, and by how much.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT301",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all water charges, salt loads and sensitivity values are invented declared composite teaching constructions, and no salt was dissolved or crystallised.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Capacity: m_max = S(T) x W / 100, so sodium chloride gives 35.9 x 2 = 71.8 g cold and 37.0 x 2 = 74.0 g hot",
+    "Residue: m_residue = max(0, m_load - m_max), so an 80.0 g sodium chloride load leaves 8.2 g cold and 6.0 g hot",
+    "Mass fraction: w = S / (100 + S), giving 35.9 / 135.9 = 26.42 percent for cold saturated sodium chloride",
+    "Molality: b = (S / M) / 0.100 kg, giving (110 / 101.10) / 0.100 = 10.88 mol per kg for hot saturated potassium nitrate",
+    "Dissolution flux: dm/dt = D A (Cs - C) / h, with area, boundary layer and bulk concentration held matched in the ratio estimate",
+    "Diffusivity ratio: D_hot / D_cold = (333.15 / 293.15) x (1.002 / 0.466) = 2.44 under the Stokes Einstein proportionality",
+    "Initial flux ratios: sodium chloride 2.44 x (37.0 / 35.9) = 2.52; potassium nitrate 2.44 x (110 / 31.6) = 8.51",
+    "Cooling crystals: m_crystal = W (S_hot - S_cold) / 100, giving 2.2 g for sodium chloride and 156.8 g for potassium nitrate at W = 200 g",
+    "Apparent van't Hoff enthalpy: delta H_app = R ln(S_hot / S_cold) / (1 / 293.15 - 1 / 333.15), giving about 0.61 kJ per mol for sodium chloride and 25.3 kJ per mol for potassium nitrate"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "salt solubility",
+    "sodium chloride",
+    "potassium nitrate",
+    "dissolution rate",
+    "cooling crystallization",
+    "hot and cold water"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:36:24Z",
+  "references": [
+    {
+      "authors": "Martins, M. J. N.; Sanches, M. A. R.; Polachini, T. C.; Oliveira, E. B.; Coimbra, J. S. R.; Telis-Romero, J.",
+      "database": "scielo",
+      "source": "Ciência e Agrotecnologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Solubility of different salts used in the control of the water activity of foods",
+      "url": "https://doi.org/10.1590/1413-7054202347018722",
+      "year": 2023
+    },
+    {
+      "authors": "International Union of Pure and Applied Chemistry",
+      "database": "iupac gold book",
+      "source": "IUPAC Compendium of Chemical Terminology, Gold Book",
+      "source_site": "https://goldbook.iupac.org/",
+      "title": "Solubility",
+      "url": "https://doi.org/10.1351/goldbook.S05740",
+      "year": 2025
+    },
+    {
+      "authors": "Flowers, P. et al.",
+      "database": "openstax",
+      "source": "OpenStax",
+      "source_site": "https://openstax.org/",
+      "title": "Solubility, in Chemistry 2e",
+      "url": "https://pressbooks.openedmb.ca/chemistry2e2019/chapter/solubility/",
+      "year": 2019
+    },
+    {
+      "authors": "Rumble, J. R. (ed.)",
+      "database": "crc press",
+      "source": "CRC Press",
+      "source_site": "https://wisepress.com/",
+      "title": "CRC Handbook of Chemistry and Physics, 104th edition, aqueous solubility of inorganic compounds as a function of temperature",
+      "url": "https://wisepress.com/crc-handbook-of-chemistry-and-physics-9781032425207/",
+      "year": 2023
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Sodium Chloride, PubChem Compound Summary for CID 5234",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5234",
+      "year": 2026
+    },
+    {
+      "authors": "National Center for Biotechnology Information",
+      "database": "pubchem",
+      "source": "PubChem",
+      "source_site": "https://pubchem.ncbi.nlm.nih.gov/",
+      "title": "Potassium Nitrate, PubChem Compound Summary for CID 24434",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/24434",
+      "year": 2026
+    },
+    {
+      "authors": "Mullin, J. W.",
+      "database": "elsevier",
+      "source": "Butterworth-Heinemann, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Crystallization, fourth edition, solutions and solubility",
+      "url": "https://www.sciencedirect.com/book/monograph/9780750648332/crystallization",
+      "year": 2001
+    },
+    {
+      "authors": "Dokoumetzidis, A.; Macheras, P.",
+      "database": "elsevier",
+      "source": "International Journal of Pharmaceutics, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "A century of dissolution research: from Noyes and Whitney to the biopharmaceutics classification system",
+      "url": "https://doi.org/10.1016/j.ijpharm.2006.07.011",
+      "year": 2006
+    },
+    {
+      "authors": "Kestin, J.; Sengers, J. V.; Kamgar-Parsi, B.; Levelt Sengers, J. M. H.",
+      "database": "aip publishing",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Thermophysical Properties of Fluid H2O",
+      "url": "https://doi.org/10.1063/1.555707",
+      "year": 1984
+    },
+    {
+      "authors": "Hixson, A. W.; Crowell, J. H.",
+      "database": "acs publications",
+      "source": "Industrial and Engineering Chemistry, American Chemical Society",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Dependence of Reaction Velocity upon Surface and Agitation",
+      "url": "https://pubs.acs.org/iechad/article-abstract/23/8/923/1085901/Dependence-of-Reaction-Velocity-upon-surface-and",
+      "year": 1931
+    },
+    {
+      "authors": "Ghaffari, S.; Gutierrez, M.; Schulze, P.; Seidel-Morgenstern, A.; Lorenz, H.",
+      "database": "europe pmc",
+      "source": "Industrial and Engineering Chemistry Research",
+      "source_site": "https://europepmc.org/",
+      "title": "Solubility and Metastable Zone Width Measurement of Na2CO3 Hydrate Phases in the Na2CO3-NaOH-H2O System as a Basis for a Novel Carbon-Negative Soda Ash Production Strategy",
+      "url": "https://doi.org/10.1021/acs.iecr.5c00320",
+      "year": 2025
+    },
+    {
+      "authors": "Andriyan, M. W.; Yang, J.; Xu, K.; Hu, Y.; Nan, T.; Liu, L.; Yu, Q.",
+      "database": "scientific reports",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Study on the effect of ammonium (NH4+) as impurity and seed ratio on batch cooling crystallization of nickel sulfate hexahydrate",
+      "url": "https://doi.org/10.1038/s41598-025-02138-0",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A spoon of table salt stirred into hot water seems to vanish almost at once. The same spoon in cold water can leave grains circling at the bottom for longer. That everyday contrast invites a simple claim about temperature and dissolving. The claim usually says that hot water dissolves much more salt. The observation is real, but the wording hides at least three different effects. Speed is one effect, because grains can disappear sooner in warm liquid. Capacity is another effect, because a saturated solution has an equilibrium limit. Recovery is a third effect, because cooling a hot saturated solution may return crystals. These effects need not move together, and for table salt they famously do not. A careful audit therefore begins by refusing to treat disappearance as a single measurement.\n\nThe problem addressed here is a measurement problem before it is a kitchen problem. What exactly changes when water is heated from 20 to 60 degrees Celsius? Does the water hold much more sodium chloride at equilibrium? Does it merely reach a similar limit faster? Does cooling then give back a useful mass of crystals? The same questions become sharper beside potassium nitrate, a salt with a steep solubility curve. Recent experimental work measured fourteen salts, including both compounds, across a wide temperature range [1]. That study also stressed that each salt has distinct dissolution behaviour [1]. A single slogan about hot water cannot describe both curves honestly. The gap is not a lack of solubility tables, which are plentiful. The gap is a lack of disciplined separation between rate, capacity and yield in ordinary claims.\n\nSolubility, in the strict sense, belongs to equilibrium rather than to impatience. It describes the composition of a saturated solution in contact with undissolved solute [2]. The specified temperature and pressure are part of that definition [2]. A solution below the limit can still accept more solute. A solution at the limit exchanges particles with the solid without net change. A supersaturated solution holds more than the equilibrium amount for a time. Introductory treatments likewise define solubility through the maximum concentration reached at equilibrium [3]. They also warn that temperature effects vary among solids [3]. Those distinctions matter because a stopwatch cannot measure an equilibrium constant. Conversely, an equilibrium table cannot predict how long a coarse grain will survive. Each instrument answers its own question, and mixing the answers creates the confusion.\n\nThis article makes a novel contribution by putting the three quantities into one auditable ledger. The contribution is an original audit framework rather than a new solubility measurement. It follows one declared load of salt through cold water, hot water and cooling. It then asks which number a verbal claim could legitimately describe. Sodium chloride supplies the nearly flat curve that exposes the slogan. Potassium nitrate supplies the steep curve that shows when heating truly transforms capacity. The comparison is deliberately unfair to any universal rule. If a rule fails for one common salt and succeeds for another, the rule needs a named solute. The audit also separates invented scenario masses from rounded literature inputs. That separation lets every arithmetic step be checked without pretending that a beaker was used.\n\nNo salt was weighed, heated, stirred, filtered or crystallised for this work. The 200 gram water charge and the 80 gram salt load are invented composite values. The solubility, viscosity and molar mass inputs are rounded published values cited below. Derived masses, ratios and yields are calculations from those declared inputs. This design suits the objective because the dispute is about interpretation. A fresh experiment could refine a solubility value by a small amount. It could not rescue a claim that confuses minutes with grams. The theoretical background therefore defines equilibrium, units, enthalpy and dissolution kinetics. The approach then fixes the scenario, the equations and the sensitivity probes. The development reports capacity first, rate second and cooling yield third. The conclusion returns to the wording that a defensible hot-water claim requires.\n\nThe two temperatures were chosen to resemble a cool room and hot tap water. They avoid boiling, where evaporation and safety concerns would dominate the comparison. They also avoid ice water, where slow transport would exaggerate the rate contrast. A forty degree interval is large enough to reveal curve shape. It is small enough to remain relevant to ordinary laboratory and kitchen practice. The audit question can therefore be asked without specialised equipment. Anyone with a balance, a thermometer and patience could test the endpoint. The present article supplies the arithmetic that such a test would need. It also supplies the wording that would keep the result honest."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A saturated solution is not a solution that has stopped moving at particle scale. Ions leave the crystal surface while other ions return to it. At equilibrium those opposing processes balance, so the bulk composition stays constant [2]. Adding more solid then increases the amount of residue, not the dissolved concentration. Removing solid does not immediately change the concentration either. The system is dynamic even when the balance reading looks still. This picture explains why excess solid is useful in a solubility measurement. Its presence proves that the liquid had an opportunity to reach the limit. Without residue, a clear solution only proves that the load was below capacity. Clarity alone cannot reveal how much unused capacity remained.\n\nUnits decide whether two solubility numbers can be compared at all. This article uses grams of anhydrous salt per 100 grams of water. That denominator is the solvent mass before salt is added. It is not 100 grams of finished solution, which would include the salt. It is also not one litre of finished solution, whose volume changes with composition. Handbook tables collect aqueous solubility of inorganic compounds as a function of temperature [4]. The rounded inputs used here are 35.9 and 37.0 for sodium chloride. They refer to 20 and 60 degrees Celsius respectively [4]. Potassium nitrate inputs are 31.6 and 110 grams per 100 grams of water [4]. Keeping the denominator explicit prevents a quiet change of basis during heating. Evaporation can still change the water mass, so that effect receives its own probe.\n\nThe two salts also differ in molar mass, which matters for mole based comparisons. PubChem lists sodium chloride with a molar mass of 58.44 grams per mole [5]. The same database lists potassium nitrate at about 101.10 grams per mole [6]. Equal gram loads therefore contain fewer potassium nitrate formula units. Mass capacity can rise dramatically while mole capacity tells a related but distinct story. Molality is useful here because it uses kilograms of solvent rather than solution volume. It also avoids thermal expansion corrections that complicate molarity. Mass fraction answers yet another question, namely the salt share of the whole mixture. None of these conversions changes the underlying equilibrium. They simply expose different denominators, much like the original hot-water slogan. An audit should state the denominator before celebrating a percentage.\n\nDissolving an ionic crystal requires separating ions from a lattice. Water then hydrates those ions and releases energy through ion dipole interactions. The net enthalpy of solution reflects the balance between those opposing terms. Entropy also changes when an ordered solid becomes dispersed hydrated ions. Temperature shifts the equilibrium according to the sign and size of the enthalpy change. Strongly endothermic dissolution generally becomes more favourable on heating. Weakly endothermic dissolution can show only a modest capacity increase. Some substances even become less soluble when heated, so no universal direction exists [3]. Crystallisation texts treat solubility, supersaturation and crystal yield as linked equilibrium concepts [7]. They also emphasise that impurities and solvent composition can move the curve [7]. The curve belongs to a specified chemical system, not to water alone.\n\nA van't Hoff estimate can summarise the steepness of a solubility curve. It relates the logarithm of an equilibrium ratio to reciprocal absolute temperature. Applied crudely to solubility ratios, it gives an apparent enthalpy of solution. The word apparent is essential because activity coefficients are far from unity here. Concentrated salt solutions are strongly non-ideal, and hydration changes with composition. The estimate is therefore a diagnostic slope, not a calorimetric measurement. Sodium chloride should produce a small apparent value from its flat curve. Potassium nitrate should produce a much larger apparent value from its steep curve. That contrast is chemically informative even when the absolute numbers are approximate. It warns against explaining both salts with one generic sentence about heat. Heat is the variable changed, but the solute determines the response.\n\nDissolution rate belongs to kinetics, where surface and transport dominate the story. A dissolving grain is surrounded by liquid that is richer in salt near the surface. Ions must cross that boundary layer before stirring can carry them into the bulk. The classic rate law makes flux proportional to area and concentration difference. It also makes flux inversely related to boundary layer thickness. A century of dissolution research developed from that physical picture into modern models [8]. Later work added shrinking particles, hydrodynamics and reactive dissolution [8]. The equilibrium solubility still enters the rate law as the surface concentration. That entry does not make rate and capacity identical. A small change in surface concentration can accompany a large change in diffusion. Heating can therefore transform the clock while barely moving the endpoint.\n\nDiffusion in water accelerates on heating for two reinforcing reasons. Absolute temperature rises, increasing molecular kinetic energy. Viscosity falls sharply, reducing resistance to molecular motion. Reference data for fluid water support using temperature dependent transport properties [9]. The rounded dynamic viscosities used here are 1.002 millipascal seconds at 20 degrees. At 60 degrees the corresponding value is 0.466 millipascal seconds [9]. A Stokes Einstein proportionality makes diffusivity scale with temperature divided by viscosity. That scaling is approximate for small ions in concentrated brine. It nevertheless gives a transparent first estimate of the transport effect. Stirring can thin the boundary layer and further raise the observed rate. Grain size changes area, so a fine powder can beat a coarse crystal in cold water. Temperature is only one lever among several kinetic levers.\n\nCooling introduces nucleation, which is another reason that yield is not automatic. A hot saturated solution cooled without crystallisation becomes supersaturated. The excess solute may remain dissolved until nuclei form or seed crystals appear. The metastable zone describes conditions where supersaturation persists without rapid nucleation [7]. Once crystals grow, solute leaves the liquid and the concentration falls toward equilibrium. The final crystal mass follows a solvent mass balance if equilibrium is reached. Kinetics decides how quickly that endpoint is approached and what crystal sizes result. Impurities can inhibit nucleation, contaminate crystals or alter growth rates. Mother liquor trapped on crystal surfaces can also inflate a recovered mass. A yield calculation must therefore state whether it means equilibrium crystals or dried recovered product. Those quantities can differ even when the solubility arithmetic is correct.\n\nPressure deserves a brief mention because definitions include it. For condensed phases at ordinary pressure, modest pressure changes have little effect. The audit therefore treats atmospheric pressure as fixed background. Temperature, solvent mass and solute identity carry the explanatory load. That simplification would fail for gas solubility in a pressurised bottle. It is reasonable for two solid salts in an open vessel. Stating the simplification prevents readers from importing the conclusion into carbonated drinks. Scope conditions are not decorative caveats in an audit. They mark the boundary where the arithmetic stops being applicable."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses a theoretical audit with declared inputs and reproducible arithmetic. The first step fixes the measurands in words before any number is calculated. Capacity means the maximum dissolved mass at equilibrium in the stated water charge. Rate means an initial dissolution flux ratio under matched geometry. Cooling yield means equilibrium crystal mass after saturated hot solution reaches the cold temperature. The sample is an invented composite, not a collected specimen. Its water mass is 200.0 grams in every main comparison. Its salt load is 80.0 grams when residue is being tested. Temperatures are 20 and 60 degrees Celsius, a forty degree interval. Pressure is ordinary atmospheric pressure throughout the scenario.\n\nThe selection criteria favour contrast over representativeness. Sodium chloride was selected because its solubility curve is nearly flat. Potassium nitrate was selected because its curve rises steeply over the same interval. Both salts appear in the fourteen salt experimental study cited earlier [1]. Both also have accessible compound records for molar mass [5][6]. The inclusion rule required a rounded solubility input at both temperatures. The exclusion rule removed salts with hydrates that complicate the solid phase. It also removed gases, whose temperature response follows a different mechanism. This narrow selection is a feature of the audit design. Two opposite curves are enough to falsify a universal claim. They are not enough to describe every soluble solid.\n\nThe data source hierarchy is explicit so that inputs can be traced. Experimental salt solubility context comes from the multi salt study [1]. Terminology comes from the IUPAC solubility definition [2]. Temperature curve inputs come from handbook style rounded values [4]. Molar masses come from the two compound records [5][6]. Crystallisation concepts come from the crystallisation text [7]. Dissolution history and rate law context come from the dissolution review [8]. Water viscosity values come from the thermophysical reference [9]. No input is presented as a measurement made for this article. Rounding is retained rather than hidden behind extra decimal places. Derived results are rounded only after the arithmetic is complete.\n\nThe protocol begins with capacity in 200 grams of water. Solubility per 100 grams is multiplied by two for that charge. Residue is the load minus capacity when the load exceeds capacity. Unused capacity is capacity minus load when the load dissolves completely. Percentage gain compares hot capacity with cold capacity for the same salt. Mass fraction divides dissolved salt by salt plus water. Molality divides moles of dissolved salt by kilograms of water. Each conversion is reported beside its denominator to prevent basis drift. The same load is used for both salts in the residue test. That choice exposes the difference between a flat and a steep curve.\n\nThe rate protocol is deliberately narrower than a full dissolution simulation. It estimates only the initial flux ratio between hot and cold water. Surface area, boundary layer thickness and bulk concentration are held matched. Bulk concentration starts at zero in the idealised comparison. Surface concentration is approximated by the solubility input for each temperature. Diffusivity is scaled by absolute temperature divided by viscosity. The resulting ratio is therefore a transport and driving force estimate. It is not a promised time for a real spoonful to disappear. Particle shrinking would change area during an actual dissolution run. Surface and agitation effects have long been recognised in reaction velocity studies [10]. Holding them fixed is what makes the temperature contribution visible.\n\nThe cooling protocol starts from a solution saturated at 60 degrees. It assumes no evaporation during the main cooling calculation. It also assumes that crystals eventually bring the liquid to cold equilibrium. Crystal mass is the hot dissolved mass minus the cold capacity. Yield divides crystal mass by the hot dissolved mass. A separate probe then removes five grams of water by evaporation. That probe shows how a changing solvent denominator can masquerade as temperature response. Another probe changes water mass by one gram to test weighing sensitivity. A temperature probe uses average curve slope over the forty degree interval. These sensitivity checks are calculations, not experimental uncertainties from a laboratory.\n\nModern crystallisation studies show why the equilibrium endpoint needs a kinetic caveat. Solubility and metastable zone width can be measured together for a salt system [11]. That pairing recognises that supersaturation may persist before crystals appear [11]. Impurity and seed ratio can also affect batch cooling crystallisation outcomes [12]. Those findings support reporting nucleation conditions beside any yield claim. The present audit therefore labels its crystal mass as an equilibrium value. It does not predict induction time, crystal size or filtration behaviour. The analysis compares three ledgers rather than merging them into one score. Capacity is judged in grams, rate as a dimensionless ratio and yield in grams and percent. A claim passes only when its wording matches the correct ledger.\n\nRounding rules were fixed before the results were examined. Solubility inputs keep one decimal place because the source values are rounded. Derived gram masses also keep one decimal place in the main tables. Percentages keep one decimal place unless a ratio needs two. Molality and mass fraction keep two decimal places for comparison. These choices prevent a small sodium chloride gain from looking exact. They also prevent the large potassium nitrate gain from hiding behind decimals. A reader can reproduce every headline number with a hand calculator. That reproducibility is the practical test of the method."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The capacity result for sodium chloride is small enough to surprise many readers. At 20 degrees, 35.9 grams per 100 grams of water gives 71.8 grams in the charge. At 60 degrees, 37.0 grams per 100 grams gives 74.0 grams. Heating therefore adds only 2.2 grams of equilibrium capacity. The percentage gain is 2.2 divided by 71.8, or about 3.1 percent. An 80 gram load leaves 8.2 grams undissolved in cold water. The same load still leaves 6.0 grams undissolved in hot water. Hot water does not make that load vanish at equilibrium. It only reduces the residue by the same 2.2 grams. A photograph taken after stirring could easily hide that residue. The mass balance cannot hide it, because the excess solid must remain somewhere.\n\nPotassium nitrate gives the opposite capacity story under identical arithmetic. At 20 degrees, 31.6 grams per 100 grams gives 63.2 grams in the charge. At 60 degrees, 110 grams per 100 grams gives 220.0 grams. Heating adds 156.8 grams of equilibrium capacity in this scenario. The percentage gain is 156.8 divided by 63.2, or about 248.1 percent. An 80 gram load leaves 16.8 grams undissolved in cold water. That load dissolves completely in hot water with 140.0 grams of capacity unused. The contrast is not a rounding artefact or a denominator trick. Both salts used the same water mass and the same load. The difference lies in the temperature dependence of each equilibrium. A claim that omits the salt name has omitted the decisive variable.\n\nThe cold comparison contains an additional trap for intuition. At 20 degrees, sodium chloride capacity is higher than potassium nitrate capacity. The values are 71.8 and 63.2 grams in 200 grams of water. At 60 degrees, the order reverses by a wide margin. Potassium nitrate capacity reaches 220.0 grams against 74.0 grams for sodium chloride. A ranking measured at room temperature therefore cannot be extrapolated to hot water. Nor can a hot ranking be projected back to a cold pantry. Solubility curves can cross, and these two curves do so between the chosen temperatures. The crossing point is another reason to name temperature beside every value. A single solubility number without temperature is an incomplete measurement. A comparison without both temperatures can reverse the apparent winner.\n\nMolality adds a mole based view of the same equilibrium limits. Cold saturated sodium chloride is about 6.14 moles per kilogram of water. Hot saturated sodium chloride is about 6.33 moles per kilogram. The increase is roughly 0.19 moles per kilogram. Cold saturated potassium nitrate is about 3.13 moles per kilogram. Hot saturated potassium nitrate reaches about 10.88 moles per kilogram. The increase is roughly 7.75 moles per kilogram. Molar mass explains why cold potassium nitrate looks lower on a mole basis. Its formula unit is heavier, so each gram contains fewer units. Heating overwhelms that effect through the steep solubility rise. Mole based units are essential for thermodynamic modelling. They still do not convert a rate observation into an equilibrium claim.\n\nThe apparent enthalpy estimate matches the visual steepness of the curves. For sodium chloride, the solubility ratio is 37.0 divided by 35.9. A van't Hoff calculation gives an apparent enthalpy near 0.61 kilojoules per mole. For potassium nitrate, the ratio is 110 divided by 31.6. The same calculation gives about 25.3 kilojoules per mole. These are diagnostic values, not direct calorimetric enthalpies. Activity coefficients and hydration changes have been folded into the slope. Even with that caveat, the order of magnitude difference is instructive. Potassium nitrate dissolution is much more strongly favoured by heating. Sodium chloride equilibrium barely responds over the same interval. The result supports the experimental warning that salts behave distinctly [1]. It also explains why recrystallisation by cooling suits one salt far better.\n\nThe rate result explains why the kitchen observation feels so convincing. Water viscosity falls from 1.002 to 0.466 millipascal seconds between the temperatures [9]. Absolute temperature rises from 293.15 to 333.15 kelvin. The temperature divided by viscosity ratio therefore increases by a factor of 2.44. Sodium chloride surface concentration rises by a factor of only 1.031. Multiplying those factors gives an initial flux ratio near 2.52. Hot water can thus attack a sodium chloride grain about two and a half times faster. That estimate assumes matched area and boundary layer thickness. It does not require a large capacity change. The eye sees faster disappearance and infers a much larger limit. The inference is understandable, but the arithmetic shows that it is wrong for this salt.\n\nPotassium nitrate combines faster transport with a much larger driving force. Its surface concentration factor is 110 divided by 31.6, or 3.48. Multiplying by the diffusivity factor of 2.44 gives an initial flux ratio near 8.51. That number is an idealised initial comparison, not a universal dissolution time. As salt accumulates in the bulk, the concentration difference shrinks. As grains shrink, their surface area also changes. Stirring can alter the boundary layer in either vessel. Nevertheless, the direction is robust under matched conditions. Heating helps potassium nitrate twice, through transport and through equilibrium. Heating helps sodium chloride mainly through transport. This asymmetry is the heart of the audit. One verb, dissolves, is being asked to describe two different mechanisms.\n\nParticle size can rival temperature as a kinetic lever. For spherical grains, surface area per unit mass scales inversely with radius. Halving the radius doubles the area available for the same mass. Reducing radius from 0.50 to 0.05 millimetres raises area per mass tenfold. Using sodium chloride density gives roughly 2.78 square metres per kilogram for the coarser case. The finer case gives roughly 27.8 square metres per kilogram. Those are geometric estimates for smooth spheres, not measurements of table salt. Real grains are angular, cracked and polydisperse. Even so, the scaling explains why fine salt can disappear quickly in cold water. It also explains why a coarse crystal can linger in hot water. Surface and agitation were central variables in early dissolution theory [10]. A fair rate claim must control them before crediting temperature alone.\n\nCooling yield separates the salts even more starkly than capacity gain. A saturated hot sodium chloride solution holds 74.0 grams in the charge. Cooling to 20 degrees lowers capacity to 71.8 grams. Equilibrium crystal mass is therefore only 2.2 grams. Yield relative to hot dissolved salt is about 3.0 percent. A saturated hot potassium nitrate solution holds 220.0 grams. Cooling lowers its capacity to 63.2 grams. Equilibrium crystal mass is therefore 156.8 grams. Yield relative to hot dissolved salt is about 71.3 percent. Cooling is a powerful recovery method for potassium nitrate in this scenario. Cooling is a weak recovery method for sodium chloride. Evaporation, not cooling, is the natural way to recover most table salt.\n\nSupersaturation ratio shows why nucleation behaviour may also differ. If hot saturated sodium chloride cooled without crystallising, its ratio would be 1.031. That is only about three percent above cold equilibrium. If hot saturated potassium nitrate cooled without crystallising, its ratio would be 3.48. That solution would be far above cold equilibrium. Such a system has a large thermodynamic driving force for crystallisation. Actual nucleation still depends on seeds, dust, vessel surfaces and cooling rate. Metastable zone measurements exist precisely because supersaturation can persist [11]. Impurities and seed ratio can change batch cooling outcomes [12]. The equilibrium yield calculation assumes that crystallisation eventually occurs. It does not guarantee crystals at a chosen minute. A clear cooled solution may be supersaturated rather than unsaturated. Testing with a seed crystal can distinguish those states in principle.\n\nEvaporation is a quiet confounder in open hot vessels. Suppose five grams of water escape while the solution is hot. The water charge falls from 200 to 195 grams. Hot sodium chloride capacity falls from 74.0 to about 72.2 grams. That loss offsets most of the 2.2 gram heating gain. Hot potassium nitrate capacity falls from 220.0 to 214.5 grams. The loss is larger in grams but small beside its 156.8 gram gain. Evaporation can also deposit salt at the liquid edge as local concentration rises. An observer may credit heating with dissolving salt that actually left with splashes or crust. Covered vessels and final water mass checks prevent that confusion. The denominator must be measured at the end, not assumed from the start.\n\nSensitivity to water mass is modest for sodium chloride and larger for hot potassium nitrate. A one gram error in a 200 gram water charge changes cold capacity by about 0.36 grams. The hot sodium chloride capacity changes by about 0.37 grams. Cold potassium nitrate capacity changes by about 0.32 grams. Hot potassium nitrate capacity changes by about 1.10 grams. The steep curve amplifies solvent mass errors at high solubility. Rounding each solubility input by 0.05 grams per 100 grams changes capacity by 0.10 grams. That rounding effect is far below the contrast between the salts. It could matter when claiming the exact 2.2 gram sodium chloride gain. Honest reporting should therefore give that gain to one decimal place. Extra decimals would imply knowledge that the rounded inputs do not contain.\n\nTemperature sensitivity follows the slope of each curve. Sodium chloride gains 1.1 grams per 100 grams over forty degrees. Its average slope is only 0.0275 grams per 100 grams per degree. Potassium nitrate gains 78.4 grams per 100 grams over the interval. Its average slope is 1.96 grams per 100 grams per degree. A one degree temperature error is therefore minor for sodium chloride capacity. The same error matters much more for potassium nitrate, especially near the hot end. Average slope still hides curvature in the potassium nitrate curve. Solubility rises faster at higher temperatures than a straight line would suggest. Interpolation should use nearby table points rather than distant endpoints. That caution applies to any saturation temperature estimate.\n\nA saturation temperature probe illustrates the interpolation risk. The 80 gram load in 200 grams of water equals 40 grams per 100 grams. Potassium nitrate solubility is 31.6 at 20 degrees and 45.8 at 30 degrees [4]. Linear interpolation between those nearby points gives about 25.9 degrees. Using only the 20 and 60 degree endpoints gives about 24.3 degrees. The difference is roughly 1.6 degrees. Neither estimate should be treated as a measured saturation temperature. The nearby point estimate is more defensible because the curve bends. Sodium chloride cannot reach 40 grams per 100 grams at either chosen temperature. Its hot input is only 37.0, so the load remains partly undissolved. A saturation temperature for that load lies outside the audited interval. Extrapolating the flat curve would be reckless without more data.\n\nSeveral limitations bound the conclusions. The scenario is invented and uses rounded literature inputs. Activity coefficients were not modelled, so apparent enthalpy is approximate. The rate ratio assumes matched area, stirring and boundary layer thickness. Real grains shrink, collide, settle and experience uneven temperature. Nucleation delay can postpone crystal appearance after cooling. Evaporation, impurities and mixed salts can shift both rate and endpoint. The audit also examines only two salts and two temperatures. Those limits do not weaken the central falsification. One flat curve is enough to defeat a universal capacity claim. One steep curve is enough to show that heating can matter enormously. The evidence indicates a conditional rule, not a slogan."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to separate dissolution rate, solubility capacity and cooling yield. The method used a declared invented composite with rounded literature inputs. Sodium chloride and potassium nitrate were compared in 200 grams of water. Temperatures were 20 and 60 degrees Celsius throughout the main audit. The results show that hot water barely increases sodium chloride capacity. Capacity rises from 71.8 to 74.0 grams, only about 3.1 percent. An 80 gram load still leaves 6.0 grams undissolved when hot. Potassium nitrate capacity rises from 63.2 to 220.0 grams. That gain is about 248.1 percent under the same arithmetic. The salt name is therefore indispensable to any temperature claim [1].\n\nRate tells a different story from capacity for sodium chloride. Lower viscosity and higher absolute temperature raise estimated diffusivity by 2.44 times. The initial dissolution flux ratio becomes about 2.52 after including surface concentration. Hot water can thus make table salt disappear much faster. It does not follow that hot water holds much more table salt. Potassium nitrate receives both transport and equilibrium advantages. Its idealised initial flux ratio is about 8.51 under matched geometry. Particle size and stirring can still rival temperature in a real vessel [10]. A stopwatch result must therefore report grain size and agitation. Without those controls, speed cannot identify the mechanism.\n\nCooling yield completes the three ledger comparison. Saturated hot sodium chloride returns only 2.2 grams of crystals on cooling. That is about 3.0 percent of the hot dissolved mass. Saturated hot potassium nitrate returns 156.8 grams of crystals. That is about 71.3 percent of the hot dissolved mass. Evaporation can erase most of the small sodium chloride heating gain. Supersaturation and nucleation can delay the equilibrium crystal endpoint [11]. Impurities and seeds can change practical cooling crystallisation [12]. The conclusion is conditional and quantitative. Heating mainly buys time for sodium chloride, but buys capacity for potassium nitrate. A claim about hot water should state the salt, temperatures, denominator and ledger.\n\nThe practical lesson extends beyond these two salts. A steep curve rewards heating when the goal is capacity or crystal recovery. A flat curve rewards heating mainly when the goal is speed. Stirring, grinding and waiting can substitute for heat in the second case. They cannot create equilibrium capacity that the curve does not provide. Conversely, patience cannot make a cold potassium nitrate solution hold a hot load. Each intervention must match the limiting quantity. Temperature changes both kinetics and equilibrium, but not by equal amounts. The audit ledger forces that difference into the open. It also gives teachers a counterexample that fits on one balance pan.\n\nFuture work could measure the endpoint directly with excess solid and careful temperature control. It could record dissolution time for sieved grain fractions under fixed stirring. It could cool seeded and unseeded solutions while logging crystal appearance. Those experiments would test the kinetic caveats rather than the mass balance. They would also quantify impurities in commercial salt samples. Until such data exist, the present conclusions remain theoretical and conditional. Their strength comes from transparent inputs and checkable arithmetic. Their weakness is the same as any composite scenario. Real vessels add evaporation, gradients, dust and imperfect mixing. Naming those weaknesses protects the result from overclaiming.\n\nA final wording test summarises the whole article. Say that hot water dissolves salt faster, and the statement is usually defensible. Say that hot water dissolves much more table salt, and the statement fails here. Say that hot water dissolves much more potassium nitrate, and the statement succeeds. Say that cooling recovers the salt, and the yield depends on the curve. Each sentence needs its solute and its quantity. That requirement is not pedantry, because the numbers differ by orders of magnitude. Chemistry begins when a familiar observation is split into measurable parts. This audit has split one observation into rate, capacity and yield. The three parts point in different directions, and that is the finding.\n\nTeachers can use the contrast without turning it into a trick. Students first predict residue, disappearance time and crystal recovery separately. They then compare each prediction with the corresponding ledger. Wrong predictions become informative because they reveal which quantity was imagined. A student who expected no residue has confused rate with capacity. A student who expected many table salt crystals has confused cooling with evaporation. A student who expected little potassium nitrate recovery has missed curve steepness. The exercise therefore diagnoses reasoning, not merely recall. That diagnostic value is a further reason to keep the three quantities apart."
+    }
+  ],
+  "slug": "hot-cold-water-salt-solubility-capacity-rate-cooling-yield-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared composite capacity and residue for 80.0 grams of salt in 200.0 grams of water, using rounded literature solubility inputs.",
+      "rows": [
+        [
+          "Salt and temperature",
+          "Solubility (g per 100 g water)",
+          "Capacity in 200 g water (g)",
+          "Residue from 80 g load (g)",
+          "Reading"
+        ],
+        [
+          "Sodium chloride at 20 C",
+          "35.9",
+          "71.8",
+          "8.2",
+          "Load exceeds cold capacity"
+        ],
+        [
+          "Sodium chloride at 60 C",
+          "37.0",
+          "74.0",
+          "6.0",
+          "Heating gains only 2.2 g"
+        ],
+        [
+          "Potassium nitrate at 20 C",
+          "31.6",
+          "63.2",
+          "16.8",
+          "Load exceeds cold capacity"
+        ],
+        [
+          "Potassium nitrate at 60 C",
+          "110.0",
+          "220.0",
+          "0.0",
+          "Load dissolves, 140.0 g spare"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article from rounded solubility inputs in reference [4]; no salt was dissolved."
+    },
+    {
+      "caption": "Cooling, evaporation and sensitivity audit for saturated solutions in the declared composite scenario.",
+      "rows": [
+        [
+          "Check",
+          "Declared change",
+          "Sodium chloride effect",
+          "Potassium nitrate effect"
+        ],
+        [
+          "Cooling saturated hot solution",
+          "60 C to 20 C, 200 g water",
+          "2.2 g crystals, about 3.0 percent yield",
+          "156.8 g crystals, about 71.3 percent yield"
+        ],
+        [
+          "Evaporation while hot",
+          "Water falls from 200 g to 195 g",
+          "Hot capacity falls to about 72.2 g",
+          "Hot capacity falls to 214.5 g"
+        ],
+        [
+          "Water mass sensitivity",
+          "One gram water error",
+          "Capacity changes by about 0.36 to 0.37 g",
+          "Capacity changes by 0.32 g cold and 1.10 g hot"
+        ],
+        [
+          "Average temperature slope",
+          "20 C to 60 C interval",
+          "0.0275 g per 100 g water per degree",
+          "1.96 g per 100 g water per degree"
+        ],
+        [
+          "Supersaturation if no crystals form",
+          "Hot saturated solution cooled to 20 C",
+          "Ratio 37.0 / 35.9 = 1.031",
+          "Ratio 110 / 31.6 = 3.48"
+        ]
+      ],
+      "source": "Declared sensitivity calculations from the invented scenario and rounded inputs in references [4] and [9]."
+    }
+  ],
+  "title": "Hot Water, Faster Salt, Barely More Salt: A Solubility Capacity, Dissolution Rate and Cooling Yield Audit for Sodium Chloride and Potassium Nitrate"
+}
