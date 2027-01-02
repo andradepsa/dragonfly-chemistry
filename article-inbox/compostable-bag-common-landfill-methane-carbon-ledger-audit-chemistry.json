@@ -1,0 +1,300 @@
+{
+  "abstract": "The objective of this article is to audit what happens when a certified compostable bag is sent to a common landfill instead of industrial composting. The method is a declared invented composite scenario: one 12 gram bag with 45 percent polylactic acid and 55 percent poly(butylene adipate-co-terephthalate), assessed by carbon stoichiometry, first-order conversion scenarios, Arrhenius temperature comparison, and landfill gas capture cases. The result shows a polymer-carbon inventory of 6.79 grams with a methane ceiling of 4.53 grams, while a moderate landfill half-life of 20 years mineralises only about 3.4 percent in the first year and half in twenty years. Industrial composting can mineralise about 90 percent in 90 days as carbon dioxide. The conclusion is that compostable describes a hot aerobic route, not a landfill fate, and landfill claims must state conversion fraction, timing, carbon origin, and gas capture. The audit separates disintegration, mineralisation, and emission timing so that visible fragmentation is never counted as completed chemical conversion in any route.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no bag was composted, digested, buried or measured.",
+    "ethics": "No human participants, animals or identifiable personal data were involved; the compostable bag forms a declared invented composite scenario.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Bag mass = 12 g; PLA = 0.45 x 12 = 5.4 g; PBAT = 0.55 x 12 = 6.6 g",
+    "PLA carbon = 5.4 x 0.500 = 2.70 g C; PBAT carbon = 6.6 x 0.62 = 4.09 g C",
+    "Total polymer carbon = 2.70 + 4.09 = 6.79 g C per bag",
+    "PLA anaerobic stoichiometry: C3H4O2 + H2O -> 1.5 CO2 + 1.5 CH4",
+    "PLA methane potential = 5.4 x 0.334 = 1.80 g CH4 = 2.52 L at STP",
+    "PBAT methane potential, half of carbon to methane = 6.6 x 0.413 = 2.73 g CH4 = 3.81 L at STP",
+    "Total theoretical methane potential = 1.80 + 2.73 = 4.53 g CH4 = 6.34 L at STP per bag",
+    "Complete aerobic mineralisation CO2 = 6.79 x 44.01 / 12.011 = 24.9 g CO2",
+    "Composting first-order rate for 90 percent in 90 days: k = -ln(0.10)/90 = 0.0256 per day",
+    "Landfill converted fraction f(t) = 1 - 0.5^(t / half-life)",
+    "Half-life 20 years: f(1 year) = 0.034; f(5 years) = 0.159; f(20 years) = 0.500",
+    "Methane released = 4.53 x f grams; at f = 0.25, methane = 1.13 g per bag",
+    "Escaped methane CO2e = 28 x 4.53 x f x (1 - capture fraction) grams",
+    "Arrhenius ratio k(58 C)/k(35 C) at Ea = 100 kJ/mol = exp[(100000/8.314)(1/308.15 - 1/331.15)] = 15.0",
+    "Ten thousand bags: mass = 120 kg; theoretical methane = 45.3 kg"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "compostable bag",
+    "polylactic acid",
+    "PBAT blend",
+    "landfill methane",
+    "industrial composting",
+    "carbon ledger"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:23:54Z",
+  "references": [
+    {
+      "authors": "Ciriminna, R.; Pagliaro, M.",
+      "database": "europe pmc",
+      "source": "ChemistryOpen",
+      "source_site": "https://doi.org/",
+      "title": "Biodegradable and Compostable Plastics: A Critical Perspective on the Dawn of their Global Adoption",
+      "url": "https://doi.org/10.1002/open.201900272",
+      "year": 2020
+    },
+    {
+      "authors": "Kolstad, J. J.; Vink, E. T. H.; De Wilde, B.; Debeer, L.",
+      "database": "crossref",
+      "source": "Polymer Degradation and Stability",
+      "source_site": "https://doi.org/",
+      "title": "Assessment of anaerobic degradation of Ingeo polylactides under accelerated landfill conditions",
+      "url": "https://doi.org/10.1016/j.polymdegradstab.2012.04.003",
+      "year": 2012
+    },
+    {
+      "authors": "Álvarez-Méndez, S. J.; Ramos-Suárez, J. L.; Ritter, A.; Mata González, J.; Camacho Pérez, Á.",
+      "database": "europe pmc",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/",
+      "title": "Anaerobic digestion of commercial PLA and PBAT biodegradable plastic bags: Potential biogas production and 1H NMR and ATR-FTIR assessed biodegradation",
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e16691",
+      "year": 2023
+    },
+    {
+      "authors": "Quecholac-Piña, X.; Hernández-Berriel, M. d. C.; Mañón-Salas, M. d. C.; Espinosa-Valdemar, R. M.; Vázquez-Morillas, A.",
+      "database": "crossref",
+      "source": "Polymers",
+      "source_site": "https://doi.org/",
+      "title": "Degradation of Plastics under Anaerobic Conditions: A Short Review",
+      "url": "https://doi.org/10.3390/polym12010109",
+      "year": 2020
+    },
+    {
+      "authors": "Yagi, H.; Ninomiya, F.; Funabashi, M.; Kunioka, M.",
+      "database": "europe pmc",
+      "source": "International Journal of Molecular Sciences",
+      "source_site": "https://doi.org/",
+      "title": "Anaerobic Biodegradation Tests of Poly(lactic acid) under Mesophilic and Thermophilic Conditions Using a New Evaluation System for Methane Fermentation in Anaerobic Sludge",
+      "url": "https://doi.org/10.3390/ijms10093824",
+      "year": 2009
+    },
+    {
+      "authors": "Leitner, L.-C.; Steiner, T.; Greiner, A.; Freitag, R.",
+      "database": "crossref",
+      "source": "Microplastics",
+      "source_site": "https://doi.org/",
+      "title": "The Fate of Biodegradable Plastic Items Under Conditions of State-of-the-Art Composting",
+      "url": "https://doi.org/10.3390/microplastics4030059",
+      "year": 2025
+    },
+    {
+      "authors": "Ruggero, F.; Onderwater, R. C. A.; Carretti, E.; Roosa, S.; Benali, S.; Raquez, J.-M.; Gori, R.; Lubello, C.; Wattiez, R.",
+      "database": "crossref",
+      "source": "Journal of Polymers and the Environment",
+      "source_site": "https://doi.org/",
+      "title": "Degradation of Film and Rigid Bioplastics During the Thermophilic Phase and the Maturation Phase of Simulated Composting",
+      "url": "https://doi.org/10.1007/s10924-021-02098-2",
+      "year": 2021
+    },
+    {
+      "authors": "Emadian, S. M.; Onay, T. T.; Demirel, B.",
+      "database": "crossref",
+      "source": "Waste Management",
+      "source_site": "https://doi.org/",
+      "title": "Biodegradation of bioplastics in natural environments",
+      "url": "https://doi.org/10.1016/j.wasman.2016.10.006",
+      "year": 2017
+    },
+    {
+      "authors": "Hobbs, S. R.; Parameswaran, P.; Astmann, B.; Devkota, J. P.; Landis, A. E.",
+      "database": "crossref",
+      "source": "Advances in Materials Science and Engineering",
+      "source_site": "https://doi.org/",
+      "title": "Anaerobic Codigestion of Food Waste and Polylactic Acid: Effect of Pretreatment on Methane Yield and Solid Reduction",
+      "url": "https://doi.org/10.1155/2019/4715904",
+      "year": 2019
+    },
+    {
+      "authors": "Cazaudehore, G.; Guyoneaud, R.; Evon, P.; Martin-Closas, L.; Pelacho, A. M.; Raynaud, C.; Monlau, F.",
+      "database": "crossref",
+      "source": "Biotechnology Advances",
+      "source_site": "https://doi.org/",
+      "title": "Can anaerobic digestion be a suitable end-of-life scenario for biodegradable plastics? A critical review of the current situation, hurdles, and challenges",
+      "url": "https://doi.org/10.1016/j.biotechadv.2022.107916",
+      "year": 2022
+    },
+    {
+      "authors": "Wang, Y.; Levis, J. W.; Barlaz, M. A.",
+      "database": "crossref",
+      "source": "Environmental Research Letters",
+      "source_site": "https://doi.org/",
+      "title": "The greenhouse gas performance of selected biodegradable and recalcitrant plastics in U.S. landfills",
+      "url": "https://doi.org/10.1088/1748-9326/ad50ec",
+      "year": 2024
+    },
+    {
+      "authors": "Hottle, T. A.; Bilec, M. M.; Landis, A. E.",
+      "database": "crossref",
+      "source": "Resources, Conservation and Recycling",
+      "source_site": "https://doi.org/",
+      "title": "Biopolymer production and end of life comparisons using life cycle assessment",
+      "url": "https://doi.org/10.1016/j.resconrec.2017.03.002",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A compostable bag carries a promise that is conditional, even when the printing on the film sounds absolute. The promise is not that the polymer vanishes wherever it is dropped. It is that the material can be converted by microorganisms under a specified managed process, within a specified time, leaving no harmful residue. Reviews of biodegradable and compostable plastics stress that certification is tied to a test scheme and an end-of-life route [1]. A bag sent to the wrong route has not broken chemistry. It has simply left the conditions under which the promise was measured.\n\nThe common landfill is the wrong route in a precise chemical sense. Industrial composting is aerobic, wet, mixed, and hot, typically near 58 degrees Celsius during the biodegradation test. A landfill cell is largely anaerobic, compacted, heterogeneous, and usually far cooler in the zones where a thin bag is buried. Oxygen, temperature, water activity, inoculum, and residence time all change at once. Changing five variables at once and expecting the certified rate to survive is not scepticism about the material. It is a category error about the process.\n\nEvidence from accelerated landfill tests shows how large that error can be. Semicrystalline polylactide produced no statistically significant biogas at 21 degrees over 390 days, and none in high-solids anaerobic digestion at 35 degrees over 170 days [2]. The authors concluded that hydrolysis at moderate landfill temperature is too slow to feed significant methane generation. That result does not make polylactide immortal. It makes the landfill clock radically slower than the composting clock for that polymer.\n\nCommercial bags complicate the picture because most are blends, not single polymers. Six certified compostable bags based on poly(butylene adipate-co-terephthalate), alone or blended with polylactic acid, were hardly anaerobically biodegradable at mesophilic temperature in laboratory digestion [3]. Mass loss ranged only from about 2 to 25 percent, and none complied with the anaerobic expectation associated with the composting standard. The polylactic acid fraction degraded preferentially, leaving the blend composition changed rather than erased.\n\nThe novel contribution of this article is a new framework that audits one compostable bag as a carbon ledger with three separate clocks. The first clock is disintegration, the physical fragmentation of film into small pieces. The second clock is mineralisation, the conversion of polymer carbon into carbon dioxide, methane, water, and biomass. The third clock is emission timing, because methane released early without gas capture is not climatically equal to methane released late under a capped and collected cell. Separating those clocks prevents a visible disappearance from being mistaken for a completed chemical conversion.\n\nThe declared scenario is invented and composite. One bag weighs 12 grams and contains 45 percent polylactic acid and 55 percent poly(butylene adipate-co-terephthalate) by mass. It is compared across four fates: industrial composting at 58 degrees, mesophilic anaerobic digestion at 37 degrees, a common landfill cell at about 35 degrees with partial gas capture, and a cooler landfill zone at about 21 degrees. No bag was bought, buried, composted, digested, or measured for this article. Every number follows from stated stoichiometry and stated kinetic scenarios.\n\nThree questions organise the audit. How much carbon and how much theoretical methane does one bag contain? How much of that carbon plausibly mineralises on composting, digestion, and landfill timescales? And how does gas capture change the climate meaning of the same chemical conversion? The answers are given per bag and per ten thousand bags, because a single bag looks negligible while a municipal stream does not. Scale translation is part of honest communication, not a rhetorical trick.\n\nThe catalogue theme is a biodegradable polymer bag compostable in a common landfill. That phrasing contains the tension this article examines. Compostable describes a certified capability under composting conditions. Common landfill describes a disposal reality that often receives the bag anyway. The chemical task is to state, in grams and years, what changes when the destination changes. The conclusion will be narrow: the bag is neither instantly harmless in landfill nor automatically a large methane source. Its fate is a slow, partial, capture-dependent carbon release that must not be confused with composting."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Polylactic acid, or PLA, is an aliphatic polyester built from lactic acid units. Its repeat unit can be written as C3H4O2, so carbon is almost exactly half of its mass. Ester bonds in the backbone can be cleaved by water, producing shorter chains, oligomers, and eventually lactic acid. Microorganisms assimilate those small products far more readily than they attack a high-molar-mass film directly. For PLA, therefore, abiotic hydrolysis is usually the gatekeeper step before biological mineralisation can proceed at speed [1][2].\n\nTemperature controls that gate through both reaction kinetics and polymer physics. The glass transition of PLA lies near 55 to 60 degrees Celsius, close to industrial composting temperature. Above that region, chain mobility and water penetration increase, and hydrolysis accelerates sharply. Below it, the amorphous phase is glassy, diffusion is slower, and ester cleavage crawls. A landfill at 21 or 35 degrees is not slightly cooler than a composter at 58 degrees. For PLA it sits on the other side of a materials transition.\n\nCrystallinity adds a second barrier. Ordered crystalline lamellae exclude water and enzymes more effectively than disordered amorphous regions. Hydrolysis therefore attacks amorphous tie chains first, sometimes raising measured crystallinity while molar mass falls. A film can become brittle and fragment while much of its carbon remains in solid fragments. That is why disintegration and mineralisation must be reported separately. Fragmentation is a change in size. Mineralisation is a change in chemical identity and location of carbon.\n\nPoly(butylene adipate-co-terephthalate), or PBAT, is a different compromise. It combines flexible aliphatic adipate segments with stiffer aromatic terephthalate segments. The aliphatic parts improve ductility and susceptibility to hydrolysis and enzymatic attack. The aromatic parts improve strength and thermal resistance but slow biological conversion. PBAT is generally fossil-derived even when it is biodegradable, which separates the ideas of bio-based and biodegradable. A blend bag can therefore contain biogenic carbon in its PLA fraction and fossil carbon in its PBAT fraction at the same time [3].\n\nBlending PLA with PBAT is a mechanical strategy before it is an environmental one. PLA alone is stiff and brittle, while PBAT alone is soft and tear-prone in thin film. Together they can make a bag that carries groceries without splitting. But the phases are largely immiscible, so the film is a microstructure of domains rather than a uniform molecule. Water, enzymes, and cracks encounter interfaces, and one phase can shield or expose the other. Blend ratio alone did not predict anaerobic biodegradation in commercial bags, which warns against simple composition arithmetic [3].\n\nAnaerobic degradation follows a different metabolic chain from aerobic composting. Hydrolysis and fermentation first produce soluble intermediates such as lactate, acetate, hydrogen, and carbon dioxide. Syntrophic bacteria and methanogenic archaea then convert part of that carbon to methane. Reviews of plastics under anaerobic conditions emphasise that digestion and landfill behaviour cannot be inferred from aerobic composting labels [4]. The terminal product also changes: aerobic mineralisation yields carbon dioxide, while anaerobic mineralisation yields a mixture of carbon dioxide and methane.\n\nMethane is the reason timing and capture matter. A gram of carbon released as carbon dioxide and a gram released as methane do not have the same near-term radiative effect. In a managed digester, methane is the desired product and is collected for energy. In a landfill, methane may be collected, flared, oxidised in cover soil, or emitted through leaks and uncapped areas. The same polymer carbon can therefore be an energy resource, a flared emission, or a fugitive greenhouse gas, depending on infrastructure rather than on the bag alone.\n\nLaboratory anaerobic tests show the temperature contrast directly. PLA powder in anaerobic sludge degraded about 90 percent within 60 days at 55 degrees Celsius, while degradation at 35 degrees started only after about 55 days and proceeded much more slowly [5]. Powder has far more surface area than a bag film, so that result is an optimistic geometry. Even with that advantage, mesophilic conditions imposed a long lag. A folded, soiled, compacted bag in landfill waste presents still less accessible surface.\n\nComposting studies of real items add another caution. Pilot-scale composting of biodegradable bags and other items found that crystallinity and composition changed during the process, and breakdown was not uniformly complete [6]. Simulated composting with a 20-day thermophilic phase and 40-day maturation phase likewise found PLA degradation strongly dependent on thickness and on the duration of hot conditions [7]. Certification tests allow longer and more controlled exposure than many operating plants provide. Even the intended route is therefore a managed achievement, not a law of nature.\n\nNatural-environment reviews reach the same conditional conclusion from the other side. Biodegradation in soil, compost, and aquatic systems depends on temperature, moisture, microbial community, polymer structure, and specimen form [8]. A result measured in one environment transfers poorly to another unless those variables are matched. The word biodegradable without an environment, a timeframe, and a conversion threshold is scientifically incomplete. It names a possibility while hiding the conditions that make the possibility real.\n\nPretreatment studies show that the barrier is kinetic rather than thermodynamic. Anaerobic codigestion work found that alkaline pretreatment greatly increased PLA solubilisation and methane production, while untreated PLA converted only partially over the assay period [9]. Chemistry can open the gate by hydrolysing the polymer before microbes receive it. A common landfill provides no such controlled pretreatment. It provides leachate, variable pH, compaction, and time, which are weaker and less uniform tools.\n\nCritical reviews of anaerobic digestion as an end-of-life route make the operational point explicit. Retention times in digesters are usually weeks, while many biodegradable plastics need longer, hotter, or pretreated exposure to convert substantially [10]. Material that does not convert leaves with digestate or is screened out. Landfill residence is longer than digester retention, which helps conversion eventually. But landfill temperature and mixing are poorer, which hurts conversion rate. Long time and slow rate pull in opposite directions, and the product of the two decides the outcome.\n\nGreenhouse-gas accounting for landfilled plastics depends on exactly that product. Modelling of biodegradable and recalcitrant plastics in United States landfills shows that the fraction actually biodegraded, the carbon origin, and gas collection efficiency can reverse the ranking of materials [11]. A highly biodegradable fossil-carbon plastic can emit more than a barely biodegradable biogenic one. Conversely, a recalcitrant plastic emits little landfill methane precisely because its carbon stays locked in solid form. Persistence and emission are different harms, and a ledger must not merge them.\n\nLife-cycle comparisons add the production side of the ledger. Biopolymer production impacts can dominate when end-of-life conversion is slow, while methane from landfilled biopolymers can dominate when conversion is fast and capture is poor [12]. That is why a bag cannot be judged by a single adjective. The relevant comparison includes feedstock, manufacturing, use, collection route, conversion fraction, gas capture, and the fate of residues. This article isolates the landfill conversion term so that its size can be seen without pretending it is the whole life cycle.\n\nFilm thickness and bag geometry deserve explicit attention. A 25 micrometre film has a high surface-to-volume ratio, which should favour hydrolysis and enzymatic attack. Folding, knotting, soil coating, and compaction inside a waste mass reduce exposed area and water exchange. Food residues inside the bag may ferment quickly and create local acidity, while the film itself remains comparatively intact. Observers can then see gas and odour from contents and wrongly attribute them to bag mineralisation. The ledger must separate contents carbon from polymer carbon.\n\nFinally, additives and fillers are not decorative details. Calcium carbonate filler, pigments, slip agents, inks, and chain extenders change mass, carbon fraction, and degradation pathways. A bag declared as compostable may contain mineral filler that never becomes methane. Counting the whole bag mass as polymer carbon would overstate gas potential. The scenario therefore states polymer fractions explicitly and treats the remainder as absent for simplicity. Real audits should measure ash and carbon content rather than trusting the printed claim.\n\nLeachate chemistry adds a further layer of variability that a composter controls and a landfill does not. Young waste leachate can be acidic, rich in volatile fatty acids, and inhibitory to methanogens. Older leachate tends toward neutral or alkaline conditions that favour methane formation. A bag buried in young waste may therefore hydrolyse in acid while its soluble products accumulate rather than methanise. The same bag in older waste may convert its hydrolysis products promptly. Position inside the cell, not only polymer identity, decides which regime applies [4][10].\n\nMoisture distribution is equally uneven. Industrial composting maintains high and fairly uniform moisture through mixing and process control. Landfill waste contains dry pockets, perched leachate, and preferential flow paths that bypass compacted film. Hydrolysis needs water at the ester bond, so a dry folded bag can remain almost inert beside wet waste that is actively generating gas. Average cell moisture is therefore a weak predictor for a specific bag. The ledger uses half-life scenarios precisely because local water contact is unknown [8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario built for calculation rather than observation. One bag of 12 grams contains 5.4 grams of PLA and 6.6 grams of PBAT. No brand, retailer, municipality, landfill, or composter is represented. Selection criteria were chosen to match a plausible thin carrier bag while keeping the arithmetic transparent. The sample is a calculation unit, not a statistical sample, and no confidence interval for real bags is claimed.\n\nThe first step is carbon accounting. PLA repeat units are taken as C3H4O2 with molar mass 72.06 grams per mole, giving a carbon mass fraction of 0.500. PBAT carbon fraction is set at 0.62 as a declared scenario input for a typical adipate-terephthalate copolyester. The bag then contains 2.70 grams of PLA carbon and 4.09 grams of PBAT carbon. Total polymer carbon is 6.79 grams, a little over half the bag mass. This carbon inventory is the maximum that mineralisation can move into gas, biomass, or leachate.\n\nThe second step is stoichiometric gas potential. Complete anaerobic conversion of PLA follows C3H4O2 plus H2O yielding 1.5 CO2 plus 1.5 CH4. That gives 0.334 grams of methane and 0.467 litres of methane at standard temperature and pressure per gram of PLA. For PBAT, the scenario uses a simplified Buswell-style assumption that half of polymer carbon becomes methane. That gives 0.413 grams and 0.578 litres of methane per gram of PBAT. The simplification is declared because PBAT composition varies with adipate-to-terephthalate ratio.\n\nCombining the fractions gives a theoretical methane potential of 4.53 grams, or 6.34 litres at standard conditions, per bag. Complete aerobic mineralisation would instead produce 24.9 grams of carbon dioxide from the same 6.79 grams of carbon. Those two numbers are ceilings, not predictions. They answer how much gas the carbon could become if conversion were complete. The kinetic scenarios then ask what fraction of the ceiling is reached on relevant timescales.\n\nThe third step applies first-order conversion scenarios. Industrial composting is represented by 90 percent mineralisation in 90 days, consistent with the spirit of certification thresholds. Landfill behaviour is represented by effective half-lives of 5, 20, and 100 years for the convertible fraction. Those half-lives are sensitivity cases, not fitted constants for a named site. They span a warm active cell, a moderate cell, and a cool dry cell in which PLA hydrolysis is very slow. Literature anchors the plausibility of slow mesophilic conversion [2][3][4].\n\nTemperature sensitivity is checked with an Arrhenius comparison between 35 and 58 degrees Celsius. Apparent activation energies of 80, 100, and 120 kilojoules per mole give rate ratios of about 8.7, 15.0, and 25.9. That calculation understates the PLA contrast if glass-transition effects add a further mobility change. It also overstates precision, because mechanism and microbial community change with temperature. The ratio is used only to show that a 23-degree difference is chemically large, not to predict a site rate.\n\nThe fourth step converts methane mass to carbon-dioxide equivalent with a declared 100-year factor of 28. Three capture cases are compared: no capture, 50 percent capture with flaring or use, and 75 percent capture. Captured methane that is flared becomes carbon dioxide, whose mass is counted separately in the discussion but is small beside avoided methane forcing. Biogenic and fossil carbon are distinguished qualitatively: PLA carbon is treated as biogenic, PBAT carbon as fossil. The scenario does not award a carbon-neutrality credit, because production and land-use terms lie outside its boundary.\n\nLiterature selection favoured sources that identify a mechanism, a measured conversion, or an accounting limit. Certification and composting sources anchor the intended route [1][6][7]. Landfill and anaerobic studies anchor the slow mesophilic behaviour [2][3][4][5]. Pretreatment and digestion reviews bound what managed anaerobic systems can achieve [9][10]. Greenhouse-gas and life-cycle studies bound the interpretation of capture and carbon origin [11][12]. No source supplies the invented bag, and none is treated as a measurement of it.\n\nThe analysis compares discriminating checks that a municipality or producer could actually perform. Weighing and ash analysis test the carbon inventory. Respirometry at 58 degrees tests compostability, while mesophilic biochemical methane potential tests digestion behaviour. Excavation and film recovery test persistence in a real cell, although age and placement must be known. Gas collection records test whether any methane formed was captured. Each check constrains a different term of the ledger, so the protocol states which clock it measures.\n\nDecision criteria were set before interpreting the cases. Conversion below 5 percent in the first year is treated as landfill persistence for practical purposes. Methane release above 1 gram per bag without capture is treated as material at municipal scale. A claim of compostable performance is accepted only for the aerobic hot route, not transferred to landfill. These thresholds are conventions of this scenario, not regulatory limits. They prevent the discussion from drifting between visible fragmentation and completed mineralisation.\n\nA sensitivity grid completes the method. Bag mass is varied from 8 to 20 grams, PLA fraction from 20 to 70 percent, and landfill half-life from 5 to 100 years. Capture efficiency is varied from zero to 90 percent. The grid tests whether the central conclusion survives plausible product and site differences. If the conclusion required one exact bag in one exact cell, it would be fragile. A robust conclusion should hold across the grid while its magnitude changes."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the carbon inventory. One 12-gram bag holds 6.79 grams of polymer carbon and a theoretical methane potential of 4.53 grams. That potential equals 6.34 litres of methane at standard conditions, roughly the gas volume of a large party balloon. The evidence shows why single-bag intuition misleads in both directions. One bag is climatically tiny, yet its carbon inventory is not zero. Ten thousand bags weigh 120 kilograms and hold a theoretical 45.3 kilograms of methane.\n\nComplete conversion without capture would release methane equivalent to about 0.127 kilograms of carbon-dioxide equivalent per bag. For ten thousand bags, the ceiling is about 1.27 tonnes of carbon-dioxide equivalent. That ceiling assumes every carbon atom assigned to methane actually becomes methane and escapes. Real landfill conversion is partial and slow, so the ceiling is an upper bound for timing-sensitive accounting. It is useful precisely because it cannot be exceeded by the polymer carbon in the scenario.\n\nIndustrial composting reaches most of the ceiling quickly, but as carbon dioxide rather than methane. Ninety percent mineralisation in 90 days converts about 6.11 grams of carbon into roughly 22.4 grams of carbon dioxide, with the remainder in biomass, humic material, and residues. The first-order rate constant for that case is 0.0256 per day, a half-life near 27 days. This finding demonstrates the intended route working as designed: hot, aerobic, wet, and mixed conditions move carbon fast and avoid methane formation.\n\nThe landfill scenarios move carbon on a wholly different clock. With an effective half-life of 20 years, conversion reaches about 3.4 percent after one year, 15.9 percent after five years, and 50 percent after twenty years. With a half-life of 100 years, conversion is only 0.7 percent after one year and 12.9 percent after twenty years. Even the warm active case with a five-year half-life converts about 12.9 percent in the first year. A bag buried this year is therefore mostly still polymer carbon next year in every landfill case.\n\nThat persistence aligns with the measured literature rather than contradicting it. Semicrystalline PLA generated no significant biogas under accelerated landfill conditions over more than a year [2]. Commercial PLA and PBAT bags lost only a minority of mass in mesophilic anaerobic assays lasting weeks [3]. Reviews likewise warn that anaerobic behaviour is slower and more variable than composting behaviour [4]. The scenario half-lives are therefore not pessimistic inventions. They are a way to express measured slowness in years instead of assay days.\n\nMethane release follows the converted fraction, not the printed claim. At 10 percent conversion, one bag releases about 0.45 grams of methane if all converted carbon follows the stoichiometric split. Without capture that is about 12.7 grams of carbon-dioxide equivalent. At 25 percent conversion the values rise to 1.13 grams of methane and about 31.7 grams of carbon-dioxide equivalent. At 50 percent conversion they reach 2.26 grams and about 63 grams. The relationship is linear in conversion, which makes the kinetic fraction the decisive unknown.\n\nGas capture changes the climate meaning without changing the chemistry. With 75 percent capture and flaring, the 25 percent conversion case falls from about 31.7 to about 7.9 grams of carbon-dioxide equivalent from escaped methane. Flaring the captured portion adds roughly 4.7 grams of carbon dioxide, still leaving a large net reduction. With 50 percent capture, escaped-methane impact halves. Infrastructure therefore decides whether slow conversion is a modest delayed emission or a larger fugitive one. The bag supplies carbon; the site supplies the multiplier.\n\nTiming interacts with capture in a way that simple totals hide. Methane formed before a cell is capped may escape at high rates. Methane formed decades later, under a final cover with active collection, may be captured efficiently. Very slow conversion can thus reduce near-term emissions twice: by delaying release and by moving release into a better-managed period. The opposite also holds. A warm wet cell that converts bags early, before collection is installed, creates the worst timing. Rate and infrastructure must be modelled together, as landfill greenhouse-gas studies emphasise [11].\n\nThe temperature calculation explains why composting success does not transfer. Arrhenius ratios between 58 and 35 degrees are roughly ninefold to twenty-sixfold for the activation energies tested. PLA glass-transition effects can widen that gap further. A process needing 90 days in a composter would need years at landfill temperature on kinetics alone. Anaerobic lag, limited water exchange, and compaction add more delay. The observed mesophilic lag in PLA sludge tests is consistent with that scaling [5].\n\nBlend composition shifts the ceiling but not the conclusion. A bag with 70 percent PLA holds slightly less carbon and less theoretical methane than the scenario bag, because PLA is half carbon while PBAT is richer in carbon. A bag with 20 percent PLA holds more fossil carbon and a higher methane ceiling per gram. Yet measured anaerobic conversion did not correlate simply with PLA and PBAT ratio in commercial bags [3]. Composition sets the inventory. Microstructure, crystallinity, thickness, and environment set the rate at which inventory becomes gas.\n\nDisintegration can create a misleading visual success. A film that fragments into pieces below a sieve threshold has passed a physical test, not a mineralisation test. In composting, fragmentation helps microbes by raising surface area, and hot aerobic conditions can finish the conversion. In landfill, fragmentation mainly produces smaller persistent pieces with the same carbon inventory. Pilot composting evidence that crystallinity changes during processing reinforces the warning [6]. A brittle, broken bag is chemically altered, but alteration is not disappearance.\n\nThickness has a similar dual effect. Thin film should hydrolyse faster than rigid PLA because water reaches the interior sooner. Simulated composting nevertheless found PLA outcome sensitive to thickness and hot-phase duration [7]. In landfill, folding and compaction can make a thin film behave like a thicker laminate. Soil and food residues can also shield surfaces. Geometry measured on a new bag therefore overstates accessible area after burial. Real conversion sits below powder and flat-film laboratory rates for that reason.\n\nContents carbon can dominate early gas from a bagged waste parcel. Food scraps inside a compostable bag ferment readily under anaerobic conditions and generate methane within months. That methane belongs to the food, not to the polymer. If the bag helps collect food waste for composting or digestion, it may enable a larger climate benefit elsewhere. If it merely carries food to landfill, the contents still emit. Attributing all parcel gas to the bag overstates polymer conversion and understates the value of organics diversion.\n\nThe comparison with a conventional polyethylene bag is instructive but must stay bounded. Polyethylene carbon is fossil and its landfill conversion is effectively negligible on policy timescales, so it produces almost no landfill methane. The compostable bag can produce some methane precisely because part of its carbon is convertible. That does not make polyethylene environmentally preferable overall. Persistence, litter, recycling contamination, and production impacts belong in the wider comparison [12]. It does show that biodegradability in landfill is not an automatic climate advantage.\n\nCarbon origin further separates the fractions. PLA carbon is generally biogenic, so its carbon dioxide returns carbon recently taken up by plants, subject to agricultural and processing emissions. PBAT carbon is generally fossil, so its conversion adds fossil carbon to the atmosphere as carbon dioxide or methane. Methane formation weakens the biogenic advantage because methane forces climate more strongly before it oxidises. A ledger that labels the whole bag biogenic would therefore be wrong for a PLA and PBAT blend. Fraction-level accounting is the minimum honest unit.\n\nPretreatment results show what would be required to make anaerobic conversion fast. Alkaline hydrolysis before codigestion greatly increased PLA solubilisation and methane yield [9]. Managed digestion reviews likewise identify retention time and pretreatment as central constraints [10]. A common landfill offers neither controlled alkalinity nor mixing nor a defined retention time. Expecting digester-like conversion from burial alone ignores the engineering that makes digestion work. The landfill is a storage environment with slow biology, not a reactor with a label.\n\nSensitivity analysis confirms that the central result is robust. Doubling bag mass doubles carbon inventory and methane ceiling, but does not change conversion fraction or timescale. Raising capture to 90 percent cuts escaped-methane impact by an order of magnitude. Shortening half-life to five years brings material conversion into the first decade. Lengthening it to a century pushes most conversion beyond the period when gas collection is most reliable. Magnitude is negotiable across sites. The separation of composting and landfill clocks is not.\n\nA practical municipal protocol follows from the ledger. Compostable bags should be accepted only where organics collection actually sends them to composting or suitable digestion. Where bags go to landfill, procurement claims should state expected persistence and methane potential rather than repeating the compostable label. Landfill operators should include convertible polymer carbon in gas models with explicit half-life and capture assumptions. Producers should print the route condition as prominently as the claim. Each actor controls one term, and the ledger shows which term that is.\n\nQuality control should include checks that can fail for the right reason. Ash and carbon analysis test whether the bag mass is really polymer. Hot respirometry tests compostability, while mesophilic methane potential tests anaerobic conversion. Film recovery from dated landfill cells tests persistence under real compaction and leachate. Gas records test capture during the years when conversion occurs. Natural-environment reviews show why one test cannot substitute for the others [8]. A single certificate cannot carry all four answers.\n\nThe main limitation is that half-lives and PBAT carbon fraction are scenario inputs. Real bags vary in blend ratio, filler, crystallinity, thickness, inks, and additives. Real landfills vary in temperature, moisture, pH, waste composition, cover, and collection efficiency. First-order kinetics simplify lag phases, autocatalytic hydrolysis, and changing microbial communities. Those limits affect magnitude and timing, not the direction of the result. Measured mesophilic conversion is slow enough that landfill must not be treated as composting by another name.\n\nA numerical summary shows the hierarchy. Its carbon inventory and methane ceiling were quantified at the start of this discussion. Composting can mineralise about 90 percent in 90 days as carbon dioxide. A moderate landfill scenario mineralises about 3 percent in one year and half in twenty years, partly as methane. Capture can remove half to three quarters of the methane impact. The destination changes product, rate, and climate meaning at once. That triple change is the audit result.\n\nScaling to a municipal stream clarifies when the effect becomes operationally visible. One million scenario bags weigh 12 tonnes and contain about 6.79 tonnes of polymer carbon. Their theoretical methane potential is about 4.53 tonnes. At 25 percent conversion without capture, escaped methane reaches about 1.13 tonnes, or roughly 31.7 tonnes of carbon-dioxide equivalent. That is small beside total landfill gas from food and paper waste. It is large enough, however, that a gas model claiming precision should not set it to zero by assumption [11].\n\nThe result also reframes what a producer should optimise. If bags reliably reach composting, faster hot mineralisation and low residue matter most. If bags reliably reach landfill, lower carbon content, thinner film, and honest persistence labelling matter more. Designing for one route while selling into another creates the mismatch this audit measures. Product design and waste infrastructure are therefore one system, even when different organisations control each half. Certification should travel with collection evidence, not ahead of it [1][12].\n\nA common counterargument is that slow landfill conversion is harmless because methane arrives after monitoring ends. That argument confuses accounting horizon with physical release. Carbon converted in year forty still enters the atmosphere, and capture systems may be less maintained by then. Very slow conversion can shift emissions outside the period of strongest oversight. The ledger therefore reports both fraction converted and timing, rather than discounting late methane to invisibility. Intergenerational transfer is a policy choice, not a chemical disappearance [11].\n\nAnother counterargument treats any methane from a compostable bag as proof that the material failed. That reading is also too simple. Methane formation proves that some carbon became biologically available, which is part of biodegradation. The failure lies in route mismatch and uncontrolled release, not in microbial conversion itself. In a digester with capture, the same methane would be a product. Context converts a molecule from pollutant to resource, which is why infrastructure terms belong inside material claims [9][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A compostable bag in a common landfill is a conditional material in the wrong process. In the declared scenario, the 12-gram blend bag carries a carbon inventory whose full anaerobic ceiling is a few grams of methane. Landfill kinetics, however, release that inventory slowly and only in part. Industrial composting, by contrast, can mineralise most of the carbon within months as carbon dioxide. The label describes the second fate, not the first.\n\nMechanism explains the separation. PLA needs hydrolysis before microbes can mineralise it, and hydrolysis is slow below its glass-transition region [1][2]. PBAT blends add fossil carbon, phase structure, and aromatic segments that resist rapid anaerobic conversion [3][4]. Mesophilic tests show long lags and minority conversion over weeks to months [3][5]. Fragmentation without mineralisation leaves carbon in smaller pieces. Disappearance to the eye is therefore not evidence of chemical completion.\n\nFor policy and procurement, match the bag to a real organics route or do not claim the benefit. Accept compostable bags where collection, composting temperature, and residence time are verified. Where landfill is the destination, report persistence, methane potential, half-life assumption, and capture efficiency. Greenhouse-gas ranking depends on converted fraction and collection, not on the adjective printed on film [11]. Life-cycle judgement must also include production and the conventional-bag alternative [12].\n\nFor landfill operation, treat convertible polymer carbon as a slow gas source with timing risk. Early conversion before capping is the worst case, while late conversion under collection is far less damaging. Gas models should state the assumed half-life rather than hiding it in a generic degradable fraction. Excavation, carbon analysis, and mesophilic methane tests can replace assumptions with site evidence. Each measurement constrains a different clock in the ledger.\n\nThe audit does not condemn compostable bags. It condemns route-free claims about them. Used to collect food waste for hot aerobic composting, the bag can perform its certified function. Buried in a cool anaerobic cell, it becomes persistent carbon with a delayed methane tail. Chemistry does not recognise marketing categories. It recognises temperature, water, oxygen, microbes, and time, and those five variables decide what the bag becomes.\n\nThe practical rule can be stated in one sentence. Never call a bag compostable in a place where the composting route does not exist, and never count landfill fragmentation as mineralisation. That rule costs honest labelling and collection planning rather than new chemistry. It protects composters from unsuitable input, landfill operators from hidden gas assumptions, and buyers from paying for a benefit that the destination cancels. A conditional promise kept under its stated conditions is worth more than an absolute promise broken by geography [1][6]."
+    }
+  ],
+  "slug": "compostable-bag-common-landfill-methane-carbon-ledger-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: carbon inventory and theoretical gas potential of one 12 gram compostable bag.",
+      "rows": [
+        [
+          "Fraction",
+          "Mass (g)",
+          "Carbon fraction",
+          "Carbon (g)",
+          "Methane potential (g)",
+          "Methane potential (L at STP)"
+        ],
+        [
+          "PLA",
+          "5.4",
+          "0.500",
+          "2.70",
+          "1.80",
+          "2.52"
+        ],
+        [
+          "PBAT",
+          "6.6",
+          "0.62",
+          "4.09",
+          "2.73",
+          "3.81"
+        ],
+        [
+          "Whole bag",
+          "12.0",
+          "0.566",
+          "6.79",
+          "4.53",
+          "6.34"
+        ],
+        [
+          "Ten thousand bags",
+          "120000",
+          "0.566",
+          "67900",
+          "45300",
+          "63400"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no bag was measured."
+    },
+    {
+      "caption": "Declared invented scenario: converted fraction and escaped methane impact by route, half-life, and gas capture.",
+      "rows": [
+        [
+          "Route or case",
+          "Time",
+          "Converted fraction",
+          "Methane formed per bag (g)",
+          "Escaped methane CO2e, no capture (g)",
+          "Escaped methane CO2e, 75 percent capture (g)"
+        ],
+        [
+          "Industrial composting, aerobic",
+          "90 days",
+          "0.90 as CO2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Landfill half-life 5 years",
+          "1 year",
+          "0.129",
+          "0.59",
+          "16.4",
+          "4.1"
+        ],
+        [
+          "Landfill half-life 20 years",
+          "1 year",
+          "0.034",
+          "0.15",
+          "4.3",
+          "1.1"
+        ],
+        [
+          "Landfill half-life 20 years at 5 years",
+          "5 years",
+          "0.159",
+          "0.72",
+          "20.2",
+          "5.0"
+        ],
+        [
+          "Landfill half-life 20 years at 20 years",
+          "20 years",
+          "0.500",
+          "2.26",
+          "63.4",
+          "15.9"
+        ],
+        [
+          "Landfill half-life 100 years",
+          "20 years",
+          "0.129",
+          "0.59",
+          "16.4",
+          "4.1"
+        ],
+        [
+          "Complete anaerobic conversion ceiling",
+          "Unbounded",
+          "1.000",
+          "4.53",
+          "126.8",
+          "31.7"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; half-lives are sensitivity cases, not site measurements."
+    }
+  ],
+  "title": "Compostable Is a Route, Not a Destination: Carbon Ledger of a Bag in a Common Landfill"
+}
