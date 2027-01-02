@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this article is to audit how a vacuum cleaner redistributes mercury after a fluorescent lamp breaks on a kitchen floor. The method is a declared invented mass-partition scenario with a 3.0 milligram lamp inventory, a 30 cubic metre kitchen, and parallel ledgers for vacuuming and manual pickup. The central result is that vacuuming exhausts 0.42 milligrams to air and retains 1.68 milligrams inside the machine, while manual pickup releases 0.09 milligrams and seals 2.34 milligrams for removal. The corresponding mixed kitchen concentration increments are 14 and 3.0 micrograms per cubic metre. The conclusion is that cleanup must be reported as a full partition among air, floor residue, surfaces, and reservoir location, because a clean-looking floor can coexist with a larger airborne pulse and a reusable secondary source. Sensitivity cases for inventory, exhaust fraction, ventilation, and later machine use show which assumptions control that verdict and which conclusions remain stable across the tested ranges.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT104",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; the lamp, kitchen, vacuum cleaner, partition fractions and cleaning events are invented declared composite teaching constructions, not measurements of a real incident, and the article is not medical or cleanup advice.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Initial inventory M = 3.0 mg; benchmark vacuum partition = 1.68 + 0.42 + 0.60 + 0.30 = 3.0 mg",
+    "Benchmark manual partition = 2.34 + 0.09 + 0.42 + 0.15 = 3.0 mg",
+    "Vacuum exhaust mass = 0.14 x M; benchmark case = 0.14 x 3.0 mg = 0.42 mg",
+    "Manual airborne mass = 0.03 x M; benchmark case = 0.03 x 3.0 mg = 0.09 mg",
+    "Mixed concentration increment = airborne mass / room volume; vacuum case = 420 micrograms / 30 cubic metres = 14 micrograms per cubic metre",
+    "Manual mixed increment = 90 micrograms / 30 cubic metres = 3.0 micrograms per cubic metre",
+    "Airborne ratio = 0.42 / 0.09 = 4.7; residual ratio = 0.60 / 0.42 = 1.4",
+    "Ventilation decay C(t) = C0 x exp(-ACH x t); vacuum case at 2 per hour for 1 hour = 14 x exp(-2) = 1.9 micrograms per cubic metre",
+    "Later-use release per use = release fraction x remaining reservoir; benchmark first use = 0.01 x 1.68 mg = 16.8 micrograms",
+    "Ten-use cumulative release = 1.68 x (1 - 0.99^10) = 0.161 mg at 1 percent release per use"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "mercury in fluorescent lamps",
+    "broken lamp cleanup",
+    "vacuum cleaner exhaust",
+    "mass partition audit",
+    "indoor mercury vapour",
+    "secondary reservoir"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:49:31Z",
+  "references": [
+    {
+      "authors": "Johnson, N. C.; Manchester, S.; Sarin, L.; Gao, Y.; Kulaots, I.; Hurt, R. H.",
+      "database": "europe pmc",
+      "source": "Environmental Science & Technology",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Mercury vapor release from broken compact fluorescent lamps and in situ capture by new nanomaterial sorbents",
+      "url": "https://doi.org/10.1021/es8004392",
+      "year": 2008
+    },
+    {
+      "authors": "Salthammer, T.; Uhde, E.; Omelan, A.; Lüdecke, A.; Moriske, H. J.",
+      "database": "europe pmc",
+      "source": "Indoor Air",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Estimating human indoor exposure to elemental mercury from broken compact fluorescent lamps (CFLs)",
+      "url": "https://doi.org/10.1111/j.1600-0668.2011.00764.x",
+      "year": 2012
+    },
+    {
+      "authors": "Nance, P.; Patterson, J.; Willis, A.; Foronda, N.; Dourson, M.",
+      "database": "europe pmc",
+      "source": "Regulatory Toxicology and Pharmacology",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Human health risks from mercury exposure from broken compact fluorescent lamps (CFLs)",
+      "url": "https://doi.org/10.1016/j.yrtph.2011.11.008",
+      "year": 2012
+    },
+    {
+      "authors": "Sarigiannis, D. A.; Karakitsios, S. P.; Antonakopoulou, M. P.; Gotti, A.",
+      "database": "europe pmc",
+      "source": "Science of the Total Environment",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Exposure analysis of accidental release of mercury from compact fluorescent lamps (CFLs)",
+      "url": "https://doi.org/10.1016/j.scitotenv.2012.07.026",
+      "year": 2012
+    },
+    {
+      "authors": "Clear, R.; Rubinstein, F.",
+      "database": "europe pmc",
+      "source": "Risk Analysis",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A time-dependent risk assessment for broken compact fluorescent lamps",
+      "url": "https://doi.org/10.1111/risa.12229",
+      "year": 2014
+    },
+    {
+      "authors": "Rey-Raap, N.; Gallardo, A.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Determination of mercury distribution inside spent compact fluorescent lamps by atomic absorption spectrometry",
+      "url": "https://doi.org/10.1016/j.wasman.2011.12.001",
+      "year": 2012
+    },
+    {
+      "authors": "Steinhauser, G.; Stettner, C.; Foster, M.",
+      "database": "europe pmc",
+      "source": "Environmental Science and Pollution Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Mercury in compact fluorescent lamps (CFLs): European legislation introduces an avoidable analytical bias",
+      "url": "https://doi.org/10.1007/s11356-014-2765-3",
+      "year": 2014
+    },
+    {
+      "authors": "Rhee, S. W.; Choi, H. H.; Park, H. S.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Characteristics of mercury emission from linear type of spent fluorescent lamp",
+      "url": "https://doi.org/10.1016/j.wasman.2013.07.029",
+      "year": 2014
+    },
+    {
+      "authors": "Taghipour, H.; Amjad, Z.; Jafarabadi, M. A.; Gholampour, A.; Norouz, P.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Determining heavy metals in spent compact fluorescent lamps (CFLs) and their waste management challenges: some strategies for improving current conditions",
+      "url": "https://doi.org/10.1016/j.wasman.2014.03.010",
+      "year": 2014
+    },
+    {
+      "authors": "Lee, B.; Sarin, L.; Johnson, N. C.; Hurt, R. H.",
+      "database": "europe pmc",
+      "source": "Environmental Science & Technology",
+      "source_site": "https://pubs.acs.org/",
+      "title": "A nano-selenium reactive barrier approach for managing mercury over the life-cycle of compact fluorescent lamps",
+      "url": "https://doi.org/10.1021/es9013097",
+      "year": 2009
+    },
+    {
+      "authors": "Lecler, M. T.; Zimmermann, F.; Silvente, E.; Masson, A.; Morèle, Y.; Remy, A.; Chollot, A.",
+      "database": "europe pmc",
+      "source": "Waste Management",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Improving the work environment in the fluorescent lamp recycling sector by optimizing mercury elimination",
+      "url": "https://doi.org/10.1016/j.wasman.2018.02.037",
+      "year": 2018
+    },
+    {
+      "authors": "Wozniak, R. J.; Hirsch, A. E.; Bush, C. R.; Schmitz, S.; Wenzel, J.",
+      "database": "europe pmc",
+      "source": "MMWR. Morbidity and Mortality Weekly Report",
+      "source_site": "https://www.cdc.gov/",
+      "title": "Mercury Spill Responses - Five States, 2012-2015",
+      "url": "https://doi.org/10.15585/mmwr.mm6610a3",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fluorescent lamp breaks on a kitchen floor and the room changes in two ways at once. Glass and phosphor powder become visible debris that invites immediate cleaning. Mercury, by contrast, is mostly invisible in the quantities contained in one lamp. Some of it can leave the broken tube as vapour. Some can remain attached to glass, powder, dust, and floor surfaces. The visible problem therefore has a tidy boundary, while the chemical problem does not. This article audits one common response to that mismatch, namely reaching for a vacuum cleaner. It asks where the mercury mass goes when suction, filtration, and exhaust air act on the debris.\n\nThe question matters because broken compact fluorescent lamps are a recognised source of elemental mercury vapour indoors [1]. Indoor exposure after breakage has been estimated with room, emission, and ventilation assumptions rather than with debris mass alone [2]. Human health risk assessments for broken lamps likewise depend on how much mercury becomes airborne and for how long people remain exposed [3]. Those lines of work establish the central chemical point. Removing shards from sight is not the same event as removing mercury from the room. A cleaning method can succeed visually and still redistribute the contaminant.\n\nA vacuum cleaner makes that redistribution especially easy to overlook. The machine collects coarse fragments in a bag or canister, so the floor looks clean within minutes. Its motor, however, moves a large volume of air through the debris field. That airstream can entrain fine phosphor particles and carry mercury vapour through ordinary particle filtration. The exhaust then returns the uncaptured fraction to the room, often near the operator. The machine also becomes a secondary reservoir. Mercury retained with dust in the bag, filter, hose, and internal surfaces can be disturbed again during later use or emptying.\n\nManual pickup with stiff paper, damp paper, tape, and a sealed container has the opposite profile. It is slower and leaves the operator close to the debris for longer. Yet it moves far less air across the breakage site. It also places the collected material in a container that can be removed from the room at once. Comparing the two methods only by the mass left on the floor would miss this distinction. The relevant comparison is a full mass partition. Each method divides the same initial mercury inventory among air, floor residue, surfaces, and a collected reservoir.\n\nThe contribution of this article is a novel mass-partition audit for that comparison. It treats the vacuum cleaner not as a simple removal device but as a transfer device with four outputs. The first output is mercury retained in the machine. The second is mercury exhausted to room air during cleaning. The third is mercury remaining on the floor and in cracks. The fourth is mercury transferred to nearby surfaces and dust outside the cleaning path. A parallel ledger is built for careful manual pickup. The two ledgers use the same lamp inventory and the same kitchen volume, so the difference comes from the cleaning action rather than from a changed source term.\n\nThe scenario is declared and invented in full. No lamp was broken for this article, no kitchen was sampled, and no vacuum cleaner was measured. The benchmark lamp contains 3.0 milligrams of mercury, the kitchen volume is 30 cubic metres, and every partition fraction is an explicit assumption. Sensitivity cases then vary the lamp inventory, the exhaust fraction, the room volume, ventilation, and later reuse of the machine. This design does not estimate the exposure from any real accident. It shows which quantities must be reported before a claim of successful cleanup can be defended, and it identifies the assumptions to which that claim is most sensitive.\n\nThree findings organise the argument. First, a method can retain most of the mercury and still produce the larger airborne pulse, because retention and exhaust are separate compartments. Second, the vacuum reservoir converts a one-room accident into a possible multi-room and multi-day source, even when each later release is small. Third, ventilation dilutes the pulse but does not erase the floor and machine reservoirs that can emit again. The practical conclusion is therefore narrow and testable. Cleanup reporting should state the initial inventory, the airborne fraction, the residual fraction, the reservoir location, and the ventilation condition together, rather than reporting only that the glass was removed.\n\nThe kitchen setting is not incidental to the chemistry. Kitchens combine hard floors, grout lines, food preparation surfaces, heat sources, and frequent occupancy in a relatively small volume. A lamp may break above a counter, fall beside a stove, or shatter where people walk barefoot. Each location changes the surface compartment and the chance of tracking powder into other rooms. The audit uses a floor breakage because it creates the clearest contest between suction and manual pickup. That choice is a modelling boundary, not a claim that floor breakage is the only important case. Counter and carpet cases would need their own partition fractions, while the conservation structure would remain unchanged [1][3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Elemental mercury is volatile at ordinary indoor temperatures, and that single property separates it from the glass that contains it. In an intact fluorescent lamp, mercury participates in the discharge that excites the phosphor coating. The inventory is small by mass but chemically mobile once the tube breaks. Part of the mercury may already be vapour inside the tube. Part may be adsorbed on phosphor and glass surfaces. Part may be present in amalgam or in microscopic droplets, depending on lamp design and age. Breakage exposes all of those forms to room air, floor materials, and cleaning tools at the same time.\n\nExperimental work on broken compact fluorescent lamps showed measurable mercury vapour release after breakage [1]. The same study also tested sorbent capture, which underlines a distinction that matters here. Capturing vapour requires a material or process that binds mercury chemically or by strong adsorption. A particle filter designed for dust is not automatically a vapour control device. Suction can therefore collect the solid fraction efficiently while passing much of the gaseous fraction. Any audit that assigns one single capture efficiency to the whole lamp inventory hides that physical difference between phases.\n\nIndoor exposure modelling after lamp breakage makes the room an active part of the source term [2]. Concentration depends on emission rate, room volume, air exchange, and the time people spend in the space. A short, intense pulse and a long, weak emission can contain the same total mass but produce different exposure profiles. Health risk assessment for broken lamps has used that time structure explicitly [3]. Accidental release analysis for compact fluorescent lamps likewise separates release, dispersion, and exposure rather than treating breakage as an instantaneous uniform dose [4]. The present audit adopts that separation and adds the cleaning device as an intermediate compartment.\n\nTime dependence is not a refinement added after the main calculation. A time-dependent risk assessment for broken compact fluorescent lamps showed that the timing of breakage, ventilation, and occupancy changes the risk estimate [5]. Cleaning belongs inside that timeline because it occurs during the earliest and often highest-emission period. Vacuuming during the first minutes acts on a debris field that is still emitting. It also adds forced convection exactly when the source is most concentrated. Manual pickup acts during the same period but with much weaker air movement. The comparison is therefore between two different emission histories, not merely between two final floor conditions.\n\nThe distribution of mercury inside a spent lamp further complicates any single-fraction model. Measurements of mercury distribution inside spent compact fluorescent lamps found mercury associated with different lamp components [6]. That result warns against assuming that all mercury is free vapour at the moment of breakage. It also warns against assuming that all mercury stays locked in the largest glass fragments. Phosphor powder has a large surface area and can carry adsorbed mercury into dust. Fine particles are precisely the fraction most easily entrained by an airstream and most easily spread beyond the visible debris boundary. A partition ledger must therefore allow solid-bound, surface-bound, and airborne compartments to coexist.\n\nEven the initial inventory is less certain than a label value suggests. Work on mercury in compact fluorescent lamps in European legislation identified an avoidable analytical bias in how lamp mercury content can be determined [7]. The lesson for a household audit is not that inventory is unknowable. The lesson is that inventory should be carried as a range with sensitivity cases. A benchmark of 3.0 milligrams is useful for arithmetic, but conclusions that reverse between 1.5 and 5.0 milligrams would not be robust. In the calculations below, ratios between methods are inventory-independent because both ledgers scale linearly. Absolute room concentrations are not, and they are reported across the inventory range for that reason.\n\nLinear fluorescent lamps add a second warning about emission after disposal or breakage. Characteristics of mercury emission from spent linear fluorescent lamps have been measured as a function of lamp condition and handling [8]. A kitchen accident usually involves a smaller lamp than a ceiling tube, yet the mechanism is shared. Damaged lamp material continues to emit while it remains in the room. Sealing collected debris and removing it from the occupied space therefore changes the source term, not just the appearance of the floor. Leaving collected debris inside a vacuum cleaner stored in a cupboard keeps a reservoir inside the dwelling. That storage location belongs in the audit boundary.\n\nSorption research clarifies what genuine vapour capture would require. Reactive sorbent capture works because a suitable material binds mercury strongly, rather than merely straining particles from an airstream. Ordinary vacuum filtration works by intercepting particles, and its performance for vapour cannot be inferred from its performance for visible dust. High-efficiency particle filtration may reduce the fine-particle fraction in exhaust air. It does not by itself prove that elemental mercury vapour has been retained. The audit therefore assigns the exhaust compartment explicitly instead of treating filtered air as clean air.\n\nFloor material changes the residual compartment. Smooth tile allows shards and powder to be gathered with less retention in pores and grout lines. Cracked tile, wood joints, carpet, and rugs trap fragments and powder below the reach of paper or a vacuum nozzle. Mercury droplets can also enter narrow cracks and present a small but persistent emitting surface. Heat near a stove or sunlight on the floor can raise emission from that residue. None of those effects is captured by a photograph of a clean-looking floor. They appear in the ledger as a residual fraction whose size must be assumed, varied, and eventually measured in any real investigation.\n\nThe theoretical background thus supports a specific audit structure. The lamp inventory is divided by phase and location before cleaning. Cleaning transfers mass among air, floor, surfaces, and a collected reservoir. Ventilation removes part of the airborne compartment while reservoirs continue to emit. Later disturbance can return reservoir mercury to air in another room. Each transfer is a fraction of the same initial mass, so the fractions must sum to one. That conservation constraint is the discipline of the method. It prevents a cleaning claim from counting the same mercury as both removed and harmlessly diluted.\n\nAdsorption adds a further reservoir that is easy to underestimate. Mercury vapour can associate with dust, painted surfaces, textiles, and porous materials, then return to air when conditions change. The direction of transfer depends on concentration gradients, temperature, and surface history. During the first pulse, surfaces may act as a sink and reduce the measured air concentration. Later, when ventilation lowers the air concentration, the same surfaces can act as a weak source. A single air measurement therefore cannot distinguish permanent removal from temporary storage. The partition ledger handles this ambiguity by keeping surfaces as a named compartment. It does not pretend that adsorbed mercury has left the dwelling [4][6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario analysed by mass conservation. The objective is not to reconstruct a real kitchen accident. The objective is to compare two cleaning actions under identical source and room assumptions. Every input is stated before it is used, and every output can be recomputed from the equations in this article. No measurement, survey, or external dataset was generated. Published studies supply the mechanisms and the reporting cautions, while the numerical fractions are transparent assumptions for sensitivity analysis.\n\nThe first step in the protocol is to fix the source term. The benchmark lamp contains 3.0 milligrams of mercury. Sensitivity cases use 1.5 milligrams and 5.0 milligrams to span smaller and larger lamp inventories. The kitchen measures 3 metres by 4 metres with a 2.5 metre ceiling, giving a volume of 30 cubic metres. A smaller breathing-zone volume of 3 cubic metres is used only to illustrate near-exhaust concentration before mixing. That near-field value is not a personal exposure estimate, because a real operator moves and the exhaust plume is not uniform.\n\nThe second step is to define the compartments before any numbers are assigned. The vacuum ledger has four compartments after five minutes of cleaning. They are mercury retained in the machine, mercury exhausted to room air, mercury remaining on the floor and in cracks, and mercury transferred to surfaces and dust outside the cleaning path. The manual ledger also has four compartments. They are mercury sealed in a container and removed, mercury released to air during pickup, mercury remaining on the floor and in cracks, and mercury transferred to surfaces and dust. Using the same compartment count prevents the comparison from favouring the method with fewer places to hide mass.\n\nThe third step is to assign benchmark partition fractions. For vacuuming, the assumed fractions are 56 percent retained in the machine, 14 percent exhausted to air, 20 percent remaining on the floor, and 10 percent transferred to surfaces. For manual pickup, the assumed fractions are 78 percent sealed and removed, 3 percent released to air, 14 percent remaining on the floor, and 5 percent transferred to surfaces. These fractions are invented for the audit and are not presented as measured efficiencies. Their role is to make the arithmetic inspectable and to show how a conclusion changes when the fractions are varied. The selection criteria for the benchmark were simple. The vacuum retains a majority, manual pickup removes more, and vacuuming produces the larger airborne fraction.\n\nThe fourth step converts airborne mass to a room-average concentration increment. The exhausted or released mass is divided by the kitchen volume after complete mixing. This calculation gives a comparable pulse size for the two methods. It does not give a peak concentration at the operator nose, a time-weighted average, or a health verdict. Those quantities would require emission timing, operator position, breathing rate, and a reference value with a stated averaging period. The audit reports the pulse mass and the mixed concentration, then treats ventilation decay separately. That separation follows the exposure logic used in earlier indoor modelling [2] and accidental release analysis [4].\n\nThe fifth step applies ventilation as exponential decay of the airborne pulse. Air exchange rates of 0.5, 2, and 6 per hour represent a closed kitchen, a ventilated kitchen, and strong exhaust ventilation. The fraction remaining after one hour is the exponential of minus the air exchange rate multiplied by time. This step deliberately excludes continuing emission from floor residue and from the vacuum reservoir. The exclusion is stated because it makes the decay curve optimistic. A real room with an emitting residue approaches a balance between emission and removal rather than decaying to zero. Waste-management research on spent lamps supports treating collected lamp material as a continuing source until it leaves the occupied space [9].\n\nThe sixth step follows the vacuum reservoir into later use. The retained benchmark mass is 1.68 milligrams. Later-use cases assume that 0.5 percent, 1 percent, or 2 percent of the remaining reservoir is released during each ten-minute use. Ten uses are accumulated with geometric decay of the reservoir. This is a bounding exercise, not a prediction for a particular machine. Its purpose is to test whether a small percentage can still matter when the reservoir is large relative to the original airborne pulse. Reactive capture research is relevant here as a contrast, because a sorbent barrier is designed to bind mercury through the lamp life cycle [10]. An ordinary dust bag has no such design purpose.\n\nThe analysis compares ratios as well as absolute values. The airborne ratio divides the vacuum exhaust mass by the manual release mass. The residual ratio divides floor residue after vacuuming by floor residue after manual pickup. The reservoir ratio divides mercury retained in the machine by mercury sealed and removed manually. Ratios cancel the lamp inventory and expose the effect of the cleaning action. Absolute concentrations retain the inventory and room volume, so they are reported for the benchmark and for sensitivity cases. A finding is treated as robust only when its direction survives the stated ranges. A finding that depends on one exact fraction is reported as conditional.\n\nSeveral exclusions define the boundary of the audit. The scenario excludes children, pets, food contamination, and mercury tracked on shoes, although each could matter in a real incident. It excludes chemical transformation of elemental mercury in dust and soil. It excludes disposal of the vacuum bag, transport to a collection point, and occupational exposure during recycling. It also excludes any recommendation that a household should handle a large lamp breakage without local guidance. The article is a theoretical audit of mass movement. It is not a cleanup instruction, a medical assessment, or a substitute for local hazardous-waste rules.\n\nA final protocol rule concerns rounding and reporting. Masses are reported to two or three significant figures because the input fractions do not justify greater precision. Ratios are reported to two significant figures for the same reason. Concentrations are rounded after calculation rather than before, so the ledger remains internally consistent. When a sensitivity case changes one input, all other inputs stay at benchmark values unless the text states otherwise. That one-factor design makes each comparison interpretable. Combined worst cases could be constructed, but they would mix inventory, exhaust fraction, room size, and ventilation into a single alarming number. The audit prefers separable effects that a reader can challenge one at a time [9][10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The benchmark result is a difference in where the mercury goes, not a difference in how much mercury exists. Both ledgers begin with 3.0 milligrams. Vacuuming retains 1.68 milligrams in the machine, exhausts 0.42 milligrams to room air, leaves 0.60 milligrams on the floor and in cracks, and transfers 0.30 milligrams to surfaces and dust. Manual pickup seals and removes 2.34 milligrams, releases 0.09 milligrams to air, leaves 0.42 milligrams on the floor, and transfers 0.15 milligrams to surfaces. Each ledger sums to the full inventory. The evidence in this arithmetic is that visual removal and airborne release can move in opposite directions. The vacuum floor looks clean while its exhaust compartment is 4.7 times the manual airborne compartment.\n\nRoom mixing converts that mass difference into a concentration difference. The vacuum exhaust pulse of 0.42 milligrams in 30 cubic metres gives a mixed increment of 14 micrograms per cubic metre. The manual release of 0.09 milligrams gives 3.0 micrograms per cubic metre. The ratio remains 4.7 because the room volume is common to both cases. This result does not declare either concentration safe or unsafe. It shows that the cleaning method alone changes the pulse by nearly fivefold under the benchmark fractions. Any report that states only the lamp size and room size, without the cleaning method, omits a variable of the same order as the source term itself.\n\nThe near-field calculation shows why operator position deserves separate reporting. If the vacuum exhaust mass were temporarily contained in a 3 cubic metre breathing-zone volume, the average in that smaller volume would be 140 micrograms per cubic metre before mixing. That number is an illustration of dilution geometry, not a measured exposure. A real exhaust jet entrains room air, the operator moves, and the pulse is released over minutes rather than instantly. Nevertheless, the calculation demonstrates a general point. Room-average concentration can look modest while the air near the exhaust is much more concentrated. Studies estimating indoor exposure from broken lamps depend on exactly such spatial and temporal assumptions [2].\n\nSensitivity to lamp inventory is linear and therefore easy to audit. At 1.5 milligrams, the vacuum exhaust pulse is 0.21 milligrams and the mixed kitchen increment is 7.0 micrograms per cubic metre. At 5.0 milligrams, the pulse is 0.70 milligrams and the increment is 23 micrograms per cubic metre. Manual pickup gives 1.5 and 5.0 micrograms per cubic metre at the same inventories. The method ratio does not change across this range. That stability is useful because lamp inventory is uncertain and analytical determination can be biased [7]. A conclusion stated as a ratio survives inventory uncertainty, while a conclusion stated as an absolute concentration must carry the inventory range with it.\n\nSensitivity to the exhaust fraction is more consequential. If vacuuming exhausts only 5 percent of the benchmark inventory, the airborne mass is 0.15 milligrams and the mixed increment is 5.0 micrograms per cubic metre. If it exhausts 25 percent, the airborne mass is 0.75 milligrams and the increment is 25 micrograms per cubic metre. The manual benchmark remains 3.0 micrograms per cubic metre in both cases. The vacuum pulse is therefore larger across the tested exhaust range, but the size of the difference varies from 1.7-fold to 8.3-fold. This finding identifies the measurement that would most improve a real investigation. Exhaust mercury flux during vacuuming matters more than another decimal place in the lamp inventory.\n\nThe floor residual tells a different part of the story. Vacuuming leaves 0.60 milligrams on the floor and in cracks in the benchmark, compared with 0.42 milligrams after manual pickup. The residual ratio is 1.4, much smaller than the airborne ratio. A study that sampled only the floor after cleaning might therefore report a modest difference between methods. That sample would miss the exhaust pulse that had already passed through the room. It would also miss the 1.68 milligrams retained inside the machine. Floor residue is a necessary compartment, but it is not a sufficient summary of cleanup performance. Mercury distribution among lamp components already warns that powder and fine fragments carry part of the inventory beyond the largest shards [6].\n\nSurface transfer widens the boundary of the accident. The benchmark assigns 0.30 milligrams to surfaces and dust after vacuuming and 0.15 milligrams after manual pickup. That compartment includes powder blown or tracked beyond the debris field and mercury adsorbed to nearby dust. Its importance is not only its mass. Surface dust can be resuspended by later activity, transferred to hands, or moved to other rooms. A narrow audit boundary drawn around the original debris patch would classify that mass as gone. The partition ledger instead keeps it inside the dwelling inventory. This is one reason the article uses the phrase redistribution rather than removal for the vacuum case.\n\nVentilation reduces the airborne pulse but does not close the ledger. Starting from the vacuum mixed increment of 14 micrograms per cubic metre, one hour at 0.5 air changes per hour leaves about 8.5 micrograms per cubic metre. At 2 air changes per hour, about 1.9 micrograms per cubic metre remains. At 6 air changes per hour, about 0.035 micrograms per cubic metre remains. Those values assume no continuing emission. The floor residue of 0.60 milligrams and the machine reservoir of 1.68 milligrams violate that assumption if they remain in the dwelling. Ventilation is therefore a pulse control, not a reservoir control. Time-dependent risk assessment reaches the same structural conclusion from a different direction [5].\n\nThe manual pulse decays from a lower starting point. Its mixed increment of 3.0 micrograms per cubic metre falls to about 1.8 after one hour at 0.5 air changes per hour. At 2 air changes per hour it falls to about 0.41, and at 6 it falls to about 0.0074. The comparison shows two independent levers. Cleaning method sets the initial pulse, and ventilation sets the decay rate. Reporting only that a window was opened does not reveal the pulse size. Reporting only the cleaning method does not reveal how long the pulse persisted. Both variables belong in an incident record, together with the time occupants left and returned.\n\nLater reuse of the vacuum cleaner is the least visible pathway in the audit. The retained reservoir is 1.68 milligrams, which is four times the benchmark exhaust pulse. If each later ten-minute use releases 1 percent of the remaining reservoir, the first later use releases 16.8 micrograms. Mixed into a 30 cubic metre room, that release adds about 0.56 micrograms per cubic metre. Ten such uses release about 161 micrograms in total, or 0.161 milligrams, while the reservoir declines geometrically. Each individual increment is smaller than the original pulse. The cumulative transfer is nevertheless material, and it can occur in bedrooms or living rooms far from the kitchen accident.\n\nThe later-use sensitivity range keeps that conclusion conditional. At 0.5 percent release per use, ten uses release about 82 micrograms. At 2 percent per use, ten uses release about 307 micrograms. The range spans a factor of about 3.7, so the exact release fraction matters. What does not change is the direction of the effect. A retained reservoir inside a reusable appliance creates repeated opportunities for release, while a sealed container removed from the dwelling does not. Emptying the vacuum indoors creates another disturbance event. Recycling-sector research shows that mercury elimination during lamp processing requires deliberate controls rather than ordinary handling [11]. A household vacuum bag should not be assumed to provide those controls.\n\nComparison with manual pickup clarifies the trade-off rather than declaring a universal winner. Manual pickup in the benchmark removes more mass from the dwelling and releases less to air. It also requires close contact with sharp glass and powder, and it may perform worse on carpet or deeply cracked flooring. Vacuuming may collect coarse debris faster and may reduce immediate contact with shards. Those practical advantages do not erase the exhaust and reservoir compartments. They argue for reporting the full partition and for following local guidance for the specific lamp and floor type. Mercury spill response experience across several states shows that real incidents vary widely and need structured assessment [12].\n\nCarpet is the case most likely to challenge the benchmark fractions. A vacuum nozzle can extract powder from carpet pile that paper cannot reach, so the floor residual after vacuuming could be lower than the manual residual. At the same time, carpet can retain fine material deep in the pile and release it during later vacuuming. The benchmark residual ratio of 1.4 could therefore reverse on carpet while the airborne ratio remains unfavourable. That possibility strengthens rather than weakens the audit framework. It shows why floor type must be a stated variable and why one compartment cannot stand for the whole result. A carpet-specific ledger would need different residual and reservoir fractions, measured or explicitly assumed.\n\nFilter type creates a similar conditional branch. A well-sealed machine with high-efficiency particle filtration should exhaust less phosphor dust than a leaking machine with a coarse filter. The vapour fraction, however, is not controlled by particle efficiency alone. If most of the exhaust compartment in a real machine were particle-bound, filtration could move the result toward the 5 percent exhaust case. If most were vapour, filtration would change the result much less. Speciation of the exhaust stream is therefore a decisive measurement. Reactive sorbent approaches address vapour by chemical binding, which is a different mechanism from particle interception [10].\n\nTemperature and delay before cleaning also change the partition. A warm floor increases mercury vapour pressure and can shift mass from residue to air before cleaning begins. A long delay allows more vapour to mix through the dwelling and more powder to be tracked beyond the kitchen. Immediate vacuuming acts on a concentrated debris field but adds forced air at the moment of highest local concentration. Immediate manual pickup limits air movement but keeps the operator near the source. The audit does not resolve that timing trade-off with invented fractions. It identifies delay, temperature, and operator position as variables that a real incident record should capture.\n\nThe strongest result is methodological. A cleanup claim based on one compartment is underdetermined. Floor residue alone cannot reveal the airborne pulse. Air concentration after ventilation cannot reveal the reservoir. Mass in a vacuum bag cannot reveal how much was exhausted while that mass was collected. The four-compartment ledger prevents those substitutions by forcing the fractions to sum to one. It also makes disagreement productive, because critics can replace a fraction and recompute the consequence. That transparency is the contribution of the article. The benchmark numbers are illustrative, but the accounting structure is transferable to measured incidents.\n\nLimitations remain substantial. The partition fractions are invented, the room is perfectly mixed in the pulse calculation, and continuing emission is treated separately from ventilation decay. The scenario excludes carpet-specific retention, filter leakage, amalgam lamp design, and chemical transformation. It also excludes health reference values, so it cannot rank the pulses by medical significance. Those limits are declared rather than hidden because the article is theoretical. Its claims are about mass movement and reporting completeness. A measured study would need exhaust speciation, floor and surface sampling, reservoir sampling, and time-resolved air concentration to replace the assumed fractions with evidence.\n\nA combined sensitivity case shows how separable effects can still compound. Consider a 5.0 milligram lamp, a 25 percent vacuum exhaust fraction, and a smaller 20 cubic metre kitchen. The exhaust mass is 1.25 milligrams, and the mixed increment is about 63 micrograms per cubic metre before ventilation. The same lamp cleaned manually at a 3 percent release fraction in the same room gives 0.15 milligrams and about 7.5 micrograms per cubic metre. The ratio is about 8.3, matching the exhaust-fraction sensitivity rather than the inventory change. This example is not a worst-case prediction. It demonstrates that room size and inventory scale both methods, while the cleaning fraction separates them. Incident reports that omit any one of those variables cannot be compared cleanly with other incidents [11][12].\n\nThe reverse combination is equally instructive. A 1.5 milligram lamp, a 5 percent vacuum exhaust fraction, and a 45 cubic metre open-plan space give an exhaust mass of 0.075 milligrams. The mixed increment is about 1.7 micrograms per cubic metre. Manual pickup in that space gives about 1.0 micrograms per cubic metre at the benchmark release fraction. The methods then look similar by room-average concentration, although the vacuum reservoir and floor residue still differ. This convergence matters for honest reporting. The audit does not claim that vacuuming always produces a large pulse. It claims that the pulse, residue, and reservoir must be stated before the size of the difference can be judged [5][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this audit was to compare vacuuming and manual pickup after a fluorescent lamp breaks in a kitchen. The method divided one declared mercury inventory among air, floor residue, surfaces, and a collected reservoir. The central result is that the vacuum benchmark exhausts 0.42 milligrams to air, compared with 0.09 milligrams for manual pickup. That difference gives mixed kitchen increments of 14 and 3.0 micrograms per cubic metre. The vacuum also retains 1.68 milligrams inside a reusable machine. Manual pickup instead seals and removes 2.34 milligrams from the dwelling in the benchmark ledger.\n\nThe conclusion is that cleanup success cannot be read from a clean-looking floor. Broken-lamp studies establish vapour release, indoor exposure, and time dependence as core variables [1][2][5]. The present framework adds the cleaning device as a transfer and reservoir compartment. Ventilation dilutes the airborne pulse, but it does not remove floor residue or mercury retained in the machine. Later vacuum use can release part of that reservoir in other rooms. Structured spill assessment is therefore preferable to a single visual verdict [12].\n\nFuture work should measure the fractions that this theoretical audit had to assume. Exhaust speciation between vapour and particle-bound mercury is the first priority. Floor type, filter sealing, delay before cleaning, and reservoir release during reuse are the next variables. Until those measurements exist for a given incident, the honest report is a partition with stated assumptions. It should name the inventory, the airborne fraction, the residual fraction, the reservoir location, and the ventilation condition. That report is less tidy than saying the glass was vacuumed up, but it is chemically complete.\n\nThe practical reporting standard proposed here is deliberately modest. It asks for five quantities that can be stated even when several are assumptions. Those quantities are the lamp inventory range, the cleaning method and delay, the airborne fraction or measured pulse, the residual and surface compartments, and the final location of collected material. Ventilation and occupancy timing complete the record. Such a record would allow later studies to compare incidents without forcing them into a false common scale. It would also prevent the most misleading sentence in household cleanup, namely that the mercury was removed because the glass disappeared [1][12].\n\nThat standard also protects the person reporting the incident. It separates what was observed from what was assumed and what remains unknown. A household, school, or workplace can then seek local guidance with a record that shows the actual compartments at stake. The chemistry is not made safer by tidy language. It is made manageable by accounting for the mass that tidy language might otherwise hide [2][3]."
+    }
+  ],
+  "slug": "mercury-lamp-vacuum-exhaust-redistribution-mass-partition-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: benchmark mass partition for a 3.0 milligram mercury lamp broken in a kitchen, by cleaning method.",
+      "rows": [
+        [
+          "Compartment",
+          "Vacuum cleaning",
+          "Manual pickup"
+        ],
+        [
+          "Collected reservoir",
+          "1.68 mg in machine",
+          "2.34 mg sealed and removed"
+        ],
+        [
+          "Airborne during cleaning",
+          "0.42 mg",
+          "0.09 mg"
+        ],
+        [
+          "Floor and cracks",
+          "0.60 mg",
+          "0.42 mg"
+        ],
+        [
+          "Surfaces and dust",
+          "0.30 mg",
+          "0.15 mg"
+        ],
+        [
+          "Total",
+          "3.0 mg",
+          "3.0 mg"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no lamp, kitchen, vacuum cleaner or person was measured."
+    },
+    {
+      "caption": "Declared invented scenario: airborne pulse and mixed kitchen concentration increment by lamp mercury inventory.",
+      "rows": [
+        [
+          "Lamp inventory",
+          "Vacuum exhaust",
+          "Vacuum increment",
+          "Manual release",
+          "Manual increment"
+        ],
+        [
+          "1.5 mg",
+          "0.21 mg",
+          "7.0 micrograms per cubic metre",
+          "0.045 mg",
+          "1.5 micrograms per cubic metre"
+        ],
+        [
+          "3.0 mg",
+          "0.42 mg",
+          "14 micrograms per cubic metre",
+          "0.09 mg",
+          "3.0 micrograms per cubic metre"
+        ],
+        [
+          "5.0 mg",
+          "0.70 mg",
+          "23 micrograms per cubic metre",
+          "0.15 mg",
+          "5.0 micrograms per cubic metre"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; kitchen volume is 30 cubic metres and fractions are assumptions."
+    },
+    {
+      "caption": "Declared invented scenario: ventilation decay of the benchmark airborne pulse after one hour, excluding continuing emission.",
+      "rows": [
+        [
+          "Air exchange rate",
+          "Vacuum pulse after 1 hour",
+          "Manual pulse after 1 hour"
+        ],
+        [
+          "0.5 per hour",
+          "8.5 micrograms per cubic metre",
+          "1.8 micrograms per cubic metre"
+        ],
+        [
+          "2 per hour",
+          "1.9 micrograms per cubic metre",
+          "0.41 micrograms per cubic metre"
+        ],
+        [
+          "6 per hour",
+          "0.035 micrograms per cubic metre",
+          "0.0074 micrograms per cubic metre"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; decay is exponential and reservoirs are excluded by design."
+    }
+  ],
+  "title": "The Vacuum as a Mercury Transfer Device: Exhaust and Reservoir Partition After a Lamp Breaks"
+}
