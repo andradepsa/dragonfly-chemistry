@@ -1,0 +1,245 @@
+{
+  "abstract": "A sun-hardened tyre sidewall can feel convincingly old while hiding how much protection remains. The objective of this article is to audit whether Shore A hardness can stand in for antiozonant depletion in tyre rubber exposed to strong sunlight. The method uses a declared invented composite scenario with a new reference compound, a shaded sidewall face, and a sun-facing sidewall face after five years. Extractable 6PPD, hardness, swelling volume fraction, ozone dose, diffusion length, and crosslink density are calculated from stated inputs. The results show hardness rising from 62 to 71 Shore A on the sun face. Extractable 6PPD falls from 6.2 to 1.8 milligrams per gram, a depletion of 71.0 percent. The shaded face reaches only 64 Shore A and retains 4.6 milligrams per gram. Flory-Rehner calculation gives crosslink density rising from 180 to 295 moles per cubic metre on the sun face. Ambient ozone dose over five years is 1752 parts per million hours at a declared mean of 40 parts per billion. That dose is 48.7 times a 72 hour laboratory exposure at 50 parts per hundred million. The conclusion is that hardness is a useful ageing alarm but a poor antiozonant gauge. A defensible audit pairs hardness with extractable 6PPD, swelling, crack inspection, and exposure history.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all tyre, hardness, extraction, swelling and exposure values are invented declared composite teaching constructions, and no tyre was sampled.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Depletion: 100 x (6.2 - 1.8) / 6.2 = 71.0 percent for the sun face; 100 x (6.2 - 4.6) / 6.2 = 25.8 percent for the shaded face",
+    "Hardness quotient: sun face 9 / 4.4 = 2.05 Shore A points per mg per gram lost; shaded face 2 / 1.6 = 1.25",
+    "Ozone dose: 0.040 ppm x 43800 h = 1752 ppm h over five years; laboratory comparison 0.500 ppm x 72 h = 36.0 ppm h; ratio 48.7",
+    "Diffusion length: sqrt(D t) with t = 1.58e8 s gives 4.0 mm at D = 1e-13 m2 per s and 12.6 mm at D = 1e-12 m2 per s",
+    "Flory-Rehner: nu = -[ln(1 - vr) + vr + chi vr^2] / [Vs (vr^(1/3) - vr/2)], with Vs = 106.3 cm3 per mol and chi = 0.393",
+    "Crosslink density: vr 0.220 gives 180 mol per cubic metre; vr 0.235 gives 210; vr 0.270 gives 295",
+    "Inventory per square metre: 0.006 m x 1120 kg per cubic metre = 6.72 kg; at 6.2 mg per gram this holds 41.7 g extractable 6PPD",
+    "Arrhenius sensitivity at Ea = 80 kJ per mol: rate ratio 40 C versus 25 C is 4.7; 60 C versus 25 C is 29.7"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "tyre rubber",
+    "Shore A hardness",
+    "6PPD antiozonant",
+    "ozone dose",
+    "crosslink density",
+    "diffusion blooming"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:40:00Z",
+  "references": [
+    {
+      "authors": "Treib, C.; Loos, K.; Johlitz, M.; Lion, A.",
+      "database": "springer",
+      "source": "Continuum Mechanics and Thermodynamics, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Ozone ageing: experimental methods on pristine and protected natural rubber",
+      "url": "https://doi.org/10.1007/s00161-022-01148-x",
+      "year": 2022
+    },
+    {
+      "authors": "Zheng, T.; Zheng, X.; Zhan, S.; Zhou, J.; Liao, S.",
+      "database": "elsevier",
+      "source": "Polymer Degradation and Stability, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Study on the ozone aging mechanism of natural rubber",
+      "url": "https://doi.org/10.1016/j.polymdegradstab.2021.109514",
+      "year": 2021
+    },
+    {
+      "authors": "Lisevski, C. I.; Wolski, C. M. O.; Munaro, M.; Serta, R. G.; Machado, R. P.; Kowalski, E.; Pombeiro, A.",
+      "database": "scielo",
+      "source": "Polimeros, SciELO",
+      "source_site": "https://www.scielo.br/",
+      "title": "The behavior of natural rubber used in line-life equipment submitted to ozone concentration observed during the electrical test",
+      "url": "https://doi.org/10.1590/S0104-14282012005000015",
+      "year": 2012
+    },
+    {
+      "authors": "Rossomme, E.; Hart-Cooper, W. M.; Orts, W. J.; McMahan, C. M.; Head-Gordon, M.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology, ACS Publications",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Computational Studies of Rubber Ozonation Explain the Effectiveness of 6PPD as an Antidegradant and the Mechanism of Its Quinone Formation",
+      "url": "https://doi.org/10.1021/acs.est.2c08717",
+      "year": 2023
+    },
+    {
+      "authors": "Hu, X.; Zhao, H. N.; Tian, Z.; Peter, K. T.; Dodd, M. C.; Kolodziej, E. P.",
+      "database": "acs publications",
+      "source": "Environmental Science and Technology Letters, ACS Publications",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Transformation Product Formation upon Heterogeneous Ozonation of the Tire Rubber Antioxidant 6PPD",
+      "url": "https://doi.org/10.1021/acs.estlett.2c00187",
+      "year": 2022
+    },
+    {
+      "authors": "Tian, Z.; Zhao, H.; Peter, K. T.; Gonzalez, M.; Wetzel, J.; Wu, C.; Hu, X.; Prat, J.; Mudrock, E.; Hettinger, R.; et al.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://www.science.org/",
+      "title": "A ubiquitous tire rubber-derived chemical induces acute mortality in coho salmon",
+      "url": "https://doi.org/10.1126/science.abd6951",
+      "year": 2021
+    },
+    {
+      "authors": "Kim, J.; Kim, Y.; Cho, Y.",
+      "database": "pubmed central",
+      "source": "Polymers",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Estimation of Synthetic Rubber Lifespan Based on Ozone Accelerated Aging Tests",
+      "url": "https://doi.org/10.3390/polym17060819",
+      "year": 2025
+    },
+    {
+      "authors": "Peter, O.; Stenicka, M.; Heinrich, G.; Robertson, C. G.; Pawlas, J.; Stocek, R.; Ondrik, J.",
+      "database": "springer",
+      "source": "International Journal of Fracture, Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "The tearing energy threshold of crack growth in rubber exposed to ozone: an experimental-numerical approach",
+      "url": "https://doi.org/10.1007/s10704-024-00799-y",
+      "year": 2024
+    },
+    {
+      "authors": "Flory, P. J.; Rehner, J.",
+      "database": "aip publishing",
+      "source": "Journal of Chemical Physics, AIP Publishing",
+      "source_site": "https://pubs.aip.org/",
+      "title": "Statistical Mechanics of Cross-Linked Polymer Networks II. Swelling",
+      "url": "https://doi.org/10.1063/1.1723792",
+      "year": 1943
+    },
+    {
+      "authors": "Nie, S.; Lacayo-Pineda, J.; Willenbacher, N.; Wilhelm, M.",
+      "database": "elsevier",
+      "source": "Polymer, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Aging of natural rubber studied via Fourier-transform rheology and double quantum NMR to correlate local chain dynamics with macroscopic mechanical response",
+      "url": "https://doi.org/10.1016/j.polymer.2019.121804",
+      "year": 2019
+    },
+    {
+      "authors": "Clarke, S. M.; Elias, F.; Terentjev, E. M.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Ageing of Natural Rubber under Stress",
+      "url": "https://arxiv.org/abs/cond-mat/0005092",
+      "year": 2000
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM D1149-16, ASTM International",
+      "source_site": "https://www.astm.org/",
+      "title": "Standard Test Methods for Rubber Deterioration - Cracking in an Ozone Controlled Environment",
+      "url": "https://www.astm.org/d1149-16.html",
+      "year": 2016
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A tyre that has spent years beside a sunny wall often tells its story first through touch. One sidewall feels firm and dry under the thumb. The opposite face, shaded by the vehicle body, still bends with a softer response. Fine cracks may appear near raised lettering, especially where the rubber is held in tension. The practical question sounds simple. How much protective chemistry remains inside that hardened rubber? The problem is that touch reports a mechanical state, not a chemical inventory. Hardness can rise because new crosslinks form during oxidative ageing. It can also change because oils migrate, filler networks rearrange, or the surface layer sampled by the indenter differs from the bulk. A single durometer number therefore carries several histories at once.\n\nThis distinction matters because tyre sidewalls rely on sacrificial protection. The antiozonant 6PPD, formally N-(1,3-dimethylbutyl)-N'-phenyl-p-phenylenediamine, migrates toward exposed surfaces and reacts there with ozone. Protection is thus a transport problem as much as a reaction problem. Fresh molecules must arrive from the interior at a rate that matches consumption at the surface. If arrival slows, the surface can lose protection while deeper rubber still contains measurable antiozonant. If consumption accelerates in heat and sunlight, the reservoir can fall even when the sidewall has not yet cracked deeply. Hardness alone cannot separate those two situations.\n\nOzone ageing experiments show why several measurements must be read together. Treib and colleagues compared unprotected natural rubber with compounds containing a p-phenylenediamine antiozonant or paraffinic wax under controlled ozone exposure [1]. Their work combined microhardness, tensile testing, infrared spectroscopy, and crack observation rather than treating one property as the whole ageing state [1]. Zheng and colleagues likewise linked ozone ageing of natural rubber to surface morphology, molecular structure, mechanical change, and crosslink density [2]. Brazilian work on natural rubber safety equipment found a sharper contrast when strain was present during ozone exposure [3]. Unstrained samples showed mainly surface alteration, whereas strained samples developed macroscopic fissures and lost mechanical performance [3]. A parked tyre sidewall sits between those laboratory extremes, with inflation stress, bending near the contact patch, and long quiet periods under sunlight.\n\nThe audit developed here asks a narrower question than whether sunlight ages rubber. That broader point is already settled by the cited experimental literature [1][2][3]. The uncertain point is the evidentiary value of hardness when the decision concerns remaining antiozonant. A workshop may reasonably use hardness as a screening alarm. A stronger claim, such as estimating percentage depletion of 6PPD from Shore A points, needs a quantitative defence. This article tests that stronger claim with a transparent composite scenario. Every invented input is declared as invented, and every derived value can be recalculated from the numbers printed in the text.\n\nThe scenario contains three states of one nominal sidewall compound. The first state is a new reference compound with hardness 62 Shore A and extractable 6PPD of 6.2 milligrams per gram. The second state is the shaded face after five years, at 64 Shore A and 4.6 milligrams per gram. The third state is the sun-facing face after the same five years, at 71 Shore A and 1.8 milligrams per gram. These are not measurements from a real tyre. They are a declared composite construction designed to expose the arithmetic and the ambiguity. Swelling volume fractions, ozone concentration, sidewall thickness, density, and diffusion coefficients are likewise stated as audit inputs rather than field observations.\n\nThree results organise the argument. First, the sun face loses 71.0 percent of its extractable 6PPD while gaining nine hardness points. Second, the shaded face loses 25.8 percent while gaining only two points, so hardness gained per milligram lost is not constant. Third, swelling calculation indicates a much denser network on the sun face, which gives hardness a plausible mechanical cause independent of antiozonant inventory. The contribution is a refusal rule with numbers attached. Hardness may trigger inspection, but it should not be converted into remaining 6PPD without chemical extraction and network evidence. That rule protects both safety judgement and environmental interpretation, because the same molecule that guards rubber also forms transformation products after ozonation.\nA spare tyre makes the same point from the opposite direction. It may keep deep tread and a respectable appearance while spending years in a hot boot or under a vehicle. A trailer tyre may travel few kilometres yet stand loaded in sunlight between trips. Mileage therefore fails as a proxy for chemical age in exactly the cases where inspection matters most. The novel element of this audit is not another claim that rubber ages. It is a new framework for refusing a conversion that convenience keeps inviting. Each measurement is assigned the question it can actually answer, and no measurement is promoted beyond that assignment.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Tyre sidewall rubber is built around unsaturated polymer chains, commonly blends containing natural rubber and synthetic diene rubbers. The carbon-carbon double bonds that give these polymers their elasticity also create sites for ozone attack. Ozone adds to a double bond and forms an unstable primary ozonide. That intermediate decomposes into carbonyl and carbonyl oxide fragments, which can recombine into a secondary ozonide. Further reactions produce carbonyl-rich products and cut the original chain. Chain scission at a strained surface opens microscopic flaws into visible cracks. Crack direction tends to lie perpendicular to the principal tensile strain, which is why sidewall checking often looks like a network of short cuts rather than random scratches.\n\nThe same exposure also drives thermo-oxidative ageing, and sunlight adds photochemical initiation near the surface. Oxygen-centred radicals can produce additional crosslinks, while other pathways cut chains and create defects. The balance between crosslinking and scission decides whether a compound hardens, softens, or does both in different layers. Natural rubber compounds frequently harden during oxidative ageing because new network junctions accumulate faster than useful elasticity is lost. Zheng and colleagues reported that ozone ageing changed natural rubber surface morphology and molecular structure while also affecting crosslink density [2]. Treib and colleagues separated ozone effects from ordinary thermo-oxidative ageing by comparing protected and unprotected natural rubber under controlled ozone, humidity, temperature, and strain [1]. Their maximum loading reached 75 parts per hundred million ozone for 111 hours at 40 degrees Celsius [1]. Even under that accelerated regime, crack depth remained below 300 micrometres in the compounds studied [1].\n\nStrain is the switch that turns surface chemistry into mechanical damage. Lisevski and colleagues exposed natural rubber equipment to ozone concentrations measured during electrical tests [3]. Samples without mechanical deformation showed surface changes without significant mechanical loss [3]. Samples held at ten percent deformation developed macroscopic fissures and reduced mechanical properties [3]. The lesson transfers carefully to a tyre. Inflation imposes biaxial tension on the sidewall, and the lower sidewall flexes during rolling. A parked vehicle removes rolling flexure but not inflation strain or thermal cycling. The sun face can therefore age chemically for years while cracks remain shallow, then reveal damage quickly when the tyre returns to service and strain cycles resume.\n\nAntiozonants interrupt this sequence by offering ozone a more attractive target. Computational work by Rossomme and colleagues examined early ozonation steps for rubber and p-phenylenediamine antidegradants [4]. Their calculations support direct interaction between ozone and the aromatic ring of the p-phenylenediamine as a kinetically accessible pathway [4]. The route proceeds through hydroxylated intermediates toward hydroquinone and ultimately the quinone transformation product [4]. This mechanism links protection and product formation in one chemical story. The antiozonant is consumed because it works, not merely because it evaporates or washes away. A falling extractable 6PPD concentration can therefore indicate successful sacrificial service, exhausted protection, or both at different depths.\n\nHu and colleagues studied heterogeneous ozonation of 6PPD as a pure compound and within tyre tread wear particles [5]. At about 360 parts per billion ozone, up to 81 percent of 6PPD mass reacted over six hours in their experimental system [5]. Conversion to 6PPD-quinone reached a 9.7 percent molar yield for pure 6PPD and 0.95 percent for 6PPD inside tread wear particles [5]. Those yields warn against a simple one-to-one ledger in which every lost 6PPD molecule becomes quinone. Many other transformation products form, and the rubber matrix restricts access to buried molecules. Tian and colleagues identified 6PPD-quinone as the transformation product responsible for acute mortality in coho salmon exposed to urban stormwater [6]. That environmental finding does not measure sidewall protection, but it raises the cost of treating antiozonant depletion as a purely mechanical topic.\n\nMigration connects the interior reservoir to the reacting surface. A 6PPD molecule dissolved in rubber moves by diffusion, driven by concentration gradients and influenced by temperature, crosslink density, filler, and solubility. Surface consumption lowers the near-surface concentration and steepens the gradient. Blooming describes the arrival and accumulation of antidegradant or wax at the surface, sometimes as a visible film. Too little migration starves the surface during ozone exposure. Too much migration wastes the reservoir and can stain adjacent materials. Wax protection differs because a physical barrier must remain intact on the surface. Treib and colleagues found that paraffinic wax prevented measurable mechanical change and visible cracks under their ozone regime, although infrared spectra still showed molecular reactions [1]. Dynamic flexing can disrupt such a film, which is one reason chemical antiozonants remain important in tyres.\n\nHardness sits downstream of all these processes. A Shore A durometer presses a defined indenter into the surface under specified conditions and reports resistance to penetration. The reading is empirical and sensitive to specimen thickness, temperature, dwell time, curvature, and the stiffness gradient below the surface. Oxidative crosslinking raises modulus and usually raises hardness. Loss of plasticising oils can do the same. Chain scission can lower strength while the surface still feels hard because a thin oxidised skin dominates indentation. Carbon black networking and strain history add further offsets. The durometer is therefore an excellent comparator when compound, geometry, and test conditions are held constant. It is a weak chemical assay when those controls are absent.\n\nCrosslink density offers a second mechanical witness through equilibrium swelling. A vulcanised network absorbs solvent until mixing tendency balances elastic retraction. Higher crosslink density generally restricts swelling and raises the polymer volume fraction in the swollen gel. The relationship is model dependent, especially in filled tyre compounds where carbon black restricts swelling and bound rubber behaves as part of the network. Even so, a paired change in hardness and swelling is stronger evidence of network ageing than hardness alone. If hardness rises while swelling stays constant, oil loss or surface skin effects deserve suspicion. If both move together, oxidative crosslinking becomes a coherent explanation. Neither measurement counts 6PPD molecules, which is precisely why extraction remains necessary.\n\nThe theoretical expectation is therefore a fork rather than a line. Sun exposure should deplete extractable 6PPD fastest at the surface, raise crosslink density through oxidative reactions, and increase hardness through network and surface changes. Shade should slow photochemical initiation and surface heating, leaving more antiozonant and a smaller hardness shift. The ratio between hardness gain and antiozonant loss need not be constant across faces. Temperature changes reaction rates, diffusion coefficients, ozone concentration, and durometer response in different proportions. A credible audit must preserve that fork instead of forcing both faces onto one calibration line."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a laboratory campaign. No tyre was cut, extracted, swollen, or indented for this article. The three compound states are invented teaching values chosen to be internally consistent and arithmetically transparent. The new reference has hardness 62 Shore A, extractable 6PPD of 6.2 milligrams per gram, and swollen polymer volume fraction 0.220. The shaded face after five years has hardness 64 Shore A, extractable 6PPD of 4.6 milligrams per gram, and volume fraction 0.235. The sun face after five years has hardness 71 Shore A, extractable 6PPD of 1.8 milligrams per gram, and volume fraction 0.270. Sidewall thickness is declared as 6.0 millimetres and compound density as 1120 kilograms per cubic metre. Ambient ozone is declared as a five-year mean of 40 parts per billion. These inputs are the entire empirical basis of the scenario.\n\nThe first calculation converts extractable 6PPD into depletion relative to the new reference. Depletion equals one hundred times the reference concentration minus the aged concentration, divided by the reference concentration. The sun face gives one hundred times 4.4 divided by 6.2, which equals 71.0 percent. The shaded face gives one hundred times 1.6 divided by 6.2, which equals 25.8 percent. Hardness gain is then divided by milligrams per gram lost. The sun face gives nine divided by 4.4, or 2.05 Shore A points per milligram per gram. The shaded face gives two divided by 1.6, or 1.25 points per milligram per gram. A single conversion factor would have to reconcile those two quotients, and it cannot do so without additional variables.\n\nUncertainty is tested with simple declared bands rather than invented precision. Extractable 6PPD is allowed an uncertainty of plus or minus 0.3 milligrams per gram in each state. The sun-face depletion then ranges from 64.4 to 76.9 percent when the least and most favourable combinations are paired. Hardness is allowed plus or minus one Shore A point, which is a modest allowance for curvature and operator variation. Even with those bands, the sun face remains far more depleted and far harder than the shaded face. The qualitative ordering is robust. The exact percentage is not, and the article therefore reports depletion as a scenario result rather than a field estimate.\n\nOzone dose is calculated as concentration multiplied by time. Five years contain 43800 hours when leap years are ignored for the composite calculation. A mean of 40 parts per billion equals 0.040 parts per million. Multiplication gives 1752 parts per million hours. The comparison laboratory exposure uses 50 parts per hundred million, which equals 500 parts per billion or 0.500 parts per million. Seventy-two hours at that concentration gives 36.0 parts per million hours. The ambient five-year dose is therefore 48.7 times the laboratory dose by concentration-time product alone. Kim and colleagues used accelerated ozone ageing and hardness change to estimate synthetic rubber lifespan, showing how strongly such extrapolations depend on acceleration factors [7]. The present audit uses dose only as an exposure ledger, not as a lifespan prediction.\n\nThat caution is essential because concentration-time reciprocity is imperfect in rubber ageing. Doubling ozone concentration does not always halve the time to the same crack state. Surface reaction can become transport limited, protective films can form or break, and strain history changes crack opening. Peter and colleagues measured a tearing energy threshold for carbon black reinforced natural rubber exposed to ozone [8]. Their ozone threshold reached a maximum of 2.12 joules per square metre, about 96 percent below the threshold without ozone [8]. A dose ledger cannot capture that mechanical threshold. Two sidewalls with equal ozone dose can differ because one was inflated and strained while the other rested unloaded. The audit therefore treats dose as context for consumption, never as proof of remaining life.\n\nDiffusion length is estimated with the square root of diffusion coefficient multiplied by time. Five years equal about 1.58 times ten to the eighth seconds. Declared diffusion coefficients span ten to the minus thirteenth to ten to the minus twelfth square metres per second. The corresponding diffusion lengths are 4.0 and 12.6 millimetres. The declared sidewall thickness is 6.0 millimetres, so the lower coefficient cannot replenish the full thickness over five years, while the upper coefficient can. This sensitivity is the point of the calculation. Without a measured diffusion coefficient for the actual compound and temperature history, reservoir arguments remain ranges rather than verdicts. Temperature enters again through Arrhenius sensitivity, tested with declared activation energies rather than claimed compound constants.\n\nCrosslink density is estimated from swelling with the Flory-Rehner relation. Flory and Rehner developed the statistical mechanical treatment linking swelling of cross-linked polymer networks to network structure [9]. The audit uses toluene molar volume 106.3 cubic centimetres per mole and interaction parameter 0.393 as declared calculation constants. Polymer volume fractions of 0.220, 0.235, and 0.270 give crosslink densities of about 180, 210, and 295 moles per cubic metre. A crude modulus scale follows from three times crosslink density times the gas constant times absolute temperature. At 298 kelvin the three states give about 1.34, 1.56, and 2.20 megapascals. Nie and colleagues showed that ageing changes crosslink density, defect content, and rheological response in natural rubber in ways that simple linear measures may miss [10]. The swelling numbers here are therefore comparative indices inside the scenario, not absolute network counts for a filled tyre compound.\n\nTwo further checks guard against over-reading the scenario. Clarke and colleagues studied ageing of natural rubber under stress and retained network integrity alongside long-time relaxation behaviour [11]. Their work reminds the audit that mechanical response can drift through relaxation and crosslink isomerisation without a simple chemical inventory change. The standard ozone cracking method ASTM D1149 evaluates vulcanised rubber under surface tensile strain in a controlled ozone environment [12]. That standard judges crack appearance under specified accelerated conditions rather than certifying outdoor service life [12]. The approach accordingly separates four questions that are often merged. How hard is the surface, how much antiozonant remains extractable, how dense is the network, and how severe was exposure? Each question receives its own number and its own limit.\nThe audit protocol follows five steps with explicit criteria. Step one fixes the declared inputs and forbids silent substitution of field values. Step two calculates depletion, hardness quotients, ozone dose, diffusion length, inventory, and crosslink density from those inputs. Step three compares sun and shaded faces inside the same nominal compound before any wider comparison is allowed. Step four tests sensitivity to extraction uncertainty, interaction parameter, diffusion coefficient, deposition velocity, and activation energy. Step five applies the refusal criterion: a hardness-to-depletion conversion is accepted only if both faces share one quotient within declared uncertainty. The data analysis therefore has a clear failure condition. When the quotients differ, the procedure reports an alarm and requests chemical evidence instead of forcing a calibration.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results support the fork predicted by theory. The sun face gains nine Shore A points and loses 4.4 milligrams per gram of extractable 6PPD. The shaded face gains two points and loses 1.6 milligrams per gram. If hardness were a gauge for depletion, the shaded face would predict the sun face poorly. Applying the shaded quotient of 1.25 points per milligram per gram to the sun loss predicts a gain of only 5.5 points. The declared sun gain is nine points, leaving 3.5 points unexplained by that calibration. Applying the sun quotient to the shaded loss predicts a gain of 3.3 points, against a declared gain of two points. The mismatch is not rounding error. It is the signature of additional ageing variables acting more strongly on the sun face, especially heat, ultraviolet initiation, and oxidative crosslinking.\n\nSwelling evidence identifies one of those variables. Crosslink density rises from 180 moles per cubic metre in the new reference to 210 in the shaded face and 295 in the sun face. The shaded increase is about 17 percent, while the sun increase is about 64 percent. The crude modulus scale rises from 1.34 to 1.56 megapascals in shade and to 2.20 megapascals in sun. Hardness and network density therefore move together, with the sun face showing the larger change in both. That coherence strengthens the interpretation that oxidative crosslinking contributes to hardening. It does not prove that crosslinking caused every hardness point. Filler networking, oil migration, and a stiff oxidised skin can still contribute, and the Flory-Rehner model simplifies a filled compound.\n\nSensitivity analysis shows which conclusions survive parameter doubt. Changing the interaction parameter from 0.35 to 0.44 changes absolute crosslink densities substantially. The sun-to-reference ratio nevertheless stays between about 1.61 and 1.70 across that declared range. The exact network density is fragile, but the large relative increase is not. A similar pattern appears in depletion uncertainty. Extractable 6PPD uncertainty of 0.3 milligrams per gram moves sun depletion between 64.4 and 76.9 percent. The statement that roughly two thirds or more of extractable 6PPD is gone remains intact. The statement that depletion equals exactly 71.0 percent belongs only to the central composite inputs. Good audit language preserves that difference.\n\nInventory arithmetic gives the depletion a physical scale. One square metre of declared sidewall, six millimetres thick at density 1120 kilograms per cubic metre, contains 6.72 kilograms of compound. At 6.2 milligrams per gram, the new reference inventory is 41.7 grams of extractable 6PPD per square metre. The sun face retains 12.1 grams per square metre and has lost 29.6 grams per square metre from the extractable pool. The shaded face retains 30.9 grams per square metre and has lost 10.8 grams per square metre. These are whole-thickness averages, not surface concentrations. A surface layer only 0.2 millimetres thick would contain about 1.39 grams per square metre at the reference concentration. Surface consumption can therefore exhaust local protection long before the whole-thickness average looks empty. Depth profiling would matter more than a single ground-up extraction if the decision were real.\n\nOzone supply can be compared with that inventory only through a declared deposition velocity. At 40 parts per billion and 298 kelvin, ozone concentration is about 1.64 times ten to the minus sixth moles per cubic metre, or 78.5 micrograms per cubic metre. A deposition velocity of five times ten to the minus fourth metres per second gives an ozone arrival of about 0.129 moles per square metre over five years. One-to-one reaction with 6PPD would correspond to 34.6 grams per square metre, close to the declared sun-face loss of 29.6 grams per square metre. Lowering deposition velocity by a factor of five gives only 6.9 grams per square metre. Raising it by a factor of two gives 69.2 grams per square metre. The comparison shows plausibility, not proof. Boundary layer conditions, surface reactivity, competing ozone sinks, and strain-opened cracks all move the effective deposition rate.\n\nTemperature sensitivity widens the same warning. With a declared activation energy of 80 kilojoules per mole, an Arrhenius rate at 40 degrees Celsius is 4.7 times the rate at 25 degrees. At 60 degrees Celsius the factor becomes 29.7. With activation energy of 60 kilojoules per mole, the factors fall to 3.2 and 12.7. With 100 kilojoules per mole, they rise to 6.9 and 69.3. A dark sidewall in strong sun can spend afternoons far above air temperature, while the shaded face remains cooler. Equal calendar age therefore does not mean equal chemical age. This thermal asymmetry helps explain why hardness per milligram lost differs between faces. Heat accelerates crosslinking, diffusion, ozone reaction, and oil migration by different factors, so no single quotient should survive the comparison.\n\nDiffusion decides whether the interior can rescue the surface. At a diffusion coefficient of ten to the minus thirteenth square metres per second, the five-year diffusion length is 4.0 millimetres. The time scale for crossing six millimetres is about 11.4 years by the simple length-squared over coefficient estimate. At three times ten to the minus thirteenth, the diffusion length becomes 6.9 millimetres and the crossing scale falls to 3.8 years. At ten to the minus twelfth, the length reaches 12.6 millimetres and the crossing scale is about 1.14 years. The declared sidewall sits exactly where plausible coefficient uncertainty changes the verdict. A compound with slow migration can show a depleted skin over a still-useful reservoir. A compound with fast migration can distribute loss through the thickness and approach whole-sidewall exhaustion. Hardness, which samples the near-surface region, cannot distinguish those depth profiles.\n\nCrack evidence must be read with strain in mind. Treib and colleagues found no cracks deeper than 300 micrometres under their controlled ozone loading, even at 75 parts per hundred million for 111 hours [1]. Lisevski and colleagues found macroscopic fissures when natural rubber was strained during ozone exposure [3]. Peter and colleagues showed that ozone lowers the tearing energy threshold for crack growth in reinforced natural rubber to a small fraction of its non-ozone value [8]. A shallow crack in a sun face is therefore not automatically cosmetic. Its meaning depends on depth, density, orientation, remaining ligament, and whether service strain will open it repeatedly. Conversely, absence of visible cracks does not prove abundant antiozonant. An unstrained or wax-covered surface can look calm while extractable protection falls.\n\nThe environmental ledger also refuses a simple conversion. Hu and colleagues measured quinone molar yields of 9.7 percent for pure 6PPD and 0.95 percent for 6PPD inside tread wear particles during heterogeneous ozonation [5]. Applying those yields mechanically to the declared sun loss of 4.4 milligrams per gram gives quinone formation of about 0.47 or 0.046 milligrams per gram. The tenfold spread comes from matrix access alone, before runoff, wear rate, and product degradation are considered. Tian and colleagues established why that product matters ecologically, with acute coho salmon mortality linked to 6PPD-quinone in stormwater [6]. A sidewall audit should not convert hardness into environmental release. Wear particles, road runoff, and transformation yields belong to a different measurement chain.\n\nLaboratory acceleration deserves equal restraint. Kim and colleagues estimated synthetic rubber lifespan from ozone accelerated ageing and hardness response [7]. Their approach is useful precisely because acceleration factors for concentration and temperature were made explicit [7]. The present scenario has no measured acceleration factor, so it cannot borrow a lifespan number. ASTM D1149 likewise estimates ozone cracking under specified strain and concentration, while warning through its scope that accelerated conditions are not outdoor exposure [12]. A 72 hour chamber result and a five-year wall-side history answer different questions. The chamber ranks compounds under controlled insult. The wall-side history mixes ultraviolet light, heat, ozone, rain washing, dust, inflation strain, and long rest periods. Treating either one as a direct substitute for the other creates false confidence.\n\nA practical audit protocol follows from these limits. First, record exposure geometry, inflation state, approximate age, and whether the tyre was loaded, stored, or in service. Second, measure hardness at several marked positions on sun and shaded faces, with temperature and dwell time reported. Third, inspect cracks under magnification and record depth class rather than a vague pass or fail. Fourth, extract 6PPD from surface and deeper layers separately when a real decision justifies destructive sampling. Fifth, measure swelling on matched specimens and report the interaction parameter used in any Flory-Rehner calculation. Sixth, compare faces within the same tyre before comparing across compounds. That sequence turns hardness into an alarm that triggers chemistry, instead of a substitute for chemistry.\n\nThe strongest counterargument is convenience. Hardness testing is cheap, fast, and non-destructive, while extraction requires laboratory analysis. Convenience explains the temptation to build a conversion chart from a few aged tyres. The composite audit shows why such a chart would travel badly. Compound formulation changes initial hardness and 6PPD loading. Filler and oil content change indentation response. Climate changes the ratio of photochemical, thermal, and ozone pathways. Storage strain changes cracking without equally changing extraction. A chart fitted on one fleet could fail on a spare tyre, a trailer tyre, or a vehicle parked beside a reflective wall. Screening remains legitimate when the action is inspection. Estimation of remaining antiozonant needs the chemical measurement itself.\n\nSeveral findings would overturn the refusal rule if they were demonstrated on real compounds. A tight hardness-depletion relation across formulations, climates, strain states, and depth profiles would support a calibrated gauge. Evidence that swelling and hardness add no independent information beyond extraction would simplify the protocol. Measured diffusion coefficients showing rapid equilibration through sidewall thickness would reduce concern about depleted skins. Until such evidence exists for the compound in hand, the conservative reading stands. The sun face in the scenario is both harder and chemically poorer, but the hardness number does not encode the percentage lost. It announces that ageing has advanced and that better questions should be asked.\nDepth averaging can hide the most important layer. Suppose the outer 0.5 millimetres of the sun face contain only 0.6 milligrams per gram, while the whole six millimetre thickness averages the declared 1.8 milligrams per gram. The remaining 5.5 millimetres must then average 1.91 milligrams per gram, because 0.5 times 0.6 plus 5.5 times 1.91 equals 10.8, and 10.8 divided by six equals 1.8. Suppose instead that the outer 1.0 millimetre contains 0.4 milligrams per gram. The inner five millimetres must average 2.08 milligrams per gram to preserve the same whole-thickness result. Both profiles share one extraction average and could share one hardness reading. They do not share the same surface protection. The first profile has a thinner exhausted skin, while the second has a deeper depleted zone that diffusion must cross before replenishment reaches ozone. This arithmetic is invented, but the averaging problem is real whenever a ground specimen mixes skin and bulk.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to test whether Shore A hardness can stand in for antiozonant depletion in sun-hardened tyre rubber. The method used a declared invented composite scenario with new, shaded, and sun-facing sidewall states. The results show sun-face hardness rising from 62 to 71 Shore A while extractable 6PPD falls from 6.2 to 1.8 milligrams per gram. That is a depletion of 71.0 percent in the central scenario. The shaded face reaches 64 Shore A and retains 4.6 milligrams per gram, so hardness gained per milligram lost differs between faces. Swelling calculation gives crosslink density rising from 180 to 295 moles per cubic metre on the sun face. Ozone dose, diffusion length, and Arrhenius sensitivity all show why equal calendar age does not mean equal chemical age.\n\nThe conclusion is a boundary rule for practice. Hardness is a useful ageing alarm and a fair comparator inside one compound and one test protocol. It is not a gauge of remaining 6PPD, not a lifespan clock, and not an environmental release estimate. Controlled ozone studies show that strain, protection system, and crack threshold change the meaning of surface damage [1][3][8]. Mechanistic and transformation studies show that 6PPD protects by reacting and migrating, so inventory and depth profile matter [4][5]. Accelerated ageing can inform judgement only when its factors are explicit [7][12]. A defensible sidewall audit therefore pairs hardness with crack inspection, exposure history, swelling evidence, and extractable 6PPD when the decision truly depends on remaining protection.\nThe practical consequence is modest but firm. A workshop can keep the durometer, provided its reading starts an inspection rather than ending one. A fleet manager can rank tyres for closer examination by hardness, crack pattern, age, and exposure geometry. Neither should publish a remaining-antiozonant percentage derived from Shore A points alone. A researcher can use the composite numbers as a teaching model, provided the invented status stays attached to every table and equation. A regulator or environmental analyst should keep sidewall ageing, tread wear particles, stormwater transport, and quinone yield in separate ledgers until measurements connect them. Those separations are not bureaucratic caution. They are the chemical structure of the problem, because reaction, diffusion, crosslinking, cracking, and release obey different controls.\n\nFuture work on real compounds should measure the quantities this scenario had to declare. Depth-resolved extraction would show whether the sun face hides a depleted skin over a useful reservoir. Matched swelling and hardness would test how much of the durometer shift tracks network density. Controlled ozone exposure at several strains would connect crack appearance to tearing threshold rather than calendar age. Temperature logging on both sidewall faces would replace activation-energy sensitivity with an actual thermal history. Diffusion measurement on the same compound would decide whether replenishment can cross six millimetres within service life. Until those paired data exist, the honest answer remains bounded. The hardened sun face is chemically poorer in the scenario, mechanically stiffer by swelling evidence, and still not reducible to one number.\n"
+    }
+  ],
+  "slug": "tyre-sidewall-hardness-antiozonant-6ppd-depletion-ozone-dose-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite sidewall states and derived antiozonant depletion.",
+      "rows": [
+        [
+          "State",
+          "Hardness (Shore A)",
+          "Extractable 6PPD (mg per gram)",
+          "Depletion from new (percent)",
+          "Hardness gain per mg per gram lost"
+        ],
+        [
+          "New reference",
+          "62",
+          "6.2",
+          "0.0",
+          "not applicable"
+        ],
+        [
+          "Shaded face, five years",
+          "64",
+          "4.6",
+          "25.8",
+          "1.25"
+        ],
+        [
+          "Sun face, five years",
+          "71",
+          "1.8",
+          "71.0",
+          "2.05"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no tyre was sampled or extracted."
+    },
+    {
+      "caption": "Declared swelling inputs converted to crosslink density and crude modulus scale.",
+      "rows": [
+        [
+          "State",
+          "Polymer volume fraction",
+          "Crosslink density (mol per cubic metre)",
+          "Modulus scale at 298 K (MPa)",
+          "Reading"
+        ],
+        [
+          "New reference",
+          "0.220",
+          "180",
+          "1.34",
+          "Baseline network"
+        ],
+        [
+          "Shaded face",
+          "0.235",
+          "210",
+          "1.56",
+          "About 17 percent denser"
+        ],
+        [
+          "Sun face",
+          "0.270",
+          "295",
+          "2.20",
+          "About 64 percent denser"
+        ]
+      ],
+      "source": "Flory-Rehner calculation from declared invented volume fractions, toluene molar volume 106.3 cubic centimetres per mole, interaction parameter 0.393."
+    }
+  ],
+  "title": "Hardness Is Not the Reservoir: A Tyre Sidewall 6PPD Depletion and Ozone Dose Audit"
+}
