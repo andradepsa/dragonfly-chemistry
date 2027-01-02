@@ -1,0 +1,253 @@
+{
+  "abstract": "Humid coastal air can turn refinery sulfur dioxide into sulfate on sea-salt aerosol, yet missing chloride is not automatically released hydrogen chloride. The objective of this article is to audit that inference with an explicit charge ledger. The method uses a declared invented composite air parcel, not field measurements. Sodium is set at 10.0 micrograms per cubic metre and measured chloride at 12.0. Sulfate, nitrate, ammonium and sulfur dioxide are likewise fixed for calculation. The results show 33.7 percent chloride depletion against the seawater chloride-to-sodium ratio. Non-sea-salt sulfate plus nitrate explain only 0.105 of 0.172 microequivalents of missing chloride. Their maximum hydrogen chloride equivalent is therefore 3.82 micrograms per cubic metre, before neutralisation. Only 5.8 percent of the declared sulfur dioxide would need conversion to supply the non-sea-salt sulfate. The conclusion is therefore restrictive: chloride depletion bounds acid processing, but it does not identify its source. This contribution is a novel ledger separating depletion, replacement, neutralisation and attribution. Sensitivity probes vary sodium and chloride, and a wrong-method control shows how applying a molar ratio to masses reverses the conclusion. The audit therefore offers a reusable check for coastal aerosol claims before source attribution is attempted.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT105",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, ratios, equations and calculations are stated in the article; no external dataset was generated or used.",
+    "ethics": "No human participants, animals or personal data were involved; all concentrations are invented declared composite teaching constructions, and no air, refinery or coastline was sampled.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0)."
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Expected chloride: 10.0 / 22.99 x 1.174 = 0.511 micromol per cubic metre = 18.1 ug per cubic metre",
+    "Chloride depletion: (0.511 - 12.0 / 35.45) / 0.511 x 100 = 33.7 percent; deficit = 0.172 microequivalents",
+    "Non-sea-salt sulfate: 6.0 - 0.252 x 10.0 = 3.48 ug per cubic metre = 0.0362 micromol = 0.0725 microequivalents",
+    "Replacement ledger: 0.0725 + 2.0 / 62.00 = 0.105 microequivalents; residual = 0.172 - 0.105 = 0.067 microequivalents",
+    "Hydrogen chloride ceiling: 0.105 micromol x 36.46 = 3.82 ug per cubic metre before neutralisation",
+    "Sulfur dioxide conversion required: 0.0362 / (40 / 64.06) x 100 = 5.8 percent of the declared reservoir"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "sulfur dioxide",
+    "sea-salt aerosol",
+    "chloride depletion",
+    "hydrogen chloride",
+    "non-sea-salt sulfate",
+    "charge balance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:15:35Z",
+  "references": [
+    {
+      "authors": "U.S. Environmental Protection Agency",
+      "database": "epa",
+      "source": "U.S. Environmental Protection Agency",
+      "source_site": "https://www.epa.gov/",
+      "title": "Sulfur Dioxide Basics",
+      "url": "https://www.epa.gov/so2-pollution/sulfur-dioxide-basics",
+      "year": 2026
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide",
+      "url": "https://www.who.int/publications/i/item/9789240034228",
+      "year": 2021
+    },
+    {
+      "authors": "Zhuang, H.; Chan, C. K.; Fang, M.; Wexler, A. S.",
+      "database": "elsevier",
+      "source": "Atmospheric Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Formation of nitrate and non-sea-salt sulfate on coarse particles",
+      "url": "https://doi.org/10.1016/S1352-2310(99)00186-7",
+      "year": 1999
+    },
+    {
+      "authors": "Seinfeld, J. H.; Pandis, S. N.",
+      "database": "wiley",
+      "source": "John Wiley and Sons",
+      "source_site": "https://www.wiley.com/",
+      "title": "Atmospheric Chemistry and Physics: From Air Pollution to Climate Change, 3rd edition",
+      "url": "https://www.wiley.com/en-us/Atmospheric+Chemistry+and+Physics%3A+From+Air+Pollution+to+Climate+Change%2C+3rd+Edition-p-9781118947401",
+      "year": 2016
+    },
+    {
+      "authors": "Herrmann, H.; Schaefer, T.; Tilgner, A.; Styler, S. A.; Weller, C.; Teich, M.; Otto, T.",
+      "database": "acs publications",
+      "source": "Chemical Reviews",
+      "source_site": "https://pubs.acs.org/",
+      "title": "Tropospheric aqueous-phase chemistry: Kinetics, mechanisms, and its coupling to a changing gas phase",
+      "url": "https://doi.org/10.1021/cr500447k",
+      "year": 2015
+    },
+    {
+      "authors": "Chameides, W. L.; Stelson, A. W.",
+      "database": "wiley",
+      "source": "Journal of Geophysical Research: Atmospheres",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Aqueous-phase chemical processes in deliquescent sea-salt aerosols: A mechanism that couples the atmospheric cycles of S and sea salt",
+      "url": "https://doi.org/10.1029/92JD01923",
+      "year": 1992
+    },
+    {
+      "authors": "Sievering, H.; Boatman, J.; Gorman, E.; Kim, Y.; Anderson, L.; Ennis, G.; Luria, M.; Pandis, S.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Removal of sulphur from the marine boundary layer by ozone oxidation in sea-salt aerosols",
+      "url": "https://doi.org/10.1038/360571a0",
+      "year": 1992
+    },
+    {
+      "authors": "Laskin, A.; Gaspar, D. J.; Wang, W.; Hunt, S. W.; Cowin, J. P.; Colson, S. D.; Finlayson-Pitts, B. J.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://www.science.org/",
+      "title": "Reactions at interfaces as a source of sulfate formation in sea-salt particles",
+      "url": "https://doi.org/10.1126/science.1085374",
+      "year": 2003
+    },
+    {
+      "authors": "Pye, H. O. T.; Nenes, A.; Alexander, B.; Ault, A. P.; Barth, M. C.; Clegg, S. L.; et al.",
+      "database": "copernicus publications",
+      "source": "Atmospheric Chemistry and Physics",
+      "source_site": "https://acp.copernicus.org/",
+      "title": "The acidity of atmospheric particles and clouds",
+      "url": "https://doi.org/10.5194/acp-20-4809-2020",
+      "year": 2020
+    },
+    {
+      "authors": "Yao, X.; Fang, M.; Chan, C. K.",
+      "database": "elsevier",
+      "source": "Atmospheric Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The size dependence of chloride depletion in fine and coarse sea-salt particles",
+      "url": "https://doi.org/10.1016/S1352-2310(02)00955-X",
+      "year": 2003
+    },
+    {
+      "authors": "Lewis, E. R.; Schwartz, S. E.",
+      "database": "agu publications",
+      "source": "American Geophysical Union",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/",
+      "title": "Sea Salt Aerosol Production: Mechanisms, Methods, Measurements and Models",
+      "url": "https://doi.org/10.1029/GM152",
+      "year": 2004
+    },
+    {
+      "authors": "McInnes, L. M.; Covert, D. S.; Quinn, P. K.; Germani, M. S.",
+      "database": "agu publications",
+      "source": "Journal of Geophysical Research: Atmospheres",
+      "source_site": "https://agupubs.onlinelibrary.wiley.com/",
+      "title": "Measurements of chloride depletion and sulfur enrichment in individual sea-salt particles collected from the remote marine boundary layer",
+      "url": "https://doi.org/10.1029/93JD03453",
+      "year": 1994
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A refinery plume drifting over a humid coast meets air already loaded with sea spray. The sulfur dioxide in that plume can dissolve in wet particles and oxidise to sulfate. Sea-salt particles meanwhile lose chloride relative to sodium, a pattern called chloride depletion. It is tempting to read the missing chloride as hydrogen chloride released to the gas phase. It is equally tempting to assign every new sulfate ion to the refinery. Both readings may be partly right, and both can badly overstate what one ion balance proves. Sulfur dioxide is a recognised respiratory and environmental pollutant from fossil fuel combustion [1]. The World Health Organization sets a twenty-four hour guideline of 40 micrograms per cubic metre [2]. That guideline supplies a familiar concentration scale for the invented parcel used here. It does not turn the parcel into a monitored refinery episode.\n\nThe problem is therefore an accounting problem before it is a source problem. Chloride depletion compares measured chloride with chloride expected from a sodium tracer. Sulfate enrichment compares measured sulfate with sulfate expected from the same tracer. Nitrate, ammonium, alkalinity and other acids enter the same charge balance. Each comparison uses a seawater ratio, yet each ratio answers a different question. Mixing those questions creates a familiar error in coastal aerosol interpretation. A missing anion equivalent is treated as a measured gas flux. A replacement anion is treated as proof of one emission source. A potential acid equivalent is treated as free acidity after neutralisation. The question is which of those moves the arithmetic actually licenses [3].\n\nField studies show why caution is needed rather than optional. In Hong Kong, nitrate and non-sea-salt sulfate formed on coarse particles under changing air masses. Chloride depletion there was linked to both nitrate and sulfate formation. Nitrate accounted for a large share of depletion in the reported conditions. Humidity, wind direction and the mix of sea-salt and soil particles mattered. Those results warn against a sulfate-only story whenever nitrate is also present [3]. A coastal refinery plume can contain nitrogen oxides beside sulfur dioxide. It can also mix with ammonia, dust, shipping exhaust and aged regional aerosol. The particle that reaches a sampler carries that whole history, not a label.\n\nThis article makes a narrower and more testable claim. It asks how much chloride is missing in one declared composite parcel. It then asks how much of that deficit replacement anions can explain. It separates that explained share from the unexplained remainder. It converts the explained share into a maximum hydrogen chloride equivalent. It finally asks how much sulfur dioxide conversion the sulfate term would require. The contribution is a novel audit ledger for those five distinct quantities. The framework is original in its bookkeeping, not in claiming new atmospheric chemistry. Its value lies in refusing to let one number impersonate another.\n\nThree distinctions organise the whole audit. Depletion is a deficit relative to an assumed fresh sea-salt composition. Replacement is the charge supplied by sulfate and nitrate found in the particle. Attribution is a causal claim about which source supplied the acid. Depletion can be large while replacement is incomplete. Replacement can be complete while attribution remains ambiguous. Attribution can be plausible while hydrogen chloride release remains small. Neutralisation by ammonia or particle alkalinity can break the last link. Evaporation, deposition and further reaction can remove hydrogen chloride after release. None of those processes is visible in a single chloride-to-sodium ratio.\n\nThe invented composite is deliberately ordinary rather than dramatic. Sodium is 10.0 micrograms per cubic metre of air. Measured chloride is 12.0 micrograms per cubic metre. Total sulfate is 6.0, nitrate is 2.0 and ammonium is 0.90. Sulfur dioxide is 40 micrograms per cubic metre, matching the guideline scale above [2]. No refinery, coastline, sampler or date is being reported. Every concentration is a declared teaching input chosen for transparent arithmetic. The audit therefore tests inference rules, not the behaviour of a real plant. Any resemblance to a particular coastal site would be accidental and evidentially empty.\n\nReaders should watch the units as closely as the chemistry. Aerosol reports usually give mass concentrations for each ion. Charge replacement, however, is counted in moles and equivalents. One sulfate ion carries two negative charges, unlike one chloride ion. One nitrate ion carries one charge, like chloride. Sodium is a useful tracer only after its mass becomes an amount of substance. The seawater chloride-to-sodium ratio of 1.174 is an equivalent or molar ratio. Applying it directly to masses is a unit error with large consequences. Much of the audit below is simply that warning made quantitative.\n\nThe article proceeds from mechanism to ledger to limits. Theoretical Background explains dissolution, oxidation, alkalinity and chloride displacement. Approach defines the composite, the ratios, the inclusion rules and every calculation step. Development and Discussion works the numbers and then tries to break them. Sensitivity probes vary sodium, chloride and the assumed acid mix. Alternative explanations include nitrate chemistry, ammonia neutralisation and non-refinery sulfate. Conclusion restates the objective, method and main result in the same terms. The aim is not to minimise refinery sulfur dioxide. The aim is to state exactly what chloride depletion can and cannot prove."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sea-salt aerosol begins as droplets and fragments of seawater thrown into the air. Sodium and chloride dominate its dissolved salt, with magnesium, calcium, potassium and sulfate also present. At high coastal humidity the particles take up water and may deliquesce. A wet particle is then a tiny concentrated electrolyte, not a dry crystal. Gases dissolve into that liquid according to solubility, acidity and reaction rate. Standard atmospheric chemistry texts treat this multiphase system as coupled gas and particle chemistry [4]. The coupling is the reason humidity belongs in the catalogue theme itself. Dry sodium chloride and a deliquesced sea-salt droplet do not offer sulfur dioxide the same reactor.\n\nSulfur dioxide first partitions between gas and aqueous sulfur in oxidation state four. Dissolved forms include hydrated sulfur dioxide, bisulfite and sulfite, depending on pH. Oxidation converts that sulfur to sulfate, the plus six state. Ozone, hydrogen peroxide, oxygen with metal catalysis and radical pathways can all contribute. Their relative importance changes with pH, oxidant supply, ionic strength and liquid water. Aqueous-phase reviews emphasise that no single oxidant wins under all conditions [5]. Gas-phase oxidation by hydroxyl radical forms sulfuric acid vapour instead. That vapour can condense on existing particles, including sea salt. Both routes end in particle sulfate, but they imply different histories and timescales.\n\nFresh sea salt is mildly alkaline because seawater contains bicarbonate and related bases. That alkalinity helps sulfur dioxide dissolve and keeps sulfite available for ozone oxidation. Chameides and Stelson modelled deliquescent sea-salt aerosols in the marine boundary layer. Their calculations kept particle pH near eight until added acid exceeded sea-salt alkalinity. Oxidation of dissolved sulfur by ozone was fast enough to matter for non-sea-salt sulfate. Once buffering was overwhelmed, pH fell and the ozone pathway slowed [6]. This self-limiting behaviour is central to any honest ledger. Acid uptake consumes the very alkalinity that first made uptake efficient.\n\nSievering and colleagues reached a complementary conclusion from the removal side. Ozone oxidation inside sea-salt aerosol could convert sulfur dioxide to sulfate in the boundary layer. Mass transfer placed much of that sulfate on larger particles, roughly two to nine micrometres. Such coarse particles deposit relatively quickly compared with fine accumulation-mode aerosol. Sea salt can therefore act as both a chemical reactor and a removal vehicle [7]. For a refinery plume, that means sulfate formation near the coast need not travel far. It also means coarse-mode sulfate should not be read as long-lived regional haze. Particle size is part of the chemical evidence, not decorative metadata.\n\nInterface chemistry can renew alkalinity in ways a bulk model may miss. Laskin and co-workers studied deliquesced sodium chloride reacting with gas-phase hydroxyl radicals. They found sodium hydroxide generation at the particle interface. Extra alkalinity would increase sulfur dioxide uptake and oxidation to sulfate in sea-salt particles. The authors argued that this chemistry was missing from models of their time [8]. The lesson for an audit is not to add an arbitrary alkalinity bonus. The lesson is that alkalinity is dynamic, sunlit and interface-dependent. A fixed seawater alkalinity term is a declared simplification, not a law.\n\nChloride depletion arises when acids displace chloride from the particle. Sulfuric acid reacting with sodium chloride can form sodium sulfate and hydrogen chloride gas. Nitric acid reacting with sodium chloride can form sodium nitrate and hydrogen chloride. In equivalent terms, one sulfate replaces two chlorides, while one nitrate replaces one. Those stoichiometries are exact, but their occurrence in a given parcel is not automatic. Hydrogen chloride must actually partition to the gas phase and escape. Ammonia can instead neutralise acid and form ammonium sulfate or ammonium nitrate. Particle pH governs whether hydrogen chloride stays dissolved or volatilises [9]. Displacement is therefore a possible outcome of acid processing, not its definition.\n\nAcidity itself needs careful language in concentrated aerosol water. Pye and colleagues reviewed how particle and cloud acidity controls gas partitioning. Semi-volatile gases such as hydrogen chloride, nitric acid and ammonia respond strongly to pH. Reaction rates for aqueous sulfur oxidation also shift across acidity regimes. Estimating pH in tiny, salty, mixed particles is model-dependent and uncertain [9]. A ledger in equivalents avoids pretending to know that pH exactly. It asks whether charges can balance under stated assumptions. It leaves kinetic and thermodynamic feasibility as separate checks. That modesty is a strength when the alternative is false precision.\n\nThe sodium tracer method rests on a reference seawater composition. Fresh sea salt is assumed to inherit chloride and sodium in a known ratio. Sodium is treated as comparatively non-volatile and conserved in the particle. Expected chloride is then sodium multiplied by the seawater molar ratio 1.174. Measured chloride below that expectation defines percentage depletion. The same sodium amount predicts sea-salt sulfate from a seawater sulfate-to-sodium ratio. Sulfate above that prediction is called non-sea-salt sulfate. Neither label identifies a source by itself. Non-sea-salt sulfate can come from refineries, ships, power plants, volcanoes or marine dimethyl sulfide. The prefix non-sea-salt excludes one origin; it does not select among the rest [4].\n\nNitrate complicates attribution because nitrogen chemistry shares the same particle. Nitrogen oxides oxidise to nitric acid and other reactive nitrogen species. Nitric acid displaces chloride efficiently from coarse sea salt. Dinitrogen pentoxide can also react on chloride-containing particles at night. Some pathways release hydrogen chloride, while others form nitryl chloride or chlorine species. A nitrate term in the ledger is thus evidence of acid or reactive nitrogen processing. It is not automatically evidence that every nitrate ion expelled one hydrogen chloride molecule. Zhuang and co-workers found nitrate dominating chloride depletion in several Hong Kong samples [3]. Ignoring nitrate would hand its explanatory share to sulfate by default.\n\nAmmonium is the other term that casual ledgers often omit. Ammonia from agriculture, waste, vehicles or industry neutralises acidic sulfate and nitrate. Ammonium in the particle signals that some acid equivalents were neutralised by a base. That neutralisation competes with chloride displacement as a fate for acidity. It can also reflect ammonium sulfate formed elsewhere and later mixed with sea salt. Internal mixing, external mixing and coagulation blur those histories. Charge balance alone cannot tell whether ammonium arrived before or after chloride left. Timing matters for hydrogen chloride release, yet a bulk filter sample erases timing. The audit therefore treats ammonium as a bound and a warning, not a subtraction with false certainty.\n\nOther cations and anions can also disturb a simple sodium-based account. Calcium-rich dust can carry nitrate and sulfate without any sea-salt reaction. Magnesium and potassium accompany sodium in genuine sea salt. Organic acids can displace chloride or add unmeasured anion charge. Carbonate alkalinity may be consumed without leaving a distinctive product ion. Measurement artefacts can volatilise ammonium nitrate or hydrogen chloride from filters. Each possibility moves charge between columns of the ledger. A credible audit names those escape routes instead of hiding them in a residual. The residual is information about ignorance, not a newly discovered substance.\n\nThe theory thus predicts a pattern, not a unique fingerprint. Humid sea salt plus sulfur dioxide should favour sulfate enrichment and possible chloride loss. The same pattern can be strengthened, mimicked or masked by nitrate and ammonia. Alkalinity first accelerates uptake and is then consumed by it. Interface reactions may partly renew that alkalinity in sunlight. Coarse particles react and deposit on different timescales from fine particles. Those mechanisms justify looking for depletion near a coastal refinery. They do not justify converting depletion directly into a refinery emission estimate. The Approach section turns that distinction into explicit arithmetic rules."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite audit, and that status governs every number. No air was sampled, no refinery was visited and no instrument was operated. The sample is one cubic metre of imaginary humid coastal air. Its composition was selected to make each calculation step visible. Selection criteria were round inputs, realistic ordering and a non-trivial residual. Inclusion required sodium, chloride, sulfate, nitrate, ammonium and sulfur dioxide. Exclusion removed organic acids, dust calcium and reactive chlorine gases from the base case. Those excluded terms return later as alternative explanations and sensitivity probes. The protocol is therefore an analysis of inference, not a disguised field campaign.\n\nThe source of each input is stated before it is used. Sodium at 10.0 micrograms per cubic metre anchors the sea-salt tracer calculation. Chloride at 12.0 micrograms per cubic metre is the measured value to be tested. Total sulfate at 6.0 and nitrate at 2.0 supply replacement anion charge. Ammonium at 0.90 records neutralising cation charge in the same parcel. Sulfur dioxide at 40 micrograms per cubic metre sets the gas-phase reservoir. That last value matches the World Health Organization guideline scale cited earlier [2]. Matching a guideline is a scale choice, not a compliance finding. A guideline averaging time cannot be compared with an invented instantaneous parcel.\n\nStep one converts every mass concentration into an amount concentration. Sodium uses a molar mass of 22.99 grams per mole. Chloride uses 35.45, sulfate uses 96.06 and nitrate uses 62.00. Ammonium uses 18.04 and sulfur dioxide uses 64.06 grams per mole. Because inputs are micrograms per cubic metre, results are micromoles per cubic metre. Equivalents multiply micromoles by the absolute ionic charge. Sulfate therefore counts twice, while chloride, nitrate, sodium and ammonium count once. This conversion is the method detail on which the whole comparison depends. Skipping it would compare masses as if charge were proportional to mass.\n\nStep two predicts fresh sea-salt chloride from sodium. The seawater chloride-to-sodium molar ratio is taken as 1.174. Yao, Fang and Chan used that equivalent ratio to define percentage chloride depletion. Their size-resolved Hong Kong study found depletion varying strongly with particle size [10]. The present audit borrows the definition, not their measured percentages. Expected chloride equals sodium amount multiplied by 1.174. Depletion equals expected minus measured chloride, divided by expected chloride. The result is reported both as a percentage and as microequivalents. Percentage alone hides whether the absolute deficit is large or tiny.\n\nStep three predicts sea-salt sulfate from the same sodium tracer. The seawater sulfate-to-sodium mass ratio is taken as 0.252. Multiplying by sodium mass gives the sulfate already expected in fresh sea salt. Subtracting that term from total sulfate gives non-sea-salt sulfate. This subtraction matters because seawater itself contains appreciable sulfate. Calling all measured sulfate pollution would overstate acid processing from the start. The ratio is a declared reference value for the composite. Real sea spray can fractionate during production, transport and size selection. Lewis and Schwartz reviewed those production and measurement complications in detail [11]. The audit keeps the ratio fixed so its effect can be isolated.\n\nStep four builds the replacement ledger in equivalents. Non-sea-salt sulfate micromoles are doubled to obtain microequivalents. Nitrate micromoles already equal microequivalents because nitrate is monovalent. Their sum is the maximum chloride charge those anions could have replaced. Dividing by missing chloride gives the explained fraction of depletion. Subtracting from missing chloride gives the unexplained residual. The word maximum is essential in this step. It assumes every replacement anion displaced chloride from sea salt. It assumes none arrived already neutralised or attached to dust. Those assumptions are tested, not believed, in the discussion.\n\nStep five converts explained equivalents into a hydrogen chloride ceiling. Each microequivalent of displaced chloride corresponds to one micromole of hydrogen chloride. Multiplying by 36.46 grams per mole gives micrograms per cubic metre. That ceiling assumes complete volatilisation and no later deposition or reaction. It also assumes no ammonia neutralisation competed for the acid. Ammonium equivalents are therefore compared with replacement equivalents separately. They are not subtracted mechanically, because mixing history is unknown. The comparison shows how much neutralisation could in principle have intervened. A ceiling with named conditions is more useful than a point estimate without them.\n\nStep six asks what sulfur dioxide conversion the sulfate term requires. Sulfur dioxide mass becomes micromoles with its molar mass. Non-sea-salt sulfate micromoles divided by sulfur dioxide micromoles gives a conversion fraction. Each sulfur atom can become at most one sulfate ion. The fraction is therefore a stoichiometric requirement, not a measured reaction rate. It says nothing about oxidant supply, residence time or plume dilution. It also attributes all non-sea-salt sulfate to the declared sulfur dioxide reservoir. That attribution is deliberately generous to the refinery hypothesis. If even the generous version needs little conversion, plausibility is easy and proof is weak.\n\nStep seven compares the particle ledger with sea-salt alkalinity. Fresh sea salt associated with 10.0 micrograms of sodium is roughly 32.7 micrograms. Seawater alkalinity near 2.3 milliequivalents per kilogram gives about 0.002 microequivalents here. That tiny term is calculated only to prevent a common exaggeration. Bulk seawater alkalinity in this parcel cannot neutralise the replacement acid charge. Interface-generated alkalinity is a separate, dynamic possibility from the literature [8]. It is not assigned a number in the base case. Inventing a precise interface term would violate the declared-input rule.\n\nStep eight runs sensitivity and falsification probes. Sodium is varied by plus and minus ten percent. Measured chloride is varied by plus and minus five percent. The mass-ratio trap is calculated explicitly as a wrong-method control. Nitrate is removed to show how a sulfate-only ledger would mislead. Ammonium is compared with acid equivalents to bound neutralisation. Each probe changes one assumption while holding the others fixed. The review criterion is whether the qualitative conclusion survives. A result that flips under small input changes must be reported as fragile.\n\nReference selection followed the same discipline as number selection. Primary studies were preferred for depletion definitions and particle measurements. Reviews and textbooks supplied mechanism and acidity context. Agency guidance supplied only the sulfur dioxide concentration scale. McInnes and colleagues measured chloride depletion and sulfur enrichment in individual sea-salt particles [12]. Their single-particle evidence complements bulk ion ratios used here. No reference was used to import a ready-made percentage into the composite. Literature values check plausibility; invented inputs drive the arithmetic. That separation keeps the audit reproducible from the page alone.\n\nRounding follows the precision of the declared inputs. Inputs carry two or three significant figures, so outputs do likewise. Intermediate values retain extra digits to avoid rounding drift. Percentages are reported to one decimal place. Microequivalents are reported to three decimal places. A reader with a hand calculator should reproduce every headline number. Disagreement beyond rounding would signal an arithmetic error, not a modelling dispute. The equations and tables collect the same values for that check. Analysis, comparison and review are thus built into the procedure itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The sodium tracer gives the first result. Ten micrograms of sodium equal 0.435 micromoles per cubic metre. Multiplying by the seawater ratio 1.174 predicts 0.511 micromoles of chloride. That prediction equals 18.1 micrograms of chloride per cubic metre. Measured chloride is only 12.0 micrograms, or 0.339 micromoles. The deficit is therefore 0.172 microequivalents per cubic metre. Percentage depletion is 33.7 percent of expected chloride. This is substantial depletion, well beyond a rounding artefact. It establishes acid or reactive processing of the sea salt, or a tracer failure. It does not yet establish hydrogen chloride release [10].\n\nSulfate tells a smaller story than its mass suggests. Fresh sea salt already accounts for 2.52 micrograms of the sulfate. Non-sea-salt sulfate is consequently 3.48 micrograms per cubic metre. That mass equals 0.0362 micromoles of sulfate. Doubling for charge gives 0.0725 microequivalents of replacement capacity. Nitrate adds 2.0 micrograms, equal to 0.0323 micromoles and microequivalents. Together, replacement anions supply 0.105 microequivalents. They explain 60.8 percent of the 0.172 microequivalent chloride deficit. The unexplained residual is 0.067 microequivalents, or 39.2 percent. A ledger that reports only depletion would hide that large remainder.\n\nThe hydrogen chloride ceiling follows directly from the explained share. At most 0.105 micromoles of chloride were displaced by the counted anions. Complete volatilisation would release 3.82 micrograms of hydrogen chloride per cubic metre. That figure is a ceiling, not a predicted gas concentration. Some displaced chloride could remain dissolved in wet particles. Some hydrogen chloride could deposit to surfaces or react after release. Some sulfate and nitrate could have arrived without displacing chloride at all. Each possibility lowers the realised release below the ceiling. Reporting 3.82 without the word maximum would therefore misstate the result.\n\nAmmonium shows why neutralisation cannot be waved away. The declared 0.90 micrograms equal 0.0499 microequivalents of ammonium. That is almost half the replacement anion charge. If ammonia neutralised acid before chloride displacement, hydrogen chloride release falls. If ammonium sulfate formed elsewhere and mixed later, displacement could already have happened. Bulk composition cannot distinguish those two histories. The honest statement is an interval with an unidentified position inside it. Zero release and the 3.82 ceiling are both compatible with charge alone. Kinetics, pH and mixing state must narrow that interval [9].\n\nSea-salt alkalinity, by contrast, is quantitatively negligible here. The alkalinity carried with this much sea salt is about 0.002 microequivalents. Replacement acid charge is roughly fifty times larger. Fresh particle alkalinity could still matter kinetically at the start. It helps sulfur dioxide dissolve before acidity builds up [6]. It cannot, however, neutralise the final acid inventory in this parcel. Interface alkalinity generation might add more during sunlit transport [8]. No rate for that process is declared, so none is credited. The audit distinguishes a plausible mechanism from a quantified term.\n\nThe sulfur dioxide reservoir is more than sufficient for the sulfate term. Forty micrograms equal 0.624 micromoles of sulfur dioxide per cubic metre. Supplying 0.0362 micromoles of non-sea-salt sulfate requires 5.8 percent conversion. Complete conversion would yield about 60.0 micrograms of sulfate. That potential dwarfs both measured sulfate and the chloride deficit. Stoichiometric sufficiency is therefore a very weak form of evidence. Almost any nearby sulfur source could supply so small a fraction. Shipping, domestic fuel, regional background and marine dimethyl sulfide remain candidates. The refinery hypothesis is plausible precisely because the required conversion is tiny. Plausibility at that level cannot identify the responsible source.\n\nNitrate is not a minor correction in this ledger. Its 0.0323 microequivalents equal 18.7 percent of missing chloride. Removing nitrate would drop explained depletion from 60.8 to 42.1 percent. A sulfate-only audit would then invent a larger unexplained residual. Worse, it might assign nitrate-driven displacement to refinery sulfur dioxide. Hong Kong measurements showed nitrate dominating depletion under some conditions [3]. Canadian coastal work likewise found size-dependent nitrate and sulfate roles. The general lesson is that coastal acid processing is multi-acid by default. Single-pollutant attribution needs evidence beyond a shared particle.\n\nParticle size would sharpen the interpretation if it were measured. Yao and co-workers found depletion patterns differing between fine and coarse sea salt [10]. McInnes and colleagues saw chloride depletion and sulfur enrichment in individual particles [12]. Coarse particles carry most sea-salt mass and deposit comparatively fast. Fine particles live longer and mix more readily with combustion aerosol. A bulk sample blends those populations into one average ratio. The composite deliberately represents that blended view. Its residual may partly reflect mixing unlike particle populations. Size-resolved ions would test that explanation directly. Without them, the residual must stay labelled unexplained.\n\nSensitivity probes show which conclusions are robust. Raising sodium by ten percent raises depletion to 39.7 percent. Lowering sodium by ten percent lowers depletion to 26.3 percent. The deficit remains large across that tracer uncertainty range. Varying measured chloride by five percent moves depletion between 30.4 and 37.0 percent. Again, substantial depletion survives plausible input perturbation. The exact explained fraction is less stable than the existence of depletion. That ordering is typical of ratio-based aerosol diagnostics. Direction and magnitude class are firmer than decimal-place attribution.\n\nThe wrong-method control is more dramatic than any sensitivity probe. Applying the molar ratio 1.174 directly to sodium mass predicts 11.74 micrograms of chloride. Measured chloride of 12.0 then appears slightly enriched, not depleted. A unit error thus reverses the qualitative conclusion entirely. This trap is realistic because reports print mass concentrations prominently. Ratios from seawater chemistry, however, are often molar or equivalent ratios. Every audit should state which ratio it uses and why. The present ledger states it in Approach and repeats it here. That repetition is deliberate protection against the commonest arithmetic failure.\n\nCharge balance exposes the same residual from the cation side. Sodium plus ammonium supply 0.485 microequivalents of counted cations. Magnesium, calcium and potassium in sea salt would add roughly 0.13 more. Counted anions supply about 0.495 microequivalents in total. The gap matches the chloride charge not replaced by sulfate or nitrate. Unmeasured organic anions or carbonate could fill part of that gap. Analytical bias in any major ion could also contribute. The residual is therefore not proof of a missing exotic process. It is a measure of how incomplete the declared ion list remains.\n\nAlternative histories can reproduce the same final composition. In one history, refinery sulfur dioxide oxidises on wet sea salt near shore. Nitric acid adds further displacement, and hydrogen chloride escapes downwind. In another, aged ammonium sulfate mixes with partly depleted sea salt offshore. Nitrate forms on dust, and little hydrogen chloride is released locally. Both histories can land near the same bulk ion concentrations. Distinguishing them needs size distributions, gas measurements and air-mass trajectories. Sulfur isotopes or trace metals might help fingerprint combustion sources. The ledger's role is to show why those extra measurements are necessary. It prevents a cheap ratio from doing expensive causal work.\n\nHealth and policy language must respect the same boundaries. The sulfur dioxide input equals a guideline concentration by construction [2]. Nothing here shows a guideline exceedance, exposure or health effect. Sulfate and nitrate particles contribute to particulate matter burdens generally [1]. This composite cannot assign a health burden to a refinery. It can show that modest conversion fractions create measurable particle change. It can also show that chloride depletion overstates source certainty. Regulators need emissions, dispersion and monitored concentrations for attribution. A teaching ledger should sharpen those demands, not substitute for them.\n\nThe result is nevertheless useful for designing real measurements. Sodium, chloride, sulfate, nitrate and ammonium should be measured together, size-resolved. Gas-phase sulfur dioxide, nitric acid, ammonia and hydrogen chloride should accompany them. Humidity, particle liquid water and mixing state should be recorded. Upwind marine background sampling would constrain non-refinery sulfate. Those design requirements follow directly from each ledger ambiguity. Every unexplained column names an instrument or a sampling decision. That is the practical contribution of an invented composite. It rehearses the inference before money is spent on a campaign.\n\nThree headline numbers summarise the development. Depletion is 33.7 percent, equal to 0.172 microequivalents. Replacement explains 60.8 percent, leaving a 39.2 percent residual. The hydrogen chloride ceiling is 3.82 micrograms per cubic metre before neutralisation. A fourth number guards attribution: only 5.8 percent sulfur dioxide conversion is required. Together they support processing, bound release and refuse source identification. Any summary dropping the residual or the ceiling condition distorts the finding. The Conclusion therefore repeats objective, method and result with those qualifiers intact."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit a common coastal inference. Humid sea-salt aerosol can lose chloride while gaining sulfate and nitrate. That pattern is often read as hydrogen chloride release from refinery sulfur dioxide. The method used a declared invented composite parcel and an explicit charge ledger. Sodium traced fresh sea salt, and replacement anions were counted in equivalents. Neutralisation, alkalinity and sulfur dioxide conversion were bounded separately. The contribution is a novel framework separating depletion, replacement, neutralisation and attribution. It extends routine ratio reporting by forcing each claim into its own column.\n\nThe results show 33.7 percent chloride depletion in the composite parcel. Missing chloride equals 0.172 microequivalents per cubic metre. Non-sea-salt sulfate and nitrate explain 0.105 microequivalents, or 60.8 percent. The unexplained residual is 39.2 percent and must not be silently assigned. Maximum hydrogen chloride release is 3.82 micrograms per cubic metre before neutralisation. Ammonium charge is large enough to make realised release substantially smaller. Only 5.8 percent of declared sulfur dioxide conversion would supply the sulfate. Stoichiometric sufficiency therefore cannot identify the refinery as the source.\n\nThe conclusion is therefore restrictive but constructive. Chloride depletion is good evidence of acid processing of sea salt. It is weak evidence, alone, for a particular emission source. It is only a ceiling for hydrogen chloride release, not a measurement. Nitrate chemistry, ammonia neutralisation, particle size and mixing history all matter. Future work should measure gases and size-resolved ions together, upwind and downwind. Such data could turn this ledger from a teaching audit into source evidence. Until then, the honest report keeps depletion, replacement, residual and ceiling apart.\n\nA final caution concerns language in summaries and headlines. Saying that sea salt lost one third of its chloride is accurate for this composite. Saying that the refinery released a matching amount of hydrogen chloride is not. Saying that sulfate enrichment is consistent with sulfur dioxide oxidation is accurate. Saying that the sulfate came from the refinery exceeds the evidence. Precision in verbs is part of precision in chemistry. Consistent with, bounded by and explained by are weaker than caused by. Those weaker verbs are exactly what the ledger earns. Stronger verbs must wait for stronger measurements. That discipline protects both public health claims and industrial accountability. It also protects the credibility of the audit itself.\n\nFor teaching, the composite has one further advantage. Students can change a single input and watch the ledger respond. Doubling nitrate, for example, nearly closes the unexplained residual. Removing ammonium widens the space for hydrogen chloride release. Raising sodium deepens depletion without changing any measured anion. Each exercise shows which assumption carries which conclusion. That transparency is harder to achieve with unlabelled real data. Real data remain essential for testing whether nature cooperates. The composite simply ensures the questions are sharp before sampling begins. Sharp questions are the first instrument in any coastal campaign [4]."
+    }
+  ],
+  "slug": "refinery-sulfur-dioxide-sea-salt-aerosol-chloride-depletion-hydrogen-chloride-ledger-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented composite parcel and chloride depletion ledger.",
+      "rows": [
+        [
+          "Quantity",
+          "Declared input",
+          "Amount",
+          "Ledger meaning"
+        ],
+        [
+          "Sodium",
+          "10.0 ug per cubic metre",
+          "0.435 micromol",
+          "Sea-salt tracer"
+        ],
+        [
+          "Expected chloride",
+          "ratio 1.174 molar",
+          "0.511 micromol = 18.1 ug",
+          "Fresh sea-salt prediction"
+        ],
+        [
+          "Measured chloride",
+          "12.0 ug per cubic metre",
+          "0.339 micromol",
+          "Depletion 33.7 percent"
+        ],
+        [
+          "Missing chloride",
+          "expected minus measured",
+          "0.172 microequivalents",
+          "Deficit to explain"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no air was sampled."
+    },
+    {
+      "caption": "Replacement, neutralisation and attribution bounds for the composite parcel.",
+      "rows": [
+        [
+          "Term",
+          "Charge or amount",
+          "Share of deficit",
+          "Audit meaning"
+        ],
+        [
+          "Non-sea-salt sulfate",
+          "0.0725 microequivalents",
+          "42.1 percent",
+          "Maximum sulfate replacement"
+        ],
+        [
+          "Nitrate",
+          "0.0323 microequivalents",
+          "18.7 percent",
+          "Maximum nitrate replacement"
+        ],
+        [
+          "Unexplained residual",
+          "0.067 microequivalents",
+          "39.2 percent",
+          "Not assigned to any source"
+        ],
+        [
+          "Hydrogen chloride ceiling",
+          "3.82 ug per cubic metre",
+          "before neutralisation",
+          "Maximum, not a measurement"
+        ],
+        [
+          "Sulfur dioxide conversion needed",
+          "5.8 percent",
+          "of 40 ug per cubic metre",
+          "Sufficiency, not attribution"
+        ]
+      ],
+      "source": "Declared sensitivity and stoichiometric calculations from the invented composite inputs."
+    }
+  ],
+  "title": "Missing Chloride Is Not Yet Hydrogen Chloride: A Sea-Salt Charge Ledger Audit for Refinery Sulfur Dioxide in Humid Coastal Air"
+}
