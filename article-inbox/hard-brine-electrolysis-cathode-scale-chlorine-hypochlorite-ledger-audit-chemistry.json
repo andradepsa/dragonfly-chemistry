@@ -1,0 +1,325 @@
+{
+  "abstract": "The objective of this article is to audit the claim that electrolysing salty water simply gives chlorine at one electrode and hydrogen at the other, in a fixed and clean ratio. The method is a declared invented composite scenario of ten litres of hard brine, with stated sodium chloride, magnesium and calcium contents, electrolysed in an undivided cell at two amperes for two hours. Charge, chlorine fate, hydroxide fate, cathode scale, gas volumes and energy are balanced in one ledger, and a divided cell is compared. The result is that most oxidised chlorine ends as hypochlorite rather than chlorine gas, while hydroxide is shared between hypochlorite formation, magnesium hydroxide scale and carbonate precipitation. The conclusion is that hard brine electrolysis is a coupled partition problem, not a two-gas demonstration, and any honest caption must name hypochlorite, scale, chlorate and hydrogen ventilation explicitly. Sensitivity checks show that the hypochlorite majority and the scale formation survive wide changes in the declared anode selectivity and precipitation fractions.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT101",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no brine, cell, gas, hypochlorite solution or scale sample was measured.",
+    "ethics": "No human participants, animals or identifiable personal data were involved; the brine electrolysis run is a declared invented composite scenario.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Charge Q = I x t = 2.00 A x 7200 s = 14400 C",
+    "Moles of electrons n(e) = Q / F = 14400 / 96485 = 0.149 mol",
+    "Hydrogen n(H2) = n(e) / 2 = 0.0746 mol; volume = 0.0746 x 22.414 = 1.67 L at standard conditions",
+    "Hydroxide generated n(OH) = n(e) = 0.149 mol",
+    "Chlorine equivalents n(Cl2) = 0.85 x n(e) / 2 = 0.0634 mol = 4.50 g as Cl2",
+    "Oxygen n(O2) = 0.15 x n(e) / 4 = 0.00560 mol = 0.13 L at standard conditions",
+    "Hypochlorite formed = 0.75 x 0.0634 = 0.0476 mol; hydroxide consumed = 2 x 0.0476 = 0.0951 mol",
+    "Chlorine gas escaped = 0.20 x 0.0634 = 0.0127 mol = 0.90 g; dissolved chlorine = 0.05 x 0.0634 = 0.00317 mol",
+    "Hypochlorite remaining after 10 percent disproportionation = 0.0476 x 0.90 = 0.0428 mol = 304 mg/L as Cl2 in 10 L",
+    "Chlorate formed = (0.10 x 0.0476) / 3 = 0.00159 mol = 0.13 g",
+    "Magnesium hydroxide scale = (0.60 x (0.149 - 0.0951) / 2) x 58.32 = 0.95 g",
+    "Energy = 4.50 V x 2.00 A x 2.00 h = 18 Wh; 0.018 kWh / 0.00319 kg NaOCl = 5.65 kWh/kg"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "brine electrolysis",
+    "hypochlorite generation",
+    "chlorine evolution selectivity",
+    "cathode scale",
+    "magnesium hydroxide precipitation",
+    "seawater electrolysis"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:26:45Z",
+  "references": [
+    {
+      "authors": "Karlsson, R. K.; Cornell, A.",
+      "database": "europe pmc",
+      "source": "Chemical Reviews",
+      "source_site": "https://doi.org/",
+      "title": "Selectivity between Oxygen and Chlorine Evolution in the Chlor-Alkali and Chlorate Processes",
+      "url": "https://doi.org/10.1021/acs.chemrev.5b00389",
+      "year": 2016
+    },
+    {
+      "authors": "Hou, M.; Chen, L.; Guo, Z.; Dong, X.; Wang, Y.; Xia, Y.",
+      "database": "openalex",
+      "source": "Nature Communications",
+      "source_site": "https://doi.org/",
+      "title": "A clean and membrane-free chlor-alkali process with decoupled Cl2 and H2/NaOH production",
+      "url": "https://doi.org/10.1038/s41467-018-02877-x",
+      "year": 2018
+    },
+    {
+      "authors": "Gao, J.; Ma, Q.; Zhang, Y.; Xue, S.; Guo, G.; Pan, B.; Yu, H. Q.; Zhang, W.",
+      "database": "europe pmc",
+      "source": "Environmental Science & Technology",
+      "source_site": "https://doi.org/",
+      "title": "Direct Electrosynthesis and Separation Platform for Chlorine from Saline Water",
+      "url": "https://doi.org/10.1021/acs.est.5c02676",
+      "year": 2025
+    },
+    {
+      "authors": "Kuang, Y.; Kenney, M. J.; Meng, Y.; Hung, W. H.; Liu, Y.; Huang, J. E.; Prasanna, R.; Li, P.; Li, Y.; Wang, L.; Lin, M. C.; McGehee, M. D.; Sun, X.; Dai, H.",
+      "database": "europe pmc",
+      "source": "Proceedings of the National Academy of Sciences of the United States of America",
+      "source_site": "https://doi.org/",
+      "title": "Solar-driven, highly sustained splitting of seawater into hydrogen and oxygen fuels",
+      "url": "https://doi.org/10.1073/pnas.1900556116",
+      "year": 2019
+    },
+    {
+      "authors": "Lazar, L.; Postolache, L. V.; Danilova, V.; Coman, D.; Bele, A.; Rusu, D.; Zaltariov, M. F.; Lisa, G.",
+      "database": "europe pmc",
+      "source": "Polymers",
+      "source_site": "https://doi.org/",
+      "title": "Long-Term Physical and Chemical Stability and Energy Recovery Potential Assessment of a New Chelating Resin Used in Brine Treatment for Chlor-Alkali Plants",
+      "url": "https://doi.org/10.3390/polym17111575",
+      "year": 2025
+    },
+    {
+      "authors": "Atrashkevich, A.; Garcia-Segura, S.",
+      "database": "europe pmc",
+      "source": "Applied Catalysis O: Open",
+      "source_site": "https://doi.org/",
+      "title": "Engineering decentralized electrodisinfection to sustain consistent chlorine generation under varying drinking water chloride content",
+      "url": "https://doi.org/10.1016/j.apcato.2024.207012",
+      "year": 2024
+    },
+    {
+      "authors": "Zhang, F.; Zhou, J.; Chen, X.; Zhao, S.; Zhao, Y.; Tang, Y.; Tian, Z.; Yang, Q.; Slavcheva, E.; Lin, Y.; Zhang, Q.",
+      "database": "europe pmc",
+      "source": "Nanomaterials",
+      "source_site": "https://doi.org/",
+      "title": "The Recent Progresses of Electrodes and Electrolysers for Seawater Electrolysis",
+      "url": "https://doi.org/10.3390/nano14030239",
+      "year": 2024
+    },
+    {
+      "authors": "Vos, J. G.; Wezendonk, T. A.; Jeremiasse, A. W.; Koper, M. T. M.",
+      "database": "europe pmc",
+      "source": "Journal of the American Chemical Society",
+      "source_site": "https://doi.org/",
+      "title": "MnOx/IrOx as Selective Oxygen Evolution Electrocatalyst in Acidic Chloride Solution",
+      "url": "https://doi.org/10.1021/jacs.8b05382",
+      "year": 2018
+    },
+    {
+      "authors": "Zhao, L.; Li, X.; Yu, J.; Zhou, W.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://doi.org/",
+      "title": "Design Strategy of Corrosion-Resistant Electrodes for Seawater Electrolysis",
+      "url": "https://doi.org/10.3390/ma16072709",
+      "year": 2023
+    },
+    {
+      "authors": "Yi, L.; Chen, C.; Wen, Y.; Zhang, S.; Chen, H.; Zhu, J.; Weng, J.; Zhang, W.; Xu, W.; Guan, W.; Chen, X.; Qiu, T.; Tian, X.; Lu, Z.",
+      "database": "europe pmc",
+      "source": "Nature Communications",
+      "source_site": "https://doi.org/",
+      "title": "Supersolidophobic Pt catalyst for long-term natural seawater electrolysis with hydrogen production and magnesium extraction",
+      "url": "https://doi.org/10.1038/s41467-025-66473-6",
+      "year": 2025
+    },
+    {
+      "authors": "Mahmud, N.; Fraga Alvarez, D. V.; Ibrahim, M. H.; El-Naas, M. H.; Esposito, D. V.",
+      "database": "openalex",
+      "source": "Desalination",
+      "source_site": "https://doi.org/",
+      "title": "Magnesium recovery from desalination reject brine as pretreatment for membraneless electrolysis",
+      "url": "https://doi.org/10.1016/j.desal.2021.115489",
+      "year": 2021
+    },
+    {
+      "authors": "Jeon, H. G.; Kim, J. S.; Choi, S.; Lee, K. H.; Kim, K. W.; Lee, S. H.",
+      "database": "europe pmc",
+      "source": "Journal of Environmental Management",
+      "source_site": "https://doi.org/",
+      "title": "Sustainable, highly effective selenate removal using electrochlorination facility-obtained magnesium precipitate: An approach to in situ layered double hydroxide formation",
+      "url": "https://doi.org/10.1016/j.jenvman.2025.125130",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A school demonstration of salt water electrolysis usually shows bubbles at both electrodes and names them in one breath. Chlorine is assigned to the positive electrode and hydrogen to the negative electrode. The picture is memorable because the equation looks balanced and the gases seem to arrive as a matched pair. It also hides almost everything that decides what a real cell produces. In chloride solution the anode reaction competes with oxygen evolution, and the selectivity between those paths is a central problem in chlor-alkali and chlorate chemistry [1]. The cathode, meanwhile, does not merely release hydrogen. It generates hydroxide in the same liquid, unless a separator keeps the products apart [2].\n\nThat shared liquid is the point of this audit. When chlorine meets hydroxide, it does not politely leave as a gas. It reacts to form hypochlorite and chloride, which is the basis of on-site disinfectant generation from saline water [3]. A cell without a divider is therefore not a small chlor-alkali plant. It is closer to a hypochlorite generator with a chlorine leak, an oxygen side stream and a scaling cathode. Seawater electrolysis research makes the same point from the opposite direction. Workers who want hydrogen and oxygen from seawater must suppress chloride oxidation, because hypochlorite formation is otherwise difficult to avoid [4].\n\nHardness adds a second partition that textbook diagrams rarely draw. Natural saline water carries magnesium and calcium, not only sodium chloride. Hydroxide formed at the cathode raises the local pH, and magnesium hydroxide and calcium carbonate can precipitate on or near the cathode surface. The deposit is not dirt that happened to be present. It is a chemical product of the current itself, made from ions that were dissolved at the start. Brine purification exists in industry precisely because calcium and magnesium damage membranes and electrodes when they are allowed to reach the cell [5]. A classroom bucket has no purification stage, so the hardness must appear somewhere in the ledger.\n\nThe claim audited here is therefore specific. It says that passing current through salty water gives chlorine and hydrogen in the fixed ratio of the ideal equation, with nothing else worth naming. That claim can be tested without any new experiment, by bookkeeping. Charge fixes the maximum moles of each electrode product. Stoichiometry then forces the oxidised chlorine and the hydroxide to compete for each other. Whatever partition coefficients are chosen, the atoms and the charge must close. If most chlorine becomes hypochlorite under plausible coefficients, the two-gas caption fails even before any measurement is made.\n\nThis article makes that bookkeeping explicit for one declared invented scenario. Ten litres of hard brine are electrolysed in an undivided cell at two amperes for two hours. The brine composition, the faradaic split at the anode and the fate fractions for chlorine and hydroxide are all stated as assumptions, not measurements. A divided cell receiving the same charge is used as the comparison case, because separation is what allows chlorine, hydrogen and alkali to be collected as distinct products [2]. The contribution is a new framework for reading the familiar demonstration: one charge ledger, one chlorine ledger and one hydroxide ledger, checked against each other.\n\nThe result matters beyond the demonstration bench. Small electrochlorination units are sold for disinfection, pools and water treatment, and their value depends on hypochlorite actually formed per unit of electricity [6]. The same units can scale, lose efficiency and release hydrogen into enclosed spaces. A caption that names only chlorine and hydrogen misleads in both directions. It overstates the chlorine gas collected and understates the oxidant dissolved in the liquid. It also says nothing about the white solid growing on the cathode, which is often the first visible sign that the simple equation has stopped describing the cell.\n\nThere is also a naming problem hidden inside the word electrolysis itself. The same word covers a membrane chlor-alkali plant, a seawater hydrogen device, a pool chlorinator and a school beaker with two graphite rods. Those systems share electrode reactions but not product lists, because separation, hardness, chloride concentration and current density differ between them [7]. Treating the beaker as a miniature plant imports conclusions that the plant earns through purification and membranes [5]. Treating it as a miniature seawater splitter imports the opposite error, expecting oxygen where chloride oxidation is welcome [4]. The audit therefore names the system before naming the products: undivided, hard, dilute in conversion and mixed. Only then do chlorine, hypochlorite, scale and hydrogen fall into their proper proportions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Two anode reactions compete whenever chloride solution is electrolysed. Chloride can be oxidised to chlorine, releasing two electrons per molecule formed. Water can instead be oxidised to oxygen, releasing four electrons per molecule and producing protons. Which path dominates depends on electrode material, chloride concentration, pH, temperature and current density [1]. Dimensionally stable anodes based on ruthenium or iridium oxides were developed to favour chlorine evolution in industrial cells. Other catalysts are designed for the opposite purpose, evolving oxygen selectively even in acidic chloride solution [8]. Selectivity is thus an engineered property, not a gift of the electrolyte. Any audit must state a faradaic split rather than assume it.\n\nThe cathode reaction in near-neutral brine is the reduction of water. Each hydrogen molecule formed corresponds to two electrons consumed and two hydroxide ions released into the solution. This hydroxide is as much a product as the hydrogen, and in a divided chlor-alkali cell it is collected as caustic soda [2]. In an undivided cell it has nowhere separate to go. It mixes with the anode products, raises the bulk pH and reacts with whatever it meets first. Hydrogen leaves as a gas, but hydroxide stays and spends itself in solution chemistry. That asymmetry is why the cathode side of the ledger cannot be closed by counting bubbles alone.\n\nChlorine hydrolysis and alkaline capture follow well known equilibria. Dissolved chlorine reacts with water to give hypochlorous acid, chloride and a proton. In alkaline solution the capture is stronger and faster, producing hypochlorite and chloride while consuming two hydroxide ions per chlorine molecule. Hypochlorous acid and hypochlorite are the active oxidants in electrochlorination, and their ratio is set by pH [6]. Direct electrosynthesis of chlorine from saline water therefore requires deliberate separation or gas handling, otherwise the product is captured by the alkali made at the other electrode [3]. The undivided cell contains its own scrubber, and the scrubber is fed by the current.\n\nHypochlorite is not a final resting place either. It can disproportionate to chlorate and chloride, especially when warm, concentrated or held for long periods. It can also be oxidised further at the anode or reduced back to chloride at the cathode in an undivided cell. These loss paths are why current efficiency for disinfectant generation falls as hypochlorite accumulates [6]. Chlorate formation is a recognised byproduct concern in electrochemical disinfection and chlorate production alike [1]. An honest ledger therefore reserves a fraction of the oxidant for chlorate, rather than crediting every oxidised chlorine atom to useful disinfectant. The fraction chosen here is declared, and its effect is tested in the sensitivity analysis.\n\nOxygen evolution at the anode is often treated as a harmless side reaction. In a brine cell it carries three costs. First, every electron spent on oxygen is an electron not spent on oxidised chlorine, so disinfectant yield per kilowatt-hour falls. Second, oxygen bubbles mix with hydrogen and chlorine in the headspace of an undivided cell, complicating gas safety. Third, the conditions that favour oxygen, such as low chloride or high pH near the anode, also favour hypochlorite and chlorate chemistry. Seawater splitting catalysts are judged partly by how wide an overpotential window they keep before chloride oxidation begins [4]. The reverse judgement applies to a chlorine cell: oxygen share is lost selectivity, and it must be counted.\n\nElectrode material decides much of this behaviour in practice. Reviews of seawater electrolysis electrodes emphasise corrosion resistance, because chloride attacks many catalysts that perform well in pure alkaline water [7]. Corrosion-resistant design, protective layers and selective coatings are recurring strategies for keeping oxygen evolution clean in seawater [9]. A graphite or mixed metal oxide anode in a small unit behaves differently from a platinum or nickel surface. The scenario in this article does not claim a specific commercial electrode. It states a faradaic split of eighty-five percent to chlorine equivalents and fifteen percent to oxygen, as an invented but plausible operating point. The sensitivity range around that split is part of the audit, not an afterthought.\n\nHardness precipitation follows from the cathode pH gradient. Water reduction consumes protons or produces hydroxide, so the liquid film at the cathode surface becomes strongly alkaline even when the bulk is only mildly so. Magnesium ions meeting that film precipitate as magnesium hydroxide, a sparingly soluble white solid. Calcium precipitates mainly as calcium carbonate when bicarbonate alkalinity is present, because hydroxide converts bicarbonate to carbonate. Cathodic precipitation is a known failure mode in seawater electrolysis, and suppressing it is an active design goal [10]. Magnesium recovery from brine before electrolysis has even been proposed as a pretreatment, turning a scaling liability into a product [11].\n\nIndustrial brine treatment shows how seriously these ions are taken at scale. Membrane chlor-alkali cells require brine purified to very low calcium and magnesium levels, using precipitation and chelating resin polishing [5]. The reason is not cosmetic. Hardness precipitates inside membranes and on cathodes, raising cell voltage and shortening service life. A small undivided unit has no membrane to protect, but it still pays for hardness through scale, voltage rise and cleaning. The difference is one of consequence, not of chemistry. The same hydroxide that industry keeps separated from chlorine will, in hard brine, spend part of itself turning dissolved magnesium into solid on the cathode.\n\nFaraday's law ties all of these partitions to one measurable quantity, the charge passed. Moles of electrons equal charge divided by the Faraday constant. Each product then claims a fixed number of electrons per molecule: two for hydrogen, two for chlorine, four for oxygen. Secondary chemistry, such as hypochlorite capture, chlorate disproportionation and scale precipitation, redistributes atoms without passing more charge. A complete audit therefore has two layers. The electrochemical layer partitions electrons between competing electrode reactions. The chemical layer partitions the products between gas, solution and solid. Confusing those layers is the usual source of the two-gas error, because the equation describes only the first layer and only one branch of it.\n\nCurrent density links these mechanisms to operating choices in a way a single equation cannot. At low current density, mass transport of chloride to the anode is comfortable and chlorine selectivity can stay high on a suitable surface [1]. As current density rises, chloride near the anode depletes, the anode potential climbs and oxygen evolution claims a growing share of the current. Bubbles also stir the liquid more strongly, carrying chlorine into alkaline bulk solution where capture as hypochlorite is fast [6]. The same stirring carries hydroxide toward the anode, where it can be oxidised or can convert chlorine before it escapes. A small cell run harder does not simply make more of the same mixture faster. It shifts the partition itself, which is why stated current density belongs in any product claim.\n\nTemperature and residence time govern the slower chemical layer after the electrode reactions finish. Warm hypochlorite disproportionates to chlorate more quickly, and warm brine precipitates carbonate scale more readily on hot cathode films. Long residence in an undivided cell also lets hypochlorite revisit both electrodes, where it can be reduced at the cathode or oxidised at the anode, wasting charge already spent [6]. Industrial cells minimise these losses with flow, separation and controlled temperature [2]. A batch bucket maximises them by keeping every product in contact with every surface for the whole run. The scenario fractions for chlorate formation and chlorine escape are therefore not decorative corrections. They represent the batch geometry itself, and a flow-through unit would need its own declared fractions before its ledger could be compared."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario, built for bookkeeping rather than imitation of a named device. No cell was run, no gas was collected and no scale was weighed. Every input number is stated in this section, so any reader can repeat the arithmetic or replace an assumption and see what changes. The scenario uses ten litres of hard brine in an undivided cell. Sodium chloride is set at thirty-five grams per litre, close to seawater salinity. Magnesium is set at one point two grams per litre and calcium at zero point four grams per litre, again near seawater values. Bicarbonate alkalinity is set at two point three millimoles per litre.\n\nThe electrical operating point is equally explicit. A constant current of two amperes flows for two hours at an assumed cell voltage of four point five volts. The immersed electrode area is taken as one hundred square centimetres, giving a current density of twenty milliamperes per square centimetre. That density is modest for electrochlorination and far below industrial chlor-alkali practice [1]. Temperature is held at twenty-five degrees for gas volumes, reported at standard conditions for comparability. The cell is assumed well mixed, so bulk concentrations represent the liquid, while the cathode film is treated only through the precipitation partition. These simplifications are declared because they bound what the audit can claim.\n\nThe first step of the procedure is the charge ledger. Charge is current multiplied by time, and moles of electrons follow from the Faraday constant. Cathode products are then fixed by stoichiometry: one hydrogen molecule and two hydroxide ions per two electrons. Anode products use the declared faradaic split, eighty-five percent of charge to chlorine equivalents and fifteen percent to oxygen. The selection criteria for that split are plausibility and transparency, not measurement. It sits between a highly selective industrial anode and a poor one, and the sensitivity analysis repeats the ledger at seventy and ninety-five percent. A result that survives that range is treated as structural; one that does not is reported as coefficient-dependent.\n\nThe second step is the chlorine fate partition. Of the chlorine equivalents formed at the anode, seventy-five percent are captured by hydroxide as hypochlorite, twenty percent escape as chlorine gas and five percent remain dissolved as chlorine or hypochlorous acid. These fractions are invented operating assumptions for a mixed, undivided, alkaline-leaning cell, consistent in direction with electrochlorination practice [6]. Ten percent of the hypochlorite formed is then allowed to disproportionate to chlorate and chloride during the run. The remaining hypochlorite is reported both as grams of sodium hypochlorite equivalent and as milligrams per litre expressed as chlorine, the convention used in disinfection [3].\n\nThe third step is the hydroxide ledger, which is where the audit becomes a coupled problem. Hydroxide generated at the cathode is spent in a stated order of accounting, not of time. Capture of chlorine as hypochlorite consumes two hydroxide ions per chlorine molecule. Sixty percent of the hydroxide remaining after that capture is assigned to magnesium hydroxide precipitation. Calcium carbonate precipitation is fixed at ten millimoles, limited by the stated alkalinity and calcium inventory. Whatever hydroxide remains is reported as free alkalinity and converted to an approximate bulk pH, ignoring activity coefficients and hypochlorite buffering. The approximation is labelled as such wherever it appears.\n\nThe fourth step compares the same charge in a divided cell. There, chlorine equivalents are collected as gas, hydroxide is collected as sodium hydroxide, and the two products never meet. The comparison uses identical faradaic split and charge, so the only difference is separation, following the logic of membrane and membrane-free decoupled chlor-alkali designs [2]. Energy is computed from the assumed voltage, current and time, then expressed per kilogram of chlorine equivalent and per kilogram of hypochlorite remaining. Hydrogen safety is checked by placing the computed hydrogen volume into two invented headspaces, a five hundred litre ventilated enclosure and a forty litre sealed box, and comparing with the four percent lower flammability limit.\n\nQuality criteria for the audit itself are stated in advance. Atom balances for chlorine, magnesium and calcium must close against the initial inventories. Charge balance must close between anode and cathode branches. Every derived number must be traceable to a stated input by one of the listed equations. Claims are then graded in three classes: forced by stoichiometry, dependent on the declared coefficients, or unsupported by the ledger. This grading is the analysis protocol, and it prevents an invented scenario from masquerading as a measurement. Literature sources are used for mechanism and context, never as substitutes for the scenario arithmetic [7].\n\nA further step records what the scenario deliberately does not model, so that its silence is not mistaken for a claim. Electrode corrosion, graphite particle shedding, bromide oxidation from seawater impurities, organic demand for hypochlorite and microbial inactivation kinetics are all excluded. Each exclusion is a boundary, not a denial: bromide in real seawater would add hypobromite chemistry, and organic load would consume oxidant before it accumulated [6]. The data source for mechanism is the cited literature, while the sample under audit is the invented brine inventory itself. Comparing the undivided and divided cases at identical charge isolates separation as the single changed variable. That comparison, rather than any absolute number, carries the main conclusion of the article."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The charge ledger gives the fixed frame for everything else. Two amperes for two hours is fourteen thousand four hundred coulombs. Divided by the Faraday constant, that is zero point one four nine moles of electrons. The cathode therefore produces zero point zero seven four six moles of hydrogen, about one point six seven litres at standard conditions, and zero point one four nine moles of hydroxide. Those two numbers are not adjustable within the scenario. Any caption for the cell must accommodate one point six seven litres of hydrogen and a tenth of a mole scale of alkali, whether or not the caption mentions them. The result already shows that the cathode product list has two entries, not one.\n\nAt the anode, the declared faradaic split converts eighty-five percent of the charge into zero point zero six three four moles of chlorine equivalents, about four point five zero grams expressed as chlorine. The remaining fifteen percent makes zero point zero zero five six zero moles of oxygen, about zero point one three litres. If the cell were divided and the chlorine collected, four point five grams would be the headline product, alongside about five point nine seven grams of sodium hydroxide from the cathode alkali. That is the industrial picture in miniature, and it is exactly what separation buys [2]. The undivided cell keeps the same electron ledger but forfeits that product separation, and the chlorine fate partition shows the cost.\n\nApplying the fate fractions, seventy-five percent of the chlorine equivalents, zero point zero four seven six moles, are captured as hypochlorite. Twenty percent escape as chlorine gas, zero point zero one two seven moles or about zero point nine zero grams. Five percent remain dissolved as chlorine or hypochlorous acid. The finding is stark: the gas that the demonstration names is the minority product. Four fifths of the oxidised chlorine never leaves the liquid as chlorine at all. A visitor smelling the cell would notice the escaping fraction, because chlorine is pungent at low concentrations, and that sensory salience helps the two-gas caption survive. The ledger shows the smell is reporting the smaller stream.\n\nHypochlorite then loses a tenth of itself to disproportionation in the scenario, producing zero point zero zero one five nine moles of chlorate, about zero point one three grams. The hypochlorite remaining is zero point zero four two eight moles, about three point one nine grams as sodium hypochlorite equivalent, or three hundred and four milligrams per litre expressed as chlorine in the ten litre volume. That concentration is far above a drinking water residual and in the range of a working disinfectant solution, which is why electrochlorination units are built this way on purpose [6]. The evidence reframes the cell: judged as a chlorine gas generator it is wasteful, but judged as a hypochlorite generator it is doing its job.\n\nThe hydroxide ledger explains where the alkali went. Capture of chlorine as hypochlorite consumes zero point zero nine five one moles of hydroxide, nearly two thirds of all the hydroxide the cathode made. Only zero point zero five four one moles remain for everything else. Sixty percent of that remainder, assigned to magnesium precipitation, forms zero point zero one six two moles of magnesium hydroxide, about zero point nine five grams of white scale. That consumes only about three point three percent of the magnesium inventory, yet it is already a visible coating spread over a hundred square centimetres of cathode. Scale mass, not magnesium depletion, is the operationally relevant number, because a thin insulating film raises voltage long before the brine runs out of magnesium [10].\n\nCalcium carbonate adds a second solid. The stated ten millimoles precipitate as about one point zero zero grams of calcium carbonate, consuming ten percent of the calcium inventory and a matching share of alkalinity. Together the two solids approach two grams in a two hour run, in a cell that the simple equation describes as producing only gases. Electrochlorination practice confirms that magnesium precipitates from such systems are substantial enough to harvest and study as materials [12]. The free hydroxide left after capture and precipitation is zero point zero one one six moles, about one point one six millimoles per litre, giving an approximate bulk pH near eleven point one. The liquid ends alkaline, oxidising and loaded with dissolved salts: a chemical product mixture, not spent water.\n\nChlorine atom balance closes the audit and exposes the inventory illusion. Net chlorine atoms held in hypochlorite, escaped gas, dissolved chlorine and chlorate total zero point zero seven six one moles. Against an initial sodium chloride inventory of about five point nine nine moles, that is a depletion of only about one point three percent. The brine is barely dented, which tempts the conclusion that nothing much happened. In fact the small fractional conversion is precisely why the products are dilute, mixed and hard to separate. Industrial chlor-alkali runs concentrated brine, high current density and membranes to avoid this regime [5]. The demonstration cell operates where conversion is low and side chemistry is proportionally large.\n\nEnergy accounting gives the same lesson in kilowatt-hours. The assumed operating point consumes eighteen watt-hours. Spread over four point five zero grams of chlorine equivalent, that is about four point zero kilowatt-hours per kilogram. Spread over the three point one nine grams of hypochlorite actually remaining, it is about five point six five kilowatt-hours per kilogram as sodium hypochlorite. The gap between those figures is the price of the undivided design: oxygen share, chlorine escape and chlorate loss are all paid for in electricity but credited to no product. Direct chlorine electrosynthesis from saline water is researched largely to recover that gap through separation [3]. Reporting only the chlorine equivalent figure flatters the cell by counting oxidant that left as gas or decayed to chlorate.\n\nHydrogen safety is the one place where the simple caption understates a gas rather than overstating it. One point six seven litres of hydrogen in a five hundred litre enclosure is about zero point three three percent by volume, roughly eight percent of the four percent lower flammability limit. In a forty litre sealed box, the same hydrogen reaches about four point one eight percent, above that limit. Nothing in the chemistry changed; only the headspace did. Small electrolysers therefore need ventilation sized to the hydrogen stream, even when their oxidant stream is mostly dissolved hypochlorite. Seawater electrolysis reviews treat gas management and product crossover as first-order design constraints, not accessories [7]. The audit shows why: the cathode gas is the one product that always arrives in full stoichiometric amount.\n\nSensitivity analysis separates structural findings from coefficient choices. If anode selectivity to chlorine equivalents falls to seventy percent, remaining hypochlorite drops to about two hundred and fifty milligrams per litre as chlorine. At ninety-five percent selectivity it rises to about three hundred and thirty-nine milligrams per litre. The hypochlorite-majority conclusion survives the whole range, because it follows from hydroxide capture in a shared liquid, not from the exact split. Likewise, doubling the magnesium precipitation share still leaves scale near two grams and magnesium depletion below seven percent. What does not survive is any precise product claim: disinfectant strength moves by roughly a third across plausible selectivity, so a nameplate figure without stated conditions is unsupported.\n\nThe divided comparison sharpens the verdict. Same charge, same selectivity, but with separation, the products are four point five zero grams of chlorine gas, five point nine seven grams of sodium hydroxide and the same one point six seven litres of hydrogen. Hardness still threatens the cathode and any membrane, which is why brine purification precedes industrial cells [5] and why magnesium removal before electrolysis is studied as pretreatment [11]. Separation does not abolish side chemistry; it confines it. Chlorine cannot be captured by alkali it never meets, and hypochlorite cannot form in a caustic stream kept apart from the anode. The membrane, or a decoupled design that mimics it [2], is the difference between a chlor-alkali cell and a hypochlorite bucket.\n\nClaim grading follows directly. Forced by stoichiometry: hydrogen and hydroxide arrive in equal electron equivalents, and hydroxide capture can convert most chlorine to hypochlorite in an undivided cell. Dependent on declared coefficients: the exact hypochlorite concentration, scale mass, chlorate amount and energy per kilogram. Unsupported: the original caption that salty water electrolysis simply gives chlorine and hydrogen in fixed ratio with nothing else worth naming. That caption fails on product identity, on ratio and on completeness. It also fails pedagogically, because the white scale and the bleach smell are the two observations students actually make, and the caption explains neither. A correct caption names hypochlorite first, chlorine escape second, and scale and ventilation as operating facts.\n\nThe scale result deserves a second look from the voltage side, because mass alone understates its effect. Just under one gram of magnesium hydroxide spread over one hundred square centimetres is a film only micrometres thick if uniform, and thicker where current concentrates at edges and bubble tracks. Magnesium hydroxide is electrically insulating and blocks active cathode area, so the same total current must pass through less surface. Local current density rises, hydrogen bubbles cling to the rough deposit, and cell voltage climbs to maintain the set current [10]. In the scenario the voltage is fixed by assumption, so this feedback is excluded from the energy figure. A real unit would pay more than five point six five kilowatt-hours per kilogram as the run proceeded, unless polarity reversal, acid washing or softened feed interrupted the film [11].\n\nComparing product value rather than product mass changes the ranking again, and the ledger supports that comparison honestly. Three hundred and four milligrams per litre of hypochlorite as chlorine is a useful disinfectant strength for on-site generation, where transport of commercial bleach is the alternative [6]. The escaping chlorine, by contrast, is a hazard to ventilate rather than a product to collect at this scale. Oxygen is a minor diluent in the headspace. Scale is a maintenance debt. Hydrogen is a safety duty. Only the hypochlorite earns revenue or service, yet it receives barely half the oxidised chlorine atoms and shares the electricity bill with every side stream. That is the economic form of the same partition, and it explains why decentralised electrodisinfection design focuses on sustaining chlorine generation efficiency under varying chloride content [6].\n\nA common objection is that a better anode would rescue the two-gas caption by making chlorine selectivity nearly perfect. The ledger answers that objection without needing new data. Even at ninety-five percent anode selectivity, hydroxide capture in the shared liquid still converts most chlorine equivalents to hypochlorite, as the sensitivity range shows. Selectivity decides how much oxidant is made; separation decides what form it keeps. Catalyst research for seawater splitting pursues the opposite rescue, suppressing chloride oxidation so oxygen can be collected cleanly [8], and corrosion-resistant coatings protect that selectivity in chloride media [9]. Neither rescue turns an undivided hard-brine bucket into a chlorine gas generator. Only a divider, a gas-tight anode compartment or rapid chlorine stripping can do that, and each of those changes the system being captioned [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit concludes that hard brine electrolysis in an undivided cell is a partition problem with three coupled ledgers. Charge fixes hydrogen and hydroxide at the cathode and splits anode current between chlorine equivalents and oxygen [1]. Chlorine fate then decides how little of the oxidant ever leaves as chlorine gas. Hydroxide fate decides how much alkali is spent capturing chlorine, precipitating magnesium hydroxide and forming calcium carbonate. In the declared scenario, hypochlorite at about three hundred and four milligrams per litre as chlorine is the main oxidant product, chlorine gas is a minority stream, and roughly two grams of scale form in two hours.\n\nThese conclusions are structural within stated limits. They depend on the invented composition, current, voltage and fate fractions, and they would shift in magnitude for a different cell. They do not depend on fine tuning, because hydroxide capture in a shared liquid is forced by the chemistry that electrochlorination exploits [6] and that seawater splitting catalysts try to escape [4]. A divided cell with the same charge collects chlorine and alkali separately [2], which proves that the undivided outcome is a design consequence, not a law of salt water. Naming the design is therefore part of naming the products.\n\nFor teaching, the corrected caption is short enough to keep. Electrolysing salty water in one vessel makes hydrogen, a hypochlorite solution, some escaping chlorine and oxygen, chlorate in smaller amount, and white hardness scale on the cathode. That sentence explains the bubbles, the bleach smell and the coating in one pass. It also introduces selectivity, faradaic efficiency and precipitation as connected ideas rather than separate chapters. Electrode reviews show those ideas governing real seawater devices as well [9], so the classroom version scales honestly to the industrial one.\n\nFor small disinfectant units, the ledger sets the reporting standard. Hypochlorite remaining per kilowatt-hour, chlorine gas escaped, chlorate formed, scale accumulated and hydrogen ventilation belong on the same page. Brine softening or magnesium removal before electrolysis [11], periodic descaling, and headspace ventilation follow as maintenance consequences, not optional extras. Magnesium precipitate from electrochlorination can even be treated as a recoverable material [12], but only if it is measured rather than discovered as fouling. What is counted can be managed; what the caption omits still accumulates on the cathode.\n\nThe final verdict on the original claim is therefore negative, with a constructive replacement. Salty water electrolysis does not simply give chlorine and hydrogen in fixed ratio. It gives a coupled mixture whose proportions are set by selectivity, separation and hardness, all visible in one balanced ledger. The contribution of this article is that ledger, stated openly enough to be checked, challenged and reused with other coefficients. Future work should replace the invented fractions with measured faradaic splits and fate partitions for specific electrodes, following the selectivity framework of the chlor-alkali literature [1]. Until then, the honest caption stands: hypochlorite first, gases second, scale always.\n\nThe broader lesson is about captions for coupled systems generally. Whenever products react with each other, precipitate from the feed or compete for the same electrons, the headline equation is a partial account. A ledger that follows charge, atoms and fate fractions exposes the missing streams before they become scale, smell or hazard. Brine electrolysis is an unusually clear case because every missing stream is visible: bleach in the liquid, white solid on the cathode, gas in the headspace and chlorate in the analysis [12]. Teaching the ledger alongside the equation costs one extra diagram and returns a correct mental model. That model transfers directly to industrial chlor-alkali, electrochlorination and seawater splitting, where the same partitions are engineered rather than ignored [1]. The bucket, read correctly, was never hiding its products. It was displaying all of them at once, in liquid, solid and gas, waiting for a caption complete enough to name what the current had actually made during those two hours of operation."
+    }
+  ],
+  "slug": "hard-brine-electrolysis-cathode-scale-chlorine-hypochlorite-ledger-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: hard brine inventory and electrical operating point for the undivided cell.",
+      "rows": [
+        [
+          "Quantity",
+          "Stated value",
+          "Inventory in 10 L",
+          "Role in ledger"
+        ],
+        [
+          "Sodium chloride",
+          "35 g/L",
+          "350 g, about 5.99 mol",
+          "Chloride source"
+        ],
+        [
+          "Magnesium",
+          "1.20 g/L",
+          "12.0 g",
+          "Magnesium hydroxide scale"
+        ],
+        [
+          "Calcium",
+          "0.40 g/L",
+          "4.00 g",
+          "Calcium carbonate scale"
+        ],
+        [
+          "Bicarbonate alkalinity",
+          "2.3 mmol/L",
+          "0.023 mol",
+          "Carbonate supply"
+        ],
+        [
+          "Current and time",
+          "2.00 A for 2.00 h",
+          "14400 C",
+          "Charge ledger"
+        ],
+        [
+          "Cell voltage",
+          "4.50 V",
+          "18 Wh",
+          "Energy ledger"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; no brine, cell, gas or scale was measured."
+    },
+    {
+      "caption": "Declared invented scenario: chlorine and hydroxide fate partitions in the undivided cell.",
+      "rows": [
+        [
+          "Stream",
+          "Amount (mol)",
+          "Mass or concentration",
+          "Share"
+        ],
+        [
+          "Chlorine equivalents formed",
+          "0.0634",
+          "4.50 g as Cl2",
+          "85 percent of anode charge"
+        ],
+        [
+          "Hypochlorite remaining",
+          "0.0428",
+          "304 mg/L as Cl2",
+          "Main oxidant product"
+        ],
+        [
+          "Chlorine gas escaped",
+          "0.0127",
+          "0.90 g",
+          "20 percent of chlorine equivalents"
+        ],
+        [
+          "Chlorate formed",
+          "0.00159",
+          "0.13 g",
+          "Disproportionation loss"
+        ],
+        [
+          "Magnesium hydroxide scale",
+          "0.0162",
+          "0.95 g",
+          "Cathode deposit"
+        ],
+        [
+          "Calcium carbonate scale",
+          "0.0100",
+          "1.00 g",
+          "Cathode deposit"
+        ],
+        [
+          "Hydrogen produced",
+          "0.0746",
+          "1.67 L at standard conditions",
+          "Cathode gas"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; fate fractions are stated assumptions, not measurements."
+    },
+    {
+      "caption": "Declared invented scenario: undivided cell versus divided cell at the same charge, with claim grading.",
+      "rows": [
+        [
+          "Item",
+          "Undivided cell",
+          "Divided cell",
+          "Claim grade"
+        ],
+        [
+          "Main oxidant",
+          "Hypochlorite in solution",
+          "Chlorine gas collected",
+          "Forced by separation"
+        ],
+        [
+          "Alkali fate",
+          "Capture, scale, free hydroxide",
+          "Sodium hydroxide collected",
+          "Forced by separation"
+        ],
+        [
+          "Scale in 2 h",
+          "About 1.95 g total solids",
+          "Hardness still threatens cathode",
+          "Coefficient dependent"
+        ],
+        [
+          "Energy credit",
+          "5.65 kWh/kg hypochlorite remaining",
+          "4.00 kWh/kg chlorine equivalent",
+          "Coefficient dependent"
+        ],
+        [
+          "Two-gas caption",
+          "Fails on identity and ratio",
+          "Approximates collected products",
+          "Unsupported for undivided cell"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; comparison uses identical charge and faradaic split."
+    }
+  ],
+  "title": "One Bucket, Three Ledgers: Chlorine Capture, Hypochlorite Formation and Cathode Scale in Hard Brine Electrolysis"
+}
