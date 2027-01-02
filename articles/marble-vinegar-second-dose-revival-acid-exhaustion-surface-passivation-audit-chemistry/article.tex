@@ -1,0 +1,264 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-RVBJKmroDNiw
+% Published: 29 December 2026, 20:30 UTC (GMT) (2026-12-29T20:30:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Second Dose Revives the Fizz: A Marble and Vinegar Audit Separating Acid Exhaustion from Surface Passivation},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={marble vinegar, calcium carbonate dissolution, acetic acid exhaustion, surface passivation, revival ratio, carbon dioxide mass balance}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Second Dose Revives the Fizz: A Marble and Vinegar Audit Separating Acid Exhaustion from Surface Passivation\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 20:30 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT105 · Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A marble chip in vinegar can stop fizzing while solid carbonate still remains. The objective of this article is to audit that quiet endpoint quantitatively. The method uses a declared invented composite scenario with two equal vinegar doses. Each dose contains 40.0 mL of vinegar at 5.0 percent acetic acid by mass per volume. The marble chip weighs 2.500 g and is assumed to contain 96 percent calcium carbonate. Stoichiometry, carbon dioxide mass, gas volume, pH readings and revival rates are compared. The results show that the first dose can dissolve only 1.666 g of calcium carbonate. It therefore leaves about 0.734 g of carbonate available for a second dose. The invented second dose revives bubbling at 74 percent of the first peak rate. A passivated surface counterfactual revives at only 7 percent of that peak. This novel contribution separates acid exhaustion from surface passivation with one controlled comparison. The conclusion is therefore that silence after fizzing never proves complete dissolution. A fresh dose, a spent-liquor control and a mass balance should decide the interpretation.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} marble vinegar, calcium carbonate dissolution, acetic acid exhaustion, surface passivation, revival ratio, carbon dioxide mass balance}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-RVBJKmroDNiw} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/marble-vinegar-second-dose-revival-acid-exhaustion-surface-passivation-audit-chemistry/})\\[3pt]
+\textbf{Published:} 29 December 2026, 20:30 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Second Dose Revives the Fizz: A Marble and Vinegar Audit Separating Acid Exhaustion from Surface Passivation. Dragonfly Journal of Chemistry. Published 29 December 2026, 20:30 UTC (GMT). \texttt{Dragonfly-RVBJKmroDNiw}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A piece of marble placed in vinegar begins with a lively stream of bubbles. The bubbles slow down, become occasional, and finally seem to disappear. A student may then announce that the marble has dissolved completely. That announcement is unsafe when a pale solid still rests on the beaker bottom. The problem is that two very different chemical states can look equally quiet. In one state, the acetic acid has been consumed and carbonate remains. In another state, acid remains but the marble surface has become poorly reactive. The central question is how a simple second dose can separate those explanations \cite{ref1}\cite{ref2}.
+
+Marble is mainly calcite, a crystalline form of calcium carbonate. Vinegar contains acetic acid diluted in water, commonly near five percent. Their reaction produces calcium acetate, water and carbon dioxide gas. The visible fizz is carbon dioxide leaving the liquid as bubbles. Yet bubble visibility is not a direct measure of remaining solid. Gas can stay dissolved, escape slowly, or form bubbles too small to notice. A quiet beaker therefore records a rate below easy observation. It does not, by itself, record a completed reaction \cite{ref3}\cite{ref4}.
+
+This distinction matters beyond a kitchen demonstration with a marble offcut. Carbonate dissolution controls limestone weathering, cave formation and ocean alkalinity. It also matters when vinegar is used to descale kettles or clean stone. Adding more acid helps only when acid supply is the limiting factor. Repeated acid can damage a surface when the real limit lies elsewhere. A wrong diagnosis can waste reagent, prolong contact and deepen etching. The same error can make a classroom result appear more complete than it is. Quantitative auditing prevents appearance from replacing chemical accounting \cite{ref5}\cite{ref6}.
+
+The objective of this article is to build that audit from first principles. A declared invented composite scenario supplies every mass, volume and rate. No marble was weighed and no vinegar was poured for this analysis. The first dose is deliberately too small to dissolve all carbonate present. The second dose is identical in volume and stated acid concentration. Revival after the second dose is compared with a passivated counterfactual. Controls using spent liquor and fresh solid complete the logical design. This contribution is novel because the endpoint itself becomes the measured object.
+
+The audit asks four connected questions about the quiet marble. How much calcium carbonate can the first vinegar dose dissolve at most? How much carbonate should remain when bubbling becomes hard to see? How strongly should bubbling revive if acid exhaustion caused the silence? How weak should revival be if a surface layer blocks reaction? Each question receives a numerical answer rather than a verbal impression. Uncertainty in purity, vinegar strength and retained gas is then tested. The aim is a decision rule that students and cleaners can reuse.
+
+Three terms need precise meanings before any calculation begins. Acid exhaustion means that too little reactive acetic acid remains available. It does not require every acetic acid molecule to have vanished. Surface passivation means that a coating, depleted layer or blocked site slows attack. Passivation is used here as a functional label, not one specific mineral film. Revival means a renewed gas rate after fresh vinegar reaches the same chip. These definitions keep mechanism separate from the observable response \cite{ref7}\cite{ref8}.
+
+The article follows a deliberately narrow path through a broad literature. Calcite kinetics explains why pH, transport and surface area alter rates. Acetic acid studies explain why weak acids behave differently from strong acids. Calcium acetate production studies confirm the soluble product of carbonate attack. Recent single-particle work warns against treating every surface as identical. Those sources support the audit without pretending that the scenario was measured. The invented numbers remain teaching constructions throughout the article \cite{ref9}\cite{ref10}.
+
+A reader who only wants the verdict can use one sentence. If fresh vinegar revives strong fizzing on the same chip, acid was limiting. If fresh vinegar stays almost silent, surface or solid composition needs investigation. The rest of the article proves why that sentence is chemically justified. It also shows where the sentence can fail under poor controls. Temperature, stirring, chip size and vinegar strength must stay comparable. Otherwise, revival may reflect changed conditions rather than renewed acid supply \cite{ref11}\cite{ref12}.
+
+\section{Theoretical Background}
+Calcium carbonate dissolution begins at an interface, not throughout the solid. Water, protons and dissolved carbon dioxide interact with surface carbonate sites. Calcium ions leave the lattice while carbonate species enter solution. In acid, carbonate is protonated toward bicarbonate and carbonic acid. Carbonic acid then decomposes into water and carbon dioxide. The overall vinegar reaction consumes two acetic acid molecules per carbonate unit. That two-to-one ratio is the stoichiometric backbone of this audit \cite{ref1}\cite{ref2}.
+
+Acetic acid is weak, so only part of it is dissociated initially. Undissociated molecules nevertheless act as a reservoir of reactive protons. As carbonate consumes protons, more acetic acid dissociates to replace them. Total acetic acid therefore matters more than the initial free proton count. A pH reading near 2.4 does not reveal the whole acid inventory. Titratable acidity, often expressed as percent acetic acid, gives the needed capacity. Confusing pH with capacity is one route to a false endpoint \cite{ref3}\cite{ref4}.
+
+Blinkova and Eliseev studied calcium carbonate discs in acetic acid solutions. Their white marble discs dissolved faster as acid concentration increased. The rate also depended on rotation, showing an important transport contribution. Carbon dioxide evolution added diffusion hindrance near the reacting surface. Those findings fit a vinegar beaker where bubbles stir and shield simultaneously. A bubble curtain can refresh liquid in one place and block another. Rate observations therefore need geometry and agitation held reasonably constant \cite{ref1}.
+
+Plummer, Wigley and Parkhurst formulated calcite dissolution across pH regimes. Their mechanism included proton attack, carbonic acid attack and water reaction. Backward precipitation terms became important near equilibrium with calcite. The model remains a reference because it links surface chemistry with solution composition. Vinegar begins far from calcite equilibrium, so forward dissolution dominates. As acid is consumed and calcium acetate accumulates, driving force falls. Silence can thus emerge gradually rather than at one sharp instant \cite{ref2}.
+
+Morse, Arvidson and Luttge reviewed carbonate formation and dissolution broadly. They emphasized surface area, saturation state, inhibitors and crystal defects. A marble chip is not a uniform mathematical plane with one reactivity. Grain boundaries, scratches and impurity inclusions create faster local pathways. Other patches may react slowly because their sites are less accessible. Average mass loss can hide this spatial unevenness for a long time. A second dose samples the surviving surface, not the original one \cite{ref3}.
+
+Batchelor-McAuley and coauthors revisited calcium carbonate dissolution kinetics and mechanism. Their review stressed mass transport as a frequently underestimated control. Ions must leave the interface while reactive species arrive from bulk liquid. A stagnant layer can therefore throttle an intrinsically fast surface reaction. Stirring or bubble motion thins that layer and raises observed rate. Conversely, settling bubbles and viscous films can lower transport. Revival tests must not secretly change stirring between doses \cite{ref4}.
+
+Fan and coauthors measured dissolution at the single calcite particle scale. They found control by diffusion away from a locally saturated surface. That result cautions against reading rate as pure surface chemistry alone. In vinegar, proton delivery and calcium removal both cross a boundary layer. Fresh acid changes bulk concentration and therefore the transport gradient. A strong revival can reflect restored gradient as well as restored inventory. Both effects still point away from an impermeable passivating skin \cite{ref5}.
+
+Sjöberg and Rickard used rotating discs to separate transport from surface control. At low pH, calcite dissolution approached proportionality to proton concentration. At higher pH, the dependence weakened and mixed kinetics appeared. Their transition depended on hydrodynamics and the diffusion boundary layer. A vinegar system crosses a related transition as acid is consumed. Early fizzing is vigorous because proton supply is comparatively plentiful. Late fizzing fades as bulk acidity and interfacial gradients collapse \cite{ref6}.
+
+Chou, Garrels and Wollast compared dissolution mechanisms among carbonate minerals. Simple carbonates shared elementary steps despite different cations in the lattice. Dolomite behaved less simply, especially under acidic conditions. Marble may contain dolomitic zones or magnesium-bearing calcite in some samples. Such heterogeneity can leave a residue that reacts more slowly. The audit therefore treats purity and mineralogy as explicit assumptions. A silent residue is not automatically pure unreacted calcite \cite{ref7}.
+
+Horta, Monte and Leal-Filho examined calcite dissolution before oleate flotation. Dissolution changed calcium availability and therefore the response to collector. Their work shows that origin and genesis alter calcite behavior. Two chips with equal mass can present different reactive surfaces. Surface history matters after the first acid exposure as well. Etching can roughen a chip and increase area for the second dose. Alternatively, smoothing and impurity exposure can reduce active sites \cite{ref8}.
+
+Calcium acetate is soluble, so the main product should not coat marble thickly. Dumitru and coauthors produced calcium acetate from gastropod shells with acetic acid. Their Raman monitoring followed demineralization and product formation over time. Shell carbonate and marble carbonate differ in structure and organic content. Still, both reactions convert insoluble carbonate into soluble acetate. A persistent barrier would need another explanation, such as insoluble impurities. Silica, clay or iron-rich residues could remain as a fragile skeleton \cite{ref9}.
+
+Seesanong and coauthors converted cockle shell carbonate into calcium acetate. They varied acetic acid concentration and obtained high product yield. Their process used powdered shell, which exposes far more area than marble. Powder results cannot be transferred directly to a compact chip. They do confirm that acetate formation can proceed toward high conversion. Enough acid and accessible carbonate remain the decisive requirements. A compact chip mainly changes time scale and transport geometry \cite{ref10}.
+
+Yang and coauthors showed that solubility product controls calcite dissolution rate. Diffusion from a saturated interfacial layer set the maximum ion flux. Ion pairing changed the effective concentrations near the surface. Calcium acetate accumulation can likewise alter activities in spent vinegar. The second dose dilutes calcium and acetate while adding acetic acid. That combined change restores undersaturation at the marble interface. Revival therefore tests the whole spent-liquor environment, not protons alone \cite{ref11}.
+
+Arvidson and coauthors demonstrated magnesium inhibition of calcite dissolution kinetics. Dissolved magnesium affected step geometry and surface retreat patterns. Inhibition depended strongly on carbonate buffering and solution composition. Marble impurities or hard water could introduce small amounts of magnesium. Such inhibition is chemically plausible but should not be assumed casually. A weak revival invites tests for inhibitors and insoluble residue. It does not prove magnesium passivation without compositional evidence \cite{ref12}.
+
+The theoretical picture yields two competing predictions for a second dose. Under acid exhaustion, fresh vinegar should restore a substantial gas rate. The revived rate need not equal the first peak exactly. Surface area, temperature and bubble coverage will have changed somewhat. Under strong passivation, fresh vinegar should produce only weak bubbling. Crushing or abrading the chip should then expose reactive interior carbonate. That contrast makes the second dose a discriminating experiment \cite{ref1}\cite{ref5}.
+
+\section{Approach}
+The approach uses a declared invented composite scenario, not laboratory data. Every input is stated before it is used in any calculation. The marble chip has an invented mass of exactly 2.500 g. Its calcium carbonate content is assumed to be 96 percent by mass. The remaining 4 percent is treated as non-carbonate impurity. Each vinegar dose has an invented volume of 40.0 mL. Vinegar strength is 5.0 percent acetic acid as grams per 100 mL. Temperature is fixed at 25 degrees Celsius for gas calculations.
+
+Step one converts marble mass into carbonate amount of substance. The carbonate mass is 2.500 multiplied by 0.96, giving 2.400 g. Dividing by 100.09 g per mole gives 23.98 millimoles of calcium carbonate. This is the maximum carbonate inventory available to both doses. Impurities are not allowed to generate carbon dioxide in the base case. Sensitivity cases later relax purity between 90 and 99 percent. Those cases test whether the verdict depends on one fragile assumption \cite{ref2}\cite{ref3}.
+
+Step two converts vinegar volume into acetic acid amount. Forty millilitres at 5.0 g per 100 mL contain 2.00 g acid. Dividing by 60.052 g per mole gives 33.30 millimoles of acetic acid. The reaction needs two acid molecules for each carbonate unit. One dose can therefore dissolve at most 16.65 millimoles of carbonate. That amount corresponds to 1.666 g of pure calcium carbonate. The first dose is acid-limiting by design, not by accident \cite{ref1}\cite{ref9}.
+
+Step three predicts the residue after complete use of dose one. Initial carbonate is 23.98 millimoles and dose one removes 16.65. The difference is 7.33 millimoles of calcium carbonate remaining. Its mass is 0.734 g, before adding the 0.100 g impurity. A dried residue near 0.834 g would match the base scenario. Wet residue would weigh more because liquor clings to rough surfaces. Drying can also deposit calcium acetate from retained solution. Residue mass is supporting evidence, not the primary verdict \cite{ref10}.
+
+Step four predicts carbon dioxide from each dose separately. Dose one forms 16.65 millimoles of carbon dioxide at full acid use. Multiplying by 44.01 g per mole gives 0.733 g of gas. At 25 degrees and one atmosphere, the ideal volume is 0.407 L. Dose two needs only 14.66 millimoles of acid for remaining carbonate. It forms 7.33 millimoles, or 0.323 g, of carbon dioxide. Its ideal gas volume is 0.179 L under the same conditions \cite{ref4}\cite{ref11}.
+
+Step five defines invented observations that a real audit would record. The first peak mass-loss rate is set at 42 mg per minute. The quiet plateau before dose two is set at 1 mg per minute. Observed first-dose mass loss is 0.71 g, slightly below theory. The shortfall represents dissolved gas, retained bubbles and evaporation uncertainty. The second peak rate is set at 31 mg per minute. Observed second-dose mass loss is 0.31 g over the full period. These values are composite teaching data, declared as invented here.
+
+Step six defines the revival ratio as second peak divided by first peak. The base ratio is 31 divided by 42, or 0.74. A ratio above 0.30 is classified as strong revival for this audit. A ratio below 0.15 is classified as weak revival. Values between those limits require controls before interpretation. The thresholds are decision criteria for the scenario, not universal constants. They separate order-of-magnitude behavior while allowing surface change. Any real application should calibrate thresholds with replicate chips \cite{ref5}\cite{ref6}.
+
+The passivated counterfactual keeps every input except surface accessibility. Fresh vinegar reaches the chip, but only 7 percent of peak rate returns. Its second peak is therefore about 3 mg per minute. Gas production nearly stops despite abundant acid in the beaker. A crushed fragment from the same chip is then imagined separately. Crushing exposes interior carbonate and restores vigorous bubbling in fresh vinegar. That contrast identifies accessibility, rather than acid inventory, as limiting. The counterfactual is a logic test, not a claimed observation \cite{ref7}\cite{ref12}.
+
+Two controls protect the interpretation from spent-liquor effects. In control A, spent liquor is poured onto a fresh marble chip. Weak bubbling there supports acid exhaustion in the spent liquid. In control B, the original chip is rinsed and given fresh vinegar. Strong bubbling there shows that its surface remained accessible. Rinsing must be brief and identical across compared chips. Long soaking could remove a fragile coating and change the answer. Control order should be recorded before results are interpreted \cite{ref8}\cite{ref11}.
+
+Selection criteria for a real version would exclude cracked or coated chips. Sample chips should come from one marble block with similar dimensions. Data collection should include mass, temperature, pH and timed gas rate. Source vinegar should be titrated rather than trusted from its label. Inclusion requires a quiet plateau lasting at least ten minutes. Exclusion applies if the chip breaks or the beaker is disturbed. This protocol language makes the invented audit convertible into an experiment.
+
+Analysis compares four quantities for each dose and control. They are acid capacity, carbonate inventory, carbon dioxide yield and peak rate. A result is internally consistent only if all four tell one story. For example, strong revival with no predicted residue would signal error. Weak revival with abundant acid would signal surface or mineralogical limits. The method therefore uses triangulation rather than one dramatic bubble display. Compare, review and recalculate are explicit steps in the procedure. No conclusion rests on pH alone or appearance alone \cite{ref3}\cite{ref4}.
+
+Uncertainty analysis varies purity, vinegar strength and dose volume. Purity from 90 to 99 percent changes initial carbonate inventory. Vinegar from 4.5 to 5.5 percent changes acid capacity proportionally. Volume error of 1 mL changes capacity by 2.5 percent. Temperature changes gas volume but not stoichiometric carbon dioxide mass. Retained dissolved carbon dioxide lowers early mass loss. None of these uncertainties should erase a strong revival signal. They can, however, move borderline ratios across the decision band.
+
+\section{Development and Discussion}
+The first result is a simple inequality with large interpretive force. Dose one can dissolve 1.666 g of calcium carbonate at most. The chip contains 2.400 g of calcium carbonate in the base case. Complete dissolution during dose one is therefore stoichiometrically impossible. Silence near the end of dose one cannot mean that carbonate vanished. It must reflect exhausted acid, slow transport, surface change, or observation limits. The mass balance narrows the possibilities before any bubble is counted \cite{ref1}\cite{ref2}.
+
+The predicted residue makes that inequality visible in grams. About 0.734 g of calcium carbonate should survive dose one. Another 0.100 g of impurity should also remain in the beaker. A residue near 0.834 g after careful drying would support the scenario. Students often ignore residue because it looks dull beside the fizz. Yet the residue is exactly where the unreacted carbonate inventory sits. Weighing it converts a visual argument into a material balance \cite{ref3}.
+
+Carbon dioxide yield gives a second independent check on dose one. Full acid use should release 0.733 g of carbon dioxide. The invented observed loss is 0.71 g, or 97 percent of theory. That small deficit is plausible for dissolved and retained gas. It is far too small to suggest that reaction stopped halfway. If only half the acid had reacted, mass loss would be near 0.37 g. The observed value therefore supports near-exhaustion of the first dose. Evaporation would bias loss upward, so blanks remain important \cite{ref4}\cite{ref11}.
+
+Gas volume translates the same result into a classroom-friendly scale. Dose one should generate about 407 mL of carbon dioxide. That is roughly forty times a 10 mL syringe barrel. Dose two should generate about 179 mL from remaining carbonate. Total gas from both doses is about 586 mL. These volumes explain why bubbling can look dramatic for a small chip. They also show why the second dose should not be silent. A remaining 179 mL of potential gas is chemically substantial \cite{ref5}.
+
+The invented pH path is consistent with acid consumption and buffering. Fresh vinegar begins near pH 2.4 in the scenario. Spent liquor rises to about pH 5.1 as acetate accumulates. That rise does not mean the liquid became alkaline or harmless. It means free acidity fell while calcium acetate became concentrated. Adding dose two drops pH back toward 2.6 at mixing. Final pH rises again toward 4.6 after carbonate consumption. pH supports the story but cannot replace titratable acidity \cite{ref6}\cite{ref9}.
+
+Revival rate is the decisive behavioral evidence in the base scenario. The second peak reaches 31 mg per minute after fresh vinegar. That is 74 percent of the first peak at 42 mg per minute. Such recovery is incompatible with a strongly sealed surface. It is fully compatible with renewed acid and a still-accessible chip. The lower second peak is expected because less carbonate remains. Surface smoothing and acetate dilution effects can also reduce rate. Strong revival therefore identifies acid exhaustion as the main limit \cite{ref1}\cite{ref5}.
+
+The passivated counterfactual produces a sharply different fingerprint. Its second peak is only 3 mg per minute despite fresh acid. The revival ratio is 0.07, below the weak-revival threshold. Acid capacity remains abundant, so inventory cannot explain the silence. Attention shifts to coatings, impurity skeletons, dolomitic zones or inhibitors. Crushing a fragment should restore fizz if interior carbonate is accessible. Without that test, passivation remains a label rather than a mechanism \cite{ref7}\cite{ref12}.
+
+Control A separates spent liquor from the original chip surface. Pouring spent liquor onto fresh marble should give weak bubbling. That result would show that the liquid itself lacks reactive capacity. If spent liquor fizzed strongly on fresh marble, exhaustion would be doubtful. The original chip might instead have become inaccessible during dose one. Control A therefore prevents a one-beaker story from becoming circular. It asks whether silence travels with the liquid or the solid \cite{ref8}.
+
+Control B asks the complementary question about the original surface. Rinsing the chip and adding fresh vinegar should revive bubbling strongly. In the base scenario, that is exactly the second-dose result. A weak result after rinsing would weaken the exhaustion explanation. It would suggest that dose one changed the surface unfavorably. Rinsing also removes acetate-rich liquor from pores and crevices. The control thus distinguishes bulk exhaustion from local interfacial saturation \cite{ref11}.
+
+Sensitivity analysis shows that the base verdict is robust. At 90 percent purity, carbonate inventory falls to 2.250 g. Dose one still dissolves only 1.666 g, leaving 0.584 g carbonate. At 99 percent purity, remaining carbonate rises to 0.809 g. Across that purity range, a substantial residue always remains. The second dose always has carbonate available to attack. Purity uncertainty changes residue size, not the qualitative diagnosis \cite{ref2}\cite{ref3}.
+
+Vinegar strength uncertainty also fails to overturn the conclusion. At 4.5 percent, dose one capacity falls to 1.500 g carbonate. Remaining carbonate then rises to 0.900 g in the base chip. At 5.5 percent, capacity rises to 1.833 g carbonate. Remaining carbonate still equals 0.567 g after dose one. Even strong household vinegar cannot finish the chip in one dose. A second dose should therefore revive bubbling if surface access persists \cite{ref1}\cite{ref10}.
+
+Volume error has a smaller effect than label strength error. A 39 mL dose dissolves about 1.625 g of carbonate. A 41 mL dose dissolves about 1.708 g of carbonate. The residue changes by only about 0.04 g either way. Ordinary measuring-cylinder error cannot explain complete disappearance. It also cannot explain a revival ratio falling from 0.74 to 0.07. Large behavioral differences require chemical or surface explanations. Small volumetric errors should not be inflated into mechanisms \cite{ref4}.
+
+Temperature affects rate more than stoichiometric capacity. Warmer vinegar generally reacts faster and releases gas more readily. Colder vinegar can look quiet while acid and carbonate both remain. A second dose poured warm after a cold first dose may revive misleadingly. The audit therefore fixes temperature at 25 degrees for comparisons. Real work should record temperature at each dose and control. Rate ratios are meaningful only under matched thermal conditions \cite{ref6}.
+
+Stirring creates a similar risk of false interpretation. Agitation thins boundary layers and detaches shielding bubbles. A stirred second dose can fizz more than an unstirred first dose. That revival might reflect transport rather than fresh acid alone. The protocol therefore keeps agitation absent or identical throughout. Fan and coauthors show why transport cannot be treated as noise. In interfacial chemistry, transport is part of the mechanism \cite{ref5}.
+
+Chip geometry changes both area and the meaning of peak rate. A thin flake exposes more area per gram than a compact cube. Etching can increase roughness while total mass declines. Peak rate may stay high even as carbonate inventory shrinks. Conversely, rounding can remove sharp, highly reactive edges first. Revival ratio should therefore be read with residue mass and yield. No single rate number carries the whole diagnosis \cite{ref3}\cite{ref8}.
+
+Acetate accumulation deserves attention because product is not inert. Calcium acetate raises ionic strength and can pair with calcium ions. Acetate also buffers the liquid as acetic acid is consumed. Dilution by dose two lowers acetate concentration while adding acid. Both changes increase the driving force for further dissolution. Yang and coauthors show how interfacial saturation controls ion flux. Revival is thus a combined acid, dilution and transport response \cite{ref11}.
+
+Magnesium inhibition offers a plausible weak-revival mechanism in some marbles. Arvidson and coauthors found strong effects under carbonate-buffered conditions. A dolomitic marble could release magnesium as dissolution proceeds. That magnesium might then slow retreat of remaining calcite steps. The base scenario does not need this mechanism because revival is strong. Invoking it without magnesium analysis would be speculative. Weak revival should trigger compositional tests, not instant naming \cite{ref12}.
+
+Insoluble impurity skeletons can mimic passivation in a subtler way. Silicate grains may remain after surrounding calcite dissolves away. The residue can keep the chip outline while losing reactive carbonate. Fresh vinegar then finds little carbonate at the outer surface. Crushing may still expose carbonate trapped inside the skeleton. Residue analysis would show high non-carbonate content in that case. Shape retention alone never proves that marble remains unreacted \cite{ref7}.
+
+The decision rule can now be stated with its evidence attached. Strong revival above 0.30, plus predicted residue, indicates acid exhaustion. Weak revival below 0.15, plus abundant acid, indicates surface limitation. Intermediate revival requires spent-liquor and fresh-solid controls. Mass loss should match carbon dioxide theory within stated uncertainty. pH should move in the expected direction at each dose. When those checks agree, the endpoint interpretation is secure \cite{ref1}\cite{ref9}.
+
+For cleaning practice, the rule prevents two opposite mistakes. If acid is exhausted, another measured dose is chemically rational. If surface is passivated, more vinegar may only prolong exposure. Mechanical removal, different chemistry or professional assessment may be safer. Marble is especially vulnerable because acid etching dulls polished surfaces. The audit therefore protects both reaction efficiency and the object itself. Diagnosis should precede repeated treatment on valuable stone \cite{ref10}.
+
+For teaching, the second dose turns a familiar fizz into inquiry. Students predict residue before seeing whether bubbling revives. They calculate acid capacity instead of trusting disappearance. They also learn that weak acids have hidden proton reserves. Controls show how to separate liquid exhaustion from solid accessibility. The lesson connects stoichiometry, kinetics, transport and experimental design. Few demonstrations integrate those ideas with such simple materials \cite{ref2}\cite{ref4}.
+
+Limitations remain clear and should not be hidden by tidy numbers. The scenario is invented, so its rates prove logic rather than nature. Real marble varies in purity, grain size, porosity and impurity content. Real vinegar varies in strength and may contain other organic acids. Bubble observation is subjective unless mass or gas volume is recorded. Thresholds of 0.30 and 0.15 need empirical calibration. The audit is a framework awaiting measured replication, not a field result.
+
+Future work could replace invented rates with replicated chip experiments. Each chip would receive two matched doses under recorded temperature. Mass loss, gas volume, pH and titratable acidity would be tracked. Residue would be dried, weighed and analyzed for carbonate content. Crushed-fragment tests would probe inaccessible interior carbonate. Such data would calibrate revival thresholds across marble types. Until then, declared composite values must not be quoted as observations.
+
+A final numerical contrast summarizes why the second dose is informative. Before dose two, the beaker contains abundant solid but little reactive acid. After dose two, it contains abundant acid and a known carbonate residue. The only deliberate change is renewed chemical capacity at the interface. Temperature, chip identity, dose volume and vinegar strength stay matched. A jump from 1 to 31 mg per minute therefore has a clear cause. A jump only to 3 mg per minute would demand a different cause. Controlled contrast, not bubble drama, gives the audit its evidentiary force \cite{ref5}\cite{ref6}.
+
+\section{Conclusion}
+The quiet marble problem began with an ambiguous visual endpoint. Bubbling stopped while solid remained in the invented composite scenario. The objective was to separate acid exhaustion from surface passivation. The method compared two equal vinegar doses on one marble chip. Stoichiometry showed that dose one could dissolve only 1.666 g carbonate. The chip contained 2.400 g carbonate, leaving 0.734 g for dose two. That single inequality already refuted complete dissolution after dose one \cite{ref1}\cite{ref2}.
+
+The results show a coherent acid-exhaustion fingerprint across several measures. First-dose carbon dioxide loss reached 0.71 g against 0.733 g theory. Second-dose bubbling revived at 74 percent of the first peak rate. The passivated counterfactual revived at only 7 percent of peak. Spent-liquor and rinsed-chip controls would locate silence in the liquid. Sensitivity tests preserved residue across purity and vinegar-strength ranges. Together, those checks make the interpretation stronger than appearance alone \cite{ref4}\cite{ref5}.
+
+This contribution is novel because it audits the endpoint itself. It extends ordinary marble-and-vinegar stoichiometry into a decision procedure. A new framework links acid capacity, residue, gas yield and revival ratio. The framework also states when evidence remains intermediate or ambiguous. Weak revival redirects attention toward coatings, impurities, dolomite or inhibitors. Strong revival justifies another dose when further dissolution is desired. The same logic protects polished marble from needless repeated acid exposure \cite{ref7}\cite{ref12}.
+
+The conclusion is therefore practical as well as chemical. Silence after fizzing never proves that carbonate has disappeared. Fresh vinegar should be treated as a diagnostic dose, not merely more reagent. Its revival strength, read against mass balance, identifies the limiting factor. Controls should decide borderline cases before stronger treatment begins. Declared invented data can teach that logic without masquerading as measurement. Real replication should now calibrate the thresholds on characterized marble chips.
+
+A concise checklist can carry the audit into a classroom or workshop. First, estimate carbonate inventory from chip mass and stated purity. Second, calculate acid capacity from vinegar volume and titratable strength. Third, predict residue and carbon dioxide before adding any liquid. Fourth, record the quiet plateau instead of declaring completion by sight. Fifth, add an identical fresh dose under matched temperature and agitation. Sixth, compare revival ratio with residue and gas-yield evidence. Seventh, run spent-liquor and rinsed-chip controls for intermediate ratios. That sequence turns a familiar demonstration into a defensible chemical decision \cite{ref3}\cite{ref6}.
+
+The checklist also clarifies what each possible outcome should trigger next. Strong revival means that measured additional acid can continue dissolution. Weak revival means that surface access or residue composition deserves priority. Intermediate revival means that transport, temperature or geometry may be confounding. A residue far above prediction suggests incomplete acid use or low purity. A residue far below prediction suggests higher purity or stronger vinegar. Gas loss far below theory suggests retention, leakage or premature stopping. Each mismatch points to a specific check rather than vague doubt \cite{ref8}\cite{ref11}.
+
+Those distinctions matter because marble is both a chemical and a material. Dissolving a chip for teaching is different from cleaning a countertop. On a countertop, every extra acid minute can deepen a dull etched patch. A diagnostic drop in an inconspicuous place is safer than flooding the stain. If that drop revives fizzing, acid was probably exhausted locally. If it stays quiet, residue may be non-carbonate or surface-bound. Professional stone care should decide treatment when appearance has monetary value. Chemistry informs that decision without replacing conservation judgment \cite{ref9}\cite{ref10}.
+
+That calibration should report chip source, dimensions, purity and surface preparation. It should also report vinegar titration, temperature, agitation and gas-measurement method. With those details, revival ratios can be compared across classrooms and laboratories. Without them, even honest measurements may not travel beyond one beaker \cite{ref3}\cite{ref8}.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented marble and vinegar inputs with stoichiometric capacities. Source: Declared invented composite scenario computed in this article; no marble or vinegar was measured.}\begin{tabularx}{\linewidth}{>{\hsize=0.921\hsize\raggedright\arraybackslash}X>{\hsize=1.063\hsize\raggedright\arraybackslash}X>{\hsize=1.170\hsize\raggedright\arraybackslash}X>{\hsize=0.846\hsize\raggedright\arraybackslash}X}\toprule Quantity & Declared value & Derived amount & Reading \\ Marble chip & 2.500 g at 96 percent CaCO3 & 2.400 g = 23.98 mmol CaCO3 & Carbonate inventory \\ Vinegar dose & 40.0 mL at 5.0 g per 100 mL & 2.00 g = 33.30 mmol acetic acid & Acid inventory \\ Dose one capacity & 2 acid per carbonate & 16.65 mmol = 1.666 g CaCO3 & Acid limiting \\ Residue after dose one & 23.98 - 16.65 mmol & 7.33 mmol = 0.734 g CaCO3 & Carbonate remains \\ Dose two need & 2 x 7.33 mmol acid & 14.66 mmol acid required & Acid in excess \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Revival audit comparing acid exhaustion with a passivated counterfactual. Source: Declared invented composite rates created for this audit; no experiment was performed.}\begin{tabularx}{\linewidth}{>{\hsize=0.971\hsize\raggedright\arraybackslash}X>{\hsize=0.941\hsize\raggedright\arraybackslash}X>{\hsize=0.865\hsize\raggedright\arraybackslash}X>{\hsize=1.223\hsize\raggedright\arraybackslash}X}\toprule Case & Peak rate (mg per min) & Revival ratio & Interpretation \\ First dose & 42 & 1.00 by definition & Fresh acid on fresh chip \\ Quiet plateau & 1 & 0.02 of first peak & Endpoint ambiguity \\ Second dose, base case & 31 & 0.74 & Strong revival: acid exhaustion \\ Second dose, passivated & 3 & 0.07 & Weak revival: surface limitation \\ Decision band & Ratio 0.15 to 0.30 & Intermediate & Controls required \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Overall reaction: CaCO3 + 2 CH3COOH -> Ca(CH3COO)2 + H2O + CO2\end{equation}
+\begin{equation}Carbonate inventory: 2.500 g x 0.96 / 100.09 g per mol = 23.98 mmol CaCO3\end{equation}
+\begin{equation}Acid per dose: 40.0 mL x 5.0 g per 100 mL / 60.052 g per mol = 33.30 mmol acetic acid\end{equation}
+\begin{equation}Dose one capacity: 33.30 / 2 = 16.65 mmol CaCO3 = 1.666 g; residue = 23.98 - 16.65 = 7.33 mmol = 0.734 g\end{equation}
+\begin{equation}Carbon dioxide: dose one 16.65 mmol x 44.01 = 0.733 g and 0.407 L at 25 C; dose two 7.33 mmol x 44.01 = 0.323 g and 0.179 L\end{equation}
+\begin{equation}Revival ratio: base case 31 / 42 = 0.74; passivated counterfactual 3 / 42 = 0.07\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; all marble, vinegar, pH, rate and residue values are invented declared composite teaching constructions, and no experiment was performed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Blinkova, E. V.; Eliseev, E. I. (2005). Dissolution of Calcium Carbonate in Aqueous Solutions of Acetic Acid. \textit{Russian Journal of Applied Chemistry, Springer}. \url{https://www.lookchem.com/FreePDFArticle_62-54-4_7035073.htm}
+\bibitem{ref2} Plummer, L. N.; Wigley, T. M. L.; Parkhurst, D. L. (1978). The Kinetics of Calcite Dissolution in CO2-Water Systems at 5 Degrees to 60 Degrees C and 0.0 to 1.0 atm CO2. \textit{American Journal of Science}. \url{https://doi.org/10.2475/ajs.278.2.179}
+\bibitem{ref3} Morse, J. W.; Arvidson, R. S.; Luttge, A. (2007). Calcium Carbonate Formation and Dissolution. \textit{Chemical Reviews, ACS Publications}. \url{https://doi.org/10.1021/cr050358j}
+\bibitem{ref4} Batchelor-McAuley, C.; Yang, M.; Rickaby, R. E. M.; Compton, R. G. (2022). Calcium Carbonate Dissolution from the Laboratory to the Ocean: Kinetics and Mechanism. \textit{Chemistry - A European Journal, Wiley}. \url{https://doi.org/10.1002/chem.202202290}
+\bibitem{ref5} Fan, X.; Batchelor-McAuley, C.; Yang, M.; Compton, R. G. (2022). Single Calcite Particle Dissolution Kinetics: Revealing the Influence of Mass Transport. \textit{ACS Measurement Science Au, ACS Publications}. \url{https://doi.org/10.1021/acsmeasuresciau.2c00025}
+\bibitem{ref6} Sjoberg, E. L.; Rickard, D. T. (1984). Calcite Dissolution Kinetics: Surface Speciation and the Origin of the Variable pH Dependence. \textit{Chemical Geology, Elsevier}. \url{https://www.sciencedirect.com/science/article/abs/pii/0009254184900093}
+\bibitem{ref7} Chou, L.; Garrels, R. M.; Wollast, R. (1989). Comparative Study of the Kinetics and Mechanisms of Dissolution of Carbonate Minerals. \textit{Chemical Geology, Elsevier}. \url{https://doi.org/10.1016/0009-2541(89)90063-6}
+\bibitem{ref8} Horta, D. G.; Monte, M. B. M.; Leal-Filho, L. S. (2017). Effect of Dissolution Kinetics on Flotation Response of Calcite with Oleate. \textit{Brazilian Journal of Chemical Engineering, SciELO}. \url{https://doi.org/10.1590/0104-6632.20170344s20150779}
+\bibitem{ref9} Dumitru, D.-A.; Poplacean, I.-C.; Maskaric, K.; Tamas, T.; Barbu-Tudoran, L.; Cinta Pinzaru, S. (2024). Calcium Acetate Drug Produced from Rapana venosa Invasive Gastropod Shells: Green Process Control Assisted by Raman Technology. \textit{ACS Omega, ACS Publications}. \url{https://doi.org/10.1021/acsomega.4c04138}
+\bibitem{ref10} Seesanong, S.; Seangarun, C.; Boonchom, B.; Ohpasee, N.; Laohavisuti, N.; Boonmee, W.; Rungrojchaipon, P. (2024). Green Ca-Source of Cockle Shells Converted to Calcium Acetate for Environmental Sustainability. \textit{Heliyon, Elsevier}. \url{https://doi.org/10.1016/j.heliyon.2024.e32153}
+\bibitem{ref11} Yang, M.; Tan, L.; Batchelor-McAuley, C.; Compton, R. G. (2024). The Solubility Product Controls the Rate of Calcite Dissolution in Pure Water and Seawater. \textit{Chemical Science, Royal Society of Chemistry}. \url{https://doi.org/10.1039/D3SC04063A}
+\bibitem{ref12} Arvidson, R. S.; Collier, M.; Davis, K. J.; Vinson, M. D.; Amonette, J. E.; Luttge, A. (2006). Magnesium Inhibition of Calcite Dissolution Kinetics. \textit{Geochimica et Cosmochimica Acta, Elsevier}. \url{https://doi.org/10.1016/j.gca.2005.10.005}
+\end{thebibliography}
+\end{document}
