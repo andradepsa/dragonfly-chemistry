@@ -1,0 +1,270 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Chemistry (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-41ICbDfcilT2
+% Published: 29 December 2026, 17:58 UTC (GMT) (2026-12-29T17:58:42Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF CHEMISTRY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Chemistry \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The First Rain Takes the Potassium: A Soluble-Carbonate Leaching and Alkalinity Retention Audit of Burn Ash on Acid Farm Soil},pdfauthor={Dragonfly Journal of Chemistry},
+  pdfsubject={Dragonfly Journal of Chemistry},pdfkeywords={wood ash, potassium leaching, soil acidity, alkalinity retention, first rain, calcium carbonate equivalent}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF CHEMISTRY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The First Rain Takes the Potassium: A Soluble-Carbonate Leaching and Alkalinity Retention Audit of Burn Ash on Acid Farm Soil\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 17:58 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CNT203 · Chemistry\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Burn ash spread on an acid farm soil can look like one amendment with one effect. The objective of this article is to audit how the first rain separates that effect into a soluble potassium loss and a retained alkalinity reserve. The method is a declared invented composite scenario, not a field trial. Two tonnes of dry ash per hectare contain 700 kilograms of calcium carbonate, 120 kilograms of potassium carbonate and 80 kilograms of magnesium carbonate. Their combined neutralising capacity equals about 882 kilograms of calcium carbonate equivalent. The results show a sharp partition during a 25 millimetre rain. Under the stated mobilisation and drainage fractions, 19.0 of the initial 67.9 kilograms of potassium per hectare leach below the topsoil. That is 28 percent of the potassium, yet the carbonate alkalinity carried with it is only about 2.8 percent of the total reserve. Most calcium carbonate remains as a slow solid reserve because it is sparingly soluble and reacts mainly with soil acidity. The conclusion is that first-rain timing mainly threatens the fertiliser value of ash, while erosion of ash particles threatens its liming value more strongly. Potassium leaching, alkalinity retention, incorporation depth and runoff therefore need separate ledgers.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} wood ash, potassium leaching, soil acidity, alkalinity retention, first rain, calcium carbonate equivalent}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-41ICbDfcilT2} (\url{https://andradepsa.github.io/dragonfly-chemistry/articles/wood-ash-first-rain-potassium-carbonate-leaching-alkalinity-retention-audit-chemistry/})\\[3pt]
+\textbf{Published:} 29 December 2026, 17:58 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The First Rain Takes the Potassium: A Soluble-Carbonate Leaching and Alkalinity Retention Audit of Burn Ash on Acid Farm Soil. Dragonfly Journal of Chemistry. Published 29 December 2026, 17:58 UTC (GMT). \texttt{Dragonfly-41ICbDfcilT2}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A grey layer of ash on a freshly burned plot invites a simple reading. The soil was acid, the ash is alkaline, and the next crop should benefit. That reading is not wrong, but it compresses several chemical clocks into one moment. Some ash compounds dissolve almost as soon as rain wets them. Others remain as fine mineral grains and react slowly with acidity. A first storm can therefore remove much of one benefit while leaving most of another benefit in place. This article audits that separation for burn ash on acid farm soil.
+
+Fresh white wood ash is dominated mineralogically by calcite, which is calcium carbonate. Potassium and sodium carbonates, oxides and hydroxides are smaller fractions, yet they explain the very high initial pH \cite{ref1}. The distinction matters because abundance and mobility point in opposite directions. Calcium carbonate is the large reserve, but it is sparingly soluble in water. Potassium carbonate is a minor reserve by mass, but it dissolves readily and moves with drainage. Treating ash as a uniform alkaline powder hides exactly the contrast that rainfall exposes.
+
+Reviews of wood ash describe the same double identity. Ash can raise soil pH, supply calcium, magnesium, potassium and phosphorus, and reduce exchangeable aluminium \cite{ref2}. Its composition nevertheless varies with species, plant part, combustion temperature and storage \cite{ref3}. A tonne of one ash is consequently not interchangeable with a tonne of another. Even a laboratory value for total neutralising power does not say which cations will travel during the first wetting. The audit problem is therefore narrower than asking whether ash works.
+
+The problem addressed here is the partition of value during the first rain. How much potassium can leave the topsoil before roots use it? How much alkalinity leaves with that potassium? How much neutralising capacity remains behind as calcium and magnesium carbonates? Which loss is larger, dissolved leaching or physical washing of ash particles? These questions have different denominators, so a single percentage cannot answer all of them. The contribution of this article is a transparent ledger that keeps those denominators apart. It is a new approach to a familiar field observation, because it refuses to merge soluble loss, particle loss and residual alkalinity into one washing-away percentage.
+
+The catalogue theme is the effect of burn ash on the acidity of a small farm soil. It belongs to the study of matter cycles and human interference in those cycles. Burning returns mineral cations from vegetation to the soil surface in a concentrated pulse. Rain then redistributes the pulse between soil solution, exchange sites, drainage water, runoff sediment and residual minerals. Chemistry decides the speed of each transfer. Management decides whether the ash is incorporated, left exposed, or spread shortly before a storm.
+
+Earlier leaching experiments already warn against a one-number verdict. Wood ash raised soil pH more than lime in one classic comparison, while calcium, potassium and sodium also leached in larger amounts from ash-treated soil \cite{ref4}. Losses declined with successive leachings, which is consistent with an early soluble pulse. Tropical acid soil incubations likewise found especially large potassium increases in soil solution after ash addition \cite{ref5}. Those findings motivate a first-rain audit rather than a season-average claim.
+
+The scenario in this article is invented, declared and deliberately checkable. No plot was burned, no ash was sampled and no rain gauge was read. The numbers form a composite teaching case with plausible ash fractions and explicit transfer coefficients. Readers can replace every coefficient with local measurements and repeat the arithmetic. That openness is more useful than a false appearance of field precision. It also prevents the scenario from being mistaken for a recommendation for any particular farm.
+
+Three results organise the argument. First, potassium loss can be proportionally large while alkalinity loss remains small. Second, the immediate pH response is concentrated near the surface because only a small part of the total reserve reacts at once. Third, losing five percent of the ash particles by runoff removes more alkalinity than the dissolved potassium carbonate leached in the central rain case. Incorporation and storm timing thus protect different parts of the ash value. The sections below derive each result from stoichiometry, solubility and soil mass.
+
+A smallholder deciding when to spread ash faces the same partition in practical form. Spreading before gentle rain can wash soluble potassium into the rooting zone and reduce dust. Spreading before a violent storm can move that potassium below shallow roots and carry ash particles downslope. Waiting until after planting may protect potassium, yet leave seedlings exposed to a concentrated alkaline surface. No calendar rule resolves those competing effects without soil and weather information. A ledger at least shows which benefit each timing choice puts at risk.
+
+\section{Theoretical Background}
+Combustion removes most carbon, hydrogen and nitrogen from plant material as gases. Mineral elements that do not volatilise become concentrated in the ash. Calcium, potassium, magnesium and phosphorus are the agronomically important survivors \cite{ref2}\cite{ref3}. Their chemical forms depend on flame temperature and on reactions during cooling and storage. Oxides can hydrate to hydroxides, and hydroxides can carbonate in moist air. Fresh ash and weathered ash may therefore contain the same elements in different reactive forms.
+
+Calcite is the principal crystalline phase reported in fresh white wood ash after intense burning \cite{ref1}. Soil pH beneath such ash rose by as much as three units in the cited field study. The highest early values were attributed to potassium and sodium oxides, hydroxides and carbonates. Calcite persisted much longer and maintained moderately alkaline surface conditions years later. That sequence is the physical basis of the present audit. A fast alkaline pulse and a slow carbonate reserve coexist in one material.
+
+Carbonate alkalinity is measured by the acid it can neutralise. One mole of carbonate can consume two moles of hydrogen ions when fully converted to carbon dioxide and water. Calcium carbonate, potassium carbonate and magnesium carbonate therefore share an equivalent-weight logic. Their molar masses differ, so equal masses do not carry equal alkalinity. Potassium carbonate is heavier per mole and carries two potassium ions. Expressing the mixture as calcium carbonate equivalent puts the neutralising capacities on one scale.
+
+Equivalent weight is not a promise about speed. Potassium carbonate dissolves freely, producing potassium ions and carbonate ions in solution. Carbonate then equilibrates with bicarbonate and hydroxide, giving an alkaline solution. Calcium carbonate has a solubility of only milligrams per litre in pure water. In acid soil it dissolves faster because hydrogen ions consume carbonate and pull the equilibrium forward. Particle size, contact with moist soil and local acidity control that reaction rate.
+
+Soil acidity is also more than the hydrogen ions dissolved at one instant. Acid mineral soils store acidity on exchange sites, especially as exchangeable aluminium and hydrogen. Raising pH requires neutralising part of that stored acidity, not merely diluting soil solution. Aluminium becomes less soluble as pH rises, which is one reason liming helps roots. Ash studies repeatedly report lower exchangeable aluminium after treatment \cite{ref2}\cite{ref6}. A pH reading without a buffer or exchange measurement cannot reveal how much reserve was consumed.
+
+Cation exchange gives dissolved potassium a possible refuge. Clay and organic matter carry negative sites that can retain potassium ions against drainage. Retention is not permanent storage, because other cations compete for the same sites. Calcium and magnesium released from ash also enter that competition. Preferential flow through cracks and old root channels can bypass much of the exchange complex. The fraction of dissolved potassium retained is consequently a transport property, not a fixed chemical constant.
+
+Electrical conductivity tracks the soluble salt pulse that accompanies ash wetting. Greenhouse work found higher conductivity after wood ash, unlike lime-only treatment \cite{ref4}. Forest and agricultural reviews likewise identify salinity and high pH as limits on dose \cite{ref7}. A concentrated surface layer can stress seedlings even when the average field dose looks moderate. Rain dilutes that pulse, but dilution and leaching are two descriptions of the same moving water. Protecting roots and protecting potassium can therefore pull management in opposite directions.
+
+Long-term studies show why the slow reserve should not be dismissed. Sixteen years after loose wood ash application, humus pH remained higher and exchangeable acidity remained much lower in Finnish forest plots \cite{ref8}. Extractable calcium and magnesium also stayed elevated in several layers. Potassium behaved less persistently because plants and drainage remove it more readily. The time profiles of pH correction and potassium fertilisation are thus different. A practice judged after one season may misprice both effects.
+
+Alternative liming materials have been compared with agricultural limestone in incubation studies. Wood ash raised the pH of an acid soil and supplied notably more extractable potassium and phosphorus \cite{ref9}. Field addition of ash also produced early increases in pH and conductivity that faded toward control values within a year in one Italian soil \cite{ref10}. Those outcomes are not contradictory. Dose, soil buffering, ash chemistry, climate and observation depth differed between studies. They warn against converting any single percentage into a universal ash law.
+
+Biological responses add another reason to respect the surface pulse. Wood ash strongly increased pH and conductivity in a spruce forest soil, and bacterial numbers and community composition changed with dose \cite{ref11}. Moderate alkalinity can stimulate organisms adapted to less acid conditions. Excessive alkalinity and salt concentration can suppress them instead. The chemistry audit does not predict a biological optimum. It does show why incorporation depth changes exposure by an order of magnitude.
+
+Recent work on biomass ashes continues to separate nutrient value from contaminant and leaching risk. Chemical screening and leaching tests found abundant calcium, potassium, magnesium and phosphorus in several ashes, alongside elements requiring dose control \cite{ref12}. Ash from clean untreated vegetation is chemically different from ash containing treated timber, paint or waste. No alkalinity calculation can certify an unknown ash as safe. Source control comes before nutrient accounting in any real application.
+
+The theoretical picture can now be stated compactly. Total alkalinity is an equivalent-weight inventory. First-rain potassium loss is a solubility and transport flux. Immediate pH change is a local reaction between a small reacted fraction and a shallow soil layer. Long-term liming is the slow consumption of the residual carbonate reserve. Runoff is a particle flux that removes every component in ash proportions. Each quantity needs its own equation, which the approach section defines.
+
+Carbon dioxide in soil air adds a further slow pathway. Respiring roots and microbes raise carbon dioxide concentration below the surface. Dissolved carbon dioxide forms carbonic acid and helps convert carbonate to bicarbonate. That reaction can move calcium alkalinity downward in solution without any ash particle moving. It also means that retained alkalinity is not frozen in place forever. The first-rain ledger is a snapshot of the fastest transfers, set against slower redistribution that continues for seasons.
+
+\section{Approach}
+The method is a stoichiometric and mass-balance audit of a declared composite scenario. The step sequence is fixed so that another reader can reproduce it. First, the ash dose and mineral fractions are stated on a dry-mass basis. Second, each carbonate is converted to moles, equivalents and calcium carbonate equivalent. Third, potassium mass is separated from potassium carbonate mass. Fourth, rain depth is converted to water volume and drainage volume. Fifth, mobilisation and leaching fractions partition the potassium. Sixth, sensitivity cases vary rain depth, ash composition and particle runoff.
+
+The central dose is 2,000 kilograms of dry ash per hectare. That equals 200 grams per square metre, a visible but not extreme surface dressing. The invented ash contains 35 percent calcium carbonate, 6 percent potassium carbonate and 4 percent magnesium carbonate. The remaining 55 percent represents silica, phosphates, sulfates, chlorides, unburned carbon and other minerals. Those other fractions are not assigned alkalinity in the central calculation. The simplification is conservative for total neutralising value but not for salt load.
+
+The corresponding carbonate masses are 700, 120 and 80 kilograms per hectare. Molar masses used here are 100.09 grams per mole for calcium carbonate and 138.205 for potassium carbonate. Magnesium carbonate is taken as 84.31 grams per mole. Each mole of carbonate supplies two equivalents of acid-neutralising capacity. Calcium carbonate equivalent is calculated by multiplying total equivalents by half its molar mass. Rounding is applied only after each ledger is complete.
+
+Potassium mass uses the elemental fraction of potassium carbonate. Two potassium atoms contribute about 78.196 of the 138.205 grams in one mole. The potassium fraction is therefore about 56.6 percent of the salt mass. Fertiliser convention can also express potassium as potassium oxide equivalent. That convention is reported only as a translation, never as a claim that potassium oxide is present. Keeping salt, element and oxide equivalent apart avoids a common denominator error.
+
+The soil is an invented acid topsoil with bulk density 1.20 megagrams per cubic metre. The upper 20 centimetres of one hectare then contain about 2,400 tonnes of dry soil. Exchangeable acidity is set at 2.0 centimoles of charge per kilogram. Cation exchange capacity is set at 8.0 centimoles of charge per kilogram. These are scenario inputs, not measurements from a named field. They provide denominators for the reacted alkalinity and retained potassium.
+
+Rainfall is expressed first as depth and then as volume. One millimetre over one hectare equals 10,000 litres of water. The central first rain delivers 25 millimetres, or 250,000 litres per hectare. Ten millimetres are assumed to drain below the 20 centimetre topsoil. The remaining water is stored, evaporated, intercepted or lost by routes outside the dissolved ledger. Particle runoff is handled separately so that it is not double counted as leaching.
+
+Two fractions govern dissolved potassium movement. The mobilisation fraction is the share of potassium carbonate that dissolves and enters mobile soil water during the event. The leaching share is the portion of that mobilised potassium passing below the topsoil. Their product is the fraction of initial potassium lost by drainage. The complement includes undissolved salt, potassium in retained soil solution and potassium held on exchange sites. This distinction matters because retained dissolved potassium is available sooner than undissolved residue.
+
+The central coefficients are 70 percent mobilisation and a 40 percent leaching share. They are sensitivity assumptions, not constants extracted from the cited experiments. A 10 millimetre rain uses 40 percent mobilisation and a 25 percent leaching share. A 50 millimetre rain uses 85 percent mobilisation and a 55 percent leaching share. Drainage depths for those cases are 3 and 25 millimetres respectively. The cases test direction and magnitude rather than forecast a storm outcome.
+
+Immediate reaction fractions are also declared separately. Five percent of the calcium carbonate and ten percent of the magnesium carbonate are assumed to react during the first wetting period. Dissolved potassium carbonate that stays in the topsoil counts as reacted or retained alkalinity. Leached potassium carbonate counts as alkalinity exported below the layer. Undissolved potassium carbonate remains a small fast reserve for the next wetting. These rules prevent total inventory from being confused with immediate effect.
+
+The selection criteria for references favoured direct wood ash chemistry, leaching evidence and soil acidity outcomes. Classic mineralogy and leaching studies anchor the mechanism \cite{ref1}\cite{ref4}. Reviews establish composition variability and management limits. Recent Brazilian and biomass-ash studies test whether the mechanism remains relevant in current agricultural settings. No reference is used as a source for the invented coefficients. Citations support qualitative behaviour and plausible ranges, while arithmetic belongs to the scenario.
+
+Exclusion rules are equally explicit. The audit does not model nitrate formation, phosphorus sorption, heavy-metal speciation or crop uptake kinetics. It does not predict an exact pH value from equivalents alone. It does not treat ash from treated wood or mixed waste as acceptable. It does not assume that drainage below 20 centimetres reaches a stream unchanged. Those exclusions keep the conclusion inside the evidence and the stated equations.
+
+Three checks guard the calculation. Mass must close for potassium in every rain case. Equivalents must close for carbonate alkalinity before and after export. Concentrations must use drainage volume, not total rainfall volume, when describing leachate. A result that fails any check is rejected rather than rounded into agreement. The development section reports the central case first, then the sensitivity cases that could overturn it.
+
+\section{Development and Discussion}
+The ash inventory contains 6.99 kilomoles of calcium carbonate per hectare. It also contains 0.868 kilomoles of potassium carbonate and 0.949 kilomoles of magnesium carbonate. Doubling each amount gives 13.99, 1.74 and 1.90 kiloequivalents of neutralising capacity. The total is 17.62 kiloequivalents per hectare. Converted through calcium carbonate, that capacity equals about 882 kilograms of calcium carbonate equivalent. The ash therefore has a calculated equivalent value of 44.1 percent on a dry basis.
+
+Calcium carbonate supplies about 79 percent of the total alkalinity in this mixture. Magnesium carbonate supplies about 11 percent, and potassium carbonate supplies about 10 percent. The potassium salt is thus important without dominating the liming reserve. Its elemental potassium content is 67.9 kilograms per hectare. Expressed by fertiliser convention, that amount equals about 81.8 kilograms of potassium oxide equivalent. Calcium content is about 280 kilograms per hectare, although only a small part enters solution quickly.
+
+The result already separates two kinds of value. If every carbonate eventually reacted in the topsoil, the dose would neutralise 17.62 kiloequivalents of acidity. The invented exchangeable acidity pool in the upper 20 centimetres is 48 kiloequivalents per hectare. Full reaction would therefore address about 37 percent of that pool. It would not erase soil acidity in one application. Nor would the pH rise be a simple 37 percent of any pH interval, because pH is logarithmic and buffering is nonlinear.
+
+The central rain delivers 250,000 litres of water per hectare. Seventy percent mobilisation dissolves 84 kilograms of the 120 kilograms of potassium carbonate. That dissolved salt contains 47.5 kilograms of potassium. Forty percent of the mobilised potassium drains below the topsoil. The leached potassium mass is consequently 19.0 kilograms per hectare. The retained potassium mass is 48.9 kilograms, divided between dissolved and undissolved forms.
+
+Nineteen kilograms is 28 percent of the initial potassium inventory. A farmer counting on ash as the main potassium source would feel that loss. If seasonal crop demand were 80 kilograms of potassium per hectare, the original ash would cover about 85 percent of demand. After the central first rain, retained ash potassium would cover about 61 percent. The difference is roughly one quarter of the seasonal requirement. Timing relative to root growth is therefore economically material, even before fertiliser prices enter.
+
+The alkalinity exported with the leached potassium carbonate is much smaller in proportional terms. Leaching removes 33.6 kilograms of potassium carbonate, which carries 0.486 kiloequivalents of alkalinity. That export is only 2.8 percent of the 17.62 kiloequivalent reserve. The contrast is the central finding of the audit. Twenty-eight percent of the potassium can leave while about 97 percent of the neutralising inventory remains in or above the topsoil. Potassium value and liming value do not share the same first-rain fate.
+
+Drainage concentration tells a different part of the story. Ten millimetres of drainage equal 100,000 litres per hectare. Dividing 19.0 kilograms of potassium by that volume gives about 190 milligrams per litre. That is a concentrated pulse compared with ordinary soil solution, although the scenario does not model dilution below the topsoil. It should not be read as a stream concentration. It does show why shallow wells, drains and downslope seeps deserve attention after ash spreading on permeable soil.
+
+Retained dissolved potassium is not automatically secure. In the central case, 28.5 kilograms of potassium dissolve and remain in the topsoil. That amount is about 0.73 kiloequivalents of positive charge. The invented cation exchange capacity of the layer is 192 kiloequivalents per hectare. Retained dissolved potassium would occupy only about 0.38 percent of exchange charge if fully adsorbed. Capacity is therefore not the limiting factor in this scenario. Contact between moving water and exchange sites is the more plausible limit.
+
+Preferential flow explains how capacity and loss can coexist. Water moving through a crack may contact only a small fraction of the soil matrix. Ash concentrated in that flow path can dissolve and drain before exchange equilibrates. Conversely, gentle rain on a well-mixed topsoil gives potassium time to adsorb. The same ash and the same rain depth can consequently produce different leaching shares. Soil structure belongs in the coefficient, not in a footnote after the calculation.
+
+Immediate reacted alkalinity is also far below total inventory. Retained dissolved potassium carbonate contributes about 0.73 kiloequivalents. Five percent reaction of calcium carbonate contributes about 0.70 kiloequivalents. Ten percent reaction of magnesium carbonate adds about 0.19 kiloequivalents. The retained reacted total is approximately 1.62 kiloequivalents per hectare. That is only 9.2 percent of the total reserve, yet it can still produce a conspicuous surface pH change.
+
+Depth explains the apparent contradiction. The upper two centimetres contain about 240 tonnes of soil per hectare. At the stated acidity, that shallow layer holds 4.8 kiloequivalents of exchangeable acidity. The reacted 1.62 kiloequivalents equal about 34 percent of the shallow pool. Spread through 20 centimetres, the same reaction equals only 3.4 percent of the acidity pool. A surface pH probe and a mixed topsoil sample can therefore tell different but compatible stories.
+
+Ash concentration per kilogram of soil changes by the same factor. Two tonnes per hectare equal 200 grams per square metre. Mixed into the upper two centimetres, the dose is about 8.3 grams of ash per kilogram of soil. Mixed through 20 centimetres, it falls to about 0.83 grams per kilogram. Seedlings, microbes and germinating seeds experience the shallow value when ash is left on the surface. Incorporation is thus a dilution treatment as well as an erosion treatment.
+
+The small-rain sensitivity case softens potassium loss but not concentration. A 10 millimetre rain mobilises 40 percent of the potassium carbonate. One quarter of the mobilised potassium leaches, giving a 10 percent inventory loss. That loss equals 6.8 kilograms of potassium per hectare, leaving 61.1 kilograms retained. Drainage is only 30,000 litres, so leachate concentration is about 226 milligrams per litre. A gentle first rain can produce a smaller load in a more concentrated drainage pulse.
+
+The large-rain case reverses the load and concentration pattern. A 50 millimetre rain mobilises 85 percent of the potassium carbonate. Fifty-five percent of the mobilised potassium leaches, removing 46.8 percent of the inventory. The potassium load rises to 31.7 kilograms per hectare, leaving 36.2 kilograms retained. Drainage volume rises to 250,000 litres, reducing concentration to about 127 milligrams per litre. Load, concentration and retained fertiliser value must consequently be reported as three separate results.
+
+Alkalinity export remains proportionally modest even in the large-rain case. The leached potassium carbonate carries about 0.81 kiloequivalents of alkalinity. That amount is 4.6 percent of the total reserve. In the small-rain case, export is about 0.17 kiloequivalents, or 1.0 percent. Dissolved leaching is therefore a weak route for losing liming value in this composition. The reason is arithmetic as much as chemistry: potassium carbonate holds only one tenth of the equivalents.
+
+Particle runoff changes the ranking. Suppose five percent of the ash mass washes off a sloping plot before incorporation. That event removes 100 kilograms of ash per hectare. It carries about 3.4 kilograms of potassium, less than the central dissolved loss. Yet it removes five percent of every carbonate, equal to 0.88 kiloequivalents of alkalinity. Runoff alkalinity loss is about 1.8 times the central dissolved export. For liming value, keeping particles on the field matters more than slowing drainage alone.
+
+A second 25 millimetre rain shows diminishing returns from the soluble pool. After the first event, 36 kilograms of potassium carbonate remain undissolved. Applying the same mobilisation and leaching fractions removes another 10.1 kilograms of salt. Cumulative leached salt becomes 43.7 kilograms, containing about 24.7 kilograms of potassium. The cumulative potassium loss reaches 36 percent of the initial inventory. Retained potassium falls to about 43.2 kilograms per hectare, before plant uptake or later exchange release.
+
+Plant uptake between rains can protect part of the dissolved pool. If roots absorb five kilograms of potassium after the first rain, that uptake equals 7.4 percent of the original inventory. It does not change the undissolved salt available to the second rain in this simple model. It does convert vulnerable dissolved potassium into crop tissue. Sowing date and root density therefore alter the meaning of retained potassium. Retention in soil is a temporary state, not a final destination.
+
+Ash composition uncertainty affects potassium risk more than liming value. If potassium carbonate were only three percent of the ash, initial potassium would be 33.9 kilograms per hectare. The central rain would leach about 9.5 kilograms, while calcium carbonate equivalent would fall only to about 838 kilograms. If potassium carbonate were nine percent, initial potassium would rise to 101.8 kilograms. Central leaching would remove about 28.5 kilograms, while equivalent value would rise to about 925 kilograms. Potassium exposure roughly triples across that range, but liming value changes by only about ten percent.
+
+Calcium carbonate uncertainty has the opposite profile. Reducing it from 35 to 25 percent, with inert material replacing it, lowers equivalent value to about 682 kilograms per hectare. Raising it to 45 percent increases equivalent value to about 1,082 kilograms. Potassium inventory remains unchanged in that comparison. A single ash analysis should therefore report both neutralising value and water-extractable potassium. Either number alone leaves one of the two first-rain risks invisible.
+
+The cited literature supports the direction of these partitions. Calcite persistence and soluble alkali carbonates explain the fast and slow phases \cite{ref1}. Leaching columns and greenhouse studies show early losses that decline with successive washing \cite{ref4}. Tropical soil solution work shows potassium responding especially strongly to ash \cite{ref5}. Brazilian field work found soil potassium and pH rising with wood ash dose, while noting that ash potassium forms are sensitive to leaching \cite{ref6}. The scenario quantifies a mechanism that those studies establish qualitatively.
+
+Long-term evidence also fits the residual-reserve interpretation. Finnish plots retained higher pH and lower exchangeable acidity many years after ash application \cite{ref8}. Reviews caution that dose, soil type and ash quality govern whether that persistence is beneficial or excessive \cite{ref7}. Incubation and field studies show early pH and conductivity pulses with different decay times \cite{ref9}\cite{ref10}. Biological sensitivity to dose reinforces the need to manage surface concentration \cite{ref11}. Recent leaching screening adds contaminant control to the same management decision \cite{ref12}.
+
+Several management rules follow without pretending to be universal prescriptions. Spread ash when a moderate wetting, rather than an erosive storm, is expected. Incorporate it shallowly where slope or intense rain makes particle loss likely. Avoid concentrating ash in drainage lines, wheel tracks or bare patches. Keep a vegetated buffer between ash-treated soil and open water. Test soil acidity and potassium before repeating the dose, because residual alkalinity may outlast potassium need.
+
+Measurement can replace every invented coefficient in a real field. Ash analysis should include dry matter, calcium carbonate equivalent, water-extractable potassium and electrical conductivity. Soil analysis should include pH, buffer acidity, exchangeable aluminium, potassium, calcium and magnesium. A rain gauge and a simple drainage collector would separate load from concentration. Sediment collected at the plot edge would measure particle export. Repeating those measurements after the first and second rains would test the partition directly.
+
+The audit has clear limits. It assumes carbonate forms that may differ in real ash, especially after hot combustion or wet storage. It omits potassium held in silicates, sulfates and chlorides, which can change mobility. It treats drainage as a uniform fraction rather than a flow network. It does not simulate aluminium precipitation, phosphate reactions or root growth. Those omissions are acceptable for a denominator audit, but they bar direct dose prescription.
+
+The strongest conclusion survives plausible coefficient changes. Potassium carbonate is soluble and carries a small share of total alkalinity in the central composition. First rain can therefore remove a large share of potassium while exporting a small share of neutralising capacity. Particle erosion removes alkalinity in ash proportions and can dominate the liming ledger. Surface concentration explains strong early pH and salt effects despite slow total reaction. Separate ledgers turn a vague claim about ash washing away into testable quantities.
+
+\section{Conclusion}
+The objective was to audit how the first rain partitions burn ash value on acid farm soil. The method used a declared invented composite scenario with explicit carbonate masses, soil denominators and transfer fractions. Two tonnes of dry ash per hectare supplied about 882 kilograms of calcium carbonate equivalent and 67.9 kilograms of potassium. Those two inventories behaved differently when rain arrived. The difference came from solubility, equivalent weight and transport, not from a change in total ash mass.
+
+In the central 25 millimetre rain, 19.0 kilograms of potassium leached below the topsoil. That loss was 28 percent of the potassium inventory and reduced retained potassium to 48.9 kilograms per hectare. The carbonate alkalinity exported with it was only about 2.8 percent of the total reserve. Most alkalinity remained behind, mainly as sparingly soluble calcium carbonate. First-rain timing therefore threatens fertiliser value much more than liming value in this scenario.
+
+Sensitivity cases preserved the same ordering. A 10 millimetre rain removed 10 percent of potassium, while a 50 millimetre rain removed about 47 percent. Alkalinity export stayed between about 1.0 and 4.6 percent across those cases. Drainage concentration moved opposite to load, so concentration alone would misdescribe the loss. A second rain removed less additional potassium because the undissolved soluble pool had shrunk.
+
+Particle runoff was the larger threat to alkalinity retention. Losing five percent of ash particles exported about 0.88 kiloequivalents of neutralising capacity. That exceeded the 0.486 kiloequivalents dissolved and leached in the central rain. Incorporation, slope protection and storm timing therefore defend the liming reserve. Root uptake and exchange retention defend dissolved potassium after wetting. Each management action protects a different ledger.
+
+Immediate pH change also needs a depth denominator. Only about 1.62 kiloequivalents reacted and remained during the first wetting period. That amount equalled about 34 percent of exchangeable acidity in the upper two centimetres. It equalled only about 3.4 percent through the upper 20 centimetres. Surface alkalinity can consequently look dramatic while the full topsoil correction remains incomplete.
+
+The conclusion is practical and narrow. Do not ask only whether rain washed the ash away. Ask how much potassium leached, how much alkalinity remained, how many particles eroded and which soil layer reacted. Ash analysis, soil buffer measurement and first-rain drainage data can replace the invented coefficients. Until those measurements exist, the scenario should guide questions rather than prescribe a dose. Its central lesson is that potassium leaching and alkalinity retention are separate outcomes \cite{ref1}\cite{ref4}.
+
+For teaching, the case connects three ideas that are often separated in textbooks. Stoichiometry converts ash composition into equivalents and elemental potassium. Solubility explains why one carbonate travels while another remains as a mineral reserve. Soil mass and exchange capacity explain why the same reaction looks large at the surface and modest through the topsoil. Students can change one coefficient at a time and watch which conclusion moves. That exercise teaches sensitivity analysis with numbers that remain chemically meaningful.
+
+For field practice, the next step is measurement rather than a larger invented scenario. A local ash sample, a buffer acidity test and one monitored storm would replace the central coefficients with evidence. Comparing incorporated and surface ash strips would separate dissolved leaching from particle runoff. Measuring potassium in drainage and sediment would close both sides of the ledger. Until such data exist, the prudent claim is conditional: protect particles for liming, protect dissolved potassium for fertilisation, and never report one percentage for both.
+
+That discipline also improves communication with farmers and students. A statement that rain removed 28 percent of potassium is clear, checkable and limited. A statement that rain removed only 2.8 percent of alkalinity is equally clear, provided the denominator is named. Putting both statements side by side prevents alarm and complacency at the same time. It shows a real fertiliser risk without discarding a durable liming reserve. Good environmental chemistry often begins with exactly that separation of denominators, followed by measurement under local rain, soil, slope and crop conditions before any dose is repeated.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared invented ash composition and carbonate alkalinity inventory per hectare. Source: Declared invented composite scenario computed in this article; no ash was sampled.}\begin{tabularx}{\linewidth}{>{\hsize=1.012\hsize\raggedright\arraybackslash}X>{\hsize=0.921\hsize\raggedright\arraybackslash}X>{\hsize=0.875\hsize\raggedright\arraybackslash}X>{\hsize=0.875\hsize\raggedright\arraybackslash}X>{\hsize=1.317\hsize\raggedright\arraybackslash}X}\toprule Component & Mass (kg per hectare) & Amount (kmol) & Alkalinity (keq) & Share of alkalinity \\ Calcium carbonate & 700 & 6.99 & 13.99 & 79 percent \\ Potassium carbonate & 120 & 0.868 & 1.74 & 10 percent \\ Magnesium carbonate & 80 & 0.949 & 1.90 & 11 percent \\ Other ash material & 1100 & not assigned & not assigned & not assigned \\ Total assigned carbonate & 900 & 8.81 & 17.62 & 882 kg calcium carbonate equivalent \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{First-rain potassium partition and alkalinity export under declared sensitivity fractions. Source: Declared invented composite scenario; mobilisation, leaching and drainage fractions are stated in the Approach section.}\begin{tabularx}{\linewidth}{>{\hsize=0.930\hsize\raggedright\arraybackslash}X>{\hsize=1.066\hsize\raggedright\arraybackslash}X>{\hsize=1.088\hsize\raggedright\arraybackslash}X>{\hsize=1.131\hsize\raggedright\arraybackslash}X>{\hsize=0.786\hsize\raggedright\arraybackslash}X}\toprule Rain case & Potassium leached (kg per hectare) & Potassium retained (kg per hectare) & Drainage concentration (mg per litre) & Alkalinity exported \\ 10 mm rain, 3 mm drainage & 6.8 & 61.1 & 226 & 0.17 keq, 1.0 percent \\ 25 mm rain, 10 mm drainage & 19.0 & 48.9 & 190 & 0.486 keq, 2.8 percent \\ 50 mm rain, 25 mm drainage & 31.7 & 36.2 & 127 & 0.81 keq, 4.6 percent \\ Five percent particle runoff & 3.4 as ash potassium & 64.5 before other losses & not a drainage concentration & 0.88 keq, 5.0 percent \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Carbonate alkalinity: equivalents = 2 x carbonate moles, because one carbonate ion can consume two hydrogen ions\end{equation}
+\begin{equation}Total alkalinity: 2 x (700/100.09 + 120/138.205 + 80/84.31) = 17.62 keq per hectare\end{equation}
+\begin{equation}Calcium carbonate equivalent: 17.62/2 x 100.09 = 882 kg per hectare, or 44.1 percent of 2000 kg dry ash\end{equation}
+\begin{equation}Initial potassium: 120 kg K2CO3 x 78.196/138.205 = 67.9 kg potassium per hectare\end{equation}
+\begin{equation}Central potassium leaching: 67.9 x 0.70 mobilisation x 0.40 leaching share = 19.0 kg per hectare\end{equation}
+\begin{equation}Central drainage concentration: 19.0 kg / 100000 L = 190 mg potassium per litre\end{equation}
+\begin{equation}Alkalinity exported centrally: 1.74 keq x 0.70 x 0.40 = 0.486 keq, which is 2.8 percent of 17.62 keq\end{equation}
+\begin{equation}Surface concentration: 200 g ash per square metre / 24 kg soil per square metre = 8.3 g ash per kg soil in the upper 2 cm\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; all ash, soil, rainfall, drainage and transfer values are invented declared composite teaching constructions, and no plot was burned or sampled.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All scenario inputs, equations and calculations are stated in the article; no external dataset was generated or used.
+\paragraph{Author Contributions} The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Ulery, A. L.; Graham, R. C.; Amrhein, C. (1993). Wood-ash composition and soil pH following intense burning. \textit{Soil Science}. \url{https://doi.org/10.1097/00010694-199311000-00008}
+\bibitem{ref2} Demeyer, A.; Voundi Nkana, J. C.; Verloo, M. G. (2001). Characteristics of wood ash and influence on soil properties and nutrient uptake: an overview. \textit{Bioresource Technology, Elsevier}. \url{https://doi.org/10.1016/S0960-8524(00)00043-2}
+\bibitem{ref3} Etiégni, L.; Campbell, A. G. (1991). Physical and chemical characteristics of wood ash. \textit{Bioresource Technology, Elsevier}. \url{https://doi.org/10.1016/0960-8524(91)90207-Z}
+\bibitem{ref4} Clapham, W. M.; Zibilske, L. M. (1992). Wood ash as a liming amendment. \textit{Communications in Soil Science and Plant Analysis, Taylor and Francis}. \url{https://doi.org/10.1080/00103629209368661}
+\bibitem{ref5} Voundi Nkana, J. C.; Demeyer, A.; Verloo, M. G. (2002). Effect of wood ash application on soil solution chemistry of tropical acid soils: incubation study. \textit{Bioresource Technology, Elsevier}. \url{https://doi.org/10.1016/S0960-8524(02)00140-2}
+\bibitem{ref6} Oliveira, W. C. M. de; Bonfim-Silva, E. M.; Ferraz, A. P. F.; Guimarães, S. L.; Silva, T. J. A. da; Duarte, T. F. (2023). Soil quality indicators for Urochloa brizantha fertilized with wood ash. \textit{Revista Brasileira de Engenharia Agrícola e Ambiental, SciELO}. \url{https://doi.org/10.1590/1807-1929/agriambi.v27n4p241-249}
+\bibitem{ref7} Pitman, R. M. (2006). Wood ash use in forestry: a review of the environmental impacts. \textit{Forestry, Oxford Academic}. \url{https://doi.org/10.1093/forestry/cpl041}
+\bibitem{ref8} Saarsalmi, A.; Mälkönen, E.; Piirainen, S. (2001). Effects of wood ash fertilization on forest soil chemical properties. \textit{Silva Fennica}. \url{https://doi.org/10.14214/sf.590}
+\bibitem{ref9} Cabral, F.; Ribeiro, H. M.; Hilário, L.; Machado, L.; Vasconcelos, E. (2008). Use of pulp mill inorganic wastes as alternative liming materials. \textit{Bioresource Technology, Elsevier}. \url{https://doi.org/10.1016/j.biortech.2008.03.001}
+\bibitem{ref10} Perucci, P.; Monaci, E.; Onofri, A.; Vischetti, C.; Casucci, C. (2008). Changes in physico-chemical and biochemical parameters of soil following addition of wood ash: a field experiment. \textit{European Journal of Agronomy, Elsevier}. \url{https://doi.org/10.1016/j.eja.2007.06.005}
+\bibitem{ref11} Bang-Andreasen, T.; Nielsen, J. T.; Voriskova, J.; Heise, J.; Rønn, R.; Kjøller, R.; Hansen, H. C. B.; Jacobsen, C. S. (2017). Wood ash induced pH changes strongly affect soil bacterial numbers and community composition. \textit{Frontiers in Microbiology}. \url{https://doi.org/10.3389/fmicb.2017.01400}
+\bibitem{ref12} Oleksy-Sobczak, M.; Baryga, A.; Ściubak, Ł.; Kunicka-Styczyńska, A.; Brzeziński, S. (2026). Valorization of agro-industrial and forestry biomass ashes as soil amendments: integrating chemical screening, leaching dynamics, and Beta vulgaris L. response. \textit{Scientific Reports}. \url{https://doi.org/10.1038/s41598-026-58403-3}
+\end{thebibliography}
+\end{document}
