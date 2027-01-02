@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this article is to audit steam pressure risk during the first firing of a wet refractory repair patch in a bakery oven. The method is a declared invented composite scenario for a half square metre patch, forty millimetres thick, containing 2.52 kilograms of water. It compares steam volume, saturation pressure, evaporation energy and heating ramp times. The result is that the water can form about 4.28 cubic metres of steam at 100 degrees Celsius. That volume is roughly 1190 times the declared pore volume. Saturation pressure reaches an illustrative 2.0 megapascal gauge threshold near 214 degrees Celsius in a wet, poorly vented zone. Removing the water requires at least about 6.48 megajoules, equal to about 3.6 hours at 500 watts net. A ramp of 100 degrees per hour reaches the threshold in about 1.9 hours. Sensitivity cases cover water content, thickness, strength and heat input. The conclusion is that the first fire should be run as a staged drying schedule, with a hold near boiling and a slow ramp through bound-water release.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT307",
+  "classification": [
+    "Chemistry"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, calculation checking and formatting; the author reviewed and takes responsibility for the content.",
+    "author_contributions": "The author conceived the audit, performed the calculations, wrote the manuscript and approved the final version.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All scenario inputs, equations and calculations are stated in the article; no external dataset was generated and no oven or patch was measured.",
+    "ethics": "No human participants, animals or identifiable personal data were involved; the bakery oven and repair patch are a declared invented composite scenario.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Chemistry",
+  "equations": [
+    "Patch volume = 0.50 m2 x 0.040 m = 0.020 m3",
+    "Patch mass = 0.020 m3 x 2100 kg/m3 = 42 kg",
+    "Water inventory = 42 kg x 0.06 = 2.52 kg",
+    "Free water = 2.52 x 0.60 = about 1.51 kg; bound water = about 1.01 kg",
+    "Pore volume = 0.020 m3 x 0.18 = 0.0036 m3 = 3.6 L",
+    "Steam amount = 2520 g / 18.015 g/mol = about 140 mol",
+    "Steam volume at 100 C and 1 atm = about 4.28 m3",
+    "Steam to pore volume ratio = 4280 L / 3.6 L = about 1190",
+    "Evaporation energy = 2.52 x (4.18 x 75 + 2257) = about 6478 kJ",
+    "Drying time at 500 W = 6.48 MJ / 500 W = about 3.6 h",
+    "Ramp time 25 to 214 C at 100 C/h = 189 / 100 = about 1.9 h",
+    "Saturation gauge pressure at 250 C = 3.976 - 0.101 = about 3.875 MPa"
+  ],
+  "journal": "Dragonfly Journal of Chemistry",
+  "keywords": [
+    "refractory lining",
+    "steam pressure",
+    "explosive spalling",
+    "castable drying",
+    "bakery oven",
+    "bound water"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:49:37Z",
+  "references": [
+    {
+      "authors": "Luz, A. P.; Moreira, M. H.; Braulio, M. A. L.; Parr, C.; Pandolfelli, V. C.",
+      "database": "elsevier",
+      "source": "Ceramics International",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Drying behavior of dense refractory ceramic castables. Part 1: General aspects and experimental techniques used to assess water removal",
+      "url": "https://doi.org/10.1016/j.ceramint.2021.05.022",
+      "year": 2021
+    },
+    {
+      "authors": "Luz, A. P.; Moreira, M. H.; Salomão, R.; Braulio, M. A. L.; Pandolfelli, V. C.",
+      "database": "arxiv",
+      "source": "Ceramics International",
+      "source_site": "https://arxiv.org/",
+      "title": "Drying behavior of dense refractory castables. Part 2: Drying agents and design of heating schedules",
+      "url": "https://doi.org/10.1016/j.ceramint.2021.10.190",
+      "year": 2022
+    },
+    {
+      "authors": "Kudžma, A.; Antonovič, V.; Stonys, R.; Gribniak, V.",
+      "database": "elsevier",
+      "source": "Case Studies in Construction Materials",
+      "source_site": "https://www.elsevier.com/",
+      "title": "Refractory castables cured at low temperatures: Spalling risks and testing",
+      "url": "https://doi.org/10.1016/j.cscm.2025.e04701",
+      "year": 2025
+    },
+    {
+      "authors": "Innocentini, M. D. M.; Cardoso, F. A.; Akyioshi, M. M.; Pandolfelli, V. C.",
+      "database": "wiley",
+      "source": "Journal of the American Ceramic Society",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Drying stages during the heating of high-alumina, ultra-low-cement refractory castables",
+      "url": "https://doi.org/10.1111/j.1151-2916.2003.tb03438.x",
+      "year": 2003
+    },
+    {
+      "authors": "Boris, R.; Wilińska, I.; Pacewska, B.; Antonovič, V.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Investigations of the influence of nano-admixtures on early hydration and selected properties of calcium aluminate cement paste",
+      "url": "https://doi.org/10.3390/ma15144958",
+      "year": 2022
+    },
+    {
+      "authors": "Innocentini, M. D. M.; Miranda, M. F. S.; Cardoso, F. A.; Pandolfelli, V. C.",
+      "database": "wiley",
+      "source": "Journal of the American Ceramic Society",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Vaporization processes and pressure buildup during dewatering of dense refractory castables",
+      "url": "https://doi.org/10.1111/j.1151-2916.2003.tb03503.x",
+      "year": 2003
+    },
+    {
+      "authors": "Moreira, M. H.; Dal Pont, S.; Tengattini, A.; Pandolfelli, V. C.",
+      "database": "wiley",
+      "source": "Journal of the American Ceramic Society",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Neutron tomography analysis of permeability-enhancing additives in refractory castables",
+      "url": "https://doi.org/10.1111/jace.19963",
+      "year": 2024
+    },
+    {
+      "authors": "Barakat, A. J.; Pel, L.; Adan, O. C. G.",
+      "database": "europe pmc",
+      "source": "Applied Magnetic Resonance",
+      "source_site": "https://link.springer.com/",
+      "title": "One-dimensional NMR imaging of high-temperature first-drying in monolithics",
+      "url": "https://doi.org/10.1007/s00723-018-1018-x",
+      "year": 2018
+    },
+    {
+      "authors": "Wang, G.; Ren, B.; Liu, J.; Wang, E.; Hou, X.; Chen, M.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Research progress in the evaluation of thermal shock resistance of refractories: From theoretical evolution to intelligent characterization",
+      "url": "https://doi.org/10.3390/ma19112337",
+      "year": 2026
+    },
+    {
+      "authors": "Piippo, A.; Ruotanen, K.; Visuri, V. V.; Poutiainen, N.; Heikkinen, E. P.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Experimental study on the effect of calcium aluminate cement addition on the drying and physical properties of refractory castables containing colloidal silica",
+      "url": "https://doi.org/10.3390/ma17215308",
+      "year": 2024
+    },
+    {
+      "authors": "Zemánek, D.; Nevřivová, L.",
+      "database": "europe pmc",
+      "source": "Materials",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Development and testing of castables with low content of calcium oxide",
+      "url": "https://doi.org/10.3390/ma15175918",
+      "year": 2022
+    },
+    {
+      "authors": "Pinto, V. S.; Fini, D. S.; Miguel, V. C.; Pandolfelli, V. C.; Moreira, M. H.; Venancio, T.; Luz, A. P.",
+      "database": "arxiv",
+      "source": "Ceramics International",
+      "source_site": "https://arxiv.org/",
+      "title": "Fast drying of high-alumina MgO-bonded refractory castables",
+      "url": "https://doi.org/10.1016/j.ceramint.2020.01.134",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A bakery oven lining looks reassuringly solid after a wet repair. The patched face is smooth, the joints are filled, and the surface may feel dry to a hand. That appearance can hide the decisive chemical inventory. A hydraulically bonded refractory still contains free water in pores and chemically bound water in hydrate phases. The first fire therefore does two jobs at once. It must heat a ceramic structure toward service temperature, and it must first remove water without letting steam pressure tear that structure apart. Reviews of dense refractory castables describe drying as a critical first-heating stage for exactly this reason [1]. The danger is not that water is present. The danger is that vapour is generated faster than the pore network can release it [2].\n\nThis distinction matters in a small bakery because repair practice is often judged by appearance and by the clock. A patch that survived mixing, placing and curing can be treated as ready once it no longer marks a fingertip. Yet surface dryness says little about moisture at depth. It also says little about bound water that is released only when hydrate phases decompose at higher temperature. Recent work on calcium aluminate cement castables shows that curing history can change spalling risk in ways that are not visible from the hot face [3]. A lining can therefore pass a casual inspection and still enter its most hazardous hour during the first apparently successful firing.\n\nThe familiar advice to heat slowly is correct, but it is incomplete as an audit. Slow compared with what quantity, over which temperature interval, and for how much water? A thin smear of mortar and a thick patch cannot share the same safe schedule merely because both cover the same area. Nor can a patch with three percent water be treated like one with nine percent water. The useful question is a race between two rates. One rate supplies heat and converts liquid or bound water into vapour. The other rate transports vapour through pores, joints and cracks to a free surface. Spalling becomes plausible when generation wins that race inside a layer that still has liquid water available.\n\nThe contribution of this article is a compact new framework for making that race visible with declared numbers. It treats the first fire as a drying schedule before it treats it as a baking schedule. A declared invented composite scenario supplies one patch geometry, one water content, one pore volume and one illustrative tensile threshold. Saturation pressure then gives a thermodynamic ceiling for a wet, poorly vented zone. Energy accounting gives the minimum time needed to remove the declared water at a stated net heat input. Ramp accounting gives the time available before a wet zone could reach the pressure threshold. Comparing those clocks is the novel audit step, rather than quoting a universal heating rate.\n\nThe scenario is deliberately ordinary. A repair patch covers half a square metre of a bakery oven lining. It is forty millimetres thick, has a declared density of 2100 kilograms per cubic metre, and contains six percent water by mass when firing begins. Those choices give forty-two kilograms of patch and 2.52 kilograms of water. No oven, patch, mortar or bakery was measured for this article. Every numerical result is a transparent consequence of the declared inputs, so a reader can replace any input and repeat the calculation. The literature is used for mechanisms and context, not as a hidden source for the invented geometry [1][2].\n\nThree conclusions are previewed here because they organise the development. First, the steam volume hidden in a modest patch is large compared with its pore volume. Second, saturation pressure rises steeply enough that the difference between a wet zone at 200 degrees Celsius and one at 250 degrees Celsius is mechanically decisive. Third, a hold near the boiling region is not wasted time. It is the interval in which the evaporation clock can catch up before the pressure clock becomes severe. A first fire that skips that interval is not simply faster. It changes which physical process controls the lining.\n\nThe bakery setting sharpens the problem because production pressure is immediate. A repaired oven that is not fired does not bake, and a delayed reopening has a visible cost. The cost of a spalled patch is less visible before firing and much larger afterwards. It can contaminate the baking chamber with debris, expose older lining, and force a second repair under worse conditions. It can also injure someone standing near the oven mouth if fragments are ejected. Industrial castable practice treats explosive spalling as a safety event, not as a cosmetic defect [2][3]. The same physical respect is appropriate at bakery scale, even though the equipment is smaller. Scale reduces inventory, but it does not repeal saturation pressure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Refractory ceramics are chosen because they keep useful strength and shape at temperatures that would destroy ordinary building materials. That service virtue can mislead repair judgement. A fired brick, a dense castable and a wet repair mortar may all be called refractory, but they do not enter the first fire in the same state. Fired brick has already lost its processing water. A castable or mortar placed with water must cure, dry and dehydrate before its high-temperature bond structure is established. The word refractory describes the destination more accurately than the starting condition. This is why first heating is a materials process in its own right, not a preliminary inconvenience [1].\n\nWater in such a patch is not one uniform substance waiting at one boiling point. Free water occupies pores and can evaporate or boil. Physically held water is associated with fine pores and surfaces. Chemically bound water is incorporated in hydrate phases formed when cementitious binder reacts during curing. Heating removes these fractions in overlapping stages rather than in a single clean event. Classic work on high-alumina ultra-low-cement castables identified drying stages linked first to free-water phase change and later to decomposition of hydrated products [4]. That staged release explains a common trap. The surface can stop steaming while a deeper or hotter layer is preparing a second pulse of vapour.\n\nCalcium aluminate cement is a common binder in refractory castables, and its hydration products depend on temperature and curing history. Different hydrates hold different amounts of water and decompose over different ranges. Studies of early hydration in calcium aluminate cement paste show why binder chemistry cannot be reduced to a single drying temperature [5]. The practical consequence is that two patches with the same total water can release it on different schedules. One may lose most water near the boiling region. Another may retain a larger bound fraction and release it when saturation pressure is already much higher. Total water content is therefore necessary information, but it is not sufficient information.\n\nVapour pressure supplies the thermodynamic part of the hazard. While liquid water remains in a pore, the equilibrium vapour pressure at a given temperature is set by saturation, not by how much liquid is present. At 100 degrees Celsius the saturation pressure is about one atmosphere. At 150 degrees it is about 0.48 megapascals absolute. At 200 degrees it is about 1.55 megapascals absolute, and at 250 degrees about 3.98 megapascals absolute. The curve is steep because vaporisation is a phase change with a large latent heat. Work on vaporisation and pressure build-up in dense castables connects this pressure potential with heating conditions and dewatering kinetics [6]. Saturation pressure is a ceiling for a wet sealed pore, not a prediction for every pore in a vented patch.\n\nPermeability supplies the escape part of the hazard. Vapour must move through connected pores, interfaces and microcracks toward a free surface. Dense microstructures that give good service performance can also restrict that movement. Drying agents and heating schedules are reviewed together because material design and firing practice jointly determine whether pressure can relax [2]. Polymeric fibres, for example, can create more permeable pathways as they soften, melt or decompose. Neutron tomography has been used to visualise how permeability-enhancing additives change water distribution during castable drying [7]. A repair patch without such additives should not borrow the safety margin of a fibre-containing industrial castable.\n\nMoisture movement can also work against escape. Vapour generated near the hot face may travel inward toward cooler material and condense there. The condensed zone can become more saturated and less permeable, a behaviour often discussed as moisture clogging. Temperature and moisture fronts then move together in a coupled way. Imaging studies of first drying in monolithics show that internal water distribution is dynamic and cannot be inferred from surface appearance alone [8]. This mechanism is especially relevant to a patch backed by older lining. The back interface may be cooler, less permeable, or both. Steam then has one preferred exit, through the same hot face that is receiving heat.\n\nMechanical failure occurs when pressure and thermal stress together exceed local resistance. Tensile strength is the relevant comparison because internal pressure pulls pore walls and interfaces apart. A patch may also be weakened at the bond line to old refractory, where adhesion rather than bulk strength controls failure. Thermal gradients add stress because the hot face tries to expand more than cooler material behind it. Reviews of thermal shock evaluation in refractories emphasise that strength, elastic modulus, expansion and fracture behaviour must be considered together [9]. The present audit isolates vapour pressure to keep the arithmetic legible. That isolation is conservative in one sense and incomplete in another. It ignores thermal stress that could help a crack start, but it also uses a sealed-pore ceiling that a well-vented patch may never reach.\n\nBinder and aggregate choices change both sides of the race. Colloidal silica bonded castables and calcium aluminate cement additions alter drying and physical properties in measurable ways [10]. Low calcium oxide castables are developed partly to change binder behaviour and high-temperature performance [11]. Magnesia-bonded systems introduce their own hydration and drying concerns, and fast-drying studies show that additives can change explosion resistance under severe heating [12]. These comparisons warn against a single bakery rule copied from an unrelated product. The safe schedule belongs to a material, a thickness, a moisture state and a venting geometry. Changing any one of those four items changes the audit.\n\nThe chemistry is therefore a sequence of inventories and thresholds. Curing converts some mixing water into hydrate phases. Early heating evaporates free water. Further heating decomposes hydrates and returns bound water to the pore system. Each release must cross a pore network whose permeability is evolving as drying, shrinkage and microcracking proceed. If release is slower than escape, pressure stays modest and the patch dries. If release is faster than escape while liquid remains, pressure approaches the saturation ceiling for the local temperature. The first fire is safe only while the schedule keeps those two rates in the right order [1][2][6].\n\nTemperature distribution inside the patch adds a further complication. The hot face may reach several hundred degrees while the back interface remains near the boiling region. That gradient means different layers are in different drying stages at the same moment. The surface layer may be dehydrating hydrates while a deeper layer is still evaporating free water. Vapour from the deeper layer must cross hotter, drier material to escape. Vapour from the hot layer may move inward and condense in cooler pores. The patch is therefore not described by one temperature or one moisture content. It is a moving set of fronts, and the most dangerous front is the wettest one that has become hot. Imaging and modelling studies of castable drying are valuable precisely because they resolve those internal fronts [7][8].\n\nShrinkage and microcracking can change permeability during the same interval. Drying shrinkage may open fine pathways that help venting. Thermal expansion may close some pathways while opening others at interfaces. A crack that relieves pressure can also become the plane along which a later fragment separates. This dual role explains why a patch can hiss, crackle or shed small flakes without immediately failing. Those signs are information, not reassurance. They show that vapour is finding pathways, but they also show that stress is reaching the material. A controlled schedule tries to keep venting ahead of damage, rather than relying on damage to create venting [1][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite scenario analysed with a transparent mass, energy and pressure ledger. The step sequence is fixed before any result is interpreted. First, define the patch geometry and water inventory. Second, calculate the steam volume and pore volume. Third, compare saturation pressure with an illustrative tensile threshold. Fourth, calculate the evaporation energy and the time needed at stated net heat inputs. Fifth, compare that drying time with ramp times to the threshold temperature. Sixth, test sensitivity to water content, thickness, heat input and strength. This protocol is an audit procedure, not a substitute for a manufacturer drying schedule.\n\nThe selection criteria for the base case are ordinariness and arithmetic clarity. The patch area is 0.50 square metres and the thickness is 0.040 metres. The declared density is 2100 kilograms per cubic metre. Multiplication gives a patch volume of 0.020 cubic metres and a mass of 42 kilograms. The declared water content at the start of firing is six percent of patch mass. That choice gives 2.52 kilograms of water. Sixty percent is assigned to free or easily released water and forty percent to bound water. The split is a scenario assumption used to discuss staged release, consistent with the staged drying behaviour reported for castables [4]. It is not presented as a measured property of a named product.\n\nThe sample in this theoretical study is one invented patch, and the data are the declared inputs rather than observations. The source of mechanism claims is the cited literature on castable drying, binder hydration, permeability and spalling [1][2][3]. The source of every scenario number is the arithmetic stated in the article. That separation is essential. Literature can support the claim that pressure build-up is possible during first heating [6]. It cannot certify that a particular bakery patch contains 2.52 kilograms of water. Only weighing, moisture measurement or product records could do that in a real repair. The invented scenario is declared so that no reader mistakes an illustrative ledger for field evidence.\n\nPore volume is calculated from a declared porosity of eighteen percent. The patch volume is twenty litres, so the pore volume is 3.6 litres. Water volume before heating is about 2.52 litres, giving an initial pore saturation near seventy percent if all water is assigned to pores. That assignment is a simplification because some water is bound in hydrates. Steam volume at 100 degrees Celsius and one atmosphere is calculated with the ideal gas relation. The amount of water is about 140 moles. At 373 kelvin, the corresponding steam volume is about 4.28 cubic metres. The analysis compares that volume with pore volume to show why escape, rather than storage, must dominate drying.\n\nPressure analysis uses standard saturation values for water. Gauge pressure is obtained by subtracting atmospheric pressure, taken as 0.101 megapascals. The illustrative tensile threshold is 2.0 megapascals gauge. That value is not a specification for bakery mortar. It is a round audit threshold chosen to locate the temperature at which saturation pressure becomes mechanically serious. Sensitivity cases use thresholds of 1.0 and 4.0 megapascals gauge. The corresponding saturation temperatures are about 184, 214 and 252 degrees Celsius. A real assessment would need product strength, bond strength, permeability and temperature distribution. The review method here compares thresholds to expose sensitivity, following the broader lesson that refractory failure evaluation needs several properties rather than one number [9].\n\nEnergy analysis counts sensible heating of water from 25 to 100 degrees Celsius and latent heat of vaporisation. The specific heat capacity is taken as 4.18 kilojoules per kilogram per kelvin. The latent heat is taken as 2257 kilojoules per kilogram. Heating the solid patch, heating steam above 100 degrees, and heat losses are excluded from the evaporation clock. That exclusion makes the calculated drying time a lower bound for a stated net heat input into water removal. Net inputs of 250, 500 and 1000 watts are compared. These are not burner ratings. They are the portions of heat assumed to reach water removal after losses and solid heating, which is the only portion relevant to the evaporation race.\n\nRamp analysis compares heating rates of 10, 25, 50, 100 and 200 degrees Celsius per hour. The clock starts at 25 degrees and stops at 214 degrees, the threshold temperature for the base strength case. A second clock starts after a hold at 110 degrees. That comparison isolates the value of a drying hold. The procedure does not model permeability with a transport equation. Instead, it asks whether the schedule even allows enough time for the required evaporation energy to be delivered. If the ramp reaches the pressure threshold before the evaporation energy can be supplied, then a wet zone can plausibly remain when pressure becomes severe. Fast-drying research on other binder systems shows why heating rate and additive-controlled permeability must be judged together [12][11].\n\nThe compare-and-review step checks each result against three questions. Is the arithmetic dimensionally consistent? Is the claim a ceiling, a lower bound, or a direct consequence of declared inputs? Would the conclusion survive plausible changes in water content, thickness or strength? Claims that fail those criteria are softened or removed. This method cannot certify a real oven as safe. It can identify schedules that are indefensible under declared assumptions and can show which measurement would most reduce uncertainty. That limited but useful role is the correct one for a theoretical audit without a measured patch.\n\nTwo simplifications require explicit declaration because they affect interpretation. First, the patch is treated as uniform in density, porosity and water content. Real repairs have trowel marks, aggregate segregation, variable compaction and a bond interface. Second, net heat input is treated as constant during evaporation. Real heat transfer rises with flame temperature and falls as the surface dries and heats. These simplifications do not invalidate the clock comparison. They define its status as a screening audit. If a schedule fails even under uniform and generous assumptions, it should not be defended by appealing to unmeasured complexity. If it passes, product guidance and measurements are still needed before firing a real oven [2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the size of the hidden steam inventory. The declared patch contains 2.52 kilograms of water, which is about 140 moles. Converted to steam at 100 degrees Celsius and one atmosphere, that water occupies about 4.28 cubic metres. The patch itself occupies only 0.020 cubic metres, and its declared pore volume is 0.0036 cubic metres. The steam volume is therefore about 1190 times the pore volume. This finding does not mean that pressure must reach any particular value. It shows that storage inside pores is irrelevant as a safety mechanism. Almost all of the water must leave through connected pathways while heating continues. A schedule that generates vapour faster than those pathways can carry it has nowhere harmless to put the excess [1][2].\n\nThe escape rate required by different drying times makes the same point in operational terms. Removing 2.52 kilograms in eight hours requires an average water loss of about 0.088 grams per second. At 100 degrees Celsius that is about 0.149 litres of steam per second. Spread over half a square metre, the superficial steam velocity is about 0.30 millimetres per second. Removing the same water in four hours doubles those values. Removing it in one hour requires about 0.70 grams per second and a superficial velocity near 2.38 millimetres per second. Removing it in thirty minutes requires about 1.40 grams per second. These are average values, and real release is uneven in time and depth. Peak local flux can therefore exceed the average even when the total schedule looks reasonable.\n\nThe pressure result is governed by the steep saturation curve. At 100 degrees Celsius, gauge saturation pressure is zero by definition against one atmosphere. At 150 degrees, saturation pressure is about 0.476 megapascals absolute, or 0.375 megapascals gauge. At 200 degrees, it is about 1.555 megapascals absolute, or 1.454 megapascals gauge. At about 214 degrees, gauge pressure reaches the illustrative 2.0 megapascal threshold. At 250 degrees, gauge pressure is about 3.875 megapascals. At 300 degrees, it is about 8.487 megapascals gauge. Castable drying evidence shows that pressure build-up becomes dangerous when vapour generation outpaces transport [6]. The saturation calculation shows why a modest temperature overshoot in a still-wet zone matters so much.\n\nStrength sensitivity changes the threshold temperature, but it does not remove the cliff. If the relevant tensile or bond threshold were only 1.0 megapascal gauge, saturation pressure would reach it near 184 degrees Celsius. If the threshold were 4.0 megapascals gauge, the crossing would move to about 252 degrees. That is a useful margin, yet it is bought with a property that is rarely known for a site repair. Bond to old, dusty or previously heated refractory may be weaker than bulk mortar strength. Thermal stress can also consume part of the margin before steam pressure is added. Thermal shock evaluation therefore warns against treating one strength number as a complete failure criterion [9]. A prudent audit uses the lower threshold unless product and bond evidence justify a higher one.\n\nThe energy result sets a minimum drying clock. Heating 2.52 kilograms of water from 25 to 100 degrees requires about 0.79 megajoules. Vaporising it requires about 5.69 megajoules. The combined requirement is about 6.48 megajoules, before heating the solid patch or covering losses. At a net 250 watts devoted to water removal, the minimum time is about 7.2 hours. At 500 watts it is about 3.6 hours. At 1000 watts it is about 1.8 hours. This result is a lower bound, not a promised drying time. Heat must also raise ceramic temperature, and some vapour may condense and evaporate again. A schedule shorter than the energy clock cannot have removed all declared water, whatever the surface looks like.\n\nRamp times can now be compared with that energy clock. Heating from 25 to 214 degrees at 10 degrees per hour takes about 18.9 hours. At 25 degrees per hour it takes about 7.6 hours. At 50 degrees per hour it takes about 3.8 hours. At 100 degrees per hour it takes about 1.9 hours, and at 200 degrees per hour about 0.95 hours. Against a 500 watt evaporation clock of 3.6 hours, the 50 degree ramp is only borderline. The 100 and 200 degree ramps reach the pressure threshold well before enough energy has been supplied to remove all water. That comparison demonstrates the central audit finding. A fast first fire can be thermodynamically committed to having wet material at a dangerous temperature.\n\nA hold near 110 degrees changes the race because it spends time where saturation pressure is still low. Suppose the oven is held long enough at that stage to remove most free water before ramping onward. The remaining bound fraction in the base scenario is about 1.01 kilograms. Its vaporisation energy alone is about 2.28 megajoules, plus sensible heating terms that depend on release temperature. At 500 watts net, even that reduced inventory needs well over an hour of dedicated energy. The hold therefore does not finish the job by magic. It converts an uncontrolled race into a staged process. Free water leaves while pressure is modest, and the later bound-water pulse starts from a smaller inventory [4][5].\n\nThe bound-water pulse deserves separate attention because it can arrive after apparent success. In the declared split, free water is about 1.51 kilograms and bound water about 1.01 kilograms. If the free fraction leaves during a careful hold, visible steaming may fade. Hydrate decomposition can still release the bound fraction at higher temperature. Binder hydration studies show that hydrate assemblages depend on curing and composition [5]. Castable drying reviews likewise separate free-water removal from later dehydration stages [1][4]. A baker who interprets the end of visible steam as proof of dryness may therefore accelerate at exactly the wrong moment. The correct signal is a schedule based on thickness and product guidance, not the disappearance of a plume.\n\nWater content sensitivity is linear in inventory and energy, but its practical effect can be decisive. At three percent water, the same patch contains 1.26 kilograms of water. The evaporation requirement falls to about 3.24 megajoules and the 500 watt clock to about 1.8 hours. At nine percent water, inventory rises to 3.78 kilograms. Energy rises to about 9.72 megajoules and the same clock to about 5.4 hours. A ramp that was borderline for the base case becomes clearly too fast for the wetter patch. This shows why mixing water discipline matters chemically, not merely as workmanship. Extra water added for easy trowelling becomes extra steam that must escape through the same pore network.\n\nThickness sensitivity is also linear in mass for fixed area, but transport distance makes thick patches worse than the energy ledger alone suggests. A twenty millimetre patch over the same area has a mass of 21 kilograms and contains 1.26 kilograms of water at six percent. An eighty millimetre patch has a mass of 84 kilograms and contains 5.04 kilograms of water. Its evaporation requirement is about 12.96 megajoules. At 500 watts net, the lower-bound clock is about 7.2 hours. In addition, vapour from the back of the thick patch must travel twice as far as in the base case. Drying schedule design in the literature treats dimension as a genuine variable, not a detail [2]. Copying a thin-patch schedule to a thick repair is therefore a category error.\n\nPermeability evidence explains why two patches with identical ledgers can behave differently. Fibres and other drying agents can open pathways and change the timing of water release [2][7]. Imaging shows that additives alter internal moisture distribution during drying rather than merely changing a final property [7][8]. A dense, well-compacted patch may have lower permeability than a porous one, even if its cold strength is higher. That trade-off is counterintuitive for repair judgement. The patch that feels hardest before firing may be the patch least able to vent steam. Conversely, microcracking can relieve pressure while also signalling damage. Permeability is thus both a safety property and a record of microstructural change.\n\nCuring history adds another hidden variable. Work on castables cured at low temperature shows that prolonged moist curing can densify structure and increase spalling risk under some conditions [3]. A bakery repair kept damp for a long weekend is not automatically safer than one fired sooner under a controlled schedule. Curing is needed for binder reaction and handling strength. Excess retained moisture, however, remains part of the steam inventory. The audit therefore separates three states that everyday language merges. A patch can be set, meaning it holds shape. It can be cured, meaning binder reactions have progressed. It can be dry, meaning free and bound water have been removed to a safe level. Only the third state is ready for rapid heating.\n\nAlternative binder systems do not abolish the audit, although they change its inputs. Colloidal silica and calcium aluminate additions affect drying behaviour and properties [10]. Low calcium oxide castables change the binder balance [11]. Magnesia-bonded castables can dry fast with suitable additives, but unsuitable combinations still exploded under severe heating in reported tests [12]. The lesson is not that one binder is universally safe. The lesson is that product-specific drying guidance carries information about permeability, hydrate release and strength that a generic bakery rule cannot replace. Where that guidance is absent, the conservative response is a slower staged schedule and a thinner repair, not confidence.\n\nThe most useful measurement before a real first fire would be a simple mass-loss check on a companion sample. A small block of the same repair material, cured beside the oven, could be weighed before and during a controlled hold. That measurement would estimate whether water is still leaving at a significant rate. It would not measure bond strength or internal pressure. It would nevertheless replace the largest invented input, water inventory, with evidence. Temperature measurement at the patch surface and, if possible, at depth would replace the assumed ramp. Together, mass loss and temperature would show whether the drying clock is keeping ahead of the pressure clock. Without those measurements, the declared scenario remains an audit of plausibility, not a certificate.\n\nThe development therefore supports a staged first-fire rule for the declared case. Heat gently to the boiling region, hold there until the free-water inventory has had time and energy to leave, then ramp slowly through hydrate decomposition temperatures. Avoid jumping from a quiet surface to full baking temperature. Treat thickness, added mixing water and dense compaction as risk multipliers. Respect manufacturer schedules where they exist, because they encode permeability and binder behaviour that this ledger deliberately does not model. The result is not a universal number of degrees per hour. It is a discipline of comparing clocks before lighting the oven [1][2][9].\n\nThe average steam velocity calculation also hides the effect of restricted exit area. The base calculation spreads escape over the full half square metre hot face. Suppose only one tenth of that face is effectively venting because the rest is sealed by a dense skin, glaze, flour dust or contact with a door frame. The same steam volume must then pass through one twentieth of a square metre. Local superficial velocity rises tenfold for the same drying time. A four hour schedule then has local velocity near 5.9 millimetres per second, similar to a much faster whole-face schedule. This sensitivity shows why surface condition matters. A smooth, sealed finish may look like good workmanship while functioning as a pressure lid. Joints and edges can help venting, but only if they remain open and connected to the wet layer [7].\n\nHeat input sensitivity cuts both ways, and that point is often misunderstood. A stronger burner can supply evaporation energy sooner, which seems to shorten drying. It can also raise hot-face temperature faster, pushing wet layers toward the saturation cliff before their water has escaped. The relevant quantity is not burner power alone. It is the relation between temperature rise in the wet zone and mass loss from that zone. At 1000 watts net, the base evaporation clock falls to about 1.8 hours. A 100 degree per hour ramp reaches 214 degrees in about 1.9 hours. Those clocks look matched only if every watt goes to water removal from the start. In reality, solid heating and losses consume part of the input, and bound water is released late. The apparent match is therefore fragile, and a hold remains the safer way to spend strong heat [2][6].\n\nThe companion-sample idea can be made quantitative with the declared numbers. If a one kilogram sample of the same material contains six percent water, it holds about sixty grams of water. Losing thirty grams during a boiling-region hold would correspond to removal of half its inventory. That observation would not prove that the oven patch, with different thickness and backing, had lost the same fraction. It would still warn against accelerating while mass loss remains rapid. A sample that continues to lose several grams per hour is announcing an active vapour source. A sample whose mass has stabilised at the hold temperature gives better evidence for moving to the next stage. This is the practical bridge between the invented ledger and a real repair decision [1][8].\n\nThere is also a food-safety and quality consequence that sits downstream of the materials chemistry. A patch that microcracks during first firing may later shed particles into the baking chamber. A patch that retains moisture can disturb early bakes with excess steam and uneven heating. A lining damaged by spalling can create hot spots and cold spots that change crust formation. These outcomes are secondary to safety, but they reinforce the same schedule. Slow staged drying protects the product as well as the lining. The cheapest firing is the one that does not have to be repeated after repair debris is cleaned from the oven."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that a wet refractory repair should be fired as a drying process before it is fired as a bakery oven. In the declared scenario, a forty millimetre patch over half a square metre contains 2.52 kilograms of water. That water can form about 4.28 cubic metres of steam at 100 degrees Celsius, roughly 1190 times the pore volume. Saturation pressure reaches an illustrative 2.0 megapascal gauge threshold near 214 degrees if a wet zone is poorly vented. Removing the water needs at least about 6.48 megajoules, or about 3.6 hours at 500 watts net. A 100 degree per hour ramp reaches the threshold in about 1.9 hours, before that energy can be supplied [1][6].\n\nA hold near the boiling region, followed by a slow ramp through bound-water release, is therefore the chemically literate schedule. It respects staged drying, hydrate decomposition and permeability limits reported for refractory castables [2][4][7]. Thickness, excess mixing water, dense compaction and unknown bond strength all argue for more caution, not less. Manufacturer guidance and companion-sample mass loss should replace invented inputs in any real repair. The first fire succeeds when steam is given time to leave before temperature gives it pressure.\n\nThat discipline is the difference between heating a ceramic and merely making it hot. The patch must first surrender its water, then accept service temperature."
+    }
+  ],
+  "slug": "bakery-oven-refractory-mortar-wet-repair-first-fire-steam-spall-audit-chemistry",
+  "tables": [
+    {
+      "caption": "Declared invented scenario: saturation pressure of water compared with illustrative tensile thresholds for a wet refractory patch.",
+      "rows": [
+        [
+          "Temperature",
+          "Saturation pressure absolute",
+          "Gauge pressure",
+          "Audit reading"
+        ],
+        [
+          "100 C",
+          "0.101 MPa",
+          "0 MPa",
+          "Boiling hold region"
+        ],
+        [
+          "150 C",
+          "0.476 MPa",
+          "0.375 MPa",
+          "Pressure still modest"
+        ],
+        [
+          "200 C",
+          "1.555 MPa",
+          "1.454 MPa",
+          "Approaching base threshold"
+        ],
+        [
+          "About 214 C",
+          "About 2.10 MPa",
+          "About 2.0 MPa",
+          "Base threshold reached"
+        ],
+        [
+          "250 C",
+          "3.976 MPa",
+          "3.875 MPa",
+          "Near strong threshold"
+        ],
+        [
+          "300 C",
+          "8.588 MPa",
+          "8.487 MPa",
+          "Far above thresholds"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article from standard saturation values; no oven or patch was measured."
+    },
+    {
+      "caption": "Declared invented scenario: evaporation energy and lower-bound drying time by water content for the forty millimetre patch.",
+      "rows": [
+        [
+          "Water content",
+          "Water inventory",
+          "Evaporation energy",
+          "Time at 500 W net"
+        ],
+        [
+          "3 percent",
+          "1.26 kg",
+          "About 3.24 MJ",
+          "About 1.8 h"
+        ],
+        [
+          "6 percent",
+          "2.52 kg",
+          "About 6.48 MJ",
+          "About 3.6 h"
+        ],
+        [
+          "9 percent",
+          "3.78 kg",
+          "About 9.72 MJ",
+          "About 5.4 h"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article; heat losses and solid heating are excluded."
+    },
+    {
+      "caption": "Declared invented scenario: ramp time to the 214 degree threshold compared with the base evaporation clock.",
+      "rows": [
+        [
+          "Heating ramp",
+          "Time from 25 to 214 C",
+          "Compared with 3.6 h drying clock"
+        ],
+        [
+          "10 C per hour",
+          "About 18.9 h",
+          "Large margin"
+        ],
+        [
+          "25 C per hour",
+          "About 7.6 h",
+          "Margin"
+        ],
+        [
+          "50 C per hour",
+          "About 3.8 h",
+          "Borderline"
+        ],
+        [
+          "100 C per hour",
+          "About 1.9 h",
+          "Too fast in base case"
+        ],
+        [
+          "200 C per hour",
+          "About 0.95 h",
+          "Far too fast in base case"
+        ]
+      ],
+      "source": "Declared invented composite scenario computed in this article from a 25 degree start and 500 watt net evaporation input."
+    }
+  ],
+  "title": "The First Fire Is a Drying Schedule: Steam Pressure in a Wet Refractory Repair Patch in a Bakery Oven"
+}
